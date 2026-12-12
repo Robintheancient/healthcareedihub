@@ -1,23 +1,44 @@
 ---
 import Base from '../layouts/Base.astro';
-import { glossary } from '../data/glossary';
-const sorted = [...glossary].sort((a, b) => a.term.localeCompare(b.term, 'en', { numeric: true }));
+import { glossary, categories } from '../data/glossary';
+import { u } from '../lib/url';
+const az = (a: { term: string }, b: { term: string }) => a.term.localeCompare(b.term, 'en', { numeric: true });
+const groups = categories.map((c) => ({ ...c, terms: glossary.filter((t) => t.cat === c.id).sort(az) }));
+const pageUrl = new URL(u('/glossary/'), Astro.site).href;
 const ld = [{
-  '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'Healthcare EDI glossary',
-  hasDefinedTerm: sorted.map((t) => ({ '@type': 'DefinedTerm', name: t.term, description: t.def })),
+  '@context': 'https://schema.org', '@type': 'DefinedTermSet', name: 'Healthcare EDI glossary', url: pageUrl,
+  hasDefinedTerm: [...glossary].sort(az).map((t) => ({ '@type': 'DefinedTerm', name: t.term, ...(t.full ? { alternateName: t.full } : {}), description: t.def, url: `${pageUrl}#${t.slug}` })),
 }];
 ---
-<Base title="Glossary" description="Plain-English definitions of healthcare EDI terms: 834, 270/271, 277CA, 835, 999, adjudication, rejection vs denial, allowed amount and more." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Glossary', path: '/glossary/' }]} jsonLd={ld}>
+<Base title={`Healthcare EDI Glossary: ${glossary.length} Terms`} description={`Plain-English definitions of ${glossary.length} healthcare EDI terms: 834, 837P, 835, 999, CARC, RARC, NPI, COB, allowed amount, rejection vs denial and more.`} crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Glossary', path: '/glossary/' }]} jsonLd={ld}>
   <div class="page">
     <h1>Glossary</h1>
-    <p class="lede">Short, plain-English definitions. On other pages, tap an underlined term to see its definition in place.</p>
-    <dl class="glossary">
-      {sorted.map((t) => (
-        <div id={t.slug}>
-          <dt>{t.term}{t.full && <span class="full"> · {t.full}</span>}</dt>
-          <dd>{t.def}</dd>
-        </div>
-      ))}
-    </dl>
+    <p class="lede">{glossary.length} healthcare EDI terms in plain English, grouped by topic. On other pages, tap an underlined term to see its definition in place.</p>
+
+    <div class="gl-tools">
+      <label class="gl-search" for="gl-q"><span class="sr-only">Search the glossary</span>
+        <input id="gl-q" type="search" placeholder="Search terms, e.g. 835 or deductible" autocomplete="off" hidden />
+      </label>
+      <nav class="gl-chips" aria-label="Glossary topics">
+        {groups.map((g) => <a class={`gl-chip c-${g.id}`} href={`#cat-${g.id}`}>{g.name} <span>{g.terms.length}</span></a>)}
+      </nav>
+      <p class="gl-count" id="gl-count" aria-live="polite"></p>
+    </div>
+
+    {groups.map((g) => (
+      <section class={`gl-group c-${g.id}`} id={`cat-${g.id}`} aria-labelledby={`h-${g.id}`}>
+        <div class="gl-head"><h2 id={`h-${g.id}`}>{g.name}</h2><p>{g.blurb}</p></div>
+        <dl class="gl-grid">
+          {g.terms.map((t) => (
+            <div class="gl-card" id={t.slug}>
+              <dt><a class="gl-anchor" href={`#${t.slug}`} aria-label={`Link to ${t.term}`}>#</a>{t.term}{t.full && <span class="full">{t.full}</span>}</dt>
+              <dd>{t.def}{t.learn && <a class="gl-learn" href={u(t.learn.href)}>{t.learn.text} <span aria-hidden="true">→</span></a>}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    ))}
+    <p class="gl-none" id="gl-none" hidden>No terms match. Try a transaction number such as 837, or a plain word such as payment.</p>
   </div>
+  <script is:inline src={u('/js/glossary.js')} defer></script>
 </Base>
