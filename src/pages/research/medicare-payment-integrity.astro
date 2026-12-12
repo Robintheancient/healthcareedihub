@@ -1,0 +1,167 @@
+---
+import Base from '../../layouts/Base.astro';
+import BarChart from '../../components/BarChart.astro';
+import { SITE } from '../../config';
+import { u } from '../../lib/url';
+import { articles } from '../../data/research';
+
+const a = articles.find((x) => x.path === '/research/medicare-payment-integrity/')!;
+const url = new URL(u(a.path), Astro.site).href;
+const description = 'CMS estimated $33.96B in improper Original Medicare payments for FY 2026 (7.32%). Two documentation problems explain most of the increase.';
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'Article',
+  headline: a.title, description, datePublished: a.date, dateModified: a.date,
+  mainEntityOfPage: url, url, inLanguage: 'en-US',
+  image: new URL(u('/og-default.png'), Astro.site).href,
+  author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+  about: ['Medicare fee-for-service', 'Improper payments', 'Comprehensive Error Rate Testing', 'Medical record documentation'],
+  citation: [
+    'https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments-fact-sheet',
+    'https://www.cms.gov/files/document/2026-medicare-fee-service-supplemental-improper-payment-data.pdf',
+    'https://www.cms.gov/files/document/nov-2025-medicare-ffs-supplemental-improper-payment-data-2025922.pdf',
+    'https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/CERT/AdditionalData',
+    'https://www.cms.gov/research-statistics-data-and-systems/monitoring-programs/medicare-ffs-compliance-programs/cert/downloads/certassignmentoferrorcategories_january2016.pdf',
+    'https://www.cms.gov/CERT/01_overview.asp',
+  ],
+}];
+
+// CMS national improper payment rate, adjusted for A/B rebilling (CERT Additional Data; 2026 supplemental Table A6).
+const fig1 = [
+  ['’17', 9.51], ['’18', 8.12], ['’19', 7.25], ['’20', 6.27], ['’21', 6.26],
+  ['’22', 7.46], ['’23', 7.38], ['’24', 7.66], ['’25', 6.55], ['’26', 7.32],
+].map(([label, v]) => ({ label: label as string, value: v as number, display: (v as number).toFixed(2), highlight: label === '’26' }));
+
+// 2026 supplemental Table A3: share of overall improper payments by error category.
+const fig2 = [
+  ['Insufficient documentation', 54.2], ['No documentation', 14.6], ['Medical necessity', 13.4],
+  ['Incorrect coding', 10.7], ['Other', 7.1],
+].map(([label, v], i) => ({ label: label as string, value: v as number, display: `${(v as number).toFixed(1)}%`, highlight: i < 2 }));
+
+// 2026 supplemental Table A1 ($ billions) and 2025 Table A1 for the prior year.
+const fig3 = [
+  ['Part A', '$328.9B', '$19.8B', '6.0%', '58.4%', '$16.9B'],
+  ['Part B', '$125.3B', '$12.4B', '9.9%', '36.7%', '$9.6B'],
+  ['DMEPOS', '$10.0B', '$1.7B', '16.7%', '4.9%', '$2.3B'],
+];
+// 2026 supplemental pp. 4–7.
+const fig4 = [
+  ['Hospital outpatient', '$5.5B', '5.7%'], ['Skilled nursing facilities', '$4.9B', '12.6%'],
+  ['Lab tests not paid on a Medicare fee schedule (BETOS T1H)', '$1.7B', '28.6%'], ['Hospice', '$1.3B', '4.4%'],
+];
+---
+<Base title="Medicare’s payment integrity challenge" {description} author={SITE.researchByline} ogType="article" jsonLd={ld}
+  crumbs={[{ name: 'Research', path: '/research/' }, { name: 'Medicare payment integrity', path: a.path }]}>
+  <article class="page">
+    <div class="kicker">{a.kicker}</div>
+    <h1>{a.title}</h1>
+    <p class="lede">What the $33.96 billion estimate tells us about Original Medicare payments, and where the increase came from: two documentation problems account for about nine-tenths of it.</p>
+    <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
+
+    <p>A laboratory bills Medicare for a test. When a reviewer asks for the medical record, the lab sends the result but leaves out the ordering clinician’s reason for requesting the test. In another case, the lab never responds. Both payments may fail review. In the first, the evidence has a gap. In the second, no usable record reached the reviewer at all.</p>
+    <p>That distinction matters at national scale. In fiscal year (FY) 2026, the Centers for Medicare &amp; Medicaid Services (CMS) attributed 54.2% of estimated improper payments in Original Medicare to insufficient documentation and 14.6% to no documentation. Together, those categories accounted for more than two out of every three improper payment dollars. <a href="#src-2">[2]</a></p>
+
+    <ul class="stat-row" aria-label="FY 2026 Original Medicare improper payment estimates">
+      <li><b>$33.96B</b><span>Estimated improper payments</span></li>
+      <li><b>7.32%</b><span>Share of payment dollars</span></li>
+      <li class="key"><b>68.8%</b><span>Documentation share of improper dollars</span></li>
+    </ul>
+    <p class="stat-note">FY 2026 reporting year. Original Medicare fee-for-service only. CMS measures Medicare Advantage and Part D separately. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
+
+    <h2 id="what-counts">What counts as an improper payment?</h2>
+    <p>A payment can be too high, too low or lack enough evidence to verify that it met Medicare rules. CMS includes the value of both overpayments and underpayments in its gross measure. The agency estimated $32.7 billion in overpayments and $1.3 billion in underpayments, rounded to the nearest $100 million. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
+    <p>The $33.96 billion figure therefore cannot serve as an estimate of fraud or as a forecast of what Medicare could collect. CMS states that improper payment estimates are not fraud rate estimates. A reviewer may find an unsupported payment without determining anyone’s intent. An underpayment, meanwhile, can mean a provider is owed more money. <a href="#src-1">[1]</a></p>
+    <p>For a health system deciding where to invest, the first useful question is which part of the process failed. A missing response, an incomplete clinical record and a coding discrepancy call for different action.</p>
+
+    <h2 id="trend">A rebound after a sharp decline</h2>
+    <p>The national improper payment rate fell from 9.51% in FY 2017 to a decade low of 6.26% in FY 2021. It then stayed above 7% for three consecutive years. The FY 2026 estimate of 7.32% reverses most of the previous year’s decline while remaining below the FY 2024 rate of 7.66%. <a href="#src-2">[2]</a> <a href="#src-4">[4]</a></p>
+
+    <BarChart id="fig-1" num="1" orient="v" unit="Improper payment rate (%)" labelHead="Fiscal year" max={10}
+      title="Improper payments as a percentage of Original Medicare dollars"
+      bars={fig1}
+      caption="FY 2017–2026. Values are percentages. Bars start at zero. CMS adjusts the series for inpatient services that could be rebilled under Part B; for FY 2026 that adjustment lowered the rate from 7.49% to 7.32%. Sources [2] (Table A6) and [4]." />
+
+    <h3 id="payment-base">How much did the larger payment base matter?</h3>
+    <p>CMS estimated $28.83 billion in improper payments in FY 2025 and $33.96 billion in FY 2026, an increase of $5.13 billion. Over the same period, total payments grew from $439.9 billion to $464.1 billion. The same rate applied to a larger base yields more improper dollars, even before the rate itself changes. <a href="#src-1">[1]</a> <a href="#src-4">[4]</a></p>
+
+    <div class="calc">
+      <div class="kicker">Holding the rate constant</div>
+      <p>At the FY 2025 rate of 6.55%, the larger payment base would have added about <b>$1.59 billion</b>. Applying the additional 0.77 percentage points to the FY 2026 base accounts for roughly <b>$3.57 billion</b>.</p>
+    </div>
+    <p>This calculation separates the arithmetic effects of growth and the rate change. The two parts differ from the published increase by about $30 million because the source rates and payment bases are rounded. The exercise cannot tell us why the rate changed, and CMS does not give a cause.</p>
+    <p>The reporting calendar also matters. The FY 2026 estimate covers claims submitted from July 1, 2024, through June 30, 2025. A billing change introduced in January 2026 would be too late to influence these results. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
+
+    <h2 id="documentation">What changed in the medical record review?</h2>
+    <p>Looking at the estimates by error category shows where most of the dollar increase occurred. Insufficient documentation rose from $15.3 billion to $18.4 billion. Payments with no documentation rose from $3.5 billion to $5.0 billion. Together, the two categories increased by about $4.6 billion, roughly nine-tenths of the $5.13 billion rise. <a href="#src-2">[2]</a> <a href="#src-3">[3]</a></p>
+
+    <BarChart id="fig-2" num="2" unit="Share of improper dollars" labelHead="Error category" max={100}
+      title="Share of FY 2026 improper payment dollars by reason"
+      bars={fig2}
+      caption="Each full track represents 100% of projected improper dollars. CMS reports the shares separately from its rounded dollar estimates. Source [2], Table A3." />
+
+    <p>CMS uses “no documentation” for two situations: the provider did not respond to repeated requests for records, or the provider said it did not have them. “Insufficient documentation” means records arrived but did not support the service as billed, for example a missing signature or a missing reason for the order. A non-response on its own does not say why the records never arrived. <a href="#src-5">[5]</a></p>
+    <p>The smaller of the two categories grew faster. The no-documentation estimate rose about 43%, compared with 20% for insufficient documentation. A team focused only on the content of medical notes could miss a growing problem with requests that go unanswered or records that cannot be found.</p>
+
+    <h3 id="lab">Three ways a laboratory claim can fail</h3>
+    <p>In one group of laboratory tests, CMS reviewers identified 101 sampled claims missing documentation that supported medical necessity, 42 with no response and 30 missing the test result. A single claim can appear under more than one finding. The counts describe the sample and cannot be converted directly into national dollar shares. <a href="#src-2">[2]</a></p>
+    <p>Consider the laboratory in the opening example. The billing system may contain the test code, date and ordering clinician’s identifier. The clinician’s reason for ordering the test may sit in a separate practice’s chart. Resending the same laboratory report would leave the reviewer with the same unanswered question.</p>
+    <p>For that lab, a useful first step would be to trace a sample of incomplete responses back to the ordering practice. For unanswered requests, the first check would be whether anyone received the request, took ownership and confirmed delivery.</p>
+
+    <h2 id="claim-types">Which claims deserve closer review?</h2>
+    <p>Suppose a review team can expand its work in just one area. Durable medical equipment, prosthetics, orthotics and supplies (DMEPOS) lead by improper payment rate. Part A leads by improper dollars because its payment base is much larger. <a href="#src-2">[2]</a></p>
+
+    <figure class="rchart" id="fig-3" aria-labelledby="fig-3-t">
+      <div class="rchart-num">Figure 3</div>
+      <div class="rchart-title" id="fig-3-t">Original Medicare claim groups, FY 2026</div>
+      <div class="table-wrap"><table class="mini-table">
+        <thead><tr><th scope="col">Group</th><th scope="col">Paid</th><th scope="col">Improper</th><th scope="col">Rate</th><th scope="col">Share of national improper $</th><th scope="col">FY 2025 improper</th></tr></thead>
+        <tbody>{fig3.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+      </table></div>
+      <figcaption>CMS rounds each amount independently. Sources [2] and [3], Table A1.</figcaption>
+    </figure>
+
+    <p>For every $100 paid in the equipment and supplies group, CMS estimated $16.70 in improper payments. Yet that group accounted for less than 5% of improper dollars nationally. Part A had a much lower rate, but its payment base was nearly 33 times as large.</p>
+    <p>The trend also differed by group. From FY 2025 to FY 2026, Part A rose from $16.9 billion to $19.8 billion, with the inpatient hospital rate climbing from 3.1% to 4.5%. Part B rose from $9.6 billion to $12.4 billion. The equipment and supplies estimate fell from $2.3 billion to $1.7 billion. A single national rate hides those opposing movements. <a href="#src-2">[2]</a> <a href="#src-3">[3]</a></p>
+
+    <figure class="rchart" id="fig-4" aria-labelledby="fig-4-t">
+      <div class="rchart-num">Figure 4</div>
+      <div class="rchart-title" id="fig-4-t">Four service and provider groups highlighted by CMS, FY 2026</div>
+      <div class="table-wrap"><table class="mini-table">
+        <thead><tr><th scope="col">Group</th><th scope="col">Improper</th><th scope="col">Rate</th></tr></thead>
+        <tbody>{fig4.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+      </table></div>
+      <figcaption>CMS defines these groups separately from Figure 3. BETOS is the Berenson-Eggers Type of Service classification; T1H covers lab tests not paid on a Medicare fee schedule, and the 28.6% rate applies only to that subset. Source [2], pp. 4–7.</figcaption>
+    </figure>
+
+    <p>Hospital outpatient services illustrate the choice at a finer level. Their estimated improper dollars were more than three times those of the selected lab group, even though the lab rate was five times as high. A hospital deciding where to start needs its own payment mix and evidence about which errors it can realistically prevent.</p>
+
+    <h2 id="operations">From a paid claim to a defensible record</h2>
+    <p>A hospital’s electronic claim can pass billing checks and still leave a reviewer unable to verify the payment months later. In the FY 2026 hospital outpatient sample, CMS identified 48 claims with a missing order and 27 with a missing therapy certification or recertification. Those counts suggest a practical test for revenue cycle leaders. <a href="#src-2">[2]</a></p>
+
+    <h3 id="reconstruct">Can a reviewer reconstruct the service?</h3>
+    <p>Choose a recent sample of paid outpatient therapy claims. Give a reviewer the claim identifier and ask them to locate the order, relevant plan of care, any required certification and the treatment note for the billed date. Have the reviewer reconcile the billed units with the record and log where the search stalled.</p>
+    <p>Separate records that exist but are hard to retrieve from records that were never completed. The first problem may require better links between billing and clinical systems. The second may require a change in how the clinical team completes and signs records.</p>
+
+    <div class="calc">
+      <div class="kicker">Measures for a monthly review</div>
+      <p>Track the share of requests answered by the deadline, the share of responses complete on the first review and the dollars affected by each recurring issue. Report underpayments separately so that corrections in opposite directions remain visible.</p>
+    </div>
+    <p>Repeat the exercise with a similar mix of services after changing the workflow. A shorter response time is useful only if the evidence also answers the reviewer’s question. Pairing timeliness with completeness gives a team a way to check both outcomes.</p>
+
+    <h2 id="methods">Methods</h2>
+    <p>HealthcareEDIHub analyzed CMS’s Comprehensive Error Rate Testing (CERT) estimates, adjusted for Part A to Part B rebilling. CERT reviews a statistically valid, stratified random sample of Original Medicare claims against coverage, coding and payment rules. <a href="#src-6">[6]</a> For FY 2026, CMS reports 50,366 claims sampled, 37,551 reviewed and a 95% confidence interval of 6.8% to 7.8% for the national rate. The FY 2025 interval was 5.9% to 7.2%. The two intervals overlap, so year-over-year comparisons here describe point estimates; we did not test statistical significance. Dollar amounts are nominal. Percentages and the rate-constant split are our calculations from published values. Charts are redrawn from the published numbers. The laboratory scenario and internal review are illustrative. <a href="#src-2">[2]</a> <a href="#src-4">[4]</a></p>
+
+    <section class="sources" aria-labelledby="sources-h">
+      <h2 id="sources-h">Sources</h2>
+      <ol>
+        <li id="src-1">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments-fact-sheet" rel="noopener">Fiscal Year 2026 Improper Payments Fact Sheet</a> (page dated December 11, 2026).</li>
+        <li id="src-2">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/files/document/2026-medicare-fee-service-supplemental-improper-payment-data.pdf" rel="noopener">2026 Medicare Fee-for-Service Supplemental Improper Payment Data</a>, November 2026, pp. 1–7 and Appendix A, Tables A1–A6.</li>
+        <li id="src-3">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/files/document/nov-2025-medicare-ffs-supplemental-improper-payment-data-2025922.pdf" rel="noopener">2025 Medicare Fee-for-Service Supplemental Improper Payment Data</a>, Appendix A, Tables A1 and A5.</li>
+        <li id="src-4">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/CERT/AdditionalData" rel="noopener">CERT Improper Payment Rates and Additional Data</a> (national rates, payments and confidence intervals, 2016–2026).</li>
+        <li id="src-5">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/research-statistics-data-and-systems/monitoring-programs/medicare-ffs-compliance-programs/cert/downloads/certassignmentoferrorcategories_january2016.pdf" rel="noopener">CERT Assignment of Error Categories</a>, January 2016.</li>
+        <li id="src-6">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/CERT/01_overview.asp" rel="noopener">Comprehensive Error Rate Testing (CERT)</a> program overview.</li>
+      </ol>
+      <p class="stat-note">Found an error? See <a href={u('/about/#contact')}>Corrections and contact</a>. Corrections are logged on the <a href={u('/changes/')}>Changes</a> page.</p>
+    </section>
+  </article>
+</Base>
