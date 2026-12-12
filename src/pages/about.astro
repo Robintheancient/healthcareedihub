@@ -74,13 +74,6 @@ const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b'
       <li><b>Synthetic data only.</b> Every member, provider, ID and file on the site is made up for teaching.</li>
     </ul>
 
-    <h2 id="who">Who runs it</h2>
-    <p>{SITE.name} is operated by {SITE.owner}. Content is written by {SITE.author}; see <a href={u('/book/#author')}>About the author</a> on the book page.</p>
-
-    <h2 id="preview">Preview status</h2>
-    <p>This site is a preview. Content is in draft and may change before the book is published{SITE.noindex ? ', and search engines are asked not to index it yet' : ''}. Corrections are logged on the <a href={u('/changes/')}>changes page</a>.</p>
-    <h2>How the content is made</h2>
-    <p>Drafts are written with AI assistance. The author checks every technical statement, example and business rule, and cites primary sources (federal regulations, CMS guidance and published standards) wherever a rule is stated.</p>
     <h2 id="contact">Corrections and contact</h2>
     {SITE.contactEmail
       ? <p>Found an error, or have a question about rights or permissions? Email <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>. Corrections are dated on the page they affect and in the <a href={u('/changes/')}>change log</a>. Never include patient or member information.</p>
