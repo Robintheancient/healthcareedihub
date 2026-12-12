@@ -1,0 +1,10 @@
+---
+// Highlight box for research articles. Variants: takeaways, payer, alert, check, calc.
+// Pass `id` to render the title as an h3 (keeps the heading in the page outline); otherwise it is a label.
+interface Props { variant?: 'takeaways' | 'payer' | 'alert' | 'check' | 'calc'; title: string; id?: string }
+const { variant = 'payer', title, id } = Astro.props;
+---
+<aside class={`rbox ${variant}`} aria-label={id ? undefined : title} aria-labelledby={id}>
+  {id ? <h3 class="box-h" id={id}>{title}</h3> : <div class="box-h">{title}</div>}
+  <slot />
+</aside>

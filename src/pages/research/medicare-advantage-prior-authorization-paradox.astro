@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import BarChart from '../../components/BarChart.astro';
 import StackTable from '../../components/StackTable.astro';
+import Callout from '../../components/Callout.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
 import { articles } from '../../data/research';
@@ -73,6 +74,15 @@ const fig5 = [
       <li class="key"><b>80.7%</b><span>Of appeals overturned in full or in part</span></li>
     </ul>
     <p class="stat-note">Calendar year 2024. Each percentage uses a different group as its denominator. Figures follow KFF’s analysis of data MA insurers report to the Centers for Medicare &amp; Medicaid Services (CMS). <a href="#src-1">[1]</a></p>
+
+    <Callout variant="takeaways" title="Key takeaways">
+      <ul>
+        <li><b>52.8 million decisions in 2024:</b> insurers denied 7.7% of prior authorization requests in full or in part.</li>
+        <li><b>Most appeals succeed, at least in part:</b> 80.7% of appealed denials were overturned in full or in part.</li>
+        <li><b>But few are appealed:</b> only 11.5% of denials were, so of 1,000 denials about 885 never reached appeal.</li>
+        <li><b>A denial rate alone can mislead</b> without request volume, and the authorization number is what links a decision to the care that followed.</li>
+      </ul>
+    </Callout>
 
     <h2 id="what-counts">What counts as a denial?</h2>
     <p>Consider a request for eight therapy visits. If the insurer authorizes five, the practice can schedule those visits while deciding whether to challenge the limit. The initial decision counts as a partial denial. KFF reports that 73% of 2024 denials were full denials, which leaves about 27% partial. <a href="#src-1">[1]</a></p>
@@ -151,12 +161,14 @@ const fig5 = [
 
     <p>It would be misleading to describe a move from 7.7% in 2024 to 12% in 2025 as a national increase, and KFF does not present it that way. The 2025 figure covers standard requests at a subset of insurers and is weighted by enrollment. The public metrics are reported as percentages only, and the rule does not say how a partly approved request should be counted. The 2024 estimate counts every decision, with partial denials included as denials. <a href="#src-1">[1]</a> <a href="#src-3">[3]</a> <a href="#src-4">[4]</a></p>
 
-    <h3 id="payer-view">From the payer’s perspective: the authorization number is the link</h3>
-    <p>When a plan approves a request sent electronically, its X12 278 response returns an authorization number. The provider then reports that number on the claim; in the 837 claim it travels in a REF segment with qualifier G1 (prior authorization). That shared identifier is what lets a plan connect a decision to the care that followed. Under CMS’s 2024 interoperability and prior authorization rule (CMS-0057-F), MA plans have had to decide standard requests within 7 calendar days and expedited requests within 72 hours since January 2026, and must offer a Prior Authorization application programming interface (API) from January 2027. <a href="#src-4">[4]</a></p>
+    <Callout variant="payer" title="From the payer’s perspective: the authorization number is the link" id="payer-view">
+      <p>When a plan approves a request sent electronically, its X12 278 response returns an authorization number. The provider then reports that number on the claim; in the 837 claim it travels in a REF segment with qualifier G1 (prior authorization). That shared identifier is what lets a plan connect a decision to the care that followed. Under CMS’s 2024 interoperability and prior authorization rule (CMS-0057-F), MA plans have had to decide standard requests within 7 calendar days and expedited requests within 72 hours since January 2026, and must offer a Prior Authorization application programming interface (API) from January 2027. <a href="#src-4">[4]</a></p>
+    </Callout>
 
-    <h3 id="follow">Follow the request through to care</h3>
-    <p>Start with a month of rehabilitation requests. Link the initial decision to any new submission, appeal and admission using the authorization number and the patient’s episode of care. Record both the time to the decision and the time to the first service.</p>
+    <Callout variant="check" title="Follow the request through to care" id="follow">
+      <p>Start with a month of rehabilitation requests. Link the initial decision to any new submission, appeal and admission using the authorization number and the patient’s episode of care. Record both the time to the decision and the time to the first service.</p>
     <p>For cases without an appeal, check discharge records for an alternative placement. Keep unresolved cases separate. A missing claim alone cannot show that a patient went without care. This follow-up gives the plan and the hospital a shared way to see where the wait occurred.</p>
+    </Callout>
 
     <h2 id="methods">Methods</h2>
     <p>HealthcareEDIHub used KFF’s analysis of MA organization determinations and reconsiderations (Part C reporting data). KFF counts service determinations only, excluding claims determinations and withdrawn or dismissed requests. The 27% partial-denial share is derived from KFF’s 73% full-denial share. The rate-versus-volume split, the per-1,000 illustration and the denials-per-100-enrollees column are our calculations from rounded published values. Charts are redrawn from the published numbers. Patient examples are illustrative. <a href="#src-1">[1]</a></p>

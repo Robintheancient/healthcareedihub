@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import BarChart from '../../components/BarChart.astro';
+import Callout from '../../components/Callout.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
 import { articles } from '../../data/research';
@@ -61,6 +62,15 @@ const fig4 = [
     </ul>
     <p class="stat-note">U.S. medical and dental administrative transactions, calendar year 2024. Rounded estimates from the 2025 CAQH Index, published February 19, 2026. CAQH has since rebranded as DataSpring. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
 
+    <Callout variant="takeaways" title="Key takeaways">
+      <ul>
+        <li><b>$258 billion in costs avoided</b> in 2024, with about <b>$21 billion</b> more a year possible under full automation.</li>
+        <li><b>Eligibility checks were 64%</b> of the $18.38 billion medical savings opportunity in the 2024 Index.</li>
+        <li><b>A portal check is not a finished job:</b> moving it to a fully electronic exchange saves the provider $2.46, while the plan spends four cents either way.</li>
+        <li><b>Providers hold roughly 98%</b> of the potential eligibility savings, which matters in contract discussions.</li>
+      </ul>
+    </Callout>
+
     <h2 id="what-258b-measures">What does $258 billion measure?</h2>
     <p>CAQH (now DataSpring) estimates what it would cost to process the same volume of transactions if every exchange required manual work. It then subtracts estimated spending under the actual mix of manual, partially electronic and fully electronic transactions. The difference is the cost avoided. <a href="#src-4">[4]</a></p>
     <p>CAQH reports that the estimate rose 17% from the previous Index. A hospital looking for a comparable drop in its annual operating expenses would be measuring something different. A growing practice can spend more on administration while avoiding even larger costs as patient volume rises. <a href="#src-1">[1]</a></p>
@@ -110,7 +120,9 @@ const fig4 = [
     <p>Moving a manual check to a fully electronic exchange reduced the estimated labor cost by $10.91. The plan’s share fell from $4.38 to four cents. The provider’s fell from $8.57 to $2.00. Both parties had a direct financial reason to replace the phone call.</p>
     <p>The calculation changes when the starting point is a portal. The plan spent four cents either way, at the precision CAQH reported. The provider spent $4.46 for a partially electronic check and $2.00 for a fully electronic one. The entire $2.46 difference accrued to the provider. <a href="#src-4">[4]</a></p>
     <p class="pull">Of the $11.744 billion in potential medical eligibility savings, CAQH assigned $11.500 billion to providers and $244 million to plans. That puts the provider share at roughly 98%. <a href="#src-4">[4]</a></p>
-    <p>That split matters in contract discussions. A payer measuring only its call center expenses may see little reason to improve a response that already keeps the phone quiet. A provider can strengthen its case by showing how often staff still open the portal after receiving that response, which information they look for and how long the extra step takes.</p>
+    <Callout variant="payer" title="From the payer’s perspective">
+      <p>That split matters in contract discussions. A payer measuring only its call center expenses may see little reason to improve a response that already keeps the phone quiet. A provider can strengthen its case by showing how often staff still open the portal after receiving that response, which information they look for and how long the extra step takes.</p>
+    </Callout>
 
     <h2 id="local-value">What would the change be worth locally?</h2>
     <p>Consider a medical group that performs 100,000 portal eligibility checks a year. A pilot finds that 60% could move to a fully electronic exchange without a second lookup. Applying the provider benchmark gives the group a starting estimate for the yearly value of staff time it could free up.</p>
@@ -122,9 +134,10 @@ const fig4 = [
     </div>
     <p>If only 30% of the checks convert, the value falls to $73,800, below the annual fee. Even at 60%, the group should decide how it would use the time. Avoided overtime can reduce spending directly. Reassigning staff to resolve coverage issues before visits may improve service while payroll stays the same.</p>
 
-    <h3>Measure the work after the response</h3>
-    <p>Start with one high-volume payer. For four weeks, count each scheduled visit that needs a coverage check. Record whether the first electronic response answered the question, whether staff opened a portal or called, and how many minutes they spent. Separate missing benefit details from incorrect member information, so each problem reaches the team that can fix it.</p>
+    <Callout variant="check" title="Measure the work after the response" id="measure">
+      <p>Start with one high-volume payer. For four weeks, count each scheduled visit that needs a coverage check. Record whether the first electronic response answered the question, whether staff opened a portal or called, and how many minutes they spent. Separate missing benefit details from incorrect member information, so each problem reaches the team that can fix it.</p>
     <p>Repeat the measurement after the change with a comparable mix of visits. Track coverage-related denials as a check on accuracy. The strongest evidence for expanding the project is a fall in staff minutes per completed verification while coverage errors hold steady or decline.</p>
+    </Callout>
 
     <h2 id="methods">Methods</h2>
     <p>HealthcareEDIHub analyzed published CAQH Index estimates. The trend uses Index editions and nominal dollars. The 2024 edition provides the detailed eligibility cost breakdown for 2023 activity; the 2025 edition supplies 2024 industry totals and adoption rates. The Index is a voluntary survey (in 2025, more than 600 provider organizations and health plans covering about 63% of insured lives) run by CAQH, a nonprofit owned by health plans. Participation, transaction mix and labor costs change between editions. The comparisons do not isolate the causal effect of EDI. The examples are hypothetical. Percentages and the break-even volume are calculated from published values and stated assumptions. Charts are redrawn from the published numbers.</p>

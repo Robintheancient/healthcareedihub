@@ -1,6 +1,8 @@
 ---
 import Base from '../../layouts/Base.astro';
 import BarChart from '../../components/BarChart.astro';
+import Callout from '../../components/Callout.astro';
+import PairBars from '../../components/PairBars.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
 import { articles } from '../../data/research';
@@ -68,6 +70,15 @@ const fig4 = [
     </ul>
     <p class="stat-note">FY 2026 reporting year. Original Medicare fee-for-service only. CMS measures Medicare Advantage and Part D separately. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
 
+    <Callout variant="takeaways" title="Key takeaways">
+      <ul>
+        <li><b>$33.96 billion, or 7.32%</b> of Original Medicare dollars, was estimated as improper in FY 2026. That is not a fraud estimate.</li>
+        <li><b>Documentation drove it:</b> insufficient (54.2%) and no documentation (14.6%) made up more than two of every three improper dollars.</li>
+        <li><b>Those two categories rose about $4.6 billion,</b> roughly nine-tenths of the $5.13 billion increase.</li>
+        <li><b>Rate and dollars point to different groups:</b> equipment and supplies lead by rate ($16.70 per $100 paid), Part A by dollars.</li>
+      </ul>
+    </Callout>
+
     <h2 id="what-counts">What counts as an improper payment?</h2>
     <p>A payment can be too high, too low or lack enough evidence to verify that it met Medicare rules. CMS includes the value of both overpayments and underpayments in its gross measure. The agency estimated $32.7 billion in overpayments and $1.3 billion in underpayments, rounded to the nearest $100 million. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
     <p>The $33.96 billion figure therefore cannot serve as an estimate of fraud or as a forecast of what Medicare could collect. CMS states that improper payment estimates are not fraud rate estimates. A reviewer may find an unsupported payment without determining anyone’s intent. An underpayment, meanwhile, can mean a provider is owed more money. <a href="#src-1">[1]</a></p>
@@ -113,6 +124,8 @@ const fig4 = [
     <figure class="rchart" id="fig-3" aria-labelledby="fig-3-t">
       <div class="rchart-num">Figure 3</div>
       <div class="rchart-title" id="fig-3-t">Original Medicare claim groups, FY 2026</div>
+      <PairBars aName="Improper payment rate (scale 0–20%)" bName="Share of national improper dollars (scale 0–100%)" aMax={20} bMax={100}
+        rows={fig3.map((r) => ({ label: r[0], a: parseFloat(r[3]), aDisp: r[3], b: parseFloat(r[4]), bDisp: r[4] }))} />
       <div class="table-wrap"><table class="mini-table">
         <thead><tr><th scope="col">Group</th><th scope="col">Paid</th><th scope="col">Improper</th><th scope="col">Rate</th><th scope="col">Share of national improper $</th><th scope="col">FY 2025 improper</th></tr></thead>
         <tbody>{fig3.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
@@ -138,9 +151,10 @@ const fig4 = [
     <h2 id="operations">From a paid claim to a defensible record</h2>
     <p>A hospital’s electronic claim can pass billing checks and still leave a reviewer unable to verify the payment months later. In the FY 2026 hospital outpatient sample, CMS identified 48 claims with a missing order and 27 with a missing therapy certification or recertification. Those counts suggest a practical test for revenue cycle leaders. <a href="#src-2">[2]</a></p>
 
-    <h3 id="reconstruct">Can a reviewer reconstruct the service?</h3>
-    <p>Choose a recent sample of paid outpatient therapy claims. Give a reviewer the claim identifier and ask them to locate the order, relevant plan of care, any required certification and the treatment note for the billed date. Have the reviewer reconcile the billed units with the record and log where the search stalled.</p>
+    <Callout variant="check" title="Can a reviewer reconstruct the service?" id="reconstruct">
+      <p>Choose a recent sample of paid outpatient therapy claims. Give a reviewer the claim identifier and ask them to locate the order, relevant plan of care, any required certification and the treatment note for the billed date. Have the reviewer reconcile the billed units with the record and log where the search stalled.</p>
     <p>Separate records that exist but are hard to retrieve from records that were never completed. The first problem may require better links between billing and clinical systems. The second may require a change in how the clinical team completes and signs records.</p>
+    </Callout>
 
     <div class="calc">
       <div class="kicker">Measures for a monthly review</div>
