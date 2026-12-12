@@ -11,7 +11,7 @@ export const articles = [
   },
   {
     path: '/research/medicare-payment-integrity/',
-    title: 'Medicare’s payment integrity challenge',
+    title: 'Missing Paperwork, Billions at Stake: Where Medicare’s Improper Payments Come From',
     kicker: 'Industry research',
     date: '2026-12-12',
     dateLabel: 'December 12, 2026',
@@ -20,7 +20,7 @@ export const articles = [
   },
   {
     path: '/research/medicaid-fraud-control-units/',
-    title: 'Following the money in Medicaid fraud control',
+    title: 'One Case, $650 Million: What’s Really Behind Medicaid Fraud Units’ Best Year in a Decade',
     kicker: 'Industry research',
     date: '2026-12-12',
     dateLabel: 'December 12, 2026',
@@ -29,7 +29,7 @@ export const articles = [
   },
   {
     path: '/research/economics-of-healthcare-automation/',
-    title: 'The economics of healthcare automation',
+    title: 'The $258 Billion Paperwork Win, and the Coverage Check Still Costing Billions',
     kicker: 'Industry analysis',
     date: '2026-12-12',
     dateLabel: 'December 12, 2026',
