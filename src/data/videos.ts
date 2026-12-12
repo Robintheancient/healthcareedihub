@@ -3,7 +3,7 @@
 export interface Video { id: string; slug: string; title: string; description: string; uploadDate: string; duration: string; durationLabel: string; chapter?: string }
 export const videos: Video[] = [
   {
-    id: '',
+    id: 'vVQeOHlio5Q',
     slug: 'medical-claims-837-step-by-step',
     title: 'Medical Claims (837) Processing Explained Step by Step',
     description: 'One visit, two claims: why a clinic visit and its lab work can bill separately, and how each 837 claim moves from the provider to the payer and back.',
