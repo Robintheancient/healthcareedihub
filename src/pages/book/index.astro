@@ -22,13 +22,13 @@ const parts = [
 ];
 import AuthorCard from '../../components/AuthorCard.astro';
 ---
-<Base title="The book" description={`${SITE.bookTitle}: ${SITE.bookSubtitle}. Contents, a free sample chapter and online companions.`} crumbs={[{ name: 'Book', path: '/book/' }]} jsonLd={ld} ogType="book">
+<Base title="The book" description={`${SITE.bookTitle}: ${SITE.bookSubtitle}. Contents, the free Prologue and chapter companions.`} crumbs={[{ name: 'Book', path: '/book/' }]} jsonLd={ld} ogType="book">
   <div class="page">
     <div class="book-hero">
       <div>
         <div class="kicker">The book · in progress</div>
         <h1>{SITE.bookTitle}</h1>
-        <p class="lede"><b>{SITE.bookSubtitle}.</b> Follow the Rivera family from enrollment through a claim, an appeal and payment. Each chapter explains the business decision in plain English, then shows how to trace it through the EDI transactions and the payer's own records.</p>
+        <p class="lede"><b>{SITE.bookSubtitle}.</b> Follow Jane Rivera and her family from enrollment through a claim, an appeal and payment. Each chapter explains the business decision in plain English, then shows how to trace it through the EDI transactions and the payer's own records.</p>
         <p class="meta">By {SITE.author} · Publication planned for 2027</p>
       </div>
       <figure>
@@ -37,17 +37,23 @@ import AuthorCard from '../../components/AuthorCard.astro';
       </figure>
       <div class="book-cta">
         <a class="btn primary light" href={u('/book/prologue/')}>Read free sample</a>
-        <a class="btn outline" href={u('/b/')}>Explore companions</a>
+        <a class="btn outline" href="#contents">See what's inside</a>
       </div>
     </div>
 
     <h2 id="readers">For readers</h2>
     <ul class="hub-row book-readers">
       <li><h3><a href={u('/book/prologue/')}>Free sample: the Prologue</a></h3><p>Follow one claim through seven hand-offs and two different "no" answers.</p></li>
-      <li><h3><a href={u('/b/')}>Chapter companions</a></h3><p>Full answer keys, interview-style questions and extra exercises for all 20 chapters.</p></li>
-      <li><h3><a href={u('/b/1/practice/')}>More practice</a></h3><p>Trace exercises after the capstone, with every chapter's answer key.</p></li>
+      <li><h3><a href={u('/b/')}>Chapter companions</a></h3><p>Answer keys, interview-style questions and extra exercises for all 20 chapters.</p></li>
+      <li><h3><a href={u('/b/1/practice/')}>More practice</a></h3><p>Trace exercises that build on the capstone.</p></li>
       <li><h3><a href={u('/free/')}>More free resources</a></h3><p>Troubleshooting playbooks, short videos and the glossary.</p></li>
     </ul>
+
+    <h2 id="contents">Contents at a glance</h2>
+    <div class="table-wrap"><table class="stack">
+      <thead><tr><th scope="col">Part</th><th scope="col">Chapters</th><th scope="col">What it covers</th></tr></thead>
+      <tbody>{parts.map(([p, c, w]) => <tr><td data-label="Part">{p}</td><td data-label="Chapters">{c}</td><td data-label="What it covers">{w}</td></tr>)}</tbody>
+    </table></div>
 
     <h2>What you will be able to do</h2>
     <ul>
@@ -57,7 +63,12 @@ import AuthorCard from '../../components/AuthorCard.astro';
       <li>See where Medicare Advantage and Medicaid workflows differ, including encounter reporting.</li>
     </ul>
 
-    <div class="notice"><b>Online companions for every chapter.</b> Practice answer keys and interview questions live in the <a href={u('/b/')}>chapter companions</a>, linked by a QR code in each chapter. The paperback prints in black and white; color versions of the figures will be added online as chapters are finalized.</div>
+    <h2>Who it is for</h2>
+    <ul>
+      <li><b>Operations:</b> nurses, claims adjudicators, medical billers, provider-side staff.</li>
+      <li><b>Technical:</b> EDI analysts, business analysts, QA/UAT testers, healthcare IT.</li>
+      <li><b>Career changers and interview preppers.</b></li>
+    </ul>
 
     <h2 id="investigate">The running case: why was Jane's claim rejected, then denied?</h2>
     <p>The book follows one fictional member, Jane Rivera, through two different "no" answers from two different places in the health plan. Open any date to see what happened, why it mattered, the evidence, and who acted next.</p>
@@ -85,18 +96,6 @@ import AuthorCard from '../../components/AuthorCard.astro';
       <details class="opt"><summary>D. Ask the provider for a claim</summary><p><b>Doesn't help.</b> A claim for an unloaded member will just be rejected as "member not found."</p></details>
     </div>
 
-    <h2>Contents at a glance</h2>
-    <div class="table-wrap"><table class="stack">
-      <thead><tr><th scope="col">Part</th><th scope="col">Chapters</th><th scope="col">What it covers</th></tr></thead>
-      <tbody>{parts.map(([p, c, w]) => <tr><td data-label="Part">{p}</td><td data-label="Chapters">{c}</td><td data-label="What it covers">{w}</td></tr>)}</tbody>
-    </table></div>
-
-    <h2>Who it is for</h2>
-    <ul>
-      <li><b>Operations:</b> nurses, claims adjudicators, medical billers, provider-side staff.</li>
-      <li><b>Technical:</b> EDI analysts, business analysts, QA/UAT testers, healthcare IT.</li>
-      <li><b>Career changers and interview preppers:</b> every chapter has an online interview Q&amp;A.</li>
-    </ul>
     <h2 id="author">About the author</h2>
     <AuthorCard />
   </div>
