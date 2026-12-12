@@ -41,10 +41,10 @@ const offers = [
 ] as const;
 const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b' : 'soon');
 ---
-<Base jsonLd={ld} title="About" description={`What ${SITE.name} offers: free research and resources, courses, a premium library, corporate training and a book on U.S. healthcare EDI from the payer side.`} crumbs={[{ name: 'About', path: '/about/' }]}>
+<Base jsonLd={ld} title="About" description={`${SITE.name} is a learning hub for U.S. healthcare EDI from the payer's perspective: research, free resources, a reference book, and upcoming courses and corporate training.`} crumbs={[{ name: 'About', path: '/about/' }]}>
   <div class="page">
     <h1>About {SITE.name}</h1>
-    <p class="lede">{SITE.name} teaches U.S. healthcare EDI from inside the health plan: how enrollment, eligibility, prior authorization, claims, adjudication, payment and encounter reporting work, and how the X12 transactions carry them.</p>
+    <p class="lede">{SITE.name} is a learning hub for U.S. healthcare EDI, explained from the payer's perspective. Through research, free resources, a reference book, and upcoming courses and corporate training, we explain how enrollment, eligibility, prior authorization, claims, payment and encounter reporting work, and how the X12 transactions carry them.</p>
 
     <h2 id="offer">What we offer</h2>
     <ul class="offer-list">
@@ -67,7 +67,7 @@ const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b'
 
     <h2 id="approach">How we teach</h2>
     <ul>
-      <li><b>Payer side.</b> The view from inside the health plan: who decides, which record proves it, and who acts next.</li>
+      <li><b>The payer's perspective.</b> How a health plan processes each step: who decides, which record shows it, and who acts next.</li>
       <li><b>Plain English first, then X12.</b> Each topic explains the business process before the transaction that carries it.</li>
       <li><b>One running case.</b> A fictional family is followed from enrollment to payment, so each step connects to the last.</li>
       <li><b>Vendor-neutral.</b> Standards and rules, not any one company's screens, systems or data.</li>
