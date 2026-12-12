@@ -469,6 +469,7 @@ figure.video figcaption p { margin: 0 0 4px; }
 /* Book page: For readers row (reuses hub-row columns, text only) */
 .page ul.book-readers h3 { font-size: 18.5px; }
 .page ul.book-readers h3 a { color: var(--a); }
-ul.hub-row.book-readers { grid-template-columns: 1fr 1fr; row-gap: 18px; }
-ul.hub-row.book-readers li:nth-child(3) { padding-left: 0; border-left: 0; }
-@media (max-width: 520px) { ul.hub-row.book-readers { grid-template-columns: 1fr; row-gap: 0; } ul.hub-row.book-readers li:nth-child(3) { border-top: 1px solid var(--line); } }
+ul.hub-row.book-readers { grid-template-columns: repeat(3, 1fr); }
+ul.hub-row.book-readers li:nth-child(3) { padding-left: 26px; border-left: 1px solid var(--line); }
+@media (max-width: 760px) { ul.hub-row.book-readers { grid-template-columns: 1fr; row-gap: 0; } ul.hub-row.book-readers li, ul.hub-row.book-readers li:nth-child(3) { padding: 16px 0; border-left: 0; border-top: 1px solid var(--line); } ul.hub-row.book-readers li:first-child { border-top: 0; } }
+.book-cta .cta-note { margin: 8px 0 0; max-width: 34em; font-size: 15px; color: var(--soft); }
