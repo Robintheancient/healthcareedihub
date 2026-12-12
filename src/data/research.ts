@@ -1,6 +1,15 @@
 // Research articles: one entry per published article (newest first).
 export const articles = [
   {
+    path: '/research/medicare-payment-integrity/',
+    title: 'Medicare’s payment integrity challenge',
+    kicker: 'Industry research',
+    date: '2026-12-12',
+    dateLabel: 'December 12, 2026',
+    blurb: 'CMS estimated $33.96 billion in improper Original Medicare payments for FY 2026, a 7.32% rate. Two documentation problems account for about nine-tenths of the increase, and the fixes they call for are different.',
+    readMins: 9,
+  },
+  {
     path: '/research/medicaid-fraud-control-units/',
     title: 'Following the money in Medicaid fraud control',
     kicker: 'Industry research',
