@@ -1,0 +1,175 @@
+---
+import Base from '../../layouts/Base.astro';
+import BarChart from '../../components/BarChart.astro';
+import StackTable from '../../components/StackTable.astro';
+import { SITE } from '../../config';
+import { u } from '../../lib/url';
+import { articles } from '../../data/research';
+
+const a = articles.find((x) => x.path === '/research/medicare-advantage-prior-authorization-paradox/')!;
+const url = new URL(u(a.path), Astro.site).href;
+const description = 'Medicare Advantage plans reversed 4 in 5 appealed prior authorization denials in 2024, but nearly 9 in 10 denials were never appealed.';
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'Article',
+  headline: a.title, description, datePublished: a.date, dateModified: a.date,
+  mainEntityOfPage: url, url, inLanguage: 'en-US',
+  image: new URL(u('/og-default.png'), Astro.site).href,
+  author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+  about: ['Medicare Advantage', 'Prior authorization', 'Utilization management', 'Appeals', 'X12 278'],
+  citation: [
+    'https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/',
+    'https://oig.hhs.gov/reports/all/2026/the-three-largest-medicare-advantage-organizations-denied-requests-for-long-term-acute-care-and-inpatient-rehabilitation-at-some-of-the-highest-rates/',
+    'https://www.kff.org/patient-consumer-protections/prior-authorization-metrics-provide-new-insights-into-insurer-practices-but-gaps-remain/',
+    'https://www.law.cornell.edu/cfr/text/42/422.122',
+  ],
+}];
+
+// KFF 2024 analysis: requests per Medicare Advantage enrollee, 2019–2024.
+const fig1 = [['2019', 1.7], ['2020', 1.4], ['2021', 1.5], ['2022', 1.7], ['2023', 1.8], ['2024', 1.7]]
+  .map(([label, v]) => ({ label: label as string, value: v as number, display: (v as number).toFixed(1), highlight: label === '2024' }));
+
+// Illustration: 1,000 denials x 11.5% appealed x 80.7% overturned (KFF 2024 rates).
+const fig2 = [
+  { label: 'Reversed in full or in part on appeal', value: 93, display: '93' },
+  { label: 'Upheld on appeal', value: 22, display: '22' },
+  { label: 'Not appealed', value: 885, display: '885', highlight: true },
+];
+
+// KFF 2024 insurer figures; denials per 100 enrollees = our calculation.
+const fig3 = [
+  ['Elevance Health', '3.0', '4.2%', '12.6'],
+  ['Humana', '2.2', '5.8%', '12.8'],
+  ['UnitedHealth Group', '1.0', '12.8%', '12.8'],
+  ['Centene', '2.9', '12.3%', '35.7'],
+];
+
+// OIG OEI-09-24-00330, Appendices B and C (June 2024, 19 MA organizations).
+const fig4 = [
+  ['Long-term care hospital (LTCH)', '2,108', '754', '272 (36%)', '6 days'],
+  ['Inpatient rehabilitation facility (IRF)', '10,512', '3,295', '1,406 (43%)', '5 days'],
+];
+
+// KFF 2025 public metrics, enrollment-weighted, six insurers.
+const fig5 = [
+  { label: 'Standard requests', value: 12, display: '12%' },
+  { label: 'Expedited requests', value: 10, display: '10%' },
+];
+---
+<Base title="Medicare Advantage Prior Auth Paradox" {description} author={SITE.researchByline} ogType="article" jsonLd={ld}
+  crumbs={[{ name: 'Research', path: '/research/' }, { name: 'Medicare Advantage prior authorization', path: a.path }]}>
+  <article class="page">
+    <div class="kicker">{a.kicker}</div>
+    <h1>{a.title}</h1>
+    <p class="lede">Medicare Advantage insurers reversed, in full or in part, four out of five denials that reached appeal in 2024. But nearly nine out of ten denials never reached that stage. What happened to those requests?</p>
+    <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
+
+    <p>A hospital asks a Medicare Advantage (MA) plan to authorize inpatient rehabilitation for a patient who is ready for discharge. The plan declines. The team could appeal, arrange care in another setting or submit new clinical information. Each path begins with the same entry in the insurer’s data, a denial. Only a formal appeal enters the reconsideration count.</p>
+    <p>That gap matters when reading the 52.8 million prior authorization decisions reported in KFF’s analysis of 2024 MA data. Insurers approved 48.7 million requests in full and denied 4.1 million in whole or in part. The record becomes less complete after that first decision. <a href="#src-1">[1]</a></p>
+
+    <ul class="stat-row" aria-label="2024 Medicare Advantage prior authorization rates">
+      <li><b>7.7%</b><span>Of requests denied in full or in part</span></li>
+      <li><b>11.5%</b><span>Of denials appealed</span></li>
+      <li class="key"><b>80.7%</b><span>Of appeals overturned in full or in part</span></li>
+    </ul>
+    <p class="stat-note">Calendar year 2024. Each percentage uses a different group as its denominator. Figures follow KFF’s analysis of data MA insurers report to the Centers for Medicare &amp; Medicaid Services (CMS). <a href="#src-1">[1]</a></p>
+
+    <h2 id="what-counts">What counts as a denial?</h2>
+    <p>Consider a request for eight therapy visits. If the insurer authorizes five, the practice can schedule those visits while deciding whether to challenge the limit. The initial decision counts as a partial denial. KFF reports that 73% of 2024 denials were full denials, which leaves about 27% partial. <a href="#src-1">[1]</a></p>
+    <p>The unit of measurement is a decision. One person can generate several requests in a year, and a single request can cover several visits. The 4.1 million figure therefore tells us neither how many people received a denial nor how many went without care.</p>
+    <p>For anyone assessing access, the most useful question comes after the decision. Did the patient receive the requested service, receive a different service or leave the care team’s view?</p>
+
+    <h2 id="volume">More decisions, fewer requests per enrollee</h2>
+    <p>MA insurers made roughly three million more prior authorization decisions in 2024 than in 2023. Yet the average number per enrollee fell from 1.8 to 1.7. Enrollment grew faster than the volume of requests, so plans processed more decisions even as the average frequency edged down. <a href="#src-1">[1]</a></p>
+
+    <BarChart id="fig-1" num="1" orient="v" unit="Requests per enrollee" labelHead="Calendar year" max={2}
+      title="Annual prior authorization requests per Medicare Advantage enrollee"
+      bars={fig1}
+      caption="Calendar years 2019–2024. Bars start at zero. KFF excludes withdrawn and dismissed requests and uses March enrollment for each year. Source [1]." />
+
+    <p>The six-year series begins and ends at 1.7 requests per enrollee. The low point came in 2020, when health care use fell during the pandemic and insurers could temporarily pause prior authorization requirements during the public health emergency. The average returned to its 2019 level in 2022. <a href="#src-1">[1]</a></p>
+
+    <h3 id="rate-vs-volume">Why a lower average can still mean more work</h3>
+    <p>In 2023, insurers denied 6.4% of 49.8 million requests. In 2024, they denied 7.7% of 52.8 million. Applying the published rates to the rounded totals gives roughly 3.2 million denials in the first year and 4.1 million in the second. <a href="#src-1">[1]</a></p>
+
+    <div class="calc">
+      <div class="kicker">Holding the denial rate constant</div>
+      <p>At the 2023 rate, the additional three million requests would have produced about <b>192,000</b> more denials. Applying the 1.3 percentage point rate increase to 2024 volume adds about <b>686,000</b> more.</p>
+    </div>
+    <p>Under this calculation, the rate change accounts for about 78% of the estimated increase. That explains the arithmetic, not the reasons. A change in which services require review can shift the rate even if reviewers apply the same criteria to every comparable case.</p>
+
+    <h2 id="after-denial">What happened to 1,000 denials?</h2>
+    <p>Start with a hypothetical group of 1,000 full or partial denials. At the 2024 appeal rate, 115 would go back to the insurer for reconsideration. Applying the reported overturn rate to those 115 gives about 93 decisions changed in the enrollee’s favor, at least in part. <a href="#src-1">[1]</a></p>
+
+    <BarChart id="fig-2" num="2" unit="Denials (of 1,000)" labelHead="Outcome" max={1000}
+      title="Estimated outcomes per 1,000 initial denials"
+      bars={fig2}
+      caption="Illustration using KFF’s 2024 rates (11.5% appealed, 80.7% overturned in full or in part). Rounded to whole decisions. The three bars add to 1,000. Source [1]; our calculation." />
+
+    <p>The largest group is also the least understood. The annual totals cannot tell us how many of the 885 unappealed decisions patients accepted, how many led to a different course of care or how many patients met a barrier to appealing.</p>
+
+    <h3 id="appeals-differ">Why the appeals group is different</h3>
+    <p>A practice might pursue reconsideration when it can quickly supply a missing assessment. Another team may arrange an available alternative because the patient needs a discharge plan that day. These choices affect which cases reach review. Applying the 80.7% overturn rate to all unappealed denials would assume the two groups were interchangeable.</p>
+    <p>Even among successful appeals, the reason for reversal matters. A second reviewer may find that the original record already justified the request. Or a clinician may submit an assessment completed after the initial decision. The same favorable outcome points to different opportunities for improvement.</p>
+
+    <div class="calc">
+      <div class="kicker">A practical distinction</div>
+      <p>When auditing reversals, record whether the reviewer received new evidence. A decision changed on the original record is a useful starting point for checking how consistently reviewers apply the plan’s criteria.</p>
+    </div>
+
+    <h2 id="insurers">A denial rate alone can mislead</h2>
+    <p>In 2024, UnitedHealth Group’s denial rate was about three times Elevance Health’s. Elevance plans also processed about three times as many requests per enrollee. Combining the two measures puts those two companies, and Humana, close together. Centene does not fit the pattern: it paired a high request volume with a high denial rate. <a href="#src-1">[1]</a></p>
+
+    <figure class="rchart" id="fig-3" aria-labelledby="fig-3-t">
+      <div class="rchart-num">Figure 3</div>
+      <div class="rchart-title" id="fig-3-t">Selected Medicare Advantage insurers, 2024</div>
+      <StackTable head={['Insurer', 'Requests per enrollee', 'Denied', 'Denials per 100*']} rows={fig3} caption="Selected Medicare Advantage insurers, 2024" />
+      <figcaption>Parent companies shown are those for which KFF’s text gives both inputs; it does not give both for Kaiser Permanente or CVS Health. *Denials per 100 enrollees = requests per enrollee × share denied × 100, a HealthcareEDIHub calculation. Rounded inputs make small differences unreliable, and the counts can include repeat decisions for one person. Source [1].</figcaption>
+    </figure>
+
+    <p>Even similar counts would not establish equal access. Plans differ in which services require approval, which providers receive exemptions and what care their members need. A request for a single test and a request for inpatient rehabilitation each count once.</p>
+
+    <h3 id="post-acute">When the decision affects discharge</h3>
+    <p>The Department of Health and Human Services Office of Inspector General (OIG) examined June 2024 requests at 19 MA organizations, which together covered about 86% of MA enrollment. They denied almost two-thirds of requests for long-term care hospital (LTCH) admission and more than half of requests for inpatient rehabilitation facility (IRF) admission. The review covered two specific settings over one month. <a href="#src-2">[2]</a></p>
+
+    <figure class="rchart" id="fig-4" aria-labelledby="fig-4-t">
+      <div class="rchart-num">Figure 4</div>
+      <div class="rchart-title" id="fig-4-t">Appeals of post-acute care denials, June 2024</div>
+      <StackTable head={['Admission', 'Denied', 'Appealed', 'Overturned', 'Median wait']} rows={fig4} caption="Appeals of post-acute care denials, June 2024" />
+      <figcaption>Median wait runs from the initial request to the appeal decision, among appealed denials. It excludes any later wait for admission. Source [2], Appendices B and C.</figcaption>
+    </figure>
+
+    <p>About 36% of LTCH appeals and 43% of IRF appeals succeeded. For 16% and 8% of appeals, respectively, the decision came at least ten days after the original request. An approval on day ten and an approval on day one count the same in an outcomes report. For a discharge team, they can mean very different arrangements. <a href="#src-2">[2]</a></p>
+
+    <h2 id="reporting">How to measure access after a decision</h2>
+    <p>New public reporting offers a more recent view. Beginning in 2026, federal rules require MA organizations to post prior authorization metrics for the previous calendar year, at the contract level, by March 31, for items and services other than drugs. KFF analyzed the 2025 data from six large insurers covering about 25 million enrollees, or 69% of MA enrollment. <a href="#src-3">[3]</a> <a href="#src-4">[4]</a></p>
+
+    <BarChart id="fig-5" num="5" unit="Share denied" labelHead="Request type" max={20}
+      title="2025 denial rates in KFF’s six-insurer sample"
+      bars={fig5}
+      caption="Scale from 0% to 20%. Enrollment-weighted averages. Insurer rates ranged from 5% to 17% for standard requests and 3% to 13% for expedited requests. Source [3]." />
+
+    <p>It would be misleading to describe a move from 7.7% in 2024 to 12% in 2025 as a national increase, and KFF does not present it that way. The 2025 figure covers standard requests at a subset of insurers and is weighted by enrollment. The public metrics are reported as percentages only, and the rule does not say how a partly approved request should be counted. The 2024 estimate counts every decision, with partial denials included as denials. <a href="#src-1">[1]</a> <a href="#src-3">[3]</a> <a href="#src-4">[4]</a></p>
+
+    <h3 id="payer-view">From the payer’s perspective: the authorization number is the link</h3>
+    <p>When a plan approves a request sent electronically, its X12 278 response returns an authorization number. The provider then reports that number on the claim; in the 837 claim it travels in a REF segment with qualifier G1 (prior authorization). That shared identifier is what lets a plan connect a decision to the care that followed. Under CMS’s 2024 interoperability and prior authorization rule (CMS-0057-F), MA plans have had to decide standard requests within 7 calendar days and expedited requests within 72 hours since January 2026, and must offer a Prior Authorization application programming interface (API) from January 2027. <a href="#src-4">[4]</a></p>
+
+    <h3 id="follow">Follow the request through to care</h3>
+    <p>Start with a month of rehabilitation requests. Link the initial decision to any new submission, appeal and admission using the authorization number and the patient’s episode of care. Record both the time to the decision and the time to the first service.</p>
+    <p>For cases without an appeal, check discharge records for an alternative placement. Keep unresolved cases separate. A missing claim alone cannot show that a patient went without care. This follow-up gives the plan and the hospital a shared way to see where the wait occurred.</p>
+
+    <h2 id="methods">Methods</h2>
+    <p>HealthcareEDIHub used KFF’s analysis of MA organization determinations and reconsiderations (Part C reporting data). KFF counts service determinations only, excluding claims determinations and withdrawn or dismissed requests. The 27% partial-denial share is derived from KFF’s 73% full-denial share. The rate-versus-volume split, the per-1,000 illustration and the denials-per-100-enrollees column are our calculations from rounded published values. Charts are redrawn from the published numbers. Patient examples are illustrative. <a href="#src-1">[1]</a></p>
+
+    <section class="sources" aria-labelledby="sources-h">
+      <h2 id="sources-h">Sources</h2>
+      <ol>
+        <li id="src-1">KFF. <a href="https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/" rel="noopener">Medicare Advantage Insurers Made Nearly 53 Million Prior Authorization Determinations in 2024</a>, January 28, 2026.</li>
+        <li id="src-2">U.S. Department of Health and Human Services, Office of Inspector General. <a href="https://oig.hhs.gov/reports/all/2026/the-three-largest-medicare-advantage-organizations-denied-requests-for-long-term-acute-care-and-inpatient-rehabilitation-at-some-of-the-highest-rates/" rel="noopener">The Three Largest Medicare Advantage Organizations Denied Requests for Long-Term Acute Care and Inpatient Rehabilitation at Some of the Highest Rates</a>, OEI-09-24-00330, June 2026.</li>
+        <li id="src-3">KFF. <a href="https://www.kff.org/patient-consumer-protections/prior-authorization-metrics-provide-new-insights-into-insurer-practices-but-gaps-remain/" rel="noopener">Prior Authorization Metrics Provide New Insights into Insurer Practices, but Gaps Remain</a>, August 13, 2026.</li>
+        <li id="src-4">42 CFR 422.122, <a href="https://www.law.cornell.edu/cfr/text/42/422.122" rel="noopener">Prior authorization</a> (added by CMS-0057-F, the CMS Interoperability and Prior Authorization Final Rule, 2024).</li>
+      </ol>
+      <p class="stat-note">Found an error? See <a href={u('/about/#contact')}>Corrections and contact</a>. Corrections are logged on the <a href={u('/changes/')}>Changes</a> page.</p>
+    </section>
+  </article>
+</Base>
