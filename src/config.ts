@@ -7,6 +7,8 @@ export const SITE = {
   headerTagline: 'From enrollment to payment. Healthcare EDI, decoded.',
   tagline: 'Follow one claim from inside the health plan, in plain English and in X12.',
   author: 'Mohan Bhupathiraju',
+  // Byline for Research articles (an Organization, not a person). Mohan, 2026-12-12.
+  researchByline: 'HealthcareEDIHub Research Team',
   // Author bio, verbatim from Mohan (2026-12-11). Shown on About and Book pages.
   authorBioParas: [
       "Mohan Bhupathiraju has spent two decades in U.S. healthcare payer IT—across software quality, project delivery, and collaboration with operations teams—testing and delivering end-to-end member enrollment, claims adjudication, and payment workflows.",

@@ -11,9 +11,10 @@ interface Props {
   crumbs?: Crumb[];
   jsonLd?: Record<string, unknown>[];
   ogType?: 'website' | 'article' | 'book';
+  author?: string;
 }
 
-const { title, description, crumbs = [], jsonLd = [], ogType = 'website' } = Astro.props;
+const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
 const path = Astro.url.pathname;
@@ -74,7 +75,7 @@ const csp = [
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   {SITE.noindex && <meta name="robots" content="noindex, nofollow" />}
-  <meta name="author" content={SITE.author} />
+  <meta name="author" content={author} />
   <meta name="theme-color" content="#0c1b2a" />
   {SITE.gaId && <script is:inline src={u('/js/ga.js')} data-ga-id={SITE.gaId} async></script>}
   <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
