@@ -1,6 +1,15 @@
 // Research articles: one entry per published article (newest first).
 export const articles = [
   {
+    path: '/research/us-healthcare-spending-2024/',
+    title: 'Medicaid Lost 7.9 Million Enrollees and Still Spent $58 Billion More',
+    kicker: 'Industry research',
+    date: '2026-12-12',
+    dateLabel: 'December 12, 2026',
+    blurb: 'U.S. health spending rose $353 billion to $5.3 trillion in 2024. Where the money went, why only about a third was prices, why out-of-pocket drug costs fell, and how Medicaid spent more with fewer members.',
+    readMins: 10,
+  },
+  {
     path: '/research/medicare-advantage-prior-authorization-paradox/',
     title: 'Denied, Rarely Appealed, Usually Overturned: The Medicare Advantage Prior Authorization Paradox',
     kicker: 'Industry research',
