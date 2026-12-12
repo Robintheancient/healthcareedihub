@@ -1,6 +1,15 @@
 // Research articles: one entry per published article (newest first).
 export const articles = [
   {
+    path: '/research/medicare-advantage-prior-authorization-paradox/',
+    title: 'Denied, Rarely Appealed, Usually Overturned: The Medicare Advantage Prior Authorization Paradox',
+    kicker: 'Industry research',
+    date: '2026-12-12',
+    dateLabel: 'December 12, 2026',
+    blurb: 'Medicare Advantage insurers made 52.8 million prior authorization decisions in 2024 and reversed four in five appealed denials. But nearly nine in ten denials were never appealed. What the data can and cannot tell us.',
+    readMins: 9,
+  },
+  {
     path: '/research/medicare-payment-integrity/',
     title: 'Medicare’s payment integrity challenge',
     kicker: 'Industry research',
