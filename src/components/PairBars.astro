@@ -1,0 +1,18 @@
+---
+// Two bars per row (e.g. rate vs share). Values are direct-labeled; a legend names the two series.
+// Sits inside an existing <figure class="rchart">, above its data table.
+interface Row { label: string; a: number; aDisp: string; b: number; bDisp: string }
+interface Props { rows: Row[]; aName: string; bName: string; aMax: number; bMax: number }
+const { rows, aName, bName, aMax, bMax } = Astro.props;
+const w = (v: number, m: number) => `${Math.max(1.5, (v / m) * 100).toFixed(2)}%`;
+---
+<ul class="legend" aria-hidden="true"><li><span class="sw pa"></span>{aName}</li><li><span class="sw pb"></span>{bName}</li></ul>
+<ul class="pairbars" role="list">
+  {rows.map((r) => (
+    <li>
+      <span class="pb-label">{r.label}</span>
+      <span class="pb-row"><span class="pb-track"><span class="pb-bar pa" style={`width:${w(r.a, aMax)}`}></span></span><span class="pb-val"><span class="sr-only">{aName}: </span>{r.aDisp}</span></span>
+      <span class="pb-row"><span class="pb-track"><span class="pb-bar pb" style={`width:${w(r.b, bMax)}`}></span></span><span class="pb-val"><span class="sr-only">{bName}: </span>{r.bDisp}</span></span>
+    </li>
+  ))}
+</ul>

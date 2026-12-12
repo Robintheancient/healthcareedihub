@@ -3,6 +3,8 @@ import Base from '../../layouts/Base.astro';
 import BarChart from '../../components/BarChart.astro';
 import StackedBars from '../../components/StackedBars.astro';
 import TileMap from '../../components/TileMap.astro';
+import Callout from '../../components/Callout.astro';
+import PairBars from '../../components/PairBars.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
 import { articles } from '../../data/research';
@@ -91,6 +93,15 @@ const fig4 = [
     </ul>
     <p class="stat-note">National totals for FY 2016–2025. HealthcareEDIHub calculations from ten annual HHS Office of Inspector General statistical charts. Recoveries include criminal and civil matters. <a href="#src-2">[2]</a></p>
 
+    <Callout variant="takeaways" title="Key takeaways">
+      <ul>
+        <li><b>$1.97 billion in FY 2025 recoveries,</b> up almost 44% and the highest total of the past ten years by our count.</li>
+        <li><b>One $650 million resolution</b> credited to Virginia was about a third of the total. Without it, recoveries were about 3.8% below FY 2024.</li>
+        <li><b>Convictions rose just 3%,</b> and investigations open at year-end fell 4.6%.</li>
+        <li><b>Managed care fraud referrals more than doubled</b> from FY 2021 to FY 2025, while cases opened from them rose about 47%.</li>
+      </ul>
+    </Callout>
+
     <h2 id="what-figures-capture">What the figures capture</h2>
     <p>Medicaid Fraud Control Units, or MFCUs, investigate and prosecute Medicaid provider fraud. They also investigate patient abuse or neglect. Every state has a unit, as do the District of Columbia, Puerto Rico and the U.S. Virgin Islands. The U.S. Department of Health and Human Services Office of Inspector General (OIG) certifies the units and oversees the program. <a href="#src-1">[1]</a></p>
     <p>In OIG’s files, a recovery is the amount a defendant is required to pay under a criminal judgment, a civil settlement or a civil judgment. It may not match what is actually collected. Civil amounts are reported once the agreement is final. A recovery can include money owed to other programs or agencies, or to a whistleblower, and other agencies may have worked on the same matter. <a href="#src-2">[2]</a> <a href="#src-4">[4]</a></p>
@@ -148,6 +159,8 @@ const fig4 = [
     <figure class="rchart" id="fig-4" aria-labelledby="fig-4-t">
       <div class="rchart-num">Figure 4</div>
       <div class="rchart-title" id="fig-4-t">Managed care referrals and resulting case openings</div>
+      <PairBars aName="MCO fraud referrals" bName="Cases opened" aMax={6000} bMax={6000}
+        rows={fig4.map(([y, r, c]) => ({ label: `FY ${y}`, a: r, aDisp: r.toLocaleString('en-US'), b: c, bDisp: c.toLocaleString('en-US') }))} />
       <div class="table-wrap"><table class="mini-table">
         <thead><tr><th scope="col">Fiscal year</th><th scope="col">MCO fraud referrals</th><th scope="col">Cases opened</th><th scope="col">Per 100 referrals</th></tr></thead>
         <tbody>{fig4.map(([y, r, c]) => <tr><td>{y}</td><td>{r.toLocaleString('en-US')}</td><td>{c.toLocaleString('en-US')}</td><td>{(c / r * 100).toFixed(1)}</td></tr>)}</tbody>
@@ -156,7 +169,9 @@ const fig4 = [
     </figure>
 
     <p>The decline from 26.1 to 18.9 openings per 100 referrals raises a question about follow-up. Did the mix of referrals change, or did cases take longer to open? A referral received late in September could become a case in October, placing the two events in different fiscal years.</p>
-    <p>Federal rules already require Medicaid managed care plans to refer potential fraud promptly to the state’s program integrity unit, or directly to the MFCU. <a href="#src-5">[5]</a> From the payer’s perspective, a plan can make those referrals stronger by tracking each one from submission through disposition. For example, when two claims appear to bill for the same service, the reviewer can check whether the second was sent as a replacement or a void of the first (on the 837 claim, the claim frequency code in CLM05-3 is 7 for a replacement and 8 for a void) and whether the 835 remittance shows the original payment reversed (claim status code 22 in CLP02). Recording that history helps separate a billing correction from a concern that merits further review.</p>
+    <Callout variant="payer" title="For Medicaid managed care plans">
+      <p>Federal rules already require Medicaid managed care plans to refer potential fraud promptly to the state’s program integrity unit, or directly to the MFCU. <a href="#src-5">[5]</a> From the payer’s perspective, a plan can make those referrals stronger by tracking each one from submission through disposition. For example, when two claims appear to bill for the same service, the reviewer can check whether the second was sent as a replacement or a void of the first (on the 837 claim, the claim frequency code in CLM05-3 is 7 for a replacement and 8 for a void) and whether the 835 remittance shows the original payment reversed (claim status code 22 in CLP02). Recording that history helps separate a billing correction from a concern that merits further review.</p>
+    </Callout>
     <p>For a quarterly review, pair the dollar total with the largest case’s share and the time it took to resolve referrals. In FY 2025, the first two measures alone change the reading of a national increase that might otherwise look widespread.</p>
 
     <h2 id="methods">Methods</h2>

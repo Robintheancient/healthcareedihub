@@ -95,7 +95,7 @@ const fig5 = [
     </ul>
     <p class="stat-note">Calendar year 2024, the latest historical year in the Centers for Medicare &amp; Medicaid Services (CMS) National Health Expenditure (NHE) Accounts. Current dollars. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
 
-    <div class="box takeaways">
+    <div class="rbox takeaways">
       <div class="box-h">Key takeaways</div>
       <ul>
         <li><b>71 cents of every extra dollar</b> went to three places: hospitals (38¢), physician and clinical services (23¢) and retail prescription drugs (10¢).</li>
@@ -134,7 +134,7 @@ const fig5 = [
 
     <p>Higher medical prices explain roughly one-third of the increase. That price growth was not unusual: CMS’s health care price index rose 2.5% in 2024, the same as the price index for the whole economy. The CMS actuaries describe “excess” medical inflation as close to zero. Most of the growth came from more people, more care per person and more complex care. <a href="#src-3">[3]</a></p>
 
-    <div class="box payer">
+    <div class="rbox payer">
       <div class="box-h">From the payer’s perspective</div>
       <p>Picture a health plan that pays the same negotiated price for each outpatient visit two years in a row. Total spending can still rise if the plan covers more people, if each person visits more often or if visits involve more complex services. A contract review shows changes in negotiated prices. It takes enrollment records and claims data to see how the population, and the care it received, changed.</p>
     </div>
@@ -210,7 +210,7 @@ const fig5 = [
     <p>CMS counts all services hospitals provide to patients, inpatient and outpatient, including drugs dispensed in the hospital. Retail prescriptions appear separately. So a drug given during a hospital stay and one filled at a retail pharmacy land in different parts of the national accounts. <a href="#src-5">[5]</a></p>
     <p>CMS measures hospital spending as net revenue, which also includes some income outside patient billing. In 2024, hospital prices rose 3.4%, the fastest increase since 2007. CMS also pointed to more use and intensity of care, and to 20.5% growth in other private revenues, driven largely by investment income. So subtracting price growth from the 8.9% spending increase would overstate what the accounts can tell us about patient volume alone. <a href="#src-4">[4]</a> <a href="#src-5">[5]</a></p>
 
-    <div class="box payer">
+    <div class="rbox payer">
       <div class="box-h">From the payer’s perspective</div>
       <p>For a plan comparing its own hospital trend with the national number, a better starting point is to separate admissions, outpatient encounters and spending per encounter. A shift toward more complex cases can raise the average payment even when the contracted rate for each service stays the same.</p>
     </div>
@@ -243,7 +243,7 @@ const fig5 = [
     <p>The out-of-pocket share of retail drug spending fell from 12.8% to 11.8%. In dollars, consumers spent $518 million less directly. This measure covers what people paid at the pharmacy counter, including deductibles, copayments and coinsurance. Insurance premiums are not included. <a href="#src-1">[1]</a> <a href="#src-5">[5]</a></p>
     <p>The CMS actuaries trace most of the drop to the Inflation Reduction Act’s Medicare Part D changes: lower cost sharing for insulin and vaccines, the end of the 5% coinsurance in the catastrophic phase, and wider eligibility for the low-income subsidy. <a href="#src-3">[3]</a></p>
 
-    <div class="box alert">
+    <div class="rbox alert">
       <div class="box-h">Across all health care services</div>
       <p>Consumers paid <b>$556.6 billion</b> out of pocket in 2024, up <b>$31.1 billion</b> (5.9%). Out-of-pocket spending on physician and clinical services alone rose <b>$7.0 billion</b>, far more than the $0.5 billion drop for retail medicines. <a href="#src-1">[1]</a></p>
     </div>
@@ -272,7 +272,7 @@ const fig5 = [
       <figcaption>CMS growth estimates, each rounded on its own. Total spending reflects enrollment and spending per enrollee together. Source: CMS NHE Table 21 <a href="#src-2">[2]</a>.</figcaption>
     </figure>
 
-    <div class="box calcx">
+    <div class="rbox">
       <div class="box-h">Worked example: how a smaller group can cost more</div>
       <div class="eq">
         <div class="eq-a"><span class="eq-y">Year 1</span><b>100</b> enrollees × <b>$100</b> = <b>$10,000</b></div>
@@ -284,7 +284,7 @@ const fig5 = [
 
     <p>CMS names the change in who stayed enrolled as the most significant factor behind the rise in average spending: those who left were mostly younger and healthier children and adults. Rising provider payment rates and continued growth in state-directed payments through managed care also contributed. The average can rise even if care for any one member stays the same. <a href="#src-4">[4]</a></p>
 
-    <div class="box check">
+    <div class="rbox check">
       <div class="box-h">What a budget review should separate</div>
       <ol>
         <li><b>Member months.</b> Start with covered member months, not year-end headcount.</li>
@@ -314,7 +314,7 @@ const fig5 = [
 
 <style>
   /* Palette: all fills ≥3:1 on white; white text on fills ≥4.5:1. Values are always direct-labeled, so color is never the only cue. */
-  .nhe { --navy: #0c1b2a; --teal: #0f5f5a; --slate: #3b5b7a; --gold: #8a5a12; --up: #2f6b4f; --down: #9b2c2c; --c1: var(--teal); --c2: var(--teal); --c3: var(--teal); --c4: #64748b; --c5: #64748b; --c6: #64748b; --c7: #94a3b8; }
+  .nhe { --teal: var(--r-teal); --slate: var(--r-slate); --gold: var(--r-gold); --up: var(--r-up); --down: var(--r-down); --c1: var(--teal); --c2: var(--teal); --c3: var(--teal); --c4: #64748b; --c5: #64748b; --c6: #64748b; --c7: #94a3b8; }
   .nhe .c1 { --c: var(--c1); } .nhe .c2 { --c: var(--c2); } .nhe .c3 { --c: var(--c3); } .nhe .c4 { --c: var(--c4); }
   .nhe .c5 { --c: var(--c5); } .nhe .c6 { --c: var(--c6); } .nhe .c7 { --c: var(--c7); }
 
@@ -325,16 +325,6 @@ const fig5 = [
   .tiles span { display: block; font-size: 14px; margin-top: 4px; color: var(--soft); }
   .tiles .t1 { --tc: var(--navy); } .tiles .t2 { --tc: var(--slate); } .tiles .t3 { --tc: var(--teal); } .tiles .t4 { --tc: var(--gold); } .tiles .t4 b { color: var(--gold); }
   @media (max-width: 720px) { .tiles { grid-template-columns: repeat(2, 1fr); } .tiles b { font-size: 26px; } }
-
-  /* Highlight boxes */
-  .box { border-radius: 0 8px 8px 0; padding: 14px 18px; margin: 22px 0; border-left: 4px solid var(--bc); background: var(--bg); }
-  .box-h { font: 700 12.5px var(--font-head); letter-spacing: .07em; text-transform: uppercase; color: var(--bc); margin-bottom: 6px; }
-  .box p { margin: 6px 0; } .box ul, .box ol { margin: 6px 0; padding-left: 20px; } .box li { margin: 6px 0; }
-  .takeaways { --bc: var(--navy); --bg: #f3f5f8; }
-  .payer { --bc: var(--teal); --bg: #f2f7f6; }
-  .alert { --bc: var(--gold); --bg: #faf6ef; }
-  .check { --bc: var(--slate); --bg: #f3f6f9; }
-  .calcx { --bc: var(--navy); --bg: #f3f5f8; }
 
   /* Fig 1 stacked bar */
   .stackbar { display: flex; height: 44px; border-radius: 4px; overflow: hidden; gap: 3px; }
