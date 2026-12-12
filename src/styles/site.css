@@ -199,6 +199,8 @@ button.term:hover { color: var(--a); }
 .c-money { --gc: #15803d; --gt: #f0fdf4; --gb: dashed; }
 .c-codes { --gc: #c2410c; --gt: #fff7ed; --gb: dotted; }
 .c-standards { --gc: #334155; --gt: #f1f5f9; --gb: double; }
+.c-x12 { --gc: #7e22ce; --gt: #faf5ff; --gb: dashed; }
+.c-gov { --gc: #be185d; --gt: #fdf2f8; --gb: dotted; }
 .gl-tools { background: var(--paper, #fff); padding: 10px 0 6px; margin: 0 0 8px; border-bottom: 1px solid var(--line); }
 .gl-search input { width: 100%; font: 16px var(--font-body); padding: 11px 14px; border: 1.5px solid var(--line); border-radius: 10px; min-height: 46px; }
 .gl-search input:focus { outline: 3px solid #99f6e4; border-color: var(--a); }
