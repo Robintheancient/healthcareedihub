@@ -5,7 +5,7 @@ import { SITE } from '../../config';
 import { u } from '../../lib/url';
 import { articles } from '../../data/research';
 
-const a = articles[0];
+const a = articles.find((x) => x.path === '/research/economics-of-healthcare-automation/')!;
 const url = new URL(u(a.path), Astro.site).href;
 const description = 'Automation saved U.S. healthcare an estimated $258B in 2024 (CAQH). Why eligibility checks hold most of the remaining $21B, and who keeps it.';
 const ld = [{

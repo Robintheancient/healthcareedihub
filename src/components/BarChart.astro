@@ -2,8 +2,8 @@
 // Accessible HTML bar chart: horizontal (rows) or vertical (columns).
 // Values are direct-labeled; a data table sits under each chart for screen readers and copy/paste.
 interface Bar { label: string; value: number; display: string; highlight?: boolean }
-interface Props { id: string; num: string; title: string; bars: Bar[]; caption: string; unit: string; orient?: 'h' | 'v'; max?: number }
-const { id, num, title, bars, caption, unit, orient = 'h', max } = Astro.props;
+interface Props { id: string; num: string; title: string; bars: Bar[]; caption: string; unit: string; orient?: 'h' | 'v'; max?: number; labelHead?: string }
+const { id, num, title, bars, caption, unit, orient = 'h', max, labelHead } = Astro.props;
 const top = max ?? Math.max(...bars.map((b) => b.value));
 const pct = (v: number) => `${Math.max(1.5, (v / top) * 100).toFixed(2)}%`;
 ---
@@ -34,7 +34,7 @@ const pct = (v: number) => `${Math.max(1.5, (v / top) * 100).toFixed(2)}%`;
   <details class="rchart-data">
     <summary>Show data table</summary>
     <div class="table-wrap"><table>
-      <thead><tr><th scope="col">{orient === 'v' ? 'Index edition' : 'Item'}</th><th scope="col">{unit}</th></tr></thead>
+      <thead><tr><th scope="col">{labelHead ?? (orient === 'v' ? 'Index edition' : 'Item')}</th><th scope="col">{unit}</th></tr></thead>
       <tbody>{bars.map((b) => <tr><td>{b.label}</td><td>{b.display}</td></tr>)}</tbody>
     </table></div>
   </details>
