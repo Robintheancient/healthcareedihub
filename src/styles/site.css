@@ -459,3 +459,10 @@ figure.video figcaption { margin-top: 10px; }
 .page figure.video .video-title { margin: 0 0 4px; font-size: 20px; }
 figure.video figcaption p { margin: 0 0 4px; }
 .video-note { font-size: 14px; color: var(--soft); }
+/* Companions index: title with a small book cover */
+.comp-hero { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.comp-for { margin: -6px 0 0; font-size: 17px; color: var(--soft); }
+.comp-for cite { font-style: italic; color: var(--ink); }
+.comp-cover { flex: none; display: block; line-height: 0; }
+.comp-cover img { width: 150px; height: auto; border-radius: 6px; box-shadow: 0 6px 18px rgba(12,27,42,.18); }
+@media (max-width: 520px) { .comp-hero { flex-direction: column-reverse; align-items: flex-start; gap: 12px; } .comp-cover img { width: 120px; } }

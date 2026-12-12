@@ -1,12 +1,21 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { u } from '../../lib/url';
+import { SITE } from '../../config';
 import companions from '../../data/companions.json';
 ---
-<Base title="Chapter companions" description="Online companions for every chapter of the book: practice answer keys and interview questions. Free, no email needed." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Companions', path: '/b/' }]}>
+<Base title="Chapter companions" description={`Chapter companions for the book ${SITE.bookTitle}: full answer keys, interview-style questions and extra exercises for every chapter. Free, no email needed.`} crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Companions', path: '/b/' }]}>
   <div class="page">
-    <h1>Chapter companions</h1>
-    <p class="lede">Each chapter's QR code lands here: the full practice answer key and interview questions. Free, and no email needed.</p>
+    <div class="comp-hero">
+      <div>
+        <h1>Chapter companions</h1>
+        <p class="comp-for">for the book <cite>{SITE.bookTitle}: {SITE.bookSubtitle}</cite></p>
+      </div>
+      <a class="comp-cover" href={u('/book/')}><img src={u('/cover-provisional.webp')} width="720" height="571" alt={`Cover of ${SITE.bookTitle}`} loading="eager" decoding="async" /></a>
+    </div>
+    <p class="lede">Each chapter of the book ends with practice questions and a QR code that leads here. Every companion page has the full answer key, interview-style questions and extra exercises that follow the book's running case. They're free to use, with no email needed.</p>
+    <p>Haven't read the book? You can still use these pages, because every answer explains its reasoning. Start with the <a href={u('/book/prologue/')}>free Prologue</a>, or <a href={u('/book/')}>learn about the book</a>.</p>
+    <p class="meta">Answers cover both tracks where each applies: <b>Track A</b> (plain English, for operations readers) and <b>Track B</b> (X12, for technical readers).</p>
     <ol class="comp-list">
       {companions.map((c) => (
         <li><a href={u(`/b/1/${c.ch}/`)}><span class="num">{Number(c.ch)}</span> {c.title}</a></li>
