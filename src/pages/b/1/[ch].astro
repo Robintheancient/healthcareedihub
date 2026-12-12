@@ -52,7 +52,7 @@ const ld = [...(chVideos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Reco
   dateModified: SITE.lastReviewed, isPartOf: { '@type': 'Book', name: SITE.bookTitle },
 }];
 ---
-<Base title={title} description={description} crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Companions', path: '/b/' }, { name: `Chapter ${n}`, path: `/b/1/${c.ch}/` }]} jsonLd={ld} ogType="article">
+<Base title={title} description={description} crumbs={[{ name: 'Book', path: '/book/' }, { name: 'Companions', path: '/b/' }, { name: `Chapter ${n}`, path: `/b/1/${c.ch}/` }]} jsonLd={ld} ogType="article">
   <div class="page">
     <div class="kicker">Online companion · Chapter {n}</div>
     <h1>{c.title}</h1>

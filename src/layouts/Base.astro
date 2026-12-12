@@ -21,11 +21,11 @@ const path = Astro.url.pathname;
 
 // `match` = extra sections that light up the same menu item.
 const nav = [
-  { name: 'Free resources', path: '/free/', match: ['/book/prologue/', '/playbooks/', '/b/', '/glossary/'] },
+  { name: 'Free resources', path: '/free/', match: ['/playbooks/', '/glossary/'] },
   { name: 'Research', path: '/research/' },
   { name: 'Courses', path: '/courses/' },
   { name: 'Premium Library', path: '/library/' },
-  { name: 'Book', path: '/book/' },
+  { name: 'Book', path: '/book/', match: ['/b/'] },
   { name: 'About', path: '/about/' },
 ];
 const cta = { name: 'Corporate training', path: '/corporate-training/' };
