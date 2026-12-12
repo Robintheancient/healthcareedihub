@@ -1,0 +1,33 @@
+---
+// Tile-grid map: one equal-size tile per unit, shaded by band. Bands step in lightness
+// (grayscale-safe); each tile carries its amount in a tooltip and an accessible label.
+// A full ranked data table follows for screen readers and copy/paste.
+interface Tile { code: string; name: string; col: number; row: number; value: number }
+interface Band { min: number; label: string }
+interface Props { id: string; num: string; title: string; tiles: Tile[]; bands: Band[]; caption: string; unit: string }
+const { id, num, title, tiles, bands, caption, unit } = Astro.props;
+const band = (v: number) => { let i = 0; bands.forEach((b, j) => { if (v >= b.min) i = j; }); return i; };
+const money = (v: number) => v >= 1e6 ? `$${(v / 1e6).toFixed(1)}M` : `$${Math.round(v / 1e3).toLocaleString('en-US')}K`;
+const rows = Math.max(...tiles.map((t) => t.row));
+const sorted = [...tiles].sort((x, y) => y.value - x.value);
+---
+<figure class="rchart tilemap" id={id} aria-labelledby={`${id}-t`}>
+  <div class="rchart-num">Figure {num}</div>
+  <div class="rchart-title" id={`${id}-t`}>{title}</div>
+  <ul class="mtiles" role="list" style={`grid-template-rows:repeat(${rows}, auto)`}>
+    {tiles.map((t) => (
+      <li class={`mt t${band(t.value)}`} style={`grid-column:${t.col};grid-row:${t.row}`} title={`${t.name}: ${money(t.value)}`} aria-label={`${t.name}: ${money(t.value)}`}>{t.code}</li>
+    ))}
+  </ul>
+  <ul class="legend tiers" aria-label="Color bands">
+    {bands.map((b, i) => <li><span class={`sw mt t${i}`}></span>{b.label}</li>)}
+  </ul>
+  <figcaption>{caption}</figcaption>
+  <details class="rchart-data">
+    <summary>Show data table (all {tiles.length} units)</summary>
+    <div class="table-wrap"><table class="mini-table">
+      <thead><tr><th scope="col">Rank</th><th scope="col">Unit</th><th scope="col">{unit}</th></tr></thead>
+      <tbody>{sorted.map((t, i) => <tr><td>{i + 1}</td><td>{t.name}</td><td>{money(t.value)}</td></tr>)}</tbody>
+    </table></div>
+  </details>
+</figure>

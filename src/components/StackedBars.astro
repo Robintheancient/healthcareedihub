@@ -1,0 +1,37 @@
+---
+// Accessible vertical stacked bar chart (two series). Totals are direct-labeled;
+// the data table under the chart gives every value for screen readers and copy/paste.
+interface Row { label: string; a: number; b: number; total: string }
+interface Props { id: string; num: string; title: string; rows: Row[]; aName: string; bName: string; caption: string; labelHead?: string }
+const { id, num, title, rows, aName, bName, caption, labelHead = 'Year' } = Astro.props;
+const fmt = (n: number) => Math.round(n).toLocaleString('en-US');
+const top = Math.max(...rows.map((r) => r.a + r.b));
+const h = (v: number) => `${((v / top) * 100).toFixed(2)}%`;
+---
+<figure class="rchart v stacked" id={id} aria-labelledby={`${id}-t`}>
+  <div class="rchart-num">Figure {num}</div>
+  <div class="rchart-title" id={`${id}-t`}>{title}</div>
+  <ul class="legend" aria-hidden="true"><li><span class="sw sa"></span>{aName}</li><li><span class="sw sb"></span>{bName}</li></ul>
+  <ul class="vbars" role="list">
+    {rows.map((r) => (
+      <li>
+        <span class="vb-col">
+          <span class="vb-val">{r.total}</span>
+          <span class="vb-stack" style={`height:${h(r.a + r.b)}`} title={`${r.label}: ${aName} ${fmt(r.a)}, ${bName} ${fmt(r.b)}, total ${r.total}`}>
+            <span class="vb-seg sb" style={`flex:${r.b}`}></span>
+            <span class="vb-seg sa" style={`flex:${r.a}`}></span>
+          </span>
+        </span>
+        <span class="vb-label">{r.label}</span>
+      </li>
+    ))}
+  </ul>
+  <figcaption>{caption}</figcaption>
+  <details class="rchart-data">
+    <summary>Show data table</summary>
+    <div class="table-wrap"><table class="mini-table">
+      <thead><tr><th scope="col">{labelHead}</th><th scope="col">{aName}</th><th scope="col">{bName}</th><th scope="col">Total</th></tr></thead>
+      <tbody>{rows.map((r) => <tr><td>{r.label}</td><td>{fmt(r.a)}</td><td>{fmt(r.b)}</td><td>{r.total}</td></tr>)}</tbody>
+    </table></div>
+  </details>
+</figure>
