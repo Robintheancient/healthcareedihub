@@ -5,7 +5,7 @@ export const SITE = {
   brand: ['Healthcare', 'EDI', 'Hub'] as const,
   // Short line under the header logo (hidden on narrow phones).
   headerTagline: 'From enrollment to payment. Healthcare EDI, decoded.',
-  tagline: 'Follow one claim from inside the health plan, in plain English and in X12.',
+  tagline: 'Follow one claim from the payer\'s perspective, in plain English and in X12.',
   author: 'Mohan Bhupathiraju',
   // Byline for Research articles (an Organization, not a person). Mohan, 2026-12-12.
   researchByline: 'HealthcareEDIHub Research Team',
