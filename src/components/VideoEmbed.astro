@@ -1,0 +1,27 @@
+---
+// Click-to-load YouTube player. Nothing from YouTube loads until the reader presses play
+// (no cookies, no requests, fast page). Uses youtube-nocookie.com. Without JavaScript it is a plain link.
+import { embedUrl, watchUrl, type Video } from '../data/videos';
+interface Props { video: Video; headingLevel?: 'h2' | 'h3' }
+const { video: v, headingLevel = 'h3' } = Astro.props;
+const H = headingLevel;
+---
+<figure class="video">
+  {v.id ? (
+    <div class="video-frame" data-yt-src={embedUrl(v.id)} data-yt-title={v.title}>
+      <a class="video-poster" href={watchUrl(v.id)} rel="noopener">
+        <span class="video-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><rect width="68" height="48" rx="12" fill="#2dd4bf"/><path d="M27 15v18l16-9z" fill="#0c1b2a"/></svg></span>
+        <span class="video-poster-title">{v.title}</span>
+        <span class="video-dur">{v.durationLabel}</span>
+        <span class="sr-only">Play video: {v.title} ({v.durationLabel})</span>
+      </a>
+    </div>
+  ) : (
+    <div class="video-frame"><a class="video-poster" href={watchUrl(v.id)} rel="noopener"><span class="video-poster-title">{v.title}</span><span class="video-dur">Watch on YouTube</span></a></div>
+  )}
+  <figcaption>
+    <H class="video-title">{v.title}</H>
+    <p>{v.description}</p>
+    <p class="video-note">Plays from YouTube when you press play. <a href={watchUrl(v.id)} rel="noopener">Watch on YouTube</a></p>
+  </figcaption>
+</figure>

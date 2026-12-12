@@ -1,0 +1,17 @@
+---
+import Base from '../../layouts/Base.astro';
+import VideoEmbed from '../../components/VideoEmbed.astro';
+import { u } from '../../lib/url';
+import { videos, ytChannel, videoLd } from '../../data/videos';
+const pageUrl = new URL(u('/free/videos/'), Astro.site).href;
+const ld = videos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Record<string, unknown>[];
+---
+<Base title="Free videos" description="Free short videos on U.S. healthcare EDI from the payer's perspective: claims (837), enrollment, eligibility and payment, explained step by step." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Videos', path: '/free/videos/' }]} jsonLd={ld}>
+  <div class="page">
+    <div class="kicker">Free · YouTube</div>
+    <h1>Free videos</h1>
+    <p class="lede">Short videos that explain one healthcare EDI topic at a time, from the payer's perspective. New videos also appear on our <a href={ytChannel} rel="me noopener">YouTube channel</a>.</p>
+    {videos.map((v) => <VideoEmbed video={v} headingLevel="h2" />)}
+  </div>
+  <script is:inline src={u('/js/yt-facade.js')} defer></script>
+</Base>
