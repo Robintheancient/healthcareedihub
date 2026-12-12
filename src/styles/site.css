@@ -414,3 +414,14 @@ a.hub-link:hover span { transform: translateX(3px); }
   .vb-val, .vb-label { font-size: 11px; }
   .rchart { padding: 14px 12px 8px; }
 }
+/* About: what we offer */
+ul.offer-list { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 14px; }
+ul.offer-list > li { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; scroll-margin-top: 16px; }
+.offer-head { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 8px; }
+.page .offer-head h3 { margin: 0; font-size: 21px; }
+.offer-head h3 a { color: var(--ink); text-decoration: none; }
+.offer-head h3 a:hover { color: var(--a); text-decoration: underline; }
+ul.offer-list dl { margin: 0; display: grid; grid-template-columns: 120px 1fr; gap: 6px 14px; font-size: 16px; }
+ul.offer-list dt { font: 700 12.5px var(--font-head); text-transform: uppercase; letter-spacing: .04em; color: var(--soft); padding-top: 3px; }
+ul.offer-list dd { margin: 0; }
+@media (max-width: 560px) { ul.offer-list dl { grid-template-columns: 1fr; gap: 2px; } ul.offer-list dd { margin-bottom: 8px; } }
