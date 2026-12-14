@@ -278,14 +278,13 @@ ol.comp-list a { display: flex; gap: 12px; align-items: center; padding: 10px 12
 ol.comp-list a:hover { border-color: var(--a); }
 ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font: 700 14px var(--font-head); }
 /* Narrow phones: keep logo, badge and menu on one line */
-@media (max-width: 1060px) and (min-width: 768px) { .brand-tagline { display: none; } .wordmark { font-size: 24px; } }
+@media (max-width: 1060px) and (min-width: 768px) { .wordmark { font-size: 24px; } }
 @media (max-width: 767px) {
   .wordmark { font-size: 22px; }
   .brand-tagline { font-size: 12px; }
   .logo-mark { width: 36px; height: 36px; }
   .brand-block { gap: 9px; }
 }
-@media (max-width: 520px) { .brand-tagline { display: none; } }
 @media (max-width: 400px) {
   .wordmark { font-size: 19px; }
   .logo-mark { width: 32px; height: 32px; }
@@ -314,7 +313,18 @@ ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; b
 .site-nav.wide ul { align-items: center; }
 .site-nav.mobile a.nav-cta { border: 0; border-radius: 0; border-top: 1px solid #24405c; margin-top: 4px; padding: 12px 18px; }
 /* Longer menu: tagline hides earlier, menu collapses below 1024px */
-@media (max-width: 1240px) and (min-width: 768px) { .brand-tagline { display: none; } }
+/* Below 1241px there is room for only one line under the wordmark: show the tagline, not the Preview badge */
+@media (max-width: 1240px) {
+  .brand-sub .preview-badge, .site-header a.preview-badge { display: none; }
+  .brand-tagline { font-size: 12.5px; }
+}
+@media (max-width: 1140px) and (min-width: 1024px) { .brand-tagline { font-size: 11.5px; } }
+@media (max-width: 1069px) and (min-width: 1024px) { .brand-tagline { white-space: normal; line-height: 1.25; max-width: 200px; } }
+@media (max-width: 520px) {
+  .brand-tagline { white-space: normal; font-size: 11px; line-height: 1.25; max-width: 210px; }
+}
+@media (max-width: 400px) { .brand-tagline { font-size: 10.5px; max-width: 190px; } }
+@media (max-width: 360px) { .brand-tagline { font-size: 10px; max-width: 165px; } }
 @media (max-width: 1023px) {
   .site-nav.wide { display: none; }
   .site-nav.mobile { display: block; position: relative; }
@@ -347,7 +357,25 @@ ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; b
 .hero-copy h1 span { color: var(--a-dark); }
 .hero-copy p { font-size: 19.5px; color: #d4dfea; margin: 0 0 18px; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 0; }
-@media (max-width: 1179px) {
+/* Medium screens (768-1179px): the art stays behind the text, as on wide screens. It is shifted right by its
+   empty filler strip (100/1300 = 7.7%) so the 835 box meets the edge, and a left shade keeps the text readable. */
+@media (min-width: 768px) and (max-width: 1179px) {
+  .hero-home { min-height: clamp(480px, 56vw, 560px); }
+  .hero-home .hero-art { transform: translateX(7.7%); -webkit-mask-image: none; mask-image: none; }
+  .hero-home::before { background: linear-gradient(90deg, rgba(7,17,28,.96) 0, rgba(7,17,28,.9) 38%, rgba(7,17,28,.55) 55%, rgba(7,17,28,0) 72%); }
+  .hero-copy { padding: 56px 20px; }
+  .hero-copy > * { max-width: 500px; }
+  .hero-copy > h1 { max-width: 560px; font-size: clamp(40px, 5vw, 56px); }
+  .hero-copy p { font-size: 18px; max-width: 430px; }
+}
+/* Tablets (768-999px): a smaller picture, bottom-right, and a narrower text column so the labels stay clear of the text */
+@media (min-width: 768px) and (max-width: 999px) {
+  .hero-home .hero-art { top: auto; bottom: 0; height: 80%; }
+  .hero-copy > * { max-width: 370px; }
+  .hero-copy > h1 { max-width: 420px; font-size: 40px; }
+  .hero-copy p { font-size: 17px; }
+}
+@media (max-width: 767px) {
   .hero-home { display: block; min-height: 0; }
   .hero-home::before { display: none; }
   .hero-home .hero-art { position: static; width: 100%; height: clamp(230px, 38vw, 380px); aspect-ratio: auto; }
