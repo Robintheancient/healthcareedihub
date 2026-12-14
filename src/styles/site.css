@@ -357,7 +357,21 @@ ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; b
 .hero-copy h1 span { color: var(--a-dark); }
 .hero-copy p { font-size: 19.5px; color: #d4dfea; margin: 0 0 18px; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 0; }
-@media (max-width: 1179px) {
+/* The wrapper only matters on medium screens (crop window); elsewhere it is layout-neutral */
+.hero-art-wrap { display: contents; }
+/* Medium screens (768-1179px): text left, close-up of the 834 -> 835 data path right.
+   Crop window = SVG x 500-1220, y 60-560 (720 x 500). */
+@media (min-width: 768px) and (max-width: 1179px) {
+  .hero-home { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; min-height: 0; }
+  .hero-home::before { display: none; }
+  .hero-art-wrap { display: block; grid-column: 2; grid-row: 1; position: relative; overflow: hidden; aspect-ratio: 720 / 500; max-height: 440px; width: 100%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14%); mask-image: linear-gradient(90deg, transparent 0, #000 14%); }
+  .hero-home .hero-art { position: absolute; top: -12%; left: -69.444%; width: 180.556%; height: auto; aspect-ratio: 1300 / 560; -webkit-mask-image: none; mask-image: none; }
+  .hero-copy { grid-column: 1; grid-row: 1; padding: 44px 8px 44px 20px; }
+  .hero-copy > * { max-width: none; }
+  .hero-copy h1 { font-size: clamp(36px, 4.6vw, 52px); }
+  .hero-copy p { font-size: 17.5px; }
+}
+@media (max-width: 767px) {
   .hero-home { display: block; min-height: 0; }
   .hero-home::before { display: none; }
   .hero-home .hero-art { position: static; width: 100%; height: clamp(230px, 38vw, 380px); aspect-ratio: auto; }
