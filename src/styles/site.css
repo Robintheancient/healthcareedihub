@@ -330,11 +330,15 @@ ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; b
 @media (min-width: 1024px) and (max-width: 1140px) { .site-nav ul { gap: 4px 12px; } .site-nav a { font-size: 14.5px; } .wordmark { font-size: 23px; } }
 
 /* Home hero: original SVG city at night, copy on the left */
-.hero-home { position: relative; background: #07111c; color: #e5edf5; overflow: hidden; min-height: clamp(540px, 27vw, 680px); display: flex; align-items: center; }
-.hero-home .hero-art { position: absolute; top: 0; right: 0; height: 100%; width: auto; aspect-ratio: 1200 / 560; display: block; }
-/* Wide screens: the art keeps its own size on the right and fades into the dark background, so nothing is cropped. */
-@media (min-width: 1180px) { .hero-home .hero-art { -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%); mask-image: linear-gradient(90deg, transparent 0, #000 22%); } }
-.hero-home::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, rgba(7,17,28,.97) 0%, rgba(7,17,28,.9) 32%, rgba(7,17,28,.3) 50%, rgba(7,17,28,0) 62%); pointer-events: none; }
+.hero-home { position: relative; background: #07111c; color: #e5edf5; overflow: hidden; min-height: 540px; display: flex; align-items: center; }
+.hero-home .hero-art { position: absolute; top: 0; right: 0; height: 100%; width: auto; aspect-ratio: 1300 / 560; display: block; }
+/* Wide screens: the art keeps its own size, its last box (835) lines up with the content's right edge,
+   and both sides fade into the dark background, so nothing is cropped. 102/560 = space right of the 835 box. */
+@media (min-width: 1180px) {
+  .hero-home .hero-art { right: max(0px, calc((100% - 1100px) / 2 - 540px * 102 / 560));
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 92.5%, transparent 100%); mask-image: linear-gradient(90deg, transparent 0, #000 22%, #000 92.5%, transparent 100%); }
+}
+.hero-home::before { content: ""; position: absolute; inset: 0; z-index: 1; background: radial-gradient(ellipse 560px 320px at calc(50% - 300px) 50%, rgba(7,17,28,.75), rgba(7,17,28,0) 70%); /* soft shade behind the text only; the art fades itself */ pointer-events: none; }
 .hero-copy { position: relative; z-index: 2; width: 100%; max-width: 1140px; margin: 0 auto; padding: 64px 20px; }
 .hero-copy > * { max-width: 520px; }
 .hero-copy > h1 { max-width: 660px; }
