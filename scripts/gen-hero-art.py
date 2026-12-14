@@ -1,6 +1,6 @@
 import random
 random.seed(7)
-W,H=1200,560
+W,H=1300,560  # 1200 for the scene + 100 of plain city on the right that fades out
 out=[]
 A=out.append
 A(f'<svg class="hero-art" viewBox="0 0 {W} {H}" preserveAspectRatio="xMaxYMax slice" role="img" aria-labelledby="hero-art-t" xmlns="http://www.w3.org/2000/svg">')
@@ -59,7 +59,7 @@ A(f'<text x="{cx}" y="{ty+98}" text-anchor="middle" font-family="Segoe UI, syste
 A('</g>')
 # data path
 d="M470 560 C 540 500, 580 450, 620 440 S 700 400, 740 370 S 810 300, 860 300 S 905 320, 930 300"
-d2="M1080 330 C 1100 335, 1115 345, 1135 345 S 1175 335, 1200 330"
+d2="M1080 330 C 1100 335, 1115 345, 1135 345 S 1175 335, 1200 330 S 1260 322, 1300 326"
 A(f'<path d="{d}" stroke="url(#hp)" stroke-width="10" fill="none" filter="url(#hb)" opacity=".9"/>')
 A(f'<path d="{d}" stroke="url(#hp)" stroke-width="3.5" fill="none" stroke-linecap="round"/>')
 A(f'<path d="{d}" stroke="#e8f2f0" stroke-width="1.2" fill="none" stroke-dasharray="2 14" opacity=".9"/>')
