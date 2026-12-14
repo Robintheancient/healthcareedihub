@@ -278,14 +278,13 @@ ol.comp-list a { display: flex; gap: 12px; align-items: center; padding: 10px 12
 ol.comp-list a:hover { border-color: var(--a); }
 ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font: 700 14px var(--font-head); }
 /* Narrow phones: keep logo, badge and menu on one line */
-@media (max-width: 1060px) and (min-width: 768px) { .brand-tagline { display: none; } .wordmark { font-size: 24px; } }
+@media (max-width: 1060px) and (min-width: 768px) { .wordmark { font-size: 24px; } }
 @media (max-width: 767px) {
   .wordmark { font-size: 22px; }
   .brand-tagline { font-size: 12px; }
   .logo-mark { width: 36px; height: 36px; }
   .brand-block { gap: 9px; }
 }
-@media (max-width: 520px) { .brand-tagline { display: none; } }
 @media (max-width: 400px) {
   .wordmark { font-size: 19px; }
   .logo-mark { width: 32px; height: 32px; }
@@ -314,7 +313,18 @@ ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; b
 .site-nav.wide ul { align-items: center; }
 .site-nav.mobile a.nav-cta { border: 0; border-radius: 0; border-top: 1px solid #24405c; margin-top: 4px; padding: 12px 18px; }
 /* Longer menu: tagline hides earlier, menu collapses below 1024px */
-@media (max-width: 1240px) and (min-width: 768px) { .brand-tagline { display: none; } }
+/* Below 1241px there is room for only one line under the wordmark: show the tagline, not the Preview badge */
+@media (max-width: 1240px) {
+  .brand-sub .preview-badge, .site-header a.preview-badge { display: none; }
+  .brand-tagline { font-size: 12.5px; }
+}
+@media (max-width: 1140px) and (min-width: 1024px) { .brand-tagline { font-size: 11.5px; } }
+@media (max-width: 1069px) and (min-width: 1024px) { .brand-tagline { white-space: normal; line-height: 1.25; max-width: 200px; } }
+@media (max-width: 520px) {
+  .brand-tagline { white-space: normal; font-size: 11px; line-height: 1.25; max-width: 210px; }
+}
+@media (max-width: 400px) { .brand-tagline { font-size: 10.5px; max-width: 190px; } }
+@media (max-width: 360px) { .brand-tagline { font-size: 10px; max-width: 165px; } }
 @media (max-width: 1023px) {
   .site-nav.wide { display: none; }
   .site-nav.mobile { display: block; position: relative; }
