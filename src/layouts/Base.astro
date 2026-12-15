@@ -21,7 +21,7 @@ interface Props {
 
 const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false, ogImage = '/og-default.png', ogImageAlt = 'HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded.', ogTitle, search = true } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
-const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
+const fullTitle = title.startsWith(SITE.name) ? title : `${title} | ${SITE.name}`;   // home page leads with the brand
 const path = Astro.url.pathname;
 
 // `match` = extra sections that light up the same menu item.
