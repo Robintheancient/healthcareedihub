@@ -1,0 +1,96 @@
+// Site search on /search/ using Pagefind (self-hosted index in /pagefind/, no third-party calls).
+(function () {
+  var form = document.querySelector('form.site-search');
+  if (!form) return;
+  var input = document.getElementById('sq');
+  var list = document.getElementById('search-results');
+  var status = document.getElementById('search-status');
+  var chips = document.getElementById('search-filters');
+  var base = form.getAttribute('data-pagefind-base') || '/pagefind/';
+  var pf = null, section = '', timer = 0, seq = 0;
+  var order = ['Glossary', 'Playbooks', 'Research', 'Book', 'Videos', 'Site'];
+
+  function load() {
+    if (!pf) pf = import(base + 'pagefind.js').then(function (m) { return m.options({ excerptLength: 26 }).then(function () { return m.filters(); }).then(function () { return m; }); });
+    return pf;
+  }
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  // Pagefind excerpts are our own page text with <mark> added; keep only <mark>.
+  function safe(x) { return esc(x).replace(/&lt;(\/?)mark&gt;/g, '<$1mark>'); }
+
+  // Question words people type ("What is the difference between a 999 and a 277CA?") would
+  // otherwise all be required terms; keep only the words that carry meaning.
+  var STOP = ' a an and are as at be between by can difference do does for from how i in is it my of on or the to vs versus was what when where which who why with ';
+  function clean(q) {
+    var w = q.toLowerCase().replace(/[?!.,;:()"']/g, ' ').split(/\s+/).filter(Boolean);
+    var k = w.filter(function (x) { return STOP.indexOf(' ' + x + ' ') === -1; });
+    return (k.length ? k : w).join(' ');
+  }
+  // The excerpt repeats the heading ("277CA Claim acknowledgment. The reply..."); drop that echo.
+  function defText(s) {
+    var plain = s.excerpt.replace(/<\/?mark>/g, '');
+    if (s.title.indexOf('.') !== -1 || plain.indexOf(s.title + '.') !== 0) return safe(s.excerpt);
+    return safe(s.excerpt).replace(/^.*?\.\s*/, '');
+  }
+  function defCards(docs, q) {
+    var toks = q.split(' ').filter(function (t) { return t.length >= 3 || /\d/.test(t); });
+    var g = docs.filter(function (d) { return d.filters && d.filters.section && d.filters.section[0] === 'Glossary'; })[0];
+    if (!g || !toks.length) return '';
+    var hits = (g.sub_results || []).filter(function (s) {
+      var t = s.title.toLowerCase();
+      return s.url.indexOf('#') !== -1 && toks.some(function (k) { return t === k || t.indexOf(k + ' ') === 0 || t.indexOf(k + '(') === 0; });
+    }).slice(0, 2);
+    return hits.map(function (s) {
+      return '<li class="sr-def"><div class="sr-sec">Definition</div><a class="sr-title" href="' + esc(s.url) + '">' + esc(s.title) + '</a><p class="sr-ex">' + defText(s) + '</p></li>';
+    }).join('');
+  }
+
+  function chipBar(counts, total) {
+    var names = order.filter(function (n) { return counts[n]; });
+    if (names.length < 2) { chips.hidden = true; chips.innerHTML = ''; return; }
+    chips.hidden = false;
+    chips.innerHTML = ['<button type="button" data-sec="" aria-pressed="' + (section === '') + '">All <span>' + total + '</span></button>']
+      .concat(names.map(function (n) { return '<button type="button" data-sec="' + n + '" aria-pressed="' + (section === n) + '">' + n + ' <span>' + counts[n] + '</span></button>'; })).join('');
+  }
+
+  function run(q, push) {
+    var my = ++seq;
+    q = q.trim();
+    var qs = clean(q);
+    if (push) { var url = new URL(location.href); if (q) url.searchParams.set('q', q); else url.searchParams.delete('q'); history.replaceState(null, '', url); }
+    if (!q) { list.innerHTML = ''; status.textContent = ''; chips.hidden = true; return; }
+    status.textContent = 'Searching…';
+    load().then(function (m) {
+      return Promise.all([m.search(qs), section ? m.search(qs, { filters: { section: section } }) : null, m.search(qs, { filters: { section: 'Glossary' } })]);
+    }).then(function (r) {
+      if (my !== seq) return;
+      var all = r[0], shown = r[1] || r[0], gl = r[2];
+      var counts = (all.filters && all.filters.section) || {};
+      chipBar(counts, all.results.length);
+      if (!shown.results.length) { list.innerHTML = ''; status.textContent = 'No results for “' + q + '”. Try a transaction number such as 835, or a plain word such as denied.'; return; }
+      var glP = (section === '' || section === 'Glossary') && gl.results[0] ? gl.results[0].data() : Promise.resolve(null);
+      return Promise.all([glP].concat(shown.results.slice(0, 20).map(function (x) { return x.data(); }))).then(function (all2) {
+        var gdoc = all2.shift(), docs = all2;
+        if (my !== seq) return;
+        status.textContent = shown.results.length + (shown.results.length === 1 ? ' result' : ' results') + (section ? ' in ' + section : '') + ' for “' + q + '”' + (shown.results.length > 20 ? ', top 20 shown' : '') + '.';
+        list.innerHTML = (gdoc ? defCards([gdoc], qs) : '') + docs.map(function (d) {
+          var sec = (d.filters && d.filters.section && d.filters.section[0]) || '';
+          var subs = (d.sub_results || []).filter(function (s) { return s.url !== d.url && s.title !== d.meta.title; }).slice(0, 3);
+          return '<li><div class="sr-sec">' + esc(sec) + '</div><a class="sr-title" href="' + esc(d.url) + '">' + esc(d.meta.title || d.url) + '</a>' +
+            '<p class="sr-ex">' + safe(d.excerpt) + '</p>' +
+            (subs.length ? '<ul class="sr-subs">' + subs.map(function (s) { return '<li><a href="' + esc(s.url) + '">' + esc(s.title) + '</a> <span>' + safe(s.excerpt) + '</span></li>'; }).join('') + '</ul>' : '') + '</li>';
+        }).join('');
+      });
+    }).catch(function () { if (my === seq) status.textContent = 'Search could not load. Refresh the page and try again.'; });
+  }
+
+  form.addEventListener('submit', function (e) { e.preventDefault(); run(input.value, true); });
+  input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(function () { run(input.value, true); }, 220); });
+  chips.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-sec]'); if (!b) return;
+    section = b.getAttribute('data-sec'); run(input.value, false);
+  });
+  var q0 = new URLSearchParams(location.search).get('q') || '';
+  input.value = q0;
+  if (q0) run(q0, false); else { input.focus(); load(); }
+})();

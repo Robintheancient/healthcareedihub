@@ -26,8 +26,6 @@ export const SITE = {
   contactFormId: 'maejjbrz',
   // false = search engines may index (HTTPS enforced on healthcareedihub.com, 2026-12-11).
   noindex: false,
-  // Shows the Preview badge and "content in draft" notice while the book is unpublished.
-  preview: true,
   lastReviewed: '2026-12-10',
   // Google Analytics 4 measurement ID ('' turns analytics off site-wide).
   gaId: 'G-K5Q6R3XDTB',

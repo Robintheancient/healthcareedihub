@@ -10,7 +10,7 @@ const url = new URL(u(path), Astro.site).href;
 const li = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
 const mail = `mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent([summary, url, `via ${SITE.name}`].filter(Boolean).join('\r\n\r\n'))}`;
 ---
-<div class={`share-bar share-${where}`} data-share-url={url} data-share-title={title} data-share-path={path}>
+<div class={`share-bar share-${where}`} data-pagefind-ignore data-share-url={url} data-share-title={title} data-share-path={path}>
   <span class="share-label">{where === 'end' ? 'Found this useful? Share it:' : 'Share:'}</span>
   <ul>
     <li><a class="share-btn share-li" href={li} target="_blank" rel="noopener noreferrer" data-share="linkedin" aria-label="Share on LinkedIn (opens in a new tab)">

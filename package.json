@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check:links": "node scripts/check-dist.mjs"
   },
@@ -17,5 +17,8 @@
   },
   "overrides": {
     "css-what": "8.1.0"
+  },
+  "devDependencies": {
+    "pagefind": "^1.6.0"
   }
 }

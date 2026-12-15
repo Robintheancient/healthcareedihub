@@ -7,7 +7,7 @@ const { interest, label = 'Get an email when it opens', button = 'Notify me', id
 const live = SITE.signup.formId !== '';
 const action = live ? `https://app.kit.com/forms/${SITE.signup.formId}/subscriptions` : undefined;
 ---
-<form class:list={['signup', { dark }]} method="post" action={action} aria-describedby={`${id}-note`}>
+<form data-pagefind-ignore class:list={['signup', { dark }]} method="post" action={action} aria-describedby={`${id}-note`}>
   <label for={`${id}-email`}>{label}</label>
   <div class="signup-row">
     <input id={`${id}-email`} type="email" name="email_address" autocomplete="email" placeholder="you@example.com" required disabled={!live} />

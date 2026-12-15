@@ -28,14 +28,14 @@ const ld = [{
     {groups.map((g) => (
       <section class={`gl-group c-${g.id}`} id={`cat-${g.id}`} aria-labelledby={`h-${g.id}`}>
         <div class="gl-head"><h2 id={`h-${g.id}`}>{g.name}</h2><p>{g.blurb}</p></div>
-        <dl class="gl-grid">
+        <div class="gl-grid">
           {g.terms.map((t) => (
-            <div class="gl-card" id={t.slug}>
-              <dt><a class="gl-anchor" href={`#${t.slug}`} aria-label={`Link to ${t.term}`}>#</a>{t.term}{t.full && <span class="full">{t.full}</span>}</dt>
-              <dd>{t.def}{t.learn && <a class="gl-learn" href={u(t.learn.href)}>{t.learn.text} <span aria-hidden="true">→</span></a>}</dd>
+            <div class="gl-card">
+              <h3 class="gl-term" id={t.slug}><a class="gl-anchor" href={`#${t.slug}`} aria-label={`Link to ${t.term}`} data-pagefind-ignore>#</a>{t.term}{t.full && <> <span class="full">{t.full}</span></>}</h3>
+              <p class="gl-def">{t.def}{t.learn && <a class="gl-learn" href={u(t.learn.href)} data-pagefind-ignore>{t.learn.text} <span aria-hidden="true">→</span></a>}</p>
             </div>
           ))}
-        </dl>
+        </div>
       </section>
     ))}
     <p class="gl-none" id="gl-none" hidden>No terms match. Try a transaction number such as 837, or a plain word such as payment.</p>

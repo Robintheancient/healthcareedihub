@@ -6,7 +6,7 @@ import { u } from '../lib/url';
 const live = SITE.contactFormId !== '';
 const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined;
 ---
-<Base title="Contact" description="Contact HealthcareEDIHub about corrections, permissions, corporate training or the book. Messages go straight to the team." crumbs={[{ name: 'Contact', path: '/contact/' }]}>
+<Base search={false} title="Contact" description="Contact HealthcareEDIHub about corrections, permissions, corporate training or the book. Messages go straight to the team." crumbs={[{ name: 'Contact', path: '/contact/' }]}>
   <div class="page">
     <h1>Contact</h1>
     <p class="contact-intro">Found an error, have a question about permissions, or want to talk about corporate training or the book? Send a message below.</p>
