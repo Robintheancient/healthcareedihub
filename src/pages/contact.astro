@@ -11,7 +11,7 @@ const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined
     <h1>Contact</h1>
     <p>Found an error, have a question about permissions, or want to talk about corporate training or the book? Send a message below.</p>
     <p class="meta"><b>Never include patient, member or claim data.</b> All examples on this site are fictional; please keep yours that way too.</p>
-    <form class="contact-form" method="post" action={action}>
+    <form class="contact-form" id="contact-form" method="post" action={action}>
       <label for="c-name">Name</label>
       <input id="c-name" name="name" type="text" autocomplete="name" required disabled={!live} />
       <label for="c-email">Email</label>
@@ -33,5 +33,12 @@ const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined
         ? <>Your message is delivered by Formspree, our form provider. See the <a href={u('/privacy/#contact')}>privacy policy</a>.</>
         : <>The contact form opens shortly.</>}</p>
     </form>
+    <div class="contact-sent" id="contact-sent" role="status" tabindex="-1" hidden>
+      <h2>Thanks, your message is on its way</h2>
+      <p>We read every message and reply by email, usually within a few business days. Corrections are dated on the page they affect and in the <a href={u('/changes/')}>change log</a>.</p>
+      <p><a class="btn primary" href={u('/free/')}>Explore free resources</a></p>
+    </div>
+    <p class="contact-error" id="contact-error" role="alert" hidden></p>
   </div>
+  {live && <script src={u('/js/contact.js')} defer></script>}
 </Base>

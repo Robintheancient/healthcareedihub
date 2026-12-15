@@ -1,0 +1,27 @@
+// Contact form: send to Formspree in the background and show the thank-you on this page.
+// Without JavaScript the form still posts normally (Formspree's own page).
+(function () {
+  var form = document.getElementById('contact-form');
+  var sent = document.getElementById('contact-sent');
+  var err = document.getElementById('contact-error');
+  if (!form || !sent || !err || !window.fetch || !window.FormData) return;
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var btn = form.querySelector('button[type="submit"]');
+    btn.disabled = true;
+    err.hidden = true;
+    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+      .then(function (r) {
+        if (r.ok) { form.hidden = true; sent.hidden = false; sent.focus(); return; }
+        return r.json().then(function (d) {
+          var msg = d && d.errors && d.errors.length ? d.errors.map(function (x) { return x.message; }).join(' ') : '';
+          throw new Error(msg);
+        });
+      })
+      .catch(function (x) {
+        btn.disabled = false;
+        err.textContent = 'Sorry, the message did not send. ' + (x && x.message ? x.message + ' ' : '') + 'Please try again in a minute.';
+        err.hidden = false;
+      });
+  });
+})();
