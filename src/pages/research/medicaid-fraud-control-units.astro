@@ -83,7 +83,7 @@ const fig4 = [
     <h1>{a.title}</h1>
     <p class="lede">A decade of investigations, convictions and recoveries shows how one $650 million case changed the national picture in fiscal year 2025.</p>
     <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
-    <ShareBar title={a.title} path={a.path} />
+    <ShareBar title={a.title} path={a.path} summary={description} />
 
     <p>Medicaid Fraud Control Units reported $1.97 billion in recoveries in fiscal year (FY) 2025. By our count of the Office of Inspector General’s annual charts, that is the highest total of the past ten years. OIG separately notes that criminal recoveries, at $1.3 billion, reached a ten-year high. Yet convictions rose just 3%, and the number of investigations open at year-end fell 4.6%. How did recoveries climb almost 44%? <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
     <p>The answer lies largely in one case. A resolution credited to the Virginia unit accounted for about a third of the national total. Its value exceeded the entire year-over-year increase in recoveries across all 53 units. <a href="#src-1">[1]</a></p>
@@ -179,7 +179,7 @@ const fig4 = [
     <h2 id="methods">Methods</h2>
     <p>HealthcareEDIHub summed the national totals in OIG’s ten annual MFCU statistical charts (FY 2016–2025) in nominal dollars, and read the FY 2025 unit rows for the map. Civil recoveries combine the charts’ global and other civil columns. The FY 2020 published total exceeds its components by $6; we kept the published total. Investigation counts are year-end snapshots. The sensitivity analysis removes only the named FY 2025 resolution. National totals cover the units operating in each year: 50 in FY 2016–2018, 52 in FY 2019 (Puerto Rico and the U.S. Virgin Islands were certified in January 2019) and 53 from FY 2020 (North Dakota was certified in October 2019). Percentages, averages and ratios are our calculations from published values. Charts are redrawn from the published numbers.</p>
 
-    <ShareBar title={a.title} path={a.path} where="end" />
+    <ShareBar title={a.title} path={a.path} summary={description} where="end" />
 
     <section class="sources" aria-labelledby="sources-h">
       <h2 id="sources-h">Sources</h2>

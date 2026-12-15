@@ -87,7 +87,7 @@ const fig5 = [
     <h1>{a.title}</h1>
     <p class="lede">Medicaid covered 7.9 million fewer people in 2024 and still spent $58 billion more. That puzzle sits inside a bigger one: U.S. health care spending rose by $353 billion, to $5.3 trillion. Where did the extra money go, how much came from higher prices, and what should a health plan take from the national numbers?</p>
     <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
-    <ShareBar title={a.title} path={a.path} />
+    <ShareBar title={a.title} path={a.path} summary={description} />
 
     <ul class="tiles" aria-label="U.S. health spending, 2024">
       <li class="t1"><b>$5.28T</b><span>Total U.S. health spending</span></li>
@@ -300,7 +300,7 @@ const fig5 = [
     <h2 id="methods">Methods</h2>
     <p>HealthcareEDIHub used the CMS NHE historical data for 1960–2024, released January 14, 2026, and analyzed calendar years 2004–2024. Shares of the increase divide each category’s dollar change by the $353.264 billion national increase. Compound growth uses 20 annual intervals. All comparisons use nominal (current) dollars, and figures exclude CMS projections. The price, population and use split comes from the CMS actuaries’ Health Affairs article. The enrollment example is illustrative. Charts are redrawn from the published numbers. CMS usually publishes the next year’s data in December or January, and we’ll update this article when the 2025 figures are out.</p>
 
-    <ShareBar title={a.title} path={a.path} where="end" />
+    <ShareBar title={a.title} path={a.path} summary={description} where="end" />
 
     <section class="sources" aria-labelledby="sources-h">
       <h2 id="sources-h">Sources</h2>
