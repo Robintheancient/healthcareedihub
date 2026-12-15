@@ -12,7 +12,11 @@
     err.hidden = true;
     fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
       .then(function (r) {
-        if (r.ok) { form.hidden = true; sent.hidden = false; sent.focus(); return; }
+        if (r.ok) {
+          form.hidden = true;
+          document.querySelectorAll('.contact-intro').forEach(function (el) { el.hidden = true; });
+          sent.hidden = false; sent.focus(); return;
+        }
         return r.json().then(function (d) {
           var msg = d && d.errors && d.errors.length ? d.errors.map(function (x) { return x.message; }).join(' ') : '';
           throw new Error(msg);
