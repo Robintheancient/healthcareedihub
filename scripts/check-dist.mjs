@@ -46,7 +46,8 @@ for (const f of files) {
     const raw = m[1];
     if (/^(https?:|mailto:|tel:|data:)/.test(raw)) continue;
     linkCount++;
-    const [pathPart, frag] = raw.split('#');
+    const [pathQ, frag] = raw.split('#');
+    const pathPart = pathQ.split('?')[0];   // query strings (e.g. /search/?q=) don't change the target file
     let target = f;
     if (pathPart) {
       if (!pathPart.startsWith(base + '/')) { errors.push(`${f}: link outside base path: ${raw}`); continue; }

@@ -3,7 +3,7 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
 ---
-<Base title="Privacy policy" description={`How ${SITE.name} handles visitor data: Google Analytics with cookies, optional email sign-ups through Kit, no accounts, and how to opt out.`} crumbs={[{ name: 'Privacy', path: '/privacy/' }]}>
+<Base search={false} title="Privacy policy" description={`How ${SITE.name} handles visitor data: Google Analytics with cookies, optional email sign-ups through Kit, no accounts, and how to opt out.`} crumbs={[{ name: 'Privacy', path: '/privacy/' }]}>
   <div class="page">
     <h1>Privacy policy</h1>
     <p class="meta">Effective {SITE.privacyUpdated} · This site is operated by {SITE.owner}.</p>

@@ -11,7 +11,7 @@ const t = bySlug[slug];
 if (!t) throw new Error(`Unknown glossary term: ${slug}`);
 const id = `def-${slug}-${Math.random().toString(36).slice(2, 8)}`;
 ---
-<button type="button" class="term" popovertarget={id}><slot>{t.term}</slot></button><span popover id={id} class="term-pop" role="note">
+<button type="button" class="term" popovertarget={id}><slot>{t.term}</slot></button><span popover id={id} class="term-pop" role="note" data-pagefind-ignore>
   <b>{t.term}{t.full ? ` · ${t.full}` : ''}</b>
   <span class="term-def">{t.def}</span>
   <a href={u(`/glossary/#${t.slug}`)}>Glossary</a>
