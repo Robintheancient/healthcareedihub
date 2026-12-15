@@ -62,8 +62,8 @@ const csp = [
   "frame-src https://www.youtube-nocookie.com",
   "object-src 'none'",
   "base-uri 'self'",
-  // Sign-up forms post straight to Kit once a form ID is set in config.
-  SITE.signup.formId ? "form-action 'self' https://app.kit.com https://app.convertkit.com" : "form-action 'self'",
+  // Forms post straight to Kit (sign-ups) and Formspree (contact) once their IDs are set in config.
+  ["form-action 'self'", SITE.signup.formId && 'https://app.kit.com https://app.convertkit.com', SITE.contactFormId && 'https://formspree.io'].filter(Boolean).join(' '),
   'upgrade-insecure-requests',
 ].join('; ');
 ---
@@ -149,6 +149,7 @@ const csp = [
         <li><a href={u('/about/')}>About</a></li>
         <li><a href={u('/privacy/')}>Privacy</a></li>
         <li><a href={u('/terms/')}>Terms of use</a></li>
+          <li><a href={u('/contact/')}>Contact</a></li>
         <li><a href={u('/changes/')}>Changes</a></li>
         <li><a href="https://www.youtube.com/@HealthcareEDIHub" rel="me noopener">YouTube</a></li>
       </ul>

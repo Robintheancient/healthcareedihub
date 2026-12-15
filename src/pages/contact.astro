@@ -1,0 +1,37 @@
+---
+// Contact form. Posts straight to Formspree (no script); the inbox address is never shown on the page.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
+import { u } from '../lib/url';
+const live = SITE.contactFormId !== '';
+const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined;
+---
+<Base title="Contact" description="Contact HealthcareEDIHub about corrections, permissions, corporate training or the book. Messages go straight to the team." crumbs={[{ name: 'Contact', path: '/contact/' }]}>
+  <div class="page">
+    <h1>Contact</h1>
+    <p>Found an error, have a question about permissions, or want to talk about corporate training or the book? Send a message below.</p>
+    <p class="meta"><b>Never include patient, member or claim data.</b> All examples on this site are fictional; please keep yours that way too.</p>
+    <form class="contact-form" method="post" action={action}>
+      <label for="c-name">Name</label>
+      <input id="c-name" name="name" type="text" autocomplete="name" required disabled={!live} />
+      <label for="c-email">Email</label>
+      <input id="c-email" name="email" type="email" autocomplete="email" required disabled={!live} />
+      <label for="c-topic">Topic</label>
+      <select id="c-topic" name="topic" disabled={!live}>
+        <option>Correction</option>
+        <option>Permissions</option>
+        <option>Corporate training</option>
+        <option>The book</option>
+        <option>Something else</option>
+      </select>
+      <label for="c-msg">Message</label>
+      <textarea id="c-msg" name="message" rows="7" required disabled={!live}></textarea>
+      <div class="hp" aria-hidden="true"><label for="c-gotcha">Leave this empty</label><input id="c-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
+      <input type="hidden" name="_subject" value="HealthcareEDIHub contact form" />
+      <button type="submit" class="btn primary" disabled={!live}>Send message</button>
+      <p class="signup-note">{live
+        ? <>Your message is delivered by Formspree, our form provider. See the <a href={u('/privacy/#contact')}>privacy policy</a>.</>
+        : <>The contact form opens shortly.</>}</p>
+    </form>
+  </div>
+</Base>
