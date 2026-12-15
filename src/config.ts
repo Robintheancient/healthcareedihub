@@ -21,7 +21,7 @@ export const SITE = {
   bookTitle: 'U.S. Healthcare EDI & Payer Operations',
   bookSubtitle: 'A Payer-Side Guide to Enrollment, Claims Adjudication, and Payment',
   // Leave empty until the address exists; pages then say "coming soon".
-  contactEmail: '',
+  contactEmail: 'healthcareedihub@indusvectorllc.com',
   // false = search engines may index (HTTPS enforced on healthcareedihub.com, 2026-12-11).
   noindex: false,
   // Shows the Preview badge and "content in draft" notice while the book is unpublished.
