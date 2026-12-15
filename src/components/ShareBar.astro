@@ -8,7 +8,7 @@ interface Props { title: string; path: string; summary?: string; where?: 'top' |
 const { title, path, summary, where = 'top' } = Astro.props;
 const url = new URL(u(path), Astro.site).href;
 const li = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
-const mail = `mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent([title, summary, url, `via ${SITE.name}`].filter(Boolean).join('\r\n\r\n'))}`;
+const mail = `mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent([summary, url, `via ${SITE.name}`].filter(Boolean).join('\r\n\r\n'))}`;
 ---
 <div class={`share-bar share-${where}`} data-share-url={url} data-share-title={title} data-share-path={path}>
   <span class="share-label">{where === 'end' ? 'Found this useful? Share it:' : 'Share:'}</span>
