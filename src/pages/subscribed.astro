@@ -1,0 +1,18 @@
+---
+// Email sign-up flow page (Kit redirects here). Kept out of search results and the sitemap.
+import Base from '../layouts/Base.astro';
+import { u } from '../lib/url';
+---
+<Base title="Check your email" description="Almost done: confirm your HealthcareEDIHub email sign-up from the message we just sent you." noindex>
+  <div class="page">
+    <h1>Check your email to confirm</h1>
+    <p>We just sent a confirmation email from <b>HealthcareEDIHub</b>. Click the button in it to finish signing up. Nothing else is sent until you confirm.</p>
+    <p class="meta">Not there after a few minutes? Check your spam or promotions folder, or sign up again with the right address.</p>
+    <h2>While you wait</h2>
+    <ul class="next-links">
+      <li><a href={u('/free/')}>Free resources</a>: playbooks, videos and the glossary</li>
+      <li><a href={u('/research/')}>Research</a>: data-backed articles on payer operations</li>
+      <li><a href={u('/book/prologue/')}>Read the free Prologue</a>: follow one claim from start to finish</li>
+    </ul>
+  </div>
+</Base>

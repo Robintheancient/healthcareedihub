@@ -1,0 +1,17 @@
+---
+// Email sign-up flow page (Kit redirects here). Kept out of search results and the sitemap.
+import Base from '../layouts/Base.astro';
+import { u } from '../lib/url';
+---
+<Base title="You're on the list" description="Your HealthcareEDIHub email sign-up is confirmed. Here is where to start while you wait for the first update." noindex>
+  <div class="page">
+    <h1>You're on the list</h1>
+    <p>Thanks for confirming. You'll get updates only on the topic you signed up for, and every email has an unsubscribe link. See the <a href={u('/privacy/#email')}>privacy policy</a> for how your address is handled.</p>
+    <h2>Start here</h2>
+    <ul class="next-links">
+      <li><a href={u('/free/')}>Free resources</a>: playbooks, videos and the glossary</li>
+      <li><a href={u('/research/')}>Research</a>: data-backed articles on payer operations</li>
+      <li><a href={u('/book/prologue/')}>Read the free Prologue</a>: follow one claim from start to finish</li>
+    </ul>
+  </div>
+</Base>
