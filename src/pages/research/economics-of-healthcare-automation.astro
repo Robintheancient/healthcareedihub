@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import ShareBar from '../../components/ShareBar.astro';
 import BarChart from '../../components/BarChart.astro';
 import Callout from '../../components/Callout.astro';
 import { SITE } from '../../config';
@@ -13,7 +14,7 @@ const ld = [{
   '@context': 'https://schema.org', '@type': 'Article',
   headline: a.title, description, datePublished: a.date, dateModified: a.date,
   mainEntityOfPage: url, url, inLanguage: 'en-US',
-  image: new URL(u('/og-default.png'), Astro.site).href,
+  image: new URL(u('/og/research/economics-of-healthcare-automation.png'), Astro.site).href,
   author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
   publisher: { '@type': 'Organization', name: SITE.owner },
   about: ['Healthcare EDI', 'Administrative automation', 'Eligibility verification', 'CAQH Index'],
@@ -44,13 +45,14 @@ const fig4 = [
   { label: 'Fully electronic', value: 2.04, display: '$2.04', highlight: true },
 ];
 ---
-<Base title="The $258B Paperwork Win and What’s Left" {description} author={SITE.researchByline} ogType="article" jsonLd={ld}
+<Base title="The $258B Paperwork Win and What’s Left" {description} author={SITE.researchByline} ogType="article" jsonLd={ld} ogTitle={a.title} ogImage="/og/research/economics-of-healthcare-automation.png" ogImageAlt={`Article card: ${a.title}`}
   crumbs={[{ name: 'Research', path: '/research/' }, { name: 'Economics of automation', path: a.path }]}>
   <article class="page">
     <div class="kicker">{a.kicker}</div>
     <h1>{a.title}</h1>
     <p class="lede">How electronic transactions helped U.S. healthcare avoid an estimated $258 billion in administrative costs, and why checking a patient’s coverage still deserves a closer look.</p>
     <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
+    <ShareBar title={a.title} path={a.path} />
 
     <p>Consider a registration specialist who opens an insurer’s website, types in a member ID, reads the deductible and copies the answer into the scheduling system. Both organizations can describe that exchange as digital. Only one of them paid staff time to move the answer between screens.</p>
     <p>That distinction helps explain a puzzle in the national data. Health plans report high rates of electronic eligibility verification, yet the same task accounts for billions of dollars in potential savings. For eligibility checks, most of the remaining financial benefit belongs to the provider.</p>
@@ -141,6 +143,8 @@ const fig4 = [
 
     <h2 id="methods">Methods</h2>
     <p>HealthcareEDIHub analyzed published CAQH Index estimates. The trend uses Index editions and nominal dollars. The 2024 edition provides the detailed eligibility cost breakdown for 2023 activity; the 2025 edition supplies 2024 industry totals and adoption rates. The Index is a voluntary survey (in 2025, more than 600 provider organizations and health plans covering about 63% of insured lives) run by CAQH, a nonprofit owned by health plans. Participation, transaction mix and labor costs change between editions. The comparisons do not isolate the causal effect of EDI. The examples are hypothetical. Percentages and the break-even volume are calculated from published values and stated assumptions. Charts are redrawn from the published numbers.</p>
+
+    <ShareBar title={a.title} path={a.path} where="end" />
 
     <section class="sources" aria-labelledby="sources-h">
       <h2 id="sources-h">Sources</h2>

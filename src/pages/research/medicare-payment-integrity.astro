@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import ShareBar from '../../components/ShareBar.astro';
 import BarChart from '../../components/BarChart.astro';
 import Callout from '../../components/Callout.astro';
 import PairBars from '../../components/PairBars.astro';
@@ -14,7 +15,7 @@ const ld = [{
   '@context': 'https://schema.org', '@type': 'Article',
   headline: a.title, description, datePublished: a.date, dateModified: a.date,
   mainEntityOfPage: url, url, inLanguage: 'en-US',
-  image: new URL(u('/og-default.png'), Astro.site).href,
+  image: new URL(u('/og/research/medicare-payment-integrity.png'), Astro.site).href,
   author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
   publisher: { '@type': 'Organization', name: SITE.owner },
   about: ['Medicare fee-for-service', 'Improper payments', 'Comprehensive Error Rate Testing', 'Medical record documentation'],
@@ -52,13 +53,14 @@ const fig4 = [
   ['Lab tests not paid on a Medicare fee schedule (BETOS T1H)', '$1.7B', '28.6%'], ['Hospice', '$1.3B', '4.4%'],
 ];
 ---
-<Base title="Missing Paperwork in Medicare Payments" {description} author={SITE.researchByline} ogType="article" jsonLd={ld}
+<Base title="Missing Paperwork in Medicare Payments" {description} author={SITE.researchByline} ogType="article" jsonLd={ld} ogTitle={a.title} ogImage="/og/research/medicare-payment-integrity.png" ogImageAlt={`Article card: ${a.title}`}
   crumbs={[{ name: 'Research', path: '/research/' }, { name: 'Medicare payment integrity', path: a.path }]}>
   <article class="page">
     <div class="kicker">{a.kicker}</div>
     <h1>{a.title}</h1>
     <p class="lede">What the $33.96 billion estimate tells us about Original Medicare payments, and where the increase came from: two documentation problems account for about nine-tenths of it.</p>
     <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
+    <ShareBar title={a.title} path={a.path} />
 
     <p>A laboratory bills Medicare for a test. When a reviewer asks for the medical record, the lab sends the result but leaves out the ordering clinician’s reason for requesting the test. In another case, the lab never responds. Both payments may fail review. In the first, the evidence has a gap. In the second, no usable record reached the reviewer at all.</p>
     <p>That distinction matters at national scale. In fiscal year (FY) 2026, the Centers for Medicare &amp; Medicaid Services (CMS) attributed 54.2% of estimated improper payments in Original Medicare to insufficient documentation and 14.6% to no documentation. Together, those categories accounted for more than two out of every three improper payment dollars. <a href="#src-2">[2]</a></p>
@@ -164,6 +166,8 @@ const fig4 = [
 
     <h2 id="methods">Methods</h2>
     <p>HealthcareEDIHub analyzed CMS’s Comprehensive Error Rate Testing (CERT) estimates, adjusted for Part A to Part B rebilling. CERT reviews a statistically valid, stratified random sample of Original Medicare claims against coverage, coding and payment rules. <a href="#src-6">[6]</a> For FY 2026, CMS reports 50,366 claims sampled, 37,551 reviewed and a 95% confidence interval of 6.8% to 7.8% for the national rate. The FY 2025 interval was 5.9% to 7.2%. The two intervals overlap, so year-over-year comparisons here describe point estimates; we did not test statistical significance. Dollar amounts are nominal. Percentages and the rate-constant split are our calculations from published values. Charts are redrawn from the published numbers. The laboratory scenario and internal review are illustrative. <a href="#src-2">[2]</a> <a href="#src-4">[4]</a></p>
+
+    <ShareBar title={a.title} path={a.path} where="end" />
 
     <section class="sources" aria-labelledby="sources-h">
       <h2 id="sources-h">Sources</h2>

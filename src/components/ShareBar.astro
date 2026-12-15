@@ -1,0 +1,30 @@
+---
+// Plain share links for research posts. No third-party scripts, no share counts.
+// LinkedIn and Email are ordinary links (work without JavaScript); Copy link and the
+// phone share sheet are buttons that /js/share.js reveals when the browser supports them.
+import { u } from '../lib/url';
+interface Props { title: string; path: string; where?: 'top' | 'end' }
+const { title, path, where = 'top' } = Astro.props;
+const url = new URL(u(path), Astro.site).href;
+const li = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(url)}`;
+const mail = `mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(`${title}\n\n${url}`)}`;
+---
+<div class={`share-bar share-${where}`} data-share-url={url} data-share-title={title} data-share-path={path}>
+  <span class="share-label">{where === 'end' ? 'Found this useful? Share it:' : 'Share:'}</span>
+  <ul>
+    <li><a class="share-btn share-li" href={li} target="_blank" rel="noopener noreferrer" data-share="linkedin" aria-label="Share on LinkedIn (opens in a new tab)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><rect x="2" y="2" width="20" height="20" rx="4" fill="currentColor"/><path d="M7 10v7M7 7v.01M11 17v-7M11 13a3 3 0 0 1 6 0v4" stroke="#fff" stroke-width="2.2" stroke-linecap="round" fill="none"/></svg>
+      <span>LinkedIn</span></a></li>
+    <li><a class="share-btn" href={mail} data-share="email" aria-label="Share by email">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="m4 7 8 6 8-6" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+      <span>Email</span></a></li>
+    <li hidden data-share-copy><button type="button" class="share-btn" data-share="copy">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span>Copy link</span></button></li>
+    <li hidden data-share-native><button type="button" class="share-btn" data-share="native">
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16"><path d="M12 15V3m0 0L7.5 7.5M12 3l4.5 4.5M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Share…</span></button></li>
+  </ul>
+  <span class="share-status" role="status" aria-live="polite"></span>
+</div>
+{where === 'end' && <script src={u('/js/share.js')} defer></script>}

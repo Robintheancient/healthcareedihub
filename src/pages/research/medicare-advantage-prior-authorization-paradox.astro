@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import ShareBar from '../../components/ShareBar.astro';
 import BarChart from '../../components/BarChart.astro';
 import StackTable from '../../components/StackTable.astro';
 import Callout from '../../components/Callout.astro';
@@ -14,7 +15,7 @@ const ld = [{
   '@context': 'https://schema.org', '@type': 'Article',
   headline: a.title, description, datePublished: a.date, dateModified: a.date,
   mainEntityOfPage: url, url, inLanguage: 'en-US',
-  image: new URL(u('/og-default.png'), Astro.site).href,
+  image: new URL(u('/og/research/medicare-advantage-prior-authorization-paradox.png'), Astro.site).href,
   author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
   publisher: { '@type': 'Organization', name: SITE.owner },
   about: ['Medicare Advantage', 'Prior authorization', 'Utilization management', 'Appeals', 'X12 278'],
@@ -57,13 +58,14 @@ const fig5 = [
   { label: 'Expedited requests', value: 10, display: '10%' },
 ];
 ---
-<Base title="Medicare Advantage Prior Auth Paradox" {description} author={SITE.researchByline} ogType="article" jsonLd={ld}
+<Base title="Medicare Advantage Prior Auth Paradox" {description} author={SITE.researchByline} ogType="article" jsonLd={ld} ogTitle={a.title} ogImage="/og/research/medicare-advantage-prior-authorization-paradox.png" ogImageAlt={`Article card: ${a.title}`}
   crumbs={[{ name: 'Research', path: '/research/' }, { name: 'Medicare Advantage prior authorization', path: a.path }]}>
   <article class="page">
     <div class="kicker">{a.kicker}</div>
     <h1>{a.title}</h1>
     <p class="lede">Medicare Advantage insurers reversed, in full or in part, four out of five denials that reached appeal in 2024. But nearly nine out of ten denials never reached that stage. What happened to those requests?</p>
     <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
+    <ShareBar title={a.title} path={a.path} />
 
     <p>A hospital asks a Medicare Advantage (MA) plan to authorize inpatient rehabilitation for a patient who is ready for discharge. The plan declines. The team could appeal, arrange care in another setting or submit new clinical information. Each path begins with the same entry in the insurer’s data, a denial. Only a formal appeal enters the reconsideration count.</p>
     <p>That gap matters when reading the 52.8 million prior authorization decisions reported in KFF’s analysis of 2024 MA data. Insurers approved 48.7 million requests in full and denied 4.1 million in whole or in part. The record becomes less complete after that first decision. <a href="#src-1">[1]</a></p>
@@ -172,6 +174,8 @@ const fig5 = [
 
     <h2 id="methods">Methods</h2>
     <p>HealthcareEDIHub used KFF’s analysis of MA organization determinations and reconsiderations (Part C reporting data). KFF counts service determinations only, excluding claims determinations and withdrawn or dismissed requests. The 27% partial-denial share is derived from KFF’s 73% full-denial share. The rate-versus-volume split, the per-1,000 illustration and the denials-per-100-enrollees column are our calculations from rounded published values. Charts are redrawn from the published numbers. Patient examples are illustrative. <a href="#src-1">[1]</a></p>
+
+    <ShareBar title={a.title} path={a.path} where="end" />
 
     <section class="sources" aria-labelledby="sources-h">
       <h2 id="sources-h">Sources</h2>

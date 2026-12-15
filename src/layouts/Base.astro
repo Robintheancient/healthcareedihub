@@ -13,9 +13,12 @@ interface Props {
   ogType?: 'website' | 'article' | 'book';
   author?: string;
   noindex?: boolean;
+  ogImage?: string;     // site path of a 1200x630 PNG; defaults to /og-default.png
+  ogImageAlt?: string;
+  ogTitle?: string;     // social-card title (can be longer than the <title> tag)
 }
 
-const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false } = Astro.props;
+const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false, ogImage = '/og-default.png', ogImageAlt = 'HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded.', ogTitle } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
 const path = Astro.url.pathname;
@@ -86,13 +89,13 @@ const csp = [
   <link rel="sitemap" href={u('/sitemap.xml')} />
   <meta property="og:type" content={ogType} />
   <meta property="og:site_name" content={SITE.name} />
-  <meta property="og:title" content={fullTitle} />
+  <meta property="og:title" content={ogTitle ?? fullTitle} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
-  <meta property="og:image" content={new URL(u('/og-default.png'), Astro.site).href} />
+  <meta property="og:image" content={new URL(u(ogImage), Astro.site).href} />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded." />
+  <meta property="og:image:alt" content={ogImageAlt} />
   <meta name="twitter:card" content="summary_large_image" />
   {ld.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)}
 </head>
