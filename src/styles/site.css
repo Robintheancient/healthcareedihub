@@ -574,3 +574,20 @@ form.contact-form .hp { position: absolute; left: -9999px; width: 1px; height: 1
 .contact-sent:focus { outline: none; }
 .contact-error { color: var(--bad); font-weight: 600; }
 form.contact-form[hidden], .contact-sent[hidden], .contact-error[hidden] { display: none; }
+/* Share bar on research posts: plain links, corporate palette, 44px touch targets. */
+.share-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin: 4px 0 22px; }
+.share-bar.share-end { margin: 34px 0 10px; padding: 14px 16px; background: #f4f6f8; border-left: 4px solid var(--navy); border-radius: 0 10px 10px 0; }
+.share-label { font: 600 14.5px/1.3 var(--font-body); color: var(--soft); }
+.share-end .share-label { color: var(--ink); font-size: 15.5px; }
+.share-bar ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.share-bar li[hidden] { display: none; }
+.share-btn { display: inline-flex; align-items: center; gap: 7px; min-height: 40px; padding: 0 14px; border: 1.5px solid #b8c0ca; border-radius: 8px; background: #fff; color: var(--navy) !important; font: 600 14.5px/1 var(--font-body); text-decoration: none; cursor: pointer; }
+.share-btn:hover { border-color: var(--navy); background: #eef1f4; }
+.share-btn:focus-visible { outline: 3px solid var(--a); outline-offset: 2px; }
+.share-btn.share-li { background: var(--navy); border-color: var(--navy); color: #fff !important; }
+.share-btn.share-li:hover { background: #1c3550; }
+.share-btn.share-li svg rect { fill: #fff; } .share-btn.share-li svg path { stroke: var(--navy); }
+.share-status { font: 600 14px/1.3 var(--font-body); color: var(--ok); }
+.share-status:empty { display: none; }
+@media (pointer: coarse) { .share-btn { min-height: 44px; } }
+@media print { .share-bar { display: none; } }
