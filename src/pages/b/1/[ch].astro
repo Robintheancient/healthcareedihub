@@ -22,9 +22,19 @@ export function getStaticPaths() {
 
 const { c, prev, next } = Astro.props as { c: Companion; prev: Companion | null; next: Companion | null };
 const n = Number(c.ch);
-const short = `Ch ${n} companion: ${c.title}`;
-const title = short.length <= 44 ? short : `Chapter ${n} companion`;
-const description = `Practice answer key and interview-ready questions for Chapter ${n}, ${c.title}. Free for book readers, no email needed.`;
+// Short topic per chapter so "Ch N Companion: <topic> | HealthcareEDIHub" stays within 60 characters.
+const topics: Record<string, string> = {
+  '01': 'Insurance, Payment Models', '02': 'Stakeholders & Payer Data', '03': 'HIPAA & EDI Standards',
+  '04': 'X12 File Anatomy', '05': 'TA1, 999 and 277CA Acks', '06': 'Member Enrollment (834)',
+  '07': 'Eligibility (270/271)', '08': 'Prior Authorization (278)', '09': 'Paper Claims & Code Sets',
+  '10': 'Pharmacy vs. Medical', '11': 'Electronic Claims (837)', '12': 'The Adjudication Engine',
+  '13': 'Pricing & Reimbursement', '14': 'Coordination of Benefits', '15': 'Claim Status (276/277)',
+  '16': '835 ERA & Reconciliation', '17': 'Corrections & Appeals', '18': 'MA Encounters & Reports',
+  '19': 'Medicaid Encounters', '20': 'Interoperability & APIs',
+};
+const title = `Ch ${n} Companion: ${topics[c.ch] ?? c.title}`;
+if (title.length > 41) throw new Error(`Companion title over 60 characters with suffix: ${title}`);
+const description = `Practice answer key and interview questions for Chapter ${n}: ${c.title}. Free, no email needed.`;
 const hasA = c.practice.some((p) => p.track === 'A');
 const hasB = c.practice.some((p) => p.track === 'B');
 const showFilter = hasA && hasB;

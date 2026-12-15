@@ -41,7 +41,7 @@ const offers = [
 ] as const;
 const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b' : 'soon');
 ---
-<Base jsonLd={ld} title="About" description={`${SITE.name} is a learning platform for U.S. healthcare EDI from the payer's perspective: research, free resources, a reference book, and upcoming courses and corporate training.`} crumbs={[{ name: 'About', path: '/about/' }]}>
+<Base jsonLd={ld} title="About" description={`${SITE.name} is a learning platform for U.S. healthcare EDI from the payer's perspective: research, free resources, a book, courses and corporate training.`} crumbs={[{ name: 'About', path: '/about/' }]}>
   <div class="page">
     <h1>About {SITE.name}</h1>
     <p class="lede">{SITE.name} is a learning platform for U.S. healthcare EDI, explained from the payer's perspective. Through research, free resources, a reference book, and upcoming courses and corporate training, we decode how enrollment, eligibility, prior authorization, claims, payment and encounter reporting work, and how the X12 transactions carry them.</p>

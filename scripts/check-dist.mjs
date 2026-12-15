@@ -16,6 +16,7 @@ const banned = [
   /\[VERIFY/i, /\[CASE FILE/i, /Draft notes/i, /remove before publication/i,
 ];
 const errors = [];
+const seenTitles = new Map();
 for (const f of files) {
   const html = readFileSync(f, 'utf8');
   for (const re of banned) if (re.test(html)) errors.push(`${f}: contains ${re}`);
@@ -23,6 +24,13 @@ for (const f of files) {
   if (h1 !== 1) errors.push(`${f}: expected exactly one <h1>, found ${h1}`);
   if (!/<title>[^<]+<\/title>/.test(html)) errors.push(`${f}: missing <title>`);
   if (!/<meta name="description" content="[^"]{50,}"/.test(html)) errors.push(`${f}: missing or short meta description`);
+  // SEO lengths: titles <= 60 and descriptions <= 160 characters (entities decoded), and no duplicate titles.
+  const dec = (x) => x.replace(/&amp;/g, '&').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+  const tt = dec((html.match(/<title>([^<]*)<\/title>/) || [, ''])[1]);
+  const dd = dec((html.match(/<meta name="description" content="([^"]*)"/) || [, ''])[1]);
+  if ([...tt].length > 60) errors.push(`${f}: title over 60 characters (${[...tt].length}): ${tt}`);
+  if ([...dd].length > 160) errors.push(`${f}: meta description over 160 characters (${[...dd].length})`);
+  if (seenTitles.has(tt)) errors.push(`${f}: duplicate title (also ${seenTitles.get(tt)}): ${tt}`); else seenTitles.set(tt, f);
   if (!f.endsWith('404.html') && !/<link rel="canonical"/.test(html)) errors.push(`${f}: missing canonical`);
   // Third-party scripts are banned; Google Analytics loads only through first-party /js/ga.js.
   if (/<script(?![^>]*type="application\/ld\+json")[^>]*src="https?:/i.test(html)) errors.push(`${f}: third-party script`);
