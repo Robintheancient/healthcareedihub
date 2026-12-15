@@ -32,5 +32,5 @@ export const SITE = {
   privacyUpdated: '2026-12-12',
   // Email sign-ups (Kit free plan). Paste the form's number from Kit, e.g. '1234567'.
   // While empty, sign-up boxes show but the button is off with "opens soon".
-  signup: { provider: 'Kit', formId: '' },
+  signup: { provider: 'Kit', formId: '10334928' },
 };
