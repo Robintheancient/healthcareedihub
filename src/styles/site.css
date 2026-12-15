@@ -560,3 +560,12 @@ ul.hub-row.book-readers li:nth-child(3) { padding-left: 26px; border-left: 1px s
 .pb-bar.pa, .sw.pa { background: var(--r-slate); }
 .pb-bar.pb, .sw.pb { background: var(--r-teal); background-image: repeating-linear-gradient(135deg, rgba(255,255,255,.22) 0 5px, transparent 5px 10px); }
 .pb-val { font-variant-numeric: tabular-nums; font-weight: 600; text-align: right; font-size: 14.5px; }
+/* Contact form (/contact/) */
+form.contact-form { display: grid; gap: 6px; margin: 20px 0; }
+form.contact-form > * { max-width: 560px; }
+form.contact-form label { font: 700 15px var(--font-head); margin-top: 10px; }
+form.contact-form :is(input, select, textarea) { font: 16px var(--font-body); padding: 10px 12px; min-height: 46px; border: 1.5px solid #9ca3af; border-radius: 8px; background: #fff; color: var(--ink); width: 100%; box-sizing: border-box; }
+form.contact-form textarea { resize: vertical; }
+form.contact-form .btn { justify-self: start; margin-top: 14px; border: 0; cursor: pointer; min-height: 46px; }
+form.contact-form :disabled { opacity: .6; cursor: not-allowed; }
+form.contact-form .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }

@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
+import { u } from '../lib/url';
 ---
 <Base title="Terms of use" description={`Terms of use for ${SITE.name}: educational content, fictional data, no professional advice.`} crumbs={[{ name: 'Terms of use', path: '/terms/' }]}>
   <div class="page">
@@ -15,9 +16,7 @@ import { SITE } from '../config';
     <h2>Copyright</h2>
     <p>© 2026 {SITE.owner}. All rights reserved. You may link to any page. Please do not republish the content without permission.</p>
     <h2>Contact</h2>
-    {SITE.contactEmail
-      ? <p>Questions about these terms, corrections or permissions: <a href={`mailto:${SITE.contactEmail}`}>{SITE.contactEmail}</a>.</p>
-      : <p>A contact address for questions, corrections and permissions is coming soon.</p>}
+    <p>Questions about these terms, corrections or permissions: use the <a href={u('/contact/')}>contact form</a>.</p>
     <h2>No warranty</h2>
     <p>Content is provided as is, without warranty of any kind. The author is not liable for decisions made from it.</p>
   </div>
