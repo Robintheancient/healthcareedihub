@@ -1,0 +1,33 @@
+---
+// Signed-in member's page: details, sign out, delete. Kept out of search results and the sitemap.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
+import { u } from '../lib/url';
+---
+<Base title="My account" description="Your HealthcareEDIHub member account: your details, member content, sign out and account deletion." crumbs={[{ name: 'My account', path: '/account/' }]} noindex>
+  <div class="page" id="account" data-sign-in={u('/sign-in/')} data-home={u('/')}>
+    <h1>My account</h1>
+    {SITE.accountsApi ? <>
+      <p id="account-loading" role="status">Loading your account.</p>
+      <noscript><p>This page needs JavaScript.</p></noscript>
+      <div id="account-details" hidden>
+        <dl class="account-dl">
+          <dt>Name</dt><dd data-member="name"></dd>
+          <dt>Email</dt><dd data-member="email"></dd>
+          <dt>Member since</dt><dd data-member="since"></dd>
+        </dl>
+        <p><a class="btn primary" href={u('/library/')}>Premium Library</a><a class="btn outline" href={u('/courses/')}>Courses</a></p>
+        <p><button type="button" class="btn outline" id="sign-out">Sign out</button></p>
+        <h2>Delete my account</h2>
+        <p>This removes your name, email and sign-in history from our database right away. Backup copies expire within 35 days.</p>
+        <details class="account-delete">
+          <summary>Continue to delete</summary>
+          <p>This cannot be undone.</p>
+          <button type="button" class="btn danger" id="delete-account">Yes, delete it</button>
+        </details>
+      </div>
+      <p id="account-deleted" role="status" tabindex="-1" hidden>Your account is deleted and you are signed out.</p>
+      <p class="contact-error" id="account-error" role="alert" hidden></p>
+    </> : <p class="lede">Member sign-in opens shortly.</p>}
+  </div>
+</Base>

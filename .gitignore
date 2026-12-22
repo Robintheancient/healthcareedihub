@@ -1,5 +1,7 @@
 node_modules/
 dist/
+accounts/build/
+accounts/function.zip
 .astro/
 .env
 .env.*

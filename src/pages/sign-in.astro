@@ -1,0 +1,28 @@
+---
+// Google sign-in / registration. One button does both. Kept out of search results and the sitemap.
+import Base from '../layouts/Base.astro';
+import GoogleButton from '../components/GoogleButton.astro';
+import { SITE } from '../config';
+import { u } from '../lib/url';
+---
+<Base title="Sign in or join" description="Sign in or create a free HealthcareEDIHub account with Gmail to open the Premium Library and courses." crumbs={[{ name: 'Sign in', path: '/sign-in/' }]} noindex>
+  <div class="page">
+    <h1>Sign in or join</h1>
+    {SITE.accountsApi ? <>
+      <p class="lede">Use your Gmail account (an address ending in @gmail.com) to open the Premium Library and courses. New here? The same button creates your free account.</p>
+      <p class="contact-error" id="sign-in-error" role="alert" hidden></p>
+      <section class="member">
+        <GoogleButton returnTo="/library/" />
+        <p class="signup-note">By continuing you agree to the <a href={u('/terms/#accounts')}>terms of use</a> and confirm you are at least 18. The <a href={u('/privacy/#accounts')}>privacy policy</a> explains what we store.</p>
+      </section>
+      <h2>What we get from Google</h2>
+      <ul>
+        <li>Your name and email address, so we can recognize your account.</li>
+        <li>Never your password, and no access to your Gmail, contacts or files.</li>
+        <li>Joining does not sign you up for emails.</li>
+      </ul>
+    </> : <p class="lede">Member sign-in opens shortly.</p>}
+    <h2>No account needed</h2>
+    <p>The <a href={u('/free/')}>free resources</a>, <a href={u('/research/')}>research</a> and <a href={u('/book/#readers')}>book companions</a> are open to everyone.</p>
+  </div>
+</Base>

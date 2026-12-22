@@ -26,6 +26,7 @@ npm run build && npm run check:links
 | `src/content/*.html` + `src/styles/chapters/*.css` | Imported book chapters (generated, see below) |
 | `scripts/import_chapter.py` | Imports a reviewed chapter HTML and strips editorial notes, `[VERIFY]` tags and draft sections |
 | `scripts/check-dist.mjs` | CI gate: one H1, title, description, canonical, no editorial tags, no third-party scripts, every internal link and #anchor resolves |
+| `accounts/` | Member accounts service (Google sign-in, member table, private premium files) on AWS. Setup steps in `accounts/README.md` |
 | `scripts/requirements.txt` | Python deps for the local chapter import (`pip install -r scripts/requirements.txt`) |
 
 ## Content rules (this repo is public)
@@ -42,6 +43,9 @@ npm run build && npm run check:links
 - **Google Analytics 4** (since 2026-12-12): `SITE.gaId` in `src/config.ts` (empty string turns it off). Loaded from first-party `public/js/ga.js` (CSP allows only Google's tag and collection hosts); Google signals and ad personalization off; skipped for Global Privacy Control and for the opt-out button on /privacy/. Disclosed on the Privacy page.
 - **Companions hold Q&As and answer keys only.** No chapter text (KDP Select exclusivity) and no QA/UAT test tables (paid course material).
 - **Rebuild companions in one run** when chapters are frozen: `python3 scripts/build_companions.py <project-files folder>` (default `/mnt/project-files`) then `npm run build`.
+
+- **Member accounts** (December 2026): free pages never need an account. `SITE.accountsApi` in `src/config.ts` is the on/off switch for every sign-in link, the member lists and the matching Privacy and Terms sections.
+- **Premium files never go in this repo or in the site build.** Anything here is public. They go in the private S3 bucket.
 
 ## Custom domain: healthcareedihub.com
 

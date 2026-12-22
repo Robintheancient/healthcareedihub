@@ -650,3 +650,23 @@ details.video-chapters li { break-inside: avoid; margin: 0 0 4px; font-size: 15p
 details.video-chapters a { text-decoration: none; color: var(--ink); }
 details.video-chapters a:hover .vc-name, details.video-chapters a:hover { text-decoration: underline; }
 .vc-time { display: inline-block; min-width: 3.2em; font: 700 13px var(--font-mono); color: var(--a); }
+
+/* Member accounts (Google sign-in) */
+.member { margin: 26px 0; border: 1px solid var(--line); border-top: 4px solid var(--navy); border-radius: 0 0 12px 12px; padding: 18px 20px; background: var(--wash); }
+.page .member h2 { margin: 0 0 8px; font-size: 22px; }
+.member p { margin: 0 0 12px; } .member p:last-child { margin-bottom: 0; }
+.site a.btn-google { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 46px; padding: 0 18px; border: 1px solid #747775; border-radius: 8px; background: #fff; color: #1f1f1f; font: 600 16px/1 var(--font-head); text-decoration: none; }
+.site a.btn-google:hover { background: #f4f6f8; color: #1f1f1f; }
+/* The sign-in link makes the menu wider: wrap the tagline so the two never touch */
+@media (min-width: 1140px) and (max-width: 1400px) { .site-header:has(.nav-account) .brand-tagline { white-space: normal; line-height: 1.25; max-width: 210px; } }
+@media (min-width: 1140px) and (max-width: 1200px) { .site-header:has(.nav-account) .wordmark { font-size: 23px; } }
+.member .signup-note { margin-top: 12px; }
+.member-list { list-style: none; margin: 0; padding: 0; }
+.member-list li { padding: 12px 0; border-top: 1px solid var(--line); }
+.member-list a { font: 700 18px/1.3 var(--font-head); }
+.member-list p { margin: 4px 0 0; }
+.account-dl { display: grid; grid-template-columns: max-content 1fr; gap: 8px 20px; margin: 18px 0 24px; }
+.account-dl dt { font-weight: 700; } .account-dl dd { margin: 0; overflow-wrap: anywhere; }
+button.btn { cursor: pointer; } button.btn.outline { background: #fff; }
+.btn.danger { background: var(--bad); color: #fff; border: 0; min-height: 44px; }
+.account-delete summary { cursor: pointer; color: var(--bad); font-weight: 700; padding: 10px 0; }

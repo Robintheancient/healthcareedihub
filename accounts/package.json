@@ -1,0 +1,23 @@
+{
+  "name": "healthcareedihub-accounts",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "build": "esbuild src/index.mjs --bundle --platform=node --target=node24 --format=cjs --minify --legal-comments=none --outfile=build/index.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1195.0",
+    "@aws-sdk/client-s3": "^3.1195.0",
+    "@aws-sdk/client-ssm": "^3.1195.0",
+    "@aws-sdk/lib-dynamodb": "^3.1195.0",
+    "@aws-sdk/s3-request-presigner": "^3.1195.0",
+    "jose": "^6.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}
