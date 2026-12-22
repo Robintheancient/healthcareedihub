@@ -12,12 +12,12 @@ const ld = [{
   publisher: { '@type': 'Organization', name: SITE.owner },
 }];
 ---
-<Base privatePage title="EDI File Checker for X12 Files" description="Free EDI file checker. Paste an X12 file to see one segment per line and find wrong counts and control numbers. Runs in your browser; nothing is sent."
+<Base privatePage title="EDI File Checker for X12 Files" description="Free EDI file checker. Paste an X12 file to see one segment per line and find wrong counts, control numbers and claim totals. Nothing leaves your browser."
   crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'EDI file checker', path: '/free/edi-file-checker/' }]} jsonLd={ld}>
   <div class="page">
     <div class="kicker">Free · no sign-in</div>
     <h1>EDI file checker</h1>
-    <p class="lede">Paste an X12 file to see it one segment per line, with any wrong segment counts or control numbers that don't match pointed out.</p>
+    <p class="lede">Paste an X12 file to see it one segment per line, with wrong counts, control numbers that don't match and claim totals that don't add up pointed out.</p>
 
     <div class="notice warn" id="edi-rule"><b>Use test data only.</b> Don't paste real patient, member or claim data, even though this page keeps the file on your device.</div>
     <ul class="edi-promise">
@@ -38,10 +38,10 @@ const ld = [{
         </div>
       </fieldset>
     </form>
-    <p class="search-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">a sample with mistakes</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
+    <p class="search-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">wrong counts</button>, <button type="button" class="code-eg" data-sample="claim">a claim that doesn't add up</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
     <div class="edi-scope" id="edi-scope">
-      <p class="yes"><b>Checks the structure</b>Segment and group counts, control numbers, missing or misplaced envelope segments, and the ISA length.</p>
-      <p class="no"><b>Does not check the content</b>Whether line charges add up to the claim total, or whether segments and elements required by the 5010 guides are missing.</p>
+      <p class="yes"><b>Checks the structure and the math</b>Counts, control numbers, envelope segments and ISA length. In an 837, line charges against the claim total. In an 835, billed amounts, adjustments and payments.</p>
+      <p class="no"><b>Does not check the 5010 guide rules</b>It won't tell you that a required segment or element is missing, or that a code is wrong.</p>
     </div>
     <noscript><p class="notice">The checker needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
 
@@ -67,15 +67,20 @@ const ld = [{
       ['Control numbers', 'SE02 matches ST02, GE02 matches GS06, and IEA02 matches ISA13. Repeated numbers are pointed out too.'],
       ['Envelopes', 'Every ISA, GS and ST has its closing IEA, GE and SE, in the right order.'],
       ['ISA length', 'The ISA segment is exactly 106 characters. Copying from an email often drops its padding spaces.'],
+      ['Claim total (837)', 'The claim total (CLM02) equals the sum of its service line charges. Works for professional, institutional and dental claims.'],
+      ['Line and claim payment (835)', 'Billed minus adjustments (CAS) equals paid, for each service line and each claim. Claims paid without service lines are checked at claim level only.'],
+      ['Payment total (835)', 'The payment (BPR02) equals all claim payments minus the provider-level adjustments (PLB).'],
     ]} />
 
     <h2>What it does not check</h2>
-    <p>A clean result means the envelopes add up. It does not mean a health plan will accept the file. These need other tools:</p>
+    <p>A clean result means the envelopes and dollar amounts add up. It does not mean a health plan will accept the file. These need other tools:</p>
     <ul>
-      <li><b>Balancing.</b> It does not add up the service line charges and compare them with the claim total, or balance payments in an 835.</li>
+      <li><b>Other insurance on an 837.</b> It does not balance what another plan already paid.</li>
       <li><b>Required segments and elements.</b> Apart from the envelope segments, it does not know what the 5010 guide for each transaction requires, so it will not tell you that one is missing.</li>
       <li><b>Values.</b> It does not check codes, dates, IDs or a plan's own companion guide rules.</li>
     </ul>
+
+    <p class="meta">Balancing sources: CMS, <a href="https://cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c22_remit_phase3_apr24-03_r2.pdf">Medicare Claims Processing Manual, Chapter 22 (remittance advice)</a>; CGS Medicare, <a href="https://cgsmedicare.com/pdf/edi/277CA_999_dental.pdf">claim rejection edits</a>.</p>
 
     <h2>How your file stays private</h2>
     <ul>

@@ -94,3 +94,48 @@ test('a large file is quick', () => {
   assert.equal(check(file(g)).ok, true);
   assert.ok(Date.now() - t < 5000);
 });
+
+// ---- Balancing ----
+const wrap = (type, body) => file([isa(), 'GS*HC*A*B*20261222*0900*101*X*V', `ST*${type}*0001`, ...body, `SE*${body.length + 2}*0001`, 'GE*1*101', 'IEA*1*000000101']);
+const run = (type, ...body) => check(wrap(type, body));
+
+test('837: claim total against line charges', () => {
+  for (const [a, b] of [['SV1*HC:X*0.1', 'SV1*HC:X*.2'], ['SV2*0300*HC:X*0.10', 'SV2*0301*HC:X*0.20'], ['SV3*AD:X*0.1', 'SV3*AD:X*0.20']]) {
+    const r = run('837', 'HL*1**20*1', 'CLM*A*0.3', 'LX*1', a, 'LX*2', b);
+    assert.deepEqual(titles(r), []);
+    assert.equal(r.balanced.claims, 1);
+  }
+  const r = run('837', 'CLM*A*250', 'LX*1', 'SV1*HC:X*200', 'LX*2', 'SV1*HC:X*40', 'CLM*B*0', 'LX*1', 'SV1*HC:X*0');
+  assert.deepEqual(titles(r), ['error:4:The claim total does not match its line charges']);
+  assert.match(r.issues[0].detail, /250\.00.*2 service lines add up to 240\.00.*difference is 10\.00/);
+  assert.equal(r.balanced.claims, 2);
+});
+test('837: other-payer amounts and adjustments do not count as charges', () => {
+  assert.deepEqual(titles(run('837', 'CLM*A*100', 'SBR*P*18', 'CAS*CO*45*10', 'AMT*D*80', 'LX*1', 'SV1*HC:X*100', 'SVD*P*80*HC:X**1', 'CAS*CO*45*20', 'HL*2*1*22*0', 'CLM*B*5', 'LX*1', 'SV1*HC:X*5')), []);
+});
+test('837: no lines, or an amount that is not a number', () => {
+  assert.deepEqual(titles(run('837', 'CLM*A*100')), ['warn:4:This claim has no service lines']);
+  assert.deepEqual(titles(run('837', 'CLM*A*$100', 'LX*1', 'SV1*HC:X*5')), ['error:4:CLM02 is not a dollar amount']);
+  assert.deepEqual(titles(run('837', 'CLM*A*100', 'LX*1', 'SV1*HC:X')), ['error:6:SV102 is not a dollar amount']);
+});
+test('835: balanced payments of every shape', () => {
+  // Line and claim adjustments, a claim without lines, a reversal, and provider-level adjustments both ways.
+  assert.deepEqual(titles(run('835', 'BPR*I*175*C*ACH', 'LX*1',
+    'CLP*A*1*200*120*30*12*X', 'CAS*PR*1*10', 'SVC*HC:X*150*100', 'CAS*CO*45*30**253*10', 'CAS*PR*2*10', 'SVC*HC:X*50*30', 'CAS*CO*45*20',
+    'CLP*B*1*1000*100*0*12*Y', 'CAS*CO*45*900', 'CLP*C*22*-100*-60', 'CAS*CO*45*-40', 'PLB*1*20261231*WO:Z*5*L6*-20')), []);
+  // Notice with no payment: the balance is carried forward.
+  assert.deepEqual(titles(run('835', 'BPR*H*0*C*NON', 'LX*1', 'CLP*A*22*-100*-60', 'CAS*CO*45*-40', 'PLB*1*20261231*FB:Z*-60')), []);
+  assert.deepEqual(titles(run('835', 'BPR*H*0*C*NON', 'LX*1', 'CLP*A*4*100*0', 'SVC*HC:X*100*0', 'CAS*CO*197*100')), []);
+});
+test('835: each level that is off', () => {
+  assert.deepEqual(titles(run('835', 'BPR*I*80*C*ACH', 'CLP*A*1*100*80', 'SVC*HC:X*100*80', 'CAS*CO*45*10')), ['error:5:This claim payment does not balance', 'error:6:This service line does not balance']);
+  assert.deepEqual(titles(run('835', 'BPR*I*80*C*ACH', 'CLP*A*1*100*80', 'CAS*CO*45*10')), ['error:5:This claim payment does not balance']);
+  const r = run('835', 'BPR*I*80*C*ACH', 'CLP*A*1*100*80', 'CAS*CO*45*20', 'PLB*1*20261231*WO*5');
+  assert.deepEqual(titles(r), ['error:4:The payment total does not balance']);
+  assert.match(r.issues[0].detail, /80\.00 minus provider-level adjustments 5\.00 is 75\.00/);
+});
+test('balancing is skipped where it does not apply', () => {
+  const cut = check(good()[0] + '~GS*HP*A*B*20261222*0900*101*X*V~ST*835*0001~BPR*I*80*C*ACH~CLP*A*1*100*80~');
+  assert.ok(!titles(cut).some((t) => /balance/.test(t)));
+  assert.deepEqual(titles(run('278', 'SV1*HC:X*5', 'CLM*A*100')), []);
+});

@@ -55,8 +55,10 @@
     var bad = r.issues.filter(function (x) { return x.sev === 'error'; }).length, warn = r.issues.length - bad;
     var also = warn ? ', and ' + EdiCheck.plural(warn, 'thing') + ' to look at' : '';
     if (bad) say(EdiCheck.plural(bad, 'problem') + ' found' + also + '.', 'is-bad');
-    else if (warn) say('No counts or control numbers are wrong. ' + EdiCheck.plural(warn, 'thing') + ' to look at.', 'is-warn');
-    else say('All counts and control numbers match. Charges and required segments were not checked.', 'is-ok');
+    else {
+      var sums = r.balanced.claims || r.balanced.payments;
+      say((sums ? 'All counts and control numbers match, and the dollar amounts balance.' : 'All counts and control numbers match.') + (warn ? ' ' + EdiCheck.plural(warn, 'thing') + ' to look at.' : '') + ' Required segments were not checked.', warn ? 'is-warn' : 'is-ok');
+    }
 
     r.issues.slice(0, MAX_ISSUES).forEach(function (x) {
       var li = node('li', 'is-' + x.sev);
@@ -78,6 +80,7 @@
     fact('Interchanges (ISA)', String(r.totals.isa));
     fact('Groups (GS)', String(r.totals.gs));
     fact('Transactions (ST)', r.totals.st + (types.length ? ': ' + types.slice(0, 6).join(', ') : ''));
+    if (r.types.$837 || r.types.$835) fact('Balancing checked', EdiCheck.plural(r.balanced.claims, 'claim') + (r.types.$835 ? ', ' + EdiCheck.plural(r.balanced.payments, 'payment') : ''));
     fact('Separators', 'element ' + EdiCheck.show(r.d.sep) + '  component ' + (r.d.comp ? EdiCheck.show(r.d.comp) : 'unknown') + '  segment end ' + EdiCheck.show(r.d.term));
     drawLines();
     out.hidden = false;
@@ -115,6 +118,17 @@
       .concat(set('0001', 12), set('0002', bad ? 11 : 12), ['GE*2*101', 'IEA*1*' + (bad ? '000000110' : '000000101')]).join('~') + '~';
   }
 
+  // A made-up professional claim (837P). The claim total says 250, but its two lines are 200 and 40.
+  function claimSample() {
+    return ['ISA*00*' + pad('', 10) + '*00*' + pad('', 10) + '*ZZ*' + pad('TESTCLINIC', 15) + '*ZZ*' + pad('TESTPLAN', 15) + '*261222*0900*^*00501*000000102*0*T*:',
+      'GS*HC*TESTCLINIC*TESTPLAN*20261222*0900*102*X*005010X222A1', 'ST*837*0001*005010X222A1', 'BHT*0019*00*CLAIM0001*20261222*0900*CH',
+      'NM1*41*2*EXAMPLE CLINIC*****46*TESTCLINIC', 'PER*IC*TEST DESK*TE*5555550100', 'NM1*40*2*EXAMPLE HEALTH PLAN*****46*TESTPLAN',
+      'HL*1**20*1', 'NM1*85*2*EXAMPLE CLINIC*****XX*1234567893', 'N3*100 TEST ST', 'N4*AUSTIN*TX*787010000', 'REF*EI*000000000',
+      'HL*2*1*22*0', 'SBR*P*18*******CI', 'NM1*IL*1*SAMPLE*PAT****MI*TEST00001', 'N3*200 TEST ST', 'N4*AUSTIN*TX*787010000', 'DMG*D8*19800101*F', 'NM1*PR*2*EXAMPLE HEALTH PLAN*****PI*TESTPLAN',
+      'CLM*TESTCLAIM1*250***11:B:1*Y*A*Y*Y', 'HI*ABK:Z0000', 'LX*1', 'SV1*HC:G0438*200*UN*1***1', 'DTP*472*D8*20261222', 'LX*2', 'SV1*HC:J3420*40*UN*1***1', 'DTP*472*D8*20261222',
+      'SE*26*0001', 'GE*1*102', 'IEA*1*000000102'].join('~') + '~';
+  }
+
   form.addEventListener('submit', function (e) { e.preventDefault(); run++; runCheck(box.value); });
   box.addEventListener('input', function () { run++; if (result) wipeResults(); say(''); });
   file.addEventListener('change', function () { openFile(file.files[0]); });
@@ -122,7 +136,7 @@
   $('edi-prev').addEventListener('click', function () { page--; drawLines(); });
   $('edi-next').addEventListener('click', function () { page++; drawLines(); });
   Array.prototype.forEach.call(document.querySelectorAll('[data-sample]'), function (b) {
-    b.addEventListener('click', function () { run++; box.value = sample(b.getAttribute('data-sample') === 'bad'); runCheck(box.value); });
+    b.addEventListener('click', function () { run++; var kind = b.getAttribute('data-sample'); box.value = kind === 'claim' ? claimSample() : sample(kind === 'bad'); runCheck(box.value); });
   });
   // A file dropped anywhere on the page is read here. Without this, the browser would open it and show its path.
   window.addEventListener('dragover', function (e) { e.preventDefault(); });
