@@ -670,3 +670,12 @@ details.video-chapters a:hover .vc-name, details.video-chapters a:hover { text-d
 button.btn { cursor: pointer; } button.btn.outline { background: #fff; }
 .btn.danger { background: var(--bad); color: #fff; border: 0; min-height: 44px; }
 .account-delete summary { cursor: pointer; color: var(--bad); font-weight: 700; padding: 10px 0; }
+nav.quiz-topics ol { list-style: none; margin: 14px 0 4px; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+nav.quiz-topics a { display: inline-flex; align-items: center; gap: 8px; min-height: 40px; padding: 6px 12px; border: 1.5px solid var(--line); border-radius: 999px; text-decoration: none; color: var(--ink); font-weight: 600; font-size: 15px; background: #fff; }
+nav.quiz-topics a:hover { border-color: var(--a); color: var(--a); }
+.quiz-topic-n { font: 700 12px/1 var(--font-head); background: #eef3f3; color: var(--a); border-radius: 999px; padding: 4px 7px; }
+section.quiz-topic { display: grid; gap: 18px; scroll-margin-top: 16px; }
+section.quiz-topic + section.quiz-topic { margin-top: 18px; padding-top: 22px; border-top: 1px solid var(--line); }
+.page section.quiz-topic h2 { margin: 0; }
+.quiz-topic-k { display: block; font: 700 12px/1 var(--font-head); letter-spacing: .06em; text-transform: uppercase; color: var(--a); margin-bottom: 6px; }
+.quiz-topic-blurb { margin: -10px 0 0; color: var(--soft); }
