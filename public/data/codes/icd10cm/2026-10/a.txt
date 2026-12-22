@@ -1,0 +1,695 @@
+A00	0	Cholera
+A000	1	Cholera due to Vibrio cholerae 01, biovar cholerae
+A001	1	Cholera due to Vibrio cholerae 01, biovar eltor
+A009	1	Cholera, unspecified
+A01	0	Typhoid and paratyphoid fevers
+A010	0	Typhoid fever
+A0100	1	Typhoid fever, unspecified
+A0101	1	Typhoid meningitis
+A0102	1	Typhoid fever with heart involvement
+A0103	1	Typhoid pneumonia
+A0104	1	Typhoid arthritis
+A0105	1	Typhoid osteomyelitis
+A0109	1	Typhoid fever with other complications
+A011	1	Paratyphoid fever A
+A012	1	Paratyphoid fever B
+A013	1	Paratyphoid fever C
+A014	1	Paratyphoid fever, unspecified
+A02	0	Other salmonella infections
+A020	1	Salmonella enteritis
+A021	1	Salmonella sepsis
+A022	0	Localized salmonella infections
+A0220	1	Localized salmonella infection, unspecified
+A0221	1	Salmonella meningitis
+A0222	1	Salmonella pneumonia
+A0223	1	Salmonella arthritis
+A0224	1	Salmonella osteomyelitis
+A0225	1	Salmonella pyelonephritis
+A0229	1	Salmonella with other localized infection
+A028	1	Other specified salmonella infections
+A029	1	Salmonella infection, unspecified
+A03	0	Shigellosis
+A030	1	Shigellosis due to Shigella dysenteriae
+A031	1	Shigellosis due to Shigella flexneri
+A032	1	Shigellosis due to Shigella boydii
+A033	1	Shigellosis due to Shigella sonnei
+A038	1	Other shigellosis
+A039	1	Shigellosis, unspecified
+A04	0	Other bacterial intestinal infections
+A040	1	Enteropathogenic Escherichia coli infection
+A041	1	Enterotoxigenic Escherichia coli infection
+A042	1	Enteroinvasive Escherichia coli infection
+A043	1	Enterohemorrhagic Escherichia coli infection
+A044	1	Other intestinal Escherichia coli infections
+A045	1	Campylobacter enteritis
+A046	1	Enteritis due to Yersinia enterocolitica
+A047	0	Enterocolitis due to Clostridium difficile
+A0471	1	Enterocolitis due to Clostridium difficile, recurrent
+A0472	1	Enterocolitis due to Clostridium difficile, not specified as recurrent
+A048	1	Other specified bacterial intestinal infections
+A049	1	Bacterial intestinal infection, unspecified
+A05	0	Other bacterial foodborne intoxications, not elsewhere classified
+A050	1	Foodborne staphylococcal intoxication
+A051	1	Botulism food poisoning
+A052	1	Foodborne Clostridium perfringens [Clostridium welchii] intoxication
+A053	1	Foodborne Vibrio parahaemolyticus intoxication
+A054	1	Foodborne Bacillus cereus intoxication
+A055	1	Foodborne Vibrio vulnificus intoxication
+A058	1	Other specified bacterial foodborne intoxications
+A059	1	Bacterial foodborne intoxication, unspecified
+A06	0	Amebiasis
+A060	1	Acute amebic dysentery
+A061	1	Chronic intestinal amebiasis
+A062	1	Amebic nondysenteric colitis
+A063	1	Ameboma of intestine
+A064	1	Amebic liver abscess
+A065	1	Amebic lung abscess
+A066	1	Amebic brain abscess
+A067	1	Cutaneous amebiasis
+A068	0	Amebic infection of other sites
+A0681	1	Amebic cystitis
+A0682	1	Other amebic genitourinary infections
+A0689	1	Other amebic infections
+A069	1	Amebiasis, unspecified
+A07	0	Other protozoal intestinal diseases
+A070	1	Balantidiasis
+A071	1	Giardiasis [lambliasis]
+A072	1	Cryptosporidiosis
+A073	1	Isosporiasis
+A074	1	Cyclosporiasis
+A078	1	Other specified protozoal intestinal diseases
+A079	1	Protozoal intestinal disease, unspecified
+A08	0	Viral and other specified intestinal infections
+A080	1	Rotaviral enteritis
+A081	0	Acute gastroenteropathy due to Norwalk agent and other small round viruses
+A0811	1	Acute gastroenteropathy due to Norwalk agent
+A0819	1	Acute gastroenteropathy due to other small round viruses
+A082	1	Adenoviral enteritis
+A083	0	Other viral enteritis
+A0831	1	Calicivirus enteritis
+A0832	1	Astrovirus enteritis
+A0839	1	Other viral enteritis
+A084	1	Viral intestinal infection, unspecified
+A088	1	Other specified intestinal infections
+A09	1	Infectious gastroenteritis and colitis, unspecified
+A15	0	Respiratory tuberculosis
+A150	1	Tuberculosis of lung
+A154	1	Tuberculosis of intrathoracic lymph nodes
+A155	1	Tuberculosis of larynx, trachea and bronchus
+A156	1	Tuberculous pleurisy
+A157	1	Primary respiratory tuberculosis
+A158	1	Other respiratory tuberculosis
+A159	1	Respiratory tuberculosis unspecified
+A17	0	Tuberculosis of nervous system
+A170	1	Tuberculous meningitis
+A171	1	Meningeal tuberculoma
+A178	0	Other tuberculosis of nervous system
+A1781	1	Tuberculoma of brain and spinal cord
+A1782	1	Tuberculous meningoencephalitis
+A1783	1	Tuberculous neuritis
+A1789	1	Other tuberculosis of nervous system
+A179	1	Tuberculosis of nervous system, unspecified
+A18	0	Tuberculosis of other organs
+A180	0	Tuberculosis of bones and joints
+A1801	1	Tuberculosis of spine
+A1802	1	Tuberculous arthritis of other joints
+A1803	1	Tuberculosis of other bones
+A1809	1	Other musculoskeletal tuberculosis
+A181	0	Tuberculosis of genitourinary system
+A1810	1	Tuberculosis of genitourinary system, unspecified
+A1811	1	Tuberculosis of kidney and ureter
+A1812	1	Tuberculosis of bladder
+A1813	1	Tuberculosis of other urinary organs
+A1814	1	Tuberculosis of prostate
+A1815	1	Tuberculosis of other male genital organs
+A1816	1	Tuberculosis of cervix
+A1817	1	Tuberculous female pelvic inflammatory disease
+A1818	1	Tuberculosis of other female genital organs
+A182	1	Tuberculous peripheral lymphadenopathy
+A183	0	Tuberculosis of intestines, peritoneum and mesenteric glands
+A1831	1	Tuberculous peritonitis
+A1832	1	Tuberculous enteritis
+A1839	1	Retroperitoneal tuberculosis
+A184	1	Tuberculosis of skin and subcutaneous tissue
+A185	0	Tuberculosis of eye
+A1850	1	Tuberculosis of eye, unspecified
+A1851	1	Tuberculous episcleritis
+A1852	1	Tuberculous keratitis
+A1853	1	Tuberculous chorioretinitis
+A1854	1	Tuberculous iridocyclitis
+A1859	1	Other tuberculosis of eye
+A186	1	Tuberculosis of (inner) (middle) ear
+A187	1	Tuberculosis of adrenal glands
+A188	0	Tuberculosis of other specified organs
+A1881	1	Tuberculosis of thyroid gland
+A1882	1	Tuberculosis of other endocrine glands
+A1883	1	Tuberculosis of digestive tract organs, not elsewhere classified
+A1884	1	Tuberculosis of heart
+A1885	1	Tuberculosis of spleen
+A1889	1	Tuberculosis of other sites
+A19	0	Miliary tuberculosis
+A190	1	Acute miliary tuberculosis of a single specified site
+A191	1	Acute miliary tuberculosis of multiple sites
+A192	1	Acute miliary tuberculosis, unspecified
+A198	1	Other miliary tuberculosis
+A199	1	Miliary tuberculosis, unspecified
+A20	0	Plague
+A200	1	Bubonic plague
+A201	1	Cellulocutaneous plague
+A202	1	Pneumonic plague
+A203	1	Plague meningitis
+A207	1	Septicemic plague
+A208	1	Other forms of plague
+A209	1	Plague, unspecified
+A21	0	Tularemia
+A210	1	Ulceroglandular tularemia
+A211	1	Oculoglandular tularemia
+A212	1	Pulmonary tularemia
+A213	1	Gastrointestinal tularemia
+A217	1	Generalized tularemia
+A218	1	Other forms of tularemia
+A219	1	Tularemia, unspecified
+A22	0	Anthrax
+A220	1	Cutaneous anthrax
+A221	1	Pulmonary anthrax
+A222	1	Gastrointestinal anthrax
+A227	1	Anthrax sepsis
+A228	1	Other forms of anthrax
+A229	1	Anthrax, unspecified
+A23	0	Brucellosis
+A230	1	Brucellosis due to Brucella melitensis
+A231	1	Brucellosis due to Brucella abortus
+A232	1	Brucellosis due to Brucella suis
+A233	1	Brucellosis due to Brucella canis
+A238	1	Other brucellosis
+A239	1	Brucellosis, unspecified
+A24	0	Glanders and melioidosis
+A240	1	Glanders
+A241	1	Acute and fulminating melioidosis
+A242	1	Subacute and chronic melioidosis
+A243	1	Other melioidosis
+A249	1	Melioidosis, unspecified
+A25	0	Rat-bite fevers
+A250	1	Spirillosis
+A251	1	Streptobacillosis
+A259	1	Rat-bite fever, unspecified
+A26	0	Erysipeloid
+A260	1	Cutaneous erysipeloid
+A267	1	Erysipelothrix sepsis
+A268	1	Other forms of erysipeloid
+A269	1	Erysipeloid, unspecified
+A27	0	Leptospirosis
+A270	1	Leptospirosis icterohemorrhagica
+A278	0	Other forms of leptospirosis
+A2781	1	Aseptic meningitis in leptospirosis
+A2789	1	Other forms of leptospirosis
+A279	1	Leptospirosis, unspecified
+A28	0	Other zoonotic bacterial diseases, not elsewhere classified
+A280	1	Pasteurellosis
+A281	1	Cat-scratch disease
+A282	1	Extraintestinal yersiniosis
+A288	1	Other specified zoonotic bacterial diseases, not elsewhere classified
+A289	1	Zoonotic bacterial disease, unspecified
+A30	0	Leprosy [Hansen's disease]
+A300	1	Indeterminate leprosy
+A301	1	Tuberculoid leprosy
+A302	1	Borderline tuberculoid leprosy
+A303	1	Borderline leprosy
+A304	1	Borderline lepromatous leprosy
+A305	1	Lepromatous leprosy
+A308	1	Other forms of leprosy
+A309	1	Leprosy, unspecified
+A31	0	Infection due to other mycobacteria
+A310	1	Pulmonary mycobacterial infection
+A311	1	Cutaneous mycobacterial infection
+A312	1	Disseminated mycobacterium avium-intracellulare complex (DMAC)
+A318	1	Other mycobacterial infections
+A319	1	Mycobacterial infection, unspecified
+A32	0	Listeriosis
+A320	1	Cutaneous listeriosis
+A321	0	Listerial meningitis and meningoencephalitis
+A3211	1	Listerial meningitis
+A3212	1	Listerial meningoencephalitis
+A327	1	Listerial sepsis
+A328	0	Other forms of listeriosis
+A3281	1	Oculoglandular listeriosis
+A3282	1	Listerial endocarditis
+A3289	1	Other forms of listeriosis
+A329	1	Listeriosis, unspecified
+A33	1	Tetanus neonatorum
+A34	1	Obstetrical tetanus
+A35	1	Other tetanus
+A36	0	Diphtheria
+A360	1	Pharyngeal diphtheria
+A361	1	Nasopharyngeal diphtheria
+A362	1	Laryngeal diphtheria
+A363	1	Cutaneous diphtheria
+A368	0	Other diphtheria
+A3681	1	Diphtheritic cardiomyopathy
+A3682	1	Diphtheritic radiculomyelitis
+A3683	1	Diphtheritic polyneuritis
+A3684	1	Diphtheritic tubulo-interstitial nephropathy
+A3685	1	Diphtheritic cystitis
+A3686	1	Diphtheritic conjunctivitis
+A3689	1	Other diphtheritic complications
+A369	1	Diphtheria, unspecified
+A37	0	Whooping cough
+A370	0	Whooping cough due to Bordetella pertussis
+A3700	1	Whooping cough due to Bordetella pertussis without pneumonia
+A3701	1	Whooping cough due to Bordetella pertussis with pneumonia
+A371	0	Whooping cough due to Bordetella parapertussis
+A3710	1	Whooping cough due to Bordetella parapertussis without pneumonia
+A3711	1	Whooping cough due to Bordetella parapertussis with pneumonia
+A378	0	Whooping cough due to other Bordetella species
+A3780	1	Whooping cough due to other Bordetella species without pneumonia
+A3781	1	Whooping cough due to other Bordetella species with pneumonia
+A379	0	Whooping cough, unspecified species
+A3790	1	Whooping cough, unspecified species without pneumonia
+A3791	1	Whooping cough, unspecified species with pneumonia
+A38	0	Scarlet fever
+A380	1	Scarlet fever with otitis media
+A381	1	Scarlet fever with myocarditis
+A388	1	Scarlet fever with other complications
+A389	1	Scarlet fever, uncomplicated
+A39	0	Meningococcal infection
+A390	1	Meningococcal meningitis
+A391	1	Waterhouse-Friderichsen syndrome
+A392	1	Acute meningococcemia
+A393	1	Chronic meningococcemia
+A394	1	Meningococcemia, unspecified
+A395	0	Meningococcal heart disease
+A3950	1	Meningococcal carditis, unspecified
+A3951	1	Meningococcal endocarditis
+A3952	1	Meningococcal myocarditis
+A3953	1	Meningococcal pericarditis
+A398	0	Other meningococcal infections
+A3981	1	Meningococcal encephalitis
+A3982	1	Meningococcal retrobulbar neuritis
+A3983	1	Meningococcal arthritis
+A3984	1	Postmeningococcal arthritis
+A3989	1	Other meningococcal infections
+A399	1	Meningococcal infection, unspecified
+A40	0	Streptococcal sepsis
+A400	1	Sepsis due to streptococcus, group A
+A401	1	Sepsis due to streptococcus, group B
+A403	1	Sepsis due to Streptococcus pneumoniae
+A408	1	Other streptococcal sepsis
+A409	1	Streptococcal sepsis, unspecified
+A41	0	Other sepsis
+A410	0	Sepsis due to Staphylococcus aureus
+A4101	1	Sepsis due to Methicillin susceptible Staphylococcus aureus
+A4102	1	Sepsis due to Methicillin resistant Staphylococcus aureus
+A411	1	Sepsis due to other specified staphylococcus
+A412	1	Sepsis due to unspecified staphylococcus
+A413	1	Sepsis due to Hemophilus influenzae
+A414	1	Sepsis due to anaerobes
+A415	0	Sepsis due to other Gram-negative organisms
+A4150	1	Gram-negative sepsis, unspecified
+A4151	1	Sepsis due to Escherichia coli [E. coli]
+A4152	1	Sepsis due to Pseudomonas
+A4153	1	Sepsis due to Serratia
+A4154	1	Sepsis due to Acinetobacter baumannii
+A4159	1	Other Gram-negative sepsis
+A418	0	Other specified sepsis
+A4181	1	Sepsis due to Enterococcus
+A4189	1	Other specified sepsis
+A419	1	Sepsis, unspecified organism
+A42	0	Actinomycosis
+A420	1	Pulmonary actinomycosis
+A421	1	Abdominal actinomycosis
+A422	1	Cervicofacial actinomycosis
+A427	1	Actinomycotic sepsis
+A428	0	Other forms of actinomycosis
+A4281	1	Actinomycotic meningitis
+A4282	1	Actinomycotic encephalitis
+A4289	1	Other forms of actinomycosis
+A429	1	Actinomycosis, unspecified
+A43	0	Nocardiosis
+A430	1	Pulmonary nocardiosis
+A431	1	Cutaneous nocardiosis
+A438	1	Other forms of nocardiosis
+A439	1	Nocardiosis, unspecified
+A44	0	Bartonellosis
+A440	1	Systemic bartonellosis
+A441	1	Cutaneous and mucocutaneous bartonellosis
+A448	1	Other forms of bartonellosis
+A449	1	Bartonellosis, unspecified
+A46	1	Erysipelas
+A48	0	Other bacterial diseases, not elsewhere classified
+A480	1	Gas gangrene
+A481	1	Legionnaires' disease
+A482	1	Nonpneumonic Legionnaires' disease [Pontiac fever]
+A483	1	Toxic shock syndrome
+A484	1	Brazilian purpuric fever
+A485	0	Other specified botulism
+A4851	1	Infant botulism
+A4852	1	Wound botulism
+A488	1	Other specified bacterial diseases
+A49	0	Bacterial infection of unspecified site
+A490	0	Staphylococcal infection, unspecified site
+A4901	1	Methicillin susceptible Staphylococcus aureus infection, unspecified site
+A4902	1	Methicillin resistant Staphylococcus aureus infection, unspecified site
+A491	1	Streptococcal infection, unspecified site
+A492	1	Hemophilus influenzae infection, unspecified site
+A493	1	Mycoplasma infection, unspecified site
+A498	1	Other bacterial infections of unspecified site
+A499	1	Bacterial infection, unspecified
+A50	0	Congenital syphilis
+A500	0	Early congenital syphilis, symptomatic
+A5001	1	Early congenital syphilitic oculopathy
+A5002	1	Early congenital syphilitic osteochondropathy
+A5003	1	Early congenital syphilitic pharyngitis
+A5004	1	Early congenital syphilitic pneumonia
+A5005	1	Early congenital syphilitic rhinitis
+A5006	1	Early cutaneous congenital syphilis
+A5007	1	Early mucocutaneous congenital syphilis
+A5008	1	Early visceral congenital syphilis
+A5009	1	Other early congenital syphilis, symptomatic
+A501	1	Early congenital syphilis, latent
+A502	1	Early congenital syphilis, unspecified
+A503	0	Late congenital syphilitic oculopathy
+A5030	1	Late congenital syphilitic oculopathy, unspecified
+A5031	1	Late congenital syphilitic interstitial keratitis
+A5032	1	Late congenital syphilitic chorioretinitis
+A5039	1	Other late congenital syphilitic oculopathy
+A504	0	Late congenital neurosyphilis [juvenile neurosyphilis]
+A5040	1	Late congenital neurosyphilis, unspecified
+A5041	1	Late congenital syphilitic meningitis
+A5042	1	Late congenital syphilitic encephalitis
+A5043	1	Late congenital syphilitic polyneuropathy
+A5044	1	Late congenital syphilitic optic nerve atrophy
+A5045	1	Juvenile general paresis
+A5049	1	Other late congenital neurosyphilis
+A505	0	Other late congenital syphilis, symptomatic
+A5051	1	Clutton's joints
+A5052	1	Hutchinson's teeth
+A5053	1	Hutchinson's triad
+A5054	1	Late congenital cardiovascular syphilis
+A5055	1	Late congenital syphilitic arthropathy
+A5056	1	Late congenital syphilitic osteochondropathy
+A5057	1	Syphilitic saddle nose
+A5059	1	Other late congenital syphilis, symptomatic
+A506	1	Late congenital syphilis, latent
+A507	1	Late congenital syphilis, unspecified
+A509	1	Congenital syphilis, unspecified
+A51	0	Early syphilis
+A510	1	Primary genital syphilis
+A511	1	Primary anal syphilis
+A512	1	Primary syphilis of other sites
+A513	0	Secondary syphilis of skin and mucous membranes
+A5131	1	Condyloma latum
+A5132	1	Syphilitic alopecia
+A5139	1	Other secondary syphilis of skin
+A514	0	Other secondary syphilis
+A5141	1	Secondary syphilitic meningitis
+A5142	1	Secondary syphilitic female pelvic disease
+A5143	1	Secondary syphilitic oculopathy
+A5144	1	Secondary syphilitic nephritis
+A5145	1	Secondary syphilitic hepatitis
+A5146	1	Secondary syphilitic osteopathy
+A5149	1	Other secondary syphilitic conditions
+A515	1	Early syphilis, latent
+A519	1	Early syphilis, unspecified
+A52	0	Late syphilis
+A520	0	Cardiovascular and cerebrovascular syphilis
+A5200	1	Cardiovascular syphilis, unspecified
+A5201	1	Syphilitic aneurysm of aorta
+A5202	1	Syphilitic aortitis
+A5203	1	Syphilitic endocarditis
+A5204	1	Syphilitic cerebral arteritis
+A5205	1	Other cerebrovascular syphilis
+A5206	1	Other syphilitic heart involvement
+A5209	1	Other cardiovascular syphilis
+A521	0	Symptomatic neurosyphilis
+A5210	1	Symptomatic neurosyphilis, unspecified
+A5211	1	Tabes dorsalis
+A5212	1	Other cerebrospinal syphilis
+A5213	1	Late syphilitic meningitis
+A5214	1	Late syphilitic encephalitis
+A5215	1	Late syphilitic neuropathy
+A5216	1	Charcot's arthropathy (tabetic)
+A5217	1	General paresis
+A5219	1	Other symptomatic neurosyphilis
+A522	1	Asymptomatic neurosyphilis
+A523	1	Neurosyphilis, unspecified
+A527	0	Other symptomatic late syphilis
+A5271	1	Late syphilitic oculopathy
+A5272	1	Syphilis of lung and bronchus
+A5273	1	Symptomatic late syphilis of other respiratory organs
+A5274	1	Syphilis of liver and other viscera
+A5275	1	Syphilis of kidney and ureter
+A5276	1	Other genitourinary symptomatic late syphilis
+A5277	1	Syphilis of bone and joint
+A5278	1	Syphilis of other musculoskeletal tissue
+A5279	1	Other symptomatic late syphilis
+A528	1	Late syphilis, latent
+A529	1	Late syphilis, unspecified
+A53	0	Other and unspecified syphilis
+A530	1	Latent syphilis, unspecified as early or late
+A539	1	Syphilis, unspecified
+A54	0	Gonococcal infection
+A540	0	Gonococcal infection of lower genitourinary tract without periurethral or accessory gland abscess
+A5400	1	Gonococcal infection of lower genitourinary tract, unspecified
+A5401	1	Gonococcal cystitis and urethritis, unspecified
+A5402	1	Gonococcal vulvovaginitis, unspecified
+A5403	1	Gonococcal cervicitis, unspecified
+A5409	1	Other gonococcal infection of lower genitourinary tract
+A541	1	Gonococcal infection of lower genitourinary tract with periurethral and accessory gland abscess
+A542	0	Gonococcal pelviperitonitis and other gonococcal genitourinary infection
+A5421	1	Gonococcal infection of kidney and ureter
+A5422	1	Gonococcal prostatitis
+A5423	1	Gonococcal infection of other male genital organs
+A5424	1	Gonococcal female pelvic inflammatory disease
+A5429	1	Other gonococcal genitourinary infections
+A543	0	Gonococcal infection of eye
+A5430	1	Gonococcal infection of eye, unspecified
+A5431	1	Gonococcal conjunctivitis
+A5432	1	Gonococcal iridocyclitis
+A5433	1	Gonococcal keratitis
+A5439	1	Other gonococcal eye infection
+A544	0	Gonococcal infection of musculoskeletal system
+A5440	1	Gonococcal infection of musculoskeletal system, unspecified
+A5441	1	Gonococcal spondylopathy
+A5442	1	Gonococcal arthritis
+A5443	1	Gonococcal osteomyelitis
+A5449	1	Gonococcal infection of other musculoskeletal tissue
+A545	1	Gonococcal pharyngitis
+A546	1	Gonococcal infection of anus and rectum
+A548	0	Other gonococcal infections
+A5481	1	Gonococcal meningitis
+A5482	1	Gonococcal brain abscess
+A5483	1	Gonococcal heart infection
+A5484	1	Gonococcal pneumonia
+A5485	1	Gonococcal peritonitis
+A5486	1	Gonococcal sepsis
+A5489	1	Other gonococcal infections
+A549	1	Gonococcal infection, unspecified
+A55	1	Chlamydial lymphogranuloma (venereum)
+A56	0	Other sexually transmitted chlamydial diseases
+A560	0	Chlamydial infection of lower genitourinary tract
+A5600	1	Chlamydial infection of lower genitourinary tract, unspecified
+A5601	1	Chlamydial cystitis and urethritis
+A5602	1	Chlamydial vulvovaginitis
+A5609	1	Other chlamydial infection of lower genitourinary tract
+A561	0	Chlamydial infection of pelviperitoneum and other genitourinary organs
+A5611	1	Chlamydial female pelvic inflammatory disease
+A5619	1	Other chlamydial genitourinary infection
+A562	1	Chlamydial infection of genitourinary tract, unspecified
+A563	1	Chlamydial infection of anus and rectum
+A564	1	Chlamydial infection of pharynx
+A568	1	Sexually transmitted chlamydial infection of other sites
+A57	1	Chancroid
+A58	1	Granuloma inguinale
+A59	0	Trichomoniasis
+A590	0	Urogenital trichomoniasis
+A5900	1	Urogenital trichomoniasis, unspecified
+A5901	1	Trichomonal vulvovaginitis
+A5902	1	Trichomonal prostatitis
+A5903	1	Trichomonal cystitis and urethritis
+A5909	1	Other urogenital trichomoniasis
+A598	1	Trichomoniasis of other sites
+A599	1	Trichomoniasis, unspecified
+A60	0	Anogenital herpesviral [herpes simplex] infections
+A600	0	Herpesviral infection of genitalia and urogenital tract
+A6000	1	Herpesviral infection of urogenital system, unspecified
+A6001	1	Herpesviral infection of penis
+A6002	1	Herpesviral infection of other male genital organs
+A6003	1	Herpesviral cervicitis
+A6004	1	Herpesviral vulvovaginitis
+A6009	1	Herpesviral infection of other urogenital tract
+A601	1	Herpesviral infection of perianal skin and rectum
+A609	1	Anogenital herpesviral infection, unspecified
+A63	0	Other predominantly sexually transmitted diseases, not elsewhere classified
+A630	1	Anogenital (venereal) warts
+A638	1	Other specified predominantly sexually transmitted diseases
+A64	1	Unspecified sexually transmitted disease
+A65	1	Nonvenereal syphilis
+A66	0	Yaws
+A660	1	Initial lesions of yaws
+A661	1	Multiple papillomata and wet crab yaws
+A662	1	Other early skin lesions of yaws
+A663	1	Hyperkeratosis of yaws
+A664	1	Gummata and ulcers of yaws
+A665	1	Gangosa
+A666	1	Bone and joint lesions of yaws
+A667	1	Other manifestations of yaws
+A668	1	Latent yaws
+A669	1	Yaws, unspecified
+A67	0	Pinta [carate]
+A670	1	Primary lesions of pinta
+A671	1	Intermediate lesions of pinta
+A672	1	Late lesions of pinta
+A673	1	Mixed lesions of pinta
+A679	1	Pinta, unspecified
+A68	0	Relapsing fevers
+A680	1	Louse-borne relapsing fever
+A681	1	Tick-borne relapsing fever
+A689	1	Relapsing fever, unspecified
+A69	0	Other spirochetal infections
+A690	1	Necrotizing ulcerative stomatitis
+A691	1	Other Vincent's infections
+A692	0	Lyme disease
+A6920	1	Lyme disease, unspecified
+A6921	1	Meningitis due to Lyme disease
+A6922	1	Other neurologic disorders in Lyme disease
+A6923	1	Arthritis due to Lyme disease
+A6929	1	Other conditions associated with Lyme disease
+A698	1	Other specified spirochetal infections
+A699	1	Spirochetal infection, unspecified
+A70	1	Chlamydia psittaci infections
+A71	0	Trachoma
+A710	1	Initial stage of trachoma
+A711	1	Active stage of trachoma
+A719	1	Trachoma, unspecified
+A74	0	Other diseases caused by chlamydiae
+A740	1	Chlamydial conjunctivitis
+A748	0	Other chlamydial diseases
+A7481	1	Chlamydial peritonitis
+A7489	1	Other chlamydial diseases
+A749	1	Chlamydial infection, unspecified
+A75	0	Typhus fever
+A750	1	Epidemic louse-borne typhus fever due to Rickettsia prowazekii
+A751	1	Recrudescent typhus [Brill's disease]
+A752	1	Typhus fever due to Rickettsia typhi
+A753	1	Typhus fever due to Rickettsia tsutsugamushi
+A759	1	Typhus fever, unspecified
+A77	0	Spotted fever [tick-borne rickettsioses]
+A770	1	Spotted fever due to Rickettsia rickettsii
+A771	1	Spotted fever due to Rickettsia conorii
+A772	1	Spotted fever due to Rickettsia siberica
+A773	1	Spotted fever due to Rickettsia australis
+A774	0	Ehrlichiosis
+A7740	1	Ehrlichiosis, unspecified
+A7741	1	Ehrlichiosis chaffeensis [E. chaffeensis]
+A7749	1	Other ehrlichiosis
+A778	1	Other spotted fevers
+A779	1	Spotted fever, unspecified
+A78	1	Q fever
+A79	0	Other rickettsioses
+A790	1	Trench fever
+A791	1	Rickettsialpox due to Rickettsia akari
+A798	0	Other specified rickettsioses
+A7981	1	Rickettsiosis due to Ehrlichia sennetsu
+A7982	1	Anaplasmosis [A. phagocytophilum]
+A7989	1	Other specified rickettsioses
+A799	1	Rickettsiosis, unspecified
+A80	0	Acute poliomyelitis
+A800	1	Acute paralytic poliomyelitis, vaccine-associated
+A801	1	Acute paralytic poliomyelitis, wild virus, imported
+A802	1	Acute paralytic poliomyelitis, wild virus, indigenous
+A803	0	Acute paralytic poliomyelitis, other and unspecified
+A8030	1	Acute paralytic poliomyelitis, unspecified
+A8039	1	Other acute paralytic poliomyelitis
+A804	1	Acute nonparalytic poliomyelitis
+A809	1	Acute poliomyelitis, unspecified
+A81	0	Atypical virus infections of central nervous system
+A810	0	Creutzfeldt-Jakob disease
+A8100	1	Creutzfeldt-Jakob disease, unspecified
+A8101	1	Variant Creutzfeldt-Jakob disease
+A8109	1	Other Creutzfeldt-Jakob disease
+A811	1	Subacute sclerosing panencephalitis
+A812	1	Progressive multifocal leukoencephalopathy
+A818	0	Other atypical virus infections of central nervous system
+A8181	1	Kuru
+A8182	1	Gerstmann-Straussler-Scheinker syndrome
+A8183	1	Fatal familial insomnia
+A8189	1	Other atypical virus infections of central nervous system
+A819	1	Atypical virus infection of central nervous system, unspecified
+A82	0	Rabies
+A820	1	Sylvatic rabies
+A821	1	Urban rabies
+A829	1	Rabies, unspecified
+A83	0	Mosquito-borne viral encephalitis
+A830	1	Japanese encephalitis
+A831	1	Western equine encephalitis
+A832	1	Eastern equine encephalitis
+A833	1	St Louis encephalitis
+A834	1	Australian encephalitis
+A835	1	California encephalitis
+A836	1	Rocio virus disease
+A838	1	Other mosquito-borne viral encephalitis
+A839	1	Mosquito-borne viral encephalitis, unspecified
+A84	0	Tick-borne viral encephalitis
+A840	1	Far Eastern tick-borne encephalitis [Russian spring-summer encephalitis]
+A841	1	Central European tick-borne encephalitis
+A848	0	Other tick-borne viral encephalitis
+A8481	1	Powassan virus disease
+A8489	1	Other tick-borne viral encephalitis
+A849	1	Tick-borne viral encephalitis, unspecified
+A85	0	Other viral encephalitis, not elsewhere classified
+A850	1	Enteroviral encephalitis
+A851	1	Adenoviral encephalitis
+A852	1	Arthropod-borne viral encephalitis, unspecified
+A858	1	Other specified viral encephalitis
+A86	1	Unspecified viral encephalitis
+A87	0	Viral meningitis
+A870	1	Enteroviral meningitis
+A871	1	Adenoviral meningitis
+A872	1	Lymphocytic choriomeningitis
+A878	1	Other viral meningitis
+A879	1	Viral meningitis, unspecified
+A88	0	Other viral infections of central nervous system, not elsewhere classified
+A880	1	Enteroviral exanthematous fever [Boston exanthem]
+A881	1	Epidemic vertigo
+A888	1	Other specified viral infections of central nervous system
+A89	1	Unspecified viral infection of central nervous system
+A90	1	Dengue fever [classical dengue]
+A91	1	Dengue hemorrhagic fever
+A92	0	Other mosquito-borne viral fevers
+A920	1	Chikungunya virus disease
+A921	1	O'nyong-nyong fever
+A922	1	Venezuelan equine fever
+A923	0	West Nile virus infection
+A9230	1	West Nile virus infection, unspecified
+A9231	1	West Nile virus infection with encephalitis
+A9232	1	West Nile virus infection with other neurologic manifestation
+A9239	1	West Nile virus infection with other complications
+A924	1	Rift Valley fever
+A925	1	Zika virus disease
+A928	1	Other specified mosquito-borne viral fevers
+A929	1	Mosquito-borne viral fever, unspecified
+A93	0	Other arthropod-borne viral fevers, not elsewhere classified
+A930	1	Oropouche virus disease
+A931	1	Sandfly fever
+A932	1	Colorado tick fever
+A938	1	Other specified arthropod-borne viral fevers
+A94	1	Unspecified arthropod-borne viral fever
+A95	0	Yellow fever
+A950	1	Sylvatic yellow fever
+A951	1	Urban yellow fever
+A959	1	Yellow fever, unspecified
+A96	0	Arenaviral hemorrhagic fever
+A960	1	Junin hemorrhagic fever
+A961	1	Machupo hemorrhagic fever
+A962	1	Lassa fever
+A968	1	Other arenaviral hemorrhagic fevers
+A969	1	Arenaviral hemorrhagic fever, unspecified
+A98	0	Other viral hemorrhagic fevers, not elsewhere classified
+A980	1	Crimean-Congo hemorrhagic fever
+A981	1	Omsk hemorrhagic fever
+A982	1	Kyasanur Forest disease
+A983	1	Marburg virus disease
+A984	1	Ebola virus disease
+A985	1	Hemorrhagic fever with renal syndrome
+A988	1	Other specified viral hemorrhagic fevers
+A99	1	Unspecified viral hemorrhagic fever

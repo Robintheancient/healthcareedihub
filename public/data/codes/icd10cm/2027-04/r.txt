@@ -1,0 +1,963 @@
+R00	0	Abnormalities of heart beat
+R000	1	Tachycardia, unspecified
+R001	1	Bradycardia, unspecified
+R002	1	Palpitations
+R008	1	Other abnormalities of heart beat
+R009	1	Unspecified abnormalities of heart beat
+R01	0	Cardiac murmurs and other cardiac sounds
+R010	1	Benign and innocent cardiac murmurs
+R011	1	Cardiac murmur, unspecified
+R012	1	Other cardiac sounds
+R03	0	Abnormal blood-pressure reading, without diagnosis
+R030	1	Elevated blood-pressure reading, without diagnosis of hypertension
+R031	1	Nonspecific low blood-pressure reading
+R04	0	Hemorrhage from respiratory passages
+R040	1	Epistaxis
+R041	1	Hemorrhage from throat
+R042	1	Hemoptysis
+R048	0	Hemorrhage from other sites in respiratory passages
+R0481	1	Acute idiopathic pulmonary hemorrhage in infants
+R0489	1	Hemorrhage from other sites in respiratory passages
+R049	1	Hemorrhage from respiratory passages, unspecified
+R05	0	Cough
+R051	1	Acute cough
+R052	1	Subacute cough
+R053	1	Chronic cough
+R054	1	Cough syncope
+R058	1	Other specified cough
+R059	1	Cough, unspecified
+R06	0	Abnormalities of breathing
+R060	0	Dyspnea
+R0600	1	Dyspnea, unspecified
+R0601	1	Orthopnea
+R0602	1	Shortness of breath
+R0603	1	Acute respiratory distress
+R0609	1	Other forms of dyspnea
+R061	1	Stridor
+R062	1	Wheezing
+R063	1	Periodic breathing
+R064	1	Hyperventilation
+R065	1	Mouth breathing
+R066	1	Hiccough
+R067	1	Sneezing
+R068	0	Other abnormalities of breathing
+R0681	1	Apnea, not elsewhere classified
+R0682	1	Tachypnea, not elsewhere classified
+R0683	1	Snoring
+R0689	1	Other abnormalities of breathing
+R069	1	Unspecified abnormalities of breathing
+R07	0	Pain in throat and chest
+R070	1	Pain in throat
+R071	1	Chest pain on breathing
+R072	1	Precordial pain
+R078	0	Other chest pain
+R0781	1	Pleurodynia
+R0782	1	Intercostal pain
+R0789	1	Other chest pain
+R079	1	Chest pain, unspecified
+R09	0	Other symptoms and signs involving the circulatory and respiratory system
+R090	0	Asphyxia and hypoxemia
+R0901	1	Asphyxia
+R0902	1	Hypoxemia
+R091	1	Pleurisy
+R092	1	Respiratory arrest
+R093	1	Abnormal sputum
+R098	0	Other specified symptoms and signs involving the circulatory and respiratory systems
+R0981	1	Nasal congestion
+R0982	1	Postnasal drip
+R0989	1	Other specified symptoms and signs involving the circulatory and respiratory systems
+R09A	0	Foreign body sensation of the circulatory and respiratory system
+R09A0	1	Foreign body sensation, unspecified
+R09A1	1	Foreign body sensation, nose
+R09A2	1	Foreign body sensation, throat
+R09A9	1	Foreign body sensation, other site
+R10	0	Abdominal and pelvic pain
+R100	1	Acute abdomen
+R101	0	Pain localized to upper abdomen
+R1010	1	Upper abdominal pain, unspecified
+R1011	1	Right upper quadrant pain
+R1012	1	Left upper quadrant pain
+R1013	1	Epigastric pain
+R102	0	Pelvic and perineal pain
+R1020	1	Pelvic and perineal pain unspecified side
+R1021	1	Pelvic and perineal pain right side
+R1022	1	Pelvic and perineal pain left side
+R1023	1	Pelvic and perineal pain bilateral
+R1024	1	Suprapubic pain
+R103	0	Pain localized to other parts of lower abdomen
+R1030	1	Lower abdominal pain, unspecified
+R1031	1	Right lower quadrant pain
+R1032	1	Left lower quadrant pain
+R1033	1	Periumbilical pain
+R108	0	Other abdominal pain
+R1081	0	Abdominal tenderness
+R10811	1	Right upper quadrant abdominal tenderness
+R10812	1	Left upper quadrant abdominal tenderness
+R10813	1	Right lower quadrant abdominal tenderness
+R10814	1	Left lower quadrant abdominal tenderness
+R10815	1	Periumbilic abdominal tenderness
+R10816	1	Epigastric abdominal tenderness
+R10817	1	Generalized abdominal tenderness
+R10819	1	Abdominal tenderness, unspecified site
+R1082	0	Rebound abdominal tenderness
+R10821	1	Right upper quadrant rebound abdominal tenderness
+R10822	1	Left upper quadrant rebound abdominal tenderness
+R10823	1	Right lower quadrant rebound abdominal tenderness
+R10824	1	Left lower quadrant rebound abdominal tenderness
+R10825	1	Periumbilic rebound abdominal tenderness
+R10826	1	Epigastric rebound abdominal tenderness
+R10827	1	Generalized rebound abdominal tenderness
+R10829	1	Rebound abdominal tenderness, unspecified site
+R1083	1	Colic
+R1084	1	Generalized abdominal pain
+R1085	1	Abdominal pain of multiple sites
+R108A	0	Flank tenderness
+R108A1	1	Right flank tenderness
+R108A2	1	Left flank tenderness
+R108A3	1	Suprapubic tenderness
+R108A9	1	Flank tenderness, unspecified
+R109	1	Unspecified abdominal pain
+R10A	0	Pain localized to flank
+R10A0	1	Flank pain, unspecified side
+R10A1	1	Flank pain, right side
+R10A2	1	Flank pain, left side
+R10A3	1	Flank pain, bilateral
+R11	0	Nausea and vomiting
+R110	1	Nausea
+R111	0	Vomiting
+R1110	1	Vomiting, unspecified
+R1111	1	Vomiting without nausea
+R1112	1	Projectile vomiting
+R1113	1	Vomiting of fecal matter
+R1114	1	Bilious vomiting
+R1115	1	Cyclical vomiting syndrome unrelated to migraine
+R1116	1	Cannabis hyperemesis syndrome
+R112	1	Nausea with vomiting, unspecified
+R12	1	Heartburn
+R13	0	Aphagia and dysphagia
+R130	1	Aphagia
+R131	0	Dysphagia
+R1310	1	Dysphagia, unspecified
+R1311	1	Dysphagia, oral phase
+R1312	1	Dysphagia, oropharyngeal phase
+R1313	1	Dysphagia, pharyngeal phase
+R1314	1	Dysphagia, pharyngoesophageal phase
+R1319	1	Other dysphagia
+R14	0	Flatulence and related conditions
+R140	1	Abdominal distension (gaseous)
+R141	1	Gas pain
+R142	1	Eructation
+R143	1	Flatulence
+R15	0	Fecal incontinence
+R150	1	Incomplete defecation
+R151	1	Fecal smearing
+R152	1	Fecal urgency
+R159	1	Full incontinence of feces
+R16	0	Hepatomegaly and splenomegaly, not elsewhere classified
+R160	1	Hepatomegaly, not elsewhere classified
+R161	1	Splenomegaly, not elsewhere classified
+R162	1	Hepatomegaly with splenomegaly, not elsewhere classified
+R17	1	Unspecified jaundice
+R18	0	Ascites
+R180	1	Malignant ascites
+R188	1	Other ascites
+R19	0	Other symptoms and signs involving the digestive system and abdomen
+R190	0	Intra-abdominal and pelvic swelling, mass and lump
+R1900	1	Intra-abdominal and pelvic swelling, mass and lump, unspecified site
+R1901	1	Right upper quadrant abdominal swelling, mass and lump
+R1902	1	Left upper quadrant abdominal swelling, mass and lump
+R1903	1	Right lower quadrant abdominal swelling, mass and lump
+R1904	1	Left lower quadrant abdominal swelling, mass and lump
+R1905	1	Periumbilic swelling, mass or lump
+R1906	1	Epigastric swelling, mass or lump
+R1907	1	Generalized intra-abdominal and pelvic swelling, mass and lump
+R1909	1	Other intra-abdominal and pelvic swelling, mass and lump
+R191	0	Abnormal bowel sounds
+R1911	1	Absent bowel sounds
+R1912	1	Hyperactive bowel sounds
+R1915	1	Other abnormal bowel sounds
+R192	1	Visible peristalsis
+R193	0	Abdominal rigidity
+R1930	1	Abdominal rigidity, unspecified site
+R1931	1	Right upper quadrant abdominal rigidity
+R1932	1	Left upper quadrant abdominal rigidity
+R1933	1	Right lower quadrant abdominal rigidity
+R1934	1	Left lower quadrant abdominal rigidity
+R1935	1	Periumbilic abdominal rigidity
+R1936	1	Epigastric abdominal rigidity
+R1937	1	Generalized abdominal rigidity
+R194	1	Change in bowel habit
+R195	1	Other fecal abnormalities
+R196	1	Halitosis
+R197	1	Diarrhea, unspecified
+R198	1	Other specified symptoms and signs involving the digestive system and abdomen
+R20	0	Disturbances of skin sensation
+R200	1	Anesthesia of skin
+R201	1	Hypoesthesia of skin
+R202	1	Paresthesia of skin
+R203	1	Hyperesthesia
+R208	1	Other disturbances of skin sensation
+R209	1	Unspecified disturbances of skin sensation
+R21	1	Rash and other nonspecific skin eruption
+R22	0	Localized swelling, mass and lump of skin and subcutaneous tissue
+R220	1	Localized swelling, mass and lump, head
+R221	1	Localized swelling, mass and lump, neck
+R222	1	Localized swelling, mass and lump, trunk
+R223	0	Localized swelling, mass and lump, upper limb
+R2230	1	Localized swelling, mass and lump, unspecified upper limb
+R2231	1	Localized swelling, mass and lump, right upper limb
+R2232	1	Localized swelling, mass and lump, left upper limb
+R2233	1	Localized swelling, mass and lump, upper limb, bilateral
+R224	0	Localized swelling, mass and lump, lower limb
+R2240	1	Localized swelling, mass and lump, unspecified lower limb
+R2241	1	Localized swelling, mass and lump, right lower limb
+R2242	1	Localized swelling, mass and lump, left lower limb
+R2243	1	Localized swelling, mass and lump, lower limb, bilateral
+R229	1	Localized swelling, mass and lump, unspecified
+R23	0	Other skin changes
+R230	1	Cyanosis
+R231	1	Pallor
+R232	1	Flushing
+R233	1	Spontaneous ecchymoses
+R234	1	Changes in skin texture
+R238	1	Other skin changes
+R239	1	Unspecified skin changes
+R25	0	Abnormal involuntary movements
+R250	1	Abnormal head movements
+R251	1	Tremor, unspecified
+R252	1	Cramp and spasm
+R253	1	Fasciculation
+R258	1	Other abnormal involuntary movements
+R259	1	Unspecified abnormal involuntary movements
+R26	0	Abnormalities of gait and mobility
+R260	1	Ataxic gait
+R261	1	Paralytic gait
+R262	1	Difficulty in walking, not elsewhere classified
+R268	0	Other abnormalities of gait and mobility
+R2681	1	Unsteadiness on feet
+R2689	1	Other abnormalities of gait and mobility
+R269	1	Unspecified abnormalities of gait and mobility
+R27	0	Other lack of coordination
+R270	1	Ataxia, unspecified
+R278	1	Other lack of coordination
+R279	1	Unspecified lack of coordination
+R29	0	Other symptoms and signs involving the nervous and musculoskeletal systems
+R290	1	Tetany
+R291	1	Meningismus
+R292	1	Abnormal reflex
+R293	1	Abnormal posture
+R294	1	Clicking hip
+R295	1	Transient paralysis
+R296	1	Repeated falls
+R297	0	National Institutes of Health Stroke Scale (NIHSS) score
+R2970	0	NIHSS score 0-9
+R29700	1	NIHSS score 0
+R29701	1	NIHSS score 1
+R29702	1	NIHSS score 2
+R29703	1	NIHSS score 3
+R29704	1	NIHSS score 4
+R29705	1	NIHSS score 5
+R29706	1	NIHSS score 6
+R29707	1	NIHSS score 7
+R29708	1	NIHSS score 8
+R29709	1	NIHSS score 9
+R2971	0	NIHSS score 10-19
+R29710	1	NIHSS score 10
+R29711	1	NIHSS score 11
+R29712	1	NIHSS score 12
+R29713	1	NIHSS score 13
+R29714	1	NIHSS score 14
+R29715	1	NIHSS score 15
+R29716	1	NIHSS score 16
+R29717	1	NIHSS score 17
+R29718	1	NIHSS score 18
+R29719	1	NIHSS score 19
+R2972	0	NIHSS score 20-29
+R29720	1	NIHSS score 20
+R29721	1	NIHSS score 21
+R29722	1	NIHSS score 22
+R29723	1	NIHSS score 23
+R29724	1	NIHSS score 24
+R29725	1	NIHSS score 25
+R29726	1	NIHSS score 26
+R29727	1	NIHSS score 27
+R29728	1	NIHSS score 28
+R29729	1	NIHSS score 29
+R2973	0	NIHSS score 30-39
+R29730	1	NIHSS score 30
+R29731	1	NIHSS score 31
+R29732	1	NIHSS score 32
+R29733	1	NIHSS score 33
+R29734	1	NIHSS score 34
+R29735	1	NIHSS score 35
+R29736	1	NIHSS score 36
+R29737	1	NIHSS score 37
+R29738	1	NIHSS score 38
+R29739	1	NIHSS score 39
+R2974	0	NIHSS score 40-42
+R29740	1	NIHSS score 40
+R29741	1	NIHSS score 41
+R29742	1	NIHSS score 42
+R298	0	Other symptoms and signs involving the nervous and musculoskeletal systems
+R2981	0	Other symptoms and signs involving the nervous system
+R29810	1	Facial weakness
+R29818	1	Other symptoms and signs involving the nervous system
+R2989	0	Other symptoms and signs involving the musculoskeletal system
+R29890	1	Loss of height
+R29891	1	Ocular torticollis
+R29898	1	Other symptoms and signs involving the musculoskeletal system
+R299	0	Unspecified symptoms and signs involving the nervous and musculoskeletal systems
+R2990	1	Unspecified symptoms and signs involving the nervous system
+R2991	1	Unspecified symptoms and signs involving the musculoskeletal system
+R30	0	Pain associated with micturition
+R300	1	Dysuria
+R301	1	Vesical tenesmus
+R309	1	Painful micturition, unspecified
+R31	0	Hematuria
+R310	1	Gross hematuria
+R311	1	Benign essential microscopic hematuria
+R312	0	Other microscopic hematuria
+R3121	1	Asymptomatic microscopic hematuria
+R3129	1	Other microscopic hematuria
+R319	1	Hematuria, unspecified
+R32	1	Unspecified urinary incontinence
+R33	0	Retention of urine
+R330	1	Drug induced retention of urine
+R338	1	Other retention of urine
+R339	1	Retention of urine, unspecified
+R34	1	Anuria and oliguria
+R35	0	Polyuria
+R350	1	Frequency of micturition
+R351	1	Nocturia
+R358	0	Other polyuria
+R3581	1	Nocturnal polyuria
+R3589	1	Other polyuria
+R36	0	Urethral discharge
+R360	1	Urethral discharge without blood
+R361	1	Hematospermia
+R369	1	Urethral discharge, unspecified
+R37	1	Sexual dysfunction, unspecified
+R39	0	Other and unspecified symptoms and signs involving the genitourinary system
+R390	1	Extravasation of urine
+R391	0	Other difficulties with micturition
+R3911	1	Hesitancy of micturition
+R3912	1	Poor urinary stream
+R3913	1	Splitting of urinary stream
+R3914	1	Feeling of incomplete bladder emptying
+R3915	1	Urgency of urination
+R3916	1	Straining to void
+R3919	0	Other difficulties with micturition
+R39191	1	Need to immediately re-void
+R39192	1	Position dependent micturition
+R39198	1	Other difficulties with micturition
+R392	1	Extrarenal uremia
+R398	0	Other symptoms and signs involving the genitourinary system
+R3981	1	Functional urinary incontinence
+R3982	1	Chronic bladder pain
+R3983	1	Unilateral non-palpable testicle
+R3984	1	Bilateral non-palpable testicles
+R3985	0	Costovertebral (angle) tenderness
+R39851	1	Costovertebral (angle) tenderness, right side
+R39852	1	Costovertebral (angle) tenderness, left side
+R39853	1	Costovertebral (angle) tenderness, bilateral
+R39859	1	Costovertebral (angle) tenderness, unspecified side
+R3989	1	Other symptoms and signs involving the genitourinary system
+R399	1	Unspecified symptoms and signs involving the genitourinary system
+R40	0	Somnolence, stupor and coma
+R400	1	Somnolence
+R401	1	Stupor
+R402	0	Coma
+R4020	1	Unspecified coma
+R4021	0	Coma scale, eyes open
+R40211	0	Coma scale, eyes open, never
+R402110	1	Coma scale, eyes open, never, unspecified time
+R402111	1	Coma scale, eyes open, never, in the field [EMT or ambulance]
+R402112	1	Coma scale, eyes open, never, at arrival to emergency department
+R402113	1	Coma scale, eyes open, never, at hospital admission
+R402114	1	Coma scale, eyes open, never, 24 hours or more after hospital admission
+R40212	0	Coma scale, eyes open, to pain
+R402120	1	Coma scale, eyes open, to pain, unspecified time
+R402121	1	Coma scale, eyes open, to pain, in the field [EMT or ambulance]
+R402122	1	Coma scale, eyes open, to pain, at arrival to emergency department
+R402123	1	Coma scale, eyes open, to pain, at hospital admission
+R402124	1	Coma scale, eyes open, to pain, 24 hours or more after hospital admission
+R40213	0	Coma scale, eyes open, to sound
+R402130	1	Coma scale, eyes open, to sound, unspecified time
+R402131	1	Coma scale, eyes open, to sound, in the field [EMT or ambulance]
+R402132	1	Coma scale, eyes open, to sound, at arrival to emergency department
+R402133	1	Coma scale, eyes open, to sound, at hospital admission
+R402134	1	Coma scale, eyes open, to sound, 24 hours or more after hospital admission
+R40214	0	Coma scale, eyes open, spontaneous
+R402140	1	Coma scale, eyes open, spontaneous, unspecified time
+R402141	1	Coma scale, eyes open, spontaneous, in the field [EMT or ambulance]
+R402142	1	Coma scale, eyes open, spontaneous, at arrival to emergency department
+R402143	1	Coma scale, eyes open, spontaneous, at hospital admission
+R402144	1	Coma scale, eyes open, spontaneous, 24 hours or more after hospital admission
+R4022	0	Coma scale, best verbal response
+R40221	0	Coma scale, best verbal response, none
+R402210	1	Coma scale, best verbal response, none, unspecified time
+R402211	1	Coma scale, best verbal response, none, in the field [EMT or ambulance]
+R402212	1	Coma scale, best verbal response, none, at arrival to emergency department
+R402213	1	Coma scale, best verbal response, none, at hospital admission
+R402214	1	Coma scale, best verbal response, none, 24 hours or more after hospital admission
+R40222	0	Coma scale, best verbal response, incomprehensible words
+R402220	1	Coma scale, best verbal response, incomprehensible words, unspecified time
+R402221	1	Coma scale, best verbal response, incomprehensible words, in the field [EMT or ambulance]
+R402222	1	Coma scale, best verbal response, incomprehensible words, at arrival to emergency department
+R402223	1	Coma scale, best verbal response, incomprehensible words, at hospital admission
+R402224	1	Coma scale, best verbal response, incomprehensible words, 24 hours or more after hospital admission
+R40223	0	Coma scale, best verbal response, inappropriate words
+R402230	1	Coma scale, best verbal response, inappropriate words, unspecified time
+R402231	1	Coma scale, best verbal response, inappropriate words, in the field [EMT or ambulance]
+R402232	1	Coma scale, best verbal response, inappropriate words, at arrival to emergency department
+R402233	1	Coma scale, best verbal response, inappropriate words, at hospital admission
+R402234	1	Coma scale, best verbal response, inappropriate words, 24 hours or more after hospital admission
+R40224	0	Coma scale, best verbal response, confused conversation
+R402240	1	Coma scale, best verbal response, confused conversation, unspecified time
+R402241	1	Coma scale, best verbal response, confused conversation, in the field [EMT or ambulance]
+R402242	1	Coma scale, best verbal response, confused conversation, at arrival to emergency department
+R402243	1	Coma scale, best verbal response, confused conversation, at hospital admission
+R402244	1	Coma scale, best verbal response, confused conversation, 24 hours or more after hospital admission
+R40225	0	Coma scale, best verbal response, oriented
+R402250	1	Coma scale, best verbal response, oriented, unspecified time
+R402251	1	Coma scale, best verbal response, oriented, in the field [EMT or ambulance]
+R402252	1	Coma scale, best verbal response, oriented, at arrival to emergency department
+R402253	1	Coma scale, best verbal response, oriented, at hospital admission
+R402254	1	Coma scale, best verbal response, oriented, 24 hours or more after hospital admission
+R4023	0	Coma scale, best motor response
+R40231	0	Coma scale, best motor response, none
+R402310	1	Coma scale, best motor response, none, unspecified time
+R402311	1	Coma scale, best motor response, none, in the field [EMT or ambulance]
+R402312	1	Coma scale, best motor response, none, at arrival to emergency department
+R402313	1	Coma scale, best motor response, none, at hospital admission
+R402314	1	Coma scale, best motor response, none, 24 hours or more after hospital admission
+R40232	0	Coma scale, best motor response, extension
+R402320	1	Coma scale, best motor response, extension, unspecified time
+R402321	1	Coma scale, best motor response, extension, in the field [EMT or ambulance]
+R402322	1	Coma scale, best motor response, extension, at arrival to emergency department
+R402323	1	Coma scale, best motor response, extension, at hospital admission
+R402324	1	Coma scale, best motor response, extension, 24 hours or more after hospital admission
+R40233	0	Coma scale, best motor response, abnormal flexion
+R402330	1	Coma scale, best motor response, abnormal flexion, unspecified time
+R402331	1	Coma scale, best motor response, abnormal flexion, in the field [EMT or ambulance]
+R402332	1	Coma scale, best motor response, abnormal flexion, at arrival to emergency department
+R402333	1	Coma scale, best motor response, abnormal flexion, at hospital admission
+R402334	1	Coma scale, best motor response, abnormal flexion, 24 hours or more after hospital admission
+R40234	0	Coma scale, best motor response, flexion withdrawal
+R402340	1	Coma scale, best motor response, flexion withdrawal, unspecified time
+R402341	1	Coma scale, best motor response, flexion withdrawal, in the field [EMT or ambulance]
+R402342	1	Coma scale, best motor response, flexion withdrawal, at arrival to emergency department
+R402343	1	Coma scale, best motor response, flexion withdrawal, at hospital admission
+R402344	1	Coma scale, best motor response, flexion withdrawal, 24 hours or more after hospital admission
+R40235	0	Coma scale, best motor response, localizes pain
+R402350	1	Coma scale, best motor response, localizes pain, unspecified time
+R402351	1	Coma scale, best motor response, localizes pain, in the field [EMT or ambulance]
+R402352	1	Coma scale, best motor response, localizes pain, at arrival to emergency department
+R402353	1	Coma scale, best motor response, localizes pain, at hospital admission
+R402354	1	Coma scale, best motor response, localizes pain, 24 hours or more after hospital admission
+R40236	0	Coma scale, best motor response, obeys commands
+R402360	1	Coma scale, best motor response, obeys commands, unspecified time
+R402361	1	Coma scale, best motor response, obeys commands, in the field [EMT or ambulance]
+R402362	1	Coma scale, best motor response, obeys commands, at arrival to emergency department
+R402363	1	Coma scale, best motor response, obeys commands, at hospital admission
+R402364	1	Coma scale, best motor response, obeys commands, 24 hours or more after hospital admission
+R4024	0	Glasgow coma scale, total score
+R40241	0	Glasgow coma scale score 13-15
+R402410	1	Glasgow coma scale score 13-15, unspecified time
+R402411	1	Glasgow coma scale score 13-15, in the field [EMT or ambulance]
+R402412	1	Glasgow coma scale score 13-15, at arrival to emergency department
+R402413	1	Glasgow coma scale score 13-15, at hospital admission
+R402414	1	Glasgow coma scale score 13-15, 24 hours or more after hospital admission
+R40242	0	Glasgow coma scale score 9-12
+R402420	1	Glasgow coma scale score 9-12, unspecified time
+R402421	1	Glasgow coma scale score 9-12, in the field [EMT or ambulance]
+R402422	1	Glasgow coma scale score 9-12, at arrival to emergency department
+R402423	1	Glasgow coma scale score 9-12, at hospital admission
+R402424	1	Glasgow coma scale score 9-12, 24 hours or more after hospital admission
+R40243	0	Glasgow coma scale score 3-8
+R402430	1	Glasgow coma scale score 3-8, unspecified time
+R402431	1	Glasgow coma scale score 3-8, in the field [EMT or ambulance]
+R402432	1	Glasgow coma scale score 3-8, at arrival to emergency department
+R402433	1	Glasgow coma scale score 3-8, at hospital admission
+R402434	1	Glasgow coma scale score 3-8, 24 hours or more after hospital admission
+R40244	0	Other coma, without documented Glasgow coma scale score, or with partial score reported
+R402440	1	Other coma, without documented Glasgow coma scale score, or with partial score reported, unspecified time
+R402441	1	Other coma, without documented Glasgow coma scale score, or with partial score reported, in the field [EMT or ambulance]
+R402442	1	Other coma, without documented Glasgow coma scale score, or with partial score reported, at arrival to emergency department
+R402443	1	Other coma, without documented Glasgow coma scale score, or with partial score reported, at hospital admission
+R402444	1	Other coma, without documented Glasgow coma scale score, or with partial score reported, 24 hours or more after hospital admission
+R402A	1	Nontraumatic coma due to underlying condition
+R403	1	Persistent vegetative state
+R404	1	Transient alteration of awareness
+R41	0	Other symptoms and signs involving cognitive functions and awareness
+R410	1	Disorientation, unspecified
+R411	1	Anterograde amnesia
+R412	1	Retrograde amnesia
+R413	1	Other amnesia
+R414	1	Neurologic neglect syndrome
+R418	0	Other symptoms and signs involving cognitive functions and awareness
+R4181	1	Age-related cognitive decline
+R4182	1	Altered mental status, unspecified
+R4183	1	Borderline intellectual functioning
+R4184	0	Other specified cognitive deficit
+R41840	1	Attention and concentration deficit
+R41841	1	Cognitive communication deficit
+R41842	1	Visuospatial deficit
+R41843	1	Psychomotor deficit
+R41844	1	Frontal lobe and executive function deficit
+R4185	1	Anosognosia
+R4189	1	Other symptoms and signs involving cognitive functions and awareness
+R419	1	Unspecified symptoms and signs involving cognitive functions and awareness
+R42	1	Dizziness and giddiness
+R43	0	Disturbances of smell and taste
+R430	1	Anosmia
+R431	1	Parosmia
+R432	1	Parageusia
+R438	1	Other disturbances of smell and taste
+R439	1	Unspecified disturbances of smell and taste
+R44	0	Other symptoms and signs involving general sensations and perceptions
+R440	1	Auditory hallucinations
+R441	1	Visual hallucinations
+R442	1	Other hallucinations
+R443	1	Hallucinations, unspecified
+R448	1	Other symptoms and signs involving general sensations and perceptions
+R449	1	Unspecified symptoms and signs involving general sensations and perceptions
+R45	0	Symptoms and signs involving emotional state
+R450	1	Nervousness
+R451	1	Restlessness and agitation
+R452	1	Unhappiness
+R453	1	Demoralization and apathy
+R454	1	Irritability and anger
+R455	1	Hostility
+R456	1	Violent behavior
+R457	1	State of emotional shock and stress, unspecified
+R458	0	Other symptoms and signs involving emotional state
+R4581	1	Low self-esteem
+R4582	1	Worries
+R4583	1	Excessive crying of child, adolescent or adult
+R4584	1	Anhedonia
+R4585	0	Homicidal and suicidal ideations
+R45850	1	Homicidal ideations
+R45851	1	Suicidal ideations
+R4586	1	Emotional lability
+R4587	1	Impulsiveness
+R4588	1	Nonsuicidal self-harm
+R4589	1	Other symptoms and signs involving emotional state
+R46	0	Symptoms and signs involving appearance and behavior
+R460	1	Very low level of personal hygiene
+R461	1	Bizarre personal appearance
+R462	1	Strange and inexplicable behavior
+R463	1	Overactivity
+R464	1	Slowness and poor responsiveness
+R465	1	Suspiciousness and marked evasiveness
+R466	1	Undue concern and preoccupation with stressful events
+R467	1	Verbosity and circumstantial detail obscuring reason for contact
+R468	0	Other symptoms and signs involving appearance and behavior
+R4681	1	Obsessive-compulsive behavior
+R4689	1	Other symptoms and signs involving appearance and behavior
+R47	0	Speech disturbances, not elsewhere classified
+R470	0	Dysphasia and aphasia
+R4701	1	Aphasia
+R4702	1	Dysphasia
+R471	1	Dysarthria and anarthria
+R478	0	Other speech disturbances
+R4781	1	Slurred speech
+R4782	1	Fluency disorder in conditions classified elsewhere
+R4789	1	Other speech disturbances
+R479	1	Unspecified speech disturbances
+R48	0	Dyslexia and other symbolic dysfunctions, not elsewhere classified
+R480	1	Dyslexia and alexia
+R481	1	Agnosia
+R482	1	Apraxia
+R483	1	Visual agnosia
+R488	1	Other symbolic dysfunctions
+R489	1	Unspecified symbolic dysfunctions
+R49	0	Voice and resonance disorders
+R490	1	Dysphonia
+R491	1	Aphonia
+R492	0	Hypernasality and hyponasality
+R4921	1	Hypernasality
+R4922	1	Hyponasality
+R498	1	Other voice and resonance disorders
+R499	1	Unspecified voice and resonance disorder
+R50	0	Fever of other and unknown origin
+R502	1	Drug induced fever
+R508	0	Other specified fever
+R5081	1	Fever presenting with conditions classified elsewhere
+R5082	1	Postprocedural fever
+R5083	1	Postvaccination fever
+R5084	1	Febrile nonhemolytic transfusion reaction
+R509	1	Fever, unspecified
+R51	0	Headache
+R510	1	Headache with orthostatic component, not elsewhere classified
+R519	1	Headache, unspecified
+R52	1	Pain, unspecified
+R53	0	Malaise and fatigue
+R530	1	Neoplastic (malignant) related fatigue
+R531	1	Weakness
+R532	1	Functional quadriplegia
+R538	0	Other malaise and fatigue
+R5381	1	Other malaise
+R5382	1	Chronic fatigue, unspecified
+R5383	1	Other fatigue
+R54	1	Age-related physical debility
+R55	1	Syncope and collapse
+R56	0	Convulsions, not elsewhere classified
+R560	0	Febrile convulsions
+R5600	1	Simple febrile convulsions
+R5601	1	Complex febrile convulsions
+R561	1	Post traumatic seizures
+R569	1	Unspecified convulsions
+R57	0	Shock, not elsewhere classified
+R570	1	Cardiogenic shock
+R571	1	Hypovolemic shock
+R578	1	Other shock
+R579	1	Shock, unspecified
+R58	1	Hemorrhage, not elsewhere classified
+R59	0	Enlarged lymph nodes
+R590	1	Localized enlarged lymph nodes
+R591	1	Generalized enlarged lymph nodes
+R599	1	Enlarged lymph nodes, unspecified
+R60	0	Edema, not elsewhere classified
+R600	1	Localized edema
+R601	1	Generalized edema
+R609	1	Edema, unspecified
+R61	1	Generalized hyperhidrosis
+R62	0	Lack of expected normal physiological development in childhood and adults
+R620	1	Delayed milestone in childhood
+R625	0	Other and unspecified lack of expected normal physiological development in childhood
+R6250	1	Unspecified lack of expected normal physiological development in childhood
+R6251	1	Failure to thrive (child)
+R6252	1	Short stature (child)
+R6259	1	Other lack of expected normal physiological development in childhood
+R627	1	Adult failure to thrive
+R63	0	Symptoms and signs concerning food and fluid intake
+R630	1	Anorexia
+R631	1	Polydipsia
+R632	1	Polyphagia
+R633	0	Feeding difficulties
+R6330	1	Feeding difficulties, unspecified
+R6331	1	Pediatric feeding disorder, acute
+R6332	1	Pediatric feeding disorder, chronic
+R6339	1	Other feeding difficulties
+R634	1	Abnormal weight loss
+R635	1	Abnormal weight gain
+R636	1	Underweight
+R638	1	Other symptoms and signs concerning food and fluid intake
+R64	1	Cachexia
+R65	0	Symptoms and signs specifically associated with systemic inflammation and infection
+R651	0	Systemic inflammatory response syndrome (SIRS) of non-infectious origin
+R6510	1	Systemic inflammatory response syndrome (SIRS) of non-infectious origin without acute organ dysfunction
+R6511	1	Systemic inflammatory response syndrome (SIRS) of non-infectious origin with acute organ dysfunction
+R652	0	Severe sepsis
+R6520	1	Severe sepsis without septic shock
+R6521	1	Severe sepsis with septic shock
+R68	0	Other general symptoms and signs
+R680	1	Hypothermia, not associated with low environmental temperature
+R681	0	Nonspecific symptoms peculiar to infancy
+R6811	1	Excessive crying of infant (baby)
+R6812	1	Fussy infant (baby)
+R6813	1	Apparent life threatening event in infant (ALTE)
+R6819	1	Other nonspecific symptoms peculiar to infancy
+R682	1	Dry mouth, unspecified
+R683	1	Clubbing of fingers
+R688	0	Other general symptoms and signs
+R6881	1	Early satiety
+R6882	1	Decreased libido
+R6883	1	Chills (without fever)
+R6884	1	Jaw pain
+R6889	1	Other general symptoms and signs
+R69	1	Illness, unspecified
+R70	0	Elevated erythrocyte sedimentation rate and abnormality of plasma viscosity
+R700	1	Elevated erythrocyte sedimentation rate
+R701	1	Abnormal plasma viscosity
+R71	0	Abnormality of red blood cells
+R710	1	Precipitous drop in hematocrit
+R718	1	Other abnormality of red blood cells
+R73	0	Elevated blood glucose level
+R730	0	Abnormal glucose
+R7301	1	Impaired fasting glucose
+R7302	1	Impaired glucose tolerance (oral)
+R7303	1	Prediabetes
+R7309	1	Other abnormal glucose
+R739	1	Hyperglycemia, unspecified
+R74	0	Abnormal serum enzyme levels
+R740	0	Nonspecific elevation of levels of transaminase and lactic acid dehydrogenase [LDH]
+R7401	1	Elevation of levels of liver transaminase levels
+R7402	1	Elevation of levels of lactic acid dehydrogenase [LDH]
+R748	1	Abnormal levels of other serum enzymes
+R749	1	Abnormal serum enzyme level, unspecified
+R75	1	Inconclusive laboratory evidence of human immunodeficiency virus [HIV]
+R76	0	Other abnormal immunological findings in serum
+R760	1	Raised antibody titer
+R761	0	Nonspecific reaction to test for tuberculosis
+R7611	1	Nonspecific reaction to tuberculin skin test without active tuberculosis
+R7612	1	Nonspecific reaction to cell mediated immunity measurement of gamma interferon antigen response without active tuberculosis
+R768	0	Other specified abnormal immunological findings in serum
+R7681	1	Abnormal rheumatoid factor and anti-citrullinated protein antibody without rheumatoid arthritis
+R7689	1	Other specified abnormal immunological findings in serum
+R769	1	Abnormal immunological finding in serum, unspecified
+R77	0	Other abnormalities of plasma proteins
+R770	1	Abnormality of albumin
+R771	1	Abnormality of globulin
+R772	1	Abnormality of alphafetoprotein
+R778	1	Other specified abnormalities of plasma proteins
+R779	1	Abnormality of plasma protein, unspecified
+R78	0	Findings of drugs and other substances, not normally found in blood
+R780	1	Finding of alcohol in blood
+R781	1	Finding of opiate drug in blood
+R782	1	Finding of cocaine in blood
+R783	1	Finding of hallucinogen in blood
+R784	1	Finding of other drugs of addictive potential in blood
+R785	1	Finding of other psychotropic drug in blood
+R786	1	Finding of steroid agent in blood
+R787	0	Finding of abnormal level of heavy metals in blood
+R7871	1	Abnormal lead level in blood
+R7872	1	Abnormal gadolinium level in blood
+R7879	1	Finding of abnormal level of heavy metals in blood
+R788	0	Finding of other specified substances, not normally found in blood
+R7881	1	Bacteremia
+R7889	1	Finding of other specified substances, not normally found in blood
+R789	1	Finding of unspecified substance, not normally found in blood
+R79	0	Other abnormal findings of blood chemistry
+R790	1	Abnormal level of blood mineral
+R791	1	Abnormal coagulation profile
+R798	0	Other specified abnormal findings of blood chemistry
+R7981	1	Abnormal blood-gas level
+R7982	1	Elevated C-reactive protein (CRP)
+R7983	1	Abnormal findings of blood amino-acid level
+R7989	1	Other specified abnormal findings of blood chemistry
+R799	1	Abnormal finding of blood chemistry, unspecified
+R80	0	Proteinuria
+R800	1	Isolated proteinuria
+R801	1	Persistent proteinuria, unspecified
+R802	1	Orthostatic proteinuria, unspecified
+R803	1	Bence Jones proteinuria
+R808	1	Other proteinuria
+R809	1	Proteinuria, unspecified
+R81	1	Glycosuria
+R82	0	Other and unspecified abnormal findings in urine
+R820	1	Chyluria
+R821	1	Myoglobinuria
+R822	1	Biliuria
+R823	1	Hemoglobinuria
+R824	1	Acetonuria
+R825	1	Elevated urine levels of drugs, medicaments and biological substances
+R826	1	Abnormal urine levels of substances chiefly nonmedicinal as to source
+R827	0	Abnormal findings on microbiological examination of urine
+R8271	1	Bacteriuria
+R8279	1	Other abnormal findings on microbiological examination of urine
+R828	0	Abnormal findings on cytological and histological examination of urine
+R8281	1	Pyuria
+R8289	1	Other abnormal findings on cytological and histological examination of urine
+R829	0	Other and unspecified abnormal findings in urine
+R8290	1	Unspecified abnormal findings in urine
+R8291	1	Other chromoabnormalities of urine
+R8299	0	Other abnormal findings in urine
+R82991	1	Hypocitraturia
+R82992	1	Hyperoxaluria
+R82993	1	Hyperuricosuria
+R82994	1	Hypercalciuria
+R82998	1	Other abnormal findings in urine
+R83	0	Abnormal findings in cerebrospinal fluid
+R830	1	Abnormal level of enzymes in cerebrospinal fluid
+R831	1	Abnormal level of hormones in cerebrospinal fluid
+R832	1	Abnormal level of other drugs, medicaments and biological substances in cerebrospinal fluid
+R833	1	Abnormal level of substances chiefly nonmedicinal as to source in cerebrospinal fluid
+R834	1	Abnormal immunological findings in cerebrospinal fluid
+R835	1	Abnormal microbiological findings in cerebrospinal fluid
+R836	1	Abnormal cytological findings in cerebrospinal fluid
+R838	1	Other abnormal findings in cerebrospinal fluid
+R839	1	Unspecified abnormal finding in cerebrospinal fluid
+R84	0	Abnormal findings in specimens from respiratory organs and thorax
+R840	1	Abnormal level of enzymes in specimens from respiratory organs and thorax
+R841	1	Abnormal level of hormones in specimens from respiratory organs and thorax
+R842	1	Abnormal level of other drugs, medicaments and biological substances in specimens from respiratory organs and thorax
+R843	1	Abnormal level of substances chiefly nonmedicinal as to source in specimens from respiratory organs and thorax
+R844	1	Abnormal immunological findings in specimens from respiratory organs and thorax
+R845	1	Abnormal microbiological findings in specimens from respiratory organs and thorax
+R846	1	Abnormal cytological findings in specimens from respiratory organs and thorax
+R847	1	Abnormal histological findings in specimens from respiratory organs and thorax
+R848	1	Other abnormal findings in specimens from respiratory organs and thorax
+R849	1	Unspecified abnormal finding in specimens from respiratory organs and thorax
+R85	0	Abnormal findings in specimens from digestive organs and abdominal cavity
+R850	1	Abnormal level of enzymes in specimens from digestive organs and abdominal cavity
+R851	1	Abnormal level of hormones in specimens from digestive organs and abdominal cavity
+R852	1	Abnormal level of other drugs, medicaments and biological substances in specimens from digestive organs and abdominal cavity
+R853	1	Abnormal level of substances chiefly nonmedicinal as to source in specimens from digestive organs and abdominal cavity
+R854	1	Abnormal immunological findings in specimens from digestive organs and abdominal cavity
+R855	1	Abnormal microbiological findings in specimens from digestive organs and abdominal cavity
+R856	0	Abnormal cytological findings in specimens from digestive organs and abdominal cavity
+R8561	0	Abnormal cytologic smear of anus
+R85610	1	Atypical squamous cells of undetermined significance on cytologic smear of anus (ASC-US)
+R85611	1	Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of anus (ASC-H)
+R85612	1	Low grade squamous intraepithelial lesion on cytologic smear of anus (LGSIL)
+R85613	1	High grade squamous intraepithelial lesion on cytologic smear of anus (HGSIL)
+R85614	1	Cytologic evidence of malignancy on smear of anus
+R85615	1	Unsatisfactory cytologic smear of anus
+R85616	1	Satisfactory anal smear but lacking transformation zone
+R85618	1	Other abnormal cytological findings on specimens from anus
+R85619	1	Unspecified abnormal cytological findings in specimens from anus
+R8569	1	Abnormal cytological findings in specimens from other digestive organs and abdominal cavity
+R857	1	Abnormal histological findings in specimens from digestive organs and abdominal cavity
+R858	0	Other abnormal findings in specimens from digestive organs and abdominal cavity
+R8581	1	Anal high risk human papillomavirus (HPV) DNA test positive
+R8582	1	Anal low risk human papillomavirus (HPV) DNA test positive
+R8589	1	Other abnormal findings in specimens from digestive organs and abdominal cavity
+R859	1	Unspecified abnormal finding in specimens from digestive organs and abdominal cavity
+R86	0	Abnormal findings in specimens from male genital organs
+R860	1	Abnormal level of enzymes in specimens from male genital organs
+R861	1	Abnormal level of hormones in specimens from male genital organs
+R862	1	Abnormal level of other drugs, medicaments and biological substances in specimens from male genital organs
+R863	1	Abnormal level of substances chiefly nonmedicinal as to source in specimens from male genital organs
+R864	1	Abnormal immunological findings in specimens from male genital organs
+R865	1	Abnormal microbiological findings in specimens from male genital organs
+R866	1	Abnormal cytological findings in specimens from male genital organs
+R867	1	Abnormal histological findings in specimens from male genital organs
+R868	1	Other abnormal findings in specimens from male genital organs
+R869	1	Unspecified abnormal finding in specimens from male genital organs
+R87	0	Abnormal findings in specimens from female genital organs
+R870	1	Abnormal level of enzymes in specimens from female genital organs
+R871	1	Abnormal level of hormones in specimens from female genital organs
+R872	1	Abnormal level of other drugs, medicaments and biological substances in specimens from female genital organs
+R873	1	Abnormal level of substances chiefly nonmedicinal as to source in specimens from female genital organs
+R874	1	Abnormal immunological findings in specimens from female genital organs
+R875	1	Abnormal microbiological findings in specimens from female genital organs
+R876	0	Abnormal cytological findings in specimens from female genital organs
+R8761	0	Abnormal cytological findings in specimens from cervix uteri
+R87610	1	Atypical squamous cells of undetermined significance on cytologic smear of cervix (ASC-US)
+R87611	1	Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of cervix (ASC-H)
+R87612	1	Low grade squamous intraepithelial lesion on cytologic smear of cervix (LGSIL)
+R87613	1	High grade squamous intraepithelial lesion on cytologic smear of cervix (HGSIL)
+R87614	1	Cytologic evidence of malignancy on smear of cervix
+R87615	1	Unsatisfactory cytologic smear of cervix
+R87616	1	Satisfactory cervical smear but lacking transformation zone
+R87618	1	Other abnormal cytological findings on specimens from cervix uteri
+R87619	1	Unspecified abnormal cytological findings in specimens from cervix uteri
+R8762	0	Abnormal cytological findings in specimens from vagina
+R87620	1	Atypical squamous cells of undetermined significance on cytologic smear of vagina (ASC-US)
+R87621	1	Atypical squamous cells cannot exclude high grade squamous intraepithelial lesion on cytologic smear of vagina (ASC-H)
+R87622	1	Low grade squamous intraepithelial lesion on cytologic smear of vagina (LGSIL)
+R87623	1	High grade squamous intraepithelial lesion on cytologic smear of vagina (HGSIL)
+R87624	1	Cytologic evidence of malignancy on smear of vagina
+R87625	1	Unsatisfactory cytologic smear of vagina
+R87628	1	Other abnormal cytological findings on specimens from vagina
+R87629	1	Unspecified abnormal cytological findings in specimens from vagina
+R8769	1	Abnormal cytological findings in specimens from other female genital organs
+R877	1	Abnormal histological findings in specimens from female genital organs
+R878	0	Other abnormal findings in specimens from female genital organs
+R8781	0	High risk human papillomavirus (HPV) DNA test positive from female genital organs
+R87810	1	Cervical high risk human papillomavirus (HPV) DNA test positive
+R87811	1	Vaginal high risk human papillomavirus (HPV) DNA test positive
+R8782	0	Low risk human papillomavirus (HPV) DNA test positive from female genital organs
+R87820	1	Cervical low risk human papillomavirus (HPV) DNA test positive
+R87821	1	Vaginal low risk human papillomavirus (HPV) DNA test positive
+R8789	1	Other abnormal findings in specimens from female genital organs
+R879	1	Unspecified abnormal finding in specimens from female genital organs
+R88	0	Abnormal findings in other body fluids and substances
+R880	1	Cloudy (hemodialysis) (peritoneal) dialysis effluent
+R888	1	Abnormal findings in other body fluids and substances
+R89	0	Abnormal findings in specimens from other organs, systems and tissues
+R890	1	Abnormal level of enzymes in specimens from other organs, systems and tissues
+R891	1	Abnormal level of hormones in specimens from other organs, systems and tissues
+R892	1	Abnormal level of other drugs, medicaments and biological substances in specimens from other organs, systems and tissues
+R893	1	Abnormal level of substances chiefly nonmedicinal as to source in specimens from other organs, systems and tissues
+R894	1	Abnormal immunological findings in specimens from other organs, systems and tissues
+R895	1	Abnormal microbiological findings in specimens from other organs, systems and tissues
+R896	1	Abnormal cytological findings in specimens from other organs, systems and tissues
+R897	1	Abnormal histological findings in specimens from other organs, systems and tissues
+R898	1	Other abnormal findings in specimens from other organs, systems and tissues
+R899	1	Unspecified abnormal finding in specimens from other organs, systems and tissues
+R90	0	Abnormal findings on diagnostic imaging of central nervous system
+R900	1	Intracranial space-occupying lesion found on diagnostic imaging of central nervous system
+R908	0	Other abnormal findings on diagnostic imaging of central nervous system
+R9081	1	Abnormal echoencephalogram
+R9082	1	White matter disease, unspecified
+R9089	1	Other abnormal findings on diagnostic imaging of central nervous system
+R91	0	Abnormal findings on diagnostic imaging of lung
+R911	1	Solitary pulmonary nodule
+R918	1	Other nonspecific abnormal finding of lung field
+R92	0	Abnormal and inconclusive findings on diagnostic imaging of breast
+R920	1	Mammographic microcalcification found on diagnostic imaging of breast
+R921	1	Mammographic calcification found on diagnostic imaging of breast
+R922	1	Inconclusive mammogram
+R923	0	Mammographic density found on imaging of breast
+R9230	1	Dense breasts, unspecified
+R9231	0	Mammographic fatty tissue density of breast
+R92311	1	Mammographic fatty tissue density, right breast
+R92312	1	Mammographic fatty tissue density, left breast
+R92313	1	Mammographic fatty tissue density, bilateral breasts
+R9232	0	Mammographic fibroglandular density of breast
+R92321	1	Mammographic fibroglandular density, right breast
+R92322	1	Mammographic fibroglandular density, left breast
+R92323	1	Mammographic fibroglandular density, bilateral breasts
+R9233	0	Mammographic heterogeneous density of breast
+R92331	1	Mammographic heterogeneous density, right breast
+R92332	1	Mammographic heterogeneous density, left breast
+R92333	1	Mammographic heterogeneous density, bilateral breasts
+R9234	0	Mammographic extreme density of breast
+R92341	1	Mammographic extreme density, right breast
+R92342	1	Mammographic extreme density, left breast
+R92343	1	Mammographic extreme density, bilateral breasts
+R928	1	Other abnormal and inconclusive findings on diagnostic imaging of breast
+R93	0	Abnormal findings on diagnostic imaging of other body structures
+R930	1	Abnormal findings on diagnostic imaging of skull and head, not elsewhere classified
+R931	1	Abnormal findings on diagnostic imaging of heart and coronary circulation
+R932	1	Abnormal findings on diagnostic imaging of liver and biliary tract
+R933	1	Abnormal findings on diagnostic imaging of other parts of digestive tract
+R934	0	Abnormal findings on diagnostic imaging of urinary organs
+R9341	1	Abnormal radiologic findings on diagnostic imaging of renal pelvis, ureter, or bladder
+R9342	0	Abnormal radiologic findings on diagnostic imaging of kidney
+R93421	1	Abnormal radiologic findings on diagnostic imaging of right kidney
+R93422	1	Abnormal radiologic findings on diagnostic imaging of left kidney
+R93429	1	Abnormal radiologic findings on diagnostic imaging of unspecified kidney
+R9349	1	Abnormal radiologic findings on diagnostic imaging of other urinary organs
+R935	1	Abnormal findings on diagnostic imaging of other abdominal regions, including retroperitoneum
+R936	1	Abnormal findings on diagnostic imaging of limbs
+R937	1	Abnormal findings on diagnostic imaging of other parts of musculoskeletal system
+R938	0	Abnormal findings on diagnostic imaging of other specified body structures
+R9381	0	Abnormal radiologic findings on diagnostic imaging of testis
+R93811	1	Abnormal radiologic findings on diagnostic imaging of right testicle
+R93812	1	Abnormal radiologic findings on diagnostic imaging of left testicle
+R93813	1	Abnormal radiologic findings on diagnostic imaging of testicles, bilateral
+R93819	1	Abnormal radiologic findings on diagnostic imaging of unspecified testicle
+R9389	1	Abnormal findings on diagnostic imaging of other specified body structures
+R939	1	Diagnostic imaging inconclusive due to excess body fat of patient
+R94	0	Abnormal results of function studies
+R940	0	Abnormal results of function studies of central nervous system
+R9401	1	Abnormal electroencephalogram [EEG]
+R9402	1	Abnormal brain scan
+R9409	1	Abnormal results of other function studies of central nervous system
+R941	0	Abnormal results of function studies of peripheral nervous system and special senses
+R9411	0	Abnormal results of function studies of eye
+R94110	1	Abnormal electro-oculogram [EOG]
+R94111	1	Abnormal electroretinogram [ERG]
+R94112	1	Abnormal visually evoked potential [VEP]
+R94113	1	Abnormal oculomotor study
+R94118	1	Abnormal results of other function studies of eye
+R9412	0	Abnormal results of function studies of ear and other special senses
+R94120	1	Abnormal auditory function study
+R94121	1	Abnormal vestibular function study
+R94128	1	Abnormal results of other function studies of ear and other special senses
+R9413	0	Abnormal results of function studies of peripheral nervous system
+R94130	1	Abnormal response to nerve stimulation, unspecified
+R94131	1	Abnormal electromyogram [EMG]
+R94138	1	Abnormal results of other function studies of peripheral nervous system
+R942	1	Abnormal results of pulmonary function studies
+R943	0	Abnormal results of cardiovascular function studies
+R9430	1	Abnormal result of cardiovascular function study, unspecified
+R9431	1	Abnormal electrocardiogram [ECG] [EKG]
+R9439	1	Abnormal result of other cardiovascular function study
+R944	1	Abnormal results of kidney function studies
+R945	1	Abnormal results of liver function studies
+R946	1	Abnormal results of thyroid function studies
+R947	1	Abnormal results of other endocrine function studies
+R948	1	Abnormal results of function studies of other organs and systems
+R97	0	Abnormal tumor markers
+R970	1	Elevated carcinoembryonic antigen [CEA]
+R971	1	Elevated cancer antigen 125 [CA 125]
+R972	0	Elevated prostate specific antigen [PSA]
+R9720	1	Elevated prostate specific antigen [PSA]
+R9721	1	Rising PSA following treatment for malignant neoplasm of prostate
+R978	1	Other abnormal tumor markers
+R99	1	Ill-defined and unknown cause of mortality

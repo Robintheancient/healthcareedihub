@@ -1,0 +1,1047 @@
+N00	0	Acute nephritic syndrome
+N000	1	Acute nephritic syndrome with minor glomerular abnormality
+N001	1	Acute nephritic syndrome with focal and segmental glomerular lesions
+N002	1	Acute nephritic syndrome with diffuse membranous glomerulonephritis
+N003	1	Acute nephritic syndrome with diffuse mesangial proliferative glomerulonephritis
+N004	1	Acute nephritic syndrome with diffuse endocapillary proliferative glomerulonephritis
+N005	1	Acute nephritic syndrome with diffuse mesangiocapillary glomerulonephritis
+N006	1	Acute nephritic syndrome with dense deposit disease
+N007	1	Acute nephritic syndrome with diffuse crescentic glomerulonephritis
+N008	1	Acute nephritic syndrome with other morphologic changes
+N009	1	Acute nephritic syndrome with unspecified morphologic changes
+N00A	1	Acute nephritic syndrome with C3 glomerulonephritis
+N00B	0	Acute nephritic syndrome with immune complex membranoproliferative glomerulonephritis
+N00B1	1	Acute nephritic syndrome with idiopathic immune membranoproliferative glomerulonephritis (IC-MPGN)
+N00B2	1	Acute nephritic syndrome with secondary immune complex membranoproliferative glomerulonephritis (IC-MPGN)
+N01	0	Rapidly progressive nephritic syndrome
+N010	1	Rapidly progressive nephritic syndrome with minor glomerular abnormality
+N011	1	Rapidly progressive nephritic syndrome with focal and segmental glomerular lesions
+N012	1	Rapidly progressive nephritic syndrome with diffuse membranous glomerulonephritis
+N013	1	Rapidly progressive nephritic syndrome with diffuse mesangial proliferative glomerulonephritis
+N014	1	Rapidly progressive nephritic syndrome with diffuse endocapillary proliferative glomerulonephritis
+N015	1	Rapidly progressive nephritic syndrome with diffuse mesangiocapillary glomerulonephritis
+N016	1	Rapidly progressive nephritic syndrome with dense deposit disease
+N017	1	Rapidly progressive nephritic syndrome with diffuse crescentic glomerulonephritis
+N018	1	Rapidly progressive nephritic syndrome with other morphologic changes
+N019	1	Rapidly progressive nephritic syndrome with unspecified morphologic changes
+N01A	1	Rapidly progressive nephritic syndrome with C3 glomerulonephritis
+N02	0	Recurrent and persistent hematuria
+N020	1	Recurrent and persistent hematuria with minor glomerular abnormality
+N021	1	Recurrent and persistent hematuria with focal and segmental glomerular lesions
+N022	1	Recurrent and persistent hematuria with diffuse membranous glomerulonephritis
+N023	1	Recurrent and persistent hematuria with diffuse mesangial proliferative glomerulonephritis
+N024	1	Recurrent and persistent hematuria with diffuse endocapillary proliferative glomerulonephritis
+N025	1	Recurrent and persistent hematuria with diffuse mesangiocapillary glomerulonephritis
+N026	1	Recurrent and persistent hematuria with dense deposit disease
+N027	1	Recurrent and persistent hematuria with diffuse crescentic glomerulonephritis
+N028	1	Recurrent and persistent hematuria with other morphologic changes
+N029	1	Recurrent and persistent hematuria with unspecified morphologic changes
+N02A	1	Recurrent and persistent hematuria with C3 glomerulonephritis
+N02B	0	Recurrent and persistent immunoglobulin A nephropathy
+N02B1	1	Recurrent and persistent immunoglobulin A nephropathy with glomerular lesion
+N02B2	1	Recurrent and persistent immunoglobulin A nephropathy with focal and segmental glomerular lesion
+N02B3	1	Recurrent and persistent immunoglobulin A nephropathy with diffuse membranoproliferative glomerulonephritis
+N02B4	1	Recurrent and persistent immunoglobulin A nephropathy with diffuse membranous glomerulonephritis
+N02B5	1	Recurrent and persistent immunoglobulin A nephropathy with diffuse mesangial proliferative glomerulonephritis
+N02B6	1	Recurrent and persistent immunoglobulin A nephropathy with diffuse mesangiocapillary glomerulonephritis
+N02B9	1	Other recurrent and persistent immunoglobulin A nephropathy
+N03	0	Chronic nephritic syndrome
+N030	1	Chronic nephritic syndrome with minor glomerular abnormality
+N031	1	Chronic nephritic syndrome with focal and segmental glomerular lesions
+N032	1	Chronic nephritic syndrome with diffuse membranous glomerulonephritis
+N033	1	Chronic nephritic syndrome with diffuse mesangial proliferative glomerulonephritis
+N034	1	Chronic nephritic syndrome with diffuse endocapillary proliferative glomerulonephritis
+N035	1	Chronic nephritic syndrome with diffuse mesangiocapillary glomerulonephritis
+N036	1	Chronic nephritic syndrome with dense deposit disease
+N037	1	Chronic nephritic syndrome with diffuse crescentic glomerulonephritis
+N038	1	Chronic nephritic syndrome with other morphologic changes
+N039	1	Chronic nephritic syndrome with unspecified morphologic changes
+N03A	1	Chronic nephritic syndrome with C3 glomerulonephritis
+N04	0	Nephrotic syndrome
+N040	1	Nephrotic syndrome with minor glomerular abnormality
+N041	1	Nephrotic syndrome with focal and segmental glomerular lesions
+N042	0	Nephrotic syndrome with diffuse membranous glomerulonephritis
+N0420	1	Nephrotic syndrome with diffuse membranous glomerulonephritis, unspecified
+N0421	1	Primary membranous nephropathy with nephrotic syndrome
+N0422	1	Secondary membranous nephropathy with nephrotic syndrome
+N0429	1	Other nephrotic syndrome with diffuse membranous glomerulonephritis
+N043	1	Nephrotic syndrome with diffuse mesangial proliferative glomerulonephritis
+N044	1	Nephrotic syndrome with diffuse endocapillary proliferative glomerulonephritis
+N045	1	Nephrotic syndrome with diffuse mesangiocapillary glomerulonephritis
+N046	1	Nephrotic syndrome with dense deposit disease
+N047	1	Nephrotic syndrome with diffuse crescentic glomerulonephritis
+N048	1	Nephrotic syndrome with other morphologic changes
+N049	1	Nephrotic syndrome with unspecified morphologic changes
+N04A	1	Nephrotic syndrome with C3 glomerulonephritis
+N04B	0	Nephrotic syndrome with immune complex membranoproliferative glomerulonephritis (IC-MPGN)
+N04B1	1	Nephrotic syndrome with idiopathic immune complex membranoproliferative glomerulonephritis (IC-MPGN)
+N04B2	1	Nephrotic syndrome with secondary immune complex membranoproliferative glomerulonephritis (IC-MPGN)
+N05	0	Unspecified nephritic syndrome
+N050	1	Unspecified nephritic syndrome with minor glomerular abnormality
+N051	1	Unspecified nephritic syndrome with focal and segmental glomerular lesions
+N052	1	Unspecified nephritic syndrome with diffuse membranous glomerulonephritis
+N053	1	Unspecified nephritic syndrome with diffuse mesangial proliferative glomerulonephritis
+N054	1	Unspecified nephritic syndrome with diffuse endocapillary proliferative glomerulonephritis
+N055	1	Unspecified nephritic syndrome with diffuse mesangiocapillary glomerulonephritis
+N056	1	Unspecified nephritic syndrome with dense deposit disease
+N057	1	Unspecified nephritic syndrome with diffuse crescentic glomerulonephritis
+N058	1	Unspecified nephritic syndrome with other morphologic changes
+N059	1	Unspecified nephritic syndrome with unspecified morphologic changes
+N05A	1	Unspecified nephritic syndrome with C3 glomerulonephritis
+N06	0	Isolated proteinuria with specified morphological lesion
+N060	1	Isolated proteinuria with minor glomerular abnormality
+N061	1	Isolated proteinuria with focal and segmental glomerular lesions
+N062	0	Isolated proteinuria with diffuse membranous glomerulonephritis
+N0620	1	Isolated proteinuria with diffuse membranous glomerulonephritis, unspecified
+N0621	1	Primary membranous nephropathy with isolated proteinuria
+N0622	1	Secondary membranous nephropathy with isolated proteinuria
+N0629	1	Other isolated proteinuria with diffuse membranous glomerulonephritis
+N063	1	Isolated proteinuria with diffuse mesangial proliferative glomerulonephritis
+N064	1	Isolated proteinuria with diffuse endocapillary proliferative glomerulonephritis
+N065	1	Isolated proteinuria with diffuse mesangiocapillary glomerulonephritis
+N066	1	Isolated proteinuria with dense deposit disease
+N067	1	Isolated proteinuria with diffuse crescentic glomerulonephritis
+N068	1	Isolated proteinuria with other morphologic lesion
+N069	1	Isolated proteinuria with unspecified morphologic lesion
+N06A	1	Isolated proteinuria with C3 glomerulonephritis
+N07	0	Hereditary nephropathy, not elsewhere classified
+N070	1	Hereditary nephropathy, not elsewhere classified with minor glomerular abnormality
+N071	1	Hereditary nephropathy, not elsewhere classified with focal and segmental glomerular lesions
+N072	1	Hereditary nephropathy, not elsewhere classified with diffuse membranous glomerulonephritis
+N073	1	Hereditary nephropathy, not elsewhere classified with diffuse mesangial proliferative glomerulonephritis
+N074	1	Hereditary nephropathy, not elsewhere classified with diffuse endocapillary proliferative glomerulonephritis
+N075	1	Hereditary nephropathy, not elsewhere classified with diffuse mesangiocapillary glomerulonephritis
+N076	1	Hereditary nephropathy, not elsewhere classified with dense deposit disease
+N077	1	Hereditary nephropathy, not elsewhere classified with diffuse crescentic glomerulonephritis
+N078	1	Hereditary nephropathy, not elsewhere classified with other morphologic lesions
+N079	1	Hereditary nephropathy, not elsewhere classified with unspecified morphologic lesions
+N07A	1	Hereditary nephropathy, not elsewhere classified with C3 glomerulonephritis
+N07B	1	Hereditary nephropathy, not elsewhere classified with APOL1-mediated kidney disease [AMKD]
+N08	1	Glomerular disorders in diseases classified elsewhere
+N10	1	Acute pyelonephritis
+N11	0	Chronic tubulo-interstitial nephritis
+N110	1	Nonobstructive reflux-associated chronic pyelonephritis
+N111	1	Chronic obstructive pyelonephritis
+N118	1	Other chronic tubulo-interstitial nephritis
+N119	1	Chronic tubulo-interstitial nephritis, unspecified
+N12	1	Tubulo-interstitial nephritis, not specified as acute or chronic
+N13	0	Obstructive and reflux uropathy
+N130	1	Hydronephrosis with ureteropelvic junction obstruction
+N131	1	Hydronephrosis with ureteral stricture, not elsewhere classified
+N132	1	Hydronephrosis with renal and ureteral calculous obstruction
+N133	0	Other and unspecified hydronephrosis
+N1330	1	Unspecified hydronephrosis
+N1339	1	Other hydronephrosis
+N134	1	Hydroureter
+N135	1	Crossing vessel and stricture of ureter without hydronephrosis
+N136	1	Pyonephrosis
+N137	0	Vesicoureteral-reflux
+N1370	1	Vesicoureteral-reflux, unspecified
+N1371	1	Vesicoureteral-reflux without reflux nephropathy
+N1372	0	Vesicoureteral-reflux with reflux nephropathy without hydroureter
+N13721	1	Vesicoureteral-reflux with reflux nephropathy without hydroureter, unilateral
+N13722	1	Vesicoureteral-reflux with reflux nephropathy without hydroureter, bilateral
+N13729	1	Vesicoureteral-reflux with reflux nephropathy without hydroureter, unspecified
+N1373	0	Vesicoureteral-reflux with reflux nephropathy with hydroureter
+N13731	1	Vesicoureteral-reflux with reflux nephropathy with hydroureter, unilateral
+N13732	1	Vesicoureteral-reflux with reflux nephropathy with hydroureter, bilateral
+N13739	1	Vesicoureteral-reflux with reflux nephropathy with hydroureter, unspecified
+N138	1	Other obstructive and reflux uropathy
+N139	1	Obstructive and reflux uropathy, unspecified
+N14	0	Drug- and heavy-metal-induced tubulo-interstitial and tubular conditions
+N140	1	Analgesic nephropathy
+N141	0	Nephropathy induced by other drugs, medicaments and biological substances
+N1411	1	Contrast-induced nephropathy
+N1419	1	Nephropathy induced by other drugs, medicaments and biological substances
+N142	1	Nephropathy induced by unspecified drug, medicament or biological substance
+N143	1	Nephropathy induced by heavy metals
+N144	1	Toxic nephropathy, not elsewhere classified
+N15	0	Other renal tubulo-interstitial diseases
+N150	1	Balkan nephropathy
+N151	1	Renal and perinephric abscess
+N158	1	Other specified renal tubulo-interstitial diseases
+N159	1	Renal tubulo-interstitial disease, unspecified
+N16	1	Renal tubulo-interstitial disorders in diseases classified elsewhere
+N17	0	Acute kidney failure
+N170	1	Acute kidney failure with tubular necrosis
+N171	1	Acute kidney failure with acute cortical necrosis
+N172	1	Acute kidney failure with medullary necrosis
+N178	1	Other acute kidney failure
+N179	1	Acute kidney failure, unspecified
+N18	0	Chronic kidney disease (CKD)
+N181	1	Chronic kidney disease, stage 1
+N182	1	Chronic kidney disease, stage 2 (mild)
+N183	0	Chronic kidney disease, stage 3 (moderate)
+N1830	1	Chronic kidney disease, stage 3 unspecified
+N1831	1	Chronic kidney disease, stage 3a
+N1832	1	Chronic kidney disease, stage 3b
+N184	1	Chronic kidney disease, stage 4 (severe)
+N185	1	Chronic kidney disease, stage 5
+N186	1	End stage renal disease
+N189	1	Chronic kidney disease, unspecified
+N19	1	Unspecified kidney failure
+N20	0	Calculus of kidney and ureter
+N200	1	Calculus of kidney
+N201	1	Calculus of ureter
+N202	1	Calculus of kidney with calculus of ureter
+N209	1	Urinary calculus, unspecified
+N21	0	Calculus of lower urinary tract
+N210	1	Calculus in bladder
+N211	1	Calculus in urethra
+N218	1	Other lower urinary tract calculus
+N219	1	Calculus of lower urinary tract, unspecified
+N22	1	Calculus of urinary tract in diseases classified elsewhere
+N23	1	Unspecified renal colic
+N25	0	Disorders resulting from impaired renal tubular function
+N250	1	Renal osteodystrophy
+N251	1	Nephrogenic diabetes insipidus
+N258	0	Other disorders resulting from impaired renal tubular function
+N2581	1	Secondary hyperparathyroidism of renal origin
+N2589	1	Other disorders resulting from impaired renal tubular function
+N259	1	Disorder resulting from impaired renal tubular function, unspecified
+N26	0	Unspecified contracted kidney
+N261	1	Atrophy of kidney (terminal)
+N262	1	Page kidney
+N269	1	Renal sclerosis, unspecified
+N27	0	Small kidney of unknown cause
+N270	1	Small kidney, unilateral
+N271	1	Small kidney, bilateral
+N279	1	Small kidney, unspecified
+N28	0	Other disorders of kidney and ureter, not elsewhere classified
+N280	1	Ischemia and infarction of kidney
+N281	1	Cyst of kidney, acquired
+N288	0	Other specified disorders of kidney and ureter
+N2881	1	Hypertrophy of kidney
+N2882	1	Megaloureter
+N2883	1	Nephroptosis
+N2884	1	Pyelitis cystica
+N2885	1	Pyeloureteritis cystica
+N2886	1	Ureteritis cystica
+N2889	1	Other specified disorders of kidney and ureter
+N289	1	Disorder of kidney and ureter, unspecified
+N29	1	Other disorders of kidney and ureter in diseases classified elsewhere
+N30	0	Cystitis
+N300	0	Acute cystitis
+N3000	1	Acute cystitis without hematuria
+N3001	1	Acute cystitis with hematuria
+N301	0	Interstitial cystitis (chronic)
+N3010	1	Interstitial cystitis (chronic) without hematuria
+N3011	1	Interstitial cystitis (chronic) with hematuria
+N302	0	Other chronic cystitis
+N3020	1	Other chronic cystitis without hematuria
+N3021	1	Other chronic cystitis with hematuria
+N303	0	Trigonitis
+N3030	1	Trigonitis without hematuria
+N3031	1	Trigonitis with hematuria
+N304	0	Irradiation cystitis
+N3040	1	Irradiation cystitis without hematuria
+N3041	1	Irradiation cystitis with hematuria
+N308	0	Other cystitis
+N3080	1	Other cystitis without hematuria
+N3081	1	Other cystitis with hematuria
+N309	0	Cystitis, unspecified
+N3090	1	Cystitis, unspecified without hematuria
+N3091	1	Cystitis, unspecified with hematuria
+N31	0	Neuromuscular dysfunction of bladder, not elsewhere classified
+N310	1	Uninhibited neuropathic bladder, not elsewhere classified
+N311	1	Reflex neuropathic bladder, not elsewhere classified
+N312	1	Flaccid neuropathic bladder, not elsewhere classified
+N318	1	Other neuromuscular dysfunction of bladder
+N319	1	Neuromuscular dysfunction of bladder, unspecified
+N32	0	Other disorders of bladder
+N320	1	Bladder-neck obstruction
+N321	1	Vesicointestinal fistula
+N322	1	Vesical fistula, not elsewhere classified
+N323	1	Diverticulum of bladder
+N328	0	Other specified disorders of bladder
+N3281	1	Overactive bladder
+N3289	1	Other specified disorders of bladder
+N329	1	Bladder disorder, unspecified
+N33	1	Bladder disorders in diseases classified elsewhere
+N34	0	Urethritis and urethral syndrome
+N340	1	Urethral abscess
+N341	1	Nonspecific urethritis
+N342	1	Other urethritis
+N343	1	Urethral syndrome, unspecified
+N35	0	Urethral stricture
+N350	0	Post-traumatic urethral stricture
+N3501	0	Post-traumatic urethral stricture, male
+N35010	1	Post-traumatic urethral stricture, male, meatal
+N35011	1	Post-traumatic bulbous urethral stricture
+N35012	1	Post-traumatic membranous urethral stricture
+N35013	1	Post-traumatic anterior urethral stricture
+N35014	1	Post-traumatic urethral stricture, male, unspecified
+N35016	1	Post-traumatic urethral stricture, male, overlapping sites
+N3502	0	Post-traumatic urethral stricture, female
+N35021	1	Urethral stricture due to childbirth
+N35028	1	Other post-traumatic urethral stricture, female
+N351	0	Postinfective urethral stricture, not elsewhere classified
+N3511	0	Postinfective urethral stricture, not elsewhere classified, male
+N35111	1	Postinfective urethral stricture, not elsewhere classified, male, meatal
+N35112	1	Postinfective bulbous urethral stricture, not elsewhere classified, male
+N35113	1	Postinfective membranous urethral stricture, not elsewhere classified, male
+N35114	1	Postinfective anterior urethral stricture, not elsewhere classified, male
+N35116	1	Postinfective urethral stricture, not elsewhere classified, male, overlapping sites
+N35119	1	Postinfective urethral stricture, not elsewhere classified, male, unspecified
+N3512	1	Postinfective urethral stricture, not elsewhere classified, female
+N358	0	Other urethral stricture
+N3581	0	Other urethral stricture, male
+N35811	1	Other urethral stricture, male, meatal
+N35812	1	Other bulbous urethral stricture, male
+N35813	1	Other membranous urethral stricture, male
+N35814	1	Other anterior urethral stricture, male
+N35816	1	Other urethral stricture, male, overlapping sites
+N35819	1	Other urethral stricture, male, unspecified site
+N3582	1	Other urethral stricture, female
+N359	0	Urethral stricture, unspecified
+N3591	0	Urethral stricture, unspecified, male
+N35911	1	Unspecified urethral stricture, male, meatal
+N35912	1	Unspecified bulbous urethral stricture, male
+N35913	1	Unspecified membranous urethral stricture, male
+N35914	1	Unspecified anterior urethral stricture, male
+N35916	1	Unspecified urethral stricture, male, overlapping sites
+N35919	1	Unspecified urethral stricture, male, unspecified site
+N3592	1	Unspecified urethral stricture, female
+N36	0	Other disorders of urethra
+N360	1	Urethral fistula
+N361	1	Urethral diverticulum
+N362	1	Urethral caruncle
+N364	0	Urethral functional and muscular disorders
+N3641	1	Hypermobility of urethra
+N3642	1	Intrinsic sphincter deficiency (ISD)
+N3643	1	Combined hypermobility of urethra and intrinsic sphincter deficiency
+N3644	1	Muscular disorders of urethra
+N365	1	Urethral false passage
+N368	1	Other specified disorders of urethra
+N369	1	Urethral disorder, unspecified
+N37	1	Urethral disorders in diseases classified elsewhere
+N39	0	Other disorders of urinary system
+N390	1	Urinary tract infection, site not specified
+N393	1	Stress incontinence (female) (male)
+N394	0	Other specified urinary incontinence
+N3941	1	Urge incontinence
+N3942	1	Incontinence without sensory awareness
+N3943	1	Post-void dribbling
+N3944	1	Nocturnal enuresis
+N3945	1	Continuous leakage
+N3946	1	Mixed incontinence
+N3949	0	Other specified urinary incontinence
+N39490	1	Overflow incontinence
+N39491	1	Coital incontinence
+N39492	1	Postural (urinary) incontinence
+N39498	1	Other specified urinary incontinence
+N398	1	Other specified disorders of urinary system
+N399	1	Disorder of urinary system, unspecified
+N40	0	Benign prostatic hyperplasia
+N400	1	Benign prostatic hyperplasia without lower urinary tract symptoms
+N401	1	Benign prostatic hyperplasia with lower urinary tract symptoms
+N402	1	Nodular prostate without lower urinary tract symptoms
+N403	1	Nodular prostate with lower urinary tract symptoms
+N41	0	Inflammatory diseases of prostate
+N410	1	Acute prostatitis
+N411	1	Chronic prostatitis
+N412	1	Abscess of prostate
+N413	1	Prostatocystitis
+N414	1	Granulomatous prostatitis
+N418	1	Other inflammatory diseases of prostate
+N419	1	Inflammatory disease of prostate, unspecified
+N42	0	Other and unspecified disorders of prostate
+N420	1	Calculus of prostate
+N421	1	Congestion and hemorrhage of prostate
+N423	0	Dysplasia of prostate
+N4230	1	Unspecified dysplasia of prostate
+N4231	1	Prostatic intraepithelial neoplasia
+N4232	1	Atypical small acinar proliferation of prostate
+N4239	1	Other dysplasia of prostate
+N428	0	Other specified disorders of prostate
+N4281	1	Prostatodynia syndrome
+N4282	1	Prostatosis syndrome
+N4283	1	Cyst of prostate
+N4289	1	Other specified disorders of prostate
+N429	1	Disorder of prostate, unspecified
+N43	0	Hydrocele and spermatocele
+N430	1	Encysted hydrocele
+N431	1	Infected hydrocele
+N432	1	Other hydrocele
+N433	1	Hydrocele, unspecified
+N434	0	Spermatocele of epididymis
+N4340	1	Spermatocele of epididymis, unspecified
+N4341	1	Spermatocele of epididymis, single
+N4342	1	Spermatocele of epididymis, multiple
+N44	0	Noninflammatory disorders of testis
+N440	0	Torsion of testis
+N4400	1	Torsion of testis, unspecified
+N4401	1	Extravaginal torsion of spermatic cord
+N4402	1	Intravaginal torsion of spermatic cord
+N4403	1	Torsion of appendix testis
+N4404	1	Torsion of appendix epididymis
+N441	1	Cyst of tunica albuginea testis
+N442	1	Benign cyst of testis
+N448	1	Other noninflammatory disorders of the testis
+N45	0	Orchitis and epididymitis
+N451	1	Epididymitis
+N452	1	Orchitis
+N453	1	Epididymo-orchitis
+N454	1	Abscess of epididymis or testis
+N46	0	Male infertility
+N460	0	Azoospermia
+N4601	1	Organic azoospermia
+N4602	0	Azoospermia due to extratesticular causes
+N46021	1	Azoospermia due to drug therapy
+N46022	1	Azoospermia due to infection
+N46023	1	Azoospermia due to obstruction of efferent ducts
+N46024	1	Azoospermia due to radiation
+N46025	1	Azoospermia due to systemic disease
+N46029	1	Azoospermia due to other extratesticular causes
+N461	0	Oligospermia
+N4611	1	Organic oligospermia
+N4612	0	Oligospermia due to extratesticular causes
+N46121	1	Oligospermia due to drug therapy
+N46122	1	Oligospermia due to infection
+N46123	1	Oligospermia due to obstruction of efferent ducts
+N46124	1	Oligospermia due to radiation
+N46125	1	Oligospermia due to systemic disease
+N46129	1	Oligospermia due to other extratesticular causes
+N468	1	Other male infertility
+N469	1	Male infertility, unspecified
+N47	0	Disorders of prepuce
+N470	1	Adherent prepuce, newborn
+N471	1	Phimosis
+N472	1	Paraphimosis
+N473	1	Deficient foreskin
+N474	1	Benign cyst of prepuce
+N475	1	Adhesions of prepuce and glans penis
+N476	1	Balanoposthitis
+N477	1	Other inflammatory diseases of prepuce
+N478	1	Other disorders of prepuce
+N48	0	Other disorders of penis
+N480	1	Leukoplakia of penis
+N481	1	Balanitis
+N482	0	Other inflammatory disorders of penis
+N4821	1	Abscess of corpus cavernosum and penis
+N4822	1	Cellulitis of corpus cavernosum and penis
+N4829	1	Other inflammatory disorders of penis
+N483	0	Priapism
+N4830	1	Priapism, unspecified
+N4831	1	Priapism due to trauma
+N4832	1	Priapism due to disease classified elsewhere
+N4833	1	Priapism, drug-induced
+N4839	1	Other priapism
+N485	1	Ulcer of penis
+N486	1	Induration penis plastica
+N488	0	Other specified disorders of penis
+N4881	1	Thrombosis of superficial vein of penis
+N4882	1	Acquired torsion of penis
+N4883	1	Acquired buried penis
+N4889	1	Other specified disorders of penis
+N489	1	Disorder of penis, unspecified
+N49	0	Inflammatory disorders of male genital organs, not elsewhere classified
+N490	1	Inflammatory disorders of seminal vesicle
+N491	1	Inflammatory disorders of spermatic cord, tunica vaginalis and vas deferens
+N492	1	Inflammatory disorders of scrotum
+N493	1	Fournier gangrene
+N498	1	Inflammatory disorders of other specified male genital organs
+N499	1	Inflammatory disorder of unspecified male genital organ
+N50	0	Other and unspecified disorders of male genital organs
+N500	1	Atrophy of testis
+N501	1	Vascular disorders of male genital organs
+N503	1	Cyst of epididymis
+N508	0	Other specified disorders of male genital organs
+N5081	0	Testicular pain
+N50811	1	Right testicular pain
+N50812	1	Left testicular pain
+N50819	1	Testicular pain, unspecified
+N5082	1	Scrotal pain
+N5089	1	Other specified disorders of the male genital organs
+N509	1	Disorder of male genital organs, unspecified
+N51	1	Disorders of male genital organs in diseases classified elsewhere
+N52	0	Male erectile dysfunction
+N520	0	Vasculogenic erectile dysfunction
+N5201	1	Erectile dysfunction due to arterial insufficiency
+N5202	1	Corporo-venous occlusive erectile dysfunction
+N5203	1	Combined arterial insufficiency and corporo-venous occlusive erectile dysfunction
+N521	1	Erectile dysfunction due to diseases classified elsewhere
+N522	1	Drug-induced erectile dysfunction
+N523	0	Postprocedural erectile dysfunction
+N5231	1	Erectile dysfunction following radical prostatectomy
+N5232	1	Erectile dysfunction following radical cystectomy
+N5233	1	Erectile dysfunction following urethral surgery
+N5234	1	Erectile dysfunction following simple prostatectomy
+N5235	1	Erectile dysfunction following radiation therapy
+N5236	1	Erectile dysfunction following interstitial seed therapy
+N5237	1	Erectile dysfunction following prostate ablative therapy
+N5239	1	Other and unspecified postprocedural erectile dysfunction
+N528	1	Other male erectile dysfunction
+N529	1	Male erectile dysfunction, unspecified
+N53	0	Other male sexual dysfunction
+N531	0	Ejaculatory dysfunction
+N5311	1	Retarded ejaculation
+N5312	1	Painful ejaculation
+N5313	1	Anejaculatory orgasm
+N5314	1	Retrograde ejaculation
+N5319	1	Other ejaculatory dysfunction
+N538	1	Other male sexual dysfunction
+N539	1	Unspecified male sexual dysfunction
+N60	0	Benign mammary dysplasia
+N600	0	Solitary cyst of breast
+N6001	1	Solitary cyst of right breast
+N6002	1	Solitary cyst of left breast
+N6009	1	Solitary cyst of unspecified breast
+N601	0	Diffuse cystic mastopathy
+N6011	1	Diffuse cystic mastopathy of right breast
+N6012	1	Diffuse cystic mastopathy of left breast
+N6019	1	Diffuse cystic mastopathy of unspecified breast
+N602	0	Fibroadenosis of breast
+N6021	1	Fibroadenosis of right breast
+N6022	1	Fibroadenosis of left breast
+N6029	1	Fibroadenosis of unspecified breast
+N603	0	Fibrosclerosis of breast
+N6031	1	Fibrosclerosis of right breast
+N6032	1	Fibrosclerosis of left breast
+N6039	1	Fibrosclerosis of unspecified breast
+N604	0	Mammary duct ectasia
+N6041	1	Mammary duct ectasia of right breast
+N6042	1	Mammary duct ectasia of left breast
+N6049	1	Mammary duct ectasia of unspecified breast
+N608	0	Other benign mammary dysplasias
+N6081	1	Other benign mammary dysplasias of right breast
+N6082	1	Other benign mammary dysplasias of left breast
+N6089	1	Other benign mammary dysplasias of unspecified breast
+N609	0	Unspecified benign mammary dysplasia
+N6091	1	Unspecified benign mammary dysplasia of right breast
+N6092	1	Unspecified benign mammary dysplasia of left breast
+N6099	1	Unspecified benign mammary dysplasia of unspecified breast
+N61	0	Inflammatory disorders of breast
+N610	1	Mastitis without abscess
+N611	1	Abscess of the breast and nipple
+N612	0	Granulomatous mastitis
+N6120	1	Granulomatous mastitis, unspecified breast
+N6121	1	Granulomatous mastitis, right breast
+N6122	1	Granulomatous mastitis, left breast
+N6123	1	Granulomatous mastitis, bilateral breast
+N62	1	Hypertrophy of breast
+N63	0	Unspecified lump in breast
+N630	1	Unspecified lump in unspecified breast
+N631	0	Unspecified lump in the right breast
+N6310	1	Unspecified lump in the right breast, unspecified quadrant
+N6311	1	Unspecified lump in the right breast, upper outer quadrant
+N6312	1	Unspecified lump in the right breast, upper inner quadrant
+N6313	1	Unspecified lump in the right breast, lower outer quadrant
+N6314	1	Unspecified lump in the right breast, lower inner quadrant
+N6315	1	Unspecified lump in the right breast, overlapping quadrants
+N632	0	Unspecified lump in the left breast
+N6320	1	Unspecified lump in the left breast, unspecified quadrant
+N6321	1	Unspecified lump in the left breast, upper outer quadrant
+N6322	1	Unspecified lump in the left breast, upper inner quadrant
+N6323	1	Unspecified lump in the left breast, lower outer quadrant
+N6324	1	Unspecified lump in the left breast, lower inner quadrant
+N6325	1	Unspecified lump in the left breast, overlapping quadrants
+N633	0	Unspecified lump in axillary tail
+N6331	1	Unspecified lump in axillary tail of the right breast
+N6332	1	Unspecified lump in axillary tail of the left breast
+N634	0	Unspecified lump in breast, subareolar
+N6341	1	Unspecified lump in right breast, subareolar
+N6342	1	Unspecified lump in left breast, subareolar
+N64	0	Other disorders of breast
+N640	1	Fissure and fistula of nipple
+N641	1	Fat necrosis of breast
+N642	1	Atrophy of breast
+N643	1	Galactorrhea not associated with childbirth
+N644	1	Mastodynia
+N645	0	Other signs and symptoms in breast
+N6451	1	Induration of breast
+N6452	1	Nipple discharge
+N6453	1	Retraction of nipple
+N6459	1	Other signs and symptoms in breast
+N648	0	Other specified disorders of breast
+N6481	1	Ptosis of breast
+N6482	1	Hypoplasia of breast
+N6489	1	Other specified disorders of breast
+N649	1	Disorder of breast, unspecified
+N65	0	Deformity and disproportion of reconstructed breast
+N650	1	Deformity of reconstructed breast
+N651	1	Disproportion of reconstructed breast
+N70	0	Salpingitis and oophoritis
+N700	0	Acute salpingitis and oophoritis
+N7001	1	Acute salpingitis
+N7002	1	Acute oophoritis
+N7003	1	Acute salpingitis and oophoritis
+N701	0	Chronic salpingitis and oophoritis
+N7011	1	Chronic salpingitis
+N7012	1	Chronic oophoritis
+N7013	1	Chronic salpingitis and oophoritis
+N709	0	Salpingitis and oophoritis, unspecified
+N7091	1	Salpingitis, unspecified
+N7092	1	Oophoritis, unspecified
+N7093	1	Salpingitis and oophoritis, unspecified
+N71	0	Inflammatory disease of uterus, except cervix
+N710	1	Acute inflammatory disease of uterus
+N711	1	Chronic inflammatory disease of uterus
+N719	1	Inflammatory disease of uterus, unspecified
+N72	1	Inflammatory disease of cervix uteri
+N73	0	Other female pelvic inflammatory diseases
+N730	1	Acute parametritis and pelvic cellulitis
+N731	1	Chronic parametritis and pelvic cellulitis
+N732	1	Unspecified parametritis and pelvic cellulitis
+N733	1	Female acute pelvic peritonitis
+N734	1	Female chronic pelvic peritonitis
+N735	1	Female pelvic peritonitis, unspecified
+N736	1	Female pelvic peritoneal adhesions (postinfective)
+N738	1	Other specified female pelvic inflammatory diseases
+N739	1	Female pelvic inflammatory disease, unspecified
+N74	1	Female pelvic inflammatory disorders in diseases classified elsewhere
+N75	0	Diseases of Bartholin's gland
+N750	1	Cyst of Bartholin's gland
+N751	1	Abscess of Bartholin's gland
+N758	1	Other diseases of Bartholin's gland
+N759	1	Disease of Bartholin's gland, unspecified
+N76	0	Other inflammation of vagina and vulva
+N760	1	Acute vaginitis
+N761	1	Subacute and chronic vaginitis
+N762	1	Acute vulvitis
+N763	1	Subacute and chronic vulvitis
+N764	1	Abscess of vulva
+N765	1	Ulceration of vagina
+N766	1	Ulceration of vulva
+N768	0	Other specified inflammation of vagina and vulva
+N7681	1	Mucositis (ulcerative) of vagina and vulva
+N7682	1	Fournier disease of vagina and vulva
+N7689	1	Other specified inflammation of vagina and vulva
+N77	0	Vulvovaginal ulceration and inflammation in diseases classified elsewhere
+N770	1	Ulceration of vulva in diseases classified elsewhere
+N771	1	Vaginitis, vulvitis and vulvovaginitis in diseases classified elsewhere
+N80	0	Endometriosis
+N800	0	Endometriosis of uterus
+N8000	1	Endometriosis of the uterus, unspecified
+N8001	1	Superficial endometriosis of the uterus
+N8002	1	Deep endometriosis of the uterus
+N8003	1	Adenomyosis of the uterus
+N801	0	Endometriosis of ovary
+N8010	0	Endometriosis of ovary, unspecified depth
+N80101	1	Endometriosis of right ovary, unspecified depth
+N80102	1	Endometriosis of left ovary, unspecified depth
+N80103	1	Endometriosis of bilateral ovaries, unspecified depth
+N80109	1	Endometriosis of ovary, unspecified side, unspecified depth
+N8011	0	Superficial endometriosis of the ovary
+N80111	1	Superficial endometriosis of right ovary
+N80112	1	Superficial endometriosis of left ovary
+N80113	1	Superficial endometriosis of bilateral ovaries
+N80119	1	Superficial endometriosis of ovary, unspecified ovary
+N8012	0	Deep endometriosis of ovary
+N80121	1	Deep endometriosis of right ovary
+N80122	1	Deep endometriosis of left ovary
+N80123	1	Deep endometriosis of bilateral ovaries
+N80129	1	Deep endometriosis of ovary, unspecified ovary
+N802	0	Endometriosis of fallopian tube
+N8020	0	Endometriosis of fallopian tube, unspecified depth
+N80201	1	Endometriosis of right fallopian tube, unspecified depth
+N80202	1	Endometriosis of left fallopian tube, unspecified depth
+N80203	1	Endometriosis of bilateral fallopian tubes, unspecified depth
+N80209	1	Endometriosis of unspecified fallopian tube, unspecified depth
+N8021	0	Superficial endometriosis of fallopian tube
+N80211	1	Superficial endometriosis of right fallopian tube
+N80212	1	Superficial endometriosis of left fallopian tube
+N80213	1	Superficial endometriosis of bilateral fallopian tubes
+N80219	1	Superficial endometriosis of unspecified fallopian tube
+N8022	0	Deep endometriosis of the fallopian tube
+N80221	1	Deep endometriosis of right fallopian tube
+N80222	1	Deep endometriosis of left fallopian tube
+N80223	1	Deep endometriosis of bilateral fallopian tubes
+N80229	1	Deep endometriosis of unspecified fallopian tube
+N803	0	Endometriosis of pelvic peritoneum
+N8030	1	Endometriosis of pelvic peritoneum, unspecified
+N8031	0	Endometriosis of the anterior cul-de-sac
+N80311	1	Superficial endometriosis of the anterior cul-de-sac
+N80312	1	Deep endometriosis of the anterior cul-de-sac
+N80319	1	Endometriosis of the anterior cul-de-sac, unspecified depth
+N8032	0	Endometriosis of the posterior cul-de-sac
+N80321	1	Superficial endometriosis of the posterior cul-de-sac
+N80322	1	Deep endometriosis of the posterior cul-de-sac
+N80329	1	Endometriosis of the posterior cul-de-sac, unspecified depth
+N8033	0	Superficial endometriosis of the pelvic sidewall
+N80331	1	Superficial endometriosis of the right pelvic sidewall
+N80332	1	Superficial endometriosis of the left pelvic sidewall
+N80333	1	Superficial endometriosis of bilateral pelvic sidewall
+N80339	1	Superficial endometriosis of pelvic sidewall, unspecified side
+N8034	0	Deep endometriosis of the pelvic sidewall
+N80341	1	Deep endometriosis of the right pelvic sidewall
+N80342	1	Deep endometriosis of the left pelvic sidewall
+N80343	1	Deep endometriosis of the bilateral pelvic sidewall
+N80349	1	Deep endometriosis of the pelvic sidewall, unspecified side
+N8035	0	Endometriosis of the pelvic sidewall, unspecified depth
+N80351	1	Endometriosis of the right pelvic sidewall, unspecified depth
+N80352	1	Endometriosis of the left pelvic sidewall, unspecified depth
+N80353	1	Endometriosis of bilateral pelvic sidewall, unspecified depth
+N80359	1	Endometriosis of pelvic sidewall, unspecified side, unspecified depth
+N8036	0	Superficial endometriosis of the pelvic brim
+N80361	1	Superficial endometriosis of the right pelvic brim
+N80362	1	Superficial endometriosis of the left pelvic brim
+N80363	1	Superficial endometriosis of bilateral pelvic brim
+N80369	1	Superficial endometriosis of the pelvic brim, unspecified side
+N8037	0	Deep endometriosis of the pelvic brim
+N80371	1	Deep endometriosis of the right pelvic brim
+N80372	1	Deep endometriosis of the left pelvic brim
+N80373	1	Deep endometriosis of bilateral pelvic brim
+N80379	1	Deep endometriosis of the pelvic brim, unspecified side
+N8038	0	Endometriosis of the pelvic brim, unspecified depth
+N80381	1	Endometriosis of the right pelvic brim, unspecified depth
+N80382	1	Endometriosis of the left pelvic brim, unspecified depth
+N80383	1	Endometriosis of bilateral pelvic brim, unspecified depth
+N80389	1	Endometriosis of the pelvic brim, unspecified side, unspecified depth
+N803A	0	Superficial endometriosis of the uterosacral ligament(s)
+N803A1	1	Superficial endometriosis of the right uterosacral ligament
+N803A2	1	Superficial endometriosis of the left uterosacral ligament
+N803A3	1	Superficial endometriosis of the bilateral uterosacral ligament(s)
+N803A9	1	Superficial endometriosis of the uterosacral ligament(s), unspecified side
+N803B	0	Deep endometriosis of the uterosacral ligament(s)
+N803B1	1	Deep endometriosis of the right uterosacral ligament
+N803B2	1	Deep endometriosis of the left uterosacral ligament
+N803B3	1	Deep endometriosis of bilateral uterosacral ligament(s)
+N803B9	1	Deep endometriosis of the uterosacral ligament(s), unspecified side
+N803C	0	Endometriosis of the uterosacral ligament(s), unspecified depth
+N803C1	1	Endometriosis of the right uterosacral ligament, unspecified depth
+N803C2	1	Endometriosis of the left uterosacral ligament, unspecified depth
+N803C3	1	Endometriosis of bilateral uterosacral ligament(s), unspecified depth
+N803C9	1	Endometriosis of the uterosacral ligament(s), unspecified side, unspecified depth
+N8039	0	Endometriosis of other pelvic peritoneum
+N80391	1	Superficial endometriosis of the pelvic peritoneum, other specified sites
+N80392	1	Deep endometriosis of the pelvic peritoneum, other specified sites
+N80399	1	Endometriosis of the pelvic peritoneum, other specified sites, unspecified depth
+N804	0	Endometriosis of rectovaginal septum and vagina
+N8040	1	Endometriosis of rectovaginal septum, unspecified involvement of vagina
+N8041	1	Endometriosis of rectovaginal septum without involvement of vagina
+N8042	1	Endometriosis of rectovaginal septum with involvement of vagina
+N805	0	Endometriosis of intestine
+N8050	1	Endometriosis of intestine, unspecified
+N8051	0	Endometriosis of the rectum
+N80511	1	Superficial endometriosis of the rectum
+N80512	1	Deep endometriosis of the rectum
+N80519	1	Endometriosis of the rectum, unspecified depth
+N8052	0	Endometriosis of the sigmoid colon
+N80521	1	Superficial endometriosis of the sigmoid colon
+N80522	1	Deep endometriosis of the sigmoid colon
+N80529	1	Endometriosis of the sigmoid colon, unspecified depth
+N8053	0	Endometriosis of the cecum
+N80531	1	Superficial endometriosis of the cecum
+N80532	1	Deep endometriosis of the cecum
+N80539	1	Endometriosis of the cecum, unspecified depth
+N8054	0	Endometriosis of the appendix
+N80541	1	Superficial endometriosis of the appendix
+N80542	1	Deep endometriosis of the appendix
+N80549	1	Endometriosis of the appendix, unspecified depth
+N8055	0	Endometriosis of other parts of the colon
+N80551	1	Superficial endometriosis of other parts of the colon
+N80552	1	Deep endometriosis of other parts of the colon
+N80559	1	Endometriosis of other parts of the colon, unspecified depth
+N8056	0	Endometriosis of the small intestine
+N80561	1	Superficial endometriosis of the small intestine
+N80562	1	Deep endometriosis of the small intestine
+N80569	1	Endometriosis of the small intestine, unspecified depth
+N806	1	Endometriosis in cutaneous scar
+N80A	0	Endometriosis of bladder and ureters
+N80A0	1	Endometriosis of bladder, unspecified depth
+N80A1	1	Superficial endometriosis of bladder
+N80A2	1	Deep endometriosis of bladder
+N80A4	0	Superficial endometriosis of ureter
+N80A41	1	Superficial endometriosis of right ureter
+N80A42	1	Superficial endometriosis of left ureter
+N80A43	1	Superficial endometriosis of bilateral ureters
+N80A49	1	Superficial endometriosis of unspecified ureter
+N80A5	0	Deep endometriosis of ureter
+N80A51	1	Deep endometriosis of right ureter
+N80A52	1	Deep endometriosis of left ureter
+N80A53	1	Deep endometriosis of bilateral ureters
+N80A59	1	Deep endometriosis of unspecified ureter
+N80A6	0	Endometriosis of ureter, unspecified depth
+N80A61	1	Endometriosis of right ureter, unspecified depth
+N80A62	1	Endometriosis of left ureter, unspecified depth
+N80A63	1	Endometriosis of bilateral ureters, unspecified depth
+N80A69	1	Endometriosis of unspecified ureter, unspecified depth
+N80B	0	Endometriosis of cardiothoracic space
+N80B1	1	Endometriosis of pleura
+N80B2	1	Endometriosis of lung
+N80B3	0	Endometriosis of diaphragm
+N80B31	1	Superficial endometriosis of diaphragm
+N80B32	1	Deep endometriosis of diaphragm
+N80B39	1	Endometriosis of diaphragm, unspecified depth
+N80B4	1	Endometriosis of the pericardial space
+N80B5	1	Endometriosis of the mediastinal space
+N80B6	1	Endometriosis of cardiothoracic space
+N80C	0	Endometriosis of the abdomen
+N80C0	1	Endometriosis of the abdomen, unspecified
+N80C1	0	Endometriosis of the anterior abdominal wall
+N80C10	1	Endometriosis of the anterior abdominal wall, subcutaneous tissue
+N80C11	1	Endometriosis of the anterior abdominal wall, fascia and muscular layers
+N80C19	1	Endometriosis of the anterior abdominal wall, unspecified depth
+N80C2	1	Endometriosis of the umbilicus
+N80C3	1	Endometriosis of the inguinal canal
+N80C4	1	Endometriosis of extra-pelvic abdominal peritoneum
+N80C9	1	Endometriosis of other site of abdomen
+N80D	0	Endometriosis of the pelvic nerves
+N80D0	1	Endometriosis of the pelvic nerves, unspecified
+N80D1	1	Endometriosis of the sacral splanchnic nerves
+N80D2	1	Endometriosis of the sacral nerve roots
+N80D3	1	Endometriosis of the obturator nerve
+N80D4	1	Endometriosis of the sciatic nerve
+N80D5	1	Endometriosis of the pudendal nerve
+N80D6	1	Endometriosis of the femoral nerve
+N80D9	1	Endometriosis of other pelvic nerve
+N808	1	Other endometriosis
+N809	1	Endometriosis, unspecified
+N81	0	Female genital prolapse
+N810	1	Urethrocele
+N811	0	Cystocele
+N8110	1	Cystocele, unspecified
+N8111	1	Cystocele, midline
+N8112	1	Cystocele, lateral
+N812	1	Incomplete uterovaginal prolapse
+N813	1	Complete uterovaginal prolapse
+N814	1	Uterovaginal prolapse, unspecified
+N815	1	Vaginal enterocele
+N816	1	Rectocele
+N818	0	Other female genital prolapse
+N8181	1	Perineocele
+N8182	1	Incompetence or weakening of pubocervical tissue
+N8183	1	Incompetence or weakening of rectovaginal tissue
+N8184	1	Pelvic muscle wasting
+N8185	1	Cervical stump prolapse
+N8189	1	Other female genital prolapse
+N819	1	Female genital prolapse, unspecified
+N82	0	Fistulae involving female genital tract
+N820	1	Vesicovaginal fistula
+N821	1	Other female urinary-genital tract fistulae
+N822	1	Fistula of vagina to small intestine
+N823	1	Fistula of vagina to large intestine
+N824	1	Other female intestinal-genital tract fistulae
+N825	1	Female genital tract-skin fistulae
+N828	1	Other female genital tract fistulae
+N829	1	Female genital tract fistula, unspecified
+N83	0	Noninflammatory disorders of ovary, fallopian tube and broad ligament
+N830	0	Follicular cyst of ovary
+N8300	1	Follicular cyst of ovary, unspecified side
+N8301	1	Follicular cyst of right ovary
+N8302	1	Follicular cyst of left ovary
+N831	0	Corpus luteum cyst
+N8310	1	Corpus luteum cyst of ovary, unspecified side
+N8311	1	Corpus luteum cyst of right ovary
+N8312	1	Corpus luteum cyst of left ovary
+N832	0	Other and unspecified ovarian cysts
+N8320	0	Unspecified ovarian cysts
+N83201	1	Unspecified ovarian cyst, right side
+N83202	1	Unspecified ovarian cyst, left side
+N83209	1	Unspecified ovarian cyst, unspecified side
+N8329	0	Other ovarian cysts
+N83291	1	Other ovarian cyst, right side
+N83292	1	Other ovarian cyst, left side
+N83299	1	Other ovarian cyst, unspecified side
+N833	0	Acquired atrophy of ovary and fallopian tube
+N8331	0	Acquired atrophy of ovary
+N83311	1	Acquired atrophy of right ovary
+N83312	1	Acquired atrophy of left ovary
+N83319	1	Acquired atrophy of ovary, unspecified side
+N8332	0	Acquired atrophy of fallopian tube
+N83321	1	Acquired atrophy of right fallopian tube
+N83322	1	Acquired atrophy of left fallopian tube
+N83329	1	Acquired atrophy of fallopian tube, unspecified side
+N8333	0	Acquired atrophy of ovary and fallopian tube
+N83331	1	Acquired atrophy of right ovary and fallopian tube
+N83332	1	Acquired atrophy of left ovary and fallopian tube
+N83339	1	Acquired atrophy of ovary and fallopian tube, unspecified side
+N834	0	Prolapse and hernia of ovary and fallopian tube
+N8340	1	Prolapse and hernia of ovary and fallopian tube, unspecified side
+N8341	1	Prolapse and hernia of right ovary and fallopian tube
+N8342	1	Prolapse and hernia of left ovary and fallopian tube
+N835	0	Torsion of ovary, ovarian pedicle and fallopian tube
+N8351	0	Torsion of ovary and ovarian pedicle
+N83511	1	Torsion of right ovary and ovarian pedicle
+N83512	1	Torsion of left ovary and ovarian pedicle
+N83519	1	Torsion of ovary and ovarian pedicle, unspecified side
+N8352	0	Torsion of fallopian tube
+N83521	1	Torsion of right fallopian tube
+N83522	1	Torsion of left fallopian tube
+N83529	1	Torsion of fallopian tube, unspecified side
+N8353	1	Torsion of ovary, ovarian pedicle and fallopian tube
+N836	1	Hematosalpinx
+N837	1	Hematoma of broad ligament
+N838	1	Other noninflammatory disorders of ovary, fallopian tube and broad ligament
+N839	1	Noninflammatory disorder of ovary, fallopian tube and broad ligament, unspecified
+N84	0	Polyp of female genital tract
+N840	1	Polyp of corpus uteri
+N841	1	Polyp of cervix uteri
+N842	1	Polyp of vagina
+N843	1	Polyp of vulva
+N848	1	Polyp of other parts of female genital tract
+N849	1	Polyp of female genital tract, unspecified
+N85	0	Other noninflammatory disorders of uterus, except cervix
+N850	0	Endometrial hyperplasia
+N8500	1	Endometrial hyperplasia, unspecified
+N8501	1	Benign endometrial hyperplasia
+N8502	1	Endometrial intraepithelial neoplasia [EIN]
+N852	1	Hypertrophy of uterus
+N853	1	Subinvolution of uterus
+N854	1	Malposition of uterus
+N855	1	Inversion of uterus
+N856	1	Intrauterine synechiae
+N857	1	Hematometra
+N858	1	Other specified noninflammatory disorders of uterus
+N859	1	Noninflammatory disorder of uterus, unspecified
+N85A	1	Isthmocele
+N86	1	Erosion and ectropion of cervix uteri
+N87	0	Dysplasia of cervix uteri
+N870	1	Mild cervical dysplasia
+N871	1	Moderate cervical dysplasia
+N879	1	Dysplasia of cervix uteri, unspecified
+N88	0	Other noninflammatory disorders of cervix uteri
+N880	1	Leukoplakia of cervix uteri
+N881	1	Old laceration of cervix uteri
+N882	1	Stricture and stenosis of cervix uteri
+N883	1	Incompetence of cervix uteri
+N884	1	Hypertrophic elongation of cervix uteri
+N888	1	Other specified noninflammatory disorders of cervix uteri
+N889	1	Noninflammatory disorder of cervix uteri, unspecified
+N89	0	Other noninflammatory disorders of vagina
+N890	1	Mild vaginal dysplasia
+N891	1	Moderate vaginal dysplasia
+N893	1	Dysplasia of vagina, unspecified
+N894	1	Leukoplakia of vagina
+N895	1	Stricture and atresia of vagina
+N896	1	Tight hymenal ring
+N897	1	Hematocolpos
+N898	1	Other specified noninflammatory disorders of vagina
+N899	1	Noninflammatory disorder of vagina, unspecified
+N90	0	Other noninflammatory disorders of vulva and perineum
+N900	1	Mild vulvar dysplasia
+N901	1	Moderate vulvar dysplasia
+N903	1	Dysplasia of vulva, unspecified
+N904	1	Leukoplakia of vulva
+N905	1	Atrophy of vulva
+N906	0	Hypertrophy of vulva
+N9060	1	Unspecified hypertrophy of vulva
+N9061	1	Childhood asymmetric labium majus enlargement
+N9069	1	Other specified hypertrophy of vulva
+N907	1	Vulvar cyst
+N908	0	Other specified noninflammatory disorders of vulva and perineum
+N9081	0	Female genital mutilation status
+N90810	1	Female genital mutilation status, unspecified
+N90811	1	Female genital mutilation Type I status
+N90812	1	Female genital mutilation Type II status
+N90813	1	Female genital mutilation Type III status
+N90818	1	Other female genital mutilation status
+N9089	1	Other specified noninflammatory disorders of vulva and perineum
+N909	1	Noninflammatory disorder of vulva and perineum, unspecified
+N91	0	Absent, scanty and rare menstruation
+N910	1	Primary amenorrhea
+N911	1	Secondary amenorrhea
+N912	1	Amenorrhea, unspecified
+N913	1	Primary oligomenorrhea
+N914	1	Secondary oligomenorrhea
+N915	1	Oligomenorrhea, unspecified
+N92	0	Excessive, frequent and irregular menstruation
+N920	1	Excessive and frequent menstruation with regular cycle
+N921	1	Excessive and frequent menstruation with irregular cycle
+N922	1	Excessive menstruation at puberty
+N923	1	Ovulation bleeding
+N924	1	Excessive bleeding in the premenopausal period
+N925	1	Other specified irregular menstruation
+N926	1	Irregular menstruation, unspecified
+N93	0	Other abnormal uterine and vaginal bleeding
+N930	1	Postcoital and contact bleeding
+N931	1	Pre-pubertal vaginal bleeding
+N938	1	Other specified abnormal uterine and vaginal bleeding
+N939	1	Abnormal uterine and vaginal bleeding, unspecified
+N94	0	Pain and other conditions associated with female genital organs and menstrual cycle
+N940	1	Mittelschmerz
+N941	0	Dyspareunia
+N9410	1	Unspecified dyspareunia
+N9411	1	Superficial (introital) dyspareunia
+N9412	1	Deep dyspareunia
+N9419	1	Other specified dyspareunia
+N942	1	Vaginismus
+N943	1	Premenstrual tension syndrome
+N944	1	Primary dysmenorrhea
+N945	1	Secondary dysmenorrhea
+N946	1	Dysmenorrhea, unspecified
+N948	0	Other specified conditions associated with female genital organs and menstrual cycle
+N9481	0	Vulvodynia
+N94810	1	Vulvar vestibulitis
+N94818	1	Other vulvodynia
+N94819	1	Vulvodynia, unspecified
+N9489	1	Other specified conditions associated with female genital organs and menstrual cycle
+N949	1	Unspecified condition associated with female genital organs and menstrual cycle
+N95	0	Menopausal and other perimenopausal disorders
+N950	1	Postmenopausal bleeding
+N951	1	Menopausal and female climacteric states
+N952	1	Postmenopausal atrophic vaginitis
+N958	1	Other specified menopausal and perimenopausal disorders
+N959	1	Unspecified menopausal and perimenopausal disorder
+N96	1	Recurrent pregnancy loss
+N97	0	Female infertility
+N970	1	Female infertility associated with anovulation
+N971	1	Female infertility of tubal origin
+N972	1	Female infertility of uterine origin
+N978	1	Female infertility of other origin
+N979	1	Female infertility, unspecified
+N98	0	Complications associated with artificial fertilization
+N980	1	Infection associated with artificial insemination
+N981	1	Hyperstimulation of ovaries
+N982	1	Complications of attempted introduction of fertilized ovum following in vitro fertilization
+N983	1	Complications of attempted introduction of embryo in embryo transfer
+N988	1	Other complications associated with artificial fertilization
+N989	1	Complication associated with artificial fertilization, unspecified
+N99	0	Intraoperative and postprocedural complications and disorders of genitourinary system, not elsewhere classified
+N990	1	Postprocedural (acute) (chronic) kidney failure
+N991	0	Postprocedural urethral stricture
+N9911	0	Postprocedural urethral stricture, male
+N99110	1	Postprocedural urethral stricture, male, meatal
+N99111	1	Postprocedural bulbous urethral stricture, male
+N99112	1	Postprocedural membranous urethral stricture, male
+N99113	1	Postprocedural anterior bulbous urethral stricture, male
+N99114	1	Postprocedural urethral stricture, male, unspecified
+N99115	1	Postprocedural fossa navicularis urethral stricture
+N99116	1	Postprocedural urethral stricture, male, overlapping sites
+N9912	1	Postprocedural urethral stricture, female
+N992	1	Postprocedural adhesions of vagina
+N993	1	Prolapse of vaginal vault after hysterectomy
+N994	1	Postprocedural pelvic peritoneal adhesions
+N995	0	Complications of stoma of urinary tract
+N9951	0	Complication of cystostomy
+N99510	1	Cystostomy hemorrhage
+N99511	1	Cystostomy infection
+N99512	1	Cystostomy malfunction
+N99518	1	Other cystostomy complication
+N9952	0	Complication of incontinent external stoma of urinary tract
+N99520	1	Hemorrhage of incontinent external stoma of urinary tract
+N99521	1	Infection of incontinent external stoma of urinary tract
+N99522	1	Malfunction of incontinent external stoma of urinary tract
+N99523	1	Herniation of incontinent stoma of urinary tract
+N99524	1	Stenosis of incontinent stoma of urinary tract
+N99528	1	Other complication of incontinent external stoma of urinary tract
+N9953	0	Complication of continent stoma of urinary tract
+N99530	1	Hemorrhage of continent stoma of urinary tract
+N99531	1	Infection of continent stoma of urinary tract
+N99532	1	Malfunction of continent stoma of urinary tract
+N99533	1	Herniation of continent stoma of urinary tract
+N99534	1	Stenosis of continent stoma of urinary tract
+N99538	1	Other complication of continent stoma of urinary tract
+N996	0	Intraoperative hemorrhage and hematoma of a genitourinary system organ or structure complicating a procedure
+N9961	1	Intraoperative hemorrhage and hematoma of a genitourinary system organ or structure complicating a genitourinary system procedure
+N9962	1	Intraoperative hemorrhage and hematoma of a genitourinary system organ or structure complicating other procedure
+N997	0	Accidental puncture and laceration of a genitourinary system organ or structure during a procedure
+N9971	1	Accidental puncture and laceration of a genitourinary system organ or structure during a genitourinary system procedure
+N9972	1	Accidental puncture and laceration of a genitourinary system organ or structure during other procedure
+N998	0	Other intraoperative and postprocedural complications and disorders of genitourinary system
+N9981	1	Other intraoperative complications of genitourinary system
+N9982	0	Postprocedural hemorrhage of a genitourinary system organ or structure following a procedure
+N99820	1	Postprocedural hemorrhage of a genitourinary system organ or structure following a genitourinary system procedure
+N99821	1	Postprocedural hemorrhage of a genitourinary system organ or structure following other procedure
+N9983	1	Residual ovary syndrome
+N9984	0	Postprocedural hematoma and seroma of a genitourinary system organ or structure following a procedure
+N99840	1	Postprocedural hematoma of a genitourinary system organ or structure following a genitourinary system procedure
+N99841	1	Postprocedural hematoma of a genitourinary system organ or structure following other procedure
+N99842	1	Postprocedural seroma of a genitourinary system organ or structure following a genitourinary system procedure
+N99843	1	Postprocedural seroma of a genitourinary system organ or structure following other procedure
+N9985	1	Post endometrial ablation syndrome
+N9986	0	Intraoperative and postprocedural complications and disorders of breast
+N99860	1	Intraoperative and postprocedural nipple ischemia
+N99861	1	Intraoperative and postprocedural nipple necrosis
+N9989	1	Other postprocedural complications and disorders of genitourinary system

@@ -1,0 +1,2230 @@
+Y00	0	Assault by blunt object
+Y00XXXA	1	Assault by blunt object, initial encounter
+Y00XXXD	1	Assault by blunt object, subsequent encounter
+Y00XXXS	1	Assault by blunt object, sequela
+Y01	0	Assault by pushing from high place
+Y01XXXA	1	Assault by pushing from high place, initial encounter
+Y01XXXD	1	Assault by pushing from high place, subsequent encounter
+Y01XXXS	1	Assault by pushing from high place, sequela
+Y02	0	Assault by pushing or placing victim in front of moving object
+Y020	0	Assault by pushing or placing victim in front of motor vehicle
+Y020XXA	1	Assault by pushing or placing victim in front of motor vehicle, initial encounter
+Y020XXD	1	Assault by pushing or placing victim in front of motor vehicle, subsequent encounter
+Y020XXS	1	Assault by pushing or placing victim in front of motor vehicle, sequela
+Y021	0	Assault by pushing or placing victim in front of (subway) train
+Y021XXA	1	Assault by pushing or placing victim in front of (subway) train, initial encounter
+Y021XXD	1	Assault by pushing or placing victim in front of (subway) train, subsequent encounter
+Y021XXS	1	Assault by pushing or placing victim in front of (subway) train, sequela
+Y028	0	Assault by pushing or placing victim in front of other moving object
+Y028XXA	1	Assault by pushing or placing victim in front of other moving object, initial encounter
+Y028XXD	1	Assault by pushing or placing victim in front of other moving object, subsequent encounter
+Y028XXS	1	Assault by pushing or placing victim in front of other moving object, sequela
+Y03	0	Assault by crashing of motor vehicle
+Y030	0	Assault by being hit or run over by motor vehicle
+Y030XXA	1	Assault by being hit or run over by motor vehicle, initial encounter
+Y030XXD	1	Assault by being hit or run over by motor vehicle, subsequent encounter
+Y030XXS	1	Assault by being hit or run over by motor vehicle, sequela
+Y038	0	Other assault by crashing of motor vehicle
+Y038XXA	1	Other assault by crashing of motor vehicle, initial encounter
+Y038XXD	1	Other assault by crashing of motor vehicle, subsequent encounter
+Y038XXS	1	Other assault by crashing of motor vehicle, sequela
+Y04	0	Assault by bodily force
+Y040	0	Assault by unarmed brawl or fight
+Y040XXA	1	Assault by unarmed brawl or fight, initial encounter
+Y040XXD	1	Assault by unarmed brawl or fight, subsequent encounter
+Y040XXS	1	Assault by unarmed brawl or fight, sequela
+Y041	0	Assault by human bite
+Y041XXA	1	Assault by human bite, initial encounter
+Y041XXD	1	Assault by human bite, subsequent encounter
+Y041XXS	1	Assault by human bite, sequela
+Y042	0	Assault by strike against or bumped into by another person
+Y042XXA	1	Assault by strike against or bumped into by another person, initial encounter
+Y042XXD	1	Assault by strike against or bumped into by another person, subsequent encounter
+Y042XXS	1	Assault by strike against or bumped into by another person, sequela
+Y048	0	Assault by other bodily force
+Y048XXA	1	Assault by other bodily force, initial encounter
+Y048XXD	1	Assault by other bodily force, subsequent encounter
+Y048XXS	1	Assault by other bodily force, sequela
+Y07	0	Perpetrator of assault, maltreatment and neglect
+Y070	0	Spouse or partner, perpetrator of maltreatment and neglect
+Y0701	0	Husband, perpetrator of maltreatment and neglect
+Y07010	1	Husband, current, perpetrator of maltreatment and neglect
+Y07011	1	Husband, former, perpetrator of maltreatment and neglect
+Y0702	0	Wife, perpetrator of maltreatment and neglect
+Y07020	1	Wife, current, perpetrator of maltreatment and neglect
+Y07021	1	Wife, former, perpetrator of maltreatment and neglect
+Y0703	0	Male partner, perpetrator of maltreatment and neglect
+Y07030	1	Male partner, current, perpetrator of maltreatment and neglect
+Y07031	1	Male partner, former, perpetrator of maltreatment and neglect
+Y0704	0	Female partner, perpetrator of maltreatment and neglect
+Y07040	1	Female partner, current, perpetrator of maltreatment and neglect
+Y07041	1	Female partner, former, perpetrator of maltreatment and neglect
+Y0705	0	Non-binary partner, perpetrator of maltreatment and neglect
+Y07050	1	Non-binary partner, current, perpetrator of maltreatment and neglect
+Y07051	1	Non-binary partner, former, perpetrator of maltreatment and neglect
+Y071	0	Parent (adoptive) (biological), perpetrator of maltreatment and neglect
+Y0711	1	Biological father, perpetrator of maltreatment and neglect
+Y0712	1	Biological mother, perpetrator of maltreatment and neglect
+Y0713	1	Adoptive father, perpetrator of maltreatment and neglect
+Y0714	1	Adoptive mother, perpetrator of maltreatment and neglect
+Y074	0	Other family member, perpetrator of maltreatment and neglect
+Y0741	0	Sibling, perpetrator of maltreatment and neglect
+Y07410	1	Brother, perpetrator of maltreatment and neglect
+Y07411	1	Sister, perpetrator of maltreatment and neglect
+Y0742	0	Foster parent, perpetrator of maltreatment and neglect
+Y07420	1	Foster father, perpetrator of maltreatment and neglect
+Y07421	1	Foster mother, perpetrator of maltreatment and neglect
+Y0743	0	Stepparent or stepsibling, perpetrator of maltreatment and neglect
+Y07430	1	Stepfather, perpetrator of maltreatment and neglect
+Y07432	1	Male friend of parent (co-residing in household), perpetrator of maltreatment and neglect
+Y07433	1	Stepmother, perpetrator of maltreatment and neglect
+Y07434	1	Female friend of parent (co-residing in household), perpetrator of maltreatment and neglect
+Y07435	1	Stepbrother, perpetrator of maltreatment and neglect
+Y07436	1	Stepsister, perpetrator of maltreatment and neglect
+Y0744	1	Child, perpetrator of maltreatment and neglect
+Y0745	1	Grandchild, perpetrator of maltreatment and neglect
+Y0746	1	Grandparent, perpetrator of maltreatment and neglect
+Y0747	1	Parental sibling, perpetrator of maltreatment and neglect
+Y0749	0	Other family member, perpetrator of maltreatment and neglect
+Y07490	1	Male cousin, perpetrator of maltreatment and neglect
+Y07491	1	Female cousin, perpetrator of maltreatment and neglect
+Y07499	1	Other family member, perpetrator of maltreatment and neglect
+Y075	0	Non-family member, perpetrator of maltreatment and neglect
+Y0750	1	Unspecified non-family member, perpetrator of maltreatment and neglect
+Y0751	0	Daycare provider, perpetrator of maltreatment and neglect
+Y07510	1	At-home childcare provider, perpetrator of maltreatment and neglect
+Y07511	1	Daycare center childcare provider, perpetrator of maltreatment and neglect
+Y07512	1	At-home adultcare provider, perpetrator of maltreatment and neglect
+Y07513	1	Adultcare center provider, perpetrator of maltreatment and neglect
+Y07519	1	Unspecified daycare provider, perpetrator of maltreatment and neglect
+Y0752	0	Healthcare provider, perpetrator of maltreatment and neglect
+Y07521	1	Mental health provider, perpetrator of maltreatment and neglect
+Y07528	1	Other therapist or healthcare provider, perpetrator of maltreatment and neglect
+Y07529	1	Unspecified healthcare provider, perpetrator of maltreatment and neglect
+Y0753	1	Teacher or instructor, perpetrator of maltreatment and neglect
+Y0754	1	Acquaintance or friend, perpetrator of maltreatment and neglect
+Y0759	1	Other non-family member, perpetrator of maltreatment and neglect
+Y076	1	Multiple perpetrators of maltreatment and neglect
+Y079	1	Unspecified perpetrator of maltreatment and neglect
+Y08	0	Assault by other specified means
+Y080	0	Assault by strike by sport equipment
+Y0801	0	Assault by strike by hockey stick
+Y0801XA	1	Assault by strike by hockey stick, initial encounter
+Y0801XD	1	Assault by strike by hockey stick, subsequent encounter
+Y0801XS	1	Assault by strike by hockey stick, sequela
+Y0802	0	Assault by strike by baseball bat
+Y0802XA	1	Assault by strike by baseball bat, initial encounter
+Y0802XD	1	Assault by strike by baseball bat, subsequent encounter
+Y0802XS	1	Assault by strike by baseball bat, sequela
+Y0809	0	Assault by strike by other specified type of sport equipment
+Y0809XA	1	Assault by strike by other specified type of sport equipment, initial encounter
+Y0809XD	1	Assault by strike by other specified type of sport equipment, subsequent encounter
+Y0809XS	1	Assault by strike by other specified type of sport equipment, sequela
+Y088	0	Assault by other specified means
+Y0881	0	Assault by crashing of aircraft
+Y0881XA	1	Assault by crashing of aircraft, initial encounter
+Y0881XD	1	Assault by crashing of aircraft, subsequent encounter
+Y0881XS	1	Assault by crashing of aircraft, sequela
+Y0889	0	Assault by other specified means
+Y0889XA	1	Assault by other specified means, initial encounter
+Y0889XD	1	Assault by other specified means, subsequent encounter
+Y0889XS	1	Assault by other specified means, sequela
+Y09	1	Assault by unspecified means
+Y21	0	Drowning and submersion, undetermined intent
+Y210	0	Drowning and submersion while in bathtub, undetermined intent
+Y210XXA	1	Drowning and submersion while in bathtub, undetermined intent, initial encounter
+Y210XXD	1	Drowning and submersion while in bathtub, undetermined intent, subsequent encounter
+Y210XXS	1	Drowning and submersion while in bathtub, undetermined intent, sequela
+Y211	0	Drowning and submersion after fall into bathtub, undetermined intent
+Y211XXA	1	Drowning and submersion after fall into bathtub, undetermined intent, initial encounter
+Y211XXD	1	Drowning and submersion after fall into bathtub, undetermined intent, subsequent encounter
+Y211XXS	1	Drowning and submersion after fall into bathtub, undetermined intent, sequela
+Y212	0	Drowning and submersion while in swimming pool, undetermined intent
+Y212XXA	1	Drowning and submersion while in swimming pool, undetermined intent, initial encounter
+Y212XXD	1	Drowning and submersion while in swimming pool, undetermined intent, subsequent encounter
+Y212XXS	1	Drowning and submersion while in swimming pool, undetermined intent, sequela
+Y213	0	Drowning and submersion after fall into swimming pool, undetermined intent
+Y213XXA	1	Drowning and submersion after fall into swimming pool, undetermined intent, initial encounter
+Y213XXD	1	Drowning and submersion after fall into swimming pool, undetermined intent, subsequent encounter
+Y213XXS	1	Drowning and submersion after fall into swimming pool, undetermined intent, sequela
+Y214	0	Drowning and submersion in natural water, undetermined intent
+Y214XXA	1	Drowning and submersion in natural water, undetermined intent, initial encounter
+Y214XXD	1	Drowning and submersion in natural water, undetermined intent, subsequent encounter
+Y214XXS	1	Drowning and submersion in natural water, undetermined intent, sequela
+Y218	0	Other drowning and submersion, undetermined intent
+Y218XXA	1	Other drowning and submersion, undetermined intent, initial encounter
+Y218XXD	1	Other drowning and submersion, undetermined intent, subsequent encounter
+Y218XXS	1	Other drowning and submersion, undetermined intent, sequela
+Y219	0	Unspecified drowning and submersion, undetermined intent
+Y219XXA	1	Unspecified drowning and submersion, undetermined intent, initial encounter
+Y219XXD	1	Unspecified drowning and submersion, undetermined intent, subsequent encounter
+Y219XXS	1	Unspecified drowning and submersion, undetermined intent, sequela
+Y22	0	Handgun discharge, undetermined intent
+Y22XXXA	1	Handgun discharge, undetermined intent, initial encounter
+Y22XXXD	1	Handgun discharge, undetermined intent, subsequent encounter
+Y22XXXS	1	Handgun discharge, undetermined intent, sequela
+Y23	0	Rifle, shotgun and larger firearm discharge, undetermined intent
+Y230	0	Shotgun discharge, undetermined intent
+Y230XXA	1	Shotgun discharge, undetermined intent, initial encounter
+Y230XXD	1	Shotgun discharge, undetermined intent, subsequent encounter
+Y230XXS	1	Shotgun discharge, undetermined intent, sequela
+Y231	0	Hunting rifle discharge, undetermined intent
+Y231XXA	1	Hunting rifle discharge, undetermined intent, initial encounter
+Y231XXD	1	Hunting rifle discharge, undetermined intent, subsequent encounter
+Y231XXS	1	Hunting rifle discharge, undetermined intent, sequela
+Y232	0	Military firearm discharge, undetermined intent
+Y232XXA	1	Military firearm discharge, undetermined intent, initial encounter
+Y232XXD	1	Military firearm discharge, undetermined intent, subsequent encounter
+Y232XXS	1	Military firearm discharge, undetermined intent, sequela
+Y233	0	Machine gun discharge, undetermined intent
+Y233XXA	1	Machine gun discharge, undetermined intent, initial encounter
+Y233XXD	1	Machine gun discharge, undetermined intent, subsequent encounter
+Y233XXS	1	Machine gun discharge, undetermined intent, sequela
+Y238	0	Other larger firearm discharge, undetermined intent
+Y238XXA	1	Other larger firearm discharge, undetermined intent, initial encounter
+Y238XXD	1	Other larger firearm discharge, undetermined intent, subsequent encounter
+Y238XXS	1	Other larger firearm discharge, undetermined intent, sequela
+Y239	0	Unspecified larger firearm discharge, undetermined intent
+Y239XXA	1	Unspecified larger firearm discharge, undetermined intent, initial encounter
+Y239XXD	1	Unspecified larger firearm discharge, undetermined intent, subsequent encounter
+Y239XXS	1	Unspecified larger firearm discharge, undetermined intent, sequela
+Y24	0	Other and unspecified firearm discharge, undetermined intent
+Y240	0	Airgun discharge, undetermined intent
+Y240XXA	1	Airgun discharge, undetermined intent, initial encounter
+Y240XXD	1	Airgun discharge, undetermined intent, subsequent encounter
+Y240XXS	1	Airgun discharge, undetermined intent, sequela
+Y248	0	Other firearm discharge, undetermined intent
+Y248XXA	1	Other firearm discharge, undetermined intent, initial encounter
+Y248XXD	1	Other firearm discharge, undetermined intent, subsequent encounter
+Y248XXS	1	Other firearm discharge, undetermined intent, sequela
+Y249	0	Unspecified firearm discharge, undetermined intent
+Y249XXA	1	Unspecified firearm discharge, undetermined intent, initial encounter
+Y249XXD	1	Unspecified firearm discharge, undetermined intent, subsequent encounter
+Y249XXS	1	Unspecified firearm discharge, undetermined intent, sequela
+Y25	0	Contact with explosive material, undetermined intent
+Y25XXXA	1	Contact with explosive material, undetermined intent, initial encounter
+Y25XXXD	1	Contact with explosive material, undetermined intent, subsequent encounter
+Y25XXXS	1	Contact with explosive material, undetermined intent, sequela
+Y26	0	Exposure to smoke, fire and flames, undetermined intent
+Y26XXXA	1	Exposure to smoke, fire and flames, undetermined intent, initial encounter
+Y26XXXD	1	Exposure to smoke, fire and flames, undetermined intent, subsequent encounter
+Y26XXXS	1	Exposure to smoke, fire and flames, undetermined intent, sequela
+Y27	0	Contact with steam, hot vapors and hot objects, undetermined intent
+Y270	0	Contact with steam and hot vapors, undetermined intent
+Y270XXA	1	Contact with steam and hot vapors, undetermined intent, initial encounter
+Y270XXD	1	Contact with steam and hot vapors, undetermined intent, subsequent encounter
+Y270XXS	1	Contact with steam and hot vapors, undetermined intent, sequela
+Y271	0	Contact with hot tap water, undetermined intent
+Y271XXA	1	Contact with hot tap water, undetermined intent, initial encounter
+Y271XXD	1	Contact with hot tap water, undetermined intent, subsequent encounter
+Y271XXS	1	Contact with hot tap water, undetermined intent, sequela
+Y272	0	Contact with hot fluids, undetermined intent
+Y272XXA	1	Contact with hot fluids, undetermined intent, initial encounter
+Y272XXD	1	Contact with hot fluids, undetermined intent, subsequent encounter
+Y272XXS	1	Contact with hot fluids, undetermined intent, sequela
+Y273	0	Contact with hot household appliance, undetermined intent
+Y273XXA	1	Contact with hot household appliance, undetermined intent, initial encounter
+Y273XXD	1	Contact with hot household appliance, undetermined intent, subsequent encounter
+Y273XXS	1	Contact with hot household appliance, undetermined intent, sequela
+Y278	0	Contact with other hot objects, undetermined intent
+Y278XXA	1	Contact with other hot objects, undetermined intent, initial encounter
+Y278XXD	1	Contact with other hot objects, undetermined intent, subsequent encounter
+Y278XXS	1	Contact with other hot objects, undetermined intent, sequela
+Y279	0	Contact with unspecified hot objects, undetermined intent
+Y279XXA	1	Contact with unspecified hot objects, undetermined intent, initial encounter
+Y279XXD	1	Contact with unspecified hot objects, undetermined intent, subsequent encounter
+Y279XXS	1	Contact with unspecified hot objects, undetermined intent, sequela
+Y28	0	Contact with sharp object, undetermined intent
+Y280	0	Contact with sharp glass, undetermined intent
+Y280XXA	1	Contact with sharp glass, undetermined intent, initial encounter
+Y280XXD	1	Contact with sharp glass, undetermined intent, subsequent encounter
+Y280XXS	1	Contact with sharp glass, undetermined intent, sequela
+Y281	0	Contact with knife, undetermined intent
+Y281XXA	1	Contact with knife, undetermined intent, initial encounter
+Y281XXD	1	Contact with knife, undetermined intent, subsequent encounter
+Y281XXS	1	Contact with knife, undetermined intent, sequela
+Y282	0	Contact with sword or dagger, undetermined intent
+Y282XXA	1	Contact with sword or dagger, undetermined intent, initial encounter
+Y282XXD	1	Contact with sword or dagger, undetermined intent, subsequent encounter
+Y282XXS	1	Contact with sword or dagger, undetermined intent, sequela
+Y288	0	Contact with other sharp object, undetermined intent
+Y288XXA	1	Contact with other sharp object, undetermined intent, initial encounter
+Y288XXD	1	Contact with other sharp object, undetermined intent, subsequent encounter
+Y288XXS	1	Contact with other sharp object, undetermined intent, sequela
+Y289	0	Contact with unspecified sharp object, undetermined intent
+Y289XXA	1	Contact with unspecified sharp object, undetermined intent, initial encounter
+Y289XXD	1	Contact with unspecified sharp object, undetermined intent, subsequent encounter
+Y289XXS	1	Contact with unspecified sharp object, undetermined intent, sequela
+Y29	0	Contact with blunt object, undetermined intent
+Y29XXXA	1	Contact with blunt object, undetermined intent, initial encounter
+Y29XXXD	1	Contact with blunt object, undetermined intent, subsequent encounter
+Y29XXXS	1	Contact with blunt object, undetermined intent, sequela
+Y30	0	Falling, jumping or pushed from a high place, undetermined intent
+Y30XXXA	1	Falling, jumping or pushed from a high place, undetermined intent, initial encounter
+Y30XXXD	1	Falling, jumping or pushed from a high place, undetermined intent, subsequent encounter
+Y30XXXS	1	Falling, jumping or pushed from a high place, undetermined intent, sequela
+Y31	0	Falling, lying or running before or into moving object, undetermined intent
+Y31XXXA	1	Falling, lying or running before or into moving object, undetermined intent, initial encounter
+Y31XXXD	1	Falling, lying or running before or into moving object, undetermined intent, subsequent encounter
+Y31XXXS	1	Falling, lying or running before or into moving object, undetermined intent, sequela
+Y32	0	Crashing of motor vehicle, undetermined intent
+Y32XXXA	1	Crashing of motor vehicle, undetermined intent, initial encounter
+Y32XXXD	1	Crashing of motor vehicle, undetermined intent, subsequent encounter
+Y32XXXS	1	Crashing of motor vehicle, undetermined intent, sequela
+Y33	0	Other specified events, undetermined intent
+Y33XXXA	1	Other specified events, undetermined intent, initial encounter
+Y33XXXD	1	Other specified events, undetermined intent, subsequent encounter
+Y33XXXS	1	Other specified events, undetermined intent, sequela
+Y35	0	Legal intervention
+Y350	0	Legal intervention involving firearm discharge
+Y3500	0	Legal intervention involving unspecified firearm discharge
+Y35001	0	Legal intervention involving unspecified firearm discharge, law enforcement official injured
+Y35001A	1	Legal intervention involving unspecified firearm discharge, law enforcement official injured, initial encounter
+Y35001D	1	Legal intervention involving unspecified firearm discharge, law enforcement official injured, subsequent encounter
+Y35001S	1	Legal intervention involving unspecified firearm discharge, law enforcement official injured, sequela
+Y35002	0	Legal intervention involving unspecified firearm discharge, bystander injured
+Y35002A	1	Legal intervention involving unspecified firearm discharge, bystander injured, initial encounter
+Y35002D	1	Legal intervention involving unspecified firearm discharge, bystander injured, subsequent encounter
+Y35002S	1	Legal intervention involving unspecified firearm discharge, bystander injured, sequela
+Y35003	0	Legal intervention involving unspecified firearm discharge, suspect injured
+Y35003A	1	Legal intervention involving unspecified firearm discharge, suspect injured, initial encounter
+Y35003D	1	Legal intervention involving unspecified firearm discharge, suspect injured, subsequent encounter
+Y35003S	1	Legal intervention involving unspecified firearm discharge, suspect injured, sequela
+Y35009	0	Legal intervention involving unspecified firearm discharge, unspecified person injured
+Y35009A	1	Legal intervention involving unspecified firearm discharge, unspecified person injured, initial encounter
+Y35009D	1	Legal intervention involving unspecified firearm discharge, unspecified person injured, subsequent encounter
+Y35009S	1	Legal intervention involving unspecified firearm discharge, unspecified person injured, sequela
+Y3501	0	Legal intervention involving injury by machine gun
+Y35011	0	Legal intervention involving injury by machine gun, law enforcement official injured
+Y35011A	1	Legal intervention involving injury by machine gun, law enforcement official injured, initial encounter
+Y35011D	1	Legal intervention involving injury by machine gun, law enforcement official injured, subsequent encounter
+Y35011S	1	Legal intervention involving injury by machine gun, law enforcement official injured, sequela
+Y35012	0	Legal intervention involving injury by machine gun, bystander injured
+Y35012A	1	Legal intervention involving injury by machine gun, bystander injured, initial encounter
+Y35012D	1	Legal intervention involving injury by machine gun, bystander injured, subsequent encounter
+Y35012S	1	Legal intervention involving injury by machine gun, bystander injured, sequela
+Y35013	0	Legal intervention involving injury by machine gun, suspect injured
+Y35013A	1	Legal intervention involving injury by machine gun, suspect injured, initial encounter
+Y35013D	1	Legal intervention involving injury by machine gun, suspect injured, subsequent encounter
+Y35013S	1	Legal intervention involving injury by machine gun, suspect injured, sequela
+Y35019	0	Legal intervention involving injury by machine gun, unspecified person injured
+Y35019A	1	Legal intervention involving injury by machine gun, unspecified person injured, initial encounter
+Y35019D	1	Legal intervention involving injury by machine gun, unspecified person injured, subsequent encounter
+Y35019S	1	Legal intervention involving injury by machine gun, unspecified person injured, sequela
+Y3502	0	Legal intervention involving injury by handgun
+Y35021	0	Legal intervention involving injury by handgun, law enforcement official injured
+Y35021A	1	Legal intervention involving injury by handgun, law enforcement official injured, initial encounter
+Y35021D	1	Legal intervention involving injury by handgun, law enforcement official injured, subsequent encounter
+Y35021S	1	Legal intervention involving injury by handgun, law enforcement official injured, sequela
+Y35022	0	Legal intervention involving injury by handgun, bystander injured
+Y35022A	1	Legal intervention involving injury by handgun, bystander injured, initial encounter
+Y35022D	1	Legal intervention involving injury by handgun, bystander injured, subsequent encounter
+Y35022S	1	Legal intervention involving injury by handgun, bystander injured, sequela
+Y35023	0	Legal intervention involving injury by handgun, suspect injured
+Y35023A	1	Legal intervention involving injury by handgun, suspect injured, initial encounter
+Y35023D	1	Legal intervention involving injury by handgun, suspect injured, subsequent encounter
+Y35023S	1	Legal intervention involving injury by handgun, suspect injured, sequela
+Y35029	0	Legal intervention involving injury by handgun, unspecified person injured
+Y35029A	1	Legal intervention involving injury by handgun, unspecified person injured, initial encounter
+Y35029D	1	Legal intervention involving injury by handgun, unspecified person injured, subsequent encounter
+Y35029S	1	Legal intervention involving injury by handgun, unspecified person injured, sequela
+Y3503	0	Legal intervention involving injury by rifle pellet
+Y35031	0	Legal intervention involving injury by rifle pellet, law enforcement official injured
+Y35031A	1	Legal intervention involving injury by rifle pellet, law enforcement official injured, initial encounter
+Y35031D	1	Legal intervention involving injury by rifle pellet, law enforcement official injured, subsequent encounter
+Y35031S	1	Legal intervention involving injury by rifle pellet, law enforcement official injured, sequela
+Y35032	0	Legal intervention involving injury by rifle pellet, bystander injured
+Y35032A	1	Legal intervention involving injury by rifle pellet, bystander injured, initial encounter
+Y35032D	1	Legal intervention involving injury by rifle pellet, bystander injured, subsequent encounter
+Y35032S	1	Legal intervention involving injury by rifle pellet, bystander injured, sequela
+Y35033	0	Legal intervention involving injury by rifle pellet, suspect injured
+Y35033A	1	Legal intervention involving injury by rifle pellet, suspect injured, initial encounter
+Y35033D	1	Legal intervention involving injury by rifle pellet, suspect injured, subsequent encounter
+Y35033S	1	Legal intervention involving injury by rifle pellet, suspect injured, sequela
+Y35039	0	Legal intervention involving injury by rifle pellet, unspecified person injured
+Y35039A	1	Legal intervention involving injury by rifle pellet, unspecified person injured, initial encounter
+Y35039D	1	Legal intervention involving injury by rifle pellet, unspecified person injured, subsequent encounter
+Y35039S	1	Legal intervention involving injury by rifle pellet, unspecified person injured, sequela
+Y3504	0	Legal intervention involving injury by rubber bullet
+Y35041	0	Legal intervention involving injury by rubber bullet, law enforcement official injured
+Y35041A	1	Legal intervention involving injury by rubber bullet, law enforcement official injured, initial encounter
+Y35041D	1	Legal intervention involving injury by rubber bullet, law enforcement official injured, subsequent encounter
+Y35041S	1	Legal intervention involving injury by rubber bullet, law enforcement official injured, sequela
+Y35042	0	Legal intervention involving injury by rubber bullet, bystander injured
+Y35042A	1	Legal intervention involving injury by rubber bullet, bystander injured, initial encounter
+Y35042D	1	Legal intervention involving injury by rubber bullet, bystander injured, subsequent encounter
+Y35042S	1	Legal intervention involving injury by rubber bullet, bystander injured, sequela
+Y35043	0	Legal intervention involving injury by rubber bullet, suspect injured
+Y35043A	1	Legal intervention involving injury by rubber bullet, suspect injured, initial encounter
+Y35043D	1	Legal intervention involving injury by rubber bullet, suspect injured, subsequent encounter
+Y35043S	1	Legal intervention involving injury by rubber bullet, suspect injured, sequela
+Y35049	0	Legal intervention involving injury by rubber bullet, unspecified person injured
+Y35049A	1	Legal intervention involving injury by rubber bullet, unspecified person injured, initial encounter
+Y35049D	1	Legal intervention involving injury by rubber bullet, unspecified person injured, subsequent encounter
+Y35049S	1	Legal intervention involving injury by rubber bullet, unspecified person injured, sequela
+Y3509	0	Legal intervention involving other firearm discharge
+Y35091	0	Legal intervention involving other firearm discharge, law enforcement official injured
+Y35091A	1	Legal intervention involving other firearm discharge, law enforcement official injured, initial encounter
+Y35091D	1	Legal intervention involving other firearm discharge, law enforcement official injured, subsequent encounter
+Y35091S	1	Legal intervention involving other firearm discharge, law enforcement official injured, sequela
+Y35092	0	Legal intervention involving other firearm discharge, bystander injured
+Y35092A	1	Legal intervention involving other firearm discharge, bystander injured, initial encounter
+Y35092D	1	Legal intervention involving other firearm discharge, bystander injured, subsequent encounter
+Y35092S	1	Legal intervention involving other firearm discharge, bystander injured, sequela
+Y35093	0	Legal intervention involving other firearm discharge, suspect injured
+Y35093A	1	Legal intervention involving other firearm discharge, suspect injured, initial encounter
+Y35093D	1	Legal intervention involving other firearm discharge, suspect injured, subsequent encounter
+Y35093S	1	Legal intervention involving other firearm discharge, suspect injured, sequela
+Y35099	0	Legal intervention involving other firearm discharge, unspecified person injured
+Y35099A	1	Legal intervention involving other firearm discharge, unspecified person injured, initial encounter
+Y35099D	1	Legal intervention involving other firearm discharge, unspecified person injured, subsequent encounter
+Y35099S	1	Legal intervention involving other firearm discharge, unspecified person injured, sequela
+Y351	0	Legal intervention involving explosives
+Y3510	0	Legal intervention involving unspecified explosives
+Y35101	0	Legal intervention involving unspecified explosives, law enforcement official injured
+Y35101A	1	Legal intervention involving unspecified explosives, law enforcement official injured, initial encounter
+Y35101D	1	Legal intervention involving unspecified explosives, law enforcement official injured, subsequent encounter
+Y35101S	1	Legal intervention involving unspecified explosives, law enforcement official injured, sequela
+Y35102	0	Legal intervention involving unspecified explosives, bystander injured
+Y35102A	1	Legal intervention involving unspecified explosives, bystander injured, initial encounter
+Y35102D	1	Legal intervention involving unspecified explosives, bystander injured, subsequent encounter
+Y35102S	1	Legal intervention involving unspecified explosives, bystander injured, sequela
+Y35103	0	Legal intervention involving unspecified explosives, suspect injured
+Y35103A	1	Legal intervention involving unspecified explosives, suspect injured, initial encounter
+Y35103D	1	Legal intervention involving unspecified explosives, suspect injured, subsequent encounter
+Y35103S	1	Legal intervention involving unspecified explosives, suspect injured, sequela
+Y35109	0	Legal intervention involving unspecified explosives, unspecified person injured
+Y35109A	1	Legal intervention involving unspecified explosives, unspecified person injured, initial encounter
+Y35109D	1	Legal intervention involving unspecified explosives, unspecified person injured, subsequent encounter
+Y35109S	1	Legal intervention involving unspecified explosives, unspecified person injured, sequela
+Y3511	0	Legal intervention involving injury by dynamite
+Y35111	0	Legal intervention involving injury by dynamite, law enforcement official injured
+Y35111A	1	Legal intervention involving injury by dynamite, law enforcement official injured, initial encounter
+Y35111D	1	Legal intervention involving injury by dynamite, law enforcement official injured, subsequent encounter
+Y35111S	1	Legal intervention involving injury by dynamite, law enforcement official injured, sequela
+Y35112	0	Legal intervention involving injury by dynamite, bystander injured
+Y35112A	1	Legal intervention involving injury by dynamite, bystander injured, initial encounter
+Y35112D	1	Legal intervention involving injury by dynamite, bystander injured, subsequent encounter
+Y35112S	1	Legal intervention involving injury by dynamite, bystander injured, sequela
+Y35113	0	Legal intervention involving injury by dynamite, suspect injured
+Y35113A	1	Legal intervention involving injury by dynamite, suspect injured, initial encounter
+Y35113D	1	Legal intervention involving injury by dynamite, suspect injured, subsequent encounter
+Y35113S	1	Legal intervention involving injury by dynamite, suspect injured, sequela
+Y35119	0	Legal intervention involving injury by dynamite, unspecified person injured
+Y35119A	1	Legal intervention involving injury by dynamite, unspecified person injured, initial encounter
+Y35119D	1	Legal intervention involving injury by dynamite, unspecified person injured, subsequent encounter
+Y35119S	1	Legal intervention involving injury by dynamite, unspecified person injured, sequela
+Y3512	0	Legal intervention involving injury by explosive shell
+Y35121	0	Legal intervention involving injury by explosive shell, law enforcement official injured
+Y35121A	1	Legal intervention involving injury by explosive shell, law enforcement official injured, initial encounter
+Y35121D	1	Legal intervention involving injury by explosive shell, law enforcement official injured, subsequent encounter
+Y35121S	1	Legal intervention involving injury by explosive shell, law enforcement official injured, sequela
+Y35122	0	Legal intervention involving injury by explosive shell, bystander injured
+Y35122A	1	Legal intervention involving injury by explosive shell, bystander injured, initial encounter
+Y35122D	1	Legal intervention involving injury by explosive shell, bystander injured, subsequent encounter
+Y35122S	1	Legal intervention involving injury by explosive shell, bystander injured, sequela
+Y35123	0	Legal intervention involving injury by explosive shell, suspect injured
+Y35123A	1	Legal intervention involving injury by explosive shell, suspect injured, initial encounter
+Y35123D	1	Legal intervention involving injury by explosive shell, suspect injured, subsequent encounter
+Y35123S	1	Legal intervention involving injury by explosive shell, suspect injured, sequela
+Y35129	0	Legal intervention involving injury by explosive shell, unspecified person injured
+Y35129A	1	Legal intervention involving injury by explosive shell, unspecified person injured, initial encounter
+Y35129D	1	Legal intervention involving injury by explosive shell, unspecified person injured, subsequent encounter
+Y35129S	1	Legal intervention involving injury by explosive shell, unspecified person injured, sequela
+Y3519	0	Legal intervention involving other explosives
+Y35191	0	Legal intervention involving other explosives, law enforcement official injured
+Y35191A	1	Legal intervention involving other explosives, law enforcement official injured, initial encounter
+Y35191D	1	Legal intervention involving other explosives, law enforcement official injured, subsequent encounter
+Y35191S	1	Legal intervention involving other explosives, law enforcement official injured, sequela
+Y35192	0	Legal intervention involving other explosives, bystander injured
+Y35192A	1	Legal intervention involving other explosives, bystander injured, initial encounter
+Y35192D	1	Legal intervention involving other explosives, bystander injured, subsequent encounter
+Y35192S	1	Legal intervention involving other explosives, bystander injured, sequela
+Y35193	0	Legal intervention involving other explosives, suspect injured
+Y35193A	1	Legal intervention involving other explosives, suspect injured, initial encounter
+Y35193D	1	Legal intervention involving other explosives, suspect injured, subsequent encounter
+Y35193S	1	Legal intervention involving other explosives, suspect injured, sequela
+Y35199	0	Legal intervention involving other explosives, unspecified person injured
+Y35199A	1	Legal intervention involving other explosives, unspecified person injured, initial encounter
+Y35199D	1	Legal intervention involving other explosives, unspecified person injured, subsequent encounter
+Y35199S	1	Legal intervention involving other explosives, unspecified person injured, sequela
+Y352	0	Legal intervention involving gas
+Y3520	0	Legal intervention involving unspecified gas
+Y35201	0	Legal intervention involving unspecified gas, law enforcement official injured
+Y35201A	1	Legal intervention involving unspecified gas, law enforcement official injured, initial encounter
+Y35201D	1	Legal intervention involving unspecified gas, law enforcement official injured, subsequent encounter
+Y35201S	1	Legal intervention involving unspecified gas, law enforcement official injured, sequela
+Y35202	0	Legal intervention involving unspecified gas, bystander injured
+Y35202A	1	Legal intervention involving unspecified gas, bystander injured, initial encounter
+Y35202D	1	Legal intervention involving unspecified gas, bystander injured, subsequent encounter
+Y35202S	1	Legal intervention involving unspecified gas, bystander injured, sequela
+Y35203	0	Legal intervention involving unspecified gas, suspect injured
+Y35203A	1	Legal intervention involving unspecified gas, suspect injured, initial encounter
+Y35203D	1	Legal intervention involving unspecified gas, suspect injured, subsequent encounter
+Y35203S	1	Legal intervention involving unspecified gas, suspect injured, sequela
+Y35209	0	Legal intervention involving unspecified gas, unspecified person injured
+Y35209A	1	Legal intervention involving unspecified gas, unspecified person injured, initial encounter
+Y35209D	1	Legal intervention involving unspecified gas, unspecified person injured, subsequent encounter
+Y35209S	1	Legal intervention involving unspecified gas, unspecified person injured, sequela
+Y3521	0	Legal intervention involving injury by tear gas
+Y35211	0	Legal intervention involving injury by tear gas, law enforcement official injured
+Y35211A	1	Legal intervention involving injury by tear gas, law enforcement official injured, initial encounter
+Y35211D	1	Legal intervention involving injury by tear gas, law enforcement official injured, subsequent encounter
+Y35211S	1	Legal intervention involving injury by tear gas, law enforcement official injured, sequela
+Y35212	0	Legal intervention involving injury by tear gas, bystander injured
+Y35212A	1	Legal intervention involving injury by tear gas, bystander injured, initial encounter
+Y35212D	1	Legal intervention involving injury by tear gas, bystander injured, subsequent encounter
+Y35212S	1	Legal intervention involving injury by tear gas, bystander injured, sequela
+Y35213	0	Legal intervention involving injury by tear gas, suspect injured
+Y35213A	1	Legal intervention involving injury by tear gas, suspect injured, initial encounter
+Y35213D	1	Legal intervention involving injury by tear gas, suspect injured, subsequent encounter
+Y35213S	1	Legal intervention involving injury by tear gas, suspect injured, sequela
+Y35219	0	Legal intervention involving injury by tear gas, unspecified person injured
+Y35219A	1	Legal intervention involving injury by tear gas, unspecified person injured, initial encounter
+Y35219D	1	Legal intervention involving injury by tear gas, unspecified person injured, subsequent encounter
+Y35219S	1	Legal intervention involving injury by tear gas, unspecified person injured, sequela
+Y3529	0	Legal intervention involving other gas
+Y35291	0	Legal intervention involving other gas, law enforcement official injured
+Y35291A	1	Legal intervention involving other gas, law enforcement official injured, initial encounter
+Y35291D	1	Legal intervention involving other gas, law enforcement official injured, subsequent encounter
+Y35291S	1	Legal intervention involving other gas, law enforcement official injured, sequela
+Y35292	0	Legal intervention involving other gas, bystander injured
+Y35292A	1	Legal intervention involving other gas, bystander injured, initial encounter
+Y35292D	1	Legal intervention involving other gas, bystander injured, subsequent encounter
+Y35292S	1	Legal intervention involving other gas, bystander injured, sequela
+Y35293	0	Legal intervention involving other gas, suspect injured
+Y35293A	1	Legal intervention involving other gas, suspect injured, initial encounter
+Y35293D	1	Legal intervention involving other gas, suspect injured, subsequent encounter
+Y35293S	1	Legal intervention involving other gas, suspect injured, sequela
+Y35299	0	Legal intervention involving other gas, unspecified person injured
+Y35299A	1	Legal intervention involving other gas, unspecified person injured, initial encounter
+Y35299D	1	Legal intervention involving other gas, unspecified person injured, subsequent encounter
+Y35299S	1	Legal intervention involving other gas, unspecified person injured, sequela
+Y353	0	Legal intervention involving blunt objects
+Y3530	0	Legal intervention involving unspecified blunt objects
+Y35301	0	Legal intervention involving unspecified blunt objects, law enforcement official injured
+Y35301A	1	Legal intervention involving unspecified blunt objects, law enforcement official injured, initial encounter
+Y35301D	1	Legal intervention involving unspecified blunt objects, law enforcement official injured, subsequent encounter
+Y35301S	1	Legal intervention involving unspecified blunt objects, law enforcement official injured, sequela
+Y35302	0	Legal intervention involving unspecified blunt objects, bystander injured
+Y35302A	1	Legal intervention involving unspecified blunt objects, bystander injured, initial encounter
+Y35302D	1	Legal intervention involving unspecified blunt objects, bystander injured, subsequent encounter
+Y35302S	1	Legal intervention involving unspecified blunt objects, bystander injured, sequela
+Y35303	0	Legal intervention involving unspecified blunt objects, suspect injured
+Y35303A	1	Legal intervention involving unspecified blunt objects, suspect injured, initial encounter
+Y35303D	1	Legal intervention involving unspecified blunt objects, suspect injured, subsequent encounter
+Y35303S	1	Legal intervention involving unspecified blunt objects, suspect injured, sequela
+Y35309	0	Legal intervention involving unspecified blunt objects, unspecified person injured
+Y35309A	1	Legal intervention involving unspecified blunt objects, unspecified person injured, initial encounter
+Y35309D	1	Legal intervention involving unspecified blunt objects, unspecified person injured, subsequent encounter
+Y35309S	1	Legal intervention involving unspecified blunt objects, unspecified person injured, sequela
+Y3531	0	Legal intervention involving baton
+Y35311	0	Legal intervention involving baton, law enforcement official injured
+Y35311A	1	Legal intervention involving baton, law enforcement official injured, initial encounter
+Y35311D	1	Legal intervention involving baton, law enforcement official injured, subsequent encounter
+Y35311S	1	Legal intervention involving baton, law enforcement official injured, sequela
+Y35312	0	Legal intervention involving baton, bystander injured
+Y35312A	1	Legal intervention involving baton, bystander injured, initial encounter
+Y35312D	1	Legal intervention involving baton, bystander injured, subsequent encounter
+Y35312S	1	Legal intervention involving baton, bystander injured, sequela
+Y35313	0	Legal intervention involving baton, suspect injured
+Y35313A	1	Legal intervention involving baton, suspect injured, initial encounter
+Y35313D	1	Legal intervention involving baton, suspect injured, subsequent encounter
+Y35313S	1	Legal intervention involving baton, suspect injured, sequela
+Y35319	0	Legal intervention involving baton, unspecified person injured
+Y35319A	1	Legal intervention involving baton, unspecified person injured, initial encounter
+Y35319D	1	Legal intervention involving baton, unspecified person injured, subsequent encounter
+Y35319S	1	Legal intervention involving baton, unspecified person injured, sequela
+Y3539	0	Legal intervention involving other blunt objects
+Y35391	0	Legal intervention involving other blunt objects, law enforcement official injured
+Y35391A	1	Legal intervention involving other blunt objects, law enforcement official injured, initial encounter
+Y35391D	1	Legal intervention involving other blunt objects, law enforcement official injured, subsequent encounter
+Y35391S	1	Legal intervention involving other blunt objects, law enforcement official injured, sequela
+Y35392	0	Legal intervention involving other blunt objects, bystander injured
+Y35392A	1	Legal intervention involving other blunt objects, bystander injured, initial encounter
+Y35392D	1	Legal intervention involving other blunt objects, bystander injured, subsequent encounter
+Y35392S	1	Legal intervention involving other blunt objects, bystander injured, sequela
+Y35393	0	Legal intervention involving other blunt objects, suspect injured
+Y35393A	1	Legal intervention involving other blunt objects, suspect injured, initial encounter
+Y35393D	1	Legal intervention involving other blunt objects, suspect injured, subsequent encounter
+Y35393S	1	Legal intervention involving other blunt objects, suspect injured, sequela
+Y35399	0	Legal intervention involving other blunt objects, unspecified person injured
+Y35399A	1	Legal intervention involving other blunt objects, unspecified person injured, initial encounter
+Y35399D	1	Legal intervention involving other blunt objects, unspecified person injured, subsequent encounter
+Y35399S	1	Legal intervention involving other blunt objects, unspecified person injured, sequela
+Y354	0	Legal intervention involving sharp objects
+Y3540	0	Legal intervention involving unspecified sharp objects
+Y35401	0	Legal intervention involving unspecified sharp objects, law enforcement official injured
+Y35401A	1	Legal intervention involving unspecified sharp objects, law enforcement official injured, initial encounter
+Y35401D	1	Legal intervention involving unspecified sharp objects, law enforcement official injured, subsequent encounter
+Y35401S	1	Legal intervention involving unspecified sharp objects, law enforcement official injured, sequela
+Y35402	0	Legal intervention involving unspecified sharp objects, bystander injured
+Y35402A	1	Legal intervention involving unspecified sharp objects, bystander injured, initial encounter
+Y35402D	1	Legal intervention involving unspecified sharp objects, bystander injured, subsequent encounter
+Y35402S	1	Legal intervention involving unspecified sharp objects, bystander injured, sequela
+Y35403	0	Legal intervention involving unspecified sharp objects, suspect injured
+Y35403A	1	Legal intervention involving unspecified sharp objects, suspect injured, initial encounter
+Y35403D	1	Legal intervention involving unspecified sharp objects, suspect injured, subsequent encounter
+Y35403S	1	Legal intervention involving unspecified sharp objects, suspect injured, sequela
+Y35409	0	Legal intervention involving unspecified sharp objects, unspecified person injured
+Y35409A	1	Legal intervention involving unspecified sharp objects, unspecified person injured, initial encounter
+Y35409D	1	Legal intervention involving unspecified sharp objects, unspecified person injured, subsequent encounter
+Y35409S	1	Legal intervention involving unspecified sharp objects, unspecified person injured, sequela
+Y3541	0	Legal intervention involving bayonet
+Y35411	0	Legal intervention involving bayonet, law enforcement official injured
+Y35411A	1	Legal intervention involving bayonet, law enforcement official injured, initial encounter
+Y35411D	1	Legal intervention involving bayonet, law enforcement official injured, subsequent encounter
+Y35411S	1	Legal intervention involving bayonet, law enforcement official injured, sequela
+Y35412	0	Legal intervention involving bayonet, bystander injured
+Y35412A	1	Legal intervention involving bayonet, bystander injured, initial encounter
+Y35412D	1	Legal intervention involving bayonet, bystander injured, subsequent encounter
+Y35412S	1	Legal intervention involving bayonet, bystander injured, sequela
+Y35413	0	Legal intervention involving bayonet, suspect injured
+Y35413A	1	Legal intervention involving bayonet, suspect injured, initial encounter
+Y35413D	1	Legal intervention involving bayonet, suspect injured, subsequent encounter
+Y35413S	1	Legal intervention involving bayonet, suspect injured, sequela
+Y35419	0	Legal intervention involving bayonet, unspecified person injured
+Y35419A	1	Legal intervention involving bayonet, unspecified person injured, initial encounter
+Y35419D	1	Legal intervention involving bayonet, unspecified person injured, subsequent encounter
+Y35419S	1	Legal intervention involving bayonet, unspecified person injured, sequela
+Y3549	0	Legal intervention involving other sharp objects
+Y35491	0	Legal intervention involving other sharp objects, law enforcement official injured
+Y35491A	1	Legal intervention involving other sharp objects, law enforcement official injured, initial encounter
+Y35491D	1	Legal intervention involving other sharp objects, law enforcement official injured, subsequent encounter
+Y35491S	1	Legal intervention involving other sharp objects, law enforcement official injured, sequela
+Y35492	0	Legal intervention involving other sharp objects, bystander injured
+Y35492A	1	Legal intervention involving other sharp objects, bystander injured, initial encounter
+Y35492D	1	Legal intervention involving other sharp objects, bystander injured, subsequent encounter
+Y35492S	1	Legal intervention involving other sharp objects, bystander injured, sequela
+Y35493	0	Legal intervention involving other sharp objects, suspect injured
+Y35493A	1	Legal intervention involving other sharp objects, suspect injured, initial encounter
+Y35493D	1	Legal intervention involving other sharp objects, suspect injured, subsequent encounter
+Y35493S	1	Legal intervention involving other sharp objects, suspect injured, sequela
+Y35499	0	Legal intervention involving other sharp objects, unspecified person injured
+Y35499A	1	Legal intervention involving other sharp objects, unspecified person injured, initial encounter
+Y35499D	1	Legal intervention involving other sharp objects, unspecified person injured, subsequent encounter
+Y35499S	1	Legal intervention involving other sharp objects, unspecified person injured, sequela
+Y358	0	Legal intervention involving other specified means
+Y3581	0	Legal intervention involving manhandling
+Y35811	0	Legal intervention involving manhandling, law enforcement official injured
+Y35811A	1	Legal intervention involving manhandling, law enforcement official injured, initial encounter
+Y35811D	1	Legal intervention involving manhandling, law enforcement official injured, subsequent encounter
+Y35811S	1	Legal intervention involving manhandling, law enforcement official injured, sequela
+Y35812	0	Legal intervention involving manhandling, bystander injured
+Y35812A	1	Legal intervention involving manhandling, bystander injured, initial encounter
+Y35812D	1	Legal intervention involving manhandling, bystander injured, subsequent encounter
+Y35812S	1	Legal intervention involving manhandling, bystander injured, sequela
+Y35813	0	Legal intervention involving manhandling, suspect injured
+Y35813A	1	Legal intervention involving manhandling, suspect injured, initial encounter
+Y35813D	1	Legal intervention involving manhandling, suspect injured, subsequent encounter
+Y35813S	1	Legal intervention involving manhandling, suspect injured, sequela
+Y35819	0	Legal intervention involving manhandling, unspecified person injured
+Y35819A	1	Legal intervention involving manhandling, unspecified person injured, initial encounter
+Y35819D	1	Legal intervention involving manhandling, unspecified person injured, subsequent encounter
+Y35819S	1	Legal intervention involving manhandling, unspecified person injured, sequela
+Y3583	0	Legal intervention involving a conducted energy device
+Y35831	0	Legal intervention involving a conducted energy device, law enforcement official injured
+Y35831A	1	Legal intervention involving a conducted energy device, law enforcement official injured, initial encounter
+Y35831D	1	Legal intervention involving a conducted energy device, law enforcement official injured, subsequent encounter
+Y35831S	1	Legal intervention involving a conducted energy device, law enforcement official injured, sequela
+Y35832	0	Legal intervention involving a conducted energy device, bystander injured
+Y35832A	1	Legal intervention involving a conducted energy device, bystander injured, initial encounter
+Y35832D	1	Legal intervention involving a conducted energy device, bystander injured, subsequent encounter
+Y35832S	1	Legal intervention involving a conducted energy device, bystander injured, sequela
+Y35833	0	Legal intervention involving a conducted energy device, suspect injured
+Y35833A	1	Legal intervention involving a conducted energy device, suspect injured, initial encounter
+Y35833D	1	Legal intervention involving a conducted energy device, suspect injured, subsequent encounter
+Y35833S	1	Legal intervention involving a conducted energy device, suspect injured, sequela
+Y35839	0	Legal intervention involving a conducted energy device, unspecified person injured
+Y35839A	1	Legal intervention involving a conducted energy device, unspecified person injured, initial encounter
+Y35839D	1	Legal intervention involving a conducted energy device, unspecified person injured, subsequent encounter
+Y35839S	1	Legal intervention involving a conducted energy device, unspecified person injured, sequela
+Y3589	0	Legal intervention involving other specified means
+Y35891	0	Legal intervention involving other specified means, law enforcement official injured
+Y35891A	1	Legal intervention involving other specified means, law enforcement official injured, initial encounter
+Y35891D	1	Legal intervention involving other specified means, law enforcement official injured, subsequent encounter
+Y35891S	1	Legal intervention involving other specified means, law enforcement official injured, sequela
+Y35892	0	Legal intervention involving other specified means, bystander injured
+Y35892A	1	Legal intervention involving other specified means, bystander injured, initial encounter
+Y35892D	1	Legal intervention involving other specified means, bystander injured, subsequent encounter
+Y35892S	1	Legal intervention involving other specified means, bystander injured, sequela
+Y35893	0	Legal intervention involving other specified means, suspect injured
+Y35893A	1	Legal intervention involving other specified means, suspect injured, initial encounter
+Y35893D	1	Legal intervention involving other specified means, suspect injured, subsequent encounter
+Y35893S	1	Legal intervention involving other specified means, suspect injured, sequela
+Y35899	0	Legal intervention involving other specified means, unspecified person injured
+Y35899A	1	Legal intervention involving other specified means, unspecified person injured, initial encounter
+Y35899D	1	Legal intervention involving other specified means, unspecified person injured, subsequent encounter
+Y35899S	1	Legal intervention involving other specified means, unspecified person injured, sequela
+Y359	0	Legal intervention, means unspecified
+Y3591	0	Legal intervention, means unspecified, law enforcement official injured
+Y3591XA	1	Legal intervention, means unspecified, law enforcement official injured, initial encounter
+Y3591XD	1	Legal intervention, means unspecified, law enforcement official injured, subsequent encounter
+Y3591XS	1	Legal intervention, means unspecified, law enforcement official injured, sequela
+Y3592	0	Legal intervention, means unspecified, bystander injured
+Y3592XA	1	Legal intervention, means unspecified, bystander injured, initial encounter
+Y3592XD	1	Legal intervention, means unspecified, bystander injured, subsequent encounter
+Y3592XS	1	Legal intervention, means unspecified, bystander injured, sequela
+Y3593	0	Legal intervention, means unspecified, suspect injured
+Y3593XA	1	Legal intervention, means unspecified, suspect injured, initial encounter
+Y3593XD	1	Legal intervention, means unspecified, suspect injured, subsequent encounter
+Y3593XS	1	Legal intervention, means unspecified, suspect injured, sequela
+Y3599	0	Legal intervention, means unspecified, unspecified person injured
+Y3599XA	1	Legal intervention, means unspecified, unspecified person injured, initial encounter
+Y3599XD	1	Legal intervention, means unspecified, unspecified person injured, subsequent encounter
+Y3599XS	1	Legal intervention, means unspecified, unspecified person injured, sequela
+Y36	0	Operations of war
+Y360	0	War operations involving explosion of marine weapons
+Y3600	0	War operations involving explosion of unspecified marine weapon
+Y36000	0	War operations involving explosion of unspecified marine weapon, military personnel
+Y36000A	1	War operations involving explosion of unspecified marine weapon, military personnel, initial encounter
+Y36000D	1	War operations involving explosion of unspecified marine weapon, military personnel, subsequent encounter
+Y36000S	1	War operations involving explosion of unspecified marine weapon, military personnel, sequela
+Y36001	0	War operations involving explosion of unspecified marine weapon, civilian
+Y36001A	1	War operations involving explosion of unspecified marine weapon, civilian, initial encounter
+Y36001D	1	War operations involving explosion of unspecified marine weapon, civilian, subsequent encounter
+Y36001S	1	War operations involving explosion of unspecified marine weapon, civilian, sequela
+Y3601	0	War operations involving explosion of depth-charge
+Y36010	0	War operations involving explosion of depth-charge, military personnel
+Y36010A	1	War operations involving explosion of depth-charge, military personnel, initial encounter
+Y36010D	1	War operations involving explosion of depth-charge, military personnel, subsequent encounter
+Y36010S	1	War operations involving explosion of depth-charge, military personnel, sequela
+Y36011	0	War operations involving explosion of depth-charge, civilian
+Y36011A	1	War operations involving explosion of depth-charge, civilian, initial encounter
+Y36011D	1	War operations involving explosion of depth-charge, civilian, subsequent encounter
+Y36011S	1	War operations involving explosion of depth-charge, civilian, sequela
+Y3602	0	War operations involving explosion of marine mine
+Y36020	0	War operations involving explosion of marine mine, military personnel
+Y36020A	1	War operations involving explosion of marine mine, military personnel, initial encounter
+Y36020D	1	War operations involving explosion of marine mine, military personnel, subsequent encounter
+Y36020S	1	War operations involving explosion of marine mine, military personnel, sequela
+Y36021	0	War operations involving explosion of marine mine, civilian
+Y36021A	1	War operations involving explosion of marine mine, civilian, initial encounter
+Y36021D	1	War operations involving explosion of marine mine, civilian, subsequent encounter
+Y36021S	1	War operations involving explosion of marine mine, civilian, sequela
+Y3603	0	War operations involving explosion of sea-based artillery shell
+Y36030	0	War operations involving explosion of sea-based artillery shell, military personnel
+Y36030A	1	War operations involving explosion of sea-based artillery shell, military personnel, initial encounter
+Y36030D	1	War operations involving explosion of sea-based artillery shell, military personnel, subsequent encounter
+Y36030S	1	War operations involving explosion of sea-based artillery shell, military personnel, sequela
+Y36031	0	War operations involving explosion of sea-based artillery shell, civilian
+Y36031A	1	War operations involving explosion of sea-based artillery shell, civilian, initial encounter
+Y36031D	1	War operations involving explosion of sea-based artillery shell, civilian, subsequent encounter
+Y36031S	1	War operations involving explosion of sea-based artillery shell, civilian, sequela
+Y3604	0	War operations involving explosion of torpedo
+Y36040	0	War operations involving explosion of torpedo, military personnel
+Y36040A	1	War operations involving explosion of torpedo, military personnel, initial encounter
+Y36040D	1	War operations involving explosion of torpedo, military personnel, subsequent encounter
+Y36040S	1	War operations involving explosion of torpedo, military personnel, sequela
+Y36041	0	War operations involving explosion of torpedo, civilian
+Y36041A	1	War operations involving explosion of torpedo, civilian, initial encounter
+Y36041D	1	War operations involving explosion of torpedo, civilian, subsequent encounter
+Y36041S	1	War operations involving explosion of torpedo, civilian, sequela
+Y3605	0	War operations involving accidental detonation of onboard marine weapons
+Y36050	0	War operations involving accidental detonation of onboard marine weapons, military personnel
+Y36050A	1	War operations involving accidental detonation of onboard marine weapons, military personnel, initial encounter
+Y36050D	1	War operations involving accidental detonation of onboard marine weapons, military personnel, subsequent encounter
+Y36050S	1	War operations involving accidental detonation of onboard marine weapons, military personnel, sequela
+Y36051	0	War operations involving accidental detonation of onboard marine weapons, civilian
+Y36051A	1	War operations involving accidental detonation of onboard marine weapons, civilian, initial encounter
+Y36051D	1	War operations involving accidental detonation of onboard marine weapons, civilian, subsequent encounter
+Y36051S	1	War operations involving accidental detonation of onboard marine weapons, civilian, sequela
+Y3609	0	War operations involving explosion of other marine weapons
+Y36090	0	War operations involving explosion of other marine weapons, military personnel
+Y36090A	1	War operations involving explosion of other marine weapons, military personnel, initial encounter
+Y36090D	1	War operations involving explosion of other marine weapons, military personnel, subsequent encounter
+Y36090S	1	War operations involving explosion of other marine weapons, military personnel, sequela
+Y36091	0	War operations involving explosion of other marine weapons, civilian
+Y36091A	1	War operations involving explosion of other marine weapons, civilian, initial encounter
+Y36091D	1	War operations involving explosion of other marine weapons, civilian, subsequent encounter
+Y36091S	1	War operations involving explosion of other marine weapons, civilian, sequela
+Y361	0	War operations involving destruction of aircraft
+Y3610	0	War operations involving unspecified destruction of aircraft
+Y36100	0	War operations involving unspecified destruction of aircraft, military personnel
+Y36100A	1	War operations involving unspecified destruction of aircraft, military personnel, initial encounter
+Y36100D	1	War operations involving unspecified destruction of aircraft, military personnel, subsequent encounter
+Y36100S	1	War operations involving unspecified destruction of aircraft, military personnel, sequela
+Y36101	0	War operations involving unspecified destruction of aircraft, civilian
+Y36101A	1	War operations involving unspecified destruction of aircraft, civilian, initial encounter
+Y36101D	1	War operations involving unspecified destruction of aircraft, civilian, subsequent encounter
+Y36101S	1	War operations involving unspecified destruction of aircraft, civilian, sequela
+Y3611	0	War operations involving destruction of aircraft due to enemy fire or explosives
+Y36110	0	War operations involving destruction of aircraft due to enemy fire or explosives, military personnel
+Y36110A	1	War operations involving destruction of aircraft due to enemy fire or explosives, military personnel, initial encounter
+Y36110D	1	War operations involving destruction of aircraft due to enemy fire or explosives, military personnel, subsequent encounter
+Y36110S	1	War operations involving destruction of aircraft due to enemy fire or explosives, military personnel, sequela
+Y36111	0	War operations involving destruction of aircraft due to enemy fire or explosives, civilian
+Y36111A	1	War operations involving destruction of aircraft due to enemy fire or explosives, civilian, initial encounter
+Y36111D	1	War operations involving destruction of aircraft due to enemy fire or explosives, civilian, subsequent encounter
+Y36111S	1	War operations involving destruction of aircraft due to enemy fire or explosives, civilian, sequela
+Y3612	0	War operations involving destruction of aircraft due to collision with other aircraft
+Y36120	0	War operations involving destruction of aircraft due to collision with other aircraft, military personnel
+Y36120A	1	War operations involving destruction of aircraft due to collision with other aircraft, military personnel, initial encounter
+Y36120D	1	War operations involving destruction of aircraft due to collision with other aircraft, military personnel, subsequent encounter
+Y36120S	1	War operations involving destruction of aircraft due to collision with other aircraft, military personnel, sequela
+Y36121	0	War operations involving destruction of aircraft due to collision with other aircraft, civilian
+Y36121A	1	War operations involving destruction of aircraft due to collision with other aircraft, civilian, initial encounter
+Y36121D	1	War operations involving destruction of aircraft due to collision with other aircraft, civilian, subsequent encounter
+Y36121S	1	War operations involving destruction of aircraft due to collision with other aircraft, civilian, sequela
+Y3613	0	War operations involving destruction of aircraft due to onboard fire
+Y36130	0	War operations involving destruction of aircraft due to onboard fire, military personnel
+Y36130A	1	War operations involving destruction of aircraft due to onboard fire, military personnel, initial encounter
+Y36130D	1	War operations involving destruction of aircraft due to onboard fire, military personnel, subsequent encounter
+Y36130S	1	War operations involving destruction of aircraft due to onboard fire, military personnel, sequela
+Y36131	0	War operations involving destruction of aircraft due to onboard fire, civilian
+Y36131A	1	War operations involving destruction of aircraft due to onboard fire, civilian, initial encounter
+Y36131D	1	War operations involving destruction of aircraft due to onboard fire, civilian, subsequent encounter
+Y36131S	1	War operations involving destruction of aircraft due to onboard fire, civilian, sequela
+Y3614	0	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives
+Y36140	0	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, military personnel
+Y36140A	1	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, military personnel, initial encounter
+Y36140D	1	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, military personnel, subsequent encounter
+Y36140S	1	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, military personnel, sequela
+Y36141	0	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, civilian
+Y36141A	1	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, civilian, initial encounter
+Y36141D	1	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, civilian, subsequent encounter
+Y36141S	1	War operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, civilian, sequela
+Y3619	0	War operations involving other destruction of aircraft
+Y36190	0	War operations involving other destruction of aircraft, military personnel
+Y36190A	1	War operations involving other destruction of aircraft, military personnel, initial encounter
+Y36190D	1	War operations involving other destruction of aircraft, military personnel, subsequent encounter
+Y36190S	1	War operations involving other destruction of aircraft, military personnel, sequela
+Y36191	0	War operations involving other destruction of aircraft, civilian
+Y36191A	1	War operations involving other destruction of aircraft, civilian, initial encounter
+Y36191D	1	War operations involving other destruction of aircraft, civilian, subsequent encounter
+Y36191S	1	War operations involving other destruction of aircraft, civilian, sequela
+Y362	0	War operations involving other explosions and fragments
+Y3620	0	War operations involving unspecified explosion and fragments
+Y36200	0	War operations involving unspecified explosion and fragments, military personnel
+Y36200A	1	War operations involving unspecified explosion and fragments, military personnel, initial encounter
+Y36200D	1	War operations involving unspecified explosion and fragments, military personnel, subsequent encounter
+Y36200S	1	War operations involving unspecified explosion and fragments, military personnel, sequela
+Y36201	0	War operations involving unspecified explosion and fragments, civilian
+Y36201A	1	War operations involving unspecified explosion and fragments, civilian, initial encounter
+Y36201D	1	War operations involving unspecified explosion and fragments, civilian, subsequent encounter
+Y36201S	1	War operations involving unspecified explosion and fragments, civilian, sequela
+Y3621	0	War operations involving explosion of aerial bomb
+Y36210	0	War operations involving explosion of aerial bomb, military personnel
+Y36210A	1	War operations involving explosion of aerial bomb, military personnel, initial encounter
+Y36210D	1	War operations involving explosion of aerial bomb, military personnel, subsequent encounter
+Y36210S	1	War operations involving explosion of aerial bomb, military personnel, sequela
+Y36211	0	War operations involving explosion of aerial bomb, civilian
+Y36211A	1	War operations involving explosion of aerial bomb, civilian, initial encounter
+Y36211D	1	War operations involving explosion of aerial bomb, civilian, subsequent encounter
+Y36211S	1	War operations involving explosion of aerial bomb, civilian, sequela
+Y3622	0	War operations involving explosion of guided missile
+Y36220	0	War operations involving explosion of guided missile, military personnel
+Y36220A	1	War operations involving explosion of guided missile, military personnel, initial encounter
+Y36220D	1	War operations involving explosion of guided missile, military personnel, subsequent encounter
+Y36220S	1	War operations involving explosion of guided missile, military personnel, sequela
+Y36221	0	War operations involving explosion of guided missile, civilian
+Y36221A	1	War operations involving explosion of guided missile, civilian, initial encounter
+Y36221D	1	War operations involving explosion of guided missile, civilian, subsequent encounter
+Y36221S	1	War operations involving explosion of guided missile, civilian, sequela
+Y3623	0	War operations involving explosion of improvised explosive device [IED]
+Y36230	0	War operations involving explosion of improvised explosive device [IED], military personnel
+Y36230A	1	War operations involving explosion of improvised explosive device [IED], military personnel, initial encounter
+Y36230D	1	War operations involving explosion of improvised explosive device [IED], military personnel, subsequent encounter
+Y36230S	1	War operations involving explosion of improvised explosive device [IED], military personnel, sequela
+Y36231	0	War operations involving explosion of improvised explosive device [IED], civilian
+Y36231A	1	War operations involving explosion of improvised explosive device [IED], civilian, initial encounter
+Y36231D	1	War operations involving explosion of improvised explosive device [IED], civilian, subsequent encounter
+Y36231S	1	War operations involving explosion of improvised explosive device [IED], civilian, sequela
+Y3624	0	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device
+Y36240	0	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, military personnel
+Y36240A	1	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, military personnel, initial encounter
+Y36240D	1	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, military personnel, subsequent encounter
+Y36240S	1	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, military personnel, sequela
+Y36241	0	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, civilian
+Y36241A	1	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, civilian, initial encounter
+Y36241D	1	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, civilian, subsequent encounter
+Y36241S	1	War operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, civilian, sequela
+Y3625	0	War operations involving fragments from munitions
+Y36250	0	War operations involving fragments from munitions, military personnel
+Y36250A	1	War operations involving fragments from munitions, military personnel, initial encounter
+Y36250D	1	War operations involving fragments from munitions, military personnel, subsequent encounter
+Y36250S	1	War operations involving fragments from munitions, military personnel, sequela
+Y36251	0	War operations involving fragments from munitions, civilian
+Y36251A	1	War operations involving fragments from munitions, civilian, initial encounter
+Y36251D	1	War operations involving fragments from munitions, civilian, subsequent encounter
+Y36251S	1	War operations involving fragments from munitions, civilian, sequela
+Y3626	0	War operations involving fragments of improvised explosive device [IED]
+Y36260	0	War operations involving fragments of improvised explosive device [IED], military personnel
+Y36260A	1	War operations involving fragments of improvised explosive device [IED], military personnel, initial encounter
+Y36260D	1	War operations involving fragments of improvised explosive device [IED], military personnel, subsequent encounter
+Y36260S	1	War operations involving fragments of improvised explosive device [IED], military personnel, sequela
+Y36261	0	War operations involving fragments of improvised explosive device [IED], civilian
+Y36261A	1	War operations involving fragments of improvised explosive device [IED], civilian, initial encounter
+Y36261D	1	War operations involving fragments of improvised explosive device [IED], civilian, subsequent encounter
+Y36261S	1	War operations involving fragments of improvised explosive device [IED], civilian, sequela
+Y3627	0	War operations involving fragments from weapons
+Y36270	0	War operations involving fragments from weapons, military personnel
+Y36270A	1	War operations involving fragments from weapons, military personnel, initial encounter
+Y36270D	1	War operations involving fragments from weapons, military personnel, subsequent encounter
+Y36270S	1	War operations involving fragments from weapons, military personnel, sequela
+Y36271	0	War operations involving fragments from weapons, civilian
+Y36271A	1	War operations involving fragments from weapons, civilian, initial encounter
+Y36271D	1	War operations involving fragments from weapons, civilian, subsequent encounter
+Y36271S	1	War operations involving fragments from weapons, civilian, sequela
+Y3629	0	War operations involving other explosions and fragments
+Y36290	0	War operations involving other explosions and fragments, military personnel
+Y36290A	1	War operations involving other explosions and fragments, military personnel, initial encounter
+Y36290D	1	War operations involving other explosions and fragments, military personnel, subsequent encounter
+Y36290S	1	War operations involving other explosions and fragments, military personnel, sequela
+Y36291	0	War operations involving other explosions and fragments, civilian
+Y36291A	1	War operations involving other explosions and fragments, civilian, initial encounter
+Y36291D	1	War operations involving other explosions and fragments, civilian, subsequent encounter
+Y36291S	1	War operations involving other explosions and fragments, civilian, sequela
+Y363	0	War operations involving fires, conflagrations and hot substances
+Y3630	0	War operations involving unspecified fire, conflagration and hot substance
+Y36300	0	War operations involving unspecified fire, conflagration and hot substance, military personnel
+Y36300A	1	War operations involving unspecified fire, conflagration and hot substance, military personnel, initial encounter
+Y36300D	1	War operations involving unspecified fire, conflagration and hot substance, military personnel, subsequent encounter
+Y36300S	1	War operations involving unspecified fire, conflagration and hot substance, military personnel, sequela
+Y36301	0	War operations involving unspecified fire, conflagration and hot substance, civilian
+Y36301A	1	War operations involving unspecified fire, conflagration and hot substance, civilian, initial encounter
+Y36301D	1	War operations involving unspecified fire, conflagration and hot substance, civilian, subsequent encounter
+Y36301S	1	War operations involving unspecified fire, conflagration and hot substance, civilian, sequela
+Y3631	0	War operations involving gasoline bomb
+Y36310	0	War operations involving gasoline bomb, military personnel
+Y36310A	1	War operations involving gasoline bomb, military personnel, initial encounter
+Y36310D	1	War operations involving gasoline bomb, military personnel, subsequent encounter
+Y36310S	1	War operations involving gasoline bomb, military personnel, sequela
+Y36311	0	War operations involving gasoline bomb, civilian
+Y36311A	1	War operations involving gasoline bomb, civilian, initial encounter
+Y36311D	1	War operations involving gasoline bomb, civilian, subsequent encounter
+Y36311S	1	War operations involving gasoline bomb, civilian, sequela
+Y3632	0	War operations involving incendiary bullet
+Y36320	0	War operations involving incendiary bullet, military personnel
+Y36320A	1	War operations involving incendiary bullet, military personnel, initial encounter
+Y36320D	1	War operations involving incendiary bullet, military personnel, subsequent encounter
+Y36320S	1	War operations involving incendiary bullet, military personnel, sequela
+Y36321	0	War operations involving incendiary bullet, civilian
+Y36321A	1	War operations involving incendiary bullet, civilian, initial encounter
+Y36321D	1	War operations involving incendiary bullet, civilian, subsequent encounter
+Y36321S	1	War operations involving incendiary bullet, civilian, sequela
+Y3633	0	War operations involving flamethrower
+Y36330	0	War operations involving flamethrower, military personnel
+Y36330A	1	War operations involving flamethrower, military personnel, initial encounter
+Y36330D	1	War operations involving flamethrower, military personnel, subsequent encounter
+Y36330S	1	War operations involving flamethrower, military personnel, sequela
+Y36331	0	War operations involving flamethrower, civilian
+Y36331A	1	War operations involving flamethrower, civilian, initial encounter
+Y36331D	1	War operations involving flamethrower, civilian, subsequent encounter
+Y36331S	1	War operations involving flamethrower, civilian, sequela
+Y3639	0	War operations involving other fires, conflagrations and hot substances
+Y36390	0	War operations involving other fires, conflagrations and hot substances, military personnel
+Y36390A	1	War operations involving other fires, conflagrations and hot substances, military personnel, initial encounter
+Y36390D	1	War operations involving other fires, conflagrations and hot substances, military personnel, subsequent encounter
+Y36390S	1	War operations involving other fires, conflagrations and hot substances, military personnel, sequela
+Y36391	0	War operations involving other fires, conflagrations and hot substances, civilian
+Y36391A	1	War operations involving other fires, conflagrations and hot substances, civilian, initial encounter
+Y36391D	1	War operations involving other fires, conflagrations and hot substances, civilian, subsequent encounter
+Y36391S	1	War operations involving other fires, conflagrations and hot substances, civilian, sequela
+Y364	0	War operations involving firearm discharge and other forms of conventional warfare
+Y3641	0	War operations involving rubber bullets
+Y36410	0	War operations involving rubber bullets, military personnel
+Y36410A	1	War operations involving rubber bullets, military personnel, initial encounter
+Y36410D	1	War operations involving rubber bullets, military personnel, subsequent encounter
+Y36410S	1	War operations involving rubber bullets, military personnel, sequela
+Y36411	0	War operations involving rubber bullets, civilian
+Y36411A	1	War operations involving rubber bullets, civilian, initial encounter
+Y36411D	1	War operations involving rubber bullets, civilian, subsequent encounter
+Y36411S	1	War operations involving rubber bullets, civilian, sequela
+Y3642	0	War operations involving firearms pellets
+Y36420	0	War operations involving firearms pellets, military personnel
+Y36420A	1	War operations involving firearms pellets, military personnel, initial encounter
+Y36420D	1	War operations involving firearms pellets, military personnel, subsequent encounter
+Y36420S	1	War operations involving firearms pellets, military personnel, sequela
+Y36421	0	War operations involving firearms pellets, civilian
+Y36421A	1	War operations involving firearms pellets, civilian, initial encounter
+Y36421D	1	War operations involving firearms pellets, civilian, subsequent encounter
+Y36421S	1	War operations involving firearms pellets, civilian, sequela
+Y3643	0	War operations involving other firearms discharge
+Y36430	0	War operations involving other firearms discharge, military personnel
+Y36430A	1	War operations involving other firearms discharge, military personnel, initial encounter
+Y36430D	1	War operations involving other firearms discharge, military personnel, subsequent encounter
+Y36430S	1	War operations involving other firearms discharge, military personnel, sequela
+Y36431	0	War operations involving other firearms discharge, civilian
+Y36431A	1	War operations involving other firearms discharge, civilian, initial encounter
+Y36431D	1	War operations involving other firearms discharge, civilian, subsequent encounter
+Y36431S	1	War operations involving other firearms discharge, civilian, sequela
+Y3644	0	War operations involving unarmed hand to hand combat
+Y36440	0	War operations involving unarmed hand to hand combat, military personnel
+Y36440A	1	War operations involving unarmed hand to hand combat, military personnel, initial encounter
+Y36440D	1	War operations involving unarmed hand to hand combat, military personnel, subsequent encounter
+Y36440S	1	War operations involving unarmed hand to hand combat, military personnel, sequela
+Y36441	0	War operations involving unarmed hand to hand combat, civilian
+Y36441A	1	War operations involving unarmed hand to hand combat, civilian, initial encounter
+Y36441D	1	War operations involving unarmed hand to hand combat, civilian, subsequent encounter
+Y36441S	1	War operations involving unarmed hand to hand combat, civilian, sequela
+Y3645	0	War operations involving combat using blunt or piercing object
+Y36450	0	War operations involving combat using blunt or piercing object, military personnel
+Y36450A	1	War operations involving combat using blunt or piercing object, military personnel, initial encounter
+Y36450D	1	War operations involving combat using blunt or piercing object, military personnel, subsequent encounter
+Y36450S	1	War operations involving combat using blunt or piercing object, military personnel, sequela
+Y36451	0	War operations involving combat using blunt or piercing object, civilian
+Y36451A	1	War operations involving combat using blunt or piercing object, civilian, initial encounter
+Y36451D	1	War operations involving combat using blunt or piercing object, civilian, subsequent encounter
+Y36451S	1	War operations involving combat using blunt or piercing object, civilian, sequela
+Y3646	0	War operations involving intentional restriction of air and airway
+Y36460	0	War operations involving intentional restriction of air and airway, military personnel
+Y36460A	1	War operations involving intentional restriction of air and airway, military personnel, initial encounter
+Y36460D	1	War operations involving intentional restriction of air and airway, military personnel, subsequent encounter
+Y36460S	1	War operations involving intentional restriction of air and airway, military personnel, sequela
+Y36461	0	War operations involving intentional restriction of air and airway, civilian
+Y36461A	1	War operations involving intentional restriction of air and airway, civilian, initial encounter
+Y36461D	1	War operations involving intentional restriction of air and airway, civilian, subsequent encounter
+Y36461S	1	War operations involving intentional restriction of air and airway, civilian, sequela
+Y3647	0	War operations involving unintentional restriction of air and airway
+Y36470	0	War operations involving unintentional restriction of air and airway, military personnel
+Y36470A	1	War operations involving unintentional restriction of air and airway, military personnel, initial encounter
+Y36470D	1	War operations involving unintentional restriction of air and airway, military personnel, subsequent encounter
+Y36470S	1	War operations involving unintentional restriction of air and airway, military personnel, sequela
+Y36471	0	War operations involving unintentional restriction of air and airway, civilian
+Y36471A	1	War operations involving unintentional restriction of air and airway, civilian, initial encounter
+Y36471D	1	War operations involving unintentional restriction of air and airway, civilian, subsequent encounter
+Y36471S	1	War operations involving unintentional restriction of air and airway, civilian, sequela
+Y3649	0	War operations involving other forms of conventional warfare
+Y36490	0	War operations involving other forms of conventional warfare, military personnel
+Y36490A	1	War operations involving other forms of conventional warfare, military personnel, initial encounter
+Y36490D	1	War operations involving other forms of conventional warfare, military personnel, subsequent encounter
+Y36490S	1	War operations involving other forms of conventional warfare, military personnel, sequela
+Y36491	0	War operations involving other forms of conventional warfare, civilian
+Y36491A	1	War operations involving other forms of conventional warfare, civilian, initial encounter
+Y36491D	1	War operations involving other forms of conventional warfare, civilian, subsequent encounter
+Y36491S	1	War operations involving other forms of conventional warfare, civilian, sequela
+Y365	0	War operations involving nuclear weapons
+Y3650	0	War operations involving unspecified effect of nuclear weapon
+Y36500	0	War operations involving unspecified effect of nuclear weapon, military personnel
+Y36500A	1	War operations involving unspecified effect of nuclear weapon, military personnel, initial encounter
+Y36500D	1	War operations involving unspecified effect of nuclear weapon, military personnel, subsequent encounter
+Y36500S	1	War operations involving unspecified effect of nuclear weapon, military personnel, sequela
+Y36501	0	War operations involving unspecified effect of nuclear weapon, civilian
+Y36501A	1	War operations involving unspecified effect of nuclear weapon, civilian, initial encounter
+Y36501D	1	War operations involving unspecified effect of nuclear weapon, civilian, subsequent encounter
+Y36501S	1	War operations involving unspecified effect of nuclear weapon, civilian, sequela
+Y3651	0	War operations involving direct blast effect of nuclear weapon
+Y36510	0	War operations involving direct blast effect of nuclear weapon, military personnel
+Y36510A	1	War operations involving direct blast effect of nuclear weapon, military personnel, initial encounter
+Y36510D	1	War operations involving direct blast effect of nuclear weapon, military personnel, subsequent encounter
+Y36510S	1	War operations involving direct blast effect of nuclear weapon, military personnel, sequela
+Y36511	0	War operations involving direct blast effect of nuclear weapon, civilian
+Y36511A	1	War operations involving direct blast effect of nuclear weapon, civilian, initial encounter
+Y36511D	1	War operations involving direct blast effect of nuclear weapon, civilian, subsequent encounter
+Y36511S	1	War operations involving direct blast effect of nuclear weapon, civilian, sequela
+Y3652	0	War operations involving indirect blast effect of nuclear weapon
+Y36520	0	War operations involving indirect blast effect of nuclear weapon, military personnel
+Y36520A	1	War operations involving indirect blast effect of nuclear weapon, military personnel, initial encounter
+Y36520D	1	War operations involving indirect blast effect of nuclear weapon, military personnel, subsequent encounter
+Y36520S	1	War operations involving indirect blast effect of nuclear weapon, military personnel, sequela
+Y36521	0	War operations involving indirect blast effect of nuclear weapon, civilian
+Y36521A	1	War operations involving indirect blast effect of nuclear weapon, civilian, initial encounter
+Y36521D	1	War operations involving indirect blast effect of nuclear weapon, civilian, subsequent encounter
+Y36521S	1	War operations involving indirect blast effect of nuclear weapon, civilian, sequela
+Y3653	0	War operations involving thermal radiation effect of nuclear weapon
+Y36530	0	War operations involving thermal radiation effect of nuclear weapon, military personnel
+Y36530A	1	War operations involving thermal radiation effect of nuclear weapon, military personnel, initial encounter
+Y36530D	1	War operations involving thermal radiation effect of nuclear weapon, military personnel, subsequent encounter
+Y36530S	1	War operations involving thermal radiation effect of nuclear weapon, military personnel, sequela
+Y36531	0	War operations involving thermal radiation effect of nuclear weapon, civilian
+Y36531A	1	War operations involving thermal radiation effect of nuclear weapon, civilian, initial encounter
+Y36531D	1	War operations involving thermal radiation effect of nuclear weapon, civilian, subsequent encounter
+Y36531S	1	War operations involving thermal radiation effect of nuclear weapon, civilian, sequela
+Y3654	0	War operation involving nuclear radiation effects of nuclear weapon
+Y36540	0	War operation involving nuclear radiation effects of nuclear weapon, military personnel
+Y36540A	1	War operation involving nuclear radiation effects of nuclear weapon, military personnel, initial encounter
+Y36540D	1	War operation involving nuclear radiation effects of nuclear weapon, military personnel, subsequent encounter
+Y36540S	1	War operation involving nuclear radiation effects of nuclear weapon, military personnel, sequela
+Y36541	0	War operation involving nuclear radiation effects of nuclear weapon, civilian
+Y36541A	1	War operation involving nuclear radiation effects of nuclear weapon, civilian, initial encounter
+Y36541D	1	War operation involving nuclear radiation effects of nuclear weapon, civilian, subsequent encounter
+Y36541S	1	War operation involving nuclear radiation effects of nuclear weapon, civilian, sequela
+Y3659	0	War operation involving other effects of nuclear weapons
+Y36590	0	War operation involving other effects of nuclear weapons, military personnel
+Y36590A	1	War operation involving other effects of nuclear weapons, military personnel, initial encounter
+Y36590D	1	War operation involving other effects of nuclear weapons, military personnel, subsequent encounter
+Y36590S	1	War operation involving other effects of nuclear weapons, military personnel, sequela
+Y36591	0	War operation involving other effects of nuclear weapons, civilian
+Y36591A	1	War operation involving other effects of nuclear weapons, civilian, initial encounter
+Y36591D	1	War operation involving other effects of nuclear weapons, civilian, subsequent encounter
+Y36591S	1	War operation involving other effects of nuclear weapons, civilian, sequela
+Y366	0	War operations involving biological weapons
+Y366X	0	War operations involving biological weapons
+Y366X0	0	War operations involving biological weapons, military personnel
+Y366X0A	1	War operations involving biological weapons, military personnel, initial encounter
+Y366X0D	1	War operations involving biological weapons, military personnel, subsequent encounter
+Y366X0S	1	War operations involving biological weapons, military personnel, sequela
+Y366X1	0	War operations involving biological weapons, civilian
+Y366X1A	1	War operations involving biological weapons, civilian, initial encounter
+Y366X1D	1	War operations involving biological weapons, civilian, subsequent encounter
+Y366X1S	1	War operations involving biological weapons, civilian, sequela
+Y367	0	War operations involving chemical weapons and other forms of unconventional warfare
+Y367X	0	War operations involving chemical weapons and other forms of unconventional warfare
+Y367X0	0	War operations involving chemical weapons and other forms of unconventional warfare, military personnel
+Y367X0A	1	War operations involving chemical weapons and other forms of unconventional warfare, military personnel, initial encounter
+Y367X0D	1	War operations involving chemical weapons and other forms of unconventional warfare, military personnel, subsequent encounter
+Y367X0S	1	War operations involving chemical weapons and other forms of unconventional warfare, military personnel, sequela
+Y367X1	0	War operations involving chemical weapons and other forms of unconventional warfare, civilian
+Y367X1A	1	War operations involving chemical weapons and other forms of unconventional warfare, civilian, initial encounter
+Y367X1D	1	War operations involving chemical weapons and other forms of unconventional warfare, civilian, subsequent encounter
+Y367X1S	1	War operations involving chemical weapons and other forms of unconventional warfare, civilian, sequela
+Y368	0	War operations occurring after cessation of hostilities
+Y3681	0	Explosion of mine placed during war operations but exploding after cessation of hostilities
+Y36810	0	Explosion of mine placed during war operations but exploding after cessation of hostilities, military personnel
+Y36810A	1	Explosion of mine placed during war operations but exploding after cessation of hostilities, military personnel, initial encounter
+Y36810D	1	Explosion of mine placed during war operations but exploding after cessation of hostilities, military personnel, subsequent encounter
+Y36810S	1	Explosion of mine placed during war operations but exploding after cessation of hostilities, military personnel, sequela
+Y36811	0	Explosion of mine placed during war operations but exploding after cessation of hostilities, civilian
+Y36811A	1	Explosion of mine placed during war operations but exploding after cessation of hostilities, civilian, initial encounter
+Y36811D	1	Explosion of mine placed during war operations but exploding after cessation of hostilities, civilian, subsequent encounter
+Y36811S	1	Explosion of mine placed during war operations but exploding after cessation of hostilities, civilian, sequela
+Y3682	0	Explosion of bomb placed during war operations but exploding after cessation of hostilities
+Y36820	0	Explosion of bomb placed during war operations but exploding after cessation of hostilities, military personnel
+Y36820A	1	Explosion of bomb placed during war operations but exploding after cessation of hostilities, military personnel, initial encounter
+Y36820D	1	Explosion of bomb placed during war operations but exploding after cessation of hostilities, military personnel, subsequent encounter
+Y36820S	1	Explosion of bomb placed during war operations but exploding after cessation of hostilities, military personnel, sequela
+Y36821	0	Explosion of bomb placed during war operations but exploding after cessation of hostilities, civilian
+Y36821A	1	Explosion of bomb placed during war operations but exploding after cessation of hostilities, civilian, initial encounter
+Y36821D	1	Explosion of bomb placed during war operations but exploding after cessation of hostilities, civilian, subsequent encounter
+Y36821S	1	Explosion of bomb placed during war operations but exploding after cessation of hostilities, civilian, sequela
+Y3688	0	Other war operations occurring after cessation of hostilities
+Y36880	0	Other war operations occurring after cessation of hostilities, military personnel
+Y36880A	1	Other war operations occurring after cessation of hostilities, military personnel, initial encounter
+Y36880D	1	Other war operations occurring after cessation of hostilities, military personnel, subsequent encounter
+Y36880S	1	Other war operations occurring after cessation of hostilities, military personnel, sequela
+Y36881	0	Other war operations occurring after cessation of hostilities, civilian
+Y36881A	1	Other war operations occurring after cessation of hostilities, civilian, initial encounter
+Y36881D	1	Other war operations occurring after cessation of hostilities, civilian, subsequent encounter
+Y36881S	1	Other war operations occurring after cessation of hostilities, civilian, sequela
+Y3689	0	Unspecified war operations occurring after cessation of hostilities
+Y36890	0	Unspecified war operations occurring after cessation of hostilities, military personnel
+Y36890A	1	Unspecified war operations occurring after cessation of hostilities, military personnel, initial encounter
+Y36890D	1	Unspecified war operations occurring after cessation of hostilities, military personnel, subsequent encounter
+Y36890S	1	Unspecified war operations occurring after cessation of hostilities, military personnel, sequela
+Y36891	0	Unspecified war operations occurring after cessation of hostilities, civilian
+Y36891A	1	Unspecified war operations occurring after cessation of hostilities, civilian, initial encounter
+Y36891D	1	Unspecified war operations occurring after cessation of hostilities, civilian, subsequent encounter
+Y36891S	1	Unspecified war operations occurring after cessation of hostilities, civilian, sequela
+Y369	0	Other and unspecified war operations
+Y3690	0	War operations, unspecified
+Y3690XA	1	War operations, unspecified, initial encounter
+Y3690XD	1	War operations, unspecified, subsequent encounter
+Y3690XS	1	War operations, unspecified, sequela
+Y3691	0	War operations involving unspecified weapon of mass destruction [WMD]
+Y3691XA	1	War operations involving unspecified weapon of mass destruction [WMD], initial encounter
+Y3691XD	1	War operations involving unspecified weapon of mass destruction [WMD], subsequent encounter
+Y3691XS	1	War operations involving unspecified weapon of mass destruction [WMD], sequela
+Y3692	0	War operations involving friendly fire
+Y3692XA	1	War operations involving friendly fire, initial encounter
+Y3692XD	1	War operations involving friendly fire, subsequent encounter
+Y3692XS	1	War operations involving friendly fire, sequela
+Y36A	0	Blast overpressure in war operations
+Y36A1	0	Low level blast overpressure in war operations
+Y36A1XA	1	Low level blast overpressure in war operations, initial encounter
+Y36A1XD	1	Low level blast overpressure in war operations, subsequent encounter
+Y36A1XS	1	Low level blast overpressure in war operations, sequela
+Y36A2	0	High level blast overpressure in war operations
+Y36A2XA	1	High level blast overpressure in war operations, initial encounter
+Y36A2XD	1	High level blast overpressure in war operations, subsequent encounter
+Y36A2XS	1	High level blast overpressure in war operations, sequela
+Y37	0	Military operations
+Y370	0	Military operations involving explosion of marine weapons
+Y3700	0	Military operations involving explosion of unspecified marine weapon
+Y37000	0	Military operations involving explosion of unspecified marine weapon, military personnel
+Y37000A	1	Military operations involving explosion of unspecified marine weapon, military personnel, initial encounter
+Y37000D	1	Military operations involving explosion of unspecified marine weapon, military personnel, subsequent encounter
+Y37000S	1	Military operations involving explosion of unspecified marine weapon, military personnel, sequela
+Y37001	0	Military operations involving explosion of unspecified marine weapon, civilian
+Y37001A	1	Military operations involving explosion of unspecified marine weapon, civilian, initial encounter
+Y37001D	1	Military operations involving explosion of unspecified marine weapon, civilian, subsequent encounter
+Y37001S	1	Military operations involving explosion of unspecified marine weapon, civilian, sequela
+Y3701	0	Military operations involving explosion of depth-charge
+Y37010	0	Military operations involving explosion of depth-charge, military personnel
+Y37010A	1	Military operations involving explosion of depth-charge, military personnel, initial encounter
+Y37010D	1	Military operations involving explosion of depth-charge, military personnel, subsequent encounter
+Y37010S	1	Military operations involving explosion of depth-charge, military personnel, sequela
+Y37011	0	Military operations involving explosion of depth-charge, civilian
+Y37011A	1	Military operations involving explosion of depth-charge, civilian, initial encounter
+Y37011D	1	Military operations involving explosion of depth-charge, civilian, subsequent encounter
+Y37011S	1	Military operations involving explosion of depth-charge, civilian, sequela
+Y3702	0	Military operations involving explosion of marine mine
+Y37020	0	Military operations involving explosion of marine mine, military personnel
+Y37020A	1	Military operations involving explosion of marine mine, military personnel, initial encounter
+Y37020D	1	Military operations involving explosion of marine mine, military personnel, subsequent encounter
+Y37020S	1	Military operations involving explosion of marine mine, military personnel, sequela
+Y37021	0	Military operations involving explosion of marine mine, civilian
+Y37021A	1	Military operations involving explosion of marine mine, civilian, initial encounter
+Y37021D	1	Military operations involving explosion of marine mine, civilian, subsequent encounter
+Y37021S	1	Military operations involving explosion of marine mine, civilian, sequela
+Y3703	0	Military operations involving explosion of sea-based artillery shell
+Y37030	0	Military operations involving explosion of sea-based artillery shell, military personnel
+Y37030A	1	Military operations involving explosion of sea-based artillery shell, military personnel, initial encounter
+Y37030D	1	Military operations involving explosion of sea-based artillery shell, military personnel, subsequent encounter
+Y37030S	1	Military operations involving explosion of sea-based artillery shell, military personnel, sequela
+Y37031	0	Military operations involving explosion of sea-based artillery shell, civilian
+Y37031A	1	Military operations involving explosion of sea-based artillery shell, civilian, initial encounter
+Y37031D	1	Military operations involving explosion of sea-based artillery shell, civilian, subsequent encounter
+Y37031S	1	Military operations involving explosion of sea-based artillery shell, civilian, sequela
+Y3704	0	Military operations involving explosion of torpedo
+Y37040	0	Military operations involving explosion of torpedo, military personnel
+Y37040A	1	Military operations involving explosion of torpedo, military personnel, initial encounter
+Y37040D	1	Military operations involving explosion of torpedo, military personnel, subsequent encounter
+Y37040S	1	Military operations involving explosion of torpedo, military personnel, sequela
+Y37041	0	Military operations involving explosion of torpedo, civilian
+Y37041A	1	Military operations involving explosion of torpedo, civilian, initial encounter
+Y37041D	1	Military operations involving explosion of torpedo, civilian, subsequent encounter
+Y37041S	1	Military operations involving explosion of torpedo, civilian, sequela
+Y3705	0	Military operations involving accidental detonation of onboard marine weapons
+Y37050	0	Military operations involving accidental detonation of onboard marine weapons, military personnel
+Y37050A	1	Military operations involving accidental detonation of onboard marine weapons, military personnel, initial encounter
+Y37050D	1	Military operations involving accidental detonation of onboard marine weapons, military personnel, subsequent encounter
+Y37050S	1	Military operations involving accidental detonation of onboard marine weapons, military personnel, sequela
+Y37051	0	Military operations involving accidental detonation of onboard marine weapons, civilian
+Y37051A	1	Military operations involving accidental detonation of onboard marine weapons, civilian, initial encounter
+Y37051D	1	Military operations involving accidental detonation of onboard marine weapons, civilian, subsequent encounter
+Y37051S	1	Military operations involving accidental detonation of onboard marine weapons, civilian, sequela
+Y3709	0	Military operations involving explosion of other marine weapons
+Y37090	0	Military operations involving explosion of other marine weapons, military personnel
+Y37090A	1	Military operations involving explosion of other marine weapons, military personnel, initial encounter
+Y37090D	1	Military operations involving explosion of other marine weapons, military personnel, subsequent encounter
+Y37090S	1	Military operations involving explosion of other marine weapons, military personnel, sequela
+Y37091	0	Military operations involving explosion of other marine weapons, civilian
+Y37091A	1	Military operations involving explosion of other marine weapons, civilian, initial encounter
+Y37091D	1	Military operations involving explosion of other marine weapons, civilian, subsequent encounter
+Y37091S	1	Military operations involving explosion of other marine weapons, civilian, sequela
+Y371	0	Military operations involving destruction of aircraft
+Y3710	0	Military operations involving unspecified destruction of aircraft
+Y37100	0	Military operations involving unspecified destruction of aircraft, military personnel
+Y37100A	1	Military operations involving unspecified destruction of aircraft, military personnel, initial encounter
+Y37100D	1	Military operations involving unspecified destruction of aircraft, military personnel, subsequent encounter
+Y37100S	1	Military operations involving unspecified destruction of aircraft, military personnel, sequela
+Y37101	0	Military operations involving unspecified destruction of aircraft, civilian
+Y37101A	1	Military operations involving unspecified destruction of aircraft, civilian, initial encounter
+Y37101D	1	Military operations involving unspecified destruction of aircraft, civilian, subsequent encounter
+Y37101S	1	Military operations involving unspecified destruction of aircraft, civilian, sequela
+Y3711	0	Military operations involving destruction of aircraft due to enemy fire or explosives
+Y37110	0	Military operations involving destruction of aircraft due to enemy fire or explosives, military personnel
+Y37110A	1	Military operations involving destruction of aircraft due to enemy fire or explosives, military personnel, initial encounter
+Y37110D	1	Military operations involving destruction of aircraft due to enemy fire or explosives, military personnel, subsequent encounter
+Y37110S	1	Military operations involving destruction of aircraft due to enemy fire or explosives, military personnel, sequela
+Y37111	0	Military operations involving destruction of aircraft due to enemy fire or explosives, civilian
+Y37111A	1	Military operations involving destruction of aircraft due to enemy fire or explosives, civilian, initial encounter
+Y37111D	1	Military operations involving destruction of aircraft due to enemy fire or explosives, civilian, subsequent encounter
+Y37111S	1	Military operations involving destruction of aircraft due to enemy fire or explosives, civilian, sequela
+Y3712	0	Military operations involving destruction of aircraft due to collision with other aircraft
+Y37120	0	Military operations involving destruction of aircraft due to collision with other aircraft, military personnel
+Y37120A	1	Military operations involving destruction of aircraft due to collision with other aircraft, military personnel, initial encounter
+Y37120D	1	Military operations involving destruction of aircraft due to collision with other aircraft, military personnel, subsequent encounter
+Y37120S	1	Military operations involving destruction of aircraft due to collision with other aircraft, military personnel, sequela
+Y37121	0	Military operations involving destruction of aircraft due to collision with other aircraft, civilian
+Y37121A	1	Military operations involving destruction of aircraft due to collision with other aircraft, civilian, initial encounter
+Y37121D	1	Military operations involving destruction of aircraft due to collision with other aircraft, civilian, subsequent encounter
+Y37121S	1	Military operations involving destruction of aircraft due to collision with other aircraft, civilian, sequela
+Y3713	0	Military operations involving destruction of aircraft due to onboard fire
+Y37130	0	Military operations involving destruction of aircraft due to onboard fire, military personnel
+Y37130A	1	Military operations involving destruction of aircraft due to onboard fire, military personnel, initial encounter
+Y37130D	1	Military operations involving destruction of aircraft due to onboard fire, military personnel, subsequent encounter
+Y37130S	1	Military operations involving destruction of aircraft due to onboard fire, military personnel, sequela
+Y37131	0	Military operations involving destruction of aircraft due to onboard fire, civilian
+Y37131A	1	Military operations involving destruction of aircraft due to onboard fire, civilian, initial encounter
+Y37131D	1	Military operations involving destruction of aircraft due to onboard fire, civilian, subsequent encounter
+Y37131S	1	Military operations involving destruction of aircraft due to onboard fire, civilian, sequela
+Y3714	0	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives
+Y37140	0	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, military personnel
+Y37140A	1	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, military personnel, initial encounter
+Y37140D	1	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, military personnel, subsequent encounter
+Y37140S	1	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, military personnel, sequela
+Y37141	0	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, civilian
+Y37141A	1	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, civilian, initial encounter
+Y37141D	1	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, civilian, subsequent encounter
+Y37141S	1	Military operations involving destruction of aircraft due to accidental detonation of onboard munitions and explosives, civilian, sequela
+Y3719	0	Military operations involving other destruction of aircraft
+Y37190	0	Military operations involving other destruction of aircraft, military personnel
+Y37190A	1	Military operations involving other destruction of aircraft, military personnel, initial encounter
+Y37190D	1	Military operations involving other destruction of aircraft, military personnel, subsequent encounter
+Y37190S	1	Military operations involving other destruction of aircraft, military personnel, sequela
+Y37191	0	Military operations involving other destruction of aircraft, civilian
+Y37191A	1	Military operations involving other destruction of aircraft, civilian, initial encounter
+Y37191D	1	Military operations involving other destruction of aircraft, civilian, subsequent encounter
+Y37191S	1	Military operations involving other destruction of aircraft, civilian, sequela
+Y372	0	Military operations involving other explosions and fragments
+Y3720	0	Military operations involving unspecified explosion and fragments
+Y37200	0	Military operations involving unspecified explosion and fragments, military personnel
+Y37200A	1	Military operations involving unspecified explosion and fragments, military personnel, initial encounter
+Y37200D	1	Military operations involving unspecified explosion and fragments, military personnel, subsequent encounter
+Y37200S	1	Military operations involving unspecified explosion and fragments, military personnel, sequela
+Y37201	0	Military operations involving unspecified explosion and fragments, civilian
+Y37201A	1	Military operations involving unspecified explosion and fragments, civilian, initial encounter
+Y37201D	1	Military operations involving unspecified explosion and fragments, civilian, subsequent encounter
+Y37201S	1	Military operations involving unspecified explosion and fragments, civilian, sequela
+Y3721	0	Military operations involving explosion of aerial bomb
+Y37210	0	Military operations involving explosion of aerial bomb, military personnel
+Y37210A	1	Military operations involving explosion of aerial bomb, military personnel, initial encounter
+Y37210D	1	Military operations involving explosion of aerial bomb, military personnel, subsequent encounter
+Y37210S	1	Military operations involving explosion of aerial bomb, military personnel, sequela
+Y37211	0	Military operations involving explosion of aerial bomb, civilian
+Y37211A	1	Military operations involving explosion of aerial bomb, civilian, initial encounter
+Y37211D	1	Military operations involving explosion of aerial bomb, civilian, subsequent encounter
+Y37211S	1	Military operations involving explosion of aerial bomb, civilian, sequela
+Y3722	0	Military operations involving explosion of guided missile
+Y37220	0	Military operations involving explosion of guided missile, military personnel
+Y37220A	1	Military operations involving explosion of guided missile, military personnel, initial encounter
+Y37220D	1	Military operations involving explosion of guided missile, military personnel, subsequent encounter
+Y37220S	1	Military operations involving explosion of guided missile, military personnel, sequela
+Y37221	0	Military operations involving explosion of guided missile, civilian
+Y37221A	1	Military operations involving explosion of guided missile, civilian, initial encounter
+Y37221D	1	Military operations involving explosion of guided missile, civilian, subsequent encounter
+Y37221S	1	Military operations involving explosion of guided missile, civilian, sequela
+Y3723	0	Military operations involving explosion of improvised explosive device [IED]
+Y37230	0	Military operations involving explosion of improvised explosive device [IED], military personnel
+Y37230A	1	Military operations involving explosion of improvised explosive device [IED], military personnel, initial encounter
+Y37230D	1	Military operations involving explosion of improvised explosive device [IED], military personnel, subsequent encounter
+Y37230S	1	Military operations involving explosion of improvised explosive device [IED], military personnel, sequela
+Y37231	0	Military operations involving explosion of improvised explosive device [IED], civilian
+Y37231A	1	Military operations involving explosion of improvised explosive device [IED], civilian, initial encounter
+Y37231D	1	Military operations involving explosion of improvised explosive device [IED], civilian, subsequent encounter
+Y37231S	1	Military operations involving explosion of improvised explosive device [IED], civilian, sequela
+Y3724	0	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device
+Y37240	0	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, military personnel
+Y37240A	1	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, military personnel, initial encounter
+Y37240D	1	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, military personnel, subsequent encounter
+Y37240S	1	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, military personnel, sequela
+Y37241	0	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, civilian
+Y37241A	1	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, civilian, initial encounter
+Y37241D	1	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, civilian, subsequent encounter
+Y37241S	1	Military operations involving explosion due to accidental detonation and discharge of own munitions or munitions launch device, civilian, sequela
+Y3725	0	Military operations involving fragments from munitions
+Y37250	0	Military operations involving fragments from munitions, military personnel
+Y37250A	1	Military operations involving fragments from munitions, military personnel, initial encounter
+Y37250D	1	Military operations involving fragments from munitions, military personnel, subsequent encounter
+Y37250S	1	Military operations involving fragments from munitions, military personnel, sequela
+Y37251	0	Military operations involving fragments from munitions, civilian
+Y37251A	1	Military operations involving fragments from munitions, civilian, initial encounter
+Y37251D	1	Military operations involving fragments from munitions, civilian, subsequent encounter
+Y37251S	1	Military operations involving fragments from munitions, civilian, sequela
+Y3726	0	Military operations involving fragments of improvised explosive device [IED]
+Y37260	0	Military operations involving fragments of improvised explosive device [IED], military personnel
+Y37260A	1	Military operations involving fragments of improvised explosive device [IED], military personnel, initial encounter
+Y37260D	1	Military operations involving fragments of improvised explosive device [IED], military personnel, subsequent encounter
+Y37260S	1	Military operations involving fragments of improvised explosive device [IED], military personnel, sequela
+Y37261	0	Military operations involving fragments of improvised explosive device [IED], civilian
+Y37261A	1	Military operations involving fragments of improvised explosive device [IED], civilian, initial encounter
+Y37261D	1	Military operations involving fragments of improvised explosive device [IED], civilian, subsequent encounter
+Y37261S	1	Military operations involving fragments of improvised explosive device [IED], civilian, sequela
+Y3727	0	Military operations involving fragments from weapons
+Y37270	0	Military operations involving fragments from weapons, military personnel
+Y37270A	1	Military operations involving fragments from weapons, military personnel, initial encounter
+Y37270D	1	Military operations involving fragments from weapons, military personnel, subsequent encounter
+Y37270S	1	Military operations involving fragments from weapons, military personnel, sequela
+Y37271	0	Military operations involving fragments from weapons, civilian
+Y37271A	1	Military operations involving fragments from weapons, civilian, initial encounter
+Y37271D	1	Military operations involving fragments from weapons, civilian, subsequent encounter
+Y37271S	1	Military operations involving fragments from weapons, civilian, sequela
+Y3729	0	Military operations involving other explosions and fragments
+Y37290	0	Military operations involving other explosions and fragments, military personnel
+Y37290A	1	Military operations involving other explosions and fragments, military personnel, initial encounter
+Y37290D	1	Military operations involving other explosions and fragments, military personnel, subsequent encounter
+Y37290S	1	Military operations involving other explosions and fragments, military personnel, sequela
+Y37291	0	Military operations involving other explosions and fragments, civilian
+Y37291A	1	Military operations involving other explosions and fragments, civilian, initial encounter
+Y37291D	1	Military operations involving other explosions and fragments, civilian, subsequent encounter
+Y37291S	1	Military operations involving other explosions and fragments, civilian, sequela
+Y373	0	Military operations involving fires, conflagrations and hot substances
+Y3730	0	Military operations involving unspecified fire, conflagration and hot substance
+Y37300	0	Military operations involving unspecified fire, conflagration and hot substance, military personnel
+Y37300A	1	Military operations involving unspecified fire, conflagration and hot substance, military personnel, initial encounter
+Y37300D	1	Military operations involving unspecified fire, conflagration and hot substance, military personnel, subsequent encounter
+Y37300S	1	Military operations involving unspecified fire, conflagration and hot substance, military personnel, sequela
+Y37301	0	Military operations involving unspecified fire, conflagration and hot substance, civilian
+Y37301A	1	Military operations involving unspecified fire, conflagration and hot substance, civilian, initial encounter
+Y37301D	1	Military operations involving unspecified fire, conflagration and hot substance, civilian, subsequent encounter
+Y37301S	1	Military operations involving unspecified fire, conflagration and hot substance, civilian, sequela
+Y3731	0	Military operations involving gasoline bomb
+Y37310	0	Military operations involving gasoline bomb, military personnel
+Y37310A	1	Military operations involving gasoline bomb, military personnel, initial encounter
+Y37310D	1	Military operations involving gasoline bomb, military personnel, subsequent encounter
+Y37310S	1	Military operations involving gasoline bomb, military personnel, sequela
+Y37311	0	Military operations involving gasoline bomb, civilian
+Y37311A	1	Military operations involving gasoline bomb, civilian, initial encounter
+Y37311D	1	Military operations involving gasoline bomb, civilian, subsequent encounter
+Y37311S	1	Military operations involving gasoline bomb, civilian, sequela
+Y3732	0	Military operations involving incendiary bullet
+Y37320	0	Military operations involving incendiary bullet, military personnel
+Y37320A	1	Military operations involving incendiary bullet, military personnel, initial encounter
+Y37320D	1	Military operations involving incendiary bullet, military personnel, subsequent encounter
+Y37320S	1	Military operations involving incendiary bullet, military personnel, sequela
+Y37321	0	Military operations involving incendiary bullet, civilian
+Y37321A	1	Military operations involving incendiary bullet, civilian, initial encounter
+Y37321D	1	Military operations involving incendiary bullet, civilian, subsequent encounter
+Y37321S	1	Military operations involving incendiary bullet, civilian, sequela
+Y3733	0	Military operations involving flamethrower
+Y37330	0	Military operations involving flamethrower, military personnel
+Y37330A	1	Military operations involving flamethrower, military personnel, initial encounter
+Y37330D	1	Military operations involving flamethrower, military personnel, subsequent encounter
+Y37330S	1	Military operations involving flamethrower, military personnel, sequela
+Y37331	0	Military operations involving flamethrower, civilian
+Y37331A	1	Military operations involving flamethrower, civilian, initial encounter
+Y37331D	1	Military operations involving flamethrower, civilian, subsequent encounter
+Y37331S	1	Military operations involving flamethrower, civilian, sequela
+Y3739	0	Military operations involving other fires, conflagrations and hot substances
+Y37390	0	Military operations involving other fires, conflagrations and hot substances, military personnel
+Y37390A	1	Military operations involving other fires, conflagrations and hot substances, military personnel, initial encounter
+Y37390D	1	Military operations involving other fires, conflagrations and hot substances, military personnel, subsequent encounter
+Y37390S	1	Military operations involving other fires, conflagrations and hot substances, military personnel, sequela
+Y37391	0	Military operations involving other fires, conflagrations and hot substances, civilian
+Y37391A	1	Military operations involving other fires, conflagrations and hot substances, civilian, initial encounter
+Y37391D	1	Military operations involving other fires, conflagrations and hot substances, civilian, subsequent encounter
+Y37391S	1	Military operations involving other fires, conflagrations and hot substances, civilian, sequela
+Y374	0	Military operations involving firearm discharge and other forms of conventional warfare
+Y3741	0	Military operations involving rubber bullets
+Y37410	0	Military operations involving rubber bullets, military personnel
+Y37410A	1	Military operations involving rubber bullets, military personnel, initial encounter
+Y37410D	1	Military operations involving rubber bullets, military personnel, subsequent encounter
+Y37410S	1	Military operations involving rubber bullets, military personnel, sequela
+Y37411	0	Military operations involving rubber bullets, civilian
+Y37411A	1	Military operations involving rubber bullets, civilian, initial encounter
+Y37411D	1	Military operations involving rubber bullets, civilian, subsequent encounter
+Y37411S	1	Military operations involving rubber bullets, civilian, sequela
+Y3742	0	Military operations involving firearms pellets
+Y37420	0	Military operations involving firearms pellets, military personnel
+Y37420A	1	Military operations involving firearms pellets, military personnel, initial encounter
+Y37420D	1	Military operations involving firearms pellets, military personnel, subsequent encounter
+Y37420S	1	Military operations involving firearms pellets, military personnel, sequela
+Y37421	0	Military operations involving firearms pellets, civilian
+Y37421A	1	Military operations involving firearms pellets, civilian, initial encounter
+Y37421D	1	Military operations involving firearms pellets, civilian, subsequent encounter
+Y37421S	1	Military operations involving firearms pellets, civilian, sequela
+Y3743	0	Military operations involving other firearms discharge
+Y37430	0	Military operations involving other firearms discharge, military personnel
+Y37430A	1	Military operations involving other firearms discharge, military personnel, initial encounter
+Y37430D	1	Military operations involving other firearms discharge, military personnel, subsequent encounter
+Y37430S	1	Military operations involving other firearms discharge, military personnel, sequela
+Y37431	0	Military operations involving other firearms discharge, civilian
+Y37431A	1	Military operations involving other firearms discharge, civilian, initial encounter
+Y37431D	1	Military operations involving other firearms discharge, civilian, subsequent encounter
+Y37431S	1	Military operations involving other firearms discharge, civilian, sequela
+Y3744	0	Military operations involving unarmed hand to hand combat
+Y37440	0	Military operations involving unarmed hand to hand combat, military personnel
+Y37440A	1	Military operations involving unarmed hand to hand combat, military personnel, initial encounter
+Y37440D	1	Military operations involving unarmed hand to hand combat, military personnel, subsequent encounter
+Y37440S	1	Military operations involving unarmed hand to hand combat, military personnel, sequela
+Y37441	0	Military operations involving unarmed hand to hand combat, civilian
+Y37441A	1	Military operations involving unarmed hand to hand combat, civilian, initial encounter
+Y37441D	1	Military operations involving unarmed hand to hand combat, civilian, subsequent encounter
+Y37441S	1	Military operations involving unarmed hand to hand combat, civilian, sequela
+Y3745	0	Military operations involving combat using blunt or piercing object
+Y37450	0	Military operations involving combat using blunt or piercing object, military personnel
+Y37450A	1	Military operations involving combat using blunt or piercing object, military personnel, initial encounter
+Y37450D	1	Military operations involving combat using blunt or piercing object, military personnel, subsequent encounter
+Y37450S	1	Military operations involving combat using blunt or piercing object, military personnel, sequela
+Y37451	0	Military operations involving combat using blunt or piercing object, civilian
+Y37451A	1	Military operations involving combat using blunt or piercing object, civilian, initial encounter
+Y37451D	1	Military operations involving combat using blunt or piercing object, civilian, subsequent encounter
+Y37451S	1	Military operations involving combat using blunt or piercing object, civilian, sequela
+Y3746	0	Military operations involving intentional restriction of air and airway
+Y37460	0	Military operations involving intentional restriction of air and airway, military personnel
+Y37460A	1	Military operations involving intentional restriction of air and airway, military personnel, initial encounter
+Y37460D	1	Military operations involving intentional restriction of air and airway, military personnel, subsequent encounter
+Y37460S	1	Military operations involving intentional restriction of air and airway, military personnel, sequela
+Y37461	0	Military operations involving intentional restriction of air and airway, civilian
+Y37461A	1	Military operations involving intentional restriction of air and airway, civilian, initial encounter
+Y37461D	1	Military operations involving intentional restriction of air and airway, civilian, subsequent encounter
+Y37461S	1	Military operations involving intentional restriction of air and airway, civilian, sequela
+Y3747	0	Military operations involving unintentional restriction of air and airway
+Y37470	0	Military operations involving unintentional restriction of air and airway, military personnel
+Y37470A	1	Military operations involving unintentional restriction of air and airway, military personnel, initial encounter
+Y37470D	1	Military operations involving unintentional restriction of air and airway, military personnel, subsequent encounter
+Y37470S	1	Military operations involving unintentional restriction of air and airway, military personnel, sequela
+Y37471	0	Military operations involving unintentional restriction of air and airway, civilian
+Y37471A	1	Military operations involving unintentional restriction of air and airway, civilian, initial encounter
+Y37471D	1	Military operations involving unintentional restriction of air and airway, civilian, subsequent encounter
+Y37471S	1	Military operations involving unintentional restriction of air and airway, civilian, sequela
+Y3749	0	Military operations involving other forms of conventional warfare
+Y37490	0	Military operations involving other forms of conventional warfare, military personnel
+Y37490A	1	Military operations involving other forms of conventional warfare, military personnel, initial encounter
+Y37490D	1	Military operations involving other forms of conventional warfare, military personnel, subsequent encounter
+Y37490S	1	Military operations involving other forms of conventional warfare, military personnel, sequela
+Y37491	0	Military operations involving other forms of conventional warfare, civilian
+Y37491A	1	Military operations involving other forms of conventional warfare, civilian, initial encounter
+Y37491D	1	Military operations involving other forms of conventional warfare, civilian, subsequent encounter
+Y37491S	1	Military operations involving other forms of conventional warfare, civilian, sequela
+Y375	0	Military operations involving nuclear weapons
+Y3750	0	Military operations involving unspecified effect of nuclear weapon
+Y37500	0	Military operations involving unspecified effect of nuclear weapon, military personnel
+Y37500A	1	Military operations involving unspecified effect of nuclear weapon, military personnel, initial encounter
+Y37500D	1	Military operations involving unspecified effect of nuclear weapon, military personnel, subsequent encounter
+Y37500S	1	Military operations involving unspecified effect of nuclear weapon, military personnel, sequela
+Y37501	0	Military operations involving unspecified effect of nuclear weapon, civilian
+Y37501A	1	Military operations involving unspecified effect of nuclear weapon, civilian, initial encounter
+Y37501D	1	Military operations involving unspecified effect of nuclear weapon, civilian, subsequent encounter
+Y37501S	1	Military operations involving unspecified effect of nuclear weapon, civilian, sequela
+Y3751	0	Military operations involving direct blast effect of nuclear weapon
+Y37510	0	Military operations involving direct blast effect of nuclear weapon, military personnel
+Y37510A	1	Military operations involving direct blast effect of nuclear weapon, military personnel, initial encounter
+Y37510D	1	Military operations involving direct blast effect of nuclear weapon, military personnel, subsequent encounter
+Y37510S	1	Military operations involving direct blast effect of nuclear weapon, military personnel, sequela
+Y37511	0	Military operations involving direct blast effect of nuclear weapon, civilian
+Y37511A	1	Military operations involving direct blast effect of nuclear weapon, civilian, initial encounter
+Y37511D	1	Military operations involving direct blast effect of nuclear weapon, civilian, subsequent encounter
+Y37511S	1	Military operations involving direct blast effect of nuclear weapon, civilian, sequela
+Y3752	0	Military operations involving indirect blast effect of nuclear weapon
+Y37520	0	Military operations involving indirect blast effect of nuclear weapon, military personnel
+Y37520A	1	Military operations involving indirect blast effect of nuclear weapon, military personnel, initial encounter
+Y37520D	1	Military operations involving indirect blast effect of nuclear weapon, military personnel, subsequent encounter
+Y37520S	1	Military operations involving indirect blast effect of nuclear weapon, military personnel, sequela
+Y37521	0	Military operations involving indirect blast effect of nuclear weapon, civilian
+Y37521A	1	Military operations involving indirect blast effect of nuclear weapon, civilian, initial encounter
+Y37521D	1	Military operations involving indirect blast effect of nuclear weapon, civilian, subsequent encounter
+Y37521S	1	Military operations involving indirect blast effect of nuclear weapon, civilian, sequela
+Y3753	0	Military operations involving thermal radiation effect of nuclear weapon
+Y37530	0	Military operations involving thermal radiation effect of nuclear weapon, military personnel
+Y37530A	1	Military operations involving thermal radiation effect of nuclear weapon, military personnel, initial encounter
+Y37530D	1	Military operations involving thermal radiation effect of nuclear weapon, military personnel, subsequent encounter
+Y37530S	1	Military operations involving thermal radiation effect of nuclear weapon, military personnel, sequela
+Y37531	0	Military operations involving thermal radiation effect of nuclear weapon, civilian
+Y37531A	1	Military operations involving thermal radiation effect of nuclear weapon, civilian, initial encounter
+Y37531D	1	Military operations involving thermal radiation effect of nuclear weapon, civilian, subsequent encounter
+Y37531S	1	Military operations involving thermal radiation effect of nuclear weapon, civilian, sequela
+Y3754	0	Military operation involving nuclear radiation effects of nuclear weapon
+Y37540	0	Military operation involving nuclear radiation effects of nuclear weapon, military personnel
+Y37540A	1	Military operation involving nuclear radiation effects of nuclear weapon, military personnel, initial encounter
+Y37540D	1	Military operation involving nuclear radiation effects of nuclear weapon, military personnel, subsequent encounter
+Y37540S	1	Military operation involving nuclear radiation effects of nuclear weapon, military personnel, sequela
+Y37541	0	Military operation involving nuclear radiation effects of nuclear weapon, civilian
+Y37541A	1	Military operation involving nuclear radiation effects of nuclear weapon, civilian, initial encounter
+Y37541D	1	Military operation involving nuclear radiation effects of nuclear weapon, civilian, subsequent encounter
+Y37541S	1	Military operation involving nuclear radiation effects of nuclear weapon, civilian, sequela
+Y3759	0	Military operation involving other effects of nuclear weapons
+Y37590	0	Military operation involving other effects of nuclear weapons, military personnel
+Y37590A	1	Military operation involving other effects of nuclear weapons, military personnel, initial encounter
+Y37590D	1	Military operation involving other effects of nuclear weapons, military personnel, subsequent encounter
+Y37590S	1	Military operation involving other effects of nuclear weapons, military personnel, sequela
+Y37591	0	Military operation involving other effects of nuclear weapons, civilian
+Y37591A	1	Military operation involving other effects of nuclear weapons, civilian, initial encounter
+Y37591D	1	Military operation involving other effects of nuclear weapons, civilian, subsequent encounter
+Y37591S	1	Military operation involving other effects of nuclear weapons, civilian, sequela
+Y376	0	Military operations involving biological weapons
+Y376X	0	Military operations involving biological weapons
+Y376X0	0	Military operations involving biological weapons, military personnel
+Y376X0A	1	Military operations involving biological weapons, military personnel, initial encounter
+Y376X0D	1	Military operations involving biological weapons, military personnel, subsequent encounter
+Y376X0S	1	Military operations involving biological weapons, military personnel, sequela
+Y376X1	0	Military operations involving biological weapons, civilian
+Y376X1A	1	Military operations involving biological weapons, civilian, initial encounter
+Y376X1D	1	Military operations involving biological weapons, civilian, subsequent encounter
+Y376X1S	1	Military operations involving biological weapons, civilian, sequela
+Y377	0	Military operations involving chemical weapons and other forms of unconventional warfare
+Y377X	0	Military operations involving chemical weapons and other forms of unconventional warfare
+Y377X0	0	Military operations involving chemical weapons and other forms of unconventional warfare, military personnel
+Y377X0A	1	Military operations involving chemical weapons and other forms of unconventional warfare, military personnel, initial encounter
+Y377X0D	1	Military operations involving chemical weapons and other forms of unconventional warfare, military personnel, subsequent encounter
+Y377X0S	1	Military operations involving chemical weapons and other forms of unconventional warfare, military personnel, sequela
+Y377X1	0	Military operations involving chemical weapons and other forms of unconventional warfare, civilian
+Y377X1A	1	Military operations involving chemical weapons and other forms of unconventional warfare, civilian, initial encounter
+Y377X1D	1	Military operations involving chemical weapons and other forms of unconventional warfare, civilian, subsequent encounter
+Y377X1S	1	Military operations involving chemical weapons and other forms of unconventional warfare, civilian, sequela
+Y379	0	Other and unspecified military operations
+Y3790	0	Military operations, unspecified
+Y3790XA	1	Military operations, unspecified, initial encounter
+Y3790XD	1	Military operations, unspecified, subsequent encounter
+Y3790XS	1	Military operations, unspecified, sequela
+Y3791	0	Military operations involving unspecified weapon of mass destruction [WMD]
+Y3791XA	1	Military operations involving unspecified weapon of mass destruction [WMD], initial encounter
+Y3791XD	1	Military operations involving unspecified weapon of mass destruction [WMD], subsequent encounter
+Y3791XS	1	Military operations involving unspecified weapon of mass destruction [WMD], sequela
+Y3792	0	Military operations involving friendly fire
+Y3792XA	1	Military operations involving friendly fire, initial encounter
+Y3792XD	1	Military operations involving friendly fire, subsequent encounter
+Y3792XS	1	Military operations involving friendly fire, sequela
+Y37A	0	Blast overpressure in military operations
+Y37A1	0	Low level blast overpressure in military operations
+Y37A1XA	1	Low level blast overpressure in military operations, initial encounter
+Y37A1XD	1	Low level blast overpressure in military operations, subsequent encounter
+Y37A1XS	1	Low level blast overpressure in military operations, sequela
+Y37A2	0	High level blast overpressure in military operations
+Y37A2XA	1	High level blast overpressure in military operations, initial encounter
+Y37A2XD	1	High level blast overpressure in military operations, subsequent encounter
+Y37A2XS	1	High level blast overpressure in military operations, sequela
+Y38	0	Terrorism
+Y380	0	Terrorism involving explosion of marine weapons
+Y380X	0	Terrorism involving explosion of marine weapons
+Y380X1	0	Terrorism involving explosion of marine weapons, public safety official injured
+Y380X1A	1	Terrorism involving explosion of marine weapons, public safety official injured, initial encounter
+Y380X1D	1	Terrorism involving explosion of marine weapons, public safety official injured, subsequent encounter
+Y380X1S	1	Terrorism involving explosion of marine weapons, public safety official injured, sequela
+Y380X2	0	Terrorism involving explosion of marine weapons, civilian injured
+Y380X2A	1	Terrorism involving explosion of marine weapons, civilian injured, initial encounter
+Y380X2D	1	Terrorism involving explosion of marine weapons, civilian injured, subsequent encounter
+Y380X2S	1	Terrorism involving explosion of marine weapons, civilian injured, sequela
+Y380X3	0	Terrorism involving explosion of marine weapons, terrorist injured
+Y380X3A	1	Terrorism involving explosion of marine weapons, terrorist injured, initial encounter
+Y380X3D	1	Terrorism involving explosion of marine weapons, terrorist injured, subsequent encounter
+Y380X3S	1	Terrorism involving explosion of marine weapons, terrorist injured, sequela
+Y381	0	Terrorism involving destruction of aircraft
+Y381X	0	Terrorism involving destruction of aircraft
+Y381X1	0	Terrorism involving destruction of aircraft, public safety official injured
+Y381X1A	1	Terrorism involving destruction of aircraft, public safety official injured, initial encounter
+Y381X1D	1	Terrorism involving destruction of aircraft, public safety official injured, subsequent encounter
+Y381X1S	1	Terrorism involving destruction of aircraft, public safety official injured, sequela
+Y381X2	0	Terrorism involving destruction of aircraft, civilian injured
+Y381X2A	1	Terrorism involving destruction of aircraft, civilian injured, initial encounter
+Y381X2D	1	Terrorism involving destruction of aircraft, civilian injured, subsequent encounter
+Y381X2S	1	Terrorism involving destruction of aircraft, civilian injured, sequela
+Y381X3	0	Terrorism involving destruction of aircraft, terrorist injured
+Y381X3A	1	Terrorism involving destruction of aircraft, terrorist injured, initial encounter
+Y381X3D	1	Terrorism involving destruction of aircraft, terrorist injured, subsequent encounter
+Y381X3S	1	Terrorism involving destruction of aircraft, terrorist injured, sequela
+Y382	0	Terrorism involving other explosions and fragments
+Y382X	0	Terrorism involving other explosions and fragments
+Y382X1	0	Terrorism involving other explosions and fragments, public safety official injured
+Y382X1A	1	Terrorism involving other explosions and fragments, public safety official injured, initial encounter
+Y382X1D	1	Terrorism involving other explosions and fragments, public safety official injured, subsequent encounter
+Y382X1S	1	Terrorism involving other explosions and fragments, public safety official injured, sequela
+Y382X2	0	Terrorism involving other explosions and fragments, civilian injured
+Y382X2A	1	Terrorism involving other explosions and fragments, civilian injured, initial encounter
+Y382X2D	1	Terrorism involving other explosions and fragments, civilian injured, subsequent encounter
+Y382X2S	1	Terrorism involving other explosions and fragments, civilian injured, sequela
+Y382X3	0	Terrorism involving other explosions and fragments, terrorist injured
+Y382X3A	1	Terrorism involving other explosions and fragments, terrorist injured, initial encounter
+Y382X3D	1	Terrorism involving other explosions and fragments, terrorist injured, subsequent encounter
+Y382X3S	1	Terrorism involving other explosions and fragments, terrorist injured, sequela
+Y383	0	Terrorism involving fires, conflagration and hot substances
+Y383X	0	Terrorism involving fires, conflagration and hot substances
+Y383X1	0	Terrorism involving fires, conflagration and hot substances, public safety official injured
+Y383X1A	1	Terrorism involving fires, conflagration and hot substances, public safety official injured, initial encounter
+Y383X1D	1	Terrorism involving fires, conflagration and hot substances, public safety official injured, subsequent encounter
+Y383X1S	1	Terrorism involving fires, conflagration and hot substances, public safety official injured, sequela
+Y383X2	0	Terrorism involving fires, conflagration and hot substances, civilian injured
+Y383X2A	1	Terrorism involving fires, conflagration and hot substances, civilian injured, initial encounter
+Y383X2D	1	Terrorism involving fires, conflagration and hot substances, civilian injured, subsequent encounter
+Y383X2S	1	Terrorism involving fires, conflagration and hot substances, civilian injured, sequela
+Y383X3	0	Terrorism involving fires, conflagration and hot substances, terrorist injured
+Y383X3A	1	Terrorism involving fires, conflagration and hot substances, terrorist injured, initial encounter
+Y383X3D	1	Terrorism involving fires, conflagration and hot substances, terrorist injured, subsequent encounter
+Y383X3S	1	Terrorism involving fires, conflagration and hot substances, terrorist injured, sequela
+Y384	0	Terrorism involving firearms
+Y384X	0	Terrorism involving firearms
+Y384X1	0	Terrorism involving firearms, public safety official injured
+Y384X1A	1	Terrorism involving firearms, public safety official injured, initial encounter
+Y384X1D	1	Terrorism involving firearms, public safety official injured, subsequent encounter
+Y384X1S	1	Terrorism involving firearms, public safety official injured, sequela
+Y384X2	0	Terrorism involving firearms, civilian injured
+Y384X2A	1	Terrorism involving firearms, civilian injured, initial encounter
+Y384X2D	1	Terrorism involving firearms, civilian injured, subsequent encounter
+Y384X2S	1	Terrorism involving firearms, civilian injured, sequela
+Y384X3	0	Terrorism involving firearms, terrorist injured
+Y384X3A	1	Terrorism involving firearms, terrorist injured, initial encounter
+Y384X3D	1	Terrorism involving firearms, terrorist injured, subsequent encounter
+Y384X3S	1	Terrorism involving firearms, terrorist injured, sequela
+Y385	0	Terrorism involving nuclear weapons
+Y385X	0	Terrorism involving nuclear weapons
+Y385X1	0	Terrorism involving nuclear weapons, public safety official injured
+Y385X1A	1	Terrorism involving nuclear weapons, public safety official injured, initial encounter
+Y385X1D	1	Terrorism involving nuclear weapons, public safety official injured, subsequent encounter
+Y385X1S	1	Terrorism involving nuclear weapons, public safety official injured, sequela
+Y385X2	0	Terrorism involving nuclear weapons, civilian injured
+Y385X2A	1	Terrorism involving nuclear weapons, civilian injured, initial encounter
+Y385X2D	1	Terrorism involving nuclear weapons, civilian injured, subsequent encounter
+Y385X2S	1	Terrorism involving nuclear weapons, civilian injured, sequela
+Y385X3	0	Terrorism involving nuclear weapons, terrorist injured
+Y385X3A	1	Terrorism involving nuclear weapons, terrorist injured, initial encounter
+Y385X3D	1	Terrorism involving nuclear weapons, terrorist injured, subsequent encounter
+Y385X3S	1	Terrorism involving nuclear weapons, terrorist injured, sequela
+Y386	0	Terrorism involving biological weapons
+Y386X	0	Terrorism involving biological weapons
+Y386X1	0	Terrorism involving biological weapons, public safety official injured
+Y386X1A	1	Terrorism involving biological weapons, public safety official injured, initial encounter
+Y386X1D	1	Terrorism involving biological weapons, public safety official injured, subsequent encounter
+Y386X1S	1	Terrorism involving biological weapons, public safety official injured, sequela
+Y386X2	0	Terrorism involving biological weapons, civilian injured
+Y386X2A	1	Terrorism involving biological weapons, civilian injured, initial encounter
+Y386X2D	1	Terrorism involving biological weapons, civilian injured, subsequent encounter
+Y386X2S	1	Terrorism involving biological weapons, civilian injured, sequela
+Y386X3	0	Terrorism involving biological weapons, terrorist injured
+Y386X3A	1	Terrorism involving biological weapons, terrorist injured, initial encounter
+Y386X3D	1	Terrorism involving biological weapons, terrorist injured, subsequent encounter
+Y386X3S	1	Terrorism involving biological weapons, terrorist injured, sequela
+Y387	0	Terrorism involving chemical weapons
+Y387X	0	Terrorism involving chemical weapons
+Y387X1	0	Terrorism involving chemical weapons, public safety official injured
+Y387X1A	1	Terrorism involving chemical weapons, public safety official injured, initial encounter
+Y387X1D	1	Terrorism involving chemical weapons, public safety official injured, subsequent encounter
+Y387X1S	1	Terrorism involving chemical weapons, public safety official injured, sequela
+Y387X2	0	Terrorism involving chemical weapons, civilian injured
+Y387X2A	1	Terrorism involving chemical weapons, civilian injured, initial encounter
+Y387X2D	1	Terrorism involving chemical weapons, civilian injured, subsequent encounter
+Y387X2S	1	Terrorism involving chemical weapons, civilian injured, sequela
+Y387X3	0	Terrorism involving chemical weapons, terrorist injured
+Y387X3A	1	Terrorism involving chemical weapons, terrorist injured, initial encounter
+Y387X3D	1	Terrorism involving chemical weapons, terrorist injured, subsequent encounter
+Y387X3S	1	Terrorism involving chemical weapons, terrorist injured, sequela
+Y388	0	Terrorism involving other and unspecified means
+Y3880	0	Terrorism involving unspecified means
+Y3880XA	1	Terrorism involving unspecified means, initial encounter
+Y3880XD	1	Terrorism involving unspecified means, subsequent encounter
+Y3880XS	1	Terrorism involving unspecified means, sequela
+Y3881	0	Terrorism involving suicide bomber
+Y38811	0	Terrorism involving suicide bomber, public safety official injured
+Y38811A	1	Terrorism involving suicide bomber, public safety official injured, initial encounter
+Y38811D	1	Terrorism involving suicide bomber, public safety official injured, subsequent encounter
+Y38811S	1	Terrorism involving suicide bomber, public safety official injured, sequela
+Y38812	0	Terrorism involving suicide bomber, civilian injured
+Y38812A	1	Terrorism involving suicide bomber, civilian injured, initial encounter
+Y38812D	1	Terrorism involving suicide bomber, civilian injured, subsequent encounter
+Y38812S	1	Terrorism involving suicide bomber, civilian injured, sequela
+Y3889	0	Terrorism involving other means
+Y38891	0	Terrorism involving other means, public safety official injured
+Y38891A	1	Terrorism involving other means, public safety official injured, initial encounter
+Y38891D	1	Terrorism involving other means, public safety official injured, subsequent encounter
+Y38891S	1	Terrorism involving other means, public safety official injured, sequela
+Y38892	0	Terrorism involving other means, civilian injured
+Y38892A	1	Terrorism involving other means, civilian injured, initial encounter
+Y38892D	1	Terrorism involving other means, civilian injured, subsequent encounter
+Y38892S	1	Terrorism involving other means, civilian injured, sequela
+Y38893	0	Terrorism involving other means, terrorist injured
+Y38893A	1	Terrorism involving other means, terrorist injured, initial encounter
+Y38893D	1	Terrorism involving other means, terrorist injured, subsequent encounter
+Y38893S	1	Terrorism involving other means, terrorist injured, sequela
+Y389	0	Terrorism, secondary effects
+Y389X	0	Terrorism, secondary effects
+Y389X1	0	Terrorism, secondary effects, public safety official injured
+Y389X1A	1	Terrorism, secondary effects, public safety official injured, initial encounter
+Y389X1D	1	Terrorism, secondary effects, public safety official injured, subsequent encounter
+Y389X1S	1	Terrorism, secondary effects, public safety official injured, sequela
+Y389X2	0	Terrorism, secondary effects, civilian injured
+Y389X2A	1	Terrorism, secondary effects, civilian injured, initial encounter
+Y389X2D	1	Terrorism, secondary effects, civilian injured, subsequent encounter
+Y389X2S	1	Terrorism, secondary effects, civilian injured, sequela
+Y62	0	Failure of sterile precautions during surgical and medical care
+Y620	1	Failure of sterile precautions during surgical operation
+Y621	1	Failure of sterile precautions during infusion or transfusion
+Y622	1	Failure of sterile precautions during kidney dialysis and other perfusion
+Y623	1	Failure of sterile precautions during injection or immunization
+Y624	1	Failure of sterile precautions during endoscopic examination
+Y625	1	Failure of sterile precautions during heart catheterization
+Y626	1	Failure of sterile precautions during aspiration, puncture and other catheterization
+Y628	1	Failure of sterile precautions during other surgical and medical care
+Y629	1	Failure of sterile precautions during unspecified surgical and medical care
+Y63	0	Failure in dosage during surgical and medical care
+Y630	1	Excessive amount of blood or other fluid given during transfusion or infusion
+Y631	1	Incorrect dilution of fluid used during infusion
+Y632	1	Overdose of radiation given during therapy
+Y633	1	Inadvertent exposure of patient to radiation during medical care
+Y634	1	Failure in dosage in electroshock or insulin-shock therapy
+Y635	1	Inappropriate temperature in local application and packing
+Y636	1	Underdosing and nonadministration of necessary drug, medicament or biological substance
+Y638	1	Failure in dosage during other surgical and medical care
+Y639	1	Failure in dosage during unspecified surgical and medical care
+Y64	0	Contaminated medical or biological substances
+Y640	1	Contaminated medical or biological substance, transfused or infused
+Y641	1	Contaminated medical or biological substance, injected or used for immunization
+Y648	1	Contaminated medical or biological substance administered by other means
+Y649	1	Contaminated medical or biological substance administered by unspecified means
+Y65	0	Other misadventures during surgical and medical care
+Y650	1	Mismatched blood in transfusion
+Y651	1	Wrong fluid used in infusion
+Y652	1	Failure in suture or ligature during surgical operation
+Y653	1	Endotracheal tube wrongly placed during anesthetic procedure
+Y654	1	Failure to introduce or to remove other tube or instrument
+Y655	0	Performance of wrong procedure (operation)
+Y6551	1	Performance of wrong procedure (operation) on correct patient
+Y6552	1	Performance of procedure (operation) on patient not scheduled for surgery
+Y6553	1	Performance of correct procedure (operation) on wrong side or body part
+Y658	1	Other specified misadventures during surgical and medical care
+Y66	1	Nonadministration of surgical and medical care
+Y69	1	Unspecified misadventure during surgical and medical care
+Y70	0	Anesthesiology devices associated with adverse incidents
+Y700	1	Diagnostic and monitoring anesthesiology devices associated with adverse incidents
+Y701	1	Therapeutic (nonsurgical) and rehabilitative anesthesiology devices associated with adverse incidents
+Y702	1	Prosthetic and other implants, materials and accessory anesthesiology devices associated with adverse incidents
+Y703	1	Surgical instruments, materials and anesthesiology devices (including sutures) associated with adverse incidents
+Y708	1	Miscellaneous anesthesiology devices associated with adverse incidents, not elsewhere classified
+Y71	0	Cardiovascular devices associated with adverse incidents
+Y710	1	Diagnostic and monitoring cardiovascular devices associated with adverse incidents
+Y711	1	Therapeutic (nonsurgical) and rehabilitative cardiovascular devices associated with adverse incidents
+Y712	1	Prosthetic and other implants, materials and accessory cardiovascular devices associated with adverse incidents
+Y713	1	Surgical instruments, materials and cardiovascular devices (including sutures) associated with adverse incidents
+Y718	1	Miscellaneous cardiovascular devices associated with adverse incidents, not elsewhere classified
+Y72	0	Otorhinolaryngological devices associated with adverse incidents
+Y720	1	Diagnostic and monitoring otorhinolaryngological devices associated with adverse incidents
+Y721	1	Therapeutic (nonsurgical) and rehabilitative otorhinolaryngological devices associated with adverse incidents
+Y722	1	Prosthetic and other implants, materials and accessory otorhinolaryngological devices associated with adverse incidents
+Y723	1	Surgical instruments, materials and otorhinolaryngological devices (including sutures) associated with adverse incidents
+Y728	1	Miscellaneous otorhinolaryngological devices associated with adverse incidents, not elsewhere classified
+Y73	0	Gastroenterology and urology devices associated with adverse incidents
+Y730	1	Diagnostic and monitoring gastroenterology and urology devices associated with adverse incidents
+Y731	1	Therapeutic (nonsurgical) and rehabilitative gastroenterology and urology devices associated with adverse incidents
+Y732	1	Prosthetic and other implants, materials and accessory gastroenterology and urology devices associated with adverse incidents
+Y733	1	Surgical instruments, materials and gastroenterology and urology devices (including sutures) associated with adverse incidents
+Y738	1	Miscellaneous gastroenterology and urology devices associated with adverse incidents, not elsewhere classified
+Y74	0	General hospital and personal-use devices associated with adverse incidents
+Y740	1	Diagnostic and monitoring general hospital and personal-use devices associated with adverse incidents
+Y741	1	Therapeutic (nonsurgical) and rehabilitative general hospital and personal-use devices associated with adverse incidents
+Y742	1	Prosthetic and other implants, materials and accessory general hospital and personal-use devices associated with adverse incidents
+Y743	1	Surgical instruments, materials and general hospital and personal-use devices (including sutures) associated with adverse incidents
+Y748	1	Miscellaneous general hospital and personal-use devices associated with adverse incidents, not elsewhere classified
+Y75	0	Neurological devices associated with adverse incidents
+Y750	1	Diagnostic and monitoring neurological devices associated with adverse incidents
+Y751	1	Therapeutic (nonsurgical) and rehabilitative neurological devices associated with adverse incidents
+Y752	1	Prosthetic and other implants, materials and neurological devices associated with adverse incidents
+Y753	1	Surgical instruments, materials and neurological devices (including sutures) associated with adverse incidents
+Y758	1	Miscellaneous neurological devices associated with adverse incidents, not elsewhere classified
+Y76	0	Obstetric and gynecological devices associated with adverse incidents
+Y760	1	Diagnostic and monitoring obstetric and gynecological devices associated with adverse incidents
+Y761	1	Therapeutic (nonsurgical) and rehabilitative obstetric and gynecological devices associated with adverse incidents
+Y762	1	Prosthetic and other implants, materials and accessory obstetric and gynecological devices associated with adverse incidents
+Y763	1	Surgical instruments, materials and obstetric and gynecological devices (including sutures) associated with adverse incidents
+Y768	1	Miscellaneous obstetric and gynecological devices associated with adverse incidents, not elsewhere classified
+Y77	0	Ophthalmic devices associated with adverse incidents
+Y770	1	Diagnostic and monitoring ophthalmic devices associated with adverse incidents
+Y771	0	Therapeutic (nonsurgical) and rehabilitative ophthalmic devices associated with adverse incidents
+Y7711	1	Contact lens associated with adverse incidents
+Y7719	1	Other therapeutic (nonsurgical) and rehabilitative ophthalmic devices associated with adverse incidents
+Y772	1	Prosthetic and other implants, materials and accessory ophthalmic devices associated with adverse incidents
+Y773	1	Surgical instruments, materials and ophthalmic devices (including sutures) associated with adverse incidents
+Y778	1	Miscellaneous ophthalmic devices associated with adverse incidents, not elsewhere classified
+Y78	0	Radiological devices associated with adverse incidents
+Y780	1	Diagnostic and monitoring radiological devices associated with adverse incidents
+Y781	1	Therapeutic (nonsurgical) and rehabilitative radiological devices associated with adverse incidents
+Y782	1	Prosthetic and other implants, materials and accessory radiological devices associated with adverse incidents
+Y783	1	Surgical instruments, materials and radiological devices (including sutures) associated with adverse incidents
+Y788	1	Miscellaneous radiological devices associated with adverse incidents, not elsewhere classified
+Y79	0	Orthopedic devices associated with adverse incidents
+Y790	1	Diagnostic and monitoring orthopedic devices associated with adverse incidents
+Y791	1	Therapeutic (nonsurgical) and rehabilitative orthopedic devices associated with adverse incidents
+Y792	1	Prosthetic and other implants, materials and accessory orthopedic devices associated with adverse incidents
+Y793	1	Surgical instruments, materials and orthopedic devices (including sutures) associated with adverse incidents
+Y798	1	Miscellaneous orthopedic devices associated with adverse incidents, not elsewhere classified
+Y80	0	Physical medicine devices associated with adverse incidents
+Y800	1	Diagnostic and monitoring physical medicine devices associated with adverse incidents
+Y801	1	Therapeutic (nonsurgical) and rehabilitative physical medicine devices associated with adverse incidents
+Y802	1	Prosthetic and other implants, materials and accessory physical medicine devices associated with adverse incidents
+Y803	1	Surgical instruments, materials and physical medicine devices (including sutures) associated with adverse incidents
+Y808	1	Miscellaneous physical medicine devices associated with adverse incidents, not elsewhere classified
+Y81	0	General- and plastic-surgery devices associated with adverse incidents
+Y810	1	Diagnostic and monitoring general- and plastic-surgery devices associated with adverse incidents
+Y811	1	Therapeutic (nonsurgical) and rehabilitative general- and plastic-surgery devices associated with adverse incidents
+Y812	1	Prosthetic and other implants, materials and accessory general- and plastic-surgery devices associated with adverse incidents
+Y813	1	Surgical instruments, materials and general- and plastic-surgery devices (including sutures) associated with adverse incidents
+Y818	1	Miscellaneous general- and plastic-surgery devices associated with adverse incidents, not elsewhere classified
+Y82	0	Other and unspecified medical devices associated with adverse incidents
+Y828	1	Other medical devices associated with adverse incidents
+Y829	1	Unspecified medical devices associated with adverse incidents
+Y83	0	Surgical operation and other surgical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y830	1	Surgical operation with transplant of whole organ as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y831	1	Surgical operation with implant of artificial internal device as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y832	1	Surgical operation with anastomosis, bypass or graft as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y833	1	Surgical operation with formation of external stoma as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y834	1	Other reconstructive surgery as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y835	1	Amputation of limb(s) as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y836	1	Removal of other organ (partial) (total) as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y838	1	Other surgical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y839	1	Surgical procedure, unspecified as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y84	0	Other medical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y840	1	Cardiac catheterization as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y841	1	Kidney dialysis as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y842	1	Radiological procedure and radiotherapy as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y843	1	Shock therapy as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y844	1	Aspiration of fluid as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y845	1	Insertion of gastric or duodenal sound as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y846	1	Urinary catheterization as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y847	1	Blood-sampling as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y848	1	Other medical procedures as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y849	1	Medical procedure, unspecified as the cause of abnormal reaction of the patient, or of later complication, without mention of misadventure at the time of the procedure
+Y90	0	Evidence of alcohol involvement determined by blood alcohol level
+Y900	1	Blood alcohol level of less than 20 mg/100 ml
+Y901	1	Blood alcohol level of 20-39 mg/100 ml
+Y902	1	Blood alcohol level of 40-59 mg/100 ml
+Y903	1	Blood alcohol level of 60-79 mg/100 ml
+Y904	1	Blood alcohol level of 80-99 mg/100 ml
+Y905	1	Blood alcohol level of 100-119 mg/100 ml
+Y906	1	Blood alcohol level of 120-199 mg/100 ml
+Y907	1	Blood alcohol level of 200-239 mg/100 ml
+Y908	1	Blood alcohol level of 240 mg/100 ml or more
+Y909	1	Presence of alcohol in blood, level not specified
+Y92	0	Place of occurrence of the external cause
+Y920	0	Non-institutional (private) residence as the place of occurrence of the external cause
+Y9200	0	Unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y92000	1	Kitchen of unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y92001	1	Dining room of unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y92002	1	Bathroom of unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y92003	1	Bedroom of unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y92007	1	Garden or yard of unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y92008	1	Other place in unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y92009	1	Unspecified place in unspecified non-institutional (private) residence as the place of occurrence of the external cause
+Y9201	0	Single-family non-institutional (private) house as the place of occurrence of the external cause
+Y92010	1	Kitchen of single-family (private) house as the place of occurrence of the external cause
+Y92011	1	Dining room of single-family (private) house as the place of occurrence of the external cause
+Y92012	1	Bathroom of single-family (private) house as the place of occurrence of the external cause
+Y92013	1	Bedroom of single-family (private) house as the place of occurrence of the external cause
+Y92014	1	Private driveway to single-family (private) house as the place of occurrence of the external cause
+Y92015	1	Private garage of single-family (private) house as the place of occurrence of the external cause
+Y92016	1	Swimming-pool in single-family (private) house or garden as the place of occurrence of the external cause
+Y92017	1	Garden or yard in single-family (private) house as the place of occurrence of the external cause
+Y92018	1	Other place in single-family (private) house as the place of occurrence of the external cause
+Y92019	1	Unspecified place in single-family (private) house as the place of occurrence of the external cause
+Y9202	0	Mobile home as the place of occurrence of the external cause
+Y92020	1	Kitchen in mobile home as the place of occurrence of the external cause
+Y92021	1	Dining room in mobile home as the place of occurrence of the external cause
+Y92022	1	Bathroom in mobile home as the place of occurrence of the external cause
+Y92023	1	Bedroom in mobile home as the place of occurrence of the external cause
+Y92024	1	Driveway of mobile home as the place of occurrence of the external cause
+Y92025	1	Garage of mobile home as the place of occurrence of the external cause
+Y92026	1	Swimming-pool of mobile home as the place of occurrence of the external cause
+Y92027	1	Garden or yard of mobile home as the place of occurrence of the external cause
+Y92028	1	Other place in mobile home as the place of occurrence of the external cause
+Y92029	1	Unspecified place in mobile home as the place of occurrence of the external cause
+Y9203	0	Apartment as the place of occurrence of the external cause
+Y92030	1	Kitchen in apartment as the place of occurrence of the external cause
+Y92031	1	Bathroom in apartment as the place of occurrence of the external cause
+Y92032	1	Bedroom in apartment as the place of occurrence of the external cause
+Y92038	1	Other place in apartment as the place of occurrence of the external cause
+Y92039	1	Unspecified place in apartment as the place of occurrence of the external cause
+Y9204	0	Boarding-house as the place of occurrence of the external cause
+Y92040	1	Kitchen in boarding-house as the place of occurrence of the external cause
+Y92041	1	Bathroom in boarding-house as the place of occurrence of the external cause
+Y92042	1	Bedroom in boarding-house as the place of occurrence of the external cause
+Y92043	1	Driveway of boarding-house as the place of occurrence of the external cause
+Y92044	1	Garage of boarding-house as the place of occurrence of the external cause
+Y92045	1	Swimming-pool of boarding-house as the place of occurrence of the external cause
+Y92046	1	Garden or yard of boarding-house as the place of occurrence of the external cause
+Y92048	1	Other place in boarding-house as the place of occurrence of the external cause
+Y92049	1	Unspecified place in boarding-house as the place of occurrence of the external cause
+Y9209	0	Other non-institutional residence as the place of occurrence of the external cause
+Y92090	1	Kitchen in other non-institutional residence as the place of occurrence of the external cause
+Y92091	1	Bathroom in other non-institutional residence as the place of occurrence of the external cause
+Y92092	1	Bedroom in other non-institutional residence as the place of occurrence of the external cause
+Y92093	1	Driveway of other non-institutional residence as the place of occurrence of the external cause
+Y92094	1	Garage of other non-institutional residence as the place of occurrence of the external cause
+Y92095	1	Swimming-pool of other non-institutional residence as the place of occurrence of the external cause
+Y92096	1	Garden or yard of other non-institutional residence as the place of occurrence of the external cause
+Y92098	1	Other place in other non-institutional residence as the place of occurrence of the external cause
+Y92099	1	Unspecified place in other non-institutional residence as the place of occurrence of the external cause
+Y921	0	Institutional (nonprivate) residence as the place of occurrence of the external cause
+Y9210	1	Unspecified residential institution as the place of occurrence of the external cause
+Y9211	0	Children's home and orphanage as the place of occurrence of the external cause
+Y92110	1	Kitchen in children's home and orphanage as the place of occurrence of the external cause
+Y92111	1	Bathroom in children's home and orphanage as the place of occurrence of the external cause
+Y92112	1	Bedroom in children's home and orphanage as the place of occurrence of the external cause
+Y92113	1	Driveway of children's home and orphanage as the place of occurrence of the external cause
+Y92114	1	Garage of children's home and orphanage as the place of occurrence of the external cause
+Y92115	1	Swimming-pool of children's home and orphanage as the place of occurrence of the external cause
+Y92116	1	Garden or yard of children's home and orphanage as the place of occurrence of the external cause
+Y92118	1	Other place in children's home and orphanage as the place of occurrence of the external cause
+Y92119	1	Unspecified place in children's home and orphanage as the place of occurrence of the external cause
+Y9212	0	Nursing home as the place of occurrence of the external cause
+Y92120	1	Kitchen in nursing home as the place of occurrence of the external cause
+Y92121	1	Bathroom in nursing home as the place of occurrence of the external cause
+Y92122	1	Bedroom in nursing home as the place of occurrence of the external cause
+Y92123	1	Driveway of nursing home as the place of occurrence of the external cause
+Y92124	1	Garage of nursing home as the place of occurrence of the external cause
+Y92125	1	Swimming-pool of nursing home as the place of occurrence of the external cause
+Y92126	1	Garden or yard of nursing home as the place of occurrence of the external cause
+Y92128	1	Other place in nursing home as the place of occurrence of the external cause
+Y92129	1	Unspecified place in nursing home as the place of occurrence of the external cause
+Y9213	0	Military base as the place of occurrence of the external cause
+Y92130	1	Kitchen on military base as the place of occurrence of the external cause
+Y92131	1	Mess hall on military base as the place of occurrence of the external cause
+Y92133	1	Barracks on military base as the place of occurrence of the external cause
+Y92135	1	Garage on military base as the place of occurrence of the external cause
+Y92136	1	Swimming-pool on military base as the place of occurrence of the external cause
+Y92137	1	Garden or yard on military base as the place of occurrence of the external cause
+Y92138	1	Other place on military base as the place of occurrence of the external cause
+Y92139	1	Unspecified place military base as the place of occurrence of the external cause
+Y9214	0	Prison as the place of occurrence of the external cause
+Y92140	1	Kitchen in prison as the place of occurrence of the external cause
+Y92141	1	Dining room in prison as the place of occurrence of the external cause
+Y92142	1	Bathroom in prison as the place of occurrence of the external cause
+Y92143	1	Cell of prison as the place of occurrence of the external cause
+Y92146	1	Swimming-pool of prison as the place of occurrence of the external cause
+Y92147	1	Courtyard of prison as the place of occurrence of the external cause
+Y92148	1	Other place in prison as the place of occurrence of the external cause
+Y92149	1	Unspecified place in prison as the place of occurrence of the external cause
+Y9215	0	Reform school as the place of occurrence of the external cause
+Y92150	1	Kitchen in reform school as the place of occurrence of the external cause
+Y92151	1	Dining room in reform school as the place of occurrence of the external cause
+Y92152	1	Bathroom in reform school as the place of occurrence of the external cause
+Y92153	1	Bedroom in reform school as the place of occurrence of the external cause
+Y92154	1	Driveway of reform school as the place of occurrence of the external cause
+Y92155	1	Garage of reform school as the place of occurrence of the external cause
+Y92156	1	Swimming-pool of reform school as the place of occurrence of the external cause
+Y92157	1	Garden or yard of reform school as the place of occurrence of the external cause
+Y92158	1	Other place in reform school as the place of occurrence of the external cause
+Y92159	1	Unspecified place in reform school as the place of occurrence of the external cause
+Y9216	0	School dormitory as the place of occurrence of the external cause
+Y92160	1	Kitchen in school dormitory as the place of occurrence of the external cause
+Y92161	1	Dining room in school dormitory as the place of occurrence of the external cause
+Y92162	1	Bathroom in school dormitory as the place of occurrence of the external cause
+Y92163	1	Bedroom in school dormitory as the place of occurrence of the external cause
+Y92168	1	Other place in school dormitory as the place of occurrence of the external cause
+Y92169	1	Unspecified place in school dormitory as the place of occurrence of the external cause
+Y9219	0	Other specified residential institution as the place of occurrence of the external cause
+Y92190	1	Kitchen in other specified residential institution as the place of occurrence of the external cause
+Y92191	1	Dining room in other specified residential institution as the place of occurrence of the external cause
+Y92192	1	Bathroom in other specified residential institution as the place of occurrence of the external cause
+Y92193	1	Bedroom in other specified residential institution as the place of occurrence of the external cause
+Y92194	1	Driveway of other specified residential institution as the place of occurrence of the external cause
+Y92195	1	Garage of other specified residential institution as the place of occurrence of the external cause
+Y92196	1	Pool of other specified residential institution as the place of occurrence of the external cause
+Y92197	1	Garden or yard of other specified residential institution as the place of occurrence of the external cause
+Y92198	1	Other place in other specified residential institution as the place of occurrence of the external cause
+Y92199	1	Unspecified place in other specified residential institution as the place of occurrence of the external cause
+Y922	0	School, other institution and public administrative area as the place of occurrence of the external cause
+Y9221	0	School (private) (public) (state) as the place of occurrence of the external cause
+Y92210	1	Daycare center as the place of occurrence of the external cause
+Y92211	1	Elementary school as the place of occurrence of the external cause
+Y92212	1	Middle school as the place of occurrence of the external cause
+Y92213	1	High school as the place of occurrence of the external cause
+Y92214	1	College as the place of occurrence of the external cause
+Y92215	1	Trade school as the place of occurrence of the external cause
+Y92218	1	Other school as the place of occurrence of the external cause
+Y92219	1	Unspecified school as the place of occurrence of the external cause
+Y9222	1	Religious institution as the place of occurrence of the external cause
+Y9223	0	Hospital as the place of occurrence of the external cause
+Y92230	1	Patient room in hospital as the place of occurrence of the external cause
+Y92231	1	Patient bathroom in hospital as the place of occurrence of the external cause
+Y92232	1	Corridor of hospital as the place of occurrence of the external cause
+Y92233	1	Cafeteria of hospital as the place of occurrence of the external cause
+Y92234	1	Operating room of hospital as the place of occurrence of the external cause
+Y92238	1	Other place in hospital as the place of occurrence of the external cause
+Y92239	1	Unspecified place in hospital as the place of occurrence of the external cause
+Y9224	0	Public administrative building as the place of occurrence of the external cause
+Y92240	1	Courthouse as the place of occurrence of the external cause
+Y92241	1	Library as the place of occurrence of the external cause
+Y92242	1	Post office as the place of occurrence of the external cause
+Y92243	1	City hall as the place of occurrence of the external cause
+Y92248	1	Other public administrative building as the place of occurrence of the external cause
+Y9225	0	Cultural building as the place of occurrence of the external cause
+Y92250	1	Art Gallery as the place of occurrence of the external cause
+Y92251	1	Museum as the place of occurrence of the external cause
+Y92252	1	Music hall as the place of occurrence of the external cause
+Y92253	1	Opera house as the place of occurrence of the external cause
+Y92254	1	Theater (live) as the place of occurrence of the external cause
+Y92258	1	Other cultural public building as the place of occurrence of the external cause
+Y9226	1	Movie house or cinema as the place of occurrence of the external cause
+Y9229	1	Other specified public building as the place of occurrence of the external cause
+Y923	0	Sports and athletics area as the place of occurrence of the external cause
+Y9231	0	Athletic court as the place of occurrence of the external cause
+Y92310	1	Basketball court as the place of occurrence of the external cause
+Y92311	1	Squash court as the place of occurrence of the external cause
+Y92312	1	Tennis court as the place of occurrence of the external cause
+Y92318	1	Other athletic court as the place of occurrence of the external cause
+Y9232	0	Athletic field as the place of occurrence of the external cause
+Y92320	1	Baseball field as the place of occurrence of the external cause
+Y92321	1	Football field as the place of occurrence of the external cause
+Y92322	1	Soccer field as the place of occurrence of the external cause
+Y92328	1	Other athletic field as the place of occurrence of the external cause
+Y9233	0	Skating rink as the place of occurrence of the external cause
+Y92330	1	Ice skating rink (indoor) (outdoor) as the place of occurrence of the external cause
+Y92331	1	Roller skating rink as the place of occurrence of the external cause
+Y9234	1	Swimming pool (public) as the place of occurrence of the external cause
+Y9239	1	Other specified sports and athletic area as the place of occurrence of the external cause
+Y924	0	Street, highway and other paved roadways as the place of occurrence of the external cause
+Y9241	0	Street and highway as the place of occurrence of the external cause
+Y92410	1	Unspecified street and highway as the place of occurrence of the external cause
+Y92411	1	Interstate highway as the place of occurrence of the external cause
+Y92412	1	Parkway as the place of occurrence of the external cause
+Y92413	1	State road as the place of occurrence of the external cause
+Y92414	1	Local residential or business street as the place of occurrence of the external cause
+Y92415	1	Exit ramp or entrance ramp of street or highway as the place of occurrence of the external cause
+Y9248	0	Other paved roadways as the place of occurrence of the external cause
+Y92480	1	Sidewalk as the place of occurrence of the external cause
+Y92481	1	Parking lot as the place of occurrence of the external cause
+Y92482	1	Bike path as the place of occurrence of the external cause
+Y92488	1	Other paved roadways as the place of occurrence of the external cause
+Y925	0	Trade and service area as the place of occurrence of the external cause
+Y9251	0	Private commercial establishments as the place of occurrence of the external cause
+Y92510	1	Bank as the place of occurrence of the external cause
+Y92511	1	Restaurant or cafe as the place of occurrence of the external cause
+Y92512	1	Supermarket, store or market as the place of occurrence of the external cause
+Y92513	1	Shop (commercial) as the place of occurrence of the external cause
+Y9252	0	Service areas as the place of occurrence of the external cause
+Y92520	1	Airport as the place of occurrence of the external cause
+Y92521	1	Bus station as the place of occurrence of the external cause
+Y92522	1	Railway station as the place of occurrence of the external cause
+Y92523	1	Highway rest stop as the place of occurrence of the external cause
+Y92524	1	Gas station as the place of occurrence of the external cause
+Y9253	0	Ambulatory health services establishments as the place of occurrence of the external cause
+Y92530	1	Ambulatory surgery center as the place of occurrence of the external cause
+Y92531	1	Health care provider office as the place of occurrence of the external cause
+Y92532	1	Urgent care center as the place of occurrence of the external cause
+Y92538	1	Other ambulatory health services establishments as the place of occurrence of the external cause
+Y9259	1	Other trade areas as the place of occurrence of the external cause
+Y926	0	Industrial and construction area as the place of occurrence of the external cause
+Y9261	1	Building [any] under construction as the place of occurrence of the external cause
+Y9262	1	Dock or shipyard as the place of occurrence of the external cause
+Y9263	1	Factory as the place of occurrence of the external cause
+Y9264	1	Mine or pit as the place of occurrence of the external cause
+Y9265	1	Oil rig as the place of occurrence of the external cause
+Y9269	1	Other specified industrial and construction area as the place of occurrence of the external cause
+Y927	0	Farm as the place of occurrence of the external cause
+Y9271	1	Barn as the place of occurrence of the external cause
+Y9272	1	Chicken coop as the place of occurrence of the external cause
+Y9273	1	Farm field as the place of occurrence of the external cause
+Y9274	1	Orchard as the place of occurrence of the external cause
+Y9279	1	Other farm location as the place of occurrence of the external cause
+Y928	0	Other places as the place of occurrence of the external cause
+Y9281	0	Transport vehicle as the place of occurrence of the external cause
+Y92810	1	Car as the place of occurrence of the external cause
+Y92811	1	Bus as the place of occurrence of the external cause
+Y92812	1	Truck as the place of occurrence of the external cause
+Y92813	1	Airplane as the place of occurrence of the external cause
+Y92814	1	Boat as the place of occurrence of the external cause
+Y92815	1	Train as the place of occurrence of the external cause
+Y92816	1	Subway car as the place of occurrence of the external cause
+Y92818	1	Other transport vehicle as the place of occurrence of the external cause
+Y9282	0	Wilderness area
+Y92820	1	Desert as the place of occurrence of the external cause
+Y92821	1	Forest as the place of occurrence of the external cause
+Y92828	1	Other wilderness area as the place of occurrence of the external cause
+Y9283	0	Recreation area as the place of occurrence of the external cause
+Y92830	1	Public park as the place of occurrence of the external cause
+Y92831	1	Amusement park as the place of occurrence of the external cause
+Y92832	1	Beach as the place of occurrence of the external cause
+Y92833	1	Campsite as the place of occurrence of the external cause
+Y92834	1	Zoological garden (Zoo) as the place of occurrence of the external cause
+Y92838	1	Other recreation area as the place of occurrence of the external cause
+Y9284	1	Military training ground as the place of occurrence of the external cause
+Y9285	1	Railroad track as the place of occurrence of the external cause
+Y9286	1	Slaughter house as the place of occurrence of the external cause
+Y9289	1	Other specified places as the place of occurrence of the external cause
+Y929	1	Unspecified place or not applicable
+Y93	0	Activity codes
+Y930	0	Activities involving walking and running
+Y9301	1	Activity, walking, marching and hiking
+Y9302	1	Activity, running
+Y931	0	Activities involving water and water craft
+Y9311	1	Activity, swimming
+Y9312	1	Activity, springboard and platform diving
+Y9313	1	Activity, water polo
+Y9314	1	Activity, water aerobics and water exercise
+Y9315	1	Activity, underwater diving and snorkeling
+Y9316	1	Activity, rowing, canoeing, kayaking, rafting and tubing
+Y9317	1	Activity, water skiing and wake boarding
+Y9318	1	Activity, surfing, windsurfing and boogie boarding
+Y9319	1	Activity, other involving water and watercraft
+Y932	0	Activities involving ice and snow
+Y9321	1	Activity, ice skating
+Y9322	1	Activity, ice hockey
+Y9323	1	Activity, snow (alpine) (downhill) skiing, snowboarding, sledding, tobogganing and snow tubing
+Y9324	1	Activity, cross country skiing
+Y9329	1	Activity, other involving ice and snow
+Y933	0	Activities involving climbing, rappelling and jumping off
+Y9331	1	Activity, mountain climbing, rock climbing and wall climbing
+Y9332	1	Activity, rappelling
+Y9333	1	Activity, BASE jumping
+Y9334	1	Activity, bungee jumping
+Y9335	1	Activity, hang gliding
+Y9339	1	Activity, other involving climbing, rappelling and jumping off
+Y934	0	Activities involving dancing and other rhythmic movement
+Y9341	1	Activity, dancing
+Y9342	1	Activity, yoga
+Y9343	1	Activity, gymnastics
+Y9344	1	Activity, trampolining
+Y9345	1	Activity, cheerleading
+Y9349	1	Activity, other involving dancing and other rhythmic movements
+Y935	0	Activities involving other sports and athletics played individually
+Y9351	1	Activity, roller skating (inline) and skateboarding
+Y9352	1	Activity, horseback riding
+Y9353	1	Activity, golf
+Y9354	1	Activity, bowling
+Y9355	1	Activity, bike riding
+Y9356	1	Activity, jumping rope
+Y9357	1	Activity, non-running track and field events
+Y9359	1	Activity, other involving other sports and athletics played individually
+Y936	0	Activities involving other sports and athletics played as a team or group
+Y9361	1	Activity, american tackle football
+Y9362	1	Activity, american flag or touch football
+Y9363	1	Activity, rugby
+Y9364	1	Activity, baseball
+Y9365	1	Activity, lacrosse and field hockey
+Y9366	1	Activity, soccer
+Y9367	1	Activity, basketball
+Y9368	1	Activity, volleyball (beach) (court)
+Y936A	1	Activity, physical games generally associated with school recess, summer camp and children
+Y9369	1	Activity, other involving other sports and athletics played as a team or group
+Y937	0	Activities involving other specified sports and athletics
+Y9371	1	Activity, boxing
+Y9372	1	Activity, wrestling
+Y9373	1	Activity, racquet and hand sports
+Y9374	1	Activity, frisbee
+Y9375	1	Activity, martial arts
+Y9379	1	Activity, other specified sports and athletics
+Y93A	0	Activities involving other cardiorespiratory exercise
+Y93A1	1	Activity, exercise machines primarily for cardiorespiratory conditioning
+Y93A2	1	Activity, calisthenics
+Y93A3	1	Activity, aerobic and step exercise
+Y93A4	1	Activity, circuit training
+Y93A5	1	Activity, obstacle course
+Y93A6	1	Activity, grass drills
+Y93A9	1	Activity, other involving cardiorespiratory exercise
+Y93B	0	Activities involving other muscle strengthening exercises
+Y93B1	1	Activity, exercise machines primarily for muscle strengthening
+Y93B2	1	Activity, push-ups, pull-ups, sit-ups
+Y93B3	1	Activity, free weights
+Y93B4	1	Activity, pilates
+Y93B9	1	Activity, other involving muscle strengthening exercises
+Y93C	0	Activities involving computer technology and electronic devices
+Y93C1	1	Activity, computer keyboarding
+Y93C2	1	Activity, hand held interactive electronic device
+Y93C9	1	Activity, other involving computer technology and electronic devices
+Y93D	0	Activities involving arts and handcrafts
+Y93D1	1	Activity, knitting and crocheting
+Y93D2	1	Activity, sewing
+Y93D3	1	Activity, furniture building and finishing
+Y93D9	1	Activity, other involving arts and handcrafts
+Y93E	0	Activities involving personal hygiene and interior property and clothing maintenance
+Y93E1	1	Activity, personal bathing and showering
+Y93E2	1	Activity, laundry
+Y93E3	1	Activity, vacuuming
+Y93E4	1	Activity, ironing
+Y93E5	1	Activity, floor mopping and cleaning
+Y93E6	1	Activity, residential relocation
+Y93E8	1	Activity, other personal hygiene
+Y93E9	1	Activity, other interior property and clothing maintenance
+Y93F	0	Activities involving caregiving
+Y93F1	1	Activity, caregiving, bathing
+Y93F2	1	Activity, caregiving, lifting
+Y93F9	1	Activity, other caregiving
+Y93G	0	Activities involving food preparation, cooking and grilling
+Y93G1	1	Activity, food preparation and clean up
+Y93G2	1	Activity, grilling and smoking food
+Y93G3	1	Activity, cooking and baking
+Y93G9	1	Activity, other involving cooking and grilling
+Y93H	0	Activities involving exterior property and land maintenance, building and construction
+Y93H1	1	Activity, digging, shoveling and raking
+Y93H2	1	Activity, gardening and landscaping
+Y93H3	1	Activity, building and construction
+Y93H9	1	Activity, other involving exterior property and land maintenance, building and construction
+Y93I	0	Activities involving roller coasters and other types of external motion
+Y93I1	1	Activity, roller coaster riding
+Y93I9	1	Activity, other involving external motion
+Y93J	0	Activities involving playing musical instrument
+Y93J1	1	Activity, piano playing
+Y93J2	1	Activity, drum and other percussion instrument playing
+Y93J3	1	Activity, string instrument playing
+Y93J4	1	Activity, winds and brass instrument playing
+Y93K	0	Activities involving animal care
+Y93K1	1	Activity, walking an animal
+Y93K2	1	Activity, milking an animal
+Y93K3	1	Activity, grooming and shearing an animal
+Y93K9	1	Activity, other involving animal care
+Y93L	0	Other outdoor activity
+Y93L1	1	Activity, splitting wood
+Y93L9	1	Activity, other outdoor activity
+Y938	0	Activities, other specified
+Y9381	1	Activity, refereeing a sports activity
+Y9382	1	Activity, spectator at an event
+Y9383	1	Activity, rough housing and horseplay
+Y9384	1	Activity, sleeping
+Y9385	1	Activity, choking game
+Y9389	1	Activity, other specified
+Y939	1	Activity, unspecified
+Y95	1	Nosocomial condition
+Y99	0	External cause status
+Y990	1	Civilian activity done for income or pay
+Y991	1	Military activity
+Y992	1	Volunteer activity
+Y998	1	Other external cause status
+Y999	1	Unspecified external cause status

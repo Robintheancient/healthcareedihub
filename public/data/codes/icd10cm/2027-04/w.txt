@@ -1,0 +1,1868 @@
+W00	0	Fall due to ice and snow
+W000	0	Fall on same level due to ice and snow
+W000XXA	1	Fall on same level due to ice and snow, initial encounter
+W000XXD	1	Fall on same level due to ice and snow, subsequent encounter
+W000XXS	1	Fall on same level due to ice and snow, sequela
+W001	0	Fall from stairs and steps due to ice and snow
+W001XXA	1	Fall from stairs and steps due to ice and snow, initial encounter
+W001XXD	1	Fall from stairs and steps due to ice and snow, subsequent encounter
+W001XXS	1	Fall from stairs and steps due to ice and snow, sequela
+W002	0	Other fall from one level to another due to ice and snow
+W002XXA	1	Other fall from one level to another due to ice and snow, initial encounter
+W002XXD	1	Other fall from one level to another due to ice and snow, subsequent encounter
+W002XXS	1	Other fall from one level to another due to ice and snow, sequela
+W009	0	Unspecified fall due to ice and snow
+W009XXA	1	Unspecified fall due to ice and snow, initial encounter
+W009XXD	1	Unspecified fall due to ice and snow, subsequent encounter
+W009XXS	1	Unspecified fall due to ice and snow, sequela
+W01	0	Fall on same level from slipping, tripping and stumbling
+W010	0	Fall on same level from slipping, tripping and stumbling without subsequent striking against object
+W010XXA	1	Fall on same level from slipping, tripping and stumbling without subsequent striking against object, initial encounter
+W010XXD	1	Fall on same level from slipping, tripping and stumbling without subsequent striking against object, subsequent encounter
+W010XXS	1	Fall on same level from slipping, tripping and stumbling without subsequent striking against object, sequela
+W011	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against object
+W0110	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object
+W0110XA	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object, initial encounter
+W0110XD	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object, subsequent encounter
+W0110XS	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified object, sequela
+W0111	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against sharp object
+W01110	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against sharp glass
+W01110A	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against sharp glass, initial encounter
+W01110D	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against sharp glass, subsequent encounter
+W01110S	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against sharp glass, sequela
+W01111	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against power tool or machine
+W01111A	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against power tool or machine, initial encounter
+W01111D	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against power tool or machine, subsequent encounter
+W01111S	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against power tool or machine, sequela
+W01118	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against other sharp object
+W01118A	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against other sharp object, initial encounter
+W01118D	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against other sharp object, subsequent encounter
+W01118S	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against other sharp object, sequela
+W01119	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified sharp object
+W01119A	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified sharp object, initial encounter
+W01119D	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified sharp object, subsequent encounter
+W01119S	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against unspecified sharp object, sequela
+W0119	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against other object
+W01190	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against furniture
+W01190A	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against furniture, initial encounter
+W01190D	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against furniture, subsequent encounter
+W01190S	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against furniture, sequela
+W01198	0	Fall on same level from slipping, tripping and stumbling with subsequent striking against other object
+W01198A	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against other object, initial encounter
+W01198D	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against other object, subsequent encounter
+W01198S	1	Fall on same level from slipping, tripping and stumbling with subsequent striking against other object, sequela
+W03	0	Other fall on same level due to collision with another person
+W03XXXA	1	Other fall on same level due to collision with another person, initial encounter
+W03XXXD	1	Other fall on same level due to collision with another person, subsequent encounter
+W03XXXS	1	Other fall on same level due to collision with another person, sequela
+W04	0	Fall while being carried or supported by other persons
+W04XXXA	1	Fall while being carried or supported by other persons, initial encounter
+W04XXXD	1	Fall while being carried or supported by other persons, subsequent encounter
+W04XXXS	1	Fall while being carried or supported by other persons, sequela
+W05	0	Fall from non-moving wheelchair, nonmotorized scooter and motorized mobility scooter
+W050	0	Fall from non-moving wheelchair
+W050XXA	1	Fall from non-moving wheelchair, initial encounter
+W050XXD	1	Fall from non-moving wheelchair, subsequent encounter
+W050XXS	1	Fall from non-moving wheelchair, sequela
+W051	0	Fall from non-moving nonmotorized scooter
+W051XXA	1	Fall from non-moving nonmotorized scooter, initial encounter
+W051XXD	1	Fall from non-moving nonmotorized scooter, subsequent encounter
+W051XXS	1	Fall from non-moving nonmotorized scooter, sequela
+W052	0	Fall from non-moving motorized mobility scooter
+W052XXA	1	Fall from non-moving motorized mobility scooter, initial encounter
+W052XXD	1	Fall from non-moving motorized mobility scooter, subsequent encounter
+W052XXS	1	Fall from non-moving motorized mobility scooter, sequela
+W06	0	Fall from bed
+W06XXXA	1	Fall from bed, initial encounter
+W06XXXD	1	Fall from bed, subsequent encounter
+W06XXXS	1	Fall from bed, sequela
+W07	0	Fall from chair
+W07XXXA	1	Fall from chair, initial encounter
+W07XXXD	1	Fall from chair, subsequent encounter
+W07XXXS	1	Fall from chair, sequela
+W08	0	Fall from other furniture
+W08XXXA	1	Fall from other furniture, initial encounter
+W08XXXD	1	Fall from other furniture, subsequent encounter
+W08XXXS	1	Fall from other furniture, sequela
+W09	0	Fall on and from playground equipment
+W090	0	Fall on or from playground slide
+W090XXA	1	Fall on or from playground slide, initial encounter
+W090XXD	1	Fall on or from playground slide, subsequent encounter
+W090XXS	1	Fall on or from playground slide, sequela
+W091	0	Fall from playground swing
+W091XXA	1	Fall from playground swing, initial encounter
+W091XXD	1	Fall from playground swing, subsequent encounter
+W091XXS	1	Fall from playground swing, sequela
+W092	0	Fall on or from jungle gym
+W092XXA	1	Fall on or from jungle gym, initial encounter
+W092XXD	1	Fall on or from jungle gym, subsequent encounter
+W092XXS	1	Fall on or from jungle gym, sequela
+W098	0	Fall on or from other playground equipment
+W098XXA	1	Fall on or from other playground equipment, initial encounter
+W098XXD	1	Fall on or from other playground equipment, subsequent encounter
+W098XXS	1	Fall on or from other playground equipment, sequela
+W10	0	Fall on and from stairs and steps
+W100	0	Fall (on)(from) escalator
+W100XXA	1	Fall (on)(from) escalator, initial encounter
+W100XXD	1	Fall (on)(from) escalator, subsequent encounter
+W100XXS	1	Fall (on)(from) escalator, sequela
+W101	0	Fall (on)(from) sidewalk curb
+W101XXA	1	Fall (on)(from) sidewalk curb, initial encounter
+W101XXD	1	Fall (on)(from) sidewalk curb, subsequent encounter
+W101XXS	1	Fall (on)(from) sidewalk curb, sequela
+W102	0	Fall (on)(from) incline
+W102XXA	1	Fall (on)(from) incline, initial encounter
+W102XXD	1	Fall (on)(from) incline, subsequent encounter
+W102XXS	1	Fall (on)(from) incline, sequela
+W108	0	Fall (on) (from) other stairs and steps
+W108XXA	1	Fall (on) (from) other stairs and steps, initial encounter
+W108XXD	1	Fall (on) (from) other stairs and steps, subsequent encounter
+W108XXS	1	Fall (on) (from) other stairs and steps, sequela
+W109	0	Fall (on) (from) unspecified stairs and steps
+W109XXA	1	Fall (on) (from) unspecified stairs and steps, initial encounter
+W109XXD	1	Fall (on) (from) unspecified stairs and steps, subsequent encounter
+W109XXS	1	Fall (on) (from) unspecified stairs and steps, sequela
+W11	0	Fall on and from ladder
+W11XXXA	1	Fall on and from ladder, initial encounter
+W11XXXD	1	Fall on and from ladder, subsequent encounter
+W11XXXS	1	Fall on and from ladder, sequela
+W12	0	Fall on and from scaffolding
+W12XXXA	1	Fall on and from scaffolding, initial encounter
+W12XXXD	1	Fall on and from scaffolding, subsequent encounter
+W12XXXS	1	Fall on and from scaffolding, sequela
+W13	0	Fall from, out of or through building or structure
+W130	0	Fall from, out of or through balcony
+W130XXA	1	Fall from, out of or through balcony, initial encounter
+W130XXD	1	Fall from, out of or through balcony, subsequent encounter
+W130XXS	1	Fall from, out of or through balcony, sequela
+W131	0	Fall from, out of or through bridge
+W131XXA	1	Fall from, out of or through bridge, initial encounter
+W131XXD	1	Fall from, out of or through bridge, subsequent encounter
+W131XXS	1	Fall from, out of or through bridge, sequela
+W132	0	Fall from, out of or through roof
+W132XXA	1	Fall from, out of or through roof, initial encounter
+W132XXD	1	Fall from, out of or through roof, subsequent encounter
+W132XXS	1	Fall from, out of or through roof, sequela
+W133	0	Fall through floor
+W133XXA	1	Fall through floor, initial encounter
+W133XXD	1	Fall through floor, subsequent encounter
+W133XXS	1	Fall through floor, sequela
+W134	0	Fall from, out of or through window
+W134XXA	1	Fall from, out of or through window, initial encounter
+W134XXD	1	Fall from, out of or through window, subsequent encounter
+W134XXS	1	Fall from, out of or through window, sequela
+W138	0	Fall from, out of or through other building or structure
+W138XXA	1	Fall from, out of or through other building or structure, initial encounter
+W138XXD	1	Fall from, out of or through other building or structure, subsequent encounter
+W138XXS	1	Fall from, out of or through other building or structure, sequela
+W139	0	Fall from, out of or through building, not otherwise specified
+W139XXA	1	Fall from, out of or through building, not otherwise specified, initial encounter
+W139XXD	1	Fall from, out of or through building, not otherwise specified, subsequent encounter
+W139XXS	1	Fall from, out of or through building, not otherwise specified, sequela
+W14	0	Fall from tree
+W14XXXA	1	Fall from tree, initial encounter
+W14XXXD	1	Fall from tree, subsequent encounter
+W14XXXS	1	Fall from tree, sequela
+W15	0	Fall from cliff
+W15XXXA	1	Fall from cliff, initial encounter
+W15XXXD	1	Fall from cliff, subsequent encounter
+W15XXXS	1	Fall from cliff, sequela
+W16	0	Fall, jump or diving into water
+W160	0	Fall into swimming pool
+W1601	0	Fall into swimming pool striking water surface
+W16011	0	Fall into swimming pool striking water surface causing drowning and submersion
+W16011A	1	Fall into swimming pool striking water surface causing drowning and submersion, initial encounter
+W16011D	1	Fall into swimming pool striking water surface causing drowning and submersion, subsequent encounter
+W16011S	1	Fall into swimming pool striking water surface causing drowning and submersion, sequela
+W16012	0	Fall into swimming pool striking water surface causing other injury
+W16012A	1	Fall into swimming pool striking water surface causing other injury, initial encounter
+W16012D	1	Fall into swimming pool striking water surface causing other injury, subsequent encounter
+W16012S	1	Fall into swimming pool striking water surface causing other injury, sequela
+W1602	0	Fall into swimming pool striking bottom
+W16021	0	Fall into swimming pool striking bottom causing drowning and submersion
+W16021A	1	Fall into swimming pool striking bottom causing drowning and submersion, initial encounter
+W16021D	1	Fall into swimming pool striking bottom causing drowning and submersion, subsequent encounter
+W16021S	1	Fall into swimming pool striking bottom causing drowning and submersion, sequela
+W16022	0	Fall into swimming pool striking bottom causing other injury
+W16022A	1	Fall into swimming pool striking bottom causing other injury, initial encounter
+W16022D	1	Fall into swimming pool striking bottom causing other injury, subsequent encounter
+W16022S	1	Fall into swimming pool striking bottom causing other injury, sequela
+W1603	0	Fall into swimming pool striking wall
+W16031	0	Fall into swimming pool striking wall causing drowning and submersion
+W16031A	1	Fall into swimming pool striking wall causing drowning and submersion, initial encounter
+W16031D	1	Fall into swimming pool striking wall causing drowning and submersion, subsequent encounter
+W16031S	1	Fall into swimming pool striking wall causing drowning and submersion, sequela
+W16032	0	Fall into swimming pool striking wall causing other injury
+W16032A	1	Fall into swimming pool striking wall causing other injury, initial encounter
+W16032D	1	Fall into swimming pool striking wall causing other injury, subsequent encounter
+W16032S	1	Fall into swimming pool striking wall causing other injury, sequela
+W161	0	Fall into natural body of water
+W1611	0	Fall into natural body of water striking water surface
+W16111	0	Fall into natural body of water striking water surface causing drowning and submersion
+W16111A	1	Fall into natural body of water striking water surface causing drowning and submersion, initial encounter
+W16111D	1	Fall into natural body of water striking water surface causing drowning and submersion, subsequent encounter
+W16111S	1	Fall into natural body of water striking water surface causing drowning and submersion, sequela
+W16112	0	Fall into natural body of water striking water surface causing other injury
+W16112A	1	Fall into natural body of water striking water surface causing other injury, initial encounter
+W16112D	1	Fall into natural body of water striking water surface causing other injury, subsequent encounter
+W16112S	1	Fall into natural body of water striking water surface causing other injury, sequela
+W1612	0	Fall into natural body of water striking bottom
+W16121	0	Fall into natural body of water striking bottom causing drowning and submersion
+W16121A	1	Fall into natural body of water striking bottom causing drowning and submersion, initial encounter
+W16121D	1	Fall into natural body of water striking bottom causing drowning and submersion, subsequent encounter
+W16121S	1	Fall into natural body of water striking bottom causing drowning and submersion, sequela
+W16122	0	Fall into natural body of water striking bottom causing other injury
+W16122A	1	Fall into natural body of water striking bottom causing other injury, initial encounter
+W16122D	1	Fall into natural body of water striking bottom causing other injury, subsequent encounter
+W16122S	1	Fall into natural body of water striking bottom causing other injury, sequela
+W1613	0	Fall into natural body of water striking side
+W16131	0	Fall into natural body of water striking side causing drowning and submersion
+W16131A	1	Fall into natural body of water striking side causing drowning and submersion, initial encounter
+W16131D	1	Fall into natural body of water striking side causing drowning and submersion, subsequent encounter
+W16131S	1	Fall into natural body of water striking side causing drowning and submersion, sequela
+W16132	0	Fall into natural body of water striking side causing other injury
+W16132A	1	Fall into natural body of water striking side causing other injury, initial encounter
+W16132D	1	Fall into natural body of water striking side causing other injury, subsequent encounter
+W16132S	1	Fall into natural body of water striking side causing other injury, sequela
+W162	0	Fall in (into) filled bathtub or bucket of water
+W1621	0	Fall in (into) filled bathtub
+W16211	0	Fall in (into) filled bathtub causing drowning and submersion
+W16211A	1	Fall in (into) filled bathtub causing drowning and submersion, initial encounter
+W16211D	1	Fall in (into) filled bathtub causing drowning and submersion, subsequent encounter
+W16211S	1	Fall in (into) filled bathtub causing drowning and submersion, sequela
+W16212	0	Fall in (into) filled bathtub causing other injury
+W16212A	1	Fall in (into) filled bathtub causing other injury, initial encounter
+W16212D	1	Fall in (into) filled bathtub causing other injury, subsequent encounter
+W16212S	1	Fall in (into) filled bathtub causing other injury, sequela
+W1622	0	Fall in (into) bucket of water
+W16221	0	Fall in (into) bucket of water causing drowning and submersion
+W16221A	1	Fall in (into) bucket of water causing drowning and submersion, initial encounter
+W16221D	1	Fall in (into) bucket of water causing drowning and submersion, subsequent encounter
+W16221S	1	Fall in (into) bucket of water causing drowning and submersion, sequela
+W16222	0	Fall in (into) bucket of water causing other injury
+W16222A	1	Fall in (into) bucket of water causing other injury, initial encounter
+W16222D	1	Fall in (into) bucket of water causing other injury, subsequent encounter
+W16222S	1	Fall in (into) bucket of water causing other injury, sequela
+W163	0	Fall into other water
+W1631	0	Fall into other water striking water surface
+W16311	0	Fall into other water striking water surface causing drowning and submersion
+W16311A	1	Fall into other water striking water surface causing drowning and submersion, initial encounter
+W16311D	1	Fall into other water striking water surface causing drowning and submersion, subsequent encounter
+W16311S	1	Fall into other water striking water surface causing drowning and submersion, sequela
+W16312	0	Fall into other water striking water surface causing other injury
+W16312A	1	Fall into other water striking water surface causing other injury, initial encounter
+W16312D	1	Fall into other water striking water surface causing other injury, subsequent encounter
+W16312S	1	Fall into other water striking water surface causing other injury, sequela
+W1632	0	Fall into other water striking bottom
+W16321	0	Fall into other water striking bottom causing drowning and submersion
+W16321A	1	Fall into other water striking bottom causing drowning and submersion, initial encounter
+W16321D	1	Fall into other water striking bottom causing drowning and submersion, subsequent encounter
+W16321S	1	Fall into other water striking bottom causing drowning and submersion, sequela
+W16322	0	Fall into other water striking bottom causing other injury
+W16322A	1	Fall into other water striking bottom causing other injury, initial encounter
+W16322D	1	Fall into other water striking bottom causing other injury, subsequent encounter
+W16322S	1	Fall into other water striking bottom causing other injury, sequela
+W1633	0	Fall into other water striking wall
+W16331	0	Fall into other water striking wall causing drowning and submersion
+W16331A	1	Fall into other water striking wall causing drowning and submersion, initial encounter
+W16331D	1	Fall into other water striking wall causing drowning and submersion, subsequent encounter
+W16331S	1	Fall into other water striking wall causing drowning and submersion, sequela
+W16332	0	Fall into other water striking wall causing other injury
+W16332A	1	Fall into other water striking wall causing other injury, initial encounter
+W16332D	1	Fall into other water striking wall causing other injury, subsequent encounter
+W16332S	1	Fall into other water striking wall causing other injury, sequela
+W164	0	Fall into unspecified water
+W1641	0	Fall into unspecified water causing drowning and submersion
+W1641XA	1	Fall into unspecified water causing drowning and submersion, initial encounter
+W1641XD	1	Fall into unspecified water causing drowning and submersion, subsequent encounter
+W1641XS	1	Fall into unspecified water causing drowning and submersion, sequela
+W1642	0	Fall into unspecified water causing other injury
+W1642XA	1	Fall into unspecified water causing other injury, initial encounter
+W1642XD	1	Fall into unspecified water causing other injury, subsequent encounter
+W1642XS	1	Fall into unspecified water causing other injury, sequela
+W165	0	Jumping or diving into swimming pool
+W1651	0	Jumping or diving into swimming pool striking water surface
+W16511	0	Jumping or diving into swimming pool striking water surface causing drowning and submersion
+W16511A	1	Jumping or diving into swimming pool striking water surface causing drowning and submersion, initial encounter
+W16511D	1	Jumping or diving into swimming pool striking water surface causing drowning and submersion, subsequent encounter
+W16511S	1	Jumping or diving into swimming pool striking water surface causing drowning and submersion, sequela
+W16512	0	Jumping or diving into swimming pool striking water surface causing other injury
+W16512A	1	Jumping or diving into swimming pool striking water surface causing other injury, initial encounter
+W16512D	1	Jumping or diving into swimming pool striking water surface causing other injury, subsequent encounter
+W16512S	1	Jumping or diving into swimming pool striking water surface causing other injury, sequela
+W1652	0	Jumping or diving into swimming pool striking bottom
+W16521	0	Jumping or diving into swimming pool striking bottom causing drowning and submersion
+W16521A	1	Jumping or diving into swimming pool striking bottom causing drowning and submersion, initial encounter
+W16521D	1	Jumping or diving into swimming pool striking bottom causing drowning and submersion, subsequent encounter
+W16521S	1	Jumping or diving into swimming pool striking bottom causing drowning and submersion, sequela
+W16522	0	Jumping or diving into swimming pool striking bottom causing other injury
+W16522A	1	Jumping or diving into swimming pool striking bottom causing other injury, initial encounter
+W16522D	1	Jumping or diving into swimming pool striking bottom causing other injury, subsequent encounter
+W16522S	1	Jumping or diving into swimming pool striking bottom causing other injury, sequela
+W1653	0	Jumping or diving into swimming pool striking wall
+W16531	0	Jumping or diving into swimming pool striking wall causing drowning and submersion
+W16531A	1	Jumping or diving into swimming pool striking wall causing drowning and submersion, initial encounter
+W16531D	1	Jumping or diving into swimming pool striking wall causing drowning and submersion, subsequent encounter
+W16531S	1	Jumping or diving into swimming pool striking wall causing drowning and submersion, sequela
+W16532	0	Jumping or diving into swimming pool striking wall causing other injury
+W16532A	1	Jumping or diving into swimming pool striking wall causing other injury, initial encounter
+W16532D	1	Jumping or diving into swimming pool striking wall causing other injury, subsequent encounter
+W16532S	1	Jumping or diving into swimming pool striking wall causing other injury, sequela
+W166	0	Jumping or diving into natural body of water
+W1661	0	Jumping or diving into natural body of water striking water surface
+W16611	0	Jumping or diving into natural body of water striking water surface causing drowning and submersion
+W16611A	1	Jumping or diving into natural body of water striking water surface causing drowning and submersion, initial encounter
+W16611D	1	Jumping or diving into natural body of water striking water surface causing drowning and submersion, subsequent encounter
+W16611S	1	Jumping or diving into natural body of water striking water surface causing drowning and submersion, sequela
+W16612	0	Jumping or diving into natural body of water striking water surface causing other injury
+W16612A	1	Jumping or diving into natural body of water striking water surface causing other injury, initial encounter
+W16612D	1	Jumping or diving into natural body of water striking water surface causing other injury, subsequent encounter
+W16612S	1	Jumping or diving into natural body of water striking water surface causing other injury, sequela
+W1662	0	Jumping or diving into natural body of water striking bottom
+W16621	0	Jumping or diving into natural body of water striking bottom causing drowning and submersion
+W16621A	1	Jumping or diving into natural body of water striking bottom causing drowning and submersion, initial encounter
+W16621D	1	Jumping or diving into natural body of water striking bottom causing drowning and submersion, subsequent encounter
+W16621S	1	Jumping or diving into natural body of water striking bottom causing drowning and submersion, sequela
+W16622	0	Jumping or diving into natural body of water striking bottom causing other injury
+W16622A	1	Jumping or diving into natural body of water striking bottom causing other injury, initial encounter
+W16622D	1	Jumping or diving into natural body of water striking bottom causing other injury, subsequent encounter
+W16622S	1	Jumping or diving into natural body of water striking bottom causing other injury, sequela
+W167	0	Jumping or diving from boat
+W1671	0	Jumping or diving from boat striking water surface
+W16711	0	Jumping or diving from boat striking water surface causing drowning and submersion
+W16711A	1	Jumping or diving from boat striking water surface causing drowning and submersion, initial encounter
+W16711D	1	Jumping or diving from boat striking water surface causing drowning and submersion, subsequent encounter
+W16711S	1	Jumping or diving from boat striking water surface causing drowning and submersion, sequela
+W16712	0	Jumping or diving from boat striking water surface causing other injury
+W16712A	1	Jumping or diving from boat striking water surface causing other injury, initial encounter
+W16712D	1	Jumping or diving from boat striking water surface causing other injury, subsequent encounter
+W16712S	1	Jumping or diving from boat striking water surface causing other injury, sequela
+W1672	0	Jumping or diving from boat striking bottom
+W16721	0	Jumping or diving from boat striking bottom causing drowning and submersion
+W16721A	1	Jumping or diving from boat striking bottom causing drowning and submersion, initial encounter
+W16721D	1	Jumping or diving from boat striking bottom causing drowning and submersion, subsequent encounter
+W16721S	1	Jumping or diving from boat striking bottom causing drowning and submersion, sequela
+W16722	0	Jumping or diving from boat striking bottom causing other injury
+W16722A	1	Jumping or diving from boat striking bottom causing other injury, initial encounter
+W16722D	1	Jumping or diving from boat striking bottom causing other injury, subsequent encounter
+W16722S	1	Jumping or diving from boat striking bottom causing other injury, sequela
+W168	0	Jumping or diving into other water
+W1681	0	Jumping or diving into other water striking water surface
+W16811	0	Jumping or diving into other water striking water surface causing drowning and submersion
+W16811A	1	Jumping or diving into other water striking water surface causing drowning and submersion, initial encounter
+W16811D	1	Jumping or diving into other water striking water surface causing drowning and submersion, subsequent encounter
+W16811S	1	Jumping or diving into other water striking water surface causing drowning and submersion, sequela
+W16812	0	Jumping or diving into other water striking water surface causing other injury
+W16812A	1	Jumping or diving into other water striking water surface causing other injury, initial encounter
+W16812D	1	Jumping or diving into other water striking water surface causing other injury, subsequent encounter
+W16812S	1	Jumping or diving into other water striking water surface causing other injury, sequela
+W1682	0	Jumping or diving into other water striking bottom
+W16821	0	Jumping or diving into other water striking bottom causing drowning and submersion
+W16821A	1	Jumping or diving into other water striking bottom causing drowning and submersion, initial encounter
+W16821D	1	Jumping or diving into other water striking bottom causing drowning and submersion, subsequent encounter
+W16821S	1	Jumping or diving into other water striking bottom causing drowning and submersion, sequela
+W16822	0	Jumping or diving into other water striking bottom causing other injury
+W16822A	1	Jumping or diving into other water striking bottom causing other injury, initial encounter
+W16822D	1	Jumping or diving into other water striking bottom causing other injury, subsequent encounter
+W16822S	1	Jumping or diving into other water striking bottom causing other injury, sequela
+W1683	0	Jumping or diving into other water striking wall
+W16831	0	Jumping or diving into other water striking wall causing drowning and submersion
+W16831A	1	Jumping or diving into other water striking wall causing drowning and submersion, initial encounter
+W16831D	1	Jumping or diving into other water striking wall causing drowning and submersion, subsequent encounter
+W16831S	1	Jumping or diving into other water striking wall causing drowning and submersion, sequela
+W16832	0	Jumping or diving into other water striking wall causing other injury
+W16832A	1	Jumping or diving into other water striking wall causing other injury, initial encounter
+W16832D	1	Jumping or diving into other water striking wall causing other injury, subsequent encounter
+W16832S	1	Jumping or diving into other water striking wall causing other injury, sequela
+W169	0	Jumping or diving into unspecified water
+W1691	0	Jumping or diving into unspecified water causing drowning and submersion
+W1691XA	1	Jumping or diving into unspecified water causing drowning and submersion, initial encounter
+W1691XD	1	Jumping or diving into unspecified water causing drowning and submersion, subsequent encounter
+W1691XS	1	Jumping or diving into unspecified water causing drowning and submersion, sequela
+W1692	0	Jumping or diving into unspecified water causing other injury
+W1692XA	1	Jumping or diving into unspecified water causing other injury, initial encounter
+W1692XD	1	Jumping or diving into unspecified water causing other injury, subsequent encounter
+W1692XS	1	Jumping or diving into unspecified water causing other injury, sequela
+W17	0	Other fall from one level to another
+W170	0	Fall into well
+W170XXA	1	Fall into well, initial encounter
+W170XXD	1	Fall into well, subsequent encounter
+W170XXS	1	Fall into well, sequela
+W171	0	Fall into storm drain or manhole
+W171XXA	1	Fall into storm drain or manhole, initial encounter
+W171XXD	1	Fall into storm drain or manhole, subsequent encounter
+W171XXS	1	Fall into storm drain or manhole, sequela
+W172	0	Fall into hole
+W172XXA	1	Fall into hole, initial encounter
+W172XXD	1	Fall into hole, subsequent encounter
+W172XXS	1	Fall into hole, sequela
+W173	0	Fall into empty swimming pool
+W173XXA	1	Fall into empty swimming pool, initial encounter
+W173XXD	1	Fall into empty swimming pool, subsequent encounter
+W173XXS	1	Fall into empty swimming pool, sequela
+W174	0	Fall from dock
+W174XXA	1	Fall from dock, initial encounter
+W174XXD	1	Fall from dock, subsequent encounter
+W174XXS	1	Fall from dock, sequela
+W178	0	Other fall from one level to another
+W1781	0	Fall down embankment (hill)
+W1781XA	1	Fall down embankment (hill), initial encounter
+W1781XD	1	Fall down embankment (hill), subsequent encounter
+W1781XS	1	Fall down embankment (hill), sequela
+W1782	0	Fall from (out of) grocery cart
+W1782XA	1	Fall from (out of) grocery cart, initial encounter
+W1782XD	1	Fall from (out of) grocery cart, subsequent encounter
+W1782XS	1	Fall from (out of) grocery cart, sequela
+W1789	0	Other fall from one level to another
+W1789XA	1	Other fall from one level to another, initial encounter
+W1789XD	1	Other fall from one level to another, subsequent encounter
+W1789XS	1	Other fall from one level to another, sequela
+W18	0	Other slipping, tripping and stumbling and falls
+W180	0	Fall due to bumping against object
+W1800	0	Striking against unspecified object with subsequent fall
+W1800XA	1	Striking against unspecified object with subsequent fall, initial encounter
+W1800XD	1	Striking against unspecified object with subsequent fall, subsequent encounter
+W1800XS	1	Striking against unspecified object with subsequent fall, sequela
+W1801	0	Striking against sports equipment with subsequent fall
+W1801XA	1	Striking against sports equipment with subsequent fall, initial encounter
+W1801XD	1	Striking against sports equipment with subsequent fall, subsequent encounter
+W1801XS	1	Striking against sports equipment with subsequent fall, sequela
+W1802	0	Striking against glass with subsequent fall
+W1802XA	1	Striking against glass with subsequent fall, initial encounter
+W1802XD	1	Striking against glass with subsequent fall, subsequent encounter
+W1802XS	1	Striking against glass with subsequent fall, sequela
+W1809	0	Striking against other object with subsequent fall
+W1809XA	1	Striking against other object with subsequent fall, initial encounter
+W1809XD	1	Striking against other object with subsequent fall, subsequent encounter
+W1809XS	1	Striking against other object with subsequent fall, sequela
+W181	0	Fall from or off toilet
+W1811	0	Fall from or off toilet without subsequent striking against object
+W1811XA	1	Fall from or off toilet without subsequent striking against object, initial encounter
+W1811XD	1	Fall from or off toilet without subsequent striking against object, subsequent encounter
+W1811XS	1	Fall from or off toilet without subsequent striking against object, sequela
+W1812	0	Fall from or off toilet with subsequent striking against object
+W1812XA	1	Fall from or off toilet with subsequent striking against object, initial encounter
+W1812XD	1	Fall from or off toilet with subsequent striking against object, subsequent encounter
+W1812XS	1	Fall from or off toilet with subsequent striking against object, sequela
+W182	0	Fall in (into) shower or empty bathtub
+W182XXA	1	Fall in (into) shower or empty bathtub, initial encounter
+W182XXD	1	Fall in (into) shower or empty bathtub, subsequent encounter
+W182XXS	1	Fall in (into) shower or empty bathtub, sequela
+W183	0	Other and unspecified fall on same level
+W1830	0	Fall on same level, unspecified
+W1830XA	1	Fall on same level, unspecified, initial encounter
+W1830XD	1	Fall on same level, unspecified, subsequent encounter
+W1830XS	1	Fall on same level, unspecified, sequela
+W1831	0	Fall on same level due to stepping on an object
+W1831XA	1	Fall on same level due to stepping on an object, initial encounter
+W1831XD	1	Fall on same level due to stepping on an object, subsequent encounter
+W1831XS	1	Fall on same level due to stepping on an object, sequela
+W1839	0	Other fall on same level
+W1839XA	1	Other fall on same level, initial encounter
+W1839XD	1	Other fall on same level, subsequent encounter
+W1839XS	1	Other fall on same level, sequela
+W184	0	Slipping, tripping and stumbling without falling
+W1840	0	Slipping, tripping and stumbling without falling, unspecified
+W1840XA	1	Slipping, tripping and stumbling without falling, unspecified, initial encounter
+W1840XD	1	Slipping, tripping and stumbling without falling, unspecified, subsequent encounter
+W1840XS	1	Slipping, tripping and stumbling without falling, unspecified, sequela
+W1841	0	Slipping, tripping and stumbling without falling due to stepping on object
+W1841XA	1	Slipping, tripping and stumbling without falling due to stepping on object, initial encounter
+W1841XD	1	Slipping, tripping and stumbling without falling due to stepping on object, subsequent encounter
+W1841XS	1	Slipping, tripping and stumbling without falling due to stepping on object, sequela
+W1842	0	Slipping, tripping and stumbling without falling due to stepping into hole or opening
+W1842XA	1	Slipping, tripping and stumbling without falling due to stepping into hole or opening, initial encounter
+W1842XD	1	Slipping, tripping and stumbling without falling due to stepping into hole or opening, subsequent encounter
+W1842XS	1	Slipping, tripping and stumbling without falling due to stepping into hole or opening, sequela
+W1843	0	Slipping, tripping and stumbling without falling due to stepping from one level to another
+W1843XA	1	Slipping, tripping and stumbling without falling due to stepping from one level to another, initial encounter
+W1843XD	1	Slipping, tripping and stumbling without falling due to stepping from one level to another, subsequent encounter
+W1843XS	1	Slipping, tripping and stumbling without falling due to stepping from one level to another, sequela
+W1849	0	Other slipping, tripping and stumbling without falling
+W1849XA	1	Other slipping, tripping and stumbling without falling, initial encounter
+W1849XD	1	Other slipping, tripping and stumbling without falling, subsequent encounter
+W1849XS	1	Other slipping, tripping and stumbling without falling, sequela
+W19	0	Unspecified fall
+W19XXXA	1	Unspecified fall, initial encounter
+W19XXXD	1	Unspecified fall, subsequent encounter
+W19XXXS	1	Unspecified fall, sequela
+W20	0	Struck by thrown, projected or falling object
+W200	0	Struck by falling object in cave-in
+W200XXA	1	Struck by falling object in cave-in, initial encounter
+W200XXD	1	Struck by falling object in cave-in, subsequent encounter
+W200XXS	1	Struck by falling object in cave-in, sequela
+W201	0	Struck by object due to collapse of building
+W201XXA	1	Struck by object due to collapse of building, initial encounter
+W201XXD	1	Struck by object due to collapse of building, subsequent encounter
+W201XXS	1	Struck by object due to collapse of building, sequela
+W208	0	Other cause of strike by thrown, projected or falling object
+W208XXA	1	Other cause of strike by thrown, projected or falling object, initial encounter
+W208XXD	1	Other cause of strike by thrown, projected or falling object, subsequent encounter
+W208XXS	1	Other cause of strike by thrown, projected or falling object, sequela
+W21	0	Striking against or struck by sports equipment
+W210	0	Struck by hit or thrown ball
+W2100	0	Struck by hit or thrown ball, unspecified type
+W2100XA	1	Struck by hit or thrown ball, unspecified type, initial encounter
+W2100XD	1	Struck by hit or thrown ball, unspecified type, subsequent encounter
+W2100XS	1	Struck by hit or thrown ball, unspecified type, sequela
+W2101	0	Struck by football
+W2101XA	1	Struck by football, initial encounter
+W2101XD	1	Struck by football, subsequent encounter
+W2101XS	1	Struck by football, sequela
+W2102	0	Struck by soccer ball
+W2102XA	1	Struck by soccer ball, initial encounter
+W2102XD	1	Struck by soccer ball, subsequent encounter
+W2102XS	1	Struck by soccer ball, sequela
+W2103	0	Struck by baseball
+W2103XA	1	Struck by baseball, initial encounter
+W2103XD	1	Struck by baseball, subsequent encounter
+W2103XS	1	Struck by baseball, sequela
+W2104	0	Struck by golf ball
+W2104XA	1	Struck by golf ball, initial encounter
+W2104XD	1	Struck by golf ball, subsequent encounter
+W2104XS	1	Struck by golf ball, sequela
+W2105	0	Struck by basketball
+W2105XA	1	Struck by basketball, initial encounter
+W2105XD	1	Struck by basketball, subsequent encounter
+W2105XS	1	Struck by basketball, sequela
+W2106	0	Struck by volleyball
+W2106XA	1	Struck by volleyball, initial encounter
+W2106XD	1	Struck by volleyball, subsequent encounter
+W2106XS	1	Struck by volleyball, sequela
+W2107	0	Struck by softball
+W2107XA	1	Struck by softball, initial encounter
+W2107XD	1	Struck by softball, subsequent encounter
+W2107XS	1	Struck by softball, sequela
+W2109	0	Struck by other hit or thrown ball
+W2109XA	1	Struck by other hit or thrown ball, initial encounter
+W2109XD	1	Struck by other hit or thrown ball, subsequent encounter
+W2109XS	1	Struck by other hit or thrown ball, sequela
+W211	0	Struck by bat, racquet or club
+W2111	0	Struck by baseball bat
+W2111XA	1	Struck by baseball bat, initial encounter
+W2111XD	1	Struck by baseball bat, subsequent encounter
+W2111XS	1	Struck by baseball bat, sequela
+W2112	0	Struck by tennis racquet
+W2112XA	1	Struck by tennis racquet, initial encounter
+W2112XD	1	Struck by tennis racquet, subsequent encounter
+W2112XS	1	Struck by tennis racquet, sequela
+W2113	0	Struck by golf club
+W2113XA	1	Struck by golf club, initial encounter
+W2113XD	1	Struck by golf club, subsequent encounter
+W2113XS	1	Struck by golf club, sequela
+W2119	0	Struck by other bat, racquet or club
+W2119XA	1	Struck by other bat, racquet or club, initial encounter
+W2119XD	1	Struck by other bat, racquet or club, subsequent encounter
+W2119XS	1	Struck by other bat, racquet or club, sequela
+W212	0	Struck by hockey stick or puck
+W2121	0	Struck by hockey stick
+W21210	0	Struck by ice hockey stick
+W21210A	1	Struck by ice hockey stick, initial encounter
+W21210D	1	Struck by ice hockey stick, subsequent encounter
+W21210S	1	Struck by ice hockey stick, sequela
+W21211	0	Struck by field hockey stick
+W21211A	1	Struck by field hockey stick, initial encounter
+W21211D	1	Struck by field hockey stick, subsequent encounter
+W21211S	1	Struck by field hockey stick, sequela
+W2122	0	Struck by hockey puck
+W21220	0	Struck by ice hockey puck
+W21220A	1	Struck by ice hockey puck, initial encounter
+W21220D	1	Struck by ice hockey puck, subsequent encounter
+W21220S	1	Struck by ice hockey puck, sequela
+W21221	0	Struck by field hockey puck
+W21221A	1	Struck by field hockey puck, initial encounter
+W21221D	1	Struck by field hockey puck, subsequent encounter
+W21221S	1	Struck by field hockey puck, sequela
+W213	0	Struck by sports foot wear
+W2131	0	Struck by shoe cleats
+W2131XA	1	Struck by shoe cleats, initial encounter
+W2131XD	1	Struck by shoe cleats, subsequent encounter
+W2131XS	1	Struck by shoe cleats, sequela
+W2132	0	Struck by skate blades
+W2132XA	1	Struck by skate blades, initial encounter
+W2132XD	1	Struck by skate blades, subsequent encounter
+W2132XS	1	Struck by skate blades, sequela
+W2139	0	Struck by other sports foot wear
+W2139XA	1	Struck by other sports foot wear, initial encounter
+W2139XD	1	Struck by other sports foot wear, subsequent encounter
+W2139XS	1	Struck by other sports foot wear, sequela
+W214	0	Striking against diving board
+W214XXA	1	Striking against diving board, initial encounter
+W214XXD	1	Striking against diving board, subsequent encounter
+W214XXS	1	Striking against diving board, sequela
+W218	0	Striking against or struck by other sports equipment
+W2181	0	Striking against or struck by football helmet
+W2181XA	1	Striking against or struck by football helmet, initial encounter
+W2181XD	1	Striking against or struck by football helmet, subsequent encounter
+W2181XS	1	Striking against or struck by football helmet, sequela
+W2189	0	Striking against or struck by other sports equipment
+W2189XA	1	Striking against or struck by other sports equipment, initial encounter
+W2189XD	1	Striking against or struck by other sports equipment, subsequent encounter
+W2189XS	1	Striking against or struck by other sports equipment, sequela
+W219	0	Striking against or struck by unspecified sports equipment
+W219XXA	1	Striking against or struck by unspecified sports equipment, initial encounter
+W219XXD	1	Striking against or struck by unspecified sports equipment, subsequent encounter
+W219XXS	1	Striking against or struck by unspecified sports equipment, sequela
+W22	0	Striking against or struck by other objects
+W220	0	Striking against stationary object
+W2201	0	Walked into wall
+W2201XA	1	Walked into wall, initial encounter
+W2201XD	1	Walked into wall, subsequent encounter
+W2201XS	1	Walked into wall, sequela
+W2202	0	Walked into lamppost
+W2202XA	1	Walked into lamppost, initial encounter
+W2202XD	1	Walked into lamppost, subsequent encounter
+W2202XS	1	Walked into lamppost, sequela
+W2203	0	Walked into furniture
+W2203XA	1	Walked into furniture, initial encounter
+W2203XD	1	Walked into furniture, subsequent encounter
+W2203XS	1	Walked into furniture, sequela
+W2204	0	Striking against wall of swimming pool
+W22041	0	Striking against wall of swimming pool causing drowning and submersion
+W22041A	1	Striking against wall of swimming pool causing drowning and submersion, initial encounter
+W22041D	1	Striking against wall of swimming pool causing drowning and submersion, subsequent encounter
+W22041S	1	Striking against wall of swimming pool causing drowning and submersion, sequela
+W22042	0	Striking against wall of swimming pool causing other injury
+W22042A	1	Striking against wall of swimming pool causing other injury, initial encounter
+W22042D	1	Striking against wall of swimming pool causing other injury, subsequent encounter
+W22042S	1	Striking against wall of swimming pool causing other injury, sequela
+W2209	0	Striking against other stationary object
+W2209XA	1	Striking against other stationary object, initial encounter
+W2209XD	1	Striking against other stationary object, subsequent encounter
+W2209XS	1	Striking against other stationary object, sequela
+W221	0	Striking against or struck by automobile airbag
+W2210	0	Striking against or struck by unspecified automobile airbag
+W2210XA	1	Striking against or struck by unspecified automobile airbag, initial encounter
+W2210XD	1	Striking against or struck by unspecified automobile airbag, subsequent encounter
+W2210XS	1	Striking against or struck by unspecified automobile airbag, sequela
+W2211	0	Striking against or struck by driver side automobile airbag
+W2211XA	1	Striking against or struck by driver side automobile airbag, initial encounter
+W2211XD	1	Striking against or struck by driver side automobile airbag, subsequent encounter
+W2211XS	1	Striking against or struck by driver side automobile airbag, sequela
+W2212	0	Striking against or struck by front passenger side automobile airbag
+W2212XA	1	Striking against or struck by front passenger side automobile airbag, initial encounter
+W2212XD	1	Striking against or struck by front passenger side automobile airbag, subsequent encounter
+W2212XS	1	Striking against or struck by front passenger side automobile airbag, sequela
+W2219	0	Striking against or struck by other automobile airbag
+W2219XA	1	Striking against or struck by other automobile airbag, initial encounter
+W2219XD	1	Striking against or struck by other automobile airbag, subsequent encounter
+W2219XS	1	Striking against or struck by other automobile airbag, sequela
+W228	0	Striking against or struck by other objects
+W228XXA	1	Striking against or struck by other objects, initial encounter
+W228XXD	1	Striking against or struck by other objects, subsequent encounter
+W228XXS	1	Striking against or struck by other objects, sequela
+W23	0	Caught, crushed, jammed or pinched in or between objects
+W230	0	Caught, crushed, jammed, or pinched between moving objects
+W230XXA	1	Caught, crushed, jammed, or pinched between moving objects, initial encounter
+W230XXD	1	Caught, crushed, jammed, or pinched between moving objects, subsequent encounter
+W230XXS	1	Caught, crushed, jammed, or pinched between moving objects, sequela
+W231	0	Caught, crushed, jammed, or pinched between stationary objects
+W231XXA	1	Caught, crushed, jammed, or pinched between stationary objects, initial encounter
+W231XXD	1	Caught, crushed, jammed, or pinched between stationary objects, subsequent encounter
+W231XXS	1	Caught, crushed, jammed, or pinched between stationary objects, sequela
+W232	0	Caught, crushed, jammed or pinched between a moving and stationary object
+W232XXA	1	Caught, crushed, jammed or pinched between a moving and stationary object, initial encounter
+W232XXD	1	Caught, crushed, jammed or pinched between a moving and stationary object, subsequent encounter
+W232XXS	1	Caught, crushed, jammed or pinched between a moving and stationary object, sequela
+W24	0	Contact with lifting and transmission devices, not elsewhere classified
+W240	0	Contact with lifting devices, not elsewhere classified
+W240XXA	1	Contact with lifting devices, not elsewhere classified, initial encounter
+W240XXD	1	Contact with lifting devices, not elsewhere classified, subsequent encounter
+W240XXS	1	Contact with lifting devices, not elsewhere classified, sequela
+W241	0	Contact with transmission devices, not elsewhere classified
+W241XXA	1	Contact with transmission devices, not elsewhere classified, initial encounter
+W241XXD	1	Contact with transmission devices, not elsewhere classified, subsequent encounter
+W241XXS	1	Contact with transmission devices, not elsewhere classified, sequela
+W25	0	Contact with sharp glass
+W25XXXA	1	Contact with sharp glass, initial encounter
+W25XXXD	1	Contact with sharp glass, subsequent encounter
+W25XXXS	1	Contact with sharp glass, sequela
+W26	0	Contact with other sharp objects
+W260	0	Contact with knife
+W260XXA	1	Contact with knife, initial encounter
+W260XXD	1	Contact with knife, subsequent encounter
+W260XXS	1	Contact with knife, sequela
+W261	0	Contact with sword or dagger
+W261XXA	1	Contact with sword or dagger, initial encounter
+W261XXD	1	Contact with sword or dagger, subsequent encounter
+W261XXS	1	Contact with sword or dagger, sequela
+W262	0	Contact with edge of stiff paper
+W262XXA	1	Contact with edge of stiff paper, initial encounter
+W262XXD	1	Contact with edge of stiff paper, subsequent encounter
+W262XXS	1	Contact with edge of stiff paper, sequela
+W268	0	Contact with other sharp object(s), not elsewhere classified
+W268XXA	1	Contact with other sharp object(s), not elsewhere classified, initial encounter
+W268XXD	1	Contact with other sharp object(s), not elsewhere classified, subsequent encounter
+W268XXS	1	Contact with other sharp object(s), not elsewhere classified, sequela
+W269	0	Contact with unspecified sharp object(s)
+W269XXA	1	Contact with unspecified sharp object(s), initial encounter
+W269XXD	1	Contact with unspecified sharp object(s), subsequent encounter
+W269XXS	1	Contact with unspecified sharp object(s), sequela
+W27	0	Contact with nonpowered hand tool
+W270	0	Contact with workbench tool
+W270XXA	1	Contact with workbench tool, initial encounter
+W270XXD	1	Contact with workbench tool, subsequent encounter
+W270XXS	1	Contact with workbench tool, sequela
+W271	0	Contact with garden tool
+W271XXA	1	Contact with garden tool, initial encounter
+W271XXD	1	Contact with garden tool, subsequent encounter
+W271XXS	1	Contact with garden tool, sequela
+W272	0	Contact with scissors
+W272XXA	1	Contact with scissors, initial encounter
+W272XXD	1	Contact with scissors, subsequent encounter
+W272XXS	1	Contact with scissors, sequela
+W273	0	Contact with needle (sewing)
+W273XXA	1	Contact with needle (sewing), initial encounter
+W273XXD	1	Contact with needle (sewing), subsequent encounter
+W273XXS	1	Contact with needle (sewing), sequela
+W274	0	Contact with kitchen utensil
+W274XXA	1	Contact with kitchen utensil, initial encounter
+W274XXD	1	Contact with kitchen utensil, subsequent encounter
+W274XXS	1	Contact with kitchen utensil, sequela
+W275	0	Contact with paper-cutter
+W275XXA	1	Contact with paper-cutter, initial encounter
+W275XXD	1	Contact with paper-cutter, subsequent encounter
+W275XXS	1	Contact with paper-cutter, sequela
+W278	0	Contact with other nonpowered hand tool
+W278XXA	1	Contact with other nonpowered hand tool, initial encounter
+W278XXD	1	Contact with other nonpowered hand tool, subsequent encounter
+W278XXS	1	Contact with other nonpowered hand tool, sequela
+W28	0	Contact with powered lawn mower
+W28XXXA	1	Contact with powered lawn mower, initial encounter
+W28XXXD	1	Contact with powered lawn mower, subsequent encounter
+W28XXXS	1	Contact with powered lawn mower, sequela
+W29	0	Contact with other powered hand tools and household machinery
+W290	0	Contact with powered kitchen appliance
+W290XXA	1	Contact with powered kitchen appliance, initial encounter
+W290XXD	1	Contact with powered kitchen appliance, subsequent encounter
+W290XXS	1	Contact with powered kitchen appliance, sequela
+W291	0	Contact with electric knife
+W291XXA	1	Contact with electric knife, initial encounter
+W291XXD	1	Contact with electric knife, subsequent encounter
+W291XXS	1	Contact with electric knife, sequela
+W292	0	Contact with other powered household machinery
+W292XXA	1	Contact with other powered household machinery, initial encounter
+W292XXD	1	Contact with other powered household machinery, subsequent encounter
+W292XXS	1	Contact with other powered household machinery, sequela
+W293	0	Contact with powered garden and outdoor hand tools and machinery
+W293XXA	1	Contact with powered garden and outdoor hand tools and machinery, initial encounter
+W293XXD	1	Contact with powered garden and outdoor hand tools and machinery, subsequent encounter
+W293XXS	1	Contact with powered garden and outdoor hand tools and machinery, sequela
+W294	0	Contact with nail gun
+W294XXA	1	Contact with nail gun, initial encounter
+W294XXD	1	Contact with nail gun, subsequent encounter
+W294XXS	1	Contact with nail gun, sequela
+W298	0	Contact with other powered hand tools and household machinery
+W298XXA	1	Contact with other powered hand tools and household machinery, initial encounter
+W298XXD	1	Contact with other powered hand tools and household machinery, subsequent encounter
+W298XXS	1	Contact with other powered hand tools and household machinery, sequela
+W30	0	Contact with agricultural machinery
+W300	0	Contact with combine harvester
+W300XXA	1	Contact with combine harvester, initial encounter
+W300XXD	1	Contact with combine harvester, subsequent encounter
+W300XXS	1	Contact with combine harvester, sequela
+W301	0	Contact with power take-off devices (PTO)
+W301XXA	1	Contact with power take-off devices (PTO), initial encounter
+W301XXD	1	Contact with power take-off devices (PTO), subsequent encounter
+W301XXS	1	Contact with power take-off devices (PTO), sequela
+W302	0	Contact with hay derrick
+W302XXA	1	Contact with hay derrick, initial encounter
+W302XXD	1	Contact with hay derrick, subsequent encounter
+W302XXS	1	Contact with hay derrick, sequela
+W303	0	Contact with grain storage elevator
+W303XXA	1	Contact with grain storage elevator, initial encounter
+W303XXD	1	Contact with grain storage elevator, subsequent encounter
+W303XXS	1	Contact with grain storage elevator, sequela
+W308	0	Contact with other specified agricultural machinery
+W3081	0	Contact with agricultural transport vehicle in stationary use
+W3081XA	1	Contact with agricultural transport vehicle in stationary use, initial encounter
+W3081XD	1	Contact with agricultural transport vehicle in stationary use, subsequent encounter
+W3081XS	1	Contact with agricultural transport vehicle in stationary use, sequela
+W3089	0	Contact with other specified agricultural machinery
+W3089XA	1	Contact with other specified agricultural machinery, initial encounter
+W3089XD	1	Contact with other specified agricultural machinery, subsequent encounter
+W3089XS	1	Contact with other specified agricultural machinery, sequela
+W309	0	Contact with unspecified agricultural machinery
+W309XXA	1	Contact with unspecified agricultural machinery, initial encounter
+W309XXD	1	Contact with unspecified agricultural machinery, subsequent encounter
+W309XXS	1	Contact with unspecified agricultural machinery, sequela
+W31	0	Contact with other and unspecified machinery
+W310	0	Contact with mining and earth-drilling machinery
+W310XXA	1	Contact with mining and earth-drilling machinery, initial encounter
+W310XXD	1	Contact with mining and earth-drilling machinery, subsequent encounter
+W310XXS	1	Contact with mining and earth-drilling machinery, sequela
+W311	0	Contact with metalworking machines
+W311XXA	1	Contact with metalworking machines, initial encounter
+W311XXD	1	Contact with metalworking machines, subsequent encounter
+W311XXS	1	Contact with metalworking machines, sequela
+W312	0	Contact with powered woodworking and forming machines
+W312XXA	1	Contact with powered woodworking and forming machines, initial encounter
+W312XXD	1	Contact with powered woodworking and forming machines, subsequent encounter
+W312XXS	1	Contact with powered woodworking and forming machines, sequela
+W313	0	Contact with prime movers
+W313XXA	1	Contact with prime movers, initial encounter
+W313XXD	1	Contact with prime movers, subsequent encounter
+W313XXS	1	Contact with prime movers, sequela
+W318	0	Contact with other specified machinery
+W3181	0	Contact with recreational machinery
+W3181XA	1	Contact with recreational machinery, initial encounter
+W3181XD	1	Contact with recreational machinery, subsequent encounter
+W3181XS	1	Contact with recreational machinery, sequela
+W3182	0	Contact with other commercial machinery
+W3182XA	1	Contact with other commercial machinery, initial encounter
+W3182XD	1	Contact with other commercial machinery, subsequent encounter
+W3182XS	1	Contact with other commercial machinery, sequela
+W3183	0	Contact with special construction vehicle in stationary use
+W3183XA	1	Contact with special construction vehicle in stationary use, initial encounter
+W3183XD	1	Contact with special construction vehicle in stationary use, subsequent encounter
+W3183XS	1	Contact with special construction vehicle in stationary use, sequela
+W3189	0	Contact with other specified machinery
+W3189XA	1	Contact with other specified machinery, initial encounter
+W3189XD	1	Contact with other specified machinery, subsequent encounter
+W3189XS	1	Contact with other specified machinery, sequela
+W319	0	Contact with unspecified machinery
+W319XXA	1	Contact with unspecified machinery, initial encounter
+W319XXD	1	Contact with unspecified machinery, subsequent encounter
+W319XXS	1	Contact with unspecified machinery, sequela
+W32	0	Accidental handgun discharge and malfunction
+W320	0	Accidental handgun discharge
+W320XXA	1	Accidental handgun discharge, initial encounter
+W320XXD	1	Accidental handgun discharge, subsequent encounter
+W320XXS	1	Accidental handgun discharge, sequela
+W321	0	Accidental handgun malfunction
+W321XXA	1	Accidental handgun malfunction, initial encounter
+W321XXD	1	Accidental handgun malfunction, subsequent encounter
+W321XXS	1	Accidental handgun malfunction, sequela
+W33	0	Accidental rifle, shotgun and larger firearm discharge and malfunction
+W330	0	Accidental rifle, shotgun and larger firearm discharge
+W3300	0	Accidental discharge of unspecified larger firearm
+W3300XA	1	Accidental discharge of unspecified larger firearm, initial encounter
+W3300XD	1	Accidental discharge of unspecified larger firearm, subsequent encounter
+W3300XS	1	Accidental discharge of unspecified larger firearm, sequela
+W3301	0	Accidental discharge of shotgun
+W3301XA	1	Accidental discharge of shotgun, initial encounter
+W3301XD	1	Accidental discharge of shotgun, subsequent encounter
+W3301XS	1	Accidental discharge of shotgun, sequela
+W3302	0	Accidental discharge of hunting rifle
+W3302XA	1	Accidental discharge of hunting rifle, initial encounter
+W3302XD	1	Accidental discharge of hunting rifle, subsequent encounter
+W3302XS	1	Accidental discharge of hunting rifle, sequela
+W3303	0	Accidental discharge of machine gun
+W3303XA	1	Accidental discharge of machine gun, initial encounter
+W3303XD	1	Accidental discharge of machine gun, subsequent encounter
+W3303XS	1	Accidental discharge of machine gun, sequela
+W3309	0	Accidental discharge of other larger firearm
+W3309XA	1	Accidental discharge of other larger firearm, initial encounter
+W3309XD	1	Accidental discharge of other larger firearm, subsequent encounter
+W3309XS	1	Accidental discharge of other larger firearm, sequela
+W331	0	Accidental rifle, shotgun and larger firearm malfunction
+W3310	0	Accidental malfunction of unspecified larger firearm
+W3310XA	1	Accidental malfunction of unspecified larger firearm, initial encounter
+W3310XD	1	Accidental malfunction of unspecified larger firearm, subsequent encounter
+W3310XS	1	Accidental malfunction of unspecified larger firearm, sequela
+W3311	0	Accidental malfunction of shotgun
+W3311XA	1	Accidental malfunction of shotgun, initial encounter
+W3311XD	1	Accidental malfunction of shotgun, subsequent encounter
+W3311XS	1	Accidental malfunction of shotgun, sequela
+W3312	0	Accidental malfunction of hunting rifle
+W3312XA	1	Accidental malfunction of hunting rifle, initial encounter
+W3312XD	1	Accidental malfunction of hunting rifle, subsequent encounter
+W3312XS	1	Accidental malfunction of hunting rifle, sequela
+W3313	0	Accidental malfunction of machine gun
+W3313XA	1	Accidental malfunction of machine gun, initial encounter
+W3313XD	1	Accidental malfunction of machine gun, subsequent encounter
+W3313XS	1	Accidental malfunction of machine gun, sequela
+W3319	0	Accidental malfunction of other larger firearm
+W3319XA	1	Accidental malfunction of other larger firearm, initial encounter
+W3319XD	1	Accidental malfunction of other larger firearm, subsequent encounter
+W3319XS	1	Accidental malfunction of other larger firearm, sequela
+W34	0	Accidental discharge and malfunction from other and unspecified firearms and guns
+W340	0	Accidental discharge from other and unspecified firearms and guns
+W3400	0	Accidental discharge from unspecified firearms or gun
+W3400XA	1	Accidental discharge from unspecified firearms or gun, initial encounter
+W3400XD	1	Accidental discharge from unspecified firearms or gun, subsequent encounter
+W3400XS	1	Accidental discharge from unspecified firearms or gun, sequela
+W3401	0	Accidental discharge of gas, air or spring-operated guns
+W34010	0	Accidental discharge of airgun
+W34010A	1	Accidental discharge of airgun, initial encounter
+W34010D	1	Accidental discharge of airgun, subsequent encounter
+W34010S	1	Accidental discharge of airgun, sequela
+W34011	0	Accidental discharge of paintball gun
+W34011A	1	Accidental discharge of paintball gun, initial encounter
+W34011D	1	Accidental discharge of paintball gun, subsequent encounter
+W34011S	1	Accidental discharge of paintball gun, sequela
+W34018	0	Accidental discharge of other gas, air or spring-operated gun
+W34018A	1	Accidental discharge of other gas, air or spring-operated gun, initial encounter
+W34018D	1	Accidental discharge of other gas, air or spring-operated gun, subsequent encounter
+W34018S	1	Accidental discharge of other gas, air or spring-operated gun, sequela
+W3409	0	Accidental discharge from other specified firearms
+W3409XA	1	Accidental discharge from other specified firearms, initial encounter
+W3409XD	1	Accidental discharge from other specified firearms, subsequent encounter
+W3409XS	1	Accidental discharge from other specified firearms, sequela
+W341	0	Accidental malfunction from other and unspecified firearms and guns
+W3410	0	Accidental malfunction from unspecified firearms or gun
+W3410XA	1	Accidental malfunction from unspecified firearms or gun, initial encounter
+W3410XD	1	Accidental malfunction from unspecified firearms or gun, subsequent encounter
+W3410XS	1	Accidental malfunction from unspecified firearms or gun, sequela
+W3411	0	Accidental malfunction of gas, air or spring-operated guns
+W34110	0	Accidental malfunction of airgun
+W34110A	1	Accidental malfunction of airgun, initial encounter
+W34110D	1	Accidental malfunction of airgun, subsequent encounter
+W34110S	1	Accidental malfunction of airgun, sequela
+W34111	0	Accidental malfunction of paintball gun
+W34111A	1	Accidental malfunction of paintball gun, initial encounter
+W34111D	1	Accidental malfunction of paintball gun, subsequent encounter
+W34111S	1	Accidental malfunction of paintball gun, sequela
+W34118	0	Accidental malfunction of other gas, air or spring-operated gun
+W34118A	1	Accidental malfunction of other gas, air or spring-operated gun, initial encounter
+W34118D	1	Accidental malfunction of other gas, air or spring-operated gun, subsequent encounter
+W34118S	1	Accidental malfunction of other gas, air or spring-operated gun, sequela
+W3419	0	Accidental malfunction from other specified firearms
+W3419XA	1	Accidental malfunction from other specified firearms, initial encounter
+W3419XD	1	Accidental malfunction from other specified firearms, subsequent encounter
+W3419XS	1	Accidental malfunction from other specified firearms, sequela
+W35	0	Explosion and rupture of boiler
+W35XXXA	1	Explosion and rupture of boiler, initial encounter
+W35XXXD	1	Explosion and rupture of boiler, subsequent encounter
+W35XXXS	1	Explosion and rupture of boiler, sequela
+W36	0	Explosion and rupture of gas cylinder
+W361	0	Explosion and rupture of aerosol can
+W361XXA	1	Explosion and rupture of aerosol can, initial encounter
+W361XXD	1	Explosion and rupture of aerosol can, subsequent encounter
+W361XXS	1	Explosion and rupture of aerosol can, sequela
+W362	0	Explosion and rupture of air tank
+W362XXA	1	Explosion and rupture of air tank, initial encounter
+W362XXD	1	Explosion and rupture of air tank, subsequent encounter
+W362XXS	1	Explosion and rupture of air tank, sequela
+W363	0	Explosion and rupture of pressurized-gas tank
+W363XXA	1	Explosion and rupture of pressurized-gas tank, initial encounter
+W363XXD	1	Explosion and rupture of pressurized-gas tank, subsequent encounter
+W363XXS	1	Explosion and rupture of pressurized-gas tank, sequela
+W368	0	Explosion and rupture of other gas cylinder
+W368XXA	1	Explosion and rupture of other gas cylinder, initial encounter
+W368XXD	1	Explosion and rupture of other gas cylinder, subsequent encounter
+W368XXS	1	Explosion and rupture of other gas cylinder, sequela
+W369	0	Explosion and rupture of unspecified gas cylinder
+W369XXA	1	Explosion and rupture of unspecified gas cylinder, initial encounter
+W369XXD	1	Explosion and rupture of unspecified gas cylinder, subsequent encounter
+W369XXS	1	Explosion and rupture of unspecified gas cylinder, sequela
+W37	0	Explosion and rupture of pressurized tire, pipe or hose
+W370	0	Explosion of bicycle tire
+W370XXA	1	Explosion of bicycle tire, initial encounter
+W370XXD	1	Explosion of bicycle tire, subsequent encounter
+W370XXS	1	Explosion of bicycle tire, sequela
+W378	0	Explosion and rupture of other pressurized tire, pipe or hose
+W378XXA	1	Explosion and rupture of other pressurized tire, pipe or hose, initial encounter
+W378XXD	1	Explosion and rupture of other pressurized tire, pipe or hose, subsequent encounter
+W378XXS	1	Explosion and rupture of other pressurized tire, pipe or hose, sequela
+W38	0	Explosion and rupture of other specified pressurized devices
+W38XXXA	1	Explosion and rupture of other specified pressurized devices, initial encounter
+W38XXXD	1	Explosion and rupture of other specified pressurized devices, subsequent encounter
+W38XXXS	1	Explosion and rupture of other specified pressurized devices, sequela
+W39	0	Discharge of firework
+W39XXXA	1	Discharge of firework, initial encounter
+W39XXXD	1	Discharge of firework, subsequent encounter
+W39XXXS	1	Discharge of firework, sequela
+W40	0	Explosion of other materials
+W400	0	Explosion of blasting material
+W400XXA	1	Explosion of blasting material, initial encounter
+W400XXD	1	Explosion of blasting material, subsequent encounter
+W400XXS	1	Explosion of blasting material, sequela
+W401	0	Explosion of explosive gases
+W401XXA	1	Explosion of explosive gases, initial encounter
+W401XXD	1	Explosion of explosive gases, subsequent encounter
+W401XXS	1	Explosion of explosive gases, sequela
+W408	0	Explosion of other specified explosive materials
+W408XXA	1	Explosion of other specified explosive materials, initial encounter
+W408XXD	1	Explosion of other specified explosive materials, subsequent encounter
+W408XXS	1	Explosion of other specified explosive materials, sequela
+W409	0	Explosion of unspecified explosive materials
+W409XXA	1	Explosion of unspecified explosive materials, initial encounter
+W409XXD	1	Explosion of unspecified explosive materials, subsequent encounter
+W409XXS	1	Explosion of unspecified explosive materials, sequela
+W42	0	Exposure to noise
+W420	0	Exposure to supersonic waves
+W420XXA	1	Exposure to supersonic waves, initial encounter
+W420XXD	1	Exposure to supersonic waves, subsequent encounter
+W420XXS	1	Exposure to supersonic waves, sequela
+W429	0	Exposure to other noise
+W429XXA	1	Exposure to other noise, initial encounter
+W429XXD	1	Exposure to other noise, subsequent encounter
+W429XXS	1	Exposure to other noise, sequela
+W44	0	Foreign body entering into or through a natural orifice
+W44A	0	Battery entering into or through a natural orifice
+W44A0	0	Battery unspecified, entering into or through a natural orifice
+W44A0XA	1	Battery unspecified, entering into or through a natural orifice, initial encounter
+W44A0XD	1	Battery unspecified, entering into or through a natural orifice, subsequent encounter
+W44A0XS	1	Battery unspecified, entering into or through a natural orifice, sequela
+W44A1	0	Button battery entering into or through a natural orifice
+W44A1XA	1	Button battery entering into or through a natural orifice, initial encounter
+W44A1XD	1	Button battery entering into or through a natural orifice, subsequent encounter
+W44A1XS	1	Button battery entering into or through a natural orifice, sequela
+W44A9	0	Other batteries entering into or through a natural orifice
+W44A9XA	1	Other batteries entering into or through a natural orifice, initial encounter
+W44A9XD	1	Other batteries entering into or through a natural orifice, subsequent encounter
+W44A9XS	1	Other batteries entering into or through a natural orifice, sequela
+W44B	0	Plastic entering into or through a natural orifice
+W44B0	0	Plastic object unspecified, entering into or through a natural orifice
+W44B0XA	1	Plastic object unspecified, entering into or through a natural orifice, initial encounter
+W44B0XD	1	Plastic object unspecified, entering into or through a natural orifice, subsequent encounter
+W44B0XS	1	Plastic object unspecified, entering into or through a natural orifice, sequela
+W44B1	0	Plastic bead entering into or through a natural orifice
+W44B1XA	1	Plastic bead entering into or through a natural orifice, initial encounter
+W44B1XD	1	Plastic bead entering into or through a natural orifice, subsequent encounter
+W44B1XS	1	Plastic bead entering into or through a natural orifice, sequela
+W44B2	0	Plastic coin entering into or through a natural orifice
+W44B2XA	1	Plastic coin entering into or through a natural orifice, initial encounter
+W44B2XD	1	Plastic coin entering into or through a natural orifice, subsequent encounter
+W44B2XS	1	Plastic coin entering into or through a natural orifice, sequela
+W44B3	0	Plastic toy and toy part entering into or through a natural orifice
+W44B3XA	1	Plastic toy and toy part entering into or through a natural orifice, initial encounter
+W44B3XD	1	Plastic toy and toy part entering into or through a natural orifice, subsequent encounter
+W44B3XS	1	Plastic toy and toy part entering into or through a natural orifice, sequela
+W44B4	0	Plastic jewelry entering into or through a natural orifice
+W44B4XA	1	Plastic jewelry entering into or through a natural orifice, initial encounter
+W44B4XD	1	Plastic jewelry entering into or through a natural orifice, subsequent encounter
+W44B4XS	1	Plastic jewelry entering into or through a natural orifice, sequela
+W44B5	0	Plastic bottle entering into or through a natural orifice
+W44B5XA	1	Plastic bottle entering into or through a natural orifice, initial encounter
+W44B5XD	1	Plastic bottle entering into or through a natural orifice, subsequent encounter
+W44B5XS	1	Plastic bottle entering into or through a natural orifice, sequela
+W44B9	0	Other plastic object entering into or through a natural orifice
+W44B9XA	1	Other plastic object entering into or through a natural orifice, initial encounter
+W44B9XD	1	Other plastic object entering into or through a natural orifice, subsequent encounter
+W44B9XS	1	Other plastic object entering into or through a natural orifice, sequela
+W44C	0	Glass entering into or through a natural orifice
+W44C0	0	Glass unspecified, entering into or through a natural orifice
+W44C0XA	1	Glass unspecified, entering into or through a natural orifice, initial encounter
+W44C0XD	1	Glass unspecified, entering into or through a natural orifice, subsequent encounter
+W44C0XS	1	Glass unspecified, entering into or through a natural orifice, sequela
+W44C1	0	Sharp glass entering into or through a natural orifice
+W44C1XA	1	Sharp glass entering into or through a natural orifice, initial encounter
+W44C1XD	1	Sharp glass entering into or through a natural orifice, subsequent encounter
+W44C1XS	1	Sharp glass entering into or through a natural orifice, sequela
+W44C2	0	Intact glass entering into or through a natural orifice
+W44C2XA	1	Intact glass entering into or through a natural orifice, initial encounter
+W44C2XD	1	Intact glass entering into or through a natural orifice, subsequent encounter
+W44C2XS	1	Intact glass entering into or through a natural orifice, sequela
+W44D	0	Magnetic metal entering into or through a natural orifice
+W44D0	0	Magnetic metal object unspecified, entering into or through a natural orifice
+W44D0XA	1	Magnetic metal object unspecified, entering into or through a natural orifice, initial encounter
+W44D0XD	1	Magnetic metal object unspecified, entering into or through a natural orifice, subsequent encounter
+W44D0XS	1	Magnetic metal object unspecified, entering into or through a natural orifice, sequela
+W44D1	0	Magnetic metal bead entering into or through a natural orifice
+W44D1XA	1	Magnetic metal bead entering into or through a natural orifice, initial encounter
+W44D1XD	1	Magnetic metal bead entering into or through a natural orifice, subsequent encounter
+W44D1XS	1	Magnetic metal bead entering into or through a natural orifice, sequela
+W44D2	0	Magnetic metal coin entering into or through a natural orifice
+W44D2XA	1	Magnetic metal coin entering into or through a natural orifice, initial encounter
+W44D2XD	1	Magnetic metal coin entering into or through a natural orifice, subsequent encounter
+W44D2XS	1	Magnetic metal coin entering into or through a natural orifice, sequela
+W44D3	0	Magnetic metal toy entering into or through a natural orifice
+W44D3XA	1	Magnetic metal toy entering into or through a natural orifice, initial encounter
+W44D3XD	1	Magnetic metal toy entering into or through a natural orifice, subsequent encounter
+W44D3XS	1	Magnetic metal toy entering into or through a natural orifice, sequela
+W44D4	0	Magnetic metal jewelry entering into or through a natural orifice
+W44D4XA	1	Magnetic metal jewelry entering into or through a natural orifice, initial encounter
+W44D4XD	1	Magnetic metal jewelry entering into or through a natural orifice, subsequent encounter
+W44D4XS	1	Magnetic metal jewelry entering into or through a natural orifice, sequela
+W44D9	0	Other magnetic metal objects entering into or through a natural orifice
+W44D9XA	1	Other magnetic metal objects entering into or through a natural orifice, initial encounter
+W44D9XD	1	Other magnetic metal objects entering into or through a natural orifice, subsequent encounter
+W44D9XS	1	Other magnetic metal objects entering into or through a natural orifice, sequela
+W44E	0	Non-magnetic metal entering into or through a natural orifice
+W44E0	0	Non-magnetic metal object unspecified, entering into or through a natural orifice
+W44E0XA	1	Non-magnetic metal object unspecified, entering into or through a natural orifice, initial encounter
+W44E0XD	1	Non-magnetic metal object unspecified, entering into or through a natural orifice, subsequent encounter
+W44E0XS	1	Non-magnetic metal object unspecified, entering into or through a natural orifice, sequela
+W44E1	0	Non-magnetic metal bead entering into or through a natural orifice
+W44E1XA	1	Non-magnetic metal bead entering into or through a natural orifice, initial encounter
+W44E1XD	1	Non-magnetic metal bead entering into or through a natural orifice, subsequent encounter
+W44E1XS	1	Non-magnetic metal bead entering into or through a natural orifice, sequela
+W44E2	0	Non-magnetic metal coin entering into or through a natural orifice
+W44E2XA	1	Non-magnetic metal coin entering into or through a natural orifice, initial encounter
+W44E2XD	1	Non-magnetic metal coin entering into or through a natural orifice, subsequent encounter
+W44E2XS	1	Non-magnetic metal coin entering into or through a natural orifice, sequela
+W44E3	0	Non-magnetic metal toy entering into or through a natural orifice
+W44E3XA	1	Non-magnetic metal toy entering into or through a natural orifice, initial encounter
+W44E3XD	1	Non-magnetic metal toy entering into or through a natural orifice, subsequent encounter
+W44E3XS	1	Non-magnetic metal toy entering into or through a natural orifice, sequela
+W44E4	0	Non-magnetic metal jewelry entering into or through a natural orifice
+W44E4XA	1	Non-magnetic metal jewelry entering into or through a natural orifice, initial encounter
+W44E4XD	1	Non-magnetic metal jewelry entering into or through a natural orifice, subsequent encounter
+W44E4XS	1	Non-magnetic metal jewelry entering into or through a natural orifice, sequela
+W44E9	0	Other non-magnetic metal objects entering into or through a natural orifice
+W44E9XA	1	Other non-magnetic metal objects entering into or through a natural orifice, initial encounter
+W44E9XD	1	Other non-magnetic metal objects entering into or through a natural orifice, subsequent encounter
+W44E9XS	1	Other non-magnetic metal objects entering into or through a natural orifice, sequela
+W44F	0	Objects of natural or organic material entering into or through a natural orifice
+W44F0	0	Objects of natural or organic material unspecified, entering into or through a natural orifice
+W44F0XA	1	Objects of natural or organic material unspecified, entering into or through a natural orifice, initial encounter
+W44F0XD	1	Objects of natural or organic material unspecified, entering into or through a natural orifice, subsequent encounter
+W44F0XS	1	Objects of natural or organic material unspecified, entering into or through a natural orifice, sequela
+W44F1	0	Bezoar entering into or through a natural orifice
+W44F1XA	1	Bezoar entering into or through a natural orifice, initial encounter
+W44F1XD	1	Bezoar entering into or through a natural orifice, subsequent encounter
+W44F1XS	1	Bezoar entering into or through a natural orifice, sequela
+W44F2	0	Rubber band entering into or through a natural orifice
+W44F2XA	1	Rubber band entering into or through a natural orifice, initial encounter
+W44F2XD	1	Rubber band entering into or through a natural orifice, subsequent encounter
+W44F2XS	1	Rubber band entering into or through a natural orifice, sequela
+W44F3	0	Food entering into or through a natural orifice
+W44F3XA	1	Food entering into or through a natural orifice, initial encounter
+W44F3XD	1	Food entering into or through a natural orifice, subsequent encounter
+W44F3XS	1	Food entering into or through a natural orifice, sequela
+W44F4	0	Insect entering into or through a natural orifice
+W44F4XA	1	Insect entering into or through a natural orifice, initial encounter
+W44F4XD	1	Insect entering into or through a natural orifice, subsequent encounter
+W44F4XS	1	Insect entering into or through a natural orifice, sequela
+W44F9	0	Other object of natural or organic material, entering into or through a natural orifice
+W44F9XA	1	Other object of natural or organic material, entering into or through a natural orifice, initial encounter
+W44F9XD	1	Other object of natural or organic material, entering into or through a natural orifice, subsequent encounter
+W44F9XS	1	Other object of natural or organic material, entering into or through a natural orifice, sequela
+W44G	0	Other non-organic objects entering into or through a natural orifice
+W44G0	0	Other non-organic objects unspecified, entering into or through a natural orifice
+W44G0XA	1	Other non-organic objects unspecified, entering into or through a natural orifice, initial encounter
+W44G0XD	1	Other non-organic objects unspecified, entering into or through a natural orifice, subsequent encounter
+W44G0XS	1	Other non-organic objects unspecified, entering into or through a natural orifice, sequela
+W44G1	0	Audio device entering into or through a natural orifice
+W44G1XA	1	Audio device entering into or through a natural orifice, initial encounter
+W44G1XD	1	Audio device entering into or through a natural orifice, subsequent encounter
+W44G1XS	1	Audio device entering into or through a natural orifice, sequela
+W44G2	0	Combination metal and plastic toy and toy part entering into or through natural orifice
+W44G2XA	1	Combination metal and plastic toy and toy part entering into or through natural orifice, initial encounter
+W44G2XD	1	Combination metal and plastic toy and toy part entering into or through natural orifice, subsequent encounter
+W44G2XS	1	Combination metal and plastic toy and toy part entering into or through natural orifice, sequela
+W44G3	0	Combination metal and plastic jewelry entering into or through a natural orifice
+W44G3XA	1	Combination metal and plastic jewelry entering into or through a natural orifice, initial encounter
+W44G3XD	1	Combination metal and plastic jewelry entering into or through a natural orifice, subsequent encounter
+W44G3XS	1	Combination metal and plastic jewelry entering into or through a natural orifice, sequela
+W44G9	0	Other non-organic objects entering into or through a natural orifice
+W44G9XA	1	Other non-organic objects entering into or through a natural orifice, initial encounter
+W44G9XD	1	Other non-organic objects entering into or through a natural orifice, subsequent encounter
+W44G9XS	1	Other non-organic objects entering into or through a natural orifice, sequela
+W44H	0	Other sharp object entering into or through a natural orifice
+W44H0	0	Other sharp object unspecified, entering into or through a natural orifice
+W44H0XA	1	Other sharp object unspecified, entering into or through a natural orifice, initial encounter
+W44H0XD	1	Other sharp object unspecified, entering into or through a natural orifice, subsequent encounter
+W44H0XS	1	Other sharp object unspecified, entering into or through a natural orifice, sequela
+W44H1	0	Needle entering into or through a natural orifice
+W44H1XA	1	Needle entering into or through a natural orifice, initial encounter
+W44H1XD	1	Needle entering into or through a natural orifice, subsequent encounter
+W44H1XS	1	Needle entering into or through a natural orifice, sequela
+W44H2	0	Knife, sword or dagger entering into or through a natural orifice
+W44H2XA	1	Knife, sword or dagger entering into or through a natural orifice, initial encounter
+W44H2XD	1	Knife, sword or dagger entering into or through a natural orifice, subsequent encounter
+W44H2XS	1	Knife, sword or dagger entering into or through a natural orifice, sequela
+W44H9	0	Other sharp object entering into or through a natural orifice
+W44H9XA	1	Other sharp object entering into or through a natural orifice, initial encounter
+W44H9XD	1	Other sharp object entering into or through a natural orifice, subsequent encounter
+W44H9XS	1	Other sharp object entering into or through a natural orifice, sequela
+W448	0	Other foreign body entering into or through a natural orifice
+W448XXA	1	Other foreign body entering into or through a natural orifice, initial encounter
+W448XXD	1	Other foreign body entering into or through a natural orifice, subsequent encounter
+W448XXS	1	Other foreign body entering into or through a natural orifice, sequela
+W449	0	Unspecified foreign body entering into or through a natural orifice
+W449XXA	1	Unspecified foreign body entering into or through a natural orifice, initial encounter
+W449XXD	1	Unspecified foreign body entering into or through a natural orifice, subsequent encounter
+W449XXS	1	Unspecified foreign body entering into or through a natural orifice, sequela
+W45	0	Foreign body or object entering through skin
+W450	0	Nail entering through skin
+W450XXA	1	Nail entering through skin, initial encounter
+W450XXD	1	Nail entering through skin, subsequent encounter
+W450XXS	1	Nail entering through skin, sequela
+W453	0	Fishing hook entering through skin
+W453XXA	1	Fishing hook entering through skin, initial encounter
+W453XXD	1	Fishing hook entering through skin, subsequent encounter
+W453XXS	1	Fishing hook entering through skin, sequela
+W458	0	Other foreign body or object entering through skin
+W458XXA	1	Other foreign body or object entering through skin, initial encounter
+W458XXD	1	Other foreign body or object entering through skin, subsequent encounter
+W458XXS	1	Other foreign body or object entering through skin, sequela
+W46	0	Contact with hypodermic needle
+W460	0	Contact with hypodermic needle
+W460XXA	1	Contact with hypodermic needle, initial encounter
+W460XXD	1	Contact with hypodermic needle, subsequent encounter
+W460XXS	1	Contact with hypodermic needle, sequela
+W461	0	Contact with contaminated hypodermic needle
+W461XXA	1	Contact with contaminated hypodermic needle, initial encounter
+W461XXD	1	Contact with contaminated hypodermic needle, subsequent encounter
+W461XXS	1	Contact with contaminated hypodermic needle, sequela
+W49	0	Exposure to other inanimate mechanical forces
+W490	0	Item causing external constriction
+W4901	0	Hair causing external constriction
+W4901XA	1	Hair causing external constriction, initial encounter
+W4901XD	1	Hair causing external constriction, subsequent encounter
+W4901XS	1	Hair causing external constriction, sequela
+W4902	0	String or thread causing external constriction
+W4902XA	1	String or thread causing external constriction, initial encounter
+W4902XD	1	String or thread causing external constriction, subsequent encounter
+W4902XS	1	String or thread causing external constriction, sequela
+W4903	0	Rubber band causing external constriction
+W4903XA	1	Rubber band causing external constriction, initial encounter
+W4903XD	1	Rubber band causing external constriction, subsequent encounter
+W4903XS	1	Rubber band causing external constriction, sequela
+W4904	0	Ring or other jewelry causing external constriction
+W4904XA	1	Ring or other jewelry causing external constriction, initial encounter
+W4904XD	1	Ring or other jewelry causing external constriction, subsequent encounter
+W4904XS	1	Ring or other jewelry causing external constriction, sequela
+W4909	0	Other specified item causing external constriction
+W4909XA	1	Other specified item causing external constriction, initial encounter
+W4909XD	1	Other specified item causing external constriction, subsequent encounter
+W4909XS	1	Other specified item causing external constriction, sequela
+W499	0	Exposure to other inanimate mechanical forces
+W499XXA	1	Exposure to other inanimate mechanical forces, initial encounter
+W499XXD	1	Exposure to other inanimate mechanical forces, subsequent encounter
+W499XXS	1	Exposure to other inanimate mechanical forces, sequela
+W50	0	Accidental hit, strike, kick, twist, bite or scratch by another person
+W500	0	Accidental hit or strike by another person
+W500XXA	1	Accidental hit or strike by another person, initial encounter
+W500XXD	1	Accidental hit or strike by another person, subsequent encounter
+W500XXS	1	Accidental hit or strike by another person, sequela
+W501	0	Accidental kick by another person
+W501XXA	1	Accidental kick by another person, initial encounter
+W501XXD	1	Accidental kick by another person, subsequent encounter
+W501XXS	1	Accidental kick by another person, sequela
+W502	0	Accidental twist by another person
+W502XXA	1	Accidental twist by another person, initial encounter
+W502XXD	1	Accidental twist by another person, subsequent encounter
+W502XXS	1	Accidental twist by another person, sequela
+W503	0	Accidental bite by another person
+W503XXA	1	Accidental bite by another person, initial encounter
+W503XXD	1	Accidental bite by another person, subsequent encounter
+W503XXS	1	Accidental bite by another person, sequela
+W504	0	Accidental scratch by another person
+W504XXA	1	Accidental scratch by another person, initial encounter
+W504XXD	1	Accidental scratch by another person, subsequent encounter
+W504XXS	1	Accidental scratch by another person, sequela
+W51	0	Accidental striking against or bumped into by another person
+W51XXXA	1	Accidental striking against or bumped into by another person, initial encounter
+W51XXXD	1	Accidental striking against or bumped into by another person, subsequent encounter
+W51XXXS	1	Accidental striking against or bumped into by another person, sequela
+W52	0	Crushed, pushed or stepped on by crowd or human stampede
+W52XXXA	1	Crushed, pushed or stepped on by crowd or human stampede, initial encounter
+W52XXXD	1	Crushed, pushed or stepped on by crowd or human stampede, subsequent encounter
+W52XXXS	1	Crushed, pushed or stepped on by crowd or human stampede, sequela
+W53	0	Contact with rodent
+W530	0	Contact with mouse
+W5301	0	Bitten by mouse
+W5301XA	1	Bitten by mouse, initial encounter
+W5301XD	1	Bitten by mouse, subsequent encounter
+W5301XS	1	Bitten by mouse, sequela
+W5309	0	Other contact with mouse
+W5309XA	1	Other contact with mouse, initial encounter
+W5309XD	1	Other contact with mouse, subsequent encounter
+W5309XS	1	Other contact with mouse, sequela
+W531	0	Contact with rat
+W5311	0	Bitten by rat
+W5311XA	1	Bitten by rat, initial encounter
+W5311XD	1	Bitten by rat, subsequent encounter
+W5311XS	1	Bitten by rat, sequela
+W5319	0	Other contact with rat
+W5319XA	1	Other contact with rat, initial encounter
+W5319XD	1	Other contact with rat, subsequent encounter
+W5319XS	1	Other contact with rat, sequela
+W532	0	Contact with squirrel
+W5321	0	Bitten by squirrel
+W5321XA	1	Bitten by squirrel, initial encounter
+W5321XD	1	Bitten by squirrel, subsequent encounter
+W5321XS	1	Bitten by squirrel, sequela
+W5329	0	Other contact with squirrel
+W5329XA	1	Other contact with squirrel, initial encounter
+W5329XD	1	Other contact with squirrel, subsequent encounter
+W5329XS	1	Other contact with squirrel, sequela
+W538	0	Contact with other rodent
+W5381	0	Bitten by other rodent
+W5381XA	1	Bitten by other rodent, initial encounter
+W5381XD	1	Bitten by other rodent, subsequent encounter
+W5381XS	1	Bitten by other rodent, sequela
+W5389	0	Other contact with other rodent
+W5389XA	1	Other contact with other rodent, initial encounter
+W5389XD	1	Other contact with other rodent, subsequent encounter
+W5389XS	1	Other contact with other rodent, sequela
+W54	0	Contact with dog
+W540	0	Bitten by dog
+W540XXA	1	Bitten by dog, initial encounter
+W540XXD	1	Bitten by dog, subsequent encounter
+W540XXS	1	Bitten by dog, sequela
+W541	0	Struck by dog
+W541XXA	1	Struck by dog, initial encounter
+W541XXD	1	Struck by dog, subsequent encounter
+W541XXS	1	Struck by dog, sequela
+W548	0	Other contact with dog
+W548XXA	1	Other contact with dog, initial encounter
+W548XXD	1	Other contact with dog, subsequent encounter
+W548XXS	1	Other contact with dog, sequela
+W55	0	Contact with other mammals
+W550	0	Contact with cat
+W5501	0	Bitten by cat
+W5501XA	1	Bitten by cat, initial encounter
+W5501XD	1	Bitten by cat, subsequent encounter
+W5501XS	1	Bitten by cat, sequela
+W5503	0	Scratched by cat
+W5503XA	1	Scratched by cat, initial encounter
+W5503XD	1	Scratched by cat, subsequent encounter
+W5503XS	1	Scratched by cat, sequela
+W5509	0	Other contact with cat
+W5509XA	1	Other contact with cat, initial encounter
+W5509XD	1	Other contact with cat, subsequent encounter
+W5509XS	1	Other contact with cat, sequela
+W551	0	Contact with horse
+W5511	0	Bitten by horse
+W5511XA	1	Bitten by horse, initial encounter
+W5511XD	1	Bitten by horse, subsequent encounter
+W5511XS	1	Bitten by horse, sequela
+W5512	0	Struck by horse
+W5512XA	1	Struck by horse, initial encounter
+W5512XD	1	Struck by horse, subsequent encounter
+W5512XS	1	Struck by horse, sequela
+W5519	0	Other contact with horse
+W5519XA	1	Other contact with horse, initial encounter
+W5519XD	1	Other contact with horse, subsequent encounter
+W5519XS	1	Other contact with horse, sequela
+W552	0	Contact with cow
+W5521	0	Bitten by cow
+W5521XA	1	Bitten by cow, initial encounter
+W5521XD	1	Bitten by cow, subsequent encounter
+W5521XS	1	Bitten by cow, sequela
+W5522	0	Struck by cow
+W5522XA	1	Struck by cow, initial encounter
+W5522XD	1	Struck by cow, subsequent encounter
+W5522XS	1	Struck by cow, sequela
+W5529	0	Other contact with cow
+W5529XA	1	Other contact with cow, initial encounter
+W5529XD	1	Other contact with cow, subsequent encounter
+W5529XS	1	Other contact with cow, sequela
+W553	0	Contact with other hoof stock
+W5531	0	Bitten by other hoof stock
+W5531XA	1	Bitten by other hoof stock, initial encounter
+W5531XD	1	Bitten by other hoof stock, subsequent encounter
+W5531XS	1	Bitten by other hoof stock, sequela
+W5532	0	Struck by other hoof stock
+W5532XA	1	Struck by other hoof stock, initial encounter
+W5532XD	1	Struck by other hoof stock, subsequent encounter
+W5532XS	1	Struck by other hoof stock, sequela
+W5539	0	Other contact with other hoof stock
+W5539XA	1	Other contact with other hoof stock, initial encounter
+W5539XD	1	Other contact with other hoof stock, subsequent encounter
+W5539XS	1	Other contact with other hoof stock, sequela
+W554	0	Contact with pig
+W5541	0	Bitten by pig
+W5541XA	1	Bitten by pig, initial encounter
+W5541XD	1	Bitten by pig, subsequent encounter
+W5541XS	1	Bitten by pig, sequela
+W5542	0	Struck by pig
+W5542XA	1	Struck by pig, initial encounter
+W5542XD	1	Struck by pig, subsequent encounter
+W5542XS	1	Struck by pig, sequela
+W5549	0	Other contact with pig
+W5549XA	1	Other contact with pig, initial encounter
+W5549XD	1	Other contact with pig, subsequent encounter
+W5549XS	1	Other contact with pig, sequela
+W555	0	Contact with raccoon
+W5551	0	Bitten by raccoon
+W5551XA	1	Bitten by raccoon, initial encounter
+W5551XD	1	Bitten by raccoon, subsequent encounter
+W5551XS	1	Bitten by raccoon, sequela
+W5552	0	Struck by raccoon
+W5552XA	1	Struck by raccoon, initial encounter
+W5552XD	1	Struck by raccoon, subsequent encounter
+W5552XS	1	Struck by raccoon, sequela
+W5559	0	Other contact with raccoon
+W5559XA	1	Other contact with raccoon, initial encounter
+W5559XD	1	Other contact with raccoon, subsequent encounter
+W5559XS	1	Other contact with raccoon, sequela
+W558	0	Contact with other mammals
+W5581	0	Bitten by other mammals
+W5581XA	1	Bitten by other mammals, initial encounter
+W5581XD	1	Bitten by other mammals, subsequent encounter
+W5581XS	1	Bitten by other mammals, sequela
+W5582	0	Struck by other mammals
+W5582XA	1	Struck by other mammals, initial encounter
+W5582XD	1	Struck by other mammals, subsequent encounter
+W5582XS	1	Struck by other mammals, sequela
+W5589	0	Other contact with other mammals
+W5589XA	1	Other contact with other mammals, initial encounter
+W5589XD	1	Other contact with other mammals, subsequent encounter
+W5589XS	1	Other contact with other mammals, sequela
+W56	0	Contact with nonvenomous marine animal
+W560	0	Contact with dolphin
+W5601	0	Bitten by dolphin
+W5601XA	1	Bitten by dolphin, initial encounter
+W5601XD	1	Bitten by dolphin, subsequent encounter
+W5601XS	1	Bitten by dolphin, sequela
+W5602	0	Struck by dolphin
+W5602XA	1	Struck by dolphin, initial encounter
+W5602XD	1	Struck by dolphin, subsequent encounter
+W5602XS	1	Struck by dolphin, sequela
+W5609	0	Other contact with dolphin
+W5609XA	1	Other contact with dolphin, initial encounter
+W5609XD	1	Other contact with dolphin, subsequent encounter
+W5609XS	1	Other contact with dolphin, sequela
+W561	0	Contact with sea lion
+W5611	0	Bitten by sea lion
+W5611XA	1	Bitten by sea lion, initial encounter
+W5611XD	1	Bitten by sea lion, subsequent encounter
+W5611XS	1	Bitten by sea lion, sequela
+W5612	0	Struck by sea lion
+W5612XA	1	Struck by sea lion, initial encounter
+W5612XD	1	Struck by sea lion, subsequent encounter
+W5612XS	1	Struck by sea lion, sequela
+W5619	0	Other contact with sea lion
+W5619XA	1	Other contact with sea lion, initial encounter
+W5619XD	1	Other contact with sea lion, subsequent encounter
+W5619XS	1	Other contact with sea lion, sequela
+W562	0	Contact with orca
+W5621	0	Bitten by orca
+W5621XA	1	Bitten by orca, initial encounter
+W5621XD	1	Bitten by orca, subsequent encounter
+W5621XS	1	Bitten by orca, sequela
+W5622	0	Struck by orca
+W5622XA	1	Struck by orca, initial encounter
+W5622XD	1	Struck by orca, subsequent encounter
+W5622XS	1	Struck by orca, sequela
+W5629	0	Other contact with orca
+W5629XA	1	Other contact with orca, initial encounter
+W5629XD	1	Other contact with orca, subsequent encounter
+W5629XS	1	Other contact with orca, sequela
+W563	0	Contact with other marine mammals
+W5631	0	Bitten by other marine mammals
+W5631XA	1	Bitten by other marine mammals, initial encounter
+W5631XD	1	Bitten by other marine mammals, subsequent encounter
+W5631XS	1	Bitten by other marine mammals, sequela
+W5632	0	Struck by other marine mammals
+W5632XA	1	Struck by other marine mammals, initial encounter
+W5632XD	1	Struck by other marine mammals, subsequent encounter
+W5632XS	1	Struck by other marine mammals, sequela
+W5639	0	Other contact with other marine mammals
+W5639XA	1	Other contact with other marine mammals, initial encounter
+W5639XD	1	Other contact with other marine mammals, subsequent encounter
+W5639XS	1	Other contact with other marine mammals, sequela
+W564	0	Contact with shark
+W5641	0	Bitten by shark
+W5641XA	1	Bitten by shark, initial encounter
+W5641XD	1	Bitten by shark, subsequent encounter
+W5641XS	1	Bitten by shark, sequela
+W5642	0	Struck by shark
+W5642XA	1	Struck by shark, initial encounter
+W5642XD	1	Struck by shark, subsequent encounter
+W5642XS	1	Struck by shark, sequela
+W5649	0	Other contact with shark
+W5649XA	1	Other contact with shark, initial encounter
+W5649XD	1	Other contact with shark, subsequent encounter
+W5649XS	1	Other contact with shark, sequela
+W565	0	Contact with other fish
+W5651	0	Bitten by other fish
+W5651XA	1	Bitten by other fish, initial encounter
+W5651XD	1	Bitten by other fish, subsequent encounter
+W5651XS	1	Bitten by other fish, sequela
+W5652	0	Struck by other fish
+W5652XA	1	Struck by other fish, initial encounter
+W5652XD	1	Struck by other fish, subsequent encounter
+W5652XS	1	Struck by other fish, sequela
+W5659	0	Other contact with other fish
+W5659XA	1	Other contact with other fish, initial encounter
+W5659XD	1	Other contact with other fish, subsequent encounter
+W5659XS	1	Other contact with other fish, sequela
+W568	0	Contact with other nonvenomous marine animals
+W5681	0	Bitten by other nonvenomous marine animals
+W5681XA	1	Bitten by other nonvenomous marine animals, initial encounter
+W5681XD	1	Bitten by other nonvenomous marine animals, subsequent encounter
+W5681XS	1	Bitten by other nonvenomous marine animals, sequela
+W5682	0	Struck by other nonvenomous marine animals
+W5682XA	1	Struck by other nonvenomous marine animals, initial encounter
+W5682XD	1	Struck by other nonvenomous marine animals, subsequent encounter
+W5682XS	1	Struck by other nonvenomous marine animals, sequela
+W5689	0	Other contact with other nonvenomous marine animals
+W5689XA	1	Other contact with other nonvenomous marine animals, initial encounter
+W5689XD	1	Other contact with other nonvenomous marine animals, subsequent encounter
+W5689XS	1	Other contact with other nonvenomous marine animals, sequela
+W57	0	Bitten or stung by nonvenomous insect and other nonvenomous arthropods
+W57XXXA	1	Bitten or stung by nonvenomous insect and other nonvenomous arthropods, initial encounter
+W57XXXD	1	Bitten or stung by nonvenomous insect and other nonvenomous arthropods, subsequent encounter
+W57XXXS	1	Bitten or stung by nonvenomous insect and other nonvenomous arthropods, sequela
+W58	0	Contact with crocodile or alligator
+W580	0	Contact with alligator
+W5801	0	Bitten by alligator
+W5801XA	1	Bitten by alligator, initial encounter
+W5801XD	1	Bitten by alligator, subsequent encounter
+W5801XS	1	Bitten by alligator, sequela
+W5802	0	Struck by alligator
+W5802XA	1	Struck by alligator, initial encounter
+W5802XD	1	Struck by alligator, subsequent encounter
+W5802XS	1	Struck by alligator, sequela
+W5803	0	Crushed by alligator
+W5803XA	1	Crushed by alligator, initial encounter
+W5803XD	1	Crushed by alligator, subsequent encounter
+W5803XS	1	Crushed by alligator, sequela
+W5809	0	Other contact with alligator
+W5809XA	1	Other contact with alligator, initial encounter
+W5809XD	1	Other contact with alligator, subsequent encounter
+W5809XS	1	Other contact with alligator, sequela
+W581	0	Contact with crocodile
+W5811	0	Bitten by crocodile
+W5811XA	1	Bitten by crocodile, initial encounter
+W5811XD	1	Bitten by crocodile, subsequent encounter
+W5811XS	1	Bitten by crocodile, sequela
+W5812	0	Struck by crocodile
+W5812XA	1	Struck by crocodile, initial encounter
+W5812XD	1	Struck by crocodile, subsequent encounter
+W5812XS	1	Struck by crocodile, sequela
+W5813	0	Crushed by crocodile
+W5813XA	1	Crushed by crocodile, initial encounter
+W5813XD	1	Crushed by crocodile, subsequent encounter
+W5813XS	1	Crushed by crocodile, sequela
+W5819	0	Other contact with crocodile
+W5819XA	1	Other contact with crocodile, initial encounter
+W5819XD	1	Other contact with crocodile, subsequent encounter
+W5819XS	1	Other contact with crocodile, sequela
+W59	0	Contact with other nonvenomous reptiles
+W590	0	Contact with nonvenomous lizards
+W5901	0	Bitten by nonvenomous lizards
+W5901XA	1	Bitten by nonvenomous lizards, initial encounter
+W5901XD	1	Bitten by nonvenomous lizards, subsequent encounter
+W5901XS	1	Bitten by nonvenomous lizards, sequela
+W5902	0	Struck by nonvenomous lizards
+W5902XA	1	Struck by nonvenomous lizards, initial encounter
+W5902XD	1	Struck by nonvenomous lizards, subsequent encounter
+W5902XS	1	Struck by nonvenomous lizards, sequela
+W5909	0	Other contact with nonvenomous lizards
+W5909XA	1	Other contact with nonvenomous lizards, initial encounter
+W5909XD	1	Other contact with nonvenomous lizards, subsequent encounter
+W5909XS	1	Other contact with nonvenomous lizards, sequela
+W591	0	Contact with nonvenomous snakes
+W5911	0	Bitten by nonvenomous snake
+W5911XA	1	Bitten by nonvenomous snake, initial encounter
+W5911XD	1	Bitten by nonvenomous snake, subsequent encounter
+W5911XS	1	Bitten by nonvenomous snake, sequela
+W5912	0	Struck by nonvenomous snake
+W5912XA	1	Struck by nonvenomous snake, initial encounter
+W5912XD	1	Struck by nonvenomous snake, subsequent encounter
+W5912XS	1	Struck by nonvenomous snake, sequela
+W5913	0	Crushed by nonvenomous snake
+W5913XA	1	Crushed by nonvenomous snake, initial encounter
+W5913XD	1	Crushed by nonvenomous snake, subsequent encounter
+W5913XS	1	Crushed by nonvenomous snake, sequela
+W5919	0	Other contact with nonvenomous snake
+W5919XA	1	Other contact with nonvenomous snake, initial encounter
+W5919XD	1	Other contact with nonvenomous snake, subsequent encounter
+W5919XS	1	Other contact with nonvenomous snake, sequela
+W592	0	Contact with turtles
+W5921	0	Bitten by turtle
+W5921XA	1	Bitten by turtle, initial encounter
+W5921XD	1	Bitten by turtle, subsequent encounter
+W5921XS	1	Bitten by turtle, sequela
+W5922	0	Struck by turtle
+W5922XA	1	Struck by turtle, initial encounter
+W5922XD	1	Struck by turtle, subsequent encounter
+W5922XS	1	Struck by turtle, sequela
+W5929	0	Other contact with turtle
+W5929XA	1	Other contact with turtle, initial encounter
+W5929XD	1	Other contact with turtle, subsequent encounter
+W5929XS	1	Other contact with turtle, sequela
+W598	0	Contact with other nonvenomous reptiles
+W5981	0	Bitten by other nonvenomous reptiles
+W5981XA	1	Bitten by other nonvenomous reptiles, initial encounter
+W5981XD	1	Bitten by other nonvenomous reptiles, subsequent encounter
+W5981XS	1	Bitten by other nonvenomous reptiles, sequela
+W5982	0	Struck by other nonvenomous reptiles
+W5982XA	1	Struck by other nonvenomous reptiles, initial encounter
+W5982XD	1	Struck by other nonvenomous reptiles, subsequent encounter
+W5982XS	1	Struck by other nonvenomous reptiles, sequela
+W5983	0	Crushed by other nonvenomous reptiles
+W5983XA	1	Crushed by other nonvenomous reptiles, initial encounter
+W5983XD	1	Crushed by other nonvenomous reptiles, subsequent encounter
+W5983XS	1	Crushed by other nonvenomous reptiles, sequela
+W5989	0	Other contact with other nonvenomous reptiles
+W5989XA	1	Other contact with other nonvenomous reptiles, initial encounter
+W5989XD	1	Other contact with other nonvenomous reptiles, subsequent encounter
+W5989XS	1	Other contact with other nonvenomous reptiles, sequela
+W60	0	Contact with nonvenomous plant thorns and spines and sharp leaves
+W60XXXA	1	Contact with nonvenomous plant thorns and spines and sharp leaves, initial encounter
+W60XXXD	1	Contact with nonvenomous plant thorns and spines and sharp leaves, subsequent encounter
+W60XXXS	1	Contact with nonvenomous plant thorns and spines and sharp leaves, sequela
+W61	0	Contact with birds (domestic) (wild)
+W610	0	Contact with parrot
+W6101	0	Bitten by parrot
+W6101XA	1	Bitten by parrot, initial encounter
+W6101XD	1	Bitten by parrot, subsequent encounter
+W6101XS	1	Bitten by parrot, sequela
+W6102	0	Struck by parrot
+W6102XA	1	Struck by parrot, initial encounter
+W6102XD	1	Struck by parrot, subsequent encounter
+W6102XS	1	Struck by parrot, sequela
+W6109	0	Other contact with parrot
+W6109XA	1	Other contact with parrot, initial encounter
+W6109XD	1	Other contact with parrot, subsequent encounter
+W6109XS	1	Other contact with parrot, sequela
+W611	0	Contact with macaw
+W6111	0	Bitten by macaw
+W6111XA	1	Bitten by macaw, initial encounter
+W6111XD	1	Bitten by macaw, subsequent encounter
+W6111XS	1	Bitten by macaw, sequela
+W6112	0	Struck by macaw
+W6112XA	1	Struck by macaw, initial encounter
+W6112XD	1	Struck by macaw, subsequent encounter
+W6112XS	1	Struck by macaw, sequela
+W6119	0	Other contact with macaw
+W6119XA	1	Other contact with macaw, initial encounter
+W6119XD	1	Other contact with macaw, subsequent encounter
+W6119XS	1	Other contact with macaw, sequela
+W612	0	Contact with other psittacines
+W6121	0	Bitten by other psittacines
+W6121XA	1	Bitten by other psittacines, initial encounter
+W6121XD	1	Bitten by other psittacines, subsequent encounter
+W6121XS	1	Bitten by other psittacines, sequela
+W6122	0	Struck by other psittacines
+W6122XA	1	Struck by other psittacines, initial encounter
+W6122XD	1	Struck by other psittacines, subsequent encounter
+W6122XS	1	Struck by other psittacines, sequela
+W6129	0	Other contact with other psittacines
+W6129XA	1	Other contact with other psittacines, initial encounter
+W6129XD	1	Other contact with other psittacines, subsequent encounter
+W6129XS	1	Other contact with other psittacines, sequela
+W613	0	Contact with chicken
+W6132	0	Struck by chicken
+W6132XA	1	Struck by chicken, initial encounter
+W6132XD	1	Struck by chicken, subsequent encounter
+W6132XS	1	Struck by chicken, sequela
+W6133	0	Pecked by chicken
+W6133XA	1	Pecked by chicken, initial encounter
+W6133XD	1	Pecked by chicken, subsequent encounter
+W6133XS	1	Pecked by chicken, sequela
+W6139	0	Other contact with chicken
+W6139XA	1	Other contact with chicken, initial encounter
+W6139XD	1	Other contact with chicken, subsequent encounter
+W6139XS	1	Other contact with chicken, sequela
+W614	0	Contact with turkey
+W6142	0	Struck by turkey
+W6142XA	1	Struck by turkey, initial encounter
+W6142XD	1	Struck by turkey, subsequent encounter
+W6142XS	1	Struck by turkey, sequela
+W6143	0	Pecked by turkey
+W6143XA	1	Pecked by turkey, initial encounter
+W6143XD	1	Pecked by turkey, subsequent encounter
+W6143XS	1	Pecked by turkey, sequela
+W6149	0	Other contact with turkey
+W6149XA	1	Other contact with turkey, initial encounter
+W6149XD	1	Other contact with turkey, subsequent encounter
+W6149XS	1	Other contact with turkey, sequela
+W615	0	Contact with goose
+W6151	0	Bitten by goose
+W6151XA	1	Bitten by goose, initial encounter
+W6151XD	1	Bitten by goose, subsequent encounter
+W6151XS	1	Bitten by goose, sequela
+W6152	0	Struck by goose
+W6152XA	1	Struck by goose, initial encounter
+W6152XD	1	Struck by goose, subsequent encounter
+W6152XS	1	Struck by goose, sequela
+W6159	0	Other contact with goose
+W6159XA	1	Other contact with goose, initial encounter
+W6159XD	1	Other contact with goose, subsequent encounter
+W6159XS	1	Other contact with goose, sequela
+W616	0	Contact with duck
+W6161	0	Bitten by duck
+W6161XA	1	Bitten by duck, initial encounter
+W6161XD	1	Bitten by duck, subsequent encounter
+W6161XS	1	Bitten by duck, sequela
+W6162	0	Struck by duck
+W6162XA	1	Struck by duck, initial encounter
+W6162XD	1	Struck by duck, subsequent encounter
+W6162XS	1	Struck by duck, sequela
+W6169	0	Other contact with duck
+W6169XA	1	Other contact with duck, initial encounter
+W6169XD	1	Other contact with duck, subsequent encounter
+W6169XS	1	Other contact with duck, sequela
+W619	0	Contact with other birds
+W6191	0	Bitten by other birds
+W6191XA	1	Bitten by other birds, initial encounter
+W6191XD	1	Bitten by other birds, subsequent encounter
+W6191XS	1	Bitten by other birds, sequela
+W6192	0	Struck by other birds
+W6192XA	1	Struck by other birds, initial encounter
+W6192XD	1	Struck by other birds, subsequent encounter
+W6192XS	1	Struck by other birds, sequela
+W6199	0	Other contact with other birds
+W6199XA	1	Other contact with other birds, initial encounter
+W6199XD	1	Other contact with other birds, subsequent encounter
+W6199XS	1	Other contact with other birds, sequela
+W62	0	Contact with nonvenomous amphibians
+W620	0	Contact with nonvenomous frogs
+W620XXA	1	Contact with nonvenomous frogs, initial encounter
+W620XXD	1	Contact with nonvenomous frogs, subsequent encounter
+W620XXS	1	Contact with nonvenomous frogs, sequela
+W621	0	Contact with nonvenomous toads
+W621XXA	1	Contact with nonvenomous toads, initial encounter
+W621XXD	1	Contact with nonvenomous toads, subsequent encounter
+W621XXS	1	Contact with nonvenomous toads, sequela
+W629	0	Contact with other nonvenomous amphibians
+W629XXA	1	Contact with other nonvenomous amphibians, initial encounter
+W629XXD	1	Contact with other nonvenomous amphibians, subsequent encounter
+W629XXS	1	Contact with other nonvenomous amphibians, sequela
+W64	0	Exposure to other animate mechanical forces
+W64XXXA	1	Exposure to other animate mechanical forces, initial encounter
+W64XXXD	1	Exposure to other animate mechanical forces, subsequent encounter
+W64XXXS	1	Exposure to other animate mechanical forces, sequela
+W65	0	Accidental drowning and submersion while in bath-tub
+W65XXXA	1	Accidental drowning and submersion while in bath-tub, initial encounter
+W65XXXD	1	Accidental drowning and submersion while in bath-tub, subsequent encounter
+W65XXXS	1	Accidental drowning and submersion while in bath-tub, sequela
+W67	0	Accidental drowning and submersion while in swimming-pool
+W67XXXA	1	Accidental drowning and submersion while in swimming-pool, initial encounter
+W67XXXD	1	Accidental drowning and submersion while in swimming-pool, subsequent encounter
+W67XXXS	1	Accidental drowning and submersion while in swimming-pool, sequela
+W69	0	Accidental drowning and submersion while in natural water
+W69XXXA	1	Accidental drowning and submersion while in natural water, initial encounter
+W69XXXD	1	Accidental drowning and submersion while in natural water, subsequent encounter
+W69XXXS	1	Accidental drowning and submersion while in natural water, sequela
+W73	0	Other specified cause of accidental non-transport drowning and submersion
+W73XXXA	1	Other specified cause of accidental non-transport drowning and submersion, initial encounter
+W73XXXD	1	Other specified cause of accidental non-transport drowning and submersion, subsequent encounter
+W73XXXS	1	Other specified cause of accidental non-transport drowning and submersion, sequela
+W74	0	Unspecified cause of accidental drowning and submersion
+W74XXXA	1	Unspecified cause of accidental drowning and submersion, initial encounter
+W74XXXD	1	Unspecified cause of accidental drowning and submersion, subsequent encounter
+W74XXXS	1	Unspecified cause of accidental drowning and submersion, sequela
+W85	0	Exposure to electric transmission lines
+W85XXXA	1	Exposure to electric transmission lines, initial encounter
+W85XXXD	1	Exposure to electric transmission lines, subsequent encounter
+W85XXXS	1	Exposure to electric transmission lines, sequela
+W86	0	Exposure to other specified electric current
+W860	0	Exposure to domestic wiring and appliances
+W860XXA	1	Exposure to domestic wiring and appliances, initial encounter
+W860XXD	1	Exposure to domestic wiring and appliances, subsequent encounter
+W860XXS	1	Exposure to domestic wiring and appliances, sequela
+W861	0	Exposure to industrial wiring, appliances and electrical machinery
+W861XXA	1	Exposure to industrial wiring, appliances and electrical machinery, initial encounter
+W861XXD	1	Exposure to industrial wiring, appliances and electrical machinery, subsequent encounter
+W861XXS	1	Exposure to industrial wiring, appliances and electrical machinery, sequela
+W868	0	Exposure to other electric current
+W868XXA	1	Exposure to other electric current, initial encounter
+W868XXD	1	Exposure to other electric current, subsequent encounter
+W868XXS	1	Exposure to other electric current, sequela
+W88	0	Exposure to ionizing radiation
+W880	0	Exposure to X-rays
+W880XXA	1	Exposure to X-rays, initial encounter
+W880XXD	1	Exposure to X-rays, subsequent encounter
+W880XXS	1	Exposure to X-rays, sequela
+W881	0	Exposure to radioactive isotopes
+W881XXA	1	Exposure to radioactive isotopes, initial encounter
+W881XXD	1	Exposure to radioactive isotopes, subsequent encounter
+W881XXS	1	Exposure to radioactive isotopes, sequela
+W888	0	Exposure to other ionizing radiation
+W888XXA	1	Exposure to other ionizing radiation, initial encounter
+W888XXD	1	Exposure to other ionizing radiation, subsequent encounter
+W888XXS	1	Exposure to other ionizing radiation, sequela
+W89	0	Exposure to man-made visible and ultraviolet light
+W890	0	Exposure to welding light (arc)
+W890XXA	1	Exposure to welding light (arc), initial encounter
+W890XXD	1	Exposure to welding light (arc), subsequent encounter
+W890XXS	1	Exposure to welding light (arc), sequela
+W891	0	Exposure to tanning bed
+W891XXA	1	Exposure to tanning bed, initial encounter
+W891XXD	1	Exposure to tanning bed, subsequent encounter
+W891XXS	1	Exposure to tanning bed, sequela
+W898	0	Exposure to other man-made visible and ultraviolet light
+W898XXA	1	Exposure to other man-made visible and ultraviolet light, initial encounter
+W898XXD	1	Exposure to other man-made visible and ultraviolet light, subsequent encounter
+W898XXS	1	Exposure to other man-made visible and ultraviolet light, sequela
+W899	0	Exposure to unspecified man-made visible and ultraviolet light
+W899XXA	1	Exposure to unspecified man-made visible and ultraviolet light, initial encounter
+W899XXD	1	Exposure to unspecified man-made visible and ultraviolet light, subsequent encounter
+W899XXS	1	Exposure to unspecified man-made visible and ultraviolet light, sequela
+W90	0	Exposure to other nonionizing radiation
+W900	0	Exposure to radiofrequency
+W900XXA	1	Exposure to radiofrequency, initial encounter
+W900XXD	1	Exposure to radiofrequency, subsequent encounter
+W900XXS	1	Exposure to radiofrequency, sequela
+W901	0	Exposure to infrared radiation
+W901XXA	1	Exposure to infrared radiation, initial encounter
+W901XXD	1	Exposure to infrared radiation, subsequent encounter
+W901XXS	1	Exposure to infrared radiation, sequela
+W902	0	Exposure to laser radiation
+W902XXA	1	Exposure to laser radiation, initial encounter
+W902XXD	1	Exposure to laser radiation, subsequent encounter
+W902XXS	1	Exposure to laser radiation, sequela
+W908	0	Exposure to other nonionizing radiation
+W908XXA	1	Exposure to other nonionizing radiation, initial encounter
+W908XXD	1	Exposure to other nonionizing radiation, subsequent encounter
+W908XXS	1	Exposure to other nonionizing radiation, sequela
+W92	0	Exposure to excessive heat of man-made origin
+W92XXXA	1	Exposure to excessive heat of man-made origin, initial encounter
+W92XXXD	1	Exposure to excessive heat of man-made origin, subsequent encounter
+W92XXXS	1	Exposure to excessive heat of man-made origin, sequela
+W93	0	Exposure to excessive cold of man-made origin
+W930	0	Contact with or inhalation of dry ice
+W9301	0	Contact with dry ice
+W9301XA	1	Contact with dry ice, initial encounter
+W9301XD	1	Contact with dry ice, subsequent encounter
+W9301XS	1	Contact with dry ice, sequela
+W9302	0	Inhalation of dry ice
+W9302XA	1	Inhalation of dry ice, initial encounter
+W9302XD	1	Inhalation of dry ice, subsequent encounter
+W9302XS	1	Inhalation of dry ice, sequela
+W931	0	Contact with or inhalation of liquid air
+W9311	0	Contact with liquid air
+W9311XA	1	Contact with liquid air, initial encounter
+W9311XD	1	Contact with liquid air, subsequent encounter
+W9311XS	1	Contact with liquid air, sequela
+W9312	0	Inhalation of liquid air
+W9312XA	1	Inhalation of liquid air, initial encounter
+W9312XD	1	Inhalation of liquid air, subsequent encounter
+W9312XS	1	Inhalation of liquid air, sequela
+W932	0	Prolonged exposure in deep freeze unit or refrigerator
+W932XXA	1	Prolonged exposure in deep freeze unit or refrigerator, initial encounter
+W932XXD	1	Prolonged exposure in deep freeze unit or refrigerator, subsequent encounter
+W932XXS	1	Prolonged exposure in deep freeze unit or refrigerator, sequela
+W938	0	Exposure to other excessive cold of man-made origin
+W938XXA	1	Exposure to other excessive cold of man-made origin, initial encounter
+W938XXD	1	Exposure to other excessive cold of man-made origin, subsequent encounter
+W938XXS	1	Exposure to other excessive cold of man-made origin, sequela
+W94	0	Exposure to high and low air pressure and changes in air pressure
+W940	0	Exposure to prolonged high air pressure
+W940XXA	1	Exposure to prolonged high air pressure, initial encounter
+W940XXD	1	Exposure to prolonged high air pressure, subsequent encounter
+W940XXS	1	Exposure to prolonged high air pressure, sequela
+W941	0	Exposure to prolonged low air pressure
+W9411	0	Exposure to residence or prolonged visit at high altitude
+W9411XA	1	Exposure to residence or prolonged visit at high altitude, initial encounter
+W9411XD	1	Exposure to residence or prolonged visit at high altitude, subsequent encounter
+W9411XS	1	Exposure to residence or prolonged visit at high altitude, sequela
+W9412	0	Exposure to other prolonged low air pressure
+W9412XA	1	Exposure to other prolonged low air pressure, initial encounter
+W9412XD	1	Exposure to other prolonged low air pressure, subsequent encounter
+W9412XS	1	Exposure to other prolonged low air pressure, sequela
+W942	0	Exposure to rapid changes in air pressure during ascent
+W9421	0	Exposure to reduction in atmospheric pressure while surfacing from deep-water diving
+W9421XA	1	Exposure to reduction in atmospheric pressure while surfacing from deep-water diving, initial encounter
+W9421XD	1	Exposure to reduction in atmospheric pressure while surfacing from deep-water diving, subsequent encounter
+W9421XS	1	Exposure to reduction in atmospheric pressure while surfacing from deep-water diving, sequela
+W9422	0	Exposure to reduction in atmospheric pressure while surfacing from underground
+W9422XA	1	Exposure to reduction in atmospheric pressure while surfacing from underground, initial encounter
+W9422XD	1	Exposure to reduction in atmospheric pressure while surfacing from underground, subsequent encounter
+W9422XS	1	Exposure to reduction in atmospheric pressure while surfacing from underground, sequela
+W9423	0	Exposure to sudden change in air pressure in aircraft during ascent
+W9423XA	1	Exposure to sudden change in air pressure in aircraft during ascent, initial encounter
+W9423XD	1	Exposure to sudden change in air pressure in aircraft during ascent, subsequent encounter
+W9423XS	1	Exposure to sudden change in air pressure in aircraft during ascent, sequela
+W9429	0	Exposure to other rapid changes in air pressure during ascent
+W9429XA	1	Exposure to other rapid changes in air pressure during ascent, initial encounter
+W9429XD	1	Exposure to other rapid changes in air pressure during ascent, subsequent encounter
+W9429XS	1	Exposure to other rapid changes in air pressure during ascent, sequela
+W943	0	Exposure to rapid changes in air pressure during descent
+W9431	0	Exposure to sudden change in air pressure in aircraft during descent
+W9431XA	1	Exposure to sudden change in air pressure in aircraft during descent, initial encounter
+W9431XD	1	Exposure to sudden change in air pressure in aircraft during descent, subsequent encounter
+W9431XS	1	Exposure to sudden change in air pressure in aircraft during descent, sequela
+W9432	0	Exposure to high air pressure from rapid descent in water
+W9432XA	1	Exposure to high air pressure from rapid descent in water, initial encounter
+W9432XD	1	Exposure to high air pressure from rapid descent in water, subsequent encounter
+W9432XS	1	Exposure to high air pressure from rapid descent in water, sequela
+W9439	0	Exposure to other rapid changes in air pressure during descent
+W9439XA	1	Exposure to other rapid changes in air pressure during descent, initial encounter
+W9439XD	1	Exposure to other rapid changes in air pressure during descent, subsequent encounter
+W9439XS	1	Exposure to other rapid changes in air pressure during descent, sequela
+W99	0	Exposure to other man-made environmental factors
+W99XXXA	1	Exposure to other man-made environmental factors, initial encounter
+W99XXXD	1	Exposure to other man-made environmental factors, subsequent encounter
+W99XXXS	1	Exposure to other man-made environmental factors, sequela

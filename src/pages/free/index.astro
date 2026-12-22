@@ -9,6 +9,7 @@ import { videos } from '../../data/videos';
 const items = [
   { icon: 'wrench', title: 'Troubleshooting playbooks', href: '/playbooks/', tag: `${playbooks.length} playbooks`, text: 'Start from the symptom you can see, walk the checks in order, and find who acts next.' },
   { icon: 'play', title: 'Videos', href: '/free/videos/', tag: `${videos.length} videos`, text: 'Short videos that explain one EDI topic at a time: claims, the 999 and 277CA acknowledgments, and adjudication.' },
+  { icon: 'codes', title: 'Code lookup', href: '/free/code-lookup/', tag: 'ICD-10 + HCPCS', text: 'Turn a diagnosis or supply code into plain words, or words into a code, and see where it goes in the claim.' },
   { icon: 'quiz', title: 'Quiz', href: '/free/quiz/', tag: `${quiz.length} questions`, text: 'Test what you know about EDI transactions, acknowledgments and claim outcomes, with every answer explained.' },
   { icon: 'az', title: 'Glossary', href: '/glossary/', tag: 'Plain English', text: 'Short definitions of the EDI and payer terms used across the site.' },
   { icon: 'open-book', title: 'From the book', href: '/book/#readers', tag: 'Free sample + companions', text: 'The free Prologue, chapter companions with full answer keys, and trace exercises now live under Book.' },
@@ -18,7 +19,7 @@ const items = [
   <div class="page wide">
     <div class="kicker">Free · no email needed</div>
     <h1>Free resources</h1>
-    <p class="lede">Everything here is free to use. Jump to a playbook when you have a problem in front of you, watch a short video, test yourself with the quiz, or look up a term. Readers of the book will find the Prologue and chapter companions under <a href={u('/book/#readers')}>Book</a>.</p>
+    <p class="lede">Everything here is free to use. Jump to a playbook when you have a problem in front of you, watch a short video, look up a medical code or a term, or test yourself with the quiz. Readers of the book will find the Prologue and chapter companions under <a href={u('/book/#readers')}>Book</a>.</p>
     <div class="tiles tiles-3">
       {items.map((i) => (
         <a class="tile" href={u(i.href)}>

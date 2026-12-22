@@ -1,0 +1,1807 @@
+I00	1	Rheumatic fever without heart involvement
+I01	0	Rheumatic fever with heart involvement
+I010	1	Acute rheumatic pericarditis
+I011	1	Acute rheumatic endocarditis
+I012	1	Acute rheumatic myocarditis
+I018	1	Other acute rheumatic heart disease
+I019	1	Acute rheumatic heart disease, unspecified
+I02	0	Rheumatic chorea
+I020	1	Rheumatic chorea with heart involvement
+I029	1	Rheumatic chorea without heart involvement
+I05	0	Rheumatic mitral valve diseases
+I050	1	Rheumatic mitral stenosis
+I051	1	Rheumatic mitral insufficiency
+I052	1	Rheumatic mitral stenosis with insufficiency
+I058	1	Other rheumatic mitral valve diseases
+I059	1	Rheumatic mitral valve disease, unspecified
+I06	0	Rheumatic aortic valve diseases
+I060	1	Rheumatic aortic stenosis
+I061	1	Rheumatic aortic insufficiency
+I062	1	Rheumatic aortic stenosis with insufficiency
+I068	1	Other rheumatic aortic valve diseases
+I069	1	Rheumatic aortic valve disease, unspecified
+I07	0	Rheumatic tricuspid valve diseases
+I070	1	Rheumatic tricuspid stenosis
+I071	1	Rheumatic tricuspid insufficiency
+I072	1	Rheumatic tricuspid stenosis and insufficiency
+I078	1	Other rheumatic tricuspid valve diseases
+I079	1	Rheumatic tricuspid valve disease, unspecified
+I08	0	Multiple valve diseases
+I080	1	Rheumatic disorders of both mitral and aortic valves
+I081	1	Rheumatic disorders of both mitral and tricuspid valves
+I082	1	Rheumatic disorders of both aortic and tricuspid valves
+I083	1	Combined rheumatic disorders of mitral, aortic and tricuspid valves
+I088	1	Other rheumatic multiple valve diseases
+I089	1	Rheumatic multiple valve disease, unspecified
+I09	0	Other rheumatic heart diseases
+I090	1	Rheumatic myocarditis
+I091	1	Rheumatic diseases of endocardium, valve unspecified
+I092	1	Chronic rheumatic pericarditis
+I098	0	Other specified rheumatic heart diseases
+I0981	1	Rheumatic heart failure
+I0989	1	Other specified rheumatic heart diseases
+I099	1	Rheumatic heart disease, unspecified
+I10	1	Essential (primary) hypertension
+I11	0	Hypertensive heart disease
+I110	1	Hypertensive heart disease with heart failure
+I119	1	Hypertensive heart disease without heart failure
+I12	0	Hypertensive chronic kidney disease
+I120	1	Hypertensive chronic kidney disease with stage 5 chronic kidney disease or end stage renal disease
+I129	1	Hypertensive chronic kidney disease with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+I13	0	Hypertensive heart and chronic kidney disease
+I130	1	Hypertensive heart and chronic kidney disease with heart failure and stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+I131	0	Hypertensive heart and chronic kidney disease without heart failure
+I1310	1	Hypertensive heart and chronic kidney disease without heart failure, with stage 1 through stage 4 chronic kidney disease, or unspecified chronic kidney disease
+I1311	1	Hypertensive heart and chronic kidney disease without heart failure, with stage 5 chronic kidney disease, or end stage renal disease
+I132	1	Hypertensive heart and chronic kidney disease with heart failure and with stage 5 chronic kidney disease, or end stage renal disease
+I15	0	Secondary hypertension
+I150	1	Renovascular hypertension
+I151	1	Hypertension secondary to other renal disorders
+I152	1	Hypertension secondary to endocrine disorders
+I158	1	Other secondary hypertension
+I159	1	Secondary hypertension, unspecified
+I16	0	Hypertensive crisis
+I160	1	Hypertensive urgency
+I161	1	Hypertensive emergency
+I169	1	Hypertensive crisis, unspecified
+I1A	0	Other hypertension
+I1A0	1	Resistant hypertension
+I20	0	Angina pectoris
+I200	1	Unstable angina
+I201	1	Angina pectoris with documented spasm
+I202	1	Refractory angina pectoris
+I208	0	Other forms of angina pectoris
+I2081	1	Angina pectoris with coronary microvascular dysfunction
+I2089	1	Other forms of angina pectoris
+I209	1	Angina pectoris, unspecified
+I21	0	Acute myocardial infarction
+I210	0	ST elevation (STEMI) myocardial infarction of anterior wall
+I2101	1	ST elevation (STEMI) myocardial infarction involving left main coronary artery
+I2102	1	ST elevation (STEMI) myocardial infarction involving left anterior descending coronary artery
+I2109	1	ST elevation (STEMI) myocardial infarction involving other coronary artery of anterior wall
+I211	0	ST elevation (STEMI) myocardial infarction of inferior wall
+I2111	1	ST elevation (STEMI) myocardial infarction involving right coronary artery
+I2119	1	ST elevation (STEMI) myocardial infarction involving other coronary artery of inferior wall
+I212	0	ST elevation (STEMI) myocardial infarction of other sites
+I2121	1	ST elevation (STEMI) myocardial infarction involving left circumflex coronary artery
+I2129	1	ST elevation (STEMI) myocardial infarction involving other sites
+I213	1	ST elevation (STEMI) myocardial infarction of unspecified site
+I214	1	Non-ST elevation (NSTEMI) myocardial infarction
+I219	1	Acute myocardial infarction, unspecified
+I21A	0	Other type of myocardial infarction
+I21A1	1	Myocardial infarction type 2
+I21A9	1	Other myocardial infarction type
+I21B	1	Myocardial infarction with coronary microvascular dysfunction
+I22	0	Subsequent ST elevation (STEMI) and non-ST elevation (NSTEMI) myocardial infarction
+I220	1	Subsequent ST elevation (STEMI) myocardial infarction of anterior wall
+I221	1	Subsequent ST elevation (STEMI) myocardial infarction of inferior wall
+I222	1	Subsequent non-ST elevation (NSTEMI) myocardial infarction
+I228	1	Subsequent ST elevation (STEMI) myocardial infarction of other sites
+I229	1	Subsequent ST elevation (STEMI) myocardial infarction of unspecified site
+I23	0	Certain current complications following ST elevation (STEMI) and non-ST elevation (NSTEMI) myocardial infarction (within the 28 day period)
+I230	1	Hemopericardium as current complication following acute myocardial infarction
+I231	1	Atrial septal defect as current complication following acute myocardial infarction
+I232	1	Ventricular septal defect as current complication following acute myocardial infarction
+I233	1	Rupture of cardiac wall without hemopericardium as current complication following acute myocardial infarction
+I234	1	Rupture of chordae tendineae as current complication following acute myocardial infarction
+I235	1	Rupture of papillary muscle as current complication following acute myocardial infarction
+I236	1	Thrombosis of atrium, auricular appendage, and ventricle as current complications following acute myocardial infarction
+I237	1	Postinfarction angina
+I238	1	Other current complications following acute myocardial infarction
+I24	0	Other acute ischemic heart diseases
+I240	1	Acute coronary thrombosis not resulting in myocardial infarction
+I241	1	Dressler's syndrome
+I248	0	Other forms of acute ischemic heart disease
+I2481	1	Acute coronary microvascular dysfunction
+I2489	1	Other forms of acute ischemic heart disease
+I249	1	Acute ischemic heart disease, unspecified
+I25	0	Chronic ischemic heart disease
+I251	0	Atherosclerotic heart disease of native coronary artery
+I2510	1	Atherosclerotic heart disease of native coronary artery without angina pectoris
+I2511	0	Atherosclerotic heart disease of native coronary artery with angina pectoris
+I25110	1	Atherosclerotic heart disease of native coronary artery with unstable angina pectoris
+I25111	1	Atherosclerotic heart disease of native coronary artery with angina pectoris with documented spasm
+I25112	1	Atherosclerotic heart disease of native coronary artery with refractory angina pectoris
+I25118	1	Atherosclerotic heart disease of native coronary artery with other forms of angina pectoris
+I25119	1	Atherosclerotic heart disease of native coronary artery with unspecified angina pectoris
+I252	1	Old myocardial infarction
+I253	1	Aneurysm of heart
+I254	0	Coronary artery aneurysm and dissection
+I2541	1	Coronary artery aneurysm
+I2542	1	Coronary artery dissection
+I255	1	Ischemic cardiomyopathy
+I256	1	Silent myocardial ischemia
+I257	0	Atherosclerosis of coronary artery bypass graft(s) and coronary artery of transplanted heart with angina pectoris
+I2570	0	Atherosclerosis of coronary artery bypass graft(s), unspecified, with angina pectoris
+I25700	1	Atherosclerosis of coronary artery bypass graft(s), unspecified, with unstable angina pectoris
+I25701	1	Atherosclerosis of coronary artery bypass graft(s), unspecified, with angina pectoris with documented spasm
+I25702	1	Atherosclerosis of coronary artery bypass graft(s), unspecified, with refractory angina pectoris
+I25708	1	Atherosclerosis of coronary artery bypass graft(s), unspecified, with other forms of angina pectoris
+I25709	1	Atherosclerosis of coronary artery bypass graft(s), unspecified, with unspecified angina pectoris
+I2571	0	Atherosclerosis of autologous vein coronary artery bypass graft(s) with angina pectoris
+I25710	1	Atherosclerosis of autologous vein coronary artery bypass graft(s) with unstable angina pectoris
+I25711	1	Atherosclerosis of autologous vein coronary artery bypass graft(s) with angina pectoris with documented spasm
+I25712	1	Atherosclerosis of autologous vein coronary artery bypass graft(s) with refractory angina pectoris
+I25718	1	Atherosclerosis of autologous vein coronary artery bypass graft(s) with other forms of angina pectoris
+I25719	1	Atherosclerosis of autologous vein coronary artery bypass graft(s) with unspecified angina pectoris
+I2572	0	Atherosclerosis of autologous artery coronary artery bypass graft(s) with angina pectoris
+I25720	1	Atherosclerosis of autologous artery coronary artery bypass graft(s) with unstable angina pectoris
+I25721	1	Atherosclerosis of autologous artery coronary artery bypass graft(s) with angina pectoris with documented spasm
+I25722	1	Atherosclerosis of autologous artery coronary artery bypass graft(s) with refractory angina pectoris
+I25728	1	Atherosclerosis of autologous artery coronary artery bypass graft(s) with other forms of angina pectoris
+I25729	1	Atherosclerosis of autologous artery coronary artery bypass graft(s) with unspecified angina pectoris
+I2573	0	Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with angina pectoris
+I25730	1	Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with unstable angina pectoris
+I25731	1	Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with angina pectoris with documented spasm
+I25732	1	Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with refractory angina pectoris
+I25738	1	Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with other forms of angina pectoris
+I25739	1	Atherosclerosis of nonautologous biological coronary artery bypass graft(s) with unspecified angina pectoris
+I2575	0	Atherosclerosis of native coronary artery of transplanted heart with angina pectoris
+I25750	1	Atherosclerosis of native coronary artery of transplanted heart with unstable angina
+I25751	1	Atherosclerosis of native coronary artery of transplanted heart with angina pectoris with documented spasm
+I25752	1	Atherosclerosis of native coronary artery of transplanted heart with refractory angina pectoris
+I25758	1	Atherosclerosis of native coronary artery of transplanted heart with other forms of angina pectoris
+I25759	1	Atherosclerosis of native coronary artery of transplanted heart with unspecified angina pectoris
+I2576	0	Atherosclerosis of bypass graft of coronary artery of transplanted heart with angina pectoris
+I25760	1	Atherosclerosis of bypass graft of coronary artery of transplanted heart with unstable angina
+I25761	1	Atherosclerosis of bypass graft of coronary artery of transplanted heart with angina pectoris with documented spasm
+I25762	1	Atherosclerosis of bypass graft of coronary artery of transplanted heart with refractory angina pectoris
+I25768	1	Atherosclerosis of bypass graft of coronary artery of transplanted heart with other forms of angina pectoris
+I25769	1	Atherosclerosis of bypass graft of coronary artery of transplanted heart with unspecified angina pectoris
+I2579	0	Atherosclerosis of other coronary artery bypass graft(s) with angina pectoris
+I25790	1	Atherosclerosis of other coronary artery bypass graft(s) with unstable angina pectoris
+I25791	1	Atherosclerosis of other coronary artery bypass graft(s) with angina pectoris with documented spasm
+I25792	1	Atherosclerosis of other coronary artery bypass graft(s) with refractory angina pectoris
+I25798	1	Atherosclerosis of other coronary artery bypass graft(s) with other forms of angina pectoris
+I25799	1	Atherosclerosis of other coronary artery bypass graft(s) with unspecified angina pectoris
+I258	0	Other forms of chronic ischemic heart disease
+I2581	0	Atherosclerosis of other coronary vessels without angina pectoris
+I25810	1	Atherosclerosis of coronary artery bypass graft(s) without angina pectoris
+I25811	1	Atherosclerosis of native coronary artery of transplanted heart without angina pectoris
+I25812	1	Atherosclerosis of bypass graft of coronary artery of transplanted heart without angina pectoris
+I2582	1	Chronic total occlusion of coronary artery
+I2583	1	Coronary atherosclerosis due to lipid rich plaque
+I2584	1	Coronary atherosclerosis due to calcified coronary lesion
+I2585	1	Chronic coronary microvascular dysfunction
+I2589	1	Other forms of chronic ischemic heart disease
+I259	1	Chronic ischemic heart disease, unspecified
+I26	0	Pulmonary embolism
+I260	0	Pulmonary embolism with acute cor pulmonale
+I2601	1	Septic pulmonary embolism with acute cor pulmonale
+I2602	1	Saddle embolus of pulmonary artery with acute cor pulmonale
+I2603	1	Cement embolism of pulmonary artery with acute cor pulmonale
+I2604	1	Fat embolism of pulmonary artery with acute cor pulmonale
+I2609	1	Other pulmonary embolism with acute cor pulmonale
+I269	0	Pulmonary embolism without acute cor pulmonale
+I2690	1	Septic pulmonary embolism without acute cor pulmonale
+I2692	1	Saddle embolus of pulmonary artery without acute cor pulmonale
+I2693	1	Single subsegmental thrombotic pulmonary embolism without acute cor pulmonale
+I2694	1	Multiple subsegmental thrombotic pulmonary emboli without acute cor pulmonale
+I2695	1	Cement embolism of pulmonary artery without acute cor pulmonale
+I2696	1	Fat embolism of pulmonary artery without acute cor pulmonale
+I2699	1	Other pulmonary embolism without acute cor pulmonale
+I27	0	Other pulmonary heart diseases
+I270	1	Primary pulmonary hypertension
+I271	1	Kyphoscoliotic heart disease
+I272	0	Other secondary pulmonary hypertension
+I2720	1	Pulmonary hypertension, unspecified
+I2721	1	Secondary pulmonary arterial hypertension
+I2722	1	Pulmonary hypertension due to left heart disease
+I2723	1	Pulmonary hypertension due to lung diseases and hypoxia
+I2724	1	Chronic thromboembolic pulmonary hypertension
+I2729	1	Other secondary pulmonary hypertension
+I278	0	Other specified pulmonary heart diseases
+I2781	1	Cor pulmonale (chronic)
+I2782	1	Chronic pulmonary embolism
+I2783	1	Eisenmenger's syndrome
+I2784	0	Fontan related circulation
+I27840	1	Fontan-associated liver disease [FALD]
+I27841	1	Fontan-associated lymphatic dysfunction
+I27848	1	Other Fontan-associated condition
+I27849	1	Fontan related circulation, unspecified
+I2789	1	Other specified pulmonary heart diseases
+I279	1	Pulmonary heart disease, unspecified
+I28	0	Other diseases of pulmonary vessels
+I280	1	Arteriovenous fistula of pulmonary vessels
+I281	1	Aneurysm of pulmonary artery
+I288	1	Other diseases of pulmonary vessels
+I289	1	Disease of pulmonary vessels, unspecified
+I30	0	Acute pericarditis
+I300	1	Acute nonspecific idiopathic pericarditis
+I301	1	Infective pericarditis
+I308	1	Other forms of acute pericarditis
+I309	1	Acute pericarditis, unspecified
+I31	0	Other diseases of pericardium
+I310	1	Chronic adhesive pericarditis
+I311	1	Chronic constrictive pericarditis
+I312	1	Hemopericardium, not elsewhere classified
+I313	0	Pericardial effusion (noninflammatory)
+I3131	1	Malignant pericardial effusion in diseases classified elsewhere
+I3139	1	Other pericardial effusion (noninflammatory)
+I314	1	Cardiac tamponade
+I318	1	Other specified diseases of pericardium
+I319	1	Disease of pericardium, unspecified
+I32	1	Pericarditis in diseases classified elsewhere
+I33	0	Acute and subacute endocarditis
+I330	1	Acute and subacute infective endocarditis
+I339	1	Acute and subacute endocarditis, unspecified
+I34	0	Nonrheumatic mitral valve disorders
+I340	1	Nonrheumatic mitral (valve) insufficiency
+I341	1	Nonrheumatic mitral (valve) prolapse
+I342	1	Nonrheumatic mitral (valve) stenosis
+I348	0	Other nonrheumatic mitral valve disorders
+I3481	1	Nonrheumatic mitral (valve) annulus calcification
+I3489	1	Other nonrheumatic mitral valve disorders
+I349	1	Nonrheumatic mitral valve disorder, unspecified
+I35	0	Nonrheumatic aortic valve disorders
+I350	1	Nonrheumatic aortic (valve) stenosis
+I351	1	Nonrheumatic aortic (valve) insufficiency
+I352	1	Nonrheumatic aortic (valve) stenosis with insufficiency
+I358	1	Other nonrheumatic aortic valve disorders
+I359	1	Nonrheumatic aortic valve disorder, unspecified
+I36	0	Nonrheumatic tricuspid valve disorders
+I360	1	Nonrheumatic tricuspid (valve) stenosis
+I361	1	Nonrheumatic tricuspid (valve) insufficiency
+I362	1	Nonrheumatic tricuspid (valve) stenosis with insufficiency
+I368	1	Other nonrheumatic tricuspid valve disorders
+I369	1	Nonrheumatic tricuspid valve disorder, unspecified
+I37	0	Nonrheumatic pulmonary valve disorders
+I370	1	Nonrheumatic pulmonary valve stenosis
+I371	1	Nonrheumatic pulmonary valve insufficiency
+I372	1	Nonrheumatic pulmonary valve stenosis with insufficiency
+I378	1	Other nonrheumatic pulmonary valve disorders
+I379	1	Nonrheumatic pulmonary valve disorder, unspecified
+I38	1	Endocarditis, valve unspecified
+I39	1	Endocarditis and heart valve disorders in diseases classified elsewhere
+I40	0	Acute myocarditis
+I400	1	Infective myocarditis
+I401	1	Isolated myocarditis
+I408	1	Other acute myocarditis
+I409	1	Acute myocarditis, unspecified
+I41	1	Myocarditis in diseases classified elsewhere
+I42	0	Cardiomyopathy
+I420	0	Dilated cardiomyopathy
+I4200	1	Dilated cardiomyopathy, unspecified
+I4201	1	Familial-genetic dilated cardiomyopathy
+I4209	1	Other dilated cardiomyopathy
+I421	1	Obstructive hypertrophic cardiomyopathy
+I422	1	Other hypertrophic cardiomyopathy
+I423	1	Endomyocardial (eosinophilic) disease
+I424	1	Endocardial fibroelastosis
+I425	1	Other restrictive cardiomyopathy
+I426	1	Alcoholic cardiomyopathy
+I427	1	Cardiomyopathy due to drug and external agent
+I428	0	Other cardiomyopathies
+I4281	1	Arrhythmogenic cardiomyopathy
+I4289	1	Other cardiomyopathies not elsewhere classified
+I429	1	Cardiomyopathy, unspecified
+I43	1	Cardiomyopathy in diseases classified elsewhere
+I44	0	Atrioventricular and left bundle-branch block
+I440	1	Atrioventricular block, first degree
+I441	1	Atrioventricular block, second degree
+I442	1	Atrioventricular block, complete
+I443	0	Other and unspecified atrioventricular block
+I4430	1	Unspecified atrioventricular block
+I4439	1	Other atrioventricular block
+I444	1	Left anterior fascicular block
+I445	1	Left posterior fascicular block
+I446	0	Other and unspecified fascicular block
+I4460	1	Unspecified fascicular block
+I4469	1	Other fascicular block
+I447	1	Left bundle-branch block, unspecified
+I45	0	Other conduction disorders
+I450	1	Right fascicular block
+I451	0	Other and unspecified right bundle-branch block
+I4510	1	Unspecified right bundle-branch block
+I4519	1	Other right bundle-branch block
+I452	1	Bifascicular block
+I453	1	Trifascicular block
+I454	1	Nonspecific intraventricular block
+I455	1	Other specified heart block
+I456	1	Pre-excitation syndrome
+I458	0	Other specified conduction disorders
+I4581	1	Long QT syndrome
+I4589	1	Other specified conduction disorders
+I459	1	Conduction disorder, unspecified
+I46	0	Cardiac arrest
+I462	1	Cardiac arrest due to underlying cardiac condition
+I468	1	Cardiac arrest due to other underlying condition
+I469	1	Cardiac arrest, cause unspecified
+I47	0	Paroxysmal tachycardia
+I470	1	Re-entry ventricular arrhythmia
+I471	0	Supraventricular tachycardia
+I4710	1	Supraventricular tachycardia, unspecified
+I4711	1	Inappropriate sinus tachycardia, so stated
+I4719	1	Other supraventricular tachycardia
+I472	0	Ventricular tachycardia
+I4720	1	Ventricular tachycardia, unspecified
+I4721	1	Torsades de pointes
+I4722	1	Catecholaminergic polymorphic ventricular tachycardia [CPVT]
+I4729	1	Other ventricular tachycardia
+I479	1	Paroxysmal tachycardia, unspecified
+I48	0	Atrial fibrillation and flutter
+I480	1	Paroxysmal atrial fibrillation
+I481	0	Persistent atrial fibrillation
+I4811	1	Longstanding persistent atrial fibrillation
+I4819	1	Other persistent atrial fibrillation
+I482	0	Chronic atrial fibrillation
+I4820	1	Chronic atrial fibrillation, unspecified
+I4821	1	Permanent atrial fibrillation
+I483	1	Typical atrial flutter
+I484	1	Atypical atrial flutter
+I489	0	Unspecified atrial fibrillation and atrial flutter
+I4891	1	Unspecified atrial fibrillation
+I4892	1	Unspecified atrial flutter
+I49	0	Other cardiac arrhythmias
+I490	0	Ventricular fibrillation and flutter
+I4901	1	Ventricular fibrillation
+I4902	1	Ventricular flutter
+I491	1	Atrial premature depolarization
+I492	1	Junctional premature depolarization
+I493	1	Ventricular premature depolarization
+I494	0	Other and unspecified premature depolarization
+I4940	1	Unspecified premature depolarization
+I4949	1	Other premature depolarization
+I495	1	Sick sinus syndrome
+I498	0	Other specified cardiac arrhythmias
+I4981	1	Brugada syndrome
+I4982	1	Ventricular bigeminy
+I4989	1	Other specified cardiac arrhythmias not elsewhere classified
+I499	1	Cardiac arrhythmia, unspecified
+I50	0	Heart failure
+I501	1	Left ventricular failure, unspecified
+I502	0	Systolic (congestive) heart failure
+I5020	1	Unspecified systolic (congestive) heart failure
+I5021	1	Acute systolic (congestive) heart failure
+I5022	1	Chronic systolic (congestive) heart failure
+I5023	1	Acute on chronic systolic (congestive) heart failure
+I503	0	Diastolic (congestive) heart failure
+I5030	1	Unspecified diastolic (congestive) heart failure
+I5031	1	Acute diastolic (congestive) heart failure
+I5032	1	Chronic diastolic (congestive) heart failure
+I5033	1	Acute on chronic diastolic (congestive) heart failure
+I504	0	Combined systolic (congestive) and diastolic (congestive) heart failure
+I5040	1	Unspecified combined systolic (congestive) and diastolic (congestive) heart failure
+I5041	1	Acute combined systolic (congestive) and diastolic (congestive) heart failure
+I5042	1	Chronic combined systolic (congestive) and diastolic (congestive) heart failure
+I5043	1	Acute on chronic combined systolic (congestive) and diastolic (congestive) heart failure
+I508	0	Other heart failure
+I5081	0	Right heart failure
+I50810	1	Right heart failure, unspecified
+I50811	1	Acute right heart failure
+I50812	1	Chronic right heart failure
+I50813	1	Acute on chronic right heart failure
+I50814	1	Right heart failure due to left heart failure
+I5082	1	Biventricular heart failure
+I5083	1	High output heart failure
+I5084	1	End stage heart failure
+I5089	1	Other heart failure
+I509	1	Heart failure, unspecified
+I51	0	Complications and ill-defined descriptions of heart disease
+I510	1	Cardiac septal defect, acquired
+I511	1	Rupture of chordae tendineae, not elsewhere classified
+I512	1	Rupture of papillary muscle, not elsewhere classified
+I513	1	Intracardiac thrombosis, not elsewhere classified
+I514	1	Myocarditis, unspecified
+I515	1	Myocardial degeneration
+I517	1	Cardiomegaly
+I518	0	Other ill-defined heart diseases
+I5181	1	Takotsubo syndrome
+I5189	1	Other ill-defined heart diseases
+I519	1	Heart disease, unspecified
+I52	1	Other heart disorders in diseases classified elsewhere
+I5A	1	Non-ischemic myocardial injury (non-traumatic)
+I60	0	Nontraumatic subarachnoid hemorrhage
+I600	0	Nontraumatic subarachnoid hemorrhage from carotid siphon and bifurcation
+I6000	1	Nontraumatic subarachnoid hemorrhage from unspecified carotid siphon and bifurcation
+I6001	1	Nontraumatic subarachnoid hemorrhage from right carotid siphon and bifurcation
+I6002	1	Nontraumatic subarachnoid hemorrhage from left carotid siphon and bifurcation
+I601	0	Nontraumatic subarachnoid hemorrhage from middle cerebral artery
+I6010	1	Nontraumatic subarachnoid hemorrhage from unspecified middle cerebral artery
+I6011	1	Nontraumatic subarachnoid hemorrhage from right middle cerebral artery
+I6012	1	Nontraumatic subarachnoid hemorrhage from left middle cerebral artery
+I602	1	Nontraumatic subarachnoid hemorrhage from anterior communicating artery
+I603	0	Nontraumatic subarachnoid hemorrhage from posterior communicating artery
+I6030	1	Nontraumatic subarachnoid hemorrhage from unspecified posterior communicating artery
+I6031	1	Nontraumatic subarachnoid hemorrhage from right posterior communicating artery
+I6032	1	Nontraumatic subarachnoid hemorrhage from left posterior communicating artery
+I604	1	Nontraumatic subarachnoid hemorrhage from basilar artery
+I605	0	Nontraumatic subarachnoid hemorrhage from vertebral artery
+I6050	1	Nontraumatic subarachnoid hemorrhage from unspecified vertebral artery
+I6051	1	Nontraumatic subarachnoid hemorrhage from right vertebral artery
+I6052	1	Nontraumatic subarachnoid hemorrhage from left vertebral artery
+I606	1	Nontraumatic subarachnoid hemorrhage from other intracranial arteries
+I607	1	Nontraumatic subarachnoid hemorrhage from unspecified intracranial artery
+I608	1	Other nontraumatic subarachnoid hemorrhage
+I609	1	Nontraumatic subarachnoid hemorrhage, unspecified
+I61	0	Nontraumatic intracerebral hemorrhage
+I610	1	Nontraumatic intracerebral hemorrhage in hemisphere, subcortical
+I611	1	Nontraumatic intracerebral hemorrhage in hemisphere, cortical
+I612	1	Nontraumatic intracerebral hemorrhage in hemisphere, unspecified
+I613	1	Nontraumatic intracerebral hemorrhage in brain stem
+I614	1	Nontraumatic intracerebral hemorrhage in cerebellum
+I615	1	Nontraumatic intracerebral hemorrhage, intraventricular
+I616	1	Nontraumatic intracerebral hemorrhage, multiple localized
+I618	1	Other nontraumatic intracerebral hemorrhage
+I619	1	Nontraumatic intracerebral hemorrhage, unspecified
+I62	0	Other and unspecified nontraumatic intracranial hemorrhage
+I620	0	Nontraumatic subdural hemorrhage
+I6200	1	Nontraumatic subdural hemorrhage, unspecified
+I6201	1	Nontraumatic acute subdural hemorrhage
+I6202	1	Nontraumatic subacute subdural hemorrhage
+I6203	1	Nontraumatic chronic subdural hemorrhage
+I621	1	Nontraumatic extradural hemorrhage
+I629	1	Nontraumatic intracranial hemorrhage, unspecified
+I63	0	Cerebral infarction
+I630	0	Cerebral infarction due to thrombosis of precerebral arteries
+I6300	1	Cerebral infarction due to thrombosis of unspecified precerebral artery
+I6301	0	Cerebral infarction due to thrombosis of vertebral artery
+I63011	1	Cerebral infarction due to thrombosis of right vertebral artery
+I63012	1	Cerebral infarction due to thrombosis of left vertebral artery
+I63013	1	Cerebral infarction due to thrombosis of bilateral vertebral arteries
+I63019	1	Cerebral infarction due to thrombosis of unspecified vertebral artery
+I6302	1	Cerebral infarction due to thrombosis of basilar artery
+I6303	0	Cerebral infarction due to thrombosis of carotid artery
+I63031	1	Cerebral infarction due to thrombosis of right carotid artery
+I63032	1	Cerebral infarction due to thrombosis of left carotid artery
+I63033	1	Cerebral infarction due to thrombosis of bilateral carotid arteries
+I63039	1	Cerebral infarction due to thrombosis of unspecified carotid artery
+I6309	1	Cerebral infarction due to thrombosis of other precerebral artery
+I631	0	Cerebral infarction due to embolism of precerebral arteries
+I6310	1	Cerebral infarction due to embolism of unspecified precerebral artery
+I6311	0	Cerebral infarction due to embolism of vertebral artery
+I63111	1	Cerebral infarction due to embolism of right vertebral artery
+I63112	1	Cerebral infarction due to embolism of left vertebral artery
+I63113	1	Cerebral infarction due to embolism of bilateral vertebral arteries
+I63119	1	Cerebral infarction due to embolism of unspecified vertebral artery
+I6312	1	Cerebral infarction due to embolism of basilar artery
+I6313	0	Cerebral infarction due to embolism of carotid artery
+I63131	1	Cerebral infarction due to embolism of right carotid artery
+I63132	1	Cerebral infarction due to embolism of left carotid artery
+I63133	1	Cerebral infarction due to embolism of bilateral carotid arteries
+I63139	1	Cerebral infarction due to embolism of unspecified carotid artery
+I6319	1	Cerebral infarction due to embolism of other precerebral artery
+I632	0	Cerebral infarction due to unspecified occlusion or stenosis of precerebral arteries
+I6320	1	Cerebral infarction due to unspecified occlusion or stenosis of unspecified precerebral arteries
+I6321	0	Cerebral infarction due to unspecified occlusion or stenosis of vertebral arteries
+I63211	1	Cerebral infarction due to unspecified occlusion or stenosis of right vertebral artery
+I63212	1	Cerebral infarction due to unspecified occlusion or stenosis of left vertebral artery
+I63213	1	Cerebral infarction due to unspecified occlusion or stenosis of bilateral vertebral arteries
+I63219	1	Cerebral infarction due to unspecified occlusion or stenosis of unspecified vertebral artery
+I6322	1	Cerebral infarction due to unspecified occlusion or stenosis of basilar artery
+I6323	0	Cerebral infarction due to unspecified occlusion or stenosis of carotid arteries
+I63231	1	Cerebral infarction due to unspecified occlusion or stenosis of right carotid arteries
+I63232	1	Cerebral infarction due to unspecified occlusion or stenosis of left carotid arteries
+I63233	1	Cerebral infarction due to unspecified occlusion or stenosis of bilateral carotid arteries
+I63239	1	Cerebral infarction due to unspecified occlusion or stenosis of unspecified carotid artery
+I6329	1	Cerebral infarction due to unspecified occlusion or stenosis of other precerebral arteries
+I633	0	Cerebral infarction due to thrombosis of cerebral arteries
+I6330	1	Cerebral infarction due to thrombosis of unspecified cerebral artery
+I6331	0	Cerebral infarction due to thrombosis of middle cerebral artery
+I63311	1	Cerebral infarction due to thrombosis of right middle cerebral artery
+I63312	1	Cerebral infarction due to thrombosis of left middle cerebral artery
+I63313	1	Cerebral infarction due to thrombosis of bilateral middle cerebral arteries
+I63319	1	Cerebral infarction due to thrombosis of unspecified middle cerebral artery
+I6332	0	Cerebral infarction due to thrombosis of anterior cerebral artery
+I63321	1	Cerebral infarction due to thrombosis of right anterior cerebral artery
+I63322	1	Cerebral infarction due to thrombosis of left anterior cerebral artery
+I63323	1	Cerebral infarction due to thrombosis of bilateral anterior cerebral arteries
+I63329	1	Cerebral infarction due to thrombosis of unspecified anterior cerebral artery
+I6333	0	Cerebral infarction due to thrombosis of posterior cerebral artery
+I63331	1	Cerebral infarction due to thrombosis of right posterior cerebral artery
+I63332	1	Cerebral infarction due to thrombosis of left posterior cerebral artery
+I63333	1	Cerebral infarction due to thrombosis of bilateral posterior cerebral arteries
+I63339	1	Cerebral infarction due to thrombosis of unspecified posterior cerebral artery
+I6334	0	Cerebral infarction due to thrombosis of cerebellar artery
+I63341	1	Cerebral infarction due to thrombosis of right cerebellar artery
+I63342	1	Cerebral infarction due to thrombosis of left cerebellar artery
+I63343	1	Cerebral infarction due to thrombosis of bilateral cerebellar arteries
+I63349	1	Cerebral infarction due to thrombosis of unspecified cerebellar artery
+I6339	1	Cerebral infarction due to thrombosis of other cerebral artery
+I634	0	Cerebral infarction due to embolism of cerebral arteries
+I6340	1	Cerebral infarction due to embolism of unspecified cerebral artery
+I6341	0	Cerebral infarction due to embolism of middle cerebral artery
+I63411	1	Cerebral infarction due to embolism of right middle cerebral artery
+I63412	1	Cerebral infarction due to embolism of left middle cerebral artery
+I63413	1	Cerebral infarction due to embolism of bilateral middle cerebral arteries
+I63419	1	Cerebral infarction due to embolism of unspecified middle cerebral artery
+I6342	0	Cerebral infarction due to embolism of anterior cerebral artery
+I63421	1	Cerebral infarction due to embolism of right anterior cerebral artery
+I63422	1	Cerebral infarction due to embolism of left anterior cerebral artery
+I63423	1	Cerebral infarction due to embolism of bilateral anterior cerebral arteries
+I63429	1	Cerebral infarction due to embolism of unspecified anterior cerebral artery
+I6343	0	Cerebral infarction due to embolism of posterior cerebral artery
+I63431	1	Cerebral infarction due to embolism of right posterior cerebral artery
+I63432	1	Cerebral infarction due to embolism of left posterior cerebral artery
+I63433	1	Cerebral infarction due to embolism of bilateral posterior cerebral arteries
+I63439	1	Cerebral infarction due to embolism of unspecified posterior cerebral artery
+I6344	0	Cerebral infarction due to embolism of cerebellar artery
+I63441	1	Cerebral infarction due to embolism of right cerebellar artery
+I63442	1	Cerebral infarction due to embolism of left cerebellar artery
+I63443	1	Cerebral infarction due to embolism of bilateral cerebellar arteries
+I63449	1	Cerebral infarction due to embolism of unspecified cerebellar artery
+I6349	1	Cerebral infarction due to embolism of other cerebral artery
+I635	0	Cerebral infarction due to unspecified occlusion or stenosis of cerebral arteries
+I6350	1	Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebral artery
+I6351	0	Cerebral infarction due to unspecified occlusion or stenosis of middle cerebral artery
+I63511	1	Cerebral infarction due to unspecified occlusion or stenosis of right middle cerebral artery
+I63512	1	Cerebral infarction due to unspecified occlusion or stenosis of left middle cerebral artery
+I63513	1	Cerebral infarction due to unspecified occlusion or stenosis of bilateral middle cerebral arteries
+I63519	1	Cerebral infarction due to unspecified occlusion or stenosis of unspecified middle cerebral artery
+I6352	0	Cerebral infarction due to unspecified occlusion or stenosis of anterior cerebral artery
+I63521	1	Cerebral infarction due to unspecified occlusion or stenosis of right anterior cerebral artery
+I63522	1	Cerebral infarction due to unspecified occlusion or stenosis of left anterior cerebral artery
+I63523	1	Cerebral infarction due to unspecified occlusion or stenosis of bilateral anterior cerebral arteries
+I63529	1	Cerebral infarction due to unspecified occlusion or stenosis of unspecified anterior cerebral artery
+I6353	0	Cerebral infarction due to unspecified occlusion or stenosis of posterior cerebral artery
+I63531	1	Cerebral infarction due to unspecified occlusion or stenosis of right posterior cerebral artery
+I63532	1	Cerebral infarction due to unspecified occlusion or stenosis of left posterior cerebral artery
+I63533	1	Cerebral infarction due to unspecified occlusion or stenosis of bilateral posterior cerebral arteries
+I63539	1	Cerebral infarction due to unspecified occlusion or stenosis of unspecified posterior cerebral artery
+I6354	0	Cerebral infarction due to unspecified occlusion or stenosis of cerebellar artery
+I63541	1	Cerebral infarction due to unspecified occlusion or stenosis of right cerebellar artery
+I63542	1	Cerebral infarction due to unspecified occlusion or stenosis of left cerebellar artery
+I63543	1	Cerebral infarction due to unspecified occlusion or stenosis of bilateral cerebellar arteries
+I63549	1	Cerebral infarction due to unspecified occlusion or stenosis of unspecified cerebellar artery
+I6359	1	Cerebral infarction due to unspecified occlusion or stenosis of other cerebral artery
+I636	1	Cerebral infarction due to cerebral venous thrombosis, nonpyogenic
+I638	0	Other cerebral infarction
+I6381	1	Other cerebral infarction due to occlusion or stenosis of small artery
+I6389	1	Other cerebral infarction
+I639	1	Cerebral infarction, unspecified
+I65	0	Occlusion and stenosis of precerebral arteries, not resulting in cerebral infarction
+I650	0	Occlusion and stenosis of vertebral artery
+I6501	1	Occlusion and stenosis of right vertebral artery
+I6502	1	Occlusion and stenosis of left vertebral artery
+I6503	1	Occlusion and stenosis of bilateral vertebral arteries
+I6509	1	Occlusion and stenosis of unspecified vertebral artery
+I651	1	Occlusion and stenosis of basilar artery
+I652	0	Occlusion and stenosis of carotid artery
+I6521	1	Occlusion and stenosis of right carotid artery
+I6522	1	Occlusion and stenosis of left carotid artery
+I6523	1	Occlusion and stenosis of bilateral carotid arteries
+I6529	1	Occlusion and stenosis of unspecified carotid artery
+I658	1	Occlusion and stenosis of other precerebral arteries
+I659	1	Occlusion and stenosis of unspecified precerebral artery
+I66	0	Occlusion and stenosis of cerebral arteries, not resulting in cerebral infarction
+I660	0	Occlusion and stenosis of middle cerebral artery
+I6601	1	Occlusion and stenosis of right middle cerebral artery
+I6602	1	Occlusion and stenosis of left middle cerebral artery
+I6603	1	Occlusion and stenosis of bilateral middle cerebral arteries
+I6609	1	Occlusion and stenosis of unspecified middle cerebral artery
+I661	0	Occlusion and stenosis of anterior cerebral artery
+I6611	1	Occlusion and stenosis of right anterior cerebral artery
+I6612	1	Occlusion and stenosis of left anterior cerebral artery
+I6613	1	Occlusion and stenosis of bilateral anterior cerebral arteries
+I6619	1	Occlusion and stenosis of unspecified anterior cerebral artery
+I662	0	Occlusion and stenosis of posterior cerebral artery
+I6621	1	Occlusion and stenosis of right posterior cerebral artery
+I6622	1	Occlusion and stenosis of left posterior cerebral artery
+I6623	1	Occlusion and stenosis of bilateral posterior cerebral arteries
+I6629	1	Occlusion and stenosis of unspecified posterior cerebral artery
+I663	1	Occlusion and stenosis of cerebellar arteries
+I668	1	Occlusion and stenosis of other cerebral arteries
+I669	1	Occlusion and stenosis of unspecified cerebral artery
+I67	0	Other cerebrovascular diseases
+I670	1	Dissection of cerebral arteries, nonruptured
+I671	1	Cerebral aneurysm, nonruptured
+I672	1	Cerebral atherosclerosis
+I673	1	Progressive vascular leukoencephalopathy
+I674	1	Hypertensive encephalopathy
+I675	1	Moyamoya disease
+I676	1	Nonpyogenic thrombosis of intracranial venous system
+I677	1	Cerebral arteritis, not elsewhere classified
+I678	0	Other specified cerebrovascular diseases
+I6781	1	Acute cerebrovascular insufficiency
+I6782	1	Cerebral ischemia
+I6783	1	Posterior reversible encephalopathy syndrome
+I6784	0	Cerebral vasospasm and vasoconstriction
+I67841	1	Reversible cerebrovascular vasoconstriction syndrome
+I67848	1	Other cerebrovascular vasospasm and vasoconstriction
+I6785	0	Hereditary cerebrovascular diseases
+I67850	1	Cerebral autosomal dominant arteriopathy with subcortical infarcts and leukoencephalopathy
+I67858	1	Other hereditary cerebrovascular disease
+I6789	1	Other cerebrovascular disease
+I679	1	Cerebrovascular disease, unspecified
+I68	0	Cerebrovascular disorders in diseases classified elsewhere
+I680	1	Cerebral amyloid angiopathy
+I682	1	Cerebral arteritis in other diseases classified elsewhere
+I688	1	Other cerebrovascular disorders in diseases classified elsewhere
+I69	0	Sequelae of cerebrovascular disease
+I690	0	Sequelae of nontraumatic subarachnoid hemorrhage
+I6900	1	Unspecified sequelae of nontraumatic subarachnoid hemorrhage
+I6901	0	Cognitive deficits following nontraumatic subarachnoid hemorrhage
+I69010	1	Attention and concentration deficit following nontraumatic subarachnoid hemorrhage
+I69011	1	Memory deficit following nontraumatic subarachnoid hemorrhage
+I69012	1	Visuospatial deficit and spatial neglect following nontraumatic subarachnoid hemorrhage
+I69013	1	Psychomotor deficit following nontraumatic subarachnoid hemorrhage
+I69014	1	Frontal lobe and executive function deficit following nontraumatic subarachnoid hemorrhage
+I69015	1	Cognitive social or emotional deficit following nontraumatic subarachnoid hemorrhage
+I69018	1	Other symptoms and signs involving cognitive functions following nontraumatic subarachnoid hemorrhage
+I69019	1	Unspecified symptoms and signs involving cognitive functions following nontraumatic subarachnoid hemorrhage
+I6902	0	Speech and language deficits following nontraumatic subarachnoid hemorrhage
+I69020	1	Aphasia following nontraumatic subarachnoid hemorrhage
+I69021	1	Dysphasia following nontraumatic subarachnoid hemorrhage
+I69022	1	Dysarthria following nontraumatic subarachnoid hemorrhage
+I69023	1	Fluency disorder following nontraumatic subarachnoid hemorrhage
+I69028	1	Other speech and language deficits following nontraumatic subarachnoid hemorrhage
+I6903	0	Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage
+I69031	1	Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting right dominant side
+I69032	1	Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting left dominant side
+I69033	1	Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting right non-dominant side
+I69034	1	Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting left non-dominant side
+I69039	1	Monoplegia of upper limb following nontraumatic subarachnoid hemorrhage affecting unspecified side
+I6904	0	Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage
+I69041	1	Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting right dominant side
+I69042	1	Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting left dominant side
+I69043	1	Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting right non-dominant side
+I69044	1	Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting left non-dominant side
+I69049	1	Monoplegia of lower limb following nontraumatic subarachnoid hemorrhage affecting unspecified side
+I6905	0	Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage
+I69051	1	Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting right dominant side
+I69052	1	Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting left dominant side
+I69053	1	Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting right non-dominant side
+I69054	1	Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting left non-dominant side
+I69059	1	Hemiplegia and hemiparesis following nontraumatic subarachnoid hemorrhage affecting unspecified side
+I6906	0	Other paralytic syndrome following nontraumatic subarachnoid hemorrhage
+I69061	1	Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting right dominant side
+I69062	1	Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting left dominant side
+I69063	1	Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting right non-dominant side
+I69064	1	Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting left non-dominant side
+I69065	1	Other paralytic syndrome following nontraumatic subarachnoid hemorrhage, bilateral
+I69069	1	Other paralytic syndrome following nontraumatic subarachnoid hemorrhage affecting unspecified side
+I6909	0	Other sequelae of nontraumatic subarachnoid hemorrhage
+I69090	1	Apraxia following nontraumatic subarachnoid hemorrhage
+I69091	1	Dysphagia following nontraumatic subarachnoid hemorrhage
+I69092	1	Facial weakness following nontraumatic subarachnoid hemorrhage
+I69093	1	Ataxia following nontraumatic subarachnoid hemorrhage
+I69098	1	Other sequelae following nontraumatic subarachnoid hemorrhage
+I691	0	Sequelae of nontraumatic intracerebral hemorrhage
+I6910	1	Unspecified sequelae of nontraumatic intracerebral hemorrhage
+I6911	0	Cognitive deficits following nontraumatic intracerebral hemorrhage
+I69110	1	Attention and concentration deficit following nontraumatic intracerebral hemorrhage
+I69111	1	Memory deficit following nontraumatic intracerebral hemorrhage
+I69112	1	Visuospatial deficit and spatial neglect following nontraumatic intracerebral hemorrhage
+I69113	1	Psychomotor deficit following nontraumatic intracerebral hemorrhage
+I69114	1	Frontal lobe and executive function deficit following nontraumatic intracerebral hemorrhage
+I69115	1	Cognitive social or emotional deficit following nontraumatic intracerebral hemorrhage
+I69118	1	Other symptoms and signs involving cognitive functions following nontraumatic intracerebral hemorrhage
+I69119	1	Unspecified symptoms and signs involving cognitive functions following nontraumatic intracerebral hemorrhage
+I6912	0	Speech and language deficits following nontraumatic intracerebral hemorrhage
+I69120	1	Aphasia following nontraumatic intracerebral hemorrhage
+I69121	1	Dysphasia following nontraumatic intracerebral hemorrhage
+I69122	1	Dysarthria following nontraumatic intracerebral hemorrhage
+I69123	1	Fluency disorder following nontraumatic intracerebral hemorrhage
+I69128	1	Other speech and language deficits following nontraumatic intracerebral hemorrhage
+I6913	0	Monoplegia of upper limb following nontraumatic intracerebral hemorrhage
+I69131	1	Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting right dominant side
+I69132	1	Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting left dominant side
+I69133	1	Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting right non-dominant side
+I69134	1	Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting left non-dominant side
+I69139	1	Monoplegia of upper limb following nontraumatic intracerebral hemorrhage affecting unspecified side
+I6914	0	Monoplegia of lower limb following nontraumatic intracerebral hemorrhage
+I69141	1	Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting right dominant side
+I69142	1	Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting left dominant side
+I69143	1	Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting right non-dominant side
+I69144	1	Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting left non-dominant side
+I69149	1	Monoplegia of lower limb following nontraumatic intracerebral hemorrhage affecting unspecified side
+I6915	0	Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage
+I69151	1	Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting right dominant side
+I69152	1	Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting left dominant side
+I69153	1	Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting right non-dominant side
+I69154	1	Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting left non-dominant side
+I69159	1	Hemiplegia and hemiparesis following nontraumatic intracerebral hemorrhage affecting unspecified side
+I6916	0	Other paralytic syndrome following nontraumatic intracerebral hemorrhage
+I69161	1	Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting right dominant side
+I69162	1	Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting left dominant side
+I69163	1	Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting right non-dominant side
+I69164	1	Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting left non-dominant side
+I69165	1	Other paralytic syndrome following nontraumatic intracerebral hemorrhage, bilateral
+I69169	1	Other paralytic syndrome following nontraumatic intracerebral hemorrhage affecting unspecified side
+I6919	0	Other sequelae of nontraumatic intracerebral hemorrhage
+I69190	1	Apraxia following nontraumatic intracerebral hemorrhage
+I69191	1	Dysphagia following nontraumatic intracerebral hemorrhage
+I69192	1	Facial weakness following nontraumatic intracerebral hemorrhage
+I69193	1	Ataxia following nontraumatic intracerebral hemorrhage
+I69198	1	Other sequelae of nontraumatic intracerebral hemorrhage
+I692	0	Sequelae of other nontraumatic intracranial hemorrhage
+I6920	1	Unspecified sequelae of other nontraumatic intracranial hemorrhage
+I6921	0	Cognitive deficits following other nontraumatic intracranial hemorrhage
+I69210	1	Attention and concentration deficit following other nontraumatic intracranial hemorrhage
+I69211	1	Memory deficit following other nontraumatic intracranial hemorrhage
+I69212	1	Visuospatial deficit and spatial neglect following other nontraumatic intracranial hemorrhage
+I69213	1	Psychomotor deficit following other nontraumatic intracranial hemorrhage
+I69214	1	Frontal lobe and executive function deficit following other nontraumatic intracranial hemorrhage
+I69215	1	Cognitive social or emotional deficit following other nontraumatic intracranial hemorrhage
+I69218	1	Other symptoms and signs involving cognitive functions following other nontraumatic intracranial hemorrhage
+I69219	1	Unspecified symptoms and signs involving cognitive functions following other nontraumatic intracranial hemorrhage
+I6922	0	Speech and language deficits following other nontraumatic intracranial hemorrhage
+I69220	1	Aphasia following other nontraumatic intracranial hemorrhage
+I69221	1	Dysphasia following other nontraumatic intracranial hemorrhage
+I69222	1	Dysarthria following other nontraumatic intracranial hemorrhage
+I69223	1	Fluency disorder following other nontraumatic intracranial hemorrhage
+I69228	1	Other speech and language deficits following other nontraumatic intracranial hemorrhage
+I6923	0	Monoplegia of upper limb following other nontraumatic intracranial hemorrhage
+I69231	1	Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting right dominant side
+I69232	1	Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting left dominant side
+I69233	1	Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting right non-dominant side
+I69234	1	Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting left non-dominant side
+I69239	1	Monoplegia of upper limb following other nontraumatic intracranial hemorrhage affecting unspecified side
+I6924	0	Monoplegia of lower limb following other nontraumatic intracranial hemorrhage
+I69241	1	Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting right dominant side
+I69242	1	Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting left dominant side
+I69243	1	Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting right non-dominant side
+I69244	1	Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting left non-dominant side
+I69249	1	Monoplegia of lower limb following other nontraumatic intracranial hemorrhage affecting unspecified side
+I6925	0	Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage
+I69251	1	Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting right dominant side
+I69252	1	Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting left dominant side
+I69253	1	Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting right non-dominant side
+I69254	1	Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting left non-dominant side
+I69259	1	Hemiplegia and hemiparesis following other nontraumatic intracranial hemorrhage affecting unspecified side
+I6926	0	Other paralytic syndrome following other nontraumatic intracranial hemorrhage
+I69261	1	Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting right dominant side
+I69262	1	Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting left dominant side
+I69263	1	Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting right non-dominant side
+I69264	1	Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting left non-dominant side
+I69265	1	Other paralytic syndrome following other nontraumatic intracranial hemorrhage, bilateral
+I69269	1	Other paralytic syndrome following other nontraumatic intracranial hemorrhage affecting unspecified side
+I6929	0	Other sequelae of other nontraumatic intracranial hemorrhage
+I69290	1	Apraxia following other nontraumatic intracranial hemorrhage
+I69291	1	Dysphagia following other nontraumatic intracranial hemorrhage
+I69292	1	Facial weakness following other nontraumatic intracranial hemorrhage
+I69293	1	Ataxia following other nontraumatic intracranial hemorrhage
+I69298	1	Other sequelae of other nontraumatic intracranial hemorrhage
+I693	0	Sequelae of cerebral infarction
+I6930	1	Unspecified sequelae of cerebral infarction
+I6931	0	Cognitive deficits following cerebral infarction
+I69310	1	Attention and concentration deficit following cerebral infarction
+I69311	1	Memory deficit following cerebral infarction
+I69312	1	Visuospatial deficit and spatial neglect following cerebral infarction
+I69313	1	Psychomotor deficit following cerebral infarction
+I69314	1	Frontal lobe and executive function deficit following cerebral infarction
+I69315	1	Cognitive social or emotional deficit following cerebral infarction
+I69318	1	Other symptoms and signs involving cognitive functions following cerebral infarction
+I69319	1	Unspecified symptoms and signs involving cognitive functions following cerebral infarction
+I6932	0	Speech and language deficits following cerebral infarction
+I69320	1	Aphasia following cerebral infarction
+I69321	1	Dysphasia following cerebral infarction
+I69322	1	Dysarthria following cerebral infarction
+I69323	1	Fluency disorder following cerebral infarction
+I69328	1	Other speech and language deficits following cerebral infarction
+I6933	0	Monoplegia of upper limb following cerebral infarction
+I69331	1	Monoplegia of upper limb following cerebral infarction affecting right dominant side
+I69332	1	Monoplegia of upper limb following cerebral infarction affecting left dominant side
+I69333	1	Monoplegia of upper limb following cerebral infarction affecting right non-dominant side
+I69334	1	Monoplegia of upper limb following cerebral infarction affecting left non-dominant side
+I69339	1	Monoplegia of upper limb following cerebral infarction affecting unspecified side
+I6934	0	Monoplegia of lower limb following cerebral infarction
+I69341	1	Monoplegia of lower limb following cerebral infarction affecting right dominant side
+I69342	1	Monoplegia of lower limb following cerebral infarction affecting left dominant side
+I69343	1	Monoplegia of lower limb following cerebral infarction affecting right non-dominant side
+I69344	1	Monoplegia of lower limb following cerebral infarction affecting left non-dominant side
+I69349	1	Monoplegia of lower limb following cerebral infarction affecting unspecified side
+I6935	0	Hemiplegia and hemiparesis following cerebral infarction
+I69351	1	Hemiplegia and hemiparesis following cerebral infarction affecting right dominant side
+I69352	1	Hemiplegia and hemiparesis following cerebral infarction affecting left dominant side
+I69353	1	Hemiplegia and hemiparesis following cerebral infarction affecting right non-dominant side
+I69354	1	Hemiplegia and hemiparesis following cerebral infarction affecting left non-dominant side
+I69359	1	Hemiplegia and hemiparesis following cerebral infarction affecting unspecified side
+I6936	0	Other paralytic syndrome following cerebral infarction
+I69361	1	Other paralytic syndrome following cerebral infarction affecting right dominant side
+I69362	1	Other paralytic syndrome following cerebral infarction affecting left dominant side
+I69363	1	Other paralytic syndrome following cerebral infarction affecting right non-dominant side
+I69364	1	Other paralytic syndrome following cerebral infarction affecting left non-dominant side
+I69365	1	Other paralytic syndrome following cerebral infarction, bilateral
+I69369	1	Other paralytic syndrome following cerebral infarction affecting unspecified side
+I6939	0	Other sequelae of cerebral infarction
+I69390	1	Apraxia following cerebral infarction
+I69391	1	Dysphagia following cerebral infarction
+I69392	1	Facial weakness following cerebral infarction
+I69393	1	Ataxia following cerebral infarction
+I69398	1	Other sequelae of cerebral infarction
+I698	0	Sequelae of other cerebrovascular diseases
+I6980	1	Unspecified sequelae of other cerebrovascular disease
+I6981	0	Cognitive deficits following other cerebrovascular disease
+I69810	1	Attention and concentration deficit following other cerebrovascular disease
+I69811	1	Memory deficit following other cerebrovascular disease
+I69812	1	Visuospatial deficit and spatial neglect following other cerebrovascular disease
+I69813	1	Psychomotor deficit following other cerebrovascular disease
+I69814	1	Frontal lobe and executive function deficit following other cerebrovascular disease
+I69815	1	Cognitive social or emotional deficit following other cerebrovascular disease
+I69818	1	Other symptoms and signs involving cognitive functions following other cerebrovascular disease
+I69819	1	Unspecified symptoms and signs involving cognitive functions following other cerebrovascular disease
+I6982	0	Speech and language deficits following other cerebrovascular disease
+I69820	1	Aphasia following other cerebrovascular disease
+I69821	1	Dysphasia following other cerebrovascular disease
+I69822	1	Dysarthria following other cerebrovascular disease
+I69823	1	Fluency disorder following other cerebrovascular disease
+I69828	1	Other speech and language deficits following other cerebrovascular disease
+I6983	0	Monoplegia of upper limb following other cerebrovascular disease
+I69831	1	Monoplegia of upper limb following other cerebrovascular disease affecting right dominant side
+I69832	1	Monoplegia of upper limb following other cerebrovascular disease affecting left dominant side
+I69833	1	Monoplegia of upper limb following other cerebrovascular disease affecting right non-dominant side
+I69834	1	Monoplegia of upper limb following other cerebrovascular disease affecting left non-dominant side
+I69839	1	Monoplegia of upper limb following other cerebrovascular disease affecting unspecified side
+I6984	0	Monoplegia of lower limb following other cerebrovascular disease
+I69841	1	Monoplegia of lower limb following other cerebrovascular disease affecting right dominant side
+I69842	1	Monoplegia of lower limb following other cerebrovascular disease affecting left dominant side
+I69843	1	Monoplegia of lower limb following other cerebrovascular disease affecting right non-dominant side
+I69844	1	Monoplegia of lower limb following other cerebrovascular disease affecting left non-dominant side
+I69849	1	Monoplegia of lower limb following other cerebrovascular disease affecting unspecified side
+I6985	0	Hemiplegia and hemiparesis following other cerebrovascular disease
+I69851	1	Hemiplegia and hemiparesis following other cerebrovascular disease affecting right dominant side
+I69852	1	Hemiplegia and hemiparesis following other cerebrovascular disease affecting left dominant side
+I69853	1	Hemiplegia and hemiparesis following other cerebrovascular disease affecting right non-dominant side
+I69854	1	Hemiplegia and hemiparesis following other cerebrovascular disease affecting left non-dominant side
+I69859	1	Hemiplegia and hemiparesis following other cerebrovascular disease affecting unspecified side
+I6986	0	Other paralytic syndrome following other cerebrovascular disease
+I69861	1	Other paralytic syndrome following other cerebrovascular disease affecting right dominant side
+I69862	1	Other paralytic syndrome following other cerebrovascular disease affecting left dominant side
+I69863	1	Other paralytic syndrome following other cerebrovascular disease affecting right non-dominant side
+I69864	1	Other paralytic syndrome following other cerebrovascular disease affecting left non-dominant side
+I69865	1	Other paralytic syndrome following other cerebrovascular disease, bilateral
+I69869	1	Other paralytic syndrome following other cerebrovascular disease affecting unspecified side
+I6989	0	Other sequelae of other cerebrovascular disease
+I69890	1	Apraxia following other cerebrovascular disease
+I69891	1	Dysphagia following other cerebrovascular disease
+I69892	1	Facial weakness following other cerebrovascular disease
+I69893	1	Ataxia following other cerebrovascular disease
+I69898	1	Other sequelae of other cerebrovascular disease
+I699	0	Sequelae of unspecified cerebrovascular diseases
+I6990	1	Unspecified sequelae of unspecified cerebrovascular disease
+I6991	0	Cognitive deficits following unspecified cerebrovascular disease
+I69910	1	Attention and concentration deficit following unspecified cerebrovascular disease
+I69911	1	Memory deficit following unspecified cerebrovascular disease
+I69912	1	Visuospatial deficit and spatial neglect following unspecified cerebrovascular disease
+I69913	1	Psychomotor deficit following unspecified cerebrovascular disease
+I69914	1	Frontal lobe and executive function deficit following unspecified cerebrovascular disease
+I69915	1	Cognitive social or emotional deficit following unspecified cerebrovascular disease
+I69918	1	Other symptoms and signs involving cognitive functions following unspecified cerebrovascular disease
+I69919	1	Unspecified symptoms and signs involving cognitive functions following unspecified cerebrovascular disease
+I6992	0	Speech and language deficits following unspecified cerebrovascular disease
+I69920	1	Aphasia following unspecified cerebrovascular disease
+I69921	1	Dysphasia following unspecified cerebrovascular disease
+I69922	1	Dysarthria following unspecified cerebrovascular disease
+I69923	1	Fluency disorder following unspecified cerebrovascular disease
+I69928	1	Other speech and language deficits following unspecified cerebrovascular disease
+I6993	0	Monoplegia of upper limb following unspecified cerebrovascular disease
+I69931	1	Monoplegia of upper limb following unspecified cerebrovascular disease affecting right dominant side
+I69932	1	Monoplegia of upper limb following unspecified cerebrovascular disease affecting left dominant side
+I69933	1	Monoplegia of upper limb following unspecified cerebrovascular disease affecting right non-dominant side
+I69934	1	Monoplegia of upper limb following unspecified cerebrovascular disease affecting left non-dominant side
+I69939	1	Monoplegia of upper limb following unspecified cerebrovascular disease affecting unspecified side
+I6994	0	Monoplegia of lower limb following unspecified cerebrovascular disease
+I69941	1	Monoplegia of lower limb following unspecified cerebrovascular disease affecting right dominant side
+I69942	1	Monoplegia of lower limb following unspecified cerebrovascular disease affecting left dominant side
+I69943	1	Monoplegia of lower limb following unspecified cerebrovascular disease affecting right non-dominant side
+I69944	1	Monoplegia of lower limb following unspecified cerebrovascular disease affecting left non-dominant side
+I69949	1	Monoplegia of lower limb following unspecified cerebrovascular disease affecting unspecified side
+I6995	0	Hemiplegia and hemiparesis following unspecified cerebrovascular disease
+I69951	1	Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting right dominant side
+I69952	1	Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting left dominant side
+I69953	1	Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting right non-dominant side
+I69954	1	Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting left non-dominant side
+I69959	1	Hemiplegia and hemiparesis following unspecified cerebrovascular disease affecting unspecified side
+I6996	0	Other paralytic syndrome following unspecified cerebrovascular disease
+I69961	1	Other paralytic syndrome following unspecified cerebrovascular disease affecting right dominant side
+I69962	1	Other paralytic syndrome following unspecified cerebrovascular disease affecting left dominant side
+I69963	1	Other paralytic syndrome following unspecified cerebrovascular disease affecting right non-dominant side
+I69964	1	Other paralytic syndrome following unspecified cerebrovascular disease affecting left non-dominant side
+I69965	1	Other paralytic syndrome following unspecified cerebrovascular disease, bilateral
+I69969	1	Other paralytic syndrome following unspecified cerebrovascular disease affecting unspecified side
+I6999	0	Other sequelae of unspecified cerebrovascular disease
+I69990	1	Apraxia following unspecified cerebrovascular disease
+I69991	1	Dysphagia following unspecified cerebrovascular disease
+I69992	1	Facial weakness following unspecified cerebrovascular disease
+I69993	1	Ataxia following unspecified cerebrovascular disease
+I69998	1	Other sequelae following unspecified cerebrovascular disease
+I70	0	Atherosclerosis
+I700	1	Atherosclerosis of aorta
+I701	1	Atherosclerosis of renal artery
+I702	0	Atherosclerosis of native arteries of the extremities
+I7020	0	Unspecified atherosclerosis of native arteries of extremities
+I70201	1	Unspecified atherosclerosis of native arteries of extremities, right leg
+I70202	1	Unspecified atherosclerosis of native arteries of extremities, left leg
+I70203	1	Unspecified atherosclerosis of native arteries of extremities, bilateral legs
+I70208	1	Unspecified atherosclerosis of native arteries of extremities, other extremity
+I70209	1	Unspecified atherosclerosis of native arteries of extremities, unspecified extremity
+I7021	0	Atherosclerosis of native arteries of extremities with intermittent claudication
+I70211	1	Atherosclerosis of native arteries of extremities with intermittent claudication, right leg
+I70212	1	Atherosclerosis of native arteries of extremities with intermittent claudication, left leg
+I70213	1	Atherosclerosis of native arteries of extremities with intermittent claudication, bilateral legs
+I70218	1	Atherosclerosis of native arteries of extremities with intermittent claudication, other extremity
+I70219	1	Atherosclerosis of native arteries of extremities with intermittent claudication, unspecified extremity
+I7022	0	Atherosclerosis of native arteries of extremities with rest pain
+I70221	1	Atherosclerosis of native arteries of extremities with rest pain, right leg
+I70222	1	Atherosclerosis of native arteries of extremities with rest pain, left leg
+I70223	1	Atherosclerosis of native arteries of extremities with rest pain, bilateral legs
+I70228	1	Atherosclerosis of native arteries of extremities with rest pain, other extremity
+I70229	1	Atherosclerosis of native arteries of extremities with rest pain, unspecified extremity
+I7023	0	Atherosclerosis of native arteries of right leg with ulceration
+I70231	1	Atherosclerosis of native arteries of right leg with ulceration of thigh
+I70232	1	Atherosclerosis of native arteries of right leg with ulceration of calf
+I70233	1	Atherosclerosis of native arteries of right leg with ulceration of ankle
+I70234	1	Atherosclerosis of native arteries of right leg with ulceration of heel and midfoot
+I70235	1	Atherosclerosis of native arteries of right leg with ulceration of other part of foot
+I70238	1	Atherosclerosis of native arteries of right leg with ulceration of other part of lower leg
+I70239	1	Atherosclerosis of native arteries of right leg with ulceration of unspecified site
+I7024	0	Atherosclerosis of native arteries of left leg with ulceration
+I70241	1	Atherosclerosis of native arteries of left leg with ulceration of thigh
+I70242	1	Atherosclerosis of native arteries of left leg with ulceration of calf
+I70243	1	Atherosclerosis of native arteries of left leg with ulceration of ankle
+I70244	1	Atherosclerosis of native arteries of left leg with ulceration of heel and midfoot
+I70245	1	Atherosclerosis of native arteries of left leg with ulceration of other part of foot
+I70248	1	Atherosclerosis of native arteries of left leg with ulceration of other part of lower leg
+I70249	1	Atherosclerosis of native arteries of left leg with ulceration of unspecified site
+I7025	1	Atherosclerosis of native arteries of other extremities with ulceration
+I7026	0	Atherosclerosis of native arteries of extremities with gangrene
+I70261	1	Atherosclerosis of native arteries of extremities with gangrene, right leg
+I70262	1	Atherosclerosis of native arteries of extremities with gangrene, left leg
+I70263	1	Atherosclerosis of native arteries of extremities with gangrene, bilateral legs
+I70268	1	Atherosclerosis of native arteries of extremities with gangrene, other extremity
+I70269	1	Atherosclerosis of native arteries of extremities with gangrene, unspecified extremity
+I7029	0	Other atherosclerosis of native arteries of extremities
+I70291	1	Other atherosclerosis of native arteries of extremities, right leg
+I70292	1	Other atherosclerosis of native arteries of extremities, left leg
+I70293	1	Other atherosclerosis of native arteries of extremities, bilateral legs
+I70298	1	Other atherosclerosis of native arteries of extremities, other extremity
+I70299	1	Other atherosclerosis of native arteries of extremities, unspecified extremity
+I703	0	Atherosclerosis of unspecified type of bypass graft(s) of the extremities
+I7030	0	Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities
+I70301	1	Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, right leg
+I70302	1	Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, left leg
+I70303	1	Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, bilateral legs
+I70308	1	Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, other extremity
+I70309	1	Unspecified atherosclerosis of unspecified type of bypass graft(s) of the extremities, unspecified extremity
+I7031	0	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication
+I70311	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, right leg
+I70312	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, left leg
+I70313	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, bilateral legs
+I70318	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, other extremity
+I70319	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with intermittent claudication, unspecified extremity
+I7032	0	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain
+I70321	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, right leg
+I70322	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, left leg
+I70323	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, bilateral legs
+I70328	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, other extremity
+I70329	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with rest pain, unspecified extremity
+I7033	0	Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration
+I70331	1	Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of thigh
+I70332	1	Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of calf
+I70333	1	Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of ankle
+I70334	1	Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of heel and midfoot
+I70335	1	Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of other part of foot
+I70338	1	Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of other part of lower leg
+I70339	1	Atherosclerosis of unspecified type of bypass graft(s) of the right leg with ulceration of unspecified site
+I7034	0	Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration
+I70341	1	Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of thigh
+I70342	1	Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of calf
+I70343	1	Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of ankle
+I70344	1	Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of heel and midfoot
+I70345	1	Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of other part of foot
+I70348	1	Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of other part of lower leg
+I70349	1	Atherosclerosis of unspecified type of bypass graft(s) of the left leg with ulceration of unspecified site
+I7035	1	Atherosclerosis of unspecified type of bypass graft(s) of other extremity with ulceration
+I7036	0	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene
+I70361	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, right leg
+I70362	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, left leg
+I70363	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, bilateral legs
+I70368	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, other extremity
+I70369	1	Atherosclerosis of unspecified type of bypass graft(s) of the extremities with gangrene, unspecified extremity
+I7039	0	Other atherosclerosis of unspecified type of bypass graft(s) of the extremities
+I70391	1	Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, right leg
+I70392	1	Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, left leg
+I70393	1	Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, bilateral legs
+I70398	1	Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, other extremity
+I70399	1	Other atherosclerosis of unspecified type of bypass graft(s) of the extremities, unspecified extremity
+I704	0	Atherosclerosis of autologous vein bypass graft(s) of the extremities
+I7040	0	Unspecified atherosclerosis of autologous vein bypass graft(s) of the extremities
+I70401	1	Unspecified atherosclerosis of autologous vein bypass graft(s) of the extremities, right leg
+I70402	1	Unspecified atherosclerosis of autologous vein bypass graft(s) of the extremities, left leg
+I70403	1	Unspecified atherosclerosis of autologous vein bypass graft(s) of the extremities, bilateral legs
+I70408	1	Unspecified atherosclerosis of autologous vein bypass graft(s) of the extremities, other extremity
+I70409	1	Unspecified atherosclerosis of autologous vein bypass graft(s) of the extremities, unspecified extremity
+I7041	0	Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication
+I70411	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, right leg
+I70412	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, left leg
+I70413	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, bilateral legs
+I70418	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, other extremity
+I70419	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with intermittent claudication, unspecified extremity
+I7042	0	Atherosclerosis of autologous vein bypass graft(s) of the extremities with rest pain
+I70421	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with rest pain, right leg
+I70422	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with rest pain, left leg
+I70423	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with rest pain, bilateral legs
+I70428	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with rest pain, other extremity
+I70429	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with rest pain, unspecified extremity
+I7043	0	Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration
+I70431	1	Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of thigh
+I70432	1	Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of calf
+I70433	1	Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of ankle
+I70434	1	Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of heel and midfoot
+I70435	1	Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of other part of foot
+I70438	1	Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of other part of lower leg
+I70439	1	Atherosclerosis of autologous vein bypass graft(s) of the right leg with ulceration of unspecified site
+I7044	0	Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration
+I70441	1	Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of thigh
+I70442	1	Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of calf
+I70443	1	Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of ankle
+I70444	1	Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of heel and midfoot
+I70445	1	Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of other part of foot
+I70448	1	Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of other part of lower leg
+I70449	1	Atherosclerosis of autologous vein bypass graft(s) of the left leg with ulceration of unspecified site
+I7045	1	Atherosclerosis of autologous vein bypass graft(s) of other extremity with ulceration
+I7046	0	Atherosclerosis of autologous vein bypass graft(s) of the extremities with gangrene
+I70461	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with gangrene, right leg
+I70462	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with gangrene, left leg
+I70463	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with gangrene, bilateral legs
+I70468	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with gangrene, other extremity
+I70469	1	Atherosclerosis of autologous vein bypass graft(s) of the extremities with gangrene, unspecified extremity
+I7049	0	Other atherosclerosis of autologous vein bypass graft(s) of the extremities
+I70491	1	Other atherosclerosis of autologous vein bypass graft(s) of the extremities, right leg
+I70492	1	Other atherosclerosis of autologous vein bypass graft(s) of the extremities, left leg
+I70493	1	Other atherosclerosis of autologous vein bypass graft(s) of the extremities, bilateral legs
+I70498	1	Other atherosclerosis of autologous vein bypass graft(s) of the extremities, other extremity
+I70499	1	Other atherosclerosis of autologous vein bypass graft(s) of the extremities, unspecified extremity
+I705	0	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities
+I7050	0	Unspecified atherosclerosis of nonautologous biological bypass graft(s) of the extremities
+I70501	1	Unspecified atherosclerosis of nonautologous biological bypass graft(s) of the extremities, right leg
+I70502	1	Unspecified atherosclerosis of nonautologous biological bypass graft(s) of the extremities, left leg
+I70503	1	Unspecified atherosclerosis of nonautologous biological bypass graft(s) of the extremities, bilateral legs
+I70508	1	Unspecified atherosclerosis of nonautologous biological bypass graft(s) of the extremities, other extremity
+I70509	1	Unspecified atherosclerosis of nonautologous biological bypass graft(s) of the extremities, unspecified extremity
+I7051	0	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities intermittent claudication
+I70511	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, right leg
+I70512	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, left leg
+I70513	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, bilateral legs
+I70518	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, other extremity
+I70519	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with intermittent claudication, unspecified extremity
+I7052	0	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain
+I70521	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain, right leg
+I70522	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain, left leg
+I70523	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain, bilateral legs
+I70528	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain, other extremity
+I70529	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with rest pain, unspecified extremity
+I7053	0	Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration
+I70531	1	Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of thigh
+I70532	1	Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of calf
+I70533	1	Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of ankle
+I70534	1	Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of heel and midfoot
+I70535	1	Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of other part of foot
+I70538	1	Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of other part of lower leg
+I70539	1	Atherosclerosis of nonautologous biological bypass graft(s) of the right leg with ulceration of unspecified site
+I7054	0	Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration
+I70541	1	Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of thigh
+I70542	1	Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of calf
+I70543	1	Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of ankle
+I70544	1	Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of heel and midfoot
+I70545	1	Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of other part of foot
+I70548	1	Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of other part of lower leg
+I70549	1	Atherosclerosis of nonautologous biological bypass graft(s) of the left leg with ulceration of unspecified site
+I7055	1	Atherosclerosis of nonautologous biological bypass graft(s) of other extremity with ulceration
+I7056	0	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with gangrene
+I70561	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with gangrene, right leg
+I70562	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with gangrene, left leg
+I70563	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with gangrene, bilateral legs
+I70568	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with gangrene, other extremity
+I70569	1	Atherosclerosis of nonautologous biological bypass graft(s) of the extremities with gangrene, unspecified extremity
+I7059	0	Other atherosclerosis of nonautologous biological bypass graft(s) of the extremities
+I70591	1	Other atherosclerosis of nonautologous biological bypass graft(s) of the extremities, right leg
+I70592	1	Other atherosclerosis of nonautologous biological bypass graft(s) of the extremities, left leg
+I70593	1	Other atherosclerosis of nonautologous biological bypass graft(s) of the extremities, bilateral legs
+I70598	1	Other atherosclerosis of nonautologous biological bypass graft(s) of the extremities, other extremity
+I70599	1	Other atherosclerosis of nonautologous biological bypass graft(s) of the extremities, unspecified extremity
+I706	0	Atherosclerosis of nonbiological bypass graft(s) of the extremities
+I7060	0	Unspecified atherosclerosis of nonbiological bypass graft(s) of the extremities
+I70601	1	Unspecified atherosclerosis of nonbiological bypass graft(s) of the extremities, right leg
+I70602	1	Unspecified atherosclerosis of nonbiological bypass graft(s) of the extremities, left leg
+I70603	1	Unspecified atherosclerosis of nonbiological bypass graft(s) of the extremities, bilateral legs
+I70608	1	Unspecified atherosclerosis of nonbiological bypass graft(s) of the extremities, other extremity
+I70609	1	Unspecified atherosclerosis of nonbiological bypass graft(s) of the extremities, unspecified extremity
+I7061	0	Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication
+I70611	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, right leg
+I70612	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, left leg
+I70613	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, bilateral legs
+I70618	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, other extremity
+I70619	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with intermittent claudication, unspecified extremity
+I7062	0	Atherosclerosis of nonbiological bypass graft(s) of the extremities with rest pain
+I70621	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with rest pain, right leg
+I70622	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with rest pain, left leg
+I70623	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with rest pain, bilateral legs
+I70628	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with rest pain, other extremity
+I70629	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with rest pain, unspecified extremity
+I7063	0	Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration
+I70631	1	Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of thigh
+I70632	1	Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of calf
+I70633	1	Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of ankle
+I70634	1	Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of heel and midfoot
+I70635	1	Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of other part of foot
+I70638	1	Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of other part of lower leg
+I70639	1	Atherosclerosis of nonbiological bypass graft(s) of the right leg with ulceration of unspecified site
+I7064	0	Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration
+I70641	1	Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of thigh
+I70642	1	Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of calf
+I70643	1	Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of ankle
+I70644	1	Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of heel and midfoot
+I70645	1	Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of other part of foot
+I70648	1	Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of other part of lower leg
+I70649	1	Atherosclerosis of nonbiological bypass graft(s) of the left leg with ulceration of unspecified site
+I7065	1	Atherosclerosis of nonbiological bypass graft(s) of other extremity with ulceration
+I7066	0	Atherosclerosis of nonbiological bypass graft(s) of the extremities with gangrene
+I70661	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with gangrene, right leg
+I70662	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with gangrene, left leg
+I70663	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with gangrene, bilateral legs
+I70668	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with gangrene, other extremity
+I70669	1	Atherosclerosis of nonbiological bypass graft(s) of the extremities with gangrene, unspecified extremity
+I7069	0	Other atherosclerosis of nonbiological bypass graft(s) of the extremities
+I70691	1	Other atherosclerosis of nonbiological bypass graft(s) of the extremities, right leg
+I70692	1	Other atherosclerosis of nonbiological bypass graft(s) of the extremities, left leg
+I70693	1	Other atherosclerosis of nonbiological bypass graft(s) of the extremities, bilateral legs
+I70698	1	Other atherosclerosis of nonbiological bypass graft(s) of the extremities, other extremity
+I70699	1	Other atherosclerosis of nonbiological bypass graft(s) of the extremities, unspecified extremity
+I707	0	Atherosclerosis of other type of bypass graft(s) of the extremities
+I7070	0	Unspecified atherosclerosis of other type of bypass graft(s) of the extremities
+I70701	1	Unspecified atherosclerosis of other type of bypass graft(s) of the extremities, right leg
+I70702	1	Unspecified atherosclerosis of other type of bypass graft(s) of the extremities, left leg
+I70703	1	Unspecified atherosclerosis of other type of bypass graft(s) of the extremities, bilateral legs
+I70708	1	Unspecified atherosclerosis of other type of bypass graft(s) of the extremities, other extremity
+I70709	1	Unspecified atherosclerosis of other type of bypass graft(s) of the extremities, unspecified extremity
+I7071	0	Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication
+I70711	1	Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, right leg
+I70712	1	Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, left leg
+I70713	1	Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, bilateral legs
+I70718	1	Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, other extremity
+I70719	1	Atherosclerosis of other type of bypass graft(s) of the extremities with intermittent claudication, unspecified extremity
+I7072	0	Atherosclerosis of other type of bypass graft(s) of the extremities with rest pain
+I70721	1	Atherosclerosis of other type of bypass graft(s) of the extremities with rest pain, right leg
+I70722	1	Atherosclerosis of other type of bypass graft(s) of the extremities with rest pain, left leg
+I70723	1	Atherosclerosis of other type of bypass graft(s) of the extremities with rest pain, bilateral legs
+I70728	1	Atherosclerosis of other type of bypass graft(s) of the extremities with rest pain, other extremity
+I70729	1	Atherosclerosis of other type of bypass graft(s) of the extremities with rest pain, unspecified extremity
+I7073	0	Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration
+I70731	1	Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of thigh
+I70732	1	Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of calf
+I70733	1	Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of ankle
+I70734	1	Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of heel and midfoot
+I70735	1	Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of other part of foot
+I70738	1	Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of other part of lower leg
+I70739	1	Atherosclerosis of other type of bypass graft(s) of the right leg with ulceration of unspecified site
+I7074	0	Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration
+I70741	1	Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of thigh
+I70742	1	Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of calf
+I70743	1	Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of ankle
+I70744	1	Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of heel and midfoot
+I70745	1	Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of other part of foot
+I70748	1	Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of other part of lower leg
+I70749	1	Atherosclerosis of other type of bypass graft(s) of the left leg with ulceration of unspecified site
+I7075	1	Atherosclerosis of other type of bypass graft(s) of other extremity with ulceration
+I7076	0	Atherosclerosis of other type of bypass graft(s) of the extremities with gangrene
+I70761	1	Atherosclerosis of other type of bypass graft(s) of the extremities with gangrene, right leg
+I70762	1	Atherosclerosis of other type of bypass graft(s) of the extremities with gangrene, left leg
+I70763	1	Atherosclerosis of other type of bypass graft(s) of the extremities with gangrene, bilateral legs
+I70768	1	Atherosclerosis of other type of bypass graft(s) of the extremities with gangrene, other extremity
+I70769	1	Atherosclerosis of other type of bypass graft(s) of the extremities with gangrene, unspecified extremity
+I7079	0	Other atherosclerosis of other type of bypass graft(s) of the extremities
+I70791	1	Other atherosclerosis of other type of bypass graft(s) of the extremities, right leg
+I70792	1	Other atherosclerosis of other type of bypass graft(s) of the extremities, left leg
+I70793	1	Other atherosclerosis of other type of bypass graft(s) of the extremities, bilateral legs
+I70798	1	Other atherosclerosis of other type of bypass graft(s) of the extremities, other extremity
+I70799	1	Other atherosclerosis of other type of bypass graft(s) of the extremities, unspecified extremity
+I708	1	Atherosclerosis of other arteries
+I709	0	Other and unspecified atherosclerosis
+I7090	1	Unspecified atherosclerosis
+I7091	1	Generalized atherosclerosis
+I7092	1	Chronic total occlusion of artery of the extremities
+I71	0	Aortic aneurysm and dissection
+I710	0	Dissection of aorta
+I7100	1	Dissection of unspecified site of aorta
+I7101	0	Dissection of thoracic aorta
+I71010	1	Dissection of ascending aorta
+I71011	1	Dissection of aortic arch
+I71012	1	Dissection of descending thoracic aorta
+I71019	1	Dissection of thoracic aorta, unspecified
+I7102	1	Dissection of abdominal aorta
+I7103	1	Dissection of thoracoabdominal aorta
+I711	0	Thoracic aortic aneurysm, ruptured
+I7110	1	Thoracic aortic aneurysm, ruptured, unspecified
+I7111	1	Aneurysm of the ascending aorta, ruptured
+I7112	1	Aneurysm of the aortic arch, ruptured
+I7113	1	Aneurysm of the descending thoracic aorta, ruptured
+I712	0	Thoracic aortic aneurysm, without rupture
+I7120	1	Thoracic aortic aneurysm, without rupture, unspecified
+I7121	1	Aneurysm of the ascending aorta, without rupture
+I7122	1	Aneurysm of the aortic arch, without rupture
+I7123	1	Aneurysm of the descending thoracic aorta, without rupture
+I713	0	Abdominal aortic aneurysm, ruptured
+I7130	1	Abdominal aortic aneurysm, ruptured, unspecified
+I7131	1	Pararenal abdominal aortic aneurysm, ruptured
+I7132	1	Juxtarenal abdominal aortic aneurysm, ruptured
+I7133	1	Infrarenal abdominal aortic aneurysm, ruptured
+I714	0	Abdominal aortic aneurysm, without rupture
+I7140	1	Abdominal aortic aneurysm, without rupture, unspecified
+I7141	1	Pararenal abdominal aortic aneurysm, without rupture
+I7142	1	Juxtarenal abdominal aortic aneurysm, without rupture
+I7143	1	Infrarenal abdominal aortic aneurysm, without rupture
+I715	0	Thoracoabdominal aortic aneurysm, ruptured
+I7150	1	Thoracoabdominal aortic aneurysm, ruptured, unspecified
+I7151	1	Supraceliac aneurysm of the thoracoabdominal aorta, ruptured
+I7152	1	Paravisceral aneurysm of the thoracoabdominal aorta, ruptured
+I716	0	Thoracoabdominal aortic aneurysm, without rupture
+I7160	1	Thoracoabdominal aortic aneurysm, without rupture, unspecified
+I7161	1	Supraceliac aneurysm of the thoracoabdominal aorta, without rupture
+I7162	1	Paravisceral aneurysm of the thoracoabdominal aorta, without rupture
+I718	1	Aortic aneurysm of unspecified site, ruptured
+I719	1	Aortic aneurysm of unspecified site, without rupture
+I72	0	Other aneurysm
+I720	1	Aneurysm of carotid artery
+I721	1	Aneurysm of artery of upper extremity
+I722	1	Aneurysm of renal artery
+I723	1	Aneurysm of iliac artery
+I724	1	Aneurysm of artery of lower extremity
+I725	1	Aneurysm of other precerebral arteries
+I726	1	Aneurysm of vertebral artery
+I728	1	Aneurysm of other specified arteries
+I729	1	Aneurysm of unspecified site
+I73	0	Other peripheral vascular diseases
+I730	0	Raynaud's syndrome
+I7300	1	Raynaud's syndrome without gangrene
+I7301	1	Raynaud's syndrome with gangrene
+I731	1	Thromboangiitis obliterans [Buerger's disease]
+I738	0	Other specified peripheral vascular diseases
+I7381	1	Erythromelalgia
+I7389	1	Other specified peripheral vascular diseases
+I739	1	Peripheral vascular disease, unspecified
+I74	0	Arterial embolism and thrombosis
+I740	0	Embolism and thrombosis of abdominal aorta
+I7401	1	Saddle embolus of abdominal aorta
+I7409	1	Other arterial embolism and thrombosis of abdominal aorta
+I741	0	Embolism and thrombosis of other and unspecified parts of aorta
+I7410	1	Embolism and thrombosis of unspecified parts of aorta
+I7411	1	Embolism and thrombosis of thoracic aorta
+I7419	1	Embolism and thrombosis of other parts of aorta
+I742	1	Embolism and thrombosis of arteries of the upper extremities
+I743	1	Embolism and thrombosis of arteries of the lower extremities
+I744	1	Embolism and thrombosis of arteries of extremities, unspecified
+I745	1	Embolism and thrombosis of iliac artery
+I748	1	Embolism and thrombosis of other arteries
+I749	1	Embolism and thrombosis of unspecified artery
+I75	0	Atheroembolism
+I750	0	Atheroembolism of extremities
+I7501	0	Atheroembolism of upper extremity
+I75011	1	Atheroembolism of right upper extremity
+I75012	1	Atheroembolism of left upper extremity
+I75013	1	Atheroembolism of bilateral upper extremities
+I75019	1	Atheroembolism of unspecified upper extremity
+I7502	0	Atheroembolism of lower extremity
+I75021	1	Atheroembolism of right lower extremity
+I75022	1	Atheroembolism of left lower extremity
+I75023	1	Atheroembolism of bilateral lower extremities
+I75029	1	Atheroembolism of unspecified lower extremity
+I758	0	Atheroembolism of other sites
+I7581	1	Atheroembolism of kidney
+I7589	1	Atheroembolism of other site
+I76	1	Septic arterial embolism
+I77	0	Other disorders of arteries and arterioles
+I770	1	Arteriovenous fistula, acquired
+I771	1	Stricture of artery
+I772	1	Rupture of artery
+I773	1	Arterial fibromuscular dysplasia
+I774	1	Celiac artery compression syndrome
+I775	1	Necrosis of artery
+I776	1	Arteritis, unspecified
+I777	0	Other arterial dissection
+I7770	1	Dissection of unspecified artery
+I7771	1	Dissection of carotid artery
+I7772	1	Dissection of iliac artery
+I7773	1	Dissection of renal artery
+I7774	1	Dissection of vertebral artery
+I7775	1	Dissection of other precerebral arteries
+I7776	1	Dissection of artery of upper extremity
+I7777	1	Dissection of artery of lower extremity
+I7779	1	Dissection of other specified artery
+I778	0	Other specified disorders of arteries and arterioles
+I7781	0	Aortic ectasia
+I77810	1	Thoracic aortic ectasia
+I77811	1	Abdominal aortic ectasia
+I77812	1	Thoracoabdominal aortic ectasia
+I77819	1	Aortic ectasia, unspecified site
+I7782	1	Antineutrophilic cytoplasmic antibody [ANCA] vasculitis
+I7789	1	Other specified disorders of arteries and arterioles
+I779	1	Disorder of arteries and arterioles, unspecified
+I78	0	Diseases of capillaries
+I780	1	Hereditary hemorrhagic telangiectasia
+I781	1	Nevus, non-neoplastic
+I788	1	Other diseases of capillaries
+I789	1	Disease of capillaries, unspecified
+I79	0	Disorders of arteries, arterioles and capillaries in diseases classified elsewhere
+I790	1	Aneurysm of aorta in diseases classified elsewhere
+I791	1	Aortitis in diseases classified elsewhere
+I798	1	Other disorders of arteries, arterioles and capillaries in diseases classified elsewhere
+I80	0	Phlebitis and thrombophlebitis
+I800	0	Phlebitis and thrombophlebitis of superficial vessels of lower extremities
+I8000	1	Phlebitis and thrombophlebitis of superficial vessels of unspecified lower extremity
+I8001	1	Phlebitis and thrombophlebitis of superficial vessels of right lower extremity
+I8002	1	Phlebitis and thrombophlebitis of superficial vessels of left lower extremity
+I8003	1	Phlebitis and thrombophlebitis of superficial vessels of lower extremities, bilateral
+I801	0	Phlebitis and thrombophlebitis of femoral vein
+I8010	1	Phlebitis and thrombophlebitis of unspecified femoral vein
+I8011	1	Phlebitis and thrombophlebitis of right femoral vein
+I8012	1	Phlebitis and thrombophlebitis of left femoral vein
+I8013	1	Phlebitis and thrombophlebitis of femoral vein, bilateral
+I802	0	Phlebitis and thrombophlebitis of other and unspecified deep vessels of lower extremities
+I8020	0	Phlebitis and thrombophlebitis of unspecified deep vessels of lower extremities
+I80201	1	Phlebitis and thrombophlebitis of unspecified deep vessels of right lower extremity
+I80202	1	Phlebitis and thrombophlebitis of unspecified deep vessels of left lower extremity
+I80203	1	Phlebitis and thrombophlebitis of unspecified deep vessels of lower extremities, bilateral
+I80209	1	Phlebitis and thrombophlebitis of unspecified deep vessels of unspecified lower extremity
+I8021	0	Phlebitis and thrombophlebitis of iliac vein
+I80211	1	Phlebitis and thrombophlebitis of right iliac vein
+I80212	1	Phlebitis and thrombophlebitis of left iliac vein
+I80213	1	Phlebitis and thrombophlebitis of iliac vein, bilateral
+I80219	1	Phlebitis and thrombophlebitis of unspecified iliac vein
+I8022	0	Phlebitis and thrombophlebitis of popliteal vein
+I80221	1	Phlebitis and thrombophlebitis of right popliteal vein
+I80222	1	Phlebitis and thrombophlebitis of left popliteal vein
+I80223	1	Phlebitis and thrombophlebitis of popliteal vein, bilateral
+I80229	1	Phlebitis and thrombophlebitis of unspecified popliteal vein
+I8023	0	Phlebitis and thrombophlebitis of tibial vein
+I80231	1	Phlebitis and thrombophlebitis of right tibial vein
+I80232	1	Phlebitis and thrombophlebitis of left tibial vein
+I80233	1	Phlebitis and thrombophlebitis of tibial vein, bilateral
+I80239	1	Phlebitis and thrombophlebitis of unspecified tibial vein
+I8024	0	Phlebitis and thrombophlebitis of peroneal vein
+I80241	1	Phlebitis and thrombophlebitis of right peroneal vein
+I80242	1	Phlebitis and thrombophlebitis of left peroneal vein
+I80243	1	Phlebitis and thrombophlebitis of peroneal vein, bilateral
+I80249	1	Phlebitis and thrombophlebitis of unspecified peroneal vein
+I8025	0	Phlebitis and thrombophlebitis of calf muscular vein
+I80251	1	Phlebitis and thrombophlebitis of right calf muscular vein
+I80252	1	Phlebitis and thrombophlebitis of left calf muscular vein
+I80253	1	Phlebitis and thrombophlebitis of calf muscular vein, bilateral
+I80259	1	Phlebitis and thrombophlebitis of unspecified calf muscular vein
+I8029	0	Phlebitis and thrombophlebitis of other deep vessels of lower extremities
+I80291	1	Phlebitis and thrombophlebitis of other deep vessels of right lower extremity
+I80292	1	Phlebitis and thrombophlebitis of other deep vessels of left lower extremity
+I80293	1	Phlebitis and thrombophlebitis of other deep vessels of lower extremity, bilateral
+I80299	1	Phlebitis and thrombophlebitis of other deep vessels of unspecified lower extremity
+I803	1	Phlebitis and thrombophlebitis of lower extremities, unspecified
+I808	1	Phlebitis and thrombophlebitis of other sites
+I809	1	Phlebitis and thrombophlebitis of unspecified site
+I81	1	Portal vein thrombosis
+I82	0	Other venous embolism and thrombosis
+I820	1	Budd-Chiari syndrome
+I821	1	Thrombophlebitis migrans
+I822	0	Embolism and thrombosis of vena cava and other thoracic veins
+I8221	0	Embolism and thrombosis of superior vena cava
+I82210	1	Acute embolism and thrombosis of superior vena cava
+I82211	1	Chronic embolism and thrombosis of superior vena cava
+I8222	0	Embolism and thrombosis of inferior vena cava
+I82220	1	Acute embolism and thrombosis of inferior vena cava
+I82221	1	Chronic embolism and thrombosis of inferior vena cava
+I8229	0	Embolism and thrombosis of other thoracic veins
+I82290	1	Acute embolism and thrombosis of other thoracic veins
+I82291	1	Chronic embolism and thrombosis of other thoracic veins
+I823	1	Embolism and thrombosis of renal vein
+I824	0	Acute embolism and thrombosis of deep veins of lower extremity
+I8240	0	Acute embolism and thrombosis of unspecified deep veins of lower extremity
+I82401	1	Acute embolism and thrombosis of unspecified deep veins of right lower extremity
+I82402	1	Acute embolism and thrombosis of unspecified deep veins of left lower extremity
+I82403	1	Acute embolism and thrombosis of unspecified deep veins of lower extremity, bilateral
+I82409	1	Acute embolism and thrombosis of unspecified deep veins of unspecified lower extremity
+I8241	0	Acute embolism and thrombosis of femoral vein
+I82411	1	Acute embolism and thrombosis of right femoral vein
+I82412	1	Acute embolism and thrombosis of left femoral vein
+I82413	1	Acute embolism and thrombosis of femoral vein, bilateral
+I82419	1	Acute embolism and thrombosis of unspecified femoral vein
+I8242	0	Acute embolism and thrombosis of iliac vein
+I82421	1	Acute embolism and thrombosis of right iliac vein
+I82422	1	Acute embolism and thrombosis of left iliac vein
+I82423	1	Acute embolism and thrombosis of iliac vein, bilateral
+I82429	1	Acute embolism and thrombosis of unspecified iliac vein
+I8243	0	Acute embolism and thrombosis of popliteal vein
+I82431	1	Acute embolism and thrombosis of right popliteal vein
+I82432	1	Acute embolism and thrombosis of left popliteal vein
+I82433	1	Acute embolism and thrombosis of popliteal vein, bilateral
+I82439	1	Acute embolism and thrombosis of unspecified popliteal vein
+I8244	0	Acute embolism and thrombosis of tibial vein
+I82441	1	Acute embolism and thrombosis of right tibial vein
+I82442	1	Acute embolism and thrombosis of left tibial vein
+I82443	1	Acute embolism and thrombosis of tibial vein, bilateral
+I82449	1	Acute embolism and thrombosis of unspecified tibial vein
+I8245	0	Acute embolism and thrombosis of peroneal vein
+I82451	1	Acute embolism and thrombosis of right peroneal vein
+I82452	1	Acute embolism and thrombosis of left peroneal vein
+I82453	1	Acute embolism and thrombosis of peroneal vein, bilateral
+I82459	1	Acute embolism and thrombosis of unspecified peroneal vein
+I8246	0	Acute embolism and thrombosis of calf muscular vein
+I82461	1	Acute embolism and thrombosis of right calf muscular vein
+I82462	1	Acute embolism and thrombosis of left calf muscular vein
+I82463	1	Acute embolism and thrombosis of calf muscular vein, bilateral
+I82469	1	Acute embolism and thrombosis of unspecified calf muscular vein
+I8249	0	Acute embolism and thrombosis of other specified deep vein of lower extremity
+I82491	1	Acute embolism and thrombosis of other specified deep vein of right lower extremity
+I82492	1	Acute embolism and thrombosis of other specified deep vein of left lower extremity
+I82493	1	Acute embolism and thrombosis of other specified deep vein of lower extremity, bilateral
+I82499	1	Acute embolism and thrombosis of other specified deep vein of unspecified lower extremity
+I824Y	0	Acute embolism and thrombosis of unspecified deep veins of proximal lower extremity
+I824Y1	1	Acute embolism and thrombosis of unspecified deep veins of right proximal lower extremity
+I824Y2	1	Acute embolism and thrombosis of unspecified deep veins of left proximal lower extremity
+I824Y3	1	Acute embolism and thrombosis of unspecified deep veins of proximal lower extremity, bilateral
+I824Y9	1	Acute embolism and thrombosis of unspecified deep veins of unspecified proximal lower extremity
+I824Z	0	Acute embolism and thrombosis of unspecified deep veins of distal lower extremity
+I824Z1	1	Acute embolism and thrombosis of unspecified deep veins of right distal lower extremity
+I824Z2	1	Acute embolism and thrombosis of unspecified deep veins of left distal lower extremity
+I824Z3	1	Acute embolism and thrombosis of unspecified deep veins of distal lower extremity, bilateral
+I824Z9	1	Acute embolism and thrombosis of unspecified deep veins of unspecified distal lower extremity
+I825	0	Chronic embolism and thrombosis of deep veins of lower extremity
+I8250	0	Chronic embolism and thrombosis of unspecified deep veins of lower extremity
+I82501	1	Chronic embolism and thrombosis of unspecified deep veins of right lower extremity
+I82502	1	Chronic embolism and thrombosis of unspecified deep veins of left lower extremity
+I82503	1	Chronic embolism and thrombosis of unspecified deep veins of lower extremity, bilateral
+I82509	1	Chronic embolism and thrombosis of unspecified deep veins of unspecified lower extremity
+I8251	0	Chronic embolism and thrombosis of femoral vein
+I82511	1	Chronic embolism and thrombosis of right femoral vein
+I82512	1	Chronic embolism and thrombosis of left femoral vein
+I82513	1	Chronic embolism and thrombosis of femoral vein, bilateral
+I82519	1	Chronic embolism and thrombosis of unspecified femoral vein
+I8252	0	Chronic embolism and thrombosis of iliac vein
+I82521	1	Chronic embolism and thrombosis of right iliac vein
+I82522	1	Chronic embolism and thrombosis of left iliac vein
+I82523	1	Chronic embolism and thrombosis of iliac vein, bilateral
+I82529	1	Chronic embolism and thrombosis of unspecified iliac vein
+I8253	0	Chronic embolism and thrombosis of popliteal vein
+I82531	1	Chronic embolism and thrombosis of right popliteal vein
+I82532	1	Chronic embolism and thrombosis of left popliteal vein
+I82533	1	Chronic embolism and thrombosis of popliteal vein, bilateral
+I82539	1	Chronic embolism and thrombosis of unspecified popliteal vein
+I8254	0	Chronic embolism and thrombosis of tibial vein
+I82541	1	Chronic embolism and thrombosis of right tibial vein
+I82542	1	Chronic embolism and thrombosis of left tibial vein
+I82543	1	Chronic embolism and thrombosis of tibial vein, bilateral
+I82549	1	Chronic embolism and thrombosis of unspecified tibial vein
+I8255	0	Chronic embolism and thrombosis of peroneal vein
+I82551	1	Chronic embolism and thrombosis of right peroneal vein
+I82552	1	Chronic embolism and thrombosis of left peroneal vein
+I82553	1	Chronic embolism and thrombosis of peroneal vein, bilateral
+I82559	1	Chronic embolism and thrombosis of unspecified peroneal vein
+I8256	0	Chronic embolism and thrombosis of calf muscular vein
+I82561	1	Chronic embolism and thrombosis of right calf muscular vein
+I82562	1	Chronic embolism and thrombosis of left calf muscular vein
+I82563	1	Chronic embolism and thrombosis of calf muscular vein, bilateral
+I82569	1	Chronic embolism and thrombosis of unspecified calf muscular vein
+I8259	0	Chronic embolism and thrombosis of other specified deep vein of lower extremity
+I82591	1	Chronic embolism and thrombosis of other specified deep vein of right lower extremity
+I82592	1	Chronic embolism and thrombosis of other specified deep vein of left lower extremity
+I82593	1	Chronic embolism and thrombosis of other specified deep vein of lower extremity, bilateral
+I82599	1	Chronic embolism and thrombosis of other specified deep vein of unspecified lower extremity
+I825Y	0	Chronic embolism and thrombosis of unspecified deep veins of proximal lower extremity
+I825Y1	1	Chronic embolism and thrombosis of unspecified deep veins of right proximal lower extremity
+I825Y2	1	Chronic embolism and thrombosis of unspecified deep veins of left proximal lower extremity
+I825Y3	1	Chronic embolism and thrombosis of unspecified deep veins of proximal lower extremity, bilateral
+I825Y9	1	Chronic embolism and thrombosis of unspecified deep veins of unspecified proximal lower extremity
+I825Z	0	Chronic embolism and thrombosis of unspecified deep veins of distal lower extremity
+I825Z1	1	Chronic embolism and thrombosis of unspecified deep veins of right distal lower extremity
+I825Z2	1	Chronic embolism and thrombosis of unspecified deep veins of left distal lower extremity
+I825Z3	1	Chronic embolism and thrombosis of unspecified deep veins of distal lower extremity, bilateral
+I825Z9	1	Chronic embolism and thrombosis of unspecified deep veins of unspecified distal lower extremity
+I826	0	Acute embolism and thrombosis of veins of upper extremity
+I8260	0	Acute embolism and thrombosis of unspecified veins of upper extremity
+I82601	1	Acute embolism and thrombosis of unspecified veins of right upper extremity
+I82602	1	Acute embolism and thrombosis of unspecified veins of left upper extremity
+I82603	1	Acute embolism and thrombosis of unspecified veins of upper extremity, bilateral
+I82609	1	Acute embolism and thrombosis of unspecified veins of unspecified upper extremity
+I8261	0	Acute embolism and thrombosis of superficial veins of upper extremity
+I82611	1	Acute embolism and thrombosis of superficial veins of right upper extremity
+I82612	1	Acute embolism and thrombosis of superficial veins of left upper extremity
+I82613	1	Acute embolism and thrombosis of superficial veins of upper extremity, bilateral
+I82619	1	Acute embolism and thrombosis of superficial veins of unspecified upper extremity
+I8262	0	Acute embolism and thrombosis of deep veins of upper extremity
+I82621	1	Acute embolism and thrombosis of deep veins of right upper extremity
+I82622	1	Acute embolism and thrombosis of deep veins of left upper extremity
+I82623	1	Acute embolism and thrombosis of deep veins of upper extremity, bilateral
+I82629	1	Acute embolism and thrombosis of deep veins of unspecified upper extremity
+I827	0	Chronic embolism and thrombosis of veins of upper extremity
+I8270	0	Chronic embolism and thrombosis of unspecified veins of upper extremity
+I82701	1	Chronic embolism and thrombosis of unspecified veins of right upper extremity
+I82702	1	Chronic embolism and thrombosis of unspecified veins of left upper extremity
+I82703	1	Chronic embolism and thrombosis of unspecified veins of upper extremity, bilateral
+I82709	1	Chronic embolism and thrombosis of unspecified veins of unspecified upper extremity
+I8271	0	Chronic embolism and thrombosis of superficial veins of upper extremity
+I82711	1	Chronic embolism and thrombosis of superficial veins of right upper extremity
+I82712	1	Chronic embolism and thrombosis of superficial veins of left upper extremity
+I82713	1	Chronic embolism and thrombosis of superficial veins of upper extremity, bilateral
+I82719	1	Chronic embolism and thrombosis of superficial veins of unspecified upper extremity
+I8272	0	Chronic embolism and thrombosis of deep veins of upper extremity
+I82721	1	Chronic embolism and thrombosis of deep veins of right upper extremity
+I82722	1	Chronic embolism and thrombosis of deep veins of left upper extremity
+I82723	1	Chronic embolism and thrombosis of deep veins of upper extremity, bilateral
+I82729	1	Chronic embolism and thrombosis of deep veins of unspecified upper extremity
+I82A	0	Embolism and thrombosis of axillary vein
+I82A1	0	Acute embolism and thrombosis of axillary vein
+I82A11	1	Acute embolism and thrombosis of right axillary vein
+I82A12	1	Acute embolism and thrombosis of left axillary vein
+I82A13	1	Acute embolism and thrombosis of axillary vein, bilateral
+I82A19	1	Acute embolism and thrombosis of unspecified axillary vein
+I82A2	0	Chronic embolism and thrombosis of axillary vein
+I82A21	1	Chronic embolism and thrombosis of right axillary vein
+I82A22	1	Chronic embolism and thrombosis of left axillary vein
+I82A23	1	Chronic embolism and thrombosis of axillary vein, bilateral
+I82A29	1	Chronic embolism and thrombosis of unspecified axillary vein
+I82B	0	Embolism and thrombosis of subclavian vein
+I82B1	0	Acute embolism and thrombosis of subclavian vein
+I82B11	1	Acute embolism and thrombosis of right subclavian vein
+I82B12	1	Acute embolism and thrombosis of left subclavian vein
+I82B13	1	Acute embolism and thrombosis of subclavian vein, bilateral
+I82B19	1	Acute embolism and thrombosis of unspecified subclavian vein
+I82B2	0	Chronic embolism and thrombosis of subclavian vein
+I82B21	1	Chronic embolism and thrombosis of right subclavian vein
+I82B22	1	Chronic embolism and thrombosis of left subclavian vein
+I82B23	1	Chronic embolism and thrombosis of subclavian vein, bilateral
+I82B29	1	Chronic embolism and thrombosis of unspecified subclavian vein
+I82C	0	Embolism and thrombosis of internal jugular vein
+I82C1	0	Acute embolism and thrombosis of internal jugular vein
+I82C11	1	Acute embolism and thrombosis of right internal jugular vein
+I82C12	1	Acute embolism and thrombosis of left internal jugular vein
+I82C13	1	Acute embolism and thrombosis of internal jugular vein, bilateral
+I82C19	1	Acute embolism and thrombosis of unspecified internal jugular vein
+I82C2	0	Chronic embolism and thrombosis of internal jugular vein
+I82C21	1	Chronic embolism and thrombosis of right internal jugular vein
+I82C22	1	Chronic embolism and thrombosis of left internal jugular vein
+I82C23	1	Chronic embolism and thrombosis of internal jugular vein, bilateral
+I82C29	1	Chronic embolism and thrombosis of unspecified internal jugular vein
+I828	0	Embolism and thrombosis of other specified veins
+I8281	0	Embolism and thrombosis of superficial veins of lower extremities
+I82811	1	Embolism and thrombosis of superficial veins of right lower extremity
+I82812	1	Embolism and thrombosis of superficial veins of left lower extremity
+I82813	1	Embolism and thrombosis of superficial veins of lower extremities, bilateral
+I82819	1	Embolism and thrombosis of superficial veins of unspecified lower extremity
+I8289	0	Embolism and thrombosis of other specified veins
+I82890	1	Acute embolism and thrombosis of other specified veins
+I82891	1	Chronic embolism and thrombosis of other specified veins
+I829	0	Embolism and thrombosis of unspecified vein
+I8290	1	Acute embolism and thrombosis of unspecified vein
+I8291	1	Chronic embolism and thrombosis of unspecified vein
+I83	0	Varicose veins of lower extremities
+I830	0	Varicose veins of lower extremities with ulcer
+I8300	0	Varicose veins of unspecified lower extremity with ulcer
+I83001	1	Varicose veins of unspecified lower extremity with ulcer of thigh
+I83002	1	Varicose veins of unspecified lower extremity with ulcer of calf
+I83003	1	Varicose veins of unspecified lower extremity with ulcer of ankle
+I83004	1	Varicose veins of unspecified lower extremity with ulcer of heel and midfoot
+I83005	1	Varicose veins of unspecified lower extremity with ulcer other part of foot
+I83008	1	Varicose veins of unspecified lower extremity with ulcer other part of lower leg
+I83009	1	Varicose veins of unspecified lower extremity with ulcer of unspecified site
+I8301	0	Varicose veins of right lower extremity with ulcer
+I83011	1	Varicose veins of right lower extremity with ulcer of thigh
+I83012	1	Varicose veins of right lower extremity with ulcer of calf
+I83013	1	Varicose veins of right lower extremity with ulcer of ankle
+I83014	1	Varicose veins of right lower extremity with ulcer of heel and midfoot
+I83015	1	Varicose veins of right lower extremity with ulcer other part of foot
+I83018	1	Varicose veins of right lower extremity with ulcer other part of lower leg
+I83019	1	Varicose veins of right lower extremity with ulcer of unspecified site
+I8302	0	Varicose veins of left lower extremity with ulcer
+I83021	1	Varicose veins of left lower extremity with ulcer of thigh
+I83022	1	Varicose veins of left lower extremity with ulcer of calf
+I83023	1	Varicose veins of left lower extremity with ulcer of ankle
+I83024	1	Varicose veins of left lower extremity with ulcer of heel and midfoot
+I83025	1	Varicose veins of left lower extremity with ulcer other part of foot
+I83028	1	Varicose veins of left lower extremity with ulcer other part of lower leg
+I83029	1	Varicose veins of left lower extremity with ulcer of unspecified site
+I831	0	Varicose veins of lower extremities with inflammation
+I8310	1	Varicose veins of unspecified lower extremity with inflammation
+I8311	1	Varicose veins of right lower extremity with inflammation
+I8312	1	Varicose veins of left lower extremity with inflammation
+I832	0	Varicose veins of lower extremities with both ulcer and inflammation
+I8320	0	Varicose veins of unspecified lower extremity with both ulcer and inflammation
+I83201	1	Varicose veins of unspecified lower extremity with both ulcer of thigh and inflammation
+I83202	1	Varicose veins of unspecified lower extremity with both ulcer of calf and inflammation
+I83203	1	Varicose veins of unspecified lower extremity with both ulcer of ankle and inflammation
+I83204	1	Varicose veins of unspecified lower extremity with both ulcer of heel and midfoot and inflammation
+I83205	1	Varicose veins of unspecified lower extremity with both ulcer other part of foot and inflammation
+I83208	1	Varicose veins of unspecified lower extremity with both ulcer of other part of lower extremity and inflammation
+I83209	1	Varicose veins of unspecified lower extremity with both ulcer of unspecified site and inflammation
+I8321	0	Varicose veins of right lower extremity with both ulcer and inflammation
+I83211	1	Varicose veins of right lower extremity with both ulcer of thigh and inflammation
+I83212	1	Varicose veins of right lower extremity with both ulcer of calf and inflammation
+I83213	1	Varicose veins of right lower extremity with both ulcer of ankle and inflammation
+I83214	1	Varicose veins of right lower extremity with both ulcer of heel and midfoot and inflammation
+I83215	1	Varicose veins of right lower extremity with both ulcer other part of foot and inflammation
+I83218	1	Varicose veins of right lower extremity with both ulcer of other part of lower extremity and inflammation
+I83219	1	Varicose veins of right lower extremity with both ulcer of unspecified site and inflammation
+I8322	0	Varicose veins of left lower extremity with both ulcer and inflammation
+I83221	1	Varicose veins of left lower extremity with both ulcer of thigh and inflammation
+I83222	1	Varicose veins of left lower extremity with both ulcer of calf and inflammation
+I83223	1	Varicose veins of left lower extremity with both ulcer of ankle and inflammation
+I83224	1	Varicose veins of left lower extremity with both ulcer of heel and midfoot and inflammation
+I83225	1	Varicose veins of left lower extremity with both ulcer other part of foot and inflammation
+I83228	1	Varicose veins of left lower extremity with both ulcer of other part of lower extremity and inflammation
+I83229	1	Varicose veins of left lower extremity with both ulcer of unspecified site and inflammation
+I838	0	Varicose veins of lower extremities with other complications
+I8381	0	Varicose veins of lower extremities with pain
+I83811	1	Varicose veins of right lower extremity with pain
+I83812	1	Varicose veins of left lower extremity with pain
+I83813	1	Varicose veins of bilateral lower extremities with pain
+I83819	1	Varicose veins of unspecified lower extremity with pain
+I8389	0	Varicose veins of lower extremities with other complications
+I83891	1	Varicose veins of right lower extremity with other complications
+I83892	1	Varicose veins of left lower extremity with other complications
+I83893	1	Varicose veins of bilateral lower extremities with other complications
+I83899	1	Varicose veins of unspecified lower extremity with other complications
+I839	0	Asymptomatic varicose veins of lower extremities
+I8390	1	Asymptomatic varicose veins of unspecified lower extremity
+I8391	1	Asymptomatic varicose veins of right lower extremity
+I8392	1	Asymptomatic varicose veins of left lower extremity
+I8393	1	Asymptomatic varicose veins of bilateral lower extremities
+I85	0	Esophageal varices
+I850	0	Esophageal varices
+I8500	1	Esophageal varices without bleeding
+I8501	1	Esophageal varices with bleeding
+I851	0	Secondary esophageal varices
+I8510	1	Secondary esophageal varices without bleeding
+I8511	1	Secondary esophageal varices with bleeding
+I86	0	Varicose veins of other sites
+I860	1	Sublingual varices
+I861	1	Scrotal varices
+I862	1	Pelvic varices
+I863	1	Vulval varices
+I864	1	Gastric varices
+I868	1	Varicose veins of other specified sites
+I87	0	Other disorders of veins
+I870	0	Postthrombotic syndrome
+I8700	0	Postthrombotic syndrome without complications
+I87001	1	Postthrombotic syndrome without complications of right lower extremity
+I87002	1	Postthrombotic syndrome without complications of left lower extremity
+I87003	1	Postthrombotic syndrome without complications of bilateral lower extremity
+I87009	1	Postthrombotic syndrome without complications of unspecified extremity
+I8701	0	Postthrombotic syndrome with ulcer
+I87011	1	Postthrombotic syndrome with ulcer of right lower extremity
+I87012	1	Postthrombotic syndrome with ulcer of left lower extremity
+I87013	1	Postthrombotic syndrome with ulcer of bilateral lower extremity
+I87019	1	Postthrombotic syndrome with ulcer of unspecified lower extremity
+I8702	0	Postthrombotic syndrome with inflammation
+I87021	1	Postthrombotic syndrome with inflammation of right lower extremity
+I87022	1	Postthrombotic syndrome with inflammation of left lower extremity
+I87023	1	Postthrombotic syndrome with inflammation of bilateral lower extremity
+I87029	1	Postthrombotic syndrome with inflammation of unspecified lower extremity
+I8703	0	Postthrombotic syndrome with ulcer and inflammation
+I87031	1	Postthrombotic syndrome with ulcer and inflammation of right lower extremity
+I87032	1	Postthrombotic syndrome with ulcer and inflammation of left lower extremity
+I87033	1	Postthrombotic syndrome with ulcer and inflammation of bilateral lower extremity
+I87039	1	Postthrombotic syndrome with ulcer and inflammation of unspecified lower extremity
+I8709	0	Postthrombotic syndrome with other complications
+I87091	1	Postthrombotic syndrome with other complications of right lower extremity
+I87092	1	Postthrombotic syndrome with other complications of left lower extremity
+I87093	1	Postthrombotic syndrome with other complications of bilateral lower extremity
+I87099	1	Postthrombotic syndrome with other complications of unspecified lower extremity
+I871	1	Compression of vein
+I872	1	Venous insufficiency (chronic) (peripheral)
+I873	0	Chronic venous hypertension (idiopathic)
+I8730	0	Chronic venous hypertension (idiopathic) without complications
+I87301	1	Chronic venous hypertension (idiopathic) without complications of right lower extremity
+I87302	1	Chronic venous hypertension (idiopathic) without complications of left lower extremity
+I87303	1	Chronic venous hypertension (idiopathic) without complications of bilateral lower extremity
+I87309	1	Chronic venous hypertension (idiopathic) without complications of unspecified lower extremity
+I8731	0	Chronic venous hypertension (idiopathic) with ulcer
+I87311	1	Chronic venous hypertension (idiopathic) with ulcer of right lower extremity
+I87312	1	Chronic venous hypertension (idiopathic) with ulcer of left lower extremity
+I87313	1	Chronic venous hypertension (idiopathic) with ulcer of bilateral lower extremity
+I87319	1	Chronic venous hypertension (idiopathic) with ulcer of unspecified lower extremity
+I8732	0	Chronic venous hypertension (idiopathic) with inflammation
+I87321	1	Chronic venous hypertension (idiopathic) with inflammation of right lower extremity
+I87322	1	Chronic venous hypertension (idiopathic) with inflammation of left lower extremity
+I87323	1	Chronic venous hypertension (idiopathic) with inflammation of bilateral lower extremity
+I87329	1	Chronic venous hypertension (idiopathic) with inflammation of unspecified lower extremity
+I8733	0	Chronic venous hypertension (idiopathic) with ulcer and inflammation
+I87331	1	Chronic venous hypertension (idiopathic) with ulcer and inflammation of right lower extremity
+I87332	1	Chronic venous hypertension (idiopathic) with ulcer and inflammation of left lower extremity
+I87333	1	Chronic venous hypertension (idiopathic) with ulcer and inflammation of bilateral lower extremity
+I87339	1	Chronic venous hypertension (idiopathic) with ulcer and inflammation of unspecified lower extremity
+I8739	0	Chronic venous hypertension (idiopathic) with other complications
+I87391	1	Chronic venous hypertension (idiopathic) with other complications of right lower extremity
+I87392	1	Chronic venous hypertension (idiopathic) with other complications of left lower extremity
+I87393	1	Chronic venous hypertension (idiopathic) with other complications of bilateral lower extremity
+I87399	1	Chronic venous hypertension (idiopathic) with other complications of unspecified lower extremity
+I878	1	Other specified disorders of veins
+I879	1	Disorder of vein, unspecified
+I88	0	Nonspecific lymphadenitis
+I880	1	Nonspecific mesenteric lymphadenitis
+I881	1	Chronic lymphadenitis, except mesenteric
+I888	1	Other nonspecific lymphadenitis
+I889	1	Nonspecific lymphadenitis, unspecified
+I89	0	Other noninfective disorders of lymphatic vessels and lymph nodes
+I890	1	Lymphedema, not elsewhere classified
+I891	1	Lymphangitis
+I898	1	Other specified noninfective disorders of lymphatic vessels and lymph nodes
+I899	1	Noninfective disorder of lymphatic vessels and lymph nodes, unspecified
+I95	0	Hypotension
+I950	1	Idiopathic hypotension
+I951	1	Orthostatic hypotension
+I952	1	Hypotension due to drugs
+I953	1	Hypotension of hemodialysis
+I958	0	Other hypotension
+I9581	1	Postprocedural hypotension
+I9589	1	Other hypotension
+I959	1	Hypotension, unspecified
+I96	1	Gangrene, not elsewhere classified
+I97	0	Intraoperative and postprocedural complications and disorders of circulatory system, not elsewhere classified
+I970	1	Postcardiotomy syndrome
+I971	0	Other postprocedural cardiac functional disturbances
+I9711	0	Postprocedural cardiac insufficiency
+I97110	1	Postprocedural cardiac insufficiency following cardiac surgery
+I97111	1	Postprocedural cardiac insufficiency following other surgery
+I9712	0	Postprocedural cardiac arrest
+I97120	1	Postprocedural cardiac arrest following cardiac surgery
+I97121	1	Postprocedural cardiac arrest following other surgery
+I9713	0	Postprocedural heart failure
+I97130	1	Postprocedural heart failure following cardiac surgery
+I97131	1	Postprocedural heart failure following other surgery
+I9719	0	Other postprocedural cardiac functional disturbances
+I97190	1	Other postprocedural cardiac functional disturbances following cardiac surgery
+I97191	1	Other postprocedural cardiac functional disturbances following other surgery
+I972	1	Postmastectomy lymphedema syndrome
+I973	1	Postprocedural hypertension
+I974	0	Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating a procedure
+I9741	0	Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating a circulatory system procedure
+I97410	1	Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating a cardiac catheterization
+I97411	1	Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating a cardiac bypass
+I97418	1	Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating other circulatory system procedure
+I9742	1	Intraoperative hemorrhage and hematoma of a circulatory system organ or structure complicating other procedure
+I975	0	Accidental puncture and laceration of a circulatory system organ or structure during a procedure
+I9751	1	Accidental puncture and laceration of a circulatory system organ or structure during a circulatory system procedure
+I9752	1	Accidental puncture and laceration of a circulatory system organ or structure during other procedure
+I976	0	Postprocedural hemorrhage, hematoma and seroma of a circulatory system organ or structure following a procedure
+I9761	0	Postprocedural hemorrhage of a circulatory system organ or structure following a circulatory system procedure
+I97610	1	Postprocedural hemorrhage of a circulatory system organ or structure following a cardiac catheterization
+I97611	1	Postprocedural hemorrhage of a circulatory system organ or structure following cardiac bypass
+I97618	1	Postprocedural hemorrhage of a circulatory system organ or structure following other circulatory system procedure
+I9762	0	Postprocedural hemorrhage, hematoma and seroma of a circulatory system organ or structure following other procedure
+I97620	1	Postprocedural hemorrhage of a circulatory system organ or structure following other procedure
+I97621	1	Postprocedural hematoma of a circulatory system organ or structure following other procedure
+I97622	1	Postprocedural seroma of a circulatory system organ or structure following other procedure
+I9763	0	Postprocedural hematoma of a circulatory system organ or structure following a circulatory system procedure
+I97630	1	Postprocedural hematoma of a circulatory system organ or structure following a cardiac catheterization
+I97631	1	Postprocedural hematoma of a circulatory system organ or structure following cardiac bypass
+I97638	1	Postprocedural hematoma of a circulatory system organ or structure following other circulatory system procedure
+I9764	0	Postprocedural seroma of a circulatory system organ or structure following a circulatory system procedure
+I97640	1	Postprocedural seroma of a circulatory system organ or structure following a cardiac catheterization
+I97641	1	Postprocedural seroma of a circulatory system organ or structure following cardiac bypass
+I97648	1	Postprocedural seroma of a circulatory system organ or structure following other circulatory system procedure
+I977	0	Intraoperative cardiac functional disturbances
+I9771	0	Intraoperative cardiac arrest
+I97710	1	Intraoperative cardiac arrest during cardiac surgery
+I97711	1	Intraoperative cardiac arrest during other surgery
+I9779	0	Other intraoperative cardiac functional disturbances
+I97790	1	Other intraoperative cardiac functional disturbances during cardiac surgery
+I97791	1	Other intraoperative cardiac functional disturbances during other surgery
+I978	0	Other intraoperative and postprocedural complications and disorders of the circulatory system, not elsewhere classified
+I9781	0	Intraoperative cerebrovascular infarction
+I97810	1	Intraoperative cerebrovascular infarction during cardiac surgery
+I97811	1	Intraoperative cerebrovascular infarction during other surgery
+I9782	0	Postprocedural cerebrovascular infarction
+I97820	1	Postprocedural cerebrovascular infarction following cardiac surgery
+I97821	1	Postprocedural cerebrovascular infarction following other surgery
+I9788	1	Other intraoperative complications of the circulatory system, not elsewhere classified
+I9789	1	Other postprocedural complications and disorders of the circulatory system, not elsewhere classified
+I99	0	Other and unspecified disorders of circulatory system
+I998	1	Other disorder of circulatory system
+I999	1	Unspecified disorder of circulatory system
