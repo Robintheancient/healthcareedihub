@@ -1,12 +1,25 @@
 ---
 import ComingSoon from '../components/ComingSoon.astro';
+import { SITE } from '../config';
+const open = SITE.accountsApi !== '';
 ---
 <ComingSoon title="Premium Library" path="/library/" interest="library" members="library"
   kicker="Field guides and lab packs"
-  description="Premium field guides, lab packs and test-data sets for healthcare EDI analysts, testers and payer operations teams. Coming soon."
+  description={open
+    ? 'Field guides, lab packs and test scenarios for healthcare EDI analysts, testers and payer operations teams. First title: the 834 Field Guide.'
+    : 'Premium field guides, lab packs and test-data sets for healthcare EDI analysts, testers and payer operations teams. Coming soon.'}
   lede="Field guides, lab packs and reusable test scenarios for people who work with payer EDI every day."
   points={[
-    'Printable field guides for each core transaction.',
+    open ? 'Printable field guides for the other core transactions.' : 'Printable field guides for each core transaction.',
     'Lab packs with synthetic files, defects to find and full answer keys.',
     'QA and UAT test scenarios you can adapt for your own team.',
-  ]} />
+  ]}
+  available={{
+    title: '834 Field Guide', format: '2-page PDF',
+    text: 'A printable desk reference for the enrollment file that tells a health plan who is covered, on which plan and from when.',
+    points: [
+      'Side 1: one family\'s 834 explained line by line, with the codes you will meet most.',
+      'Side 2: six questions to trace "no coverage", which date is which, and ten common problems with fixes.',
+    ],
+    image: '/834-field-guide-preview.webp', imageAlt: 'Small preview of side 1 of the 834 Field Guide',
+  }} />
