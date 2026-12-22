@@ -1,0 +1,1619 @@
+0M2	0	Bursae and Ligaments, Change
+0M2XX0Z	1	Change Drainage Device in Upper Bursa and Ligament, External Approach
+0M2XXYZ	1	Change Other Device in Upper Bursa and Ligament, External Approach
+0M2YX0Z	1	Change Drainage Device in Lower Bursa and Ligament, External Approach
+0M2YXYZ	1	Change Other Device in Lower Bursa and Ligament, External Approach
+0M5	0	Bursae and Ligaments, Destruction
+0M500ZZ	1	Destruction of Head and Neck Bursa and Ligament, Open Approach
+0M503ZZ	1	Destruction of Head and Neck Bursa and Ligament, Percutaneous Approach
+0M504ZZ	1	Destruction of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0M510ZZ	1	Destruction of Right Shoulder Bursa and Ligament, Open Approach
+0M513ZZ	1	Destruction of Right Shoulder Bursa and Ligament, Percutaneous Approach
+0M514ZZ	1	Destruction of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0M520ZZ	1	Destruction of Left Shoulder Bursa and Ligament, Open Approach
+0M523ZZ	1	Destruction of Left Shoulder Bursa and Ligament, Percutaneous Approach
+0M524ZZ	1	Destruction of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0M530ZZ	1	Destruction of Right Elbow Bursa and Ligament, Open Approach
+0M533ZZ	1	Destruction of Right Elbow Bursa and Ligament, Percutaneous Approach
+0M534ZZ	1	Destruction of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0M540ZZ	1	Destruction of Left Elbow Bursa and Ligament, Open Approach
+0M543ZZ	1	Destruction of Left Elbow Bursa and Ligament, Percutaneous Approach
+0M544ZZ	1	Destruction of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0M550ZZ	1	Destruction of Right Wrist Bursa and Ligament, Open Approach
+0M553ZZ	1	Destruction of Right Wrist Bursa and Ligament, Percutaneous Approach
+0M554ZZ	1	Destruction of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0M560ZZ	1	Destruction of Left Wrist Bursa and Ligament, Open Approach
+0M563ZZ	1	Destruction of Left Wrist Bursa and Ligament, Percutaneous Approach
+0M564ZZ	1	Destruction of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0M570ZZ	1	Destruction of Right Hand Bursa and Ligament, Open Approach
+0M573ZZ	1	Destruction of Right Hand Bursa and Ligament, Percutaneous Approach
+0M574ZZ	1	Destruction of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0M580ZZ	1	Destruction of Left Hand Bursa and Ligament, Open Approach
+0M583ZZ	1	Destruction of Left Hand Bursa and Ligament, Percutaneous Approach
+0M584ZZ	1	Destruction of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0M590ZZ	1	Destruction of Right Upper Extremity Bursa and Ligament, Open Approach
+0M593ZZ	1	Destruction of Right Upper Extremity Bursa and Ligament, Percutaneous Approach
+0M594ZZ	1	Destruction of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5B0ZZ	1	Destruction of Left Upper Extremity Bursa and Ligament, Open Approach
+0M5B3ZZ	1	Destruction of Left Upper Extremity Bursa and Ligament, Percutaneous Approach
+0M5B4ZZ	1	Destruction of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5C0ZZ	1	Destruction of Upper Spine Bursa and Ligament, Open Approach
+0M5C3ZZ	1	Destruction of Upper Spine Bursa and Ligament, Percutaneous Approach
+0M5C4ZZ	1	Destruction of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5D0ZZ	1	Destruction of Lower Spine Bursa and Ligament, Open Approach
+0M5D3ZZ	1	Destruction of Lower Spine Bursa and Ligament, Percutaneous Approach
+0M5D4ZZ	1	Destruction of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5F0ZZ	1	Destruction of Sternum Bursa and Ligament, Open Approach
+0M5F3ZZ	1	Destruction of Sternum Bursa and Ligament, Percutaneous Approach
+0M5F4ZZ	1	Destruction of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5G0ZZ	1	Destruction of Rib(s) Bursa and Ligament, Open Approach
+0M5G3ZZ	1	Destruction of Rib(s) Bursa and Ligament, Percutaneous Approach
+0M5G4ZZ	1	Destruction of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5H0ZZ	1	Destruction of Right Abdomen Bursa and Ligament, Open Approach
+0M5H3ZZ	1	Destruction of Right Abdomen Bursa and Ligament, Percutaneous Approach
+0M5H4ZZ	1	Destruction of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5J0ZZ	1	Destruction of Left Abdomen Bursa and Ligament, Open Approach
+0M5J3ZZ	1	Destruction of Left Abdomen Bursa and Ligament, Percutaneous Approach
+0M5J4ZZ	1	Destruction of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5K0ZZ	1	Destruction of Perineum Bursa and Ligament, Open Approach
+0M5K3ZZ	1	Destruction of Perineum Bursa and Ligament, Percutaneous Approach
+0M5K4ZZ	1	Destruction of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5L0ZZ	1	Destruction of Right Hip Bursa and Ligament, Open Approach
+0M5L3ZZ	1	Destruction of Right Hip Bursa and Ligament, Percutaneous Approach
+0M5L4ZZ	1	Destruction of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5M0ZZ	1	Destruction of Left Hip Bursa and Ligament, Open Approach
+0M5M3ZZ	1	Destruction of Left Hip Bursa and Ligament, Percutaneous Approach
+0M5M4ZZ	1	Destruction of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5N0ZZ	1	Destruction of Right Knee Bursa and Ligament, Open Approach
+0M5N3ZZ	1	Destruction of Right Knee Bursa and Ligament, Percutaneous Approach
+0M5N4ZZ	1	Destruction of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5P0ZZ	1	Destruction of Left Knee Bursa and Ligament, Open Approach
+0M5P3ZZ	1	Destruction of Left Knee Bursa and Ligament, Percutaneous Approach
+0M5P4ZZ	1	Destruction of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5Q0ZZ	1	Destruction of Right Ankle Bursa and Ligament, Open Approach
+0M5Q3ZZ	1	Destruction of Right Ankle Bursa and Ligament, Percutaneous Approach
+0M5Q4ZZ	1	Destruction of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5R0ZZ	1	Destruction of Left Ankle Bursa and Ligament, Open Approach
+0M5R3ZZ	1	Destruction of Left Ankle Bursa and Ligament, Percutaneous Approach
+0M5R4ZZ	1	Destruction of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5S0ZZ	1	Destruction of Right Foot Bursa and Ligament, Open Approach
+0M5S3ZZ	1	Destruction of Right Foot Bursa and Ligament, Percutaneous Approach
+0M5S4ZZ	1	Destruction of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5T0ZZ	1	Destruction of Left Foot Bursa and Ligament, Open Approach
+0M5T3ZZ	1	Destruction of Left Foot Bursa and Ligament, Percutaneous Approach
+0M5T4ZZ	1	Destruction of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5V0ZZ	1	Destruction of Right Lower Extremity Bursa and Ligament, Open Approach
+0M5V3ZZ	1	Destruction of Right Lower Extremity Bursa and Ligament, Percutaneous Approach
+0M5V4ZZ	1	Destruction of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M5W0ZZ	1	Destruction of Left Lower Extremity Bursa and Ligament, Open Approach
+0M5W3ZZ	1	Destruction of Left Lower Extremity Bursa and Ligament, Percutaneous Approach
+0M5W4ZZ	1	Destruction of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8	0	Bursae and Ligaments, Division
+0M800ZZ	1	Division of Head and Neck Bursa and Ligament, Open Approach
+0M803ZZ	1	Division of Head and Neck Bursa and Ligament, Percutaneous Approach
+0M804ZZ	1	Division of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0M810ZZ	1	Division of Right Shoulder Bursa and Ligament, Open Approach
+0M813ZZ	1	Division of Right Shoulder Bursa and Ligament, Percutaneous Approach
+0M814ZZ	1	Division of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0M820ZZ	1	Division of Left Shoulder Bursa and Ligament, Open Approach
+0M823ZZ	1	Division of Left Shoulder Bursa and Ligament, Percutaneous Approach
+0M824ZZ	1	Division of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0M830ZZ	1	Division of Right Elbow Bursa and Ligament, Open Approach
+0M833ZZ	1	Division of Right Elbow Bursa and Ligament, Percutaneous Approach
+0M834ZZ	1	Division of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0M840ZZ	1	Division of Left Elbow Bursa and Ligament, Open Approach
+0M843ZZ	1	Division of Left Elbow Bursa and Ligament, Percutaneous Approach
+0M844ZZ	1	Division of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0M850ZZ	1	Division of Right Wrist Bursa and Ligament, Open Approach
+0M853ZZ	1	Division of Right Wrist Bursa and Ligament, Percutaneous Approach
+0M854ZZ	1	Division of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0M860ZZ	1	Division of Left Wrist Bursa and Ligament, Open Approach
+0M863ZZ	1	Division of Left Wrist Bursa and Ligament, Percutaneous Approach
+0M864ZZ	1	Division of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0M870ZZ	1	Division of Right Hand Bursa and Ligament, Open Approach
+0M873ZZ	1	Division of Right Hand Bursa and Ligament, Percutaneous Approach
+0M874ZZ	1	Division of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0M880ZZ	1	Division of Left Hand Bursa and Ligament, Open Approach
+0M883ZZ	1	Division of Left Hand Bursa and Ligament, Percutaneous Approach
+0M884ZZ	1	Division of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0M890ZZ	1	Division of Right Upper Extremity Bursa and Ligament, Open Approach
+0M893ZZ	1	Division of Right Upper Extremity Bursa and Ligament, Percutaneous Approach
+0M894ZZ	1	Division of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8B0ZZ	1	Division of Left Upper Extremity Bursa and Ligament, Open Approach
+0M8B3ZZ	1	Division of Left Upper Extremity Bursa and Ligament, Percutaneous Approach
+0M8B4ZZ	1	Division of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8C0ZZ	1	Division of Upper Spine Bursa and Ligament, Open Approach
+0M8C3ZZ	1	Division of Upper Spine Bursa and Ligament, Percutaneous Approach
+0M8C4ZZ	1	Division of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8D0ZZ	1	Division of Lower Spine Bursa and Ligament, Open Approach
+0M8D3ZZ	1	Division of Lower Spine Bursa and Ligament, Percutaneous Approach
+0M8D4ZZ	1	Division of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8F0ZZ	1	Division of Sternum Bursa and Ligament, Open Approach
+0M8F3ZZ	1	Division of Sternum Bursa and Ligament, Percutaneous Approach
+0M8F4ZZ	1	Division of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8G0ZZ	1	Division of Rib(s) Bursa and Ligament, Open Approach
+0M8G3ZZ	1	Division of Rib(s) Bursa and Ligament, Percutaneous Approach
+0M8G4ZZ	1	Division of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8H0ZZ	1	Division of Right Abdomen Bursa and Ligament, Open Approach
+0M8H3ZZ	1	Division of Right Abdomen Bursa and Ligament, Percutaneous Approach
+0M8H4ZZ	1	Division of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8J0ZZ	1	Division of Left Abdomen Bursa and Ligament, Open Approach
+0M8J3ZZ	1	Division of Left Abdomen Bursa and Ligament, Percutaneous Approach
+0M8J4ZZ	1	Division of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8K0ZZ	1	Division of Perineum Bursa and Ligament, Open Approach
+0M8K3ZZ	1	Division of Perineum Bursa and Ligament, Percutaneous Approach
+0M8K4ZZ	1	Division of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8L0ZZ	1	Division of Right Hip Bursa and Ligament, Open Approach
+0M8L3ZZ	1	Division of Right Hip Bursa and Ligament, Percutaneous Approach
+0M8L4ZZ	1	Division of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8M0ZZ	1	Division of Left Hip Bursa and Ligament, Open Approach
+0M8M3ZZ	1	Division of Left Hip Bursa and Ligament, Percutaneous Approach
+0M8M4ZZ	1	Division of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8N0ZZ	1	Division of Right Knee Bursa and Ligament, Open Approach
+0M8N3ZZ	1	Division of Right Knee Bursa and Ligament, Percutaneous Approach
+0M8N4ZZ	1	Division of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8P0ZZ	1	Division of Left Knee Bursa and Ligament, Open Approach
+0M8P3ZZ	1	Division of Left Knee Bursa and Ligament, Percutaneous Approach
+0M8P4ZZ	1	Division of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8Q0ZZ	1	Division of Right Ankle Bursa and Ligament, Open Approach
+0M8Q3ZZ	1	Division of Right Ankle Bursa and Ligament, Percutaneous Approach
+0M8Q4ZZ	1	Division of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8R0ZZ	1	Division of Left Ankle Bursa and Ligament, Open Approach
+0M8R3ZZ	1	Division of Left Ankle Bursa and Ligament, Percutaneous Approach
+0M8R4ZZ	1	Division of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8S0ZZ	1	Division of Right Foot Bursa and Ligament, Open Approach
+0M8S3ZZ	1	Division of Right Foot Bursa and Ligament, Percutaneous Approach
+0M8S4ZZ	1	Division of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8T0ZZ	1	Division of Left Foot Bursa and Ligament, Open Approach
+0M8T3ZZ	1	Division of Left Foot Bursa and Ligament, Percutaneous Approach
+0M8T4ZZ	1	Division of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8V0ZZ	1	Division of Right Lower Extremity Bursa and Ligament, Open Approach
+0M8V3ZZ	1	Division of Right Lower Extremity Bursa and Ligament, Percutaneous Approach
+0M8V4ZZ	1	Division of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M8W0ZZ	1	Division of Left Lower Extremity Bursa and Ligament, Open Approach
+0M8W3ZZ	1	Division of Left Lower Extremity Bursa and Ligament, Percutaneous Approach
+0M8W4ZZ	1	Division of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9	0	Bursae and Ligaments, Drainage
+0M9000Z	1	Drainage of Head and Neck Bursa and Ligament with Drainage Device, Open Approach
+0M900ZX	1	Drainage of Head and Neck Bursa and Ligament, Open Approach, Diagnostic
+0M900ZZ	1	Drainage of Head and Neck Bursa and Ligament, Open Approach
+0M9030Z	1	Drainage of Head and Neck Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M903ZX	1	Drainage of Head and Neck Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M903ZZ	1	Drainage of Head and Neck Bursa and Ligament, Percutaneous Approach
+0M9040Z	1	Drainage of Head and Neck Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M904ZX	1	Drainage of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M904ZZ	1	Drainage of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9100Z	1	Drainage of Right Shoulder Bursa and Ligament with Drainage Device, Open Approach
+0M910ZX	1	Drainage of Right Shoulder Bursa and Ligament, Open Approach, Diagnostic
+0M910ZZ	1	Drainage of Right Shoulder Bursa and Ligament, Open Approach
+0M9130Z	1	Drainage of Right Shoulder Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M913ZX	1	Drainage of Right Shoulder Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M913ZZ	1	Drainage of Right Shoulder Bursa and Ligament, Percutaneous Approach
+0M9140Z	1	Drainage of Right Shoulder Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M914ZX	1	Drainage of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M914ZZ	1	Drainage of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9200Z	1	Drainage of Left Shoulder Bursa and Ligament with Drainage Device, Open Approach
+0M920ZX	1	Drainage of Left Shoulder Bursa and Ligament, Open Approach, Diagnostic
+0M920ZZ	1	Drainage of Left Shoulder Bursa and Ligament, Open Approach
+0M9230Z	1	Drainage of Left Shoulder Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M923ZX	1	Drainage of Left Shoulder Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M923ZZ	1	Drainage of Left Shoulder Bursa and Ligament, Percutaneous Approach
+0M9240Z	1	Drainage of Left Shoulder Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M924ZX	1	Drainage of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M924ZZ	1	Drainage of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9300Z	1	Drainage of Right Elbow Bursa and Ligament with Drainage Device, Open Approach
+0M930ZX	1	Drainage of Right Elbow Bursa and Ligament, Open Approach, Diagnostic
+0M930ZZ	1	Drainage of Right Elbow Bursa and Ligament, Open Approach
+0M9330Z	1	Drainage of Right Elbow Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M933ZX	1	Drainage of Right Elbow Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M933ZZ	1	Drainage of Right Elbow Bursa and Ligament, Percutaneous Approach
+0M9340Z	1	Drainage of Right Elbow Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M934ZX	1	Drainage of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M934ZZ	1	Drainage of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9400Z	1	Drainage of Left Elbow Bursa and Ligament with Drainage Device, Open Approach
+0M940ZX	1	Drainage of Left Elbow Bursa and Ligament, Open Approach, Diagnostic
+0M940ZZ	1	Drainage of Left Elbow Bursa and Ligament, Open Approach
+0M9430Z	1	Drainage of Left Elbow Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M943ZX	1	Drainage of Left Elbow Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M943ZZ	1	Drainage of Left Elbow Bursa and Ligament, Percutaneous Approach
+0M9440Z	1	Drainage of Left Elbow Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M944ZX	1	Drainage of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M944ZZ	1	Drainage of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9500Z	1	Drainage of Right Wrist Bursa and Ligament with Drainage Device, Open Approach
+0M950ZX	1	Drainage of Right Wrist Bursa and Ligament, Open Approach, Diagnostic
+0M950ZZ	1	Drainage of Right Wrist Bursa and Ligament, Open Approach
+0M9530Z	1	Drainage of Right Wrist Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M953ZX	1	Drainage of Right Wrist Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M953ZZ	1	Drainage of Right Wrist Bursa and Ligament, Percutaneous Approach
+0M9540Z	1	Drainage of Right Wrist Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M954ZX	1	Drainage of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M954ZZ	1	Drainage of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9600Z	1	Drainage of Left Wrist Bursa and Ligament with Drainage Device, Open Approach
+0M960ZX	1	Drainage of Left Wrist Bursa and Ligament, Open Approach, Diagnostic
+0M960ZZ	1	Drainage of Left Wrist Bursa and Ligament, Open Approach
+0M9630Z	1	Drainage of Left Wrist Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M963ZX	1	Drainage of Left Wrist Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M963ZZ	1	Drainage of Left Wrist Bursa and Ligament, Percutaneous Approach
+0M9640Z	1	Drainage of Left Wrist Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M964ZX	1	Drainage of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M964ZZ	1	Drainage of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9700Z	1	Drainage of Right Hand Bursa and Ligament with Drainage Device, Open Approach
+0M970ZX	1	Drainage of Right Hand Bursa and Ligament, Open Approach, Diagnostic
+0M970ZZ	1	Drainage of Right Hand Bursa and Ligament, Open Approach
+0M9730Z	1	Drainage of Right Hand Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M973ZX	1	Drainage of Right Hand Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M973ZZ	1	Drainage of Right Hand Bursa and Ligament, Percutaneous Approach
+0M9740Z	1	Drainage of Right Hand Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M974ZX	1	Drainage of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M974ZZ	1	Drainage of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9800Z	1	Drainage of Left Hand Bursa and Ligament with Drainage Device, Open Approach
+0M980ZX	1	Drainage of Left Hand Bursa and Ligament, Open Approach, Diagnostic
+0M980ZZ	1	Drainage of Left Hand Bursa and Ligament, Open Approach
+0M9830Z	1	Drainage of Left Hand Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M983ZX	1	Drainage of Left Hand Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M983ZZ	1	Drainage of Left Hand Bursa and Ligament, Percutaneous Approach
+0M9840Z	1	Drainage of Left Hand Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M984ZX	1	Drainage of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M984ZZ	1	Drainage of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9900Z	1	Drainage of Right Upper Extremity Bursa and Ligament with Drainage Device, Open Approach
+0M990ZX	1	Drainage of Right Upper Extremity Bursa and Ligament, Open Approach, Diagnostic
+0M990ZZ	1	Drainage of Right Upper Extremity Bursa and Ligament, Open Approach
+0M9930Z	1	Drainage of Right Upper Extremity Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M993ZX	1	Drainage of Right Upper Extremity Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M993ZZ	1	Drainage of Right Upper Extremity Bursa and Ligament, Percutaneous Approach
+0M9940Z	1	Drainage of Right Upper Extremity Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M994ZX	1	Drainage of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M994ZZ	1	Drainage of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9B00Z	1	Drainage of Left Upper Extremity Bursa and Ligament with Drainage Device, Open Approach
+0M9B0ZX	1	Drainage of Left Upper Extremity Bursa and Ligament, Open Approach, Diagnostic
+0M9B0ZZ	1	Drainage of Left Upper Extremity Bursa and Ligament, Open Approach
+0M9B30Z	1	Drainage of Left Upper Extremity Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9B3ZX	1	Drainage of Left Upper Extremity Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9B3ZZ	1	Drainage of Left Upper Extremity Bursa and Ligament, Percutaneous Approach
+0M9B40Z	1	Drainage of Left Upper Extremity Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9B4ZX	1	Drainage of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9B4ZZ	1	Drainage of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9C00Z	1	Drainage of Upper Spine Bursa and Ligament with Drainage Device, Open Approach
+0M9C0ZX	1	Drainage of Upper Spine Bursa and Ligament, Open Approach, Diagnostic
+0M9C0ZZ	1	Drainage of Upper Spine Bursa and Ligament, Open Approach
+0M9C30Z	1	Drainage of Upper Spine Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9C3ZX	1	Drainage of Upper Spine Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9C3ZZ	1	Drainage of Upper Spine Bursa and Ligament, Percutaneous Approach
+0M9C40Z	1	Drainage of Upper Spine Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9C4ZX	1	Drainage of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9C4ZZ	1	Drainage of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9D00Z	1	Drainage of Lower Spine Bursa and Ligament with Drainage Device, Open Approach
+0M9D0ZX	1	Drainage of Lower Spine Bursa and Ligament, Open Approach, Diagnostic
+0M9D0ZZ	1	Drainage of Lower Spine Bursa and Ligament, Open Approach
+0M9D30Z	1	Drainage of Lower Spine Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9D3ZX	1	Drainage of Lower Spine Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9D3ZZ	1	Drainage of Lower Spine Bursa and Ligament, Percutaneous Approach
+0M9D40Z	1	Drainage of Lower Spine Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9D4ZX	1	Drainage of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9D4ZZ	1	Drainage of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9F00Z	1	Drainage of Sternum Bursa and Ligament with Drainage Device, Open Approach
+0M9F0ZX	1	Drainage of Sternum Bursa and Ligament, Open Approach, Diagnostic
+0M9F0ZZ	1	Drainage of Sternum Bursa and Ligament, Open Approach
+0M9F30Z	1	Drainage of Sternum Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9F3ZX	1	Drainage of Sternum Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9F3ZZ	1	Drainage of Sternum Bursa and Ligament, Percutaneous Approach
+0M9F40Z	1	Drainage of Sternum Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9F4ZX	1	Drainage of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9F4ZZ	1	Drainage of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9G00Z	1	Drainage of Rib(s) Bursa and Ligament with Drainage Device, Open Approach
+0M9G0ZX	1	Drainage of Rib(s) Bursa and Ligament, Open Approach, Diagnostic
+0M9G0ZZ	1	Drainage of Rib(s) Bursa and Ligament, Open Approach
+0M9G30Z	1	Drainage of Rib(s) Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9G3ZX	1	Drainage of Rib(s) Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9G3ZZ	1	Drainage of Rib(s) Bursa and Ligament, Percutaneous Approach
+0M9G40Z	1	Drainage of Rib(s) Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9G4ZX	1	Drainage of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9G4ZZ	1	Drainage of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9H00Z	1	Drainage of Right Abdomen Bursa and Ligament with Drainage Device, Open Approach
+0M9H0ZX	1	Drainage of Right Abdomen Bursa and Ligament, Open Approach, Diagnostic
+0M9H0ZZ	1	Drainage of Right Abdomen Bursa and Ligament, Open Approach
+0M9H30Z	1	Drainage of Right Abdomen Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9H3ZX	1	Drainage of Right Abdomen Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9H3ZZ	1	Drainage of Right Abdomen Bursa and Ligament, Percutaneous Approach
+0M9H40Z	1	Drainage of Right Abdomen Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9H4ZX	1	Drainage of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9H4ZZ	1	Drainage of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9J00Z	1	Drainage of Left Abdomen Bursa and Ligament with Drainage Device, Open Approach
+0M9J0ZX	1	Drainage of Left Abdomen Bursa and Ligament, Open Approach, Diagnostic
+0M9J0ZZ	1	Drainage of Left Abdomen Bursa and Ligament, Open Approach
+0M9J30Z	1	Drainage of Left Abdomen Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9J3ZX	1	Drainage of Left Abdomen Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9J3ZZ	1	Drainage of Left Abdomen Bursa and Ligament, Percutaneous Approach
+0M9J40Z	1	Drainage of Left Abdomen Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9J4ZX	1	Drainage of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9J4ZZ	1	Drainage of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9K00Z	1	Drainage of Perineum Bursa and Ligament with Drainage Device, Open Approach
+0M9K0ZX	1	Drainage of Perineum Bursa and Ligament, Open Approach, Diagnostic
+0M9K0ZZ	1	Drainage of Perineum Bursa and Ligament, Open Approach
+0M9K30Z	1	Drainage of Perineum Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9K3ZX	1	Drainage of Perineum Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9K3ZZ	1	Drainage of Perineum Bursa and Ligament, Percutaneous Approach
+0M9K40Z	1	Drainage of Perineum Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9K4ZX	1	Drainage of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9K4ZZ	1	Drainage of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9L00Z	1	Drainage of Right Hip Bursa and Ligament with Drainage Device, Open Approach
+0M9L0ZX	1	Drainage of Right Hip Bursa and Ligament, Open Approach, Diagnostic
+0M9L0ZZ	1	Drainage of Right Hip Bursa and Ligament, Open Approach
+0M9L30Z	1	Drainage of Right Hip Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9L3ZX	1	Drainage of Right Hip Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9L3ZZ	1	Drainage of Right Hip Bursa and Ligament, Percutaneous Approach
+0M9L40Z	1	Drainage of Right Hip Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9L4ZX	1	Drainage of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9L4ZZ	1	Drainage of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9M00Z	1	Drainage of Left Hip Bursa and Ligament with Drainage Device, Open Approach
+0M9M0ZX	1	Drainage of Left Hip Bursa and Ligament, Open Approach, Diagnostic
+0M9M0ZZ	1	Drainage of Left Hip Bursa and Ligament, Open Approach
+0M9M30Z	1	Drainage of Left Hip Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9M3ZX	1	Drainage of Left Hip Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9M3ZZ	1	Drainage of Left Hip Bursa and Ligament, Percutaneous Approach
+0M9M40Z	1	Drainage of Left Hip Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9M4ZX	1	Drainage of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9M4ZZ	1	Drainage of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9N00Z	1	Drainage of Right Knee Bursa and Ligament with Drainage Device, Open Approach
+0M9N0ZX	1	Drainage of Right Knee Bursa and Ligament, Open Approach, Diagnostic
+0M9N0ZZ	1	Drainage of Right Knee Bursa and Ligament, Open Approach
+0M9N30Z	1	Drainage of Right Knee Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9N3ZX	1	Drainage of Right Knee Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9N3ZZ	1	Drainage of Right Knee Bursa and Ligament, Percutaneous Approach
+0M9N40Z	1	Drainage of Right Knee Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9N4ZX	1	Drainage of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9N4ZZ	1	Drainage of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9P00Z	1	Drainage of Left Knee Bursa and Ligament with Drainage Device, Open Approach
+0M9P0ZX	1	Drainage of Left Knee Bursa and Ligament, Open Approach, Diagnostic
+0M9P0ZZ	1	Drainage of Left Knee Bursa and Ligament, Open Approach
+0M9P30Z	1	Drainage of Left Knee Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9P3ZX	1	Drainage of Left Knee Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9P3ZZ	1	Drainage of Left Knee Bursa and Ligament, Percutaneous Approach
+0M9P40Z	1	Drainage of Left Knee Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9P4ZX	1	Drainage of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9P4ZZ	1	Drainage of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9Q00Z	1	Drainage of Right Ankle Bursa and Ligament with Drainage Device, Open Approach
+0M9Q0ZX	1	Drainage of Right Ankle Bursa and Ligament, Open Approach, Diagnostic
+0M9Q0ZZ	1	Drainage of Right Ankle Bursa and Ligament, Open Approach
+0M9Q30Z	1	Drainage of Right Ankle Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9Q3ZX	1	Drainage of Right Ankle Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9Q3ZZ	1	Drainage of Right Ankle Bursa and Ligament, Percutaneous Approach
+0M9Q40Z	1	Drainage of Right Ankle Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9Q4ZX	1	Drainage of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9Q4ZZ	1	Drainage of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9R00Z	1	Drainage of Left Ankle Bursa and Ligament with Drainage Device, Open Approach
+0M9R0ZX	1	Drainage of Left Ankle Bursa and Ligament, Open Approach, Diagnostic
+0M9R0ZZ	1	Drainage of Left Ankle Bursa and Ligament, Open Approach
+0M9R30Z	1	Drainage of Left Ankle Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9R3ZX	1	Drainage of Left Ankle Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9R3ZZ	1	Drainage of Left Ankle Bursa and Ligament, Percutaneous Approach
+0M9R40Z	1	Drainage of Left Ankle Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9R4ZX	1	Drainage of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9R4ZZ	1	Drainage of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9S00Z	1	Drainage of Right Foot Bursa and Ligament with Drainage Device, Open Approach
+0M9S0ZX	1	Drainage of Right Foot Bursa and Ligament, Open Approach, Diagnostic
+0M9S0ZZ	1	Drainage of Right Foot Bursa and Ligament, Open Approach
+0M9S30Z	1	Drainage of Right Foot Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9S3ZX	1	Drainage of Right Foot Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9S3ZZ	1	Drainage of Right Foot Bursa and Ligament, Percutaneous Approach
+0M9S40Z	1	Drainage of Right Foot Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9S4ZX	1	Drainage of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9S4ZZ	1	Drainage of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9T00Z	1	Drainage of Left Foot Bursa and Ligament with Drainage Device, Open Approach
+0M9T0ZX	1	Drainage of Left Foot Bursa and Ligament, Open Approach, Diagnostic
+0M9T0ZZ	1	Drainage of Left Foot Bursa and Ligament, Open Approach
+0M9T30Z	1	Drainage of Left Foot Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9T3ZX	1	Drainage of Left Foot Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9T3ZZ	1	Drainage of Left Foot Bursa and Ligament, Percutaneous Approach
+0M9T40Z	1	Drainage of Left Foot Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9T4ZX	1	Drainage of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9T4ZZ	1	Drainage of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9V00Z	1	Drainage of Right Lower Extremity Bursa and Ligament with Drainage Device, Open Approach
+0M9V0ZX	1	Drainage of Right Lower Extremity Bursa and Ligament, Open Approach, Diagnostic
+0M9V0ZZ	1	Drainage of Right Lower Extremity Bursa and Ligament, Open Approach
+0M9V30Z	1	Drainage of Right Lower Extremity Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9V3ZX	1	Drainage of Right Lower Extremity Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9V3ZZ	1	Drainage of Right Lower Extremity Bursa and Ligament, Percutaneous Approach
+0M9V40Z	1	Drainage of Right Lower Extremity Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9V4ZX	1	Drainage of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9V4ZZ	1	Drainage of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0M9W00Z	1	Drainage of Left Lower Extremity Bursa and Ligament with Drainage Device, Open Approach
+0M9W0ZX	1	Drainage of Left Lower Extremity Bursa and Ligament, Open Approach, Diagnostic
+0M9W0ZZ	1	Drainage of Left Lower Extremity Bursa and Ligament, Open Approach
+0M9W30Z	1	Drainage of Left Lower Extremity Bursa and Ligament with Drainage Device, Percutaneous Approach
+0M9W3ZX	1	Drainage of Left Lower Extremity Bursa and Ligament, Percutaneous Approach, Diagnostic
+0M9W3ZZ	1	Drainage of Left Lower Extremity Bursa and Ligament, Percutaneous Approach
+0M9W40Z	1	Drainage of Left Lower Extremity Bursa and Ligament with Drainage Device, Percutaneous Endoscopic Approach
+0M9W4ZX	1	Drainage of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0M9W4ZZ	1	Drainage of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB	0	Bursae and Ligaments, Excision
+0MB00ZX	1	Excision of Head and Neck Bursa and Ligament, Open Approach, Diagnostic
+0MB00ZZ	1	Excision of Head and Neck Bursa and Ligament, Open Approach
+0MB03ZX	1	Excision of Head and Neck Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB03ZZ	1	Excision of Head and Neck Bursa and Ligament, Percutaneous Approach
+0MB04ZX	1	Excision of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB04ZZ	1	Excision of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB10ZX	1	Excision of Right Shoulder Bursa and Ligament, Open Approach, Diagnostic
+0MB10ZZ	1	Excision of Right Shoulder Bursa and Ligament, Open Approach
+0MB13ZX	1	Excision of Right Shoulder Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB13ZZ	1	Excision of Right Shoulder Bursa and Ligament, Percutaneous Approach
+0MB14ZX	1	Excision of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB14ZZ	1	Excision of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB20ZX	1	Excision of Left Shoulder Bursa and Ligament, Open Approach, Diagnostic
+0MB20ZZ	1	Excision of Left Shoulder Bursa and Ligament, Open Approach
+0MB23ZX	1	Excision of Left Shoulder Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB23ZZ	1	Excision of Left Shoulder Bursa and Ligament, Percutaneous Approach
+0MB24ZX	1	Excision of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB24ZZ	1	Excision of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB30ZX	1	Excision of Right Elbow Bursa and Ligament, Open Approach, Diagnostic
+0MB30ZZ	1	Excision of Right Elbow Bursa and Ligament, Open Approach
+0MB33ZX	1	Excision of Right Elbow Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB33ZZ	1	Excision of Right Elbow Bursa and Ligament, Percutaneous Approach
+0MB34ZX	1	Excision of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB34ZZ	1	Excision of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB40ZX	1	Excision of Left Elbow Bursa and Ligament, Open Approach, Diagnostic
+0MB40ZZ	1	Excision of Left Elbow Bursa and Ligament, Open Approach
+0MB43ZX	1	Excision of Left Elbow Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB43ZZ	1	Excision of Left Elbow Bursa and Ligament, Percutaneous Approach
+0MB44ZX	1	Excision of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB44ZZ	1	Excision of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB50ZX	1	Excision of Right Wrist Bursa and Ligament, Open Approach, Diagnostic
+0MB50ZZ	1	Excision of Right Wrist Bursa and Ligament, Open Approach
+0MB53ZX	1	Excision of Right Wrist Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB53ZZ	1	Excision of Right Wrist Bursa and Ligament, Percutaneous Approach
+0MB54ZX	1	Excision of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB54ZZ	1	Excision of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB60ZX	1	Excision of Left Wrist Bursa and Ligament, Open Approach, Diagnostic
+0MB60ZZ	1	Excision of Left Wrist Bursa and Ligament, Open Approach
+0MB63ZX	1	Excision of Left Wrist Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB63ZZ	1	Excision of Left Wrist Bursa and Ligament, Percutaneous Approach
+0MB64ZX	1	Excision of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB64ZZ	1	Excision of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB70ZX	1	Excision of Right Hand Bursa and Ligament, Open Approach, Diagnostic
+0MB70ZZ	1	Excision of Right Hand Bursa and Ligament, Open Approach
+0MB73ZX	1	Excision of Right Hand Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB73ZZ	1	Excision of Right Hand Bursa and Ligament, Percutaneous Approach
+0MB74ZX	1	Excision of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB74ZZ	1	Excision of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB80ZX	1	Excision of Left Hand Bursa and Ligament, Open Approach, Diagnostic
+0MB80ZZ	1	Excision of Left Hand Bursa and Ligament, Open Approach
+0MB83ZX	1	Excision of Left Hand Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB83ZZ	1	Excision of Left Hand Bursa and Ligament, Percutaneous Approach
+0MB84ZX	1	Excision of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB84ZZ	1	Excision of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MB90ZX	1	Excision of Right Upper Extremity Bursa and Ligament, Open Approach, Diagnostic
+0MB90ZZ	1	Excision of Right Upper Extremity Bursa and Ligament, Open Approach
+0MB93ZX	1	Excision of Right Upper Extremity Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MB93ZZ	1	Excision of Right Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MB94ZX	1	Excision of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MB94ZZ	1	Excision of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBB0ZX	1	Excision of Left Upper Extremity Bursa and Ligament, Open Approach, Diagnostic
+0MBB0ZZ	1	Excision of Left Upper Extremity Bursa and Ligament, Open Approach
+0MBB3ZX	1	Excision of Left Upper Extremity Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBB3ZZ	1	Excision of Left Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MBB4ZX	1	Excision of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBB4ZZ	1	Excision of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBC0ZX	1	Excision of Upper Spine Bursa and Ligament, Open Approach, Diagnostic
+0MBC0ZZ	1	Excision of Upper Spine Bursa and Ligament, Open Approach
+0MBC3ZX	1	Excision of Upper Spine Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBC3ZZ	1	Excision of Upper Spine Bursa and Ligament, Percutaneous Approach
+0MBC4ZX	1	Excision of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBC4ZZ	1	Excision of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBD0ZX	1	Excision of Lower Spine Bursa and Ligament, Open Approach, Diagnostic
+0MBD0ZZ	1	Excision of Lower Spine Bursa and Ligament, Open Approach
+0MBD3ZX	1	Excision of Lower Spine Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBD3ZZ	1	Excision of Lower Spine Bursa and Ligament, Percutaneous Approach
+0MBD4ZX	1	Excision of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBD4ZZ	1	Excision of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBF0ZX	1	Excision of Sternum Bursa and Ligament, Open Approach, Diagnostic
+0MBF0ZZ	1	Excision of Sternum Bursa and Ligament, Open Approach
+0MBF3ZX	1	Excision of Sternum Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBF3ZZ	1	Excision of Sternum Bursa and Ligament, Percutaneous Approach
+0MBF4ZX	1	Excision of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBF4ZZ	1	Excision of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBG0ZX	1	Excision of Rib(s) Bursa and Ligament, Open Approach, Diagnostic
+0MBG0ZZ	1	Excision of Rib(s) Bursa and Ligament, Open Approach
+0MBG3ZX	1	Excision of Rib(s) Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBG3ZZ	1	Excision of Rib(s) Bursa and Ligament, Percutaneous Approach
+0MBG4ZX	1	Excision of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBG4ZZ	1	Excision of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBH0ZX	1	Excision of Right Abdomen Bursa and Ligament, Open Approach, Diagnostic
+0MBH0ZZ	1	Excision of Right Abdomen Bursa and Ligament, Open Approach
+0MBH3ZX	1	Excision of Right Abdomen Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBH3ZZ	1	Excision of Right Abdomen Bursa and Ligament, Percutaneous Approach
+0MBH4ZX	1	Excision of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBH4ZZ	1	Excision of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBJ0ZX	1	Excision of Left Abdomen Bursa and Ligament, Open Approach, Diagnostic
+0MBJ0ZZ	1	Excision of Left Abdomen Bursa and Ligament, Open Approach
+0MBJ3ZX	1	Excision of Left Abdomen Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBJ3ZZ	1	Excision of Left Abdomen Bursa and Ligament, Percutaneous Approach
+0MBJ4ZX	1	Excision of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBJ4ZZ	1	Excision of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBK0ZX	1	Excision of Perineum Bursa and Ligament, Open Approach, Diagnostic
+0MBK0ZZ	1	Excision of Perineum Bursa and Ligament, Open Approach
+0MBK3ZX	1	Excision of Perineum Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBK3ZZ	1	Excision of Perineum Bursa and Ligament, Percutaneous Approach
+0MBK4ZX	1	Excision of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBK4ZZ	1	Excision of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBL0ZX	1	Excision of Right Hip Bursa and Ligament, Open Approach, Diagnostic
+0MBL0ZZ	1	Excision of Right Hip Bursa and Ligament, Open Approach
+0MBL3ZX	1	Excision of Right Hip Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBL3ZZ	1	Excision of Right Hip Bursa and Ligament, Percutaneous Approach
+0MBL4ZX	1	Excision of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBL4ZZ	1	Excision of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBM0ZX	1	Excision of Left Hip Bursa and Ligament, Open Approach, Diagnostic
+0MBM0ZZ	1	Excision of Left Hip Bursa and Ligament, Open Approach
+0MBM3ZX	1	Excision of Left Hip Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBM3ZZ	1	Excision of Left Hip Bursa and Ligament, Percutaneous Approach
+0MBM4ZX	1	Excision of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBM4ZZ	1	Excision of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBN0ZX	1	Excision of Right Knee Bursa and Ligament, Open Approach, Diagnostic
+0MBN0ZZ	1	Excision of Right Knee Bursa and Ligament, Open Approach
+0MBN3ZX	1	Excision of Right Knee Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBN3ZZ	1	Excision of Right Knee Bursa and Ligament, Percutaneous Approach
+0MBN4ZX	1	Excision of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBN4ZZ	1	Excision of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBP0ZX	1	Excision of Left Knee Bursa and Ligament, Open Approach, Diagnostic
+0MBP0ZZ	1	Excision of Left Knee Bursa and Ligament, Open Approach
+0MBP3ZX	1	Excision of Left Knee Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBP3ZZ	1	Excision of Left Knee Bursa and Ligament, Percutaneous Approach
+0MBP4ZX	1	Excision of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBP4ZZ	1	Excision of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBQ0ZX	1	Excision of Right Ankle Bursa and Ligament, Open Approach, Diagnostic
+0MBQ0ZZ	1	Excision of Right Ankle Bursa and Ligament, Open Approach
+0MBQ3ZX	1	Excision of Right Ankle Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBQ3ZZ	1	Excision of Right Ankle Bursa and Ligament, Percutaneous Approach
+0MBQ4ZX	1	Excision of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBQ4ZZ	1	Excision of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBR0ZX	1	Excision of Left Ankle Bursa and Ligament, Open Approach, Diagnostic
+0MBR0ZZ	1	Excision of Left Ankle Bursa and Ligament, Open Approach
+0MBR3ZX	1	Excision of Left Ankle Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBR3ZZ	1	Excision of Left Ankle Bursa and Ligament, Percutaneous Approach
+0MBR4ZX	1	Excision of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBR4ZZ	1	Excision of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBS0ZX	1	Excision of Right Foot Bursa and Ligament, Open Approach, Diagnostic
+0MBS0ZZ	1	Excision of Right Foot Bursa and Ligament, Open Approach
+0MBS3ZX	1	Excision of Right Foot Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBS3ZZ	1	Excision of Right Foot Bursa and Ligament, Percutaneous Approach
+0MBS4ZX	1	Excision of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBS4ZZ	1	Excision of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBT0ZX	1	Excision of Left Foot Bursa and Ligament, Open Approach, Diagnostic
+0MBT0ZZ	1	Excision of Left Foot Bursa and Ligament, Open Approach
+0MBT3ZX	1	Excision of Left Foot Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBT3ZZ	1	Excision of Left Foot Bursa and Ligament, Percutaneous Approach
+0MBT4ZX	1	Excision of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBT4ZZ	1	Excision of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBV0ZX	1	Excision of Right Lower Extremity Bursa and Ligament, Open Approach, Diagnostic
+0MBV0ZZ	1	Excision of Right Lower Extremity Bursa and Ligament, Open Approach
+0MBV3ZX	1	Excision of Right Lower Extremity Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBV3ZZ	1	Excision of Right Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MBV4ZX	1	Excision of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBV4ZZ	1	Excision of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MBW0ZX	1	Excision of Left Lower Extremity Bursa and Ligament, Open Approach, Diagnostic
+0MBW0ZZ	1	Excision of Left Lower Extremity Bursa and Ligament, Open Approach
+0MBW3ZX	1	Excision of Left Lower Extremity Bursa and Ligament, Percutaneous Approach, Diagnostic
+0MBW3ZZ	1	Excision of Left Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MBW4ZX	1	Excision of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach, Diagnostic
+0MBW4ZZ	1	Excision of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC	0	Bursae and Ligaments, Extirpation
+0MC00ZZ	1	Extirpation of Matter from Head and Neck Bursa and Ligament, Open Approach
+0MC03ZZ	1	Extirpation of Matter from Head and Neck Bursa and Ligament, Percutaneous Approach
+0MC04ZZ	1	Extirpation of Matter from Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC10ZZ	1	Extirpation of Matter from Right Shoulder Bursa and Ligament, Open Approach
+0MC13ZZ	1	Extirpation of Matter from Right Shoulder Bursa and Ligament, Percutaneous Approach
+0MC14ZZ	1	Extirpation of Matter from Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC20ZZ	1	Extirpation of Matter from Left Shoulder Bursa and Ligament, Open Approach
+0MC23ZZ	1	Extirpation of Matter from Left Shoulder Bursa and Ligament, Percutaneous Approach
+0MC24ZZ	1	Extirpation of Matter from Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC30ZZ	1	Extirpation of Matter from Right Elbow Bursa and Ligament, Open Approach
+0MC33ZZ	1	Extirpation of Matter from Right Elbow Bursa and Ligament, Percutaneous Approach
+0MC34ZZ	1	Extirpation of Matter from Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC40ZZ	1	Extirpation of Matter from Left Elbow Bursa and Ligament, Open Approach
+0MC43ZZ	1	Extirpation of Matter from Left Elbow Bursa and Ligament, Percutaneous Approach
+0MC44ZZ	1	Extirpation of Matter from Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC50ZZ	1	Extirpation of Matter from Right Wrist Bursa and Ligament, Open Approach
+0MC53ZZ	1	Extirpation of Matter from Right Wrist Bursa and Ligament, Percutaneous Approach
+0MC54ZZ	1	Extirpation of Matter from Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC60ZZ	1	Extirpation of Matter from Left Wrist Bursa and Ligament, Open Approach
+0MC63ZZ	1	Extirpation of Matter from Left Wrist Bursa and Ligament, Percutaneous Approach
+0MC64ZZ	1	Extirpation of Matter from Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC70ZZ	1	Extirpation of Matter from Right Hand Bursa and Ligament, Open Approach
+0MC73ZZ	1	Extirpation of Matter from Right Hand Bursa and Ligament, Percutaneous Approach
+0MC74ZZ	1	Extirpation of Matter from Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC80ZZ	1	Extirpation of Matter from Left Hand Bursa and Ligament, Open Approach
+0MC83ZZ	1	Extirpation of Matter from Left Hand Bursa and Ligament, Percutaneous Approach
+0MC84ZZ	1	Extirpation of Matter from Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MC90ZZ	1	Extirpation of Matter from Right Upper Extremity Bursa and Ligament, Open Approach
+0MC93ZZ	1	Extirpation of Matter from Right Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MC94ZZ	1	Extirpation of Matter from Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCB0ZZ	1	Extirpation of Matter from Left Upper Extremity Bursa and Ligament, Open Approach
+0MCB3ZZ	1	Extirpation of Matter from Left Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MCB4ZZ	1	Extirpation of Matter from Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCC0ZZ	1	Extirpation of Matter from Upper Spine Bursa and Ligament, Open Approach
+0MCC3ZZ	1	Extirpation of Matter from Upper Spine Bursa and Ligament, Percutaneous Approach
+0MCC4ZZ	1	Extirpation of Matter from Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCD0ZZ	1	Extirpation of Matter from Lower Spine Bursa and Ligament, Open Approach
+0MCD3ZZ	1	Extirpation of Matter from Lower Spine Bursa and Ligament, Percutaneous Approach
+0MCD4ZZ	1	Extirpation of Matter from Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCF0ZZ	1	Extirpation of Matter from Sternum Bursa and Ligament, Open Approach
+0MCF3ZZ	1	Extirpation of Matter from Sternum Bursa and Ligament, Percutaneous Approach
+0MCF4ZZ	1	Extirpation of Matter from Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCG0ZZ	1	Extirpation of Matter from Rib(s) Bursa and Ligament, Open Approach
+0MCG3ZZ	1	Extirpation of Matter from Rib(s) Bursa and Ligament, Percutaneous Approach
+0MCG4ZZ	1	Extirpation of Matter from Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCH0ZZ	1	Extirpation of Matter from Right Abdomen Bursa and Ligament, Open Approach
+0MCH3ZZ	1	Extirpation of Matter from Right Abdomen Bursa and Ligament, Percutaneous Approach
+0MCH4ZZ	1	Extirpation of Matter from Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCJ0ZZ	1	Extirpation of Matter from Left Abdomen Bursa and Ligament, Open Approach
+0MCJ3ZZ	1	Extirpation of Matter from Left Abdomen Bursa and Ligament, Percutaneous Approach
+0MCJ4ZZ	1	Extirpation of Matter from Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCK0ZZ	1	Extirpation of Matter from Perineum Bursa and Ligament, Open Approach
+0MCK3ZZ	1	Extirpation of Matter from Perineum Bursa and Ligament, Percutaneous Approach
+0MCK4ZZ	1	Extirpation of Matter from Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCL0ZZ	1	Extirpation of Matter from Right Hip Bursa and Ligament, Open Approach
+0MCL3ZZ	1	Extirpation of Matter from Right Hip Bursa and Ligament, Percutaneous Approach
+0MCL4ZZ	1	Extirpation of Matter from Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCM0ZZ	1	Extirpation of Matter from Left Hip Bursa and Ligament, Open Approach
+0MCM3ZZ	1	Extirpation of Matter from Left Hip Bursa and Ligament, Percutaneous Approach
+0MCM4ZZ	1	Extirpation of Matter from Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCN0ZZ	1	Extirpation of Matter from Right Knee Bursa and Ligament, Open Approach
+0MCN3ZZ	1	Extirpation of Matter from Right Knee Bursa and Ligament, Percutaneous Approach
+0MCN4ZZ	1	Extirpation of Matter from Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCP0ZZ	1	Extirpation of Matter from Left Knee Bursa and Ligament, Open Approach
+0MCP3ZZ	1	Extirpation of Matter from Left Knee Bursa and Ligament, Percutaneous Approach
+0MCP4ZZ	1	Extirpation of Matter from Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCQ0ZZ	1	Extirpation of Matter from Right Ankle Bursa and Ligament, Open Approach
+0MCQ3ZZ	1	Extirpation of Matter from Right Ankle Bursa and Ligament, Percutaneous Approach
+0MCQ4ZZ	1	Extirpation of Matter from Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCR0ZZ	1	Extirpation of Matter from Left Ankle Bursa and Ligament, Open Approach
+0MCR3ZZ	1	Extirpation of Matter from Left Ankle Bursa and Ligament, Percutaneous Approach
+0MCR4ZZ	1	Extirpation of Matter from Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCS0ZZ	1	Extirpation of Matter from Right Foot Bursa and Ligament, Open Approach
+0MCS3ZZ	1	Extirpation of Matter from Right Foot Bursa and Ligament, Percutaneous Approach
+0MCS4ZZ	1	Extirpation of Matter from Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCT0ZZ	1	Extirpation of Matter from Left Foot Bursa and Ligament, Open Approach
+0MCT3ZZ	1	Extirpation of Matter from Left Foot Bursa and Ligament, Percutaneous Approach
+0MCT4ZZ	1	Extirpation of Matter from Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCV0ZZ	1	Extirpation of Matter from Right Lower Extremity Bursa and Ligament, Open Approach
+0MCV3ZZ	1	Extirpation of Matter from Right Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MCV4ZZ	1	Extirpation of Matter from Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MCW0ZZ	1	Extirpation of Matter from Left Lower Extremity Bursa and Ligament, Open Approach
+0MCW3ZZ	1	Extirpation of Matter from Left Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MCW4ZZ	1	Extirpation of Matter from Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD	0	Bursae and Ligaments, Extraction
+0MD00ZZ	1	Extraction of Head and Neck Bursa and Ligament, Open Approach
+0MD03ZZ	1	Extraction of Head and Neck Bursa and Ligament, Percutaneous Approach
+0MD04ZZ	1	Extraction of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD10ZZ	1	Extraction of Right Shoulder Bursa and Ligament, Open Approach
+0MD13ZZ	1	Extraction of Right Shoulder Bursa and Ligament, Percutaneous Approach
+0MD14ZZ	1	Extraction of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD20ZZ	1	Extraction of Left Shoulder Bursa and Ligament, Open Approach
+0MD23ZZ	1	Extraction of Left Shoulder Bursa and Ligament, Percutaneous Approach
+0MD24ZZ	1	Extraction of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD30ZZ	1	Extraction of Right Elbow Bursa and Ligament, Open Approach
+0MD33ZZ	1	Extraction of Right Elbow Bursa and Ligament, Percutaneous Approach
+0MD34ZZ	1	Extraction of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD40ZZ	1	Extraction of Left Elbow Bursa and Ligament, Open Approach
+0MD43ZZ	1	Extraction of Left Elbow Bursa and Ligament, Percutaneous Approach
+0MD44ZZ	1	Extraction of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD50ZZ	1	Extraction of Right Wrist Bursa and Ligament, Open Approach
+0MD53ZZ	1	Extraction of Right Wrist Bursa and Ligament, Percutaneous Approach
+0MD54ZZ	1	Extraction of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD60ZZ	1	Extraction of Left Wrist Bursa and Ligament, Open Approach
+0MD63ZZ	1	Extraction of Left Wrist Bursa and Ligament, Percutaneous Approach
+0MD64ZZ	1	Extraction of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD70ZZ	1	Extraction of Right Hand Bursa and Ligament, Open Approach
+0MD73ZZ	1	Extraction of Right Hand Bursa and Ligament, Percutaneous Approach
+0MD74ZZ	1	Extraction of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD80ZZ	1	Extraction of Left Hand Bursa and Ligament, Open Approach
+0MD83ZZ	1	Extraction of Left Hand Bursa and Ligament, Percutaneous Approach
+0MD84ZZ	1	Extraction of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MD90ZZ	1	Extraction of Right Upper Extremity Bursa and Ligament, Open Approach
+0MD93ZZ	1	Extraction of Right Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MD94ZZ	1	Extraction of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDB0ZZ	1	Extraction of Left Upper Extremity Bursa and Ligament, Open Approach
+0MDB3ZZ	1	Extraction of Left Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MDB4ZZ	1	Extraction of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDC0ZZ	1	Extraction of Upper Spine Bursa and Ligament, Open Approach
+0MDC3ZZ	1	Extraction of Upper Spine Bursa and Ligament, Percutaneous Approach
+0MDC4ZZ	1	Extraction of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDD0ZZ	1	Extraction of Lower Spine Bursa and Ligament, Open Approach
+0MDD3ZZ	1	Extraction of Lower Spine Bursa and Ligament, Percutaneous Approach
+0MDD4ZZ	1	Extraction of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDF0ZZ	1	Extraction of Sternum Bursa and Ligament, Open Approach
+0MDF3ZZ	1	Extraction of Sternum Bursa and Ligament, Percutaneous Approach
+0MDF4ZZ	1	Extraction of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDG0ZZ	1	Extraction of Rib(s) Bursa and Ligament, Open Approach
+0MDG3ZZ	1	Extraction of Rib(s) Bursa and Ligament, Percutaneous Approach
+0MDG4ZZ	1	Extraction of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDH0ZZ	1	Extraction of Right Abdomen Bursa and Ligament, Open Approach
+0MDH3ZZ	1	Extraction of Right Abdomen Bursa and Ligament, Percutaneous Approach
+0MDH4ZZ	1	Extraction of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDJ0ZZ	1	Extraction of Left Abdomen Bursa and Ligament, Open Approach
+0MDJ3ZZ	1	Extraction of Left Abdomen Bursa and Ligament, Percutaneous Approach
+0MDJ4ZZ	1	Extraction of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDK0ZZ	1	Extraction of Perineum Bursa and Ligament, Open Approach
+0MDK3ZZ	1	Extraction of Perineum Bursa and Ligament, Percutaneous Approach
+0MDK4ZZ	1	Extraction of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDL0ZZ	1	Extraction of Right Hip Bursa and Ligament, Open Approach
+0MDL3ZZ	1	Extraction of Right Hip Bursa and Ligament, Percutaneous Approach
+0MDL4ZZ	1	Extraction of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDM0ZZ	1	Extraction of Left Hip Bursa and Ligament, Open Approach
+0MDM3ZZ	1	Extraction of Left Hip Bursa and Ligament, Percutaneous Approach
+0MDM4ZZ	1	Extraction of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDN0ZZ	1	Extraction of Right Knee Bursa and Ligament, Open Approach
+0MDN3ZZ	1	Extraction of Right Knee Bursa and Ligament, Percutaneous Approach
+0MDN4ZZ	1	Extraction of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDP0ZZ	1	Extraction of Left Knee Bursa and Ligament, Open Approach
+0MDP3ZZ	1	Extraction of Left Knee Bursa and Ligament, Percutaneous Approach
+0MDP4ZZ	1	Extraction of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDQ0ZZ	1	Extraction of Right Ankle Bursa and Ligament, Open Approach
+0MDQ3ZZ	1	Extraction of Right Ankle Bursa and Ligament, Percutaneous Approach
+0MDQ4ZZ	1	Extraction of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDR0ZZ	1	Extraction of Left Ankle Bursa and Ligament, Open Approach
+0MDR3ZZ	1	Extraction of Left Ankle Bursa and Ligament, Percutaneous Approach
+0MDR4ZZ	1	Extraction of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDS0ZZ	1	Extraction of Right Foot Bursa and Ligament, Open Approach
+0MDS3ZZ	1	Extraction of Right Foot Bursa and Ligament, Percutaneous Approach
+0MDS4ZZ	1	Extraction of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDT0ZZ	1	Extraction of Left Foot Bursa and Ligament, Open Approach
+0MDT3ZZ	1	Extraction of Left Foot Bursa and Ligament, Percutaneous Approach
+0MDT4ZZ	1	Extraction of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDV0ZZ	1	Extraction of Right Lower Extremity Bursa and Ligament, Open Approach
+0MDV3ZZ	1	Extraction of Right Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MDV4ZZ	1	Extraction of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MDW0ZZ	1	Extraction of Left Lower Extremity Bursa and Ligament, Open Approach
+0MDW3ZZ	1	Extraction of Left Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MDW4ZZ	1	Extraction of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MH	0	Bursae and Ligaments, Insertion
+0MHX0YZ	1	Insertion of Other Device into Upper Bursa and Ligament, Open Approach
+0MHX3YZ	1	Insertion of Other Device into Upper Bursa and Ligament, Percutaneous Approach
+0MHX4YZ	1	Insertion of Other Device into Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MHY0YZ	1	Insertion of Other Device into Lower Bursa and Ligament, Open Approach
+0MHY3YZ	1	Insertion of Other Device into Lower Bursa and Ligament, Percutaneous Approach
+0MHY4YZ	1	Insertion of Other Device into Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MJ	0	Bursae and Ligaments, Inspection
+0MJX0ZZ	1	Inspection of Upper Bursa and Ligament, Open Approach
+0MJX3ZZ	1	Inspection of Upper Bursa and Ligament, Percutaneous Approach
+0MJX4ZZ	1	Inspection of Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MJXXZZ	1	Inspection of Upper Bursa and Ligament, External Approach
+0MJY0ZZ	1	Inspection of Lower Bursa and Ligament, Open Approach
+0MJY3ZZ	1	Inspection of Lower Bursa and Ligament, Percutaneous Approach
+0MJY4ZZ	1	Inspection of Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MJYXZZ	1	Inspection of Lower Bursa and Ligament, External Approach
+0MM	0	Bursae and Ligaments, Reattachment
+0MM00ZZ	1	Reattachment of Head and Neck Bursa and Ligament, Open Approach
+0MM04ZZ	1	Reattachment of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM10ZZ	1	Reattachment of Right Shoulder Bursa and Ligament, Open Approach
+0MM14ZZ	1	Reattachment of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM20ZZ	1	Reattachment of Left Shoulder Bursa and Ligament, Open Approach
+0MM24ZZ	1	Reattachment of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM30ZZ	1	Reattachment of Right Elbow Bursa and Ligament, Open Approach
+0MM34ZZ	1	Reattachment of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM40ZZ	1	Reattachment of Left Elbow Bursa and Ligament, Open Approach
+0MM44ZZ	1	Reattachment of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM50ZZ	1	Reattachment of Right Wrist Bursa and Ligament, Open Approach
+0MM54ZZ	1	Reattachment of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM60ZZ	1	Reattachment of Left Wrist Bursa and Ligament, Open Approach
+0MM64ZZ	1	Reattachment of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM70ZZ	1	Reattachment of Right Hand Bursa and Ligament, Open Approach
+0MM74ZZ	1	Reattachment of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM80ZZ	1	Reattachment of Left Hand Bursa and Ligament, Open Approach
+0MM84ZZ	1	Reattachment of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MM90ZZ	1	Reattachment of Right Upper Extremity Bursa and Ligament, Open Approach
+0MM94ZZ	1	Reattachment of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMB0ZZ	1	Reattachment of Left Upper Extremity Bursa and Ligament, Open Approach
+0MMB4ZZ	1	Reattachment of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMC0ZZ	1	Reattachment of Upper Spine Bursa and Ligament, Open Approach
+0MMC4ZZ	1	Reattachment of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMD0ZZ	1	Reattachment of Lower Spine Bursa and Ligament, Open Approach
+0MMD4ZZ	1	Reattachment of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMF0ZZ	1	Reattachment of Sternum Bursa and Ligament, Open Approach
+0MMF4ZZ	1	Reattachment of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMG0ZZ	1	Reattachment of Rib(s) Bursa and Ligament, Open Approach
+0MMG4ZZ	1	Reattachment of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMH0ZZ	1	Reattachment of Right Abdomen Bursa and Ligament, Open Approach
+0MMH4ZZ	1	Reattachment of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMJ0ZZ	1	Reattachment of Left Abdomen Bursa and Ligament, Open Approach
+0MMJ4ZZ	1	Reattachment of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMK0ZZ	1	Reattachment of Perineum Bursa and Ligament, Open Approach
+0MMK4ZZ	1	Reattachment of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MML0ZZ	1	Reattachment of Right Hip Bursa and Ligament, Open Approach
+0MML4ZZ	1	Reattachment of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMM0ZZ	1	Reattachment of Left Hip Bursa and Ligament, Open Approach
+0MMM4ZZ	1	Reattachment of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMN0ZZ	1	Reattachment of Right Knee Bursa and Ligament, Open Approach
+0MMN4ZZ	1	Reattachment of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMP0ZZ	1	Reattachment of Left Knee Bursa and Ligament, Open Approach
+0MMP4ZZ	1	Reattachment of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMQ0ZZ	1	Reattachment of Right Ankle Bursa and Ligament, Open Approach
+0MMQ4ZZ	1	Reattachment of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMR0ZZ	1	Reattachment of Left Ankle Bursa and Ligament, Open Approach
+0MMR4ZZ	1	Reattachment of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMS0ZZ	1	Reattachment of Right Foot Bursa and Ligament, Open Approach
+0MMS4ZZ	1	Reattachment of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMT0ZZ	1	Reattachment of Left Foot Bursa and Ligament, Open Approach
+0MMT4ZZ	1	Reattachment of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMV0ZZ	1	Reattachment of Right Lower Extremity Bursa and Ligament, Open Approach
+0MMV4ZZ	1	Reattachment of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MMW0ZZ	1	Reattachment of Left Lower Extremity Bursa and Ligament, Open Approach
+0MMW4ZZ	1	Reattachment of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN	0	Bursae and Ligaments, Release
+0MN00ZZ	1	Release Head and Neck Bursa and Ligament, Open Approach
+0MN03ZZ	1	Release Head and Neck Bursa and Ligament, Percutaneous Approach
+0MN04ZZ	1	Release Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN0XZZ	1	Release Head and Neck Bursa and Ligament, External Approach
+0MN10ZZ	1	Release Right Shoulder Bursa and Ligament, Open Approach
+0MN13ZZ	1	Release Right Shoulder Bursa and Ligament, Percutaneous Approach
+0MN14ZZ	1	Release Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN1XZZ	1	Release Right Shoulder Bursa and Ligament, External Approach
+0MN20ZZ	1	Release Left Shoulder Bursa and Ligament, Open Approach
+0MN23ZZ	1	Release Left Shoulder Bursa and Ligament, Percutaneous Approach
+0MN24ZZ	1	Release Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN2XZZ	1	Release Left Shoulder Bursa and Ligament, External Approach
+0MN30ZZ	1	Release Right Elbow Bursa and Ligament, Open Approach
+0MN33ZZ	1	Release Right Elbow Bursa and Ligament, Percutaneous Approach
+0MN34ZZ	1	Release Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN3XZZ	1	Release Right Elbow Bursa and Ligament, External Approach
+0MN40ZZ	1	Release Left Elbow Bursa and Ligament, Open Approach
+0MN43ZZ	1	Release Left Elbow Bursa and Ligament, Percutaneous Approach
+0MN44ZZ	1	Release Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN4XZZ	1	Release Left Elbow Bursa and Ligament, External Approach
+0MN50ZZ	1	Release Right Wrist Bursa and Ligament, Open Approach
+0MN53ZZ	1	Release Right Wrist Bursa and Ligament, Percutaneous Approach
+0MN54ZZ	1	Release Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN5XZZ	1	Release Right Wrist Bursa and Ligament, External Approach
+0MN60ZZ	1	Release Left Wrist Bursa and Ligament, Open Approach
+0MN63ZZ	1	Release Left Wrist Bursa and Ligament, Percutaneous Approach
+0MN64ZZ	1	Release Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN6XZZ	1	Release Left Wrist Bursa and Ligament, External Approach
+0MN70ZZ	1	Release Right Hand Bursa and Ligament, Open Approach
+0MN73ZZ	1	Release Right Hand Bursa and Ligament, Percutaneous Approach
+0MN74ZZ	1	Release Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN7XZZ	1	Release Right Hand Bursa and Ligament, External Approach
+0MN80ZZ	1	Release Left Hand Bursa and Ligament, Open Approach
+0MN83ZZ	1	Release Left Hand Bursa and Ligament, Percutaneous Approach
+0MN84ZZ	1	Release Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN8XZZ	1	Release Left Hand Bursa and Ligament, External Approach
+0MN90ZZ	1	Release Right Upper Extremity Bursa and Ligament, Open Approach
+0MN93ZZ	1	Release Right Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MN94ZZ	1	Release Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MN9XZZ	1	Release Right Upper Extremity Bursa and Ligament, External Approach
+0MNB0ZZ	1	Release Left Upper Extremity Bursa and Ligament, Open Approach
+0MNB3ZZ	1	Release Left Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MNB4ZZ	1	Release Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNBXZZ	1	Release Left Upper Extremity Bursa and Ligament, External Approach
+0MNC0ZZ	1	Release Upper Spine Bursa and Ligament, Open Approach
+0MNC3ZZ	1	Release Upper Spine Bursa and Ligament, Percutaneous Approach
+0MNC4ZZ	1	Release Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNCXZZ	1	Release Upper Spine Bursa and Ligament, External Approach
+0MND0ZZ	1	Release Lower Spine Bursa and Ligament, Open Approach
+0MND3ZZ	1	Release Lower Spine Bursa and Ligament, Percutaneous Approach
+0MND4ZZ	1	Release Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNDXZZ	1	Release Lower Spine Bursa and Ligament, External Approach
+0MNF0ZZ	1	Release Sternum Bursa and Ligament, Open Approach
+0MNF3ZZ	1	Release Sternum Bursa and Ligament, Percutaneous Approach
+0MNF4ZZ	1	Release Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNFXZZ	1	Release Sternum Bursa and Ligament, External Approach
+0MNG0ZZ	1	Release Rib(s) Bursa and Ligament, Open Approach
+0MNG3ZZ	1	Release Rib(s) Bursa and Ligament, Percutaneous Approach
+0MNG4ZZ	1	Release Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNGXZZ	1	Release Rib(s) Bursa and Ligament, External Approach
+0MNH0ZZ	1	Release Right Abdomen Bursa and Ligament, Open Approach
+0MNH3ZZ	1	Release Right Abdomen Bursa and Ligament, Percutaneous Approach
+0MNH4ZZ	1	Release Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNHXZZ	1	Release Right Abdomen Bursa and Ligament, External Approach
+0MNJ0ZZ	1	Release Left Abdomen Bursa and Ligament, Open Approach
+0MNJ3ZZ	1	Release Left Abdomen Bursa and Ligament, Percutaneous Approach
+0MNJ4ZZ	1	Release Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNJXZZ	1	Release Left Abdomen Bursa and Ligament, External Approach
+0MNK0ZZ	1	Release Perineum Bursa and Ligament, Open Approach
+0MNK3ZZ	1	Release Perineum Bursa and Ligament, Percutaneous Approach
+0MNK4ZZ	1	Release Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNKXZZ	1	Release Perineum Bursa and Ligament, External Approach
+0MNL0ZZ	1	Release Right Hip Bursa and Ligament, Open Approach
+0MNL3ZZ	1	Release Right Hip Bursa and Ligament, Percutaneous Approach
+0MNL4ZZ	1	Release Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNLXZZ	1	Release Right Hip Bursa and Ligament, External Approach
+0MNM0ZZ	1	Release Left Hip Bursa and Ligament, Open Approach
+0MNM3ZZ	1	Release Left Hip Bursa and Ligament, Percutaneous Approach
+0MNM4ZZ	1	Release Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNMXZZ	1	Release Left Hip Bursa and Ligament, External Approach
+0MNN0ZZ	1	Release Right Knee Bursa and Ligament, Open Approach
+0MNN3ZZ	1	Release Right Knee Bursa and Ligament, Percutaneous Approach
+0MNN4ZZ	1	Release Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNNXZZ	1	Release Right Knee Bursa and Ligament, External Approach
+0MNP0ZZ	1	Release Left Knee Bursa and Ligament, Open Approach
+0MNP3ZZ	1	Release Left Knee Bursa and Ligament, Percutaneous Approach
+0MNP4ZZ	1	Release Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNPXZZ	1	Release Left Knee Bursa and Ligament, External Approach
+0MNQ0ZZ	1	Release Right Ankle Bursa and Ligament, Open Approach
+0MNQ3ZZ	1	Release Right Ankle Bursa and Ligament, Percutaneous Approach
+0MNQ4ZZ	1	Release Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNQXZZ	1	Release Right Ankle Bursa and Ligament, External Approach
+0MNR0ZZ	1	Release Left Ankle Bursa and Ligament, Open Approach
+0MNR3ZZ	1	Release Left Ankle Bursa and Ligament, Percutaneous Approach
+0MNR4ZZ	1	Release Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNRXZZ	1	Release Left Ankle Bursa and Ligament, External Approach
+0MNS0ZZ	1	Release Right Foot Bursa and Ligament, Open Approach
+0MNS3ZZ	1	Release Right Foot Bursa and Ligament, Percutaneous Approach
+0MNS4ZZ	1	Release Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNSXZZ	1	Release Right Foot Bursa and Ligament, External Approach
+0MNT0ZZ	1	Release Left Foot Bursa and Ligament, Open Approach
+0MNT3ZZ	1	Release Left Foot Bursa and Ligament, Percutaneous Approach
+0MNT4ZZ	1	Release Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNTXZZ	1	Release Left Foot Bursa and Ligament, External Approach
+0MNV0ZZ	1	Release Right Lower Extremity Bursa and Ligament, Open Approach
+0MNV3ZZ	1	Release Right Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MNV4ZZ	1	Release Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNVXZZ	1	Release Right Lower Extremity Bursa and Ligament, External Approach
+0MNW0ZZ	1	Release Left Lower Extremity Bursa and Ligament, Open Approach
+0MNW3ZZ	1	Release Left Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MNW4ZZ	1	Release Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MNWXZZ	1	Release Left Lower Extremity Bursa and Ligament, External Approach
+0MP	0	Bursae and Ligaments, Removal
+0MPX00Z	1	Removal of Drainage Device from Upper Bursa and Ligament, Open Approach
+0MPX07Z	1	Removal of Autologous Tissue Substitute from Upper Bursa and Ligament, Open Approach
+0MPX0JZ	1	Removal of Synthetic Substitute from Upper Bursa and Ligament, Open Approach
+0MPX0KZ	1	Removal of Nonautologous Tissue Substitute from Upper Bursa and Ligament, Open Approach
+0MPX0YZ	1	Removal of Other Device from Upper Bursa and Ligament, Open Approach
+0MPX30Z	1	Removal of Drainage Device from Upper Bursa and Ligament, Percutaneous Approach
+0MPX37Z	1	Removal of Autologous Tissue Substitute from Upper Bursa and Ligament, Percutaneous Approach
+0MPX3JZ	1	Removal of Synthetic Substitute from Upper Bursa and Ligament, Percutaneous Approach
+0MPX3KZ	1	Removal of Nonautologous Tissue Substitute from Upper Bursa and Ligament, Percutaneous Approach
+0MPX3YZ	1	Removal of Other Device from Upper Bursa and Ligament, Percutaneous Approach
+0MPX40Z	1	Removal of Drainage Device from Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPX47Z	1	Removal of Autologous Tissue Substitute from Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPX4JZ	1	Removal of Synthetic Substitute from Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPX4KZ	1	Removal of Nonautologous Tissue Substitute from Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPX4YZ	1	Removal of Other Device from Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPXX0Z	1	Removal of Drainage Device from Upper Bursa and Ligament, External Approach
+0MPY00Z	1	Removal of Drainage Device from Lower Bursa and Ligament, Open Approach
+0MPY07Z	1	Removal of Autologous Tissue Substitute from Lower Bursa and Ligament, Open Approach
+0MPY0JZ	1	Removal of Synthetic Substitute from Lower Bursa and Ligament, Open Approach
+0MPY0KZ	1	Removal of Nonautologous Tissue Substitute from Lower Bursa and Ligament, Open Approach
+0MPY0YZ	1	Removal of Other Device from Lower Bursa and Ligament, Open Approach
+0MPY30Z	1	Removal of Drainage Device from Lower Bursa and Ligament, Percutaneous Approach
+0MPY37Z	1	Removal of Autologous Tissue Substitute from Lower Bursa and Ligament, Percutaneous Approach
+0MPY3JZ	1	Removal of Synthetic Substitute from Lower Bursa and Ligament, Percutaneous Approach
+0MPY3KZ	1	Removal of Nonautologous Tissue Substitute from Lower Bursa and Ligament, Percutaneous Approach
+0MPY3YZ	1	Removal of Other Device from Lower Bursa and Ligament, Percutaneous Approach
+0MPY40Z	1	Removal of Drainage Device from Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPY47Z	1	Removal of Autologous Tissue Substitute from Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPY4JZ	1	Removal of Synthetic Substitute from Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPY4KZ	1	Removal of Nonautologous Tissue Substitute from Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPY4YZ	1	Removal of Other Device from Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MPYX0Z	1	Removal of Drainage Device from Lower Bursa and Ligament, External Approach
+0MQ	0	Bursae and Ligaments, Repair
+0MQ00ZZ	1	Repair Head and Neck Bursa and Ligament, Open Approach
+0MQ03ZZ	1	Repair Head and Neck Bursa and Ligament, Percutaneous Approach
+0MQ04ZZ	1	Repair Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ10ZZ	1	Repair Right Shoulder Bursa and Ligament, Open Approach
+0MQ13ZZ	1	Repair Right Shoulder Bursa and Ligament, Percutaneous Approach
+0MQ14ZZ	1	Repair Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ20ZZ	1	Repair Left Shoulder Bursa and Ligament, Open Approach
+0MQ23ZZ	1	Repair Left Shoulder Bursa and Ligament, Percutaneous Approach
+0MQ24ZZ	1	Repair Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ30ZZ	1	Repair Right Elbow Bursa and Ligament, Open Approach
+0MQ33ZZ	1	Repair Right Elbow Bursa and Ligament, Percutaneous Approach
+0MQ34ZZ	1	Repair Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ40ZZ	1	Repair Left Elbow Bursa and Ligament, Open Approach
+0MQ43ZZ	1	Repair Left Elbow Bursa and Ligament, Percutaneous Approach
+0MQ44ZZ	1	Repair Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ50ZZ	1	Repair Right Wrist Bursa and Ligament, Open Approach
+0MQ53ZZ	1	Repair Right Wrist Bursa and Ligament, Percutaneous Approach
+0MQ54ZZ	1	Repair Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ60ZZ	1	Repair Left Wrist Bursa and Ligament, Open Approach
+0MQ63ZZ	1	Repair Left Wrist Bursa and Ligament, Percutaneous Approach
+0MQ64ZZ	1	Repair Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ70ZZ	1	Repair Right Hand Bursa and Ligament, Open Approach
+0MQ73ZZ	1	Repair Right Hand Bursa and Ligament, Percutaneous Approach
+0MQ74ZZ	1	Repair Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ80ZZ	1	Repair Left Hand Bursa and Ligament, Open Approach
+0MQ83ZZ	1	Repair Left Hand Bursa and Ligament, Percutaneous Approach
+0MQ84ZZ	1	Repair Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQ90ZZ	1	Repair Right Upper Extremity Bursa and Ligament, Open Approach
+0MQ93ZZ	1	Repair Right Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MQ94ZZ	1	Repair Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQB0ZZ	1	Repair Left Upper Extremity Bursa and Ligament, Open Approach
+0MQB3ZZ	1	Repair Left Upper Extremity Bursa and Ligament, Percutaneous Approach
+0MQB4ZZ	1	Repair Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQC0ZZ	1	Repair Upper Spine Bursa and Ligament, Open Approach
+0MQC3ZZ	1	Repair Upper Spine Bursa and Ligament, Percutaneous Approach
+0MQC4ZZ	1	Repair Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQD0ZZ	1	Repair Lower Spine Bursa and Ligament, Open Approach
+0MQD3ZZ	1	Repair Lower Spine Bursa and Ligament, Percutaneous Approach
+0MQD4ZZ	1	Repair Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQF0ZZ	1	Repair Sternum Bursa and Ligament, Open Approach
+0MQF3ZZ	1	Repair Sternum Bursa and Ligament, Percutaneous Approach
+0MQF4ZZ	1	Repair Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQG0ZZ	1	Repair Rib(s) Bursa and Ligament, Open Approach
+0MQG3ZZ	1	Repair Rib(s) Bursa and Ligament, Percutaneous Approach
+0MQG4ZZ	1	Repair Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQH0ZZ	1	Repair Right Abdomen Bursa and Ligament, Open Approach
+0MQH3ZZ	1	Repair Right Abdomen Bursa and Ligament, Percutaneous Approach
+0MQH4ZZ	1	Repair Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQJ0ZZ	1	Repair Left Abdomen Bursa and Ligament, Open Approach
+0MQJ3ZZ	1	Repair Left Abdomen Bursa and Ligament, Percutaneous Approach
+0MQJ4ZZ	1	Repair Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQK0ZZ	1	Repair Perineum Bursa and Ligament, Open Approach
+0MQK3ZZ	1	Repair Perineum Bursa and Ligament, Percutaneous Approach
+0MQK4ZZ	1	Repair Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQL0ZZ	1	Repair Right Hip Bursa and Ligament, Open Approach
+0MQL3ZZ	1	Repair Right Hip Bursa and Ligament, Percutaneous Approach
+0MQL4ZZ	1	Repair Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQM0ZZ	1	Repair Left Hip Bursa and Ligament, Open Approach
+0MQM3ZZ	1	Repair Left Hip Bursa and Ligament, Percutaneous Approach
+0MQM4ZZ	1	Repair Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQN0ZZ	1	Repair Right Knee Bursa and Ligament, Open Approach
+0MQN3ZZ	1	Repair Right Knee Bursa and Ligament, Percutaneous Approach
+0MQN4ZZ	1	Repair Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQP0ZZ	1	Repair Left Knee Bursa and Ligament, Open Approach
+0MQP3ZZ	1	Repair Left Knee Bursa and Ligament, Percutaneous Approach
+0MQP4ZZ	1	Repair Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQQ0ZZ	1	Repair Right Ankle Bursa and Ligament, Open Approach
+0MQQ3ZZ	1	Repair Right Ankle Bursa and Ligament, Percutaneous Approach
+0MQQ4ZZ	1	Repair Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQR0ZZ	1	Repair Left Ankle Bursa and Ligament, Open Approach
+0MQR3ZZ	1	Repair Left Ankle Bursa and Ligament, Percutaneous Approach
+0MQR4ZZ	1	Repair Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQS0ZZ	1	Repair Right Foot Bursa and Ligament, Open Approach
+0MQS3ZZ	1	Repair Right Foot Bursa and Ligament, Percutaneous Approach
+0MQS4ZZ	1	Repair Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQT0ZZ	1	Repair Left Foot Bursa and Ligament, Open Approach
+0MQT3ZZ	1	Repair Left Foot Bursa and Ligament, Percutaneous Approach
+0MQT4ZZ	1	Repair Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQV0ZZ	1	Repair Right Lower Extremity Bursa and Ligament, Open Approach
+0MQV3ZZ	1	Repair Right Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MQV4ZZ	1	Repair Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MQW0ZZ	1	Repair Left Lower Extremity Bursa and Ligament, Open Approach
+0MQW3ZZ	1	Repair Left Lower Extremity Bursa and Ligament, Percutaneous Approach
+0MQW4ZZ	1	Repair Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MR	0	Bursae and Ligaments, Replacement
+0MR007Z	1	Replacement of Head and Neck Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR00JZ	1	Replacement of Head and Neck Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR00KZ	1	Replacement of Head and Neck Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR047Z	1	Replacement of Head and Neck Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR04JZ	1	Replacement of Head and Neck Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR04KZ	1	Replacement of Head and Neck Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR107Z	1	Replacement of Right Shoulder Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR10JZ	1	Replacement of Right Shoulder Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR10KZ	1	Replacement of Right Shoulder Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR147Z	1	Replacement of Right Shoulder Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR14JZ	1	Replacement of Right Shoulder Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR14KZ	1	Replacement of Right Shoulder Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR207Z	1	Replacement of Left Shoulder Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR20JZ	1	Replacement of Left Shoulder Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR20KZ	1	Replacement of Left Shoulder Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR247Z	1	Replacement of Left Shoulder Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR24JZ	1	Replacement of Left Shoulder Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR24KZ	1	Replacement of Left Shoulder Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR307Z	1	Replacement of Right Elbow Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR30JZ	1	Replacement of Right Elbow Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR30KZ	1	Replacement of Right Elbow Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR347Z	1	Replacement of Right Elbow Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR34JZ	1	Replacement of Right Elbow Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR34KZ	1	Replacement of Right Elbow Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR407Z	1	Replacement of Left Elbow Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR40JZ	1	Replacement of Left Elbow Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR40KZ	1	Replacement of Left Elbow Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR447Z	1	Replacement of Left Elbow Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR44JZ	1	Replacement of Left Elbow Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR44KZ	1	Replacement of Left Elbow Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR507Z	1	Replacement of Right Wrist Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR50JZ	1	Replacement of Right Wrist Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR50KZ	1	Replacement of Right Wrist Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR547Z	1	Replacement of Right Wrist Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR54JZ	1	Replacement of Right Wrist Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR54KZ	1	Replacement of Right Wrist Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR607Z	1	Replacement of Left Wrist Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR60JZ	1	Replacement of Left Wrist Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR60KZ	1	Replacement of Left Wrist Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR647Z	1	Replacement of Left Wrist Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR64JZ	1	Replacement of Left Wrist Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR64KZ	1	Replacement of Left Wrist Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR707Z	1	Replacement of Right Hand Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR70JZ	1	Replacement of Right Hand Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR70KZ	1	Replacement of Right Hand Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR747Z	1	Replacement of Right Hand Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR74JZ	1	Replacement of Right Hand Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR74KZ	1	Replacement of Right Hand Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR807Z	1	Replacement of Left Hand Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR80JZ	1	Replacement of Left Hand Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR80KZ	1	Replacement of Left Hand Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR847Z	1	Replacement of Left Hand Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR84JZ	1	Replacement of Left Hand Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR84KZ	1	Replacement of Left Hand Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR907Z	1	Replacement of Right Upper Extremity Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MR90JZ	1	Replacement of Right Upper Extremity Bursa and Ligament with Synthetic Substitute, Open Approach
+0MR90KZ	1	Replacement of Right Upper Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MR947Z	1	Replacement of Right Upper Extremity Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MR94JZ	1	Replacement of Right Upper Extremity Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MR94KZ	1	Replacement of Right Upper Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRB07Z	1	Replacement of Left Upper Extremity Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRB0JZ	1	Replacement of Left Upper Extremity Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRB0KZ	1	Replacement of Left Upper Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRB47Z	1	Replacement of Left Upper Extremity Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRB4JZ	1	Replacement of Left Upper Extremity Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRB4KZ	1	Replacement of Left Upper Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRC07Z	1	Replacement of Upper Spine Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRC0JZ	1	Replacement of Upper Spine Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRC0KZ	1	Replacement of Upper Spine Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRC47Z	1	Replacement of Upper Spine Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRC4JZ	1	Replacement of Upper Spine Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRC4KZ	1	Replacement of Upper Spine Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRD07Z	1	Replacement of Lower Spine Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRD0JZ	1	Replacement of Lower Spine Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRD0KZ	1	Replacement of Lower Spine Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRD47Z	1	Replacement of Lower Spine Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRD4JZ	1	Replacement of Lower Spine Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRD4KZ	1	Replacement of Lower Spine Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRF07Z	1	Replacement of Sternum Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRF0JZ	1	Replacement of Sternum Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRF0KZ	1	Replacement of Sternum Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRF47Z	1	Replacement of Sternum Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRF4JZ	1	Replacement of Sternum Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRF4KZ	1	Replacement of Sternum Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRG07Z	1	Replacement of Rib(s) Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRG0JZ	1	Replacement of Rib(s) Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRG0KZ	1	Replacement of Rib(s) Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRG47Z	1	Replacement of Rib(s) Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRG4JZ	1	Replacement of Rib(s) Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRG4KZ	1	Replacement of Rib(s) Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRH07Z	1	Replacement of Right Abdomen Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRH0JZ	1	Replacement of Right Abdomen Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRH0KZ	1	Replacement of Right Abdomen Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRH47Z	1	Replacement of Right Abdomen Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRH4JZ	1	Replacement of Right Abdomen Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRH4KZ	1	Replacement of Right Abdomen Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRJ07Z	1	Replacement of Left Abdomen Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRJ0JZ	1	Replacement of Left Abdomen Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRJ0KZ	1	Replacement of Left Abdomen Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRJ47Z	1	Replacement of Left Abdomen Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRJ4JZ	1	Replacement of Left Abdomen Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRJ4KZ	1	Replacement of Left Abdomen Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRK07Z	1	Replacement of Perineum Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRK0JZ	1	Replacement of Perineum Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRK0KZ	1	Replacement of Perineum Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRK47Z	1	Replacement of Perineum Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRK4JZ	1	Replacement of Perineum Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRK4KZ	1	Replacement of Perineum Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRL07Z	1	Replacement of Right Hip Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRL0JZ	1	Replacement of Right Hip Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRL0KZ	1	Replacement of Right Hip Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRL47Z	1	Replacement of Right Hip Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRL4JZ	1	Replacement of Right Hip Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRL4KZ	1	Replacement of Right Hip Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRM07Z	1	Replacement of Left Hip Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRM0JZ	1	Replacement of Left Hip Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRM0KZ	1	Replacement of Left Hip Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRM47Z	1	Replacement of Left Hip Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRM4JZ	1	Replacement of Left Hip Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRM4KZ	1	Replacement of Left Hip Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRN07Z	1	Replacement of Right Knee Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRN0JZ	1	Replacement of Right Knee Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRN0KZ	1	Replacement of Right Knee Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRN47Z	1	Replacement of Right Knee Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRN4JZ	1	Replacement of Right Knee Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRN4KZ	1	Replacement of Right Knee Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRP07Z	1	Replacement of Left Knee Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRP0JZ	1	Replacement of Left Knee Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRP0KZ	1	Replacement of Left Knee Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRP47Z	1	Replacement of Left Knee Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRP4JZ	1	Replacement of Left Knee Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRP4KZ	1	Replacement of Left Knee Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRQ07Z	1	Replacement of Right Ankle Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRQ0JZ	1	Replacement of Right Ankle Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRQ0KZ	1	Replacement of Right Ankle Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRQ47Z	1	Replacement of Right Ankle Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRQ4JZ	1	Replacement of Right Ankle Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRQ4KZ	1	Replacement of Right Ankle Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRR07Z	1	Replacement of Left Ankle Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRR0JZ	1	Replacement of Left Ankle Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRR0KZ	1	Replacement of Left Ankle Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRR47Z	1	Replacement of Left Ankle Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRR4JZ	1	Replacement of Left Ankle Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRR4KZ	1	Replacement of Left Ankle Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRS07Z	1	Replacement of Right Foot Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRS0JZ	1	Replacement of Right Foot Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRS0KZ	1	Replacement of Right Foot Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRS47Z	1	Replacement of Right Foot Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRS4JZ	1	Replacement of Right Foot Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRS4KZ	1	Replacement of Right Foot Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRT07Z	1	Replacement of Left Foot Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRT0JZ	1	Replacement of Left Foot Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRT0KZ	1	Replacement of Left Foot Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRT47Z	1	Replacement of Left Foot Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRT4JZ	1	Replacement of Left Foot Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRT4KZ	1	Replacement of Left Foot Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRV07Z	1	Replacement of Right Lower Extremity Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRV0JZ	1	Replacement of Right Lower Extremity Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRV0KZ	1	Replacement of Right Lower Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRV47Z	1	Replacement of Right Lower Extremity Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRV4JZ	1	Replacement of Right Lower Extremity Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRV4KZ	1	Replacement of Right Lower Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRW07Z	1	Replacement of Left Lower Extremity Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MRW0JZ	1	Replacement of Left Lower Extremity Bursa and Ligament with Synthetic Substitute, Open Approach
+0MRW0KZ	1	Replacement of Left Lower Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MRW47Z	1	Replacement of Left Lower Extremity Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MRW4JZ	1	Replacement of Left Lower Extremity Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MRW4KZ	1	Replacement of Left Lower Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MS	0	Bursae and Ligaments, Reposition
+0MS00ZZ	1	Reposition Head and Neck Bursa and Ligament, Open Approach
+0MS04ZZ	1	Reposition Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS10ZZ	1	Reposition Right Shoulder Bursa and Ligament, Open Approach
+0MS14ZZ	1	Reposition Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS20ZZ	1	Reposition Left Shoulder Bursa and Ligament, Open Approach
+0MS24ZZ	1	Reposition Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS30ZZ	1	Reposition Right Elbow Bursa and Ligament, Open Approach
+0MS34ZZ	1	Reposition Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS40ZZ	1	Reposition Left Elbow Bursa and Ligament, Open Approach
+0MS44ZZ	1	Reposition Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS50ZZ	1	Reposition Right Wrist Bursa and Ligament, Open Approach
+0MS54ZZ	1	Reposition Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS60ZZ	1	Reposition Left Wrist Bursa and Ligament, Open Approach
+0MS64ZZ	1	Reposition Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS70ZZ	1	Reposition Right Hand Bursa and Ligament, Open Approach
+0MS74ZZ	1	Reposition Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS80ZZ	1	Reposition Left Hand Bursa and Ligament, Open Approach
+0MS84ZZ	1	Reposition Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MS90ZZ	1	Reposition Right Upper Extremity Bursa and Ligament, Open Approach
+0MS94ZZ	1	Reposition Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSB0ZZ	1	Reposition Left Upper Extremity Bursa and Ligament, Open Approach
+0MSB4ZZ	1	Reposition Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSC0ZZ	1	Reposition Upper Spine Bursa and Ligament, Open Approach
+0MSC4ZZ	1	Reposition Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSD0ZZ	1	Reposition Lower Spine Bursa and Ligament, Open Approach
+0MSD4ZZ	1	Reposition Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSF0ZZ	1	Reposition Sternum Bursa and Ligament, Open Approach
+0MSF4ZZ	1	Reposition Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSG0ZZ	1	Reposition Rib(s) Bursa and Ligament, Open Approach
+0MSG4ZZ	1	Reposition Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSH0ZZ	1	Reposition Right Abdomen Bursa and Ligament, Open Approach
+0MSH4ZZ	1	Reposition Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSJ0ZZ	1	Reposition Left Abdomen Bursa and Ligament, Open Approach
+0MSJ4ZZ	1	Reposition Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSK0ZZ	1	Reposition Perineum Bursa and Ligament, Open Approach
+0MSK4ZZ	1	Reposition Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSL0ZZ	1	Reposition Right Hip Bursa and Ligament, Open Approach
+0MSL4ZZ	1	Reposition Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSM0ZZ	1	Reposition Left Hip Bursa and Ligament, Open Approach
+0MSM4ZZ	1	Reposition Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSN0ZZ	1	Reposition Right Knee Bursa and Ligament, Open Approach
+0MSN4ZZ	1	Reposition Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSP0ZZ	1	Reposition Left Knee Bursa and Ligament, Open Approach
+0MSP4ZZ	1	Reposition Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSQ0ZZ	1	Reposition Right Ankle Bursa and Ligament, Open Approach
+0MSQ4ZZ	1	Reposition Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSR0ZZ	1	Reposition Left Ankle Bursa and Ligament, Open Approach
+0MSR4ZZ	1	Reposition Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSS0ZZ	1	Reposition Right Foot Bursa and Ligament, Open Approach
+0MSS4ZZ	1	Reposition Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MST0ZZ	1	Reposition Left Foot Bursa and Ligament, Open Approach
+0MST4ZZ	1	Reposition Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSV0ZZ	1	Reposition Right Lower Extremity Bursa and Ligament, Open Approach
+0MSV4ZZ	1	Reposition Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MSW0ZZ	1	Reposition Left Lower Extremity Bursa and Ligament, Open Approach
+0MSW4ZZ	1	Reposition Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT	0	Bursae and Ligaments, Resection
+0MT00ZZ	1	Resection of Head and Neck Bursa and Ligament, Open Approach
+0MT04ZZ	1	Resection of Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT10ZZ	1	Resection of Right Shoulder Bursa and Ligament, Open Approach
+0MT14ZZ	1	Resection of Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT20ZZ	1	Resection of Left Shoulder Bursa and Ligament, Open Approach
+0MT24ZZ	1	Resection of Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT30ZZ	1	Resection of Right Elbow Bursa and Ligament, Open Approach
+0MT34ZZ	1	Resection of Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT40ZZ	1	Resection of Left Elbow Bursa and Ligament, Open Approach
+0MT44ZZ	1	Resection of Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT50ZZ	1	Resection of Right Wrist Bursa and Ligament, Open Approach
+0MT54ZZ	1	Resection of Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT60ZZ	1	Resection of Left Wrist Bursa and Ligament, Open Approach
+0MT64ZZ	1	Resection of Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT70ZZ	1	Resection of Right Hand Bursa and Ligament, Open Approach
+0MT74ZZ	1	Resection of Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT80ZZ	1	Resection of Left Hand Bursa and Ligament, Open Approach
+0MT84ZZ	1	Resection of Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MT90ZZ	1	Resection of Right Upper Extremity Bursa and Ligament, Open Approach
+0MT94ZZ	1	Resection of Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTB0ZZ	1	Resection of Left Upper Extremity Bursa and Ligament, Open Approach
+0MTB4ZZ	1	Resection of Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTC0ZZ	1	Resection of Upper Spine Bursa and Ligament, Open Approach
+0MTC4ZZ	1	Resection of Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTD0ZZ	1	Resection of Lower Spine Bursa and Ligament, Open Approach
+0MTD4ZZ	1	Resection of Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTF0ZZ	1	Resection of Sternum Bursa and Ligament, Open Approach
+0MTF4ZZ	1	Resection of Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTG0ZZ	1	Resection of Rib(s) Bursa and Ligament, Open Approach
+0MTG4ZZ	1	Resection of Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTH0ZZ	1	Resection of Right Abdomen Bursa and Ligament, Open Approach
+0MTH4ZZ	1	Resection of Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTJ0ZZ	1	Resection of Left Abdomen Bursa and Ligament, Open Approach
+0MTJ4ZZ	1	Resection of Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTK0ZZ	1	Resection of Perineum Bursa and Ligament, Open Approach
+0MTK4ZZ	1	Resection of Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTL0ZZ	1	Resection of Right Hip Bursa and Ligament, Open Approach
+0MTL4ZZ	1	Resection of Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTM0ZZ	1	Resection of Left Hip Bursa and Ligament, Open Approach
+0MTM4ZZ	1	Resection of Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTN0ZZ	1	Resection of Right Knee Bursa and Ligament, Open Approach
+0MTN4ZZ	1	Resection of Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTP0ZZ	1	Resection of Left Knee Bursa and Ligament, Open Approach
+0MTP4ZZ	1	Resection of Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTQ0ZZ	1	Resection of Right Ankle Bursa and Ligament, Open Approach
+0MTQ4ZZ	1	Resection of Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTR0ZZ	1	Resection of Left Ankle Bursa and Ligament, Open Approach
+0MTR4ZZ	1	Resection of Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTS0ZZ	1	Resection of Right Foot Bursa and Ligament, Open Approach
+0MTS4ZZ	1	Resection of Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTT0ZZ	1	Resection of Left Foot Bursa and Ligament, Open Approach
+0MTT4ZZ	1	Resection of Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTV0ZZ	1	Resection of Right Lower Extremity Bursa and Ligament, Open Approach
+0MTV4ZZ	1	Resection of Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MTW0ZZ	1	Resection of Left Lower Extremity Bursa and Ligament, Open Approach
+0MTW4ZZ	1	Resection of Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MU	0	Bursae and Ligaments, Supplement
+0MU007Z	1	Supplement Head and Neck Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU00JZ	1	Supplement Head and Neck Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU00KZ	1	Supplement Head and Neck Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU047Z	1	Supplement Head and Neck Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU04JZ	1	Supplement Head and Neck Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU04KZ	1	Supplement Head and Neck Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU107Z	1	Supplement Right Shoulder Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU10JZ	1	Supplement Right Shoulder Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU10KZ	1	Supplement Right Shoulder Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU147Z	1	Supplement Right Shoulder Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU14JZ	1	Supplement Right Shoulder Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU14KZ	1	Supplement Right Shoulder Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU207Z	1	Supplement Left Shoulder Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU20JZ	1	Supplement Left Shoulder Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU20KZ	1	Supplement Left Shoulder Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU247Z	1	Supplement Left Shoulder Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU24JZ	1	Supplement Left Shoulder Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU24KZ	1	Supplement Left Shoulder Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU307Z	1	Supplement Right Elbow Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU30JZ	1	Supplement Right Elbow Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU30KZ	1	Supplement Right Elbow Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU347Z	1	Supplement Right Elbow Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU34JZ	1	Supplement Right Elbow Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU34KZ	1	Supplement Right Elbow Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU407Z	1	Supplement Left Elbow Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU40JZ	1	Supplement Left Elbow Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU40KZ	1	Supplement Left Elbow Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU447Z	1	Supplement Left Elbow Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU44JZ	1	Supplement Left Elbow Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU44KZ	1	Supplement Left Elbow Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU507Z	1	Supplement Right Wrist Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU50JZ	1	Supplement Right Wrist Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU50KZ	1	Supplement Right Wrist Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU547Z	1	Supplement Right Wrist Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU54JZ	1	Supplement Right Wrist Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU54KZ	1	Supplement Right Wrist Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU607Z	1	Supplement Left Wrist Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU60JZ	1	Supplement Left Wrist Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU60KZ	1	Supplement Left Wrist Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU647Z	1	Supplement Left Wrist Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU64JZ	1	Supplement Left Wrist Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU64KZ	1	Supplement Left Wrist Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU707Z	1	Supplement Right Hand Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU70JZ	1	Supplement Right Hand Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU70KZ	1	Supplement Right Hand Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU747Z	1	Supplement Right Hand Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU74JZ	1	Supplement Right Hand Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU74KZ	1	Supplement Right Hand Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU807Z	1	Supplement Left Hand Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU80JZ	1	Supplement Left Hand Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU80KZ	1	Supplement Left Hand Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU847Z	1	Supplement Left Hand Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU84JZ	1	Supplement Left Hand Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU84KZ	1	Supplement Left Hand Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU907Z	1	Supplement Right Upper Extremity Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MU90JZ	1	Supplement Right Upper Extremity Bursa and Ligament with Synthetic Substitute, Open Approach
+0MU90KZ	1	Supplement Right Upper Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MU947Z	1	Supplement Right Upper Extremity Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MU94JZ	1	Supplement Right Upper Extremity Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MU94KZ	1	Supplement Right Upper Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUB07Z	1	Supplement Left Upper Extremity Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUB0JZ	1	Supplement Left Upper Extremity Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUB0KZ	1	Supplement Left Upper Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUB47Z	1	Supplement Left Upper Extremity Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUB4JZ	1	Supplement Left Upper Extremity Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUB4KZ	1	Supplement Left Upper Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUC07Z	1	Supplement Upper Spine Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUC0JZ	1	Supplement Upper Spine Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUC0KZ	1	Supplement Upper Spine Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUC47Z	1	Supplement Upper Spine Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUC4JZ	1	Supplement Upper Spine Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUC4KZ	1	Supplement Upper Spine Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUD07Z	1	Supplement Lower Spine Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUD0JZ	1	Supplement Lower Spine Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUD0KZ	1	Supplement Lower Spine Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUD47Z	1	Supplement Lower Spine Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUD4JZ	1	Supplement Lower Spine Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUD4KZ	1	Supplement Lower Spine Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUF07Z	1	Supplement Sternum Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUF0JZ	1	Supplement Sternum Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUF0KZ	1	Supplement Sternum Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUF47Z	1	Supplement Sternum Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUF4JZ	1	Supplement Sternum Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUF4KZ	1	Supplement Sternum Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUG07Z	1	Supplement Rib(s) Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUG0JZ	1	Supplement Rib(s) Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUG0KZ	1	Supplement Rib(s) Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUG47Z	1	Supplement Rib(s) Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUG4JZ	1	Supplement Rib(s) Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUG4KZ	1	Supplement Rib(s) Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUH07Z	1	Supplement Right Abdomen Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUH0JZ	1	Supplement Right Abdomen Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUH0KZ	1	Supplement Right Abdomen Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUH47Z	1	Supplement Right Abdomen Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUH4JZ	1	Supplement Right Abdomen Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUH4KZ	1	Supplement Right Abdomen Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUJ07Z	1	Supplement Left Abdomen Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUJ0JZ	1	Supplement Left Abdomen Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUJ0KZ	1	Supplement Left Abdomen Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUJ47Z	1	Supplement Left Abdomen Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUJ4JZ	1	Supplement Left Abdomen Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUJ4KZ	1	Supplement Left Abdomen Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUK07Z	1	Supplement Perineum Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUK0JZ	1	Supplement Perineum Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUK0KZ	1	Supplement Perineum Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUK47Z	1	Supplement Perineum Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUK4JZ	1	Supplement Perineum Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUK4KZ	1	Supplement Perineum Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUL07Z	1	Supplement Right Hip Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUL0JZ	1	Supplement Right Hip Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUL0KZ	1	Supplement Right Hip Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUL47Z	1	Supplement Right Hip Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUL4JZ	1	Supplement Right Hip Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUL4KZ	1	Supplement Right Hip Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUM07Z	1	Supplement Left Hip Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUM0JZ	1	Supplement Left Hip Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUM0KZ	1	Supplement Left Hip Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUM47Z	1	Supplement Left Hip Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUM4JZ	1	Supplement Left Hip Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUM4KZ	1	Supplement Left Hip Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUN07Z	1	Supplement Right Knee Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUN0JZ	1	Supplement Right Knee Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUN0KZ	1	Supplement Right Knee Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUN47Z	1	Supplement Right Knee Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUN4JZ	1	Supplement Right Knee Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUN4KZ	1	Supplement Right Knee Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUP07Z	1	Supplement Left Knee Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUP0JZ	1	Supplement Left Knee Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUP0KZ	1	Supplement Left Knee Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUP47Z	1	Supplement Left Knee Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUP4JZ	1	Supplement Left Knee Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUP4KZ	1	Supplement Left Knee Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUQ07Z	1	Supplement Right Ankle Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUQ0JZ	1	Supplement Right Ankle Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUQ0KZ	1	Supplement Right Ankle Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUQ47Z	1	Supplement Right Ankle Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUQ4JZ	1	Supplement Right Ankle Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUQ4KZ	1	Supplement Right Ankle Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUR07Z	1	Supplement Left Ankle Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUR0JZ	1	Supplement Left Ankle Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUR0KZ	1	Supplement Left Ankle Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUR47Z	1	Supplement Left Ankle Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUR4JZ	1	Supplement Left Ankle Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUR4KZ	1	Supplement Left Ankle Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUS07Z	1	Supplement Right Foot Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUS0JZ	1	Supplement Right Foot Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUS0KZ	1	Supplement Right Foot Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUS47Z	1	Supplement Right Foot Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUS4JZ	1	Supplement Right Foot Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUS4KZ	1	Supplement Right Foot Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUT07Z	1	Supplement Left Foot Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUT0JZ	1	Supplement Left Foot Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUT0KZ	1	Supplement Left Foot Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUT47Z	1	Supplement Left Foot Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUT4JZ	1	Supplement Left Foot Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUT4KZ	1	Supplement Left Foot Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUV07Z	1	Supplement Right Lower Extremity Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUV0JZ	1	Supplement Right Lower Extremity Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUV0KZ	1	Supplement Right Lower Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUV47Z	1	Supplement Right Lower Extremity Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUV4JZ	1	Supplement Right Lower Extremity Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUV4KZ	1	Supplement Right Lower Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUW07Z	1	Supplement Left Lower Extremity Bursa and Ligament with Autologous Tissue Substitute, Open Approach
+0MUW0JZ	1	Supplement Left Lower Extremity Bursa and Ligament with Synthetic Substitute, Open Approach
+0MUW0KZ	1	Supplement Left Lower Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Open Approach
+0MUW47Z	1	Supplement Left Lower Extremity Bursa and Ligament with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MUW4JZ	1	Supplement Left Lower Extremity Bursa and Ligament with Synthetic Substitute, Percutaneous Endoscopic Approach
+0MUW4KZ	1	Supplement Left Lower Extremity Bursa and Ligament with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0MW	0	Bursae and Ligaments, Revision
+0MWX00Z	1	Revision of Drainage Device in Upper Bursa and Ligament, Open Approach
+0MWX07Z	1	Revision of Autologous Tissue Substitute in Upper Bursa and Ligament, Open Approach
+0MWX0JZ	1	Revision of Synthetic Substitute in Upper Bursa and Ligament, Open Approach
+0MWX0KZ	1	Revision of Nonautologous Tissue Substitute in Upper Bursa and Ligament, Open Approach
+0MWX0YZ	1	Revision of Other Device in Upper Bursa and Ligament, Open Approach
+0MWX30Z	1	Revision of Drainage Device in Upper Bursa and Ligament, Percutaneous Approach
+0MWX37Z	1	Revision of Autologous Tissue Substitute in Upper Bursa and Ligament, Percutaneous Approach
+0MWX3JZ	1	Revision of Synthetic Substitute in Upper Bursa and Ligament, Percutaneous Approach
+0MWX3KZ	1	Revision of Nonautologous Tissue Substitute in Upper Bursa and Ligament, Percutaneous Approach
+0MWX3YZ	1	Revision of Other Device in Upper Bursa and Ligament, Percutaneous Approach
+0MWX40Z	1	Revision of Drainage Device in Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWX47Z	1	Revision of Autologous Tissue Substitute in Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWX4JZ	1	Revision of Synthetic Substitute in Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWX4KZ	1	Revision of Nonautologous Tissue Substitute in Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWX4YZ	1	Revision of Other Device in Upper Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWXX0Z	1	Revision of Drainage Device in Upper Bursa and Ligament, External Approach
+0MWXX7Z	1	Revision of Autologous Tissue Substitute in Upper Bursa and Ligament, External Approach
+0MWXXJZ	1	Revision of Synthetic Substitute in Upper Bursa and Ligament, External Approach
+0MWXXKZ	1	Revision of Nonautologous Tissue Substitute in Upper Bursa and Ligament, External Approach
+0MWY00Z	1	Revision of Drainage Device in Lower Bursa and Ligament, Open Approach
+0MWY07Z	1	Revision of Autologous Tissue Substitute in Lower Bursa and Ligament, Open Approach
+0MWY0JZ	1	Revision of Synthetic Substitute in Lower Bursa and Ligament, Open Approach
+0MWY0KZ	1	Revision of Nonautologous Tissue Substitute in Lower Bursa and Ligament, Open Approach
+0MWY0YZ	1	Revision of Other Device in Lower Bursa and Ligament, Open Approach
+0MWY30Z	1	Revision of Drainage Device in Lower Bursa and Ligament, Percutaneous Approach
+0MWY37Z	1	Revision of Autologous Tissue Substitute in Lower Bursa and Ligament, Percutaneous Approach
+0MWY3JZ	1	Revision of Synthetic Substitute in Lower Bursa and Ligament, Percutaneous Approach
+0MWY3KZ	1	Revision of Nonautologous Tissue Substitute in Lower Bursa and Ligament, Percutaneous Approach
+0MWY3YZ	1	Revision of Other Device in Lower Bursa and Ligament, Percutaneous Approach
+0MWY40Z	1	Revision of Drainage Device in Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWY47Z	1	Revision of Autologous Tissue Substitute in Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWY4JZ	1	Revision of Synthetic Substitute in Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWY4KZ	1	Revision of Nonautologous Tissue Substitute in Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWY4YZ	1	Revision of Other Device in Lower Bursa and Ligament, Percutaneous Endoscopic Approach
+0MWYX0Z	1	Revision of Drainage Device in Lower Bursa and Ligament, External Approach
+0MWYX7Z	1	Revision of Autologous Tissue Substitute in Lower Bursa and Ligament, External Approach
+0MWYXJZ	1	Revision of Synthetic Substitute in Lower Bursa and Ligament, External Approach
+0MWYXKZ	1	Revision of Nonautologous Tissue Substitute in Lower Bursa and Ligament, External Approach
+0MX	0	Bursae and Ligaments, Transfer
+0MX00ZZ	1	Transfer Head and Neck Bursa and Ligament, Open Approach
+0MX04ZZ	1	Transfer Head and Neck Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX10ZZ	1	Transfer Right Shoulder Bursa and Ligament, Open Approach
+0MX14ZZ	1	Transfer Right Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX20ZZ	1	Transfer Left Shoulder Bursa and Ligament, Open Approach
+0MX24ZZ	1	Transfer Left Shoulder Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX30ZZ	1	Transfer Right Elbow Bursa and Ligament, Open Approach
+0MX34ZZ	1	Transfer Right Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX40ZZ	1	Transfer Left Elbow Bursa and Ligament, Open Approach
+0MX44ZZ	1	Transfer Left Elbow Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX50ZZ	1	Transfer Right Wrist Bursa and Ligament, Open Approach
+0MX54ZZ	1	Transfer Right Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX60ZZ	1	Transfer Left Wrist Bursa and Ligament, Open Approach
+0MX64ZZ	1	Transfer Left Wrist Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX70ZZ	1	Transfer Right Hand Bursa and Ligament, Open Approach
+0MX74ZZ	1	Transfer Right Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX80ZZ	1	Transfer Left Hand Bursa and Ligament, Open Approach
+0MX84ZZ	1	Transfer Left Hand Bursa and Ligament, Percutaneous Endoscopic Approach
+0MX90ZZ	1	Transfer Right Upper Extremity Bursa and Ligament, Open Approach
+0MX94ZZ	1	Transfer Right Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXB0ZZ	1	Transfer Left Upper Extremity Bursa and Ligament, Open Approach
+0MXB4ZZ	1	Transfer Left Upper Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXC0ZZ	1	Transfer Upper Spine Bursa and Ligament, Open Approach
+0MXC4ZZ	1	Transfer Upper Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXD0ZZ	1	Transfer Lower Spine Bursa and Ligament, Open Approach
+0MXD4ZZ	1	Transfer Lower Spine Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXF0ZZ	1	Transfer Sternum Bursa and Ligament, Open Approach
+0MXF4ZZ	1	Transfer Sternum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXG0ZZ	1	Transfer Rib(s) Bursa and Ligament, Open Approach
+0MXG4ZZ	1	Transfer Rib(s) Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXH0ZZ	1	Transfer Right Abdomen Bursa and Ligament, Open Approach
+0MXH4ZZ	1	Transfer Right Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXJ0ZZ	1	Transfer Left Abdomen Bursa and Ligament, Open Approach
+0MXJ4ZZ	1	Transfer Left Abdomen Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXK0ZZ	1	Transfer Perineum Bursa and Ligament, Open Approach
+0MXK4ZZ	1	Transfer Perineum Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXL0ZZ	1	Transfer Right Hip Bursa and Ligament, Open Approach
+0MXL4ZZ	1	Transfer Right Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXM0ZZ	1	Transfer Left Hip Bursa and Ligament, Open Approach
+0MXM4ZZ	1	Transfer Left Hip Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXN0ZZ	1	Transfer Right Knee Bursa and Ligament, Open Approach
+0MXN4ZZ	1	Transfer Right Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXP0ZZ	1	Transfer Left Knee Bursa and Ligament, Open Approach
+0MXP4ZZ	1	Transfer Left Knee Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXQ0ZZ	1	Transfer Right Ankle Bursa and Ligament, Open Approach
+0MXQ4ZZ	1	Transfer Right Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXR0ZZ	1	Transfer Left Ankle Bursa and Ligament, Open Approach
+0MXR4ZZ	1	Transfer Left Ankle Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXS0ZZ	1	Transfer Right Foot Bursa and Ligament, Open Approach
+0MXS4ZZ	1	Transfer Right Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXT0ZZ	1	Transfer Left Foot Bursa and Ligament, Open Approach
+0MXT4ZZ	1	Transfer Left Foot Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXV0ZZ	1	Transfer Right Lower Extremity Bursa and Ligament, Open Approach
+0MXV4ZZ	1	Transfer Right Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach
+0MXW0ZZ	1	Transfer Left Lower Extremity Bursa and Ligament, Open Approach
+0MXW4ZZ	1	Transfer Left Lower Extremity Bursa and Ligament, Percutaneous Endoscopic Approach

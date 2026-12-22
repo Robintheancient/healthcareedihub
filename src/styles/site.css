@@ -684,12 +684,12 @@ section.quiz-topic + section.quiz-topic { margin-top: 18px; padding-top: 22px; b
 .quiz-topic-k { display: block; font: 700 12px/1 var(--font-head); letter-spacing: .06em; text-transform: uppercase; color: var(--a); margin-bottom: 6px; }
 .quiz-topic-blurb { margin: -10px 0 0; color: var(--soft); }
 
-/* Code lookup (/free/code-lookup/): diagnosis = teal, HCPCS = slate. */
+/* Code lookup (/free/code-lookup/): diagnosis = teal, inpatient procedure = gold, HCPCS = slate, place of service = navy. */
 .code-eg { border: 0; background: none; padding: 6px 2px; font: inherit; color: var(--a); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
 .code-eg:hover { color: var(--navy); }
 ol.code-results { list-style: none; margin: 10px 0 16px; padding: 0; display: grid; gap: 8px; }
 ol.code-results > li { --cc: var(--a); min-width: 0; border: 1px solid var(--line); border-left: 4px solid var(--cc); border-radius: 0 10px 10px 0; background: #fff; }
-ol.code-results > li.is-hc { --cc: #3b5b7a; }
+ol.code-results > li.is-hc { --cc: #3b5b7a; } ol.code-results > li.is-px { --cc: #8a5a12; } ol.code-results > li.is-pos { --cc: var(--navy); }
 ol.code-results summary { list-style: none; cursor: pointer; display: grid; grid-template-columns: 104px 1fr 16px; gap: 4px 12px; align-items: start; padding: 11px 14px; min-height: 44px; }
 ol.code-results summary::-webkit-details-marker { display: none; }
 ol.code-results summary::after { content: "▾"; color: var(--soft); }

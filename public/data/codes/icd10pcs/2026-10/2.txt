@@ -1,0 +1,871 @@
+2W0	0	Placement, Anatomical Regions, Change
+2W00X0Z	1	Change Traction Apparatus on Head
+2W00X1Z	1	Change Splint on Head
+2W00X2Z	1	Change Cast on Head
+2W00X3Z	1	Change Brace on Head
+2W00X4Z	1	Change Bandage on Head
+2W00X5Z	1	Change Packing Material on Head
+2W00X6Z	1	Change Pressure Dressing on Head
+2W00X7Z	1	Change Intermittent Pressure Device on Head
+2W00XYZ	1	Change Other Device on Head
+2W01X0Z	1	Change Traction Apparatus on Face
+2W01X1Z	1	Change Splint on Face
+2W01X2Z	1	Change Cast on Face
+2W01X3Z	1	Change Brace on Face
+2W01X4Z	1	Change Bandage on Face
+2W01X5Z	1	Change Packing Material on Face
+2W01X6Z	1	Change Pressure Dressing on Face
+2W01X7Z	1	Change Intermittent Pressure Device on Face
+2W01X9Z	1	Change Wire on Face
+2W01XYZ	1	Change Other Device on Face
+2W02X0Z	1	Change Traction Apparatus on Neck
+2W02X1Z	1	Change Splint on Neck
+2W02X2Z	1	Change Cast on Neck
+2W02X3Z	1	Change Brace on Neck
+2W02X4Z	1	Change Bandage on Neck
+2W02X5Z	1	Change Packing Material on Neck
+2W02X6Z	1	Change Pressure Dressing on Neck
+2W02X7Z	1	Change Intermittent Pressure Device on Neck
+2W02XYZ	1	Change Other Device on Neck
+2W03X0Z	1	Change Traction Apparatus on Abdominal Wall
+2W03X1Z	1	Change Splint on Abdominal Wall
+2W03X2Z	1	Change Cast on Abdominal Wall
+2W03X3Z	1	Change Brace on Abdominal Wall
+2W03X4Z	1	Change Bandage on Abdominal Wall
+2W03X5Z	1	Change Packing Material on Abdominal Wall
+2W03X6Z	1	Change Pressure Dressing on Abdominal Wall
+2W03X7Z	1	Change Intermittent Pressure Device on Abdominal Wall
+2W03XYZ	1	Change Other Device on Abdominal Wall
+2W04X0Z	1	Change Traction Apparatus on Chest Wall
+2W04X1Z	1	Change Splint on Chest Wall
+2W04X2Z	1	Change Cast on Chest Wall
+2W04X3Z	1	Change Brace on Chest Wall
+2W04X4Z	1	Change Bandage on Chest Wall
+2W04X5Z	1	Change Packing Material on Chest Wall
+2W04X6Z	1	Change Pressure Dressing on Chest Wall
+2W04X7Z	1	Change Intermittent Pressure Device on Chest Wall
+2W04XYZ	1	Change Other Device on Chest Wall
+2W05X0Z	1	Change Traction Apparatus on Back
+2W05X1Z	1	Change Splint on Back
+2W05X2Z	1	Change Cast on Back
+2W05X3Z	1	Change Brace on Back
+2W05X4Z	1	Change Bandage on Back
+2W05X5Z	1	Change Packing Material on Back
+2W05X6Z	1	Change Pressure Dressing on Back
+2W05X7Z	1	Change Intermittent Pressure Device on Back
+2W05XYZ	1	Change Other Device on Back
+2W06X0Z	1	Change Traction Apparatus on Right Inguinal Region
+2W06X1Z	1	Change Splint on Right Inguinal Region
+2W06X2Z	1	Change Cast on Right Inguinal Region
+2W06X3Z	1	Change Brace on Right Inguinal Region
+2W06X4Z	1	Change Bandage on Right Inguinal Region
+2W06X5Z	1	Change Packing Material on Right Inguinal Region
+2W06X6Z	1	Change Pressure Dressing on Right Inguinal Region
+2W06X7Z	1	Change Intermittent Pressure Device on Right Inguinal Region
+2W06XYZ	1	Change Other Device on Right Inguinal Region
+2W07X0Z	1	Change Traction Apparatus on Left Inguinal Region
+2W07X1Z	1	Change Splint on Left Inguinal Region
+2W07X2Z	1	Change Cast on Left Inguinal Region
+2W07X3Z	1	Change Brace on Left Inguinal Region
+2W07X4Z	1	Change Bandage on Left Inguinal Region
+2W07X5Z	1	Change Packing Material on Left Inguinal Region
+2W07X6Z	1	Change Pressure Dressing on Left Inguinal Region
+2W07X7Z	1	Change Intermittent Pressure Device on Left Inguinal Region
+2W07XYZ	1	Change Other Device on Left Inguinal Region
+2W08X0Z	1	Change Traction Apparatus on Right Upper Extremity
+2W08X1Z	1	Change Splint on Right Upper Extremity
+2W08X2Z	1	Change Cast on Right Upper Extremity
+2W08X3Z	1	Change Brace on Right Upper Extremity
+2W08X4Z	1	Change Bandage on Right Upper Extremity
+2W08X5Z	1	Change Packing Material on Right Upper Extremity
+2W08X6Z	1	Change Pressure Dressing on Right Upper Extremity
+2W08X7Z	1	Change Intermittent Pressure Device on Right Upper Extremity
+2W08XYZ	1	Change Other Device on Right Upper Extremity
+2W09X0Z	1	Change Traction Apparatus on Left Upper Extremity
+2W09X1Z	1	Change Splint on Left Upper Extremity
+2W09X2Z	1	Change Cast on Left Upper Extremity
+2W09X3Z	1	Change Brace on Left Upper Extremity
+2W09X4Z	1	Change Bandage on Left Upper Extremity
+2W09X5Z	1	Change Packing Material on Left Upper Extremity
+2W09X6Z	1	Change Pressure Dressing on Left Upper Extremity
+2W09X7Z	1	Change Intermittent Pressure Device on Left Upper Extremity
+2W09XYZ	1	Change Other Device on Left Upper Extremity
+2W0AX0Z	1	Change Traction Apparatus on Right Upper Arm
+2W0AX1Z	1	Change Splint on Right Upper Arm
+2W0AX2Z	1	Change Cast on Right Upper Arm
+2W0AX3Z	1	Change Brace on Right Upper Arm
+2W0AX4Z	1	Change Bandage on Right Upper Arm
+2W0AX5Z	1	Change Packing Material on Right Upper Arm
+2W0AX6Z	1	Change Pressure Dressing on Right Upper Arm
+2W0AX7Z	1	Change Intermittent Pressure Device on Right Upper Arm
+2W0AXYZ	1	Change Other Device on Right Upper Arm
+2W0BX0Z	1	Change Traction Apparatus on Left Upper Arm
+2W0BX1Z	1	Change Splint on Left Upper Arm
+2W0BX2Z	1	Change Cast on Left Upper Arm
+2W0BX3Z	1	Change Brace on Left Upper Arm
+2W0BX4Z	1	Change Bandage on Left Upper Arm
+2W0BX5Z	1	Change Packing Material on Left Upper Arm
+2W0BX6Z	1	Change Pressure Dressing on Left Upper Arm
+2W0BX7Z	1	Change Intermittent Pressure Device on Left Upper Arm
+2W0BXYZ	1	Change Other Device on Left Upper Arm
+2W0CX0Z	1	Change Traction Apparatus on Right Lower Arm
+2W0CX1Z	1	Change Splint on Right Lower Arm
+2W0CX2Z	1	Change Cast on Right Lower Arm
+2W0CX3Z	1	Change Brace on Right Lower Arm
+2W0CX4Z	1	Change Bandage on Right Lower Arm
+2W0CX5Z	1	Change Packing Material on Right Lower Arm
+2W0CX6Z	1	Change Pressure Dressing on Right Lower Arm
+2W0CX7Z	1	Change Intermittent Pressure Device on Right Lower Arm
+2W0CXYZ	1	Change Other Device on Right Lower Arm
+2W0DX0Z	1	Change Traction Apparatus on Left Lower Arm
+2W0DX1Z	1	Change Splint on Left Lower Arm
+2W0DX2Z	1	Change Cast on Left Lower Arm
+2W0DX3Z	1	Change Brace on Left Lower Arm
+2W0DX4Z	1	Change Bandage on Left Lower Arm
+2W0DX5Z	1	Change Packing Material on Left Lower Arm
+2W0DX6Z	1	Change Pressure Dressing on Left Lower Arm
+2W0DX7Z	1	Change Intermittent Pressure Device on Left Lower Arm
+2W0DXYZ	1	Change Other Device on Left Lower Arm
+2W0EX0Z	1	Change Traction Apparatus on Right Hand
+2W0EX1Z	1	Change Splint on Right Hand
+2W0EX2Z	1	Change Cast on Right Hand
+2W0EX3Z	1	Change Brace on Right Hand
+2W0EX4Z	1	Change Bandage on Right Hand
+2W0EX5Z	1	Change Packing Material on Right Hand
+2W0EX6Z	1	Change Pressure Dressing on Right Hand
+2W0EX7Z	1	Change Intermittent Pressure Device on Right Hand
+2W0EXYZ	1	Change Other Device on Right Hand
+2W0FX0Z	1	Change Traction Apparatus on Left Hand
+2W0FX1Z	1	Change Splint on Left Hand
+2W0FX2Z	1	Change Cast on Left Hand
+2W0FX3Z	1	Change Brace on Left Hand
+2W0FX4Z	1	Change Bandage on Left Hand
+2W0FX5Z	1	Change Packing Material on Left Hand
+2W0FX6Z	1	Change Pressure Dressing on Left Hand
+2W0FX7Z	1	Change Intermittent Pressure Device on Left Hand
+2W0FXYZ	1	Change Other Device on Left Hand
+2W0GX0Z	1	Change Traction Apparatus on Right Thumb
+2W0GX1Z	1	Change Splint on Right Thumb
+2W0GX2Z	1	Change Cast on Right Thumb
+2W0GX3Z	1	Change Brace on Right Thumb
+2W0GX4Z	1	Change Bandage on Right Thumb
+2W0GX5Z	1	Change Packing Material on Right Thumb
+2W0GX6Z	1	Change Pressure Dressing on Right Thumb
+2W0GX7Z	1	Change Intermittent Pressure Device on Right Thumb
+2W0GXYZ	1	Change Other Device on Right Thumb
+2W0HX0Z	1	Change Traction Apparatus on Left Thumb
+2W0HX1Z	1	Change Splint on Left Thumb
+2W0HX2Z	1	Change Cast on Left Thumb
+2W0HX3Z	1	Change Brace on Left Thumb
+2W0HX4Z	1	Change Bandage on Left Thumb
+2W0HX5Z	1	Change Packing Material on Left Thumb
+2W0HX6Z	1	Change Pressure Dressing on Left Thumb
+2W0HX7Z	1	Change Intermittent Pressure Device on Left Thumb
+2W0HXYZ	1	Change Other Device on Left Thumb
+2W0JX0Z	1	Change Traction Apparatus on Right Finger
+2W0JX1Z	1	Change Splint on Right Finger
+2W0JX2Z	1	Change Cast on Right Finger
+2W0JX3Z	1	Change Brace on Right Finger
+2W0JX4Z	1	Change Bandage on Right Finger
+2W0JX5Z	1	Change Packing Material on Right Finger
+2W0JX6Z	1	Change Pressure Dressing on Right Finger
+2W0JX7Z	1	Change Intermittent Pressure Device on Right Finger
+2W0JXYZ	1	Change Other Device on Right Finger
+2W0KX0Z	1	Change Traction Apparatus on Left Finger
+2W0KX1Z	1	Change Splint on Left Finger
+2W0KX2Z	1	Change Cast on Left Finger
+2W0KX3Z	1	Change Brace on Left Finger
+2W0KX4Z	1	Change Bandage on Left Finger
+2W0KX5Z	1	Change Packing Material on Left Finger
+2W0KX6Z	1	Change Pressure Dressing on Left Finger
+2W0KX7Z	1	Change Intermittent Pressure Device on Left Finger
+2W0KXYZ	1	Change Other Device on Left Finger
+2W0LX0Z	1	Change Traction Apparatus on Right Lower Extremity
+2W0LX1Z	1	Change Splint on Right Lower Extremity
+2W0LX2Z	1	Change Cast on Right Lower Extremity
+2W0LX3Z	1	Change Brace on Right Lower Extremity
+2W0LX4Z	1	Change Bandage on Right Lower Extremity
+2W0LX5Z	1	Change Packing Material on Right Lower Extremity
+2W0LX6Z	1	Change Pressure Dressing on Right Lower Extremity
+2W0LX7Z	1	Change Intermittent Pressure Device on Right Lower Extremity
+2W0LXYZ	1	Change Other Device on Right Lower Extremity
+2W0MX0Z	1	Change Traction Apparatus on Left Lower Extremity
+2W0MX1Z	1	Change Splint on Left Lower Extremity
+2W0MX2Z	1	Change Cast on Left Lower Extremity
+2W0MX3Z	1	Change Brace on Left Lower Extremity
+2W0MX4Z	1	Change Bandage on Left Lower Extremity
+2W0MX5Z	1	Change Packing Material on Left Lower Extremity
+2W0MX6Z	1	Change Pressure Dressing on Left Lower Extremity
+2W0MX7Z	1	Change Intermittent Pressure Device on Left Lower Extremity
+2W0MXYZ	1	Change Other Device on Left Lower Extremity
+2W0NX0Z	1	Change Traction Apparatus on Right Upper Leg
+2W0NX1Z	1	Change Splint on Right Upper Leg
+2W0NX2Z	1	Change Cast on Right Upper Leg
+2W0NX3Z	1	Change Brace on Right Upper Leg
+2W0NX4Z	1	Change Bandage on Right Upper Leg
+2W0NX5Z	1	Change Packing Material on Right Upper Leg
+2W0NX6Z	1	Change Pressure Dressing on Right Upper Leg
+2W0NX7Z	1	Change Intermittent Pressure Device on Right Upper Leg
+2W0NXYZ	1	Change Other Device on Right Upper Leg
+2W0PX0Z	1	Change Traction Apparatus on Left Upper Leg
+2W0PX1Z	1	Change Splint on Left Upper Leg
+2W0PX2Z	1	Change Cast on Left Upper Leg
+2W0PX3Z	1	Change Brace on Left Upper Leg
+2W0PX4Z	1	Change Bandage on Left Upper Leg
+2W0PX5Z	1	Change Packing Material on Left Upper Leg
+2W0PX6Z	1	Change Pressure Dressing on Left Upper Leg
+2W0PX7Z	1	Change Intermittent Pressure Device on Left Upper Leg
+2W0PXYZ	1	Change Other Device on Left Upper Leg
+2W0QX0Z	1	Change Traction Apparatus on Right Lower Leg
+2W0QX1Z	1	Change Splint on Right Lower Leg
+2W0QX2Z	1	Change Cast on Right Lower Leg
+2W0QX3Z	1	Change Brace on Right Lower Leg
+2W0QX4Z	1	Change Bandage on Right Lower Leg
+2W0QX5Z	1	Change Packing Material on Right Lower Leg
+2W0QX6Z	1	Change Pressure Dressing on Right Lower Leg
+2W0QX7Z	1	Change Intermittent Pressure Device on Right Lower Leg
+2W0QXYZ	1	Change Other Device on Right Lower Leg
+2W0RX0Z	1	Change Traction Apparatus on Left Lower Leg
+2W0RX1Z	1	Change Splint on Left Lower Leg
+2W0RX2Z	1	Change Cast on Left Lower Leg
+2W0RX3Z	1	Change Brace on Left Lower Leg
+2W0RX4Z	1	Change Bandage on Left Lower Leg
+2W0RX5Z	1	Change Packing Material on Left Lower Leg
+2W0RX6Z	1	Change Pressure Dressing on Left Lower Leg
+2W0RX7Z	1	Change Intermittent Pressure Device on Left Lower Leg
+2W0RXYZ	1	Change Other Device on Left Lower Leg
+2W0SX0Z	1	Change Traction Apparatus on Right Foot
+2W0SX1Z	1	Change Splint on Right Foot
+2W0SX2Z	1	Change Cast on Right Foot
+2W0SX3Z	1	Change Brace on Right Foot
+2W0SX4Z	1	Change Bandage on Right Foot
+2W0SX5Z	1	Change Packing Material on Right Foot
+2W0SX6Z	1	Change Pressure Dressing on Right Foot
+2W0SX7Z	1	Change Intermittent Pressure Device on Right Foot
+2W0SXYZ	1	Change Other Device on Right Foot
+2W0TX0Z	1	Change Traction Apparatus on Left Foot
+2W0TX1Z	1	Change Splint on Left Foot
+2W0TX2Z	1	Change Cast on Left Foot
+2W0TX3Z	1	Change Brace on Left Foot
+2W0TX4Z	1	Change Bandage on Left Foot
+2W0TX5Z	1	Change Packing Material on Left Foot
+2W0TX6Z	1	Change Pressure Dressing on Left Foot
+2W0TX7Z	1	Change Intermittent Pressure Device on Left Foot
+2W0TXYZ	1	Change Other Device on Left Foot
+2W0UX0Z	1	Change Traction Apparatus on Right Toe
+2W0UX1Z	1	Change Splint on Right Toe
+2W0UX2Z	1	Change Cast on Right Toe
+2W0UX3Z	1	Change Brace on Right Toe
+2W0UX4Z	1	Change Bandage on Right Toe
+2W0UX5Z	1	Change Packing Material on Right Toe
+2W0UX6Z	1	Change Pressure Dressing on Right Toe
+2W0UX7Z	1	Change Intermittent Pressure Device on Right Toe
+2W0UXYZ	1	Change Other Device on Right Toe
+2W0VX0Z	1	Change Traction Apparatus on Left Toe
+2W0VX1Z	1	Change Splint on Left Toe
+2W0VX2Z	1	Change Cast on Left Toe
+2W0VX3Z	1	Change Brace on Left Toe
+2W0VX4Z	1	Change Bandage on Left Toe
+2W0VX5Z	1	Change Packing Material on Left Toe
+2W0VX6Z	1	Change Pressure Dressing on Left Toe
+2W0VX7Z	1	Change Intermittent Pressure Device on Left Toe
+2W0VXYZ	1	Change Other Device on Left Toe
+2W1	0	Placement, Anatomical Regions, Compression
+2W10X6Z	1	Compression of Head using Pressure Dressing
+2W10X7Z	1	Compression of Head using Intermittent Pressure Device
+2W11X6Z	1	Compression of Face using Pressure Dressing
+2W11X7Z	1	Compression of Face using Intermittent Pressure Device
+2W12X6Z	1	Compression of Neck using Pressure Dressing
+2W12X7Z	1	Compression of Neck using Intermittent Pressure Device
+2W13X6Z	1	Compression of Abdominal Wall using Pressure Dressing
+2W13X7Z	1	Compression of Abdominal Wall using Intermittent Pressure Device
+2W14X6Z	1	Compression of Chest Wall using Pressure Dressing
+2W14X7Z	1	Compression of Chest Wall using Intermittent Pressure Device
+2W15X6Z	1	Compression of Back using Pressure Dressing
+2W15X7Z	1	Compression of Back using Intermittent Pressure Device
+2W16X6Z	1	Compression of Right Inguinal Region using Pressure Dressing
+2W16X7Z	1	Compression of Right Inguinal Region using Intermittent Pressure Device
+2W17X6Z	1	Compression of Left Inguinal Region using Pressure Dressing
+2W17X7Z	1	Compression of Left Inguinal Region using Intermittent Pressure Device
+2W18X6Z	1	Compression of Right Upper Extremity using Pressure Dressing
+2W18X7Z	1	Compression of Right Upper Extremity using Intermittent Pressure Device
+2W19X6Z	1	Compression of Left Upper Extremity using Pressure Dressing
+2W19X7Z	1	Compression of Left Upper Extremity using Intermittent Pressure Device
+2W1AX6Z	1	Compression of Right Upper Arm using Pressure Dressing
+2W1AX7Z	1	Compression of Right Upper Arm using Intermittent Pressure Device
+2W1BX6Z	1	Compression of Left Upper Arm using Pressure Dressing
+2W1BX7Z	1	Compression of Left Upper Arm using Intermittent Pressure Device
+2W1CX6Z	1	Compression of Right Lower Arm using Pressure Dressing
+2W1CX7Z	1	Compression of Right Lower Arm using Intermittent Pressure Device
+2W1DX6Z	1	Compression of Left Lower Arm using Pressure Dressing
+2W1DX7Z	1	Compression of Left Lower Arm using Intermittent Pressure Device
+2W1EX6Z	1	Compression of Right Hand using Pressure Dressing
+2W1EX7Z	1	Compression of Right Hand using Intermittent Pressure Device
+2W1FX6Z	1	Compression of Left Hand using Pressure Dressing
+2W1FX7Z	1	Compression of Left Hand using Intermittent Pressure Device
+2W1GX6Z	1	Compression of Right Thumb using Pressure Dressing
+2W1GX7Z	1	Compression of Right Thumb using Intermittent Pressure Device
+2W1HX6Z	1	Compression of Left Thumb using Pressure Dressing
+2W1HX7Z	1	Compression of Left Thumb using Intermittent Pressure Device
+2W1JX6Z	1	Compression of Right Finger using Pressure Dressing
+2W1JX7Z	1	Compression of Right Finger using Intermittent Pressure Device
+2W1KX6Z	1	Compression of Left Finger using Pressure Dressing
+2W1KX7Z	1	Compression of Left Finger using Intermittent Pressure Device
+2W1LX6Z	1	Compression of Right Lower Extremity using Pressure Dressing
+2W1LX7Z	1	Compression of Right Lower Extremity using Intermittent Pressure Device
+2W1MX6Z	1	Compression of Left Lower Extremity using Pressure Dressing
+2W1MX7Z	1	Compression of Left Lower Extremity using Intermittent Pressure Device
+2W1NX6Z	1	Compression of Right Upper Leg using Pressure Dressing
+2W1NX7Z	1	Compression of Right Upper Leg using Intermittent Pressure Device
+2W1PX6Z	1	Compression of Left Upper Leg using Pressure Dressing
+2W1PX7Z	1	Compression of Left Upper Leg using Intermittent Pressure Device
+2W1QX6Z	1	Compression of Right Lower Leg using Pressure Dressing
+2W1QX7Z	1	Compression of Right Lower Leg using Intermittent Pressure Device
+2W1RX6Z	1	Compression of Left Lower Leg using Pressure Dressing
+2W1RX7Z	1	Compression of Left Lower Leg using Intermittent Pressure Device
+2W1SX6Z	1	Compression of Right Foot using Pressure Dressing
+2W1SX7Z	1	Compression of Right Foot using Intermittent Pressure Device
+2W1TX6Z	1	Compression of Left Foot using Pressure Dressing
+2W1TX7Z	1	Compression of Left Foot using Intermittent Pressure Device
+2W1UX6Z	1	Compression of Right Toe using Pressure Dressing
+2W1UX7Z	1	Compression of Right Toe using Intermittent Pressure Device
+2W1VX6Z	1	Compression of Left Toe using Pressure Dressing
+2W1VX7Z	1	Compression of Left Toe using Intermittent Pressure Device
+2W2	0	Placement, Anatomical Regions, Dressing
+2W20X4Z	1	Dressing of Head using Bandage
+2W21X4Z	1	Dressing of Face using Bandage
+2W22X4Z	1	Dressing of Neck using Bandage
+2W23X4Z	1	Dressing of Abdominal Wall using Bandage
+2W24X4Z	1	Dressing of Chest Wall using Bandage
+2W25X4Z	1	Dressing of Back using Bandage
+2W26X4Z	1	Dressing of Right Inguinal Region using Bandage
+2W27X4Z	1	Dressing of Left Inguinal Region using Bandage
+2W28X4Z	1	Dressing of Right Upper Extremity using Bandage
+2W29X4Z	1	Dressing of Left Upper Extremity using Bandage
+2W2AX4Z	1	Dressing of Right Upper Arm using Bandage
+2W2BX4Z	1	Dressing of Left Upper Arm using Bandage
+2W2CX4Z	1	Dressing of Right Lower Arm using Bandage
+2W2DX4Z	1	Dressing of Left Lower Arm using Bandage
+2W2EX4Z	1	Dressing of Right Hand using Bandage
+2W2FX4Z	1	Dressing of Left Hand using Bandage
+2W2GX4Z	1	Dressing of Right Thumb using Bandage
+2W2HX4Z	1	Dressing of Left Thumb using Bandage
+2W2JX4Z	1	Dressing of Right Finger using Bandage
+2W2KX4Z	1	Dressing of Left Finger using Bandage
+2W2LX4Z	1	Dressing of Right Lower Extremity using Bandage
+2W2MX4Z	1	Dressing of Left Lower Extremity using Bandage
+2W2NX4Z	1	Dressing of Right Upper Leg using Bandage
+2W2PX4Z	1	Dressing of Left Upper Leg using Bandage
+2W2QX4Z	1	Dressing of Right Lower Leg using Bandage
+2W2RX4Z	1	Dressing of Left Lower Leg using Bandage
+2W2SX4Z	1	Dressing of Right Foot using Bandage
+2W2TX4Z	1	Dressing of Left Foot using Bandage
+2W2UX4Z	1	Dressing of Right Toe using Bandage
+2W2VX4Z	1	Dressing of Left Toe using Bandage
+2W3	0	Placement, Anatomical Regions, Immobilization
+2W30X1Z	1	Immobilization of Head using Splint
+2W30X2Z	1	Immobilization of Head using Cast
+2W30X3Z	1	Immobilization of Head using Brace
+2W30XYZ	1	Immobilization of Head using Other Device
+2W31X1Z	1	Immobilization of Face using Splint
+2W31X2Z	1	Immobilization of Face using Cast
+2W31X3Z	1	Immobilization of Face using Brace
+2W31X9Z	1	Immobilization of Face using Wire
+2W31XYZ	1	Immobilization of Face using Other Device
+2W32X1Z	1	Immobilization of Neck using Splint
+2W32X2Z	1	Immobilization of Neck using Cast
+2W32X3Z	1	Immobilization of Neck using Brace
+2W32XYZ	1	Immobilization of Neck using Other Device
+2W33X1Z	1	Immobilization of Abdominal Wall using Splint
+2W33X2Z	1	Immobilization of Abdominal Wall using Cast
+2W33X3Z	1	Immobilization of Abdominal Wall using Brace
+2W33XYZ	1	Immobilization of Abdominal Wall using Other Device
+2W34X1Z	1	Immobilization of Chest Wall using Splint
+2W34X2Z	1	Immobilization of Chest Wall using Cast
+2W34X3Z	1	Immobilization of Chest Wall using Brace
+2W34XYZ	1	Immobilization of Chest Wall using Other Device
+2W35X1Z	1	Immobilization of Back using Splint
+2W35X2Z	1	Immobilization of Back using Cast
+2W35X3Z	1	Immobilization of Back using Brace
+2W35XYZ	1	Immobilization of Back using Other Device
+2W36X1Z	1	Immobilization of Right Inguinal Region using Splint
+2W36X2Z	1	Immobilization of Right Inguinal Region using Cast
+2W36X3Z	1	Immobilization of Right Inguinal Region using Brace
+2W36XYZ	1	Immobilization of Right Inguinal Region using Other Device
+2W37X1Z	1	Immobilization of Left Inguinal Region using Splint
+2W37X2Z	1	Immobilization of Left Inguinal Region using Cast
+2W37X3Z	1	Immobilization of Left Inguinal Region using Brace
+2W37XYZ	1	Immobilization of Left Inguinal Region using Other Device
+2W38X1Z	1	Immobilization of Right Upper Extremity using Splint
+2W38X2Z	1	Immobilization of Right Upper Extremity using Cast
+2W38X3Z	1	Immobilization of Right Upper Extremity using Brace
+2W38XYZ	1	Immobilization of Right Upper Extremity using Other Device
+2W39X1Z	1	Immobilization of Left Upper Extremity using Splint
+2W39X2Z	1	Immobilization of Left Upper Extremity using Cast
+2W39X3Z	1	Immobilization of Left Upper Extremity using Brace
+2W39XYZ	1	Immobilization of Left Upper Extremity using Other Device
+2W3AX1Z	1	Immobilization of Right Upper Arm using Splint
+2W3AX2Z	1	Immobilization of Right Upper Arm using Cast
+2W3AX3Z	1	Immobilization of Right Upper Arm using Brace
+2W3AXYZ	1	Immobilization of Right Upper Arm using Other Device
+2W3BX1Z	1	Immobilization of Left Upper Arm using Splint
+2W3BX2Z	1	Immobilization of Left Upper Arm using Cast
+2W3BX3Z	1	Immobilization of Left Upper Arm using Brace
+2W3BXYZ	1	Immobilization of Left Upper Arm using Other Device
+2W3CX1Z	1	Immobilization of Right Lower Arm using Splint
+2W3CX2Z	1	Immobilization of Right Lower Arm using Cast
+2W3CX3Z	1	Immobilization of Right Lower Arm using Brace
+2W3CXYZ	1	Immobilization of Right Lower Arm using Other Device
+2W3DX1Z	1	Immobilization of Left Lower Arm using Splint
+2W3DX2Z	1	Immobilization of Left Lower Arm using Cast
+2W3DX3Z	1	Immobilization of Left Lower Arm using Brace
+2W3DXYZ	1	Immobilization of Left Lower Arm using Other Device
+2W3EX1Z	1	Immobilization of Right Hand using Splint
+2W3EX2Z	1	Immobilization of Right Hand using Cast
+2W3EX3Z	1	Immobilization of Right Hand using Brace
+2W3EXYZ	1	Immobilization of Right Hand using Other Device
+2W3FX1Z	1	Immobilization of Left Hand using Splint
+2W3FX2Z	1	Immobilization of Left Hand using Cast
+2W3FX3Z	1	Immobilization of Left Hand using Brace
+2W3FXYZ	1	Immobilization of Left Hand using Other Device
+2W3GX1Z	1	Immobilization of Right Thumb using Splint
+2W3GX2Z	1	Immobilization of Right Thumb using Cast
+2W3GX3Z	1	Immobilization of Right Thumb using Brace
+2W3GXYZ	1	Immobilization of Right Thumb using Other Device
+2W3HX1Z	1	Immobilization of Left Thumb using Splint
+2W3HX2Z	1	Immobilization of Left Thumb using Cast
+2W3HX3Z	1	Immobilization of Left Thumb using Brace
+2W3HXYZ	1	Immobilization of Left Thumb using Other Device
+2W3JX1Z	1	Immobilization of Right Finger using Splint
+2W3JX2Z	1	Immobilization of Right Finger using Cast
+2W3JX3Z	1	Immobilization of Right Finger using Brace
+2W3JXYZ	1	Immobilization of Right Finger using Other Device
+2W3KX1Z	1	Immobilization of Left Finger using Splint
+2W3KX2Z	1	Immobilization of Left Finger using Cast
+2W3KX3Z	1	Immobilization of Left Finger using Brace
+2W3KXYZ	1	Immobilization of Left Finger using Other Device
+2W3LX1Z	1	Immobilization of Right Lower Extremity using Splint
+2W3LX2Z	1	Immobilization of Right Lower Extremity using Cast
+2W3LX3Z	1	Immobilization of Right Lower Extremity using Brace
+2W3LXYZ	1	Immobilization of Right Lower Extremity using Other Device
+2W3MX1Z	1	Immobilization of Left Lower Extremity using Splint
+2W3MX2Z	1	Immobilization of Left Lower Extremity using Cast
+2W3MX3Z	1	Immobilization of Left Lower Extremity using Brace
+2W3MXYZ	1	Immobilization of Left Lower Extremity using Other Device
+2W3NX1Z	1	Immobilization of Right Upper Leg using Splint
+2W3NX2Z	1	Immobilization of Right Upper Leg using Cast
+2W3NX3Z	1	Immobilization of Right Upper Leg using Brace
+2W3NXYZ	1	Immobilization of Right Upper Leg using Other Device
+2W3PX1Z	1	Immobilization of Left Upper Leg using Splint
+2W3PX2Z	1	Immobilization of Left Upper Leg using Cast
+2W3PX3Z	1	Immobilization of Left Upper Leg using Brace
+2W3PXYZ	1	Immobilization of Left Upper Leg using Other Device
+2W3QX1Z	1	Immobilization of Right Lower Leg using Splint
+2W3QX2Z	1	Immobilization of Right Lower Leg using Cast
+2W3QX3Z	1	Immobilization of Right Lower Leg using Brace
+2W3QXYZ	1	Immobilization of Right Lower Leg using Other Device
+2W3RX1Z	1	Immobilization of Left Lower Leg using Splint
+2W3RX2Z	1	Immobilization of Left Lower Leg using Cast
+2W3RX3Z	1	Immobilization of Left Lower Leg using Brace
+2W3RXYZ	1	Immobilization of Left Lower Leg using Other Device
+2W3SX1Z	1	Immobilization of Right Foot using Splint
+2W3SX2Z	1	Immobilization of Right Foot using Cast
+2W3SX3Z	1	Immobilization of Right Foot using Brace
+2W3SXYZ	1	Immobilization of Right Foot using Other Device
+2W3TX1Z	1	Immobilization of Left Foot using Splint
+2W3TX2Z	1	Immobilization of Left Foot using Cast
+2W3TX3Z	1	Immobilization of Left Foot using Brace
+2W3TXYZ	1	Immobilization of Left Foot using Other Device
+2W3UX1Z	1	Immobilization of Right Toe using Splint
+2W3UX2Z	1	Immobilization of Right Toe using Cast
+2W3UX3Z	1	Immobilization of Right Toe using Brace
+2W3UXYZ	1	Immobilization of Right Toe using Other Device
+2W3VX1Z	1	Immobilization of Left Toe using Splint
+2W3VX2Z	1	Immobilization of Left Toe using Cast
+2W3VX3Z	1	Immobilization of Left Toe using Brace
+2W3VXYZ	1	Immobilization of Left Toe using Other Device
+2W4	0	Placement, Anatomical Regions, Packing
+2W40X5Z	1	Packing of Head using Packing Material
+2W41X5Z	1	Packing of Face using Packing Material
+2W42X5Z	1	Packing of Neck using Packing Material
+2W43X5Z	1	Packing of Abdominal Wall using Packing Material
+2W44X5Z	1	Packing of Chest Wall using Packing Material
+2W45X5Z	1	Packing of Back using Packing Material
+2W46X5Z	1	Packing of Right Inguinal Region using Packing Material
+2W47X5Z	1	Packing of Left Inguinal Region using Packing Material
+2W48X5Z	1	Packing of Right Upper Extremity using Packing Material
+2W49X5Z	1	Packing of Left Upper Extremity using Packing Material
+2W4AX5Z	1	Packing of Right Upper Arm using Packing Material
+2W4BX5Z	1	Packing of Left Upper Arm using Packing Material
+2W4CX5Z	1	Packing of Right Lower Arm using Packing Material
+2W4DX5Z	1	Packing of Left Lower Arm using Packing Material
+2W4EX5Z	1	Packing of Right Hand using Packing Material
+2W4FX5Z	1	Packing of Left Hand using Packing Material
+2W4GX5Z	1	Packing of Right Thumb using Packing Material
+2W4HX5Z	1	Packing of Left Thumb using Packing Material
+2W4JX5Z	1	Packing of Right Finger using Packing Material
+2W4KX5Z	1	Packing of Left Finger using Packing Material
+2W4LX5Z	1	Packing of Right Lower Extremity using Packing Material
+2W4MX5Z	1	Packing of Left Lower Extremity using Packing Material
+2W4NX5Z	1	Packing of Right Upper Leg using Packing Material
+2W4PX5Z	1	Packing of Left Upper Leg using Packing Material
+2W4QX5Z	1	Packing of Right Lower Leg using Packing Material
+2W4RX5Z	1	Packing of Left Lower Leg using Packing Material
+2W4SX5Z	1	Packing of Right Foot using Packing Material
+2W4TX5Z	1	Packing of Left Foot using Packing Material
+2W4UX5Z	1	Packing of Right Toe using Packing Material
+2W4VX5Z	1	Packing of Left Toe using Packing Material
+2W5	0	Placement, Anatomical Regions, Removal
+2W50X0Z	1	Removal of Traction Apparatus on Head
+2W50X1Z	1	Removal of Splint on Head
+2W50X2Z	1	Removal of Cast on Head
+2W50X3Z	1	Removal of Brace on Head
+2W50X4Z	1	Removal of Bandage on Head
+2W50X5Z	1	Removal of Packing Material on Head
+2W50X6Z	1	Removal of Pressure Dressing on Head
+2W50X7Z	1	Removal of Intermittent Pressure Device on Head
+2W50XYZ	1	Removal of Other Device on Head
+2W51X0Z	1	Removal of Traction Apparatus on Face
+2W51X1Z	1	Removal of Splint on Face
+2W51X2Z	1	Removal of Cast on Face
+2W51X3Z	1	Removal of Brace on Face
+2W51X4Z	1	Removal of Bandage on Face
+2W51X5Z	1	Removal of Packing Material on Face
+2W51X6Z	1	Removal of Pressure Dressing on Face
+2W51X7Z	1	Removal of Intermittent Pressure Device on Face
+2W51X9Z	1	Removal of Wire on Face
+2W51XYZ	1	Removal of Other Device on Face
+2W52X0Z	1	Removal of Traction Apparatus on Neck
+2W52X1Z	1	Removal of Splint on Neck
+2W52X2Z	1	Removal of Cast on Neck
+2W52X3Z	1	Removal of Brace on Neck
+2W52X4Z	1	Removal of Bandage on Neck
+2W52X5Z	1	Removal of Packing Material on Neck
+2W52X6Z	1	Removal of Pressure Dressing on Neck
+2W52X7Z	1	Removal of Intermittent Pressure Device on Neck
+2W52XYZ	1	Removal of Other Device on Neck
+2W53X0Z	1	Removal of Traction Apparatus on Abdominal Wall
+2W53X1Z	1	Removal of Splint on Abdominal Wall
+2W53X2Z	1	Removal of Cast on Abdominal Wall
+2W53X3Z	1	Removal of Brace on Abdominal Wall
+2W53X4Z	1	Removal of Bandage on Abdominal Wall
+2W53X5Z	1	Removal of Packing Material on Abdominal Wall
+2W53X6Z	1	Removal of Pressure Dressing on Abdominal Wall
+2W53X7Z	1	Removal of Intermittent Pressure Device on Abdominal Wall
+2W53XYZ	1	Removal of Other Device on Abdominal Wall
+2W54X0Z	1	Removal of Traction Apparatus on Chest Wall
+2W54X1Z	1	Removal of Splint on Chest Wall
+2W54X2Z	1	Removal of Cast on Chest Wall
+2W54X3Z	1	Removal of Brace on Chest Wall
+2W54X4Z	1	Removal of Bandage on Chest Wall
+2W54X5Z	1	Removal of Packing Material on Chest Wall
+2W54X6Z	1	Removal of Pressure Dressing on Chest Wall
+2W54X7Z	1	Removal of Intermittent Pressure Device on Chest Wall
+2W54XYZ	1	Removal of Other Device on Chest Wall
+2W55X0Z	1	Removal of Traction Apparatus on Back
+2W55X1Z	1	Removal of Splint on Back
+2W55X2Z	1	Removal of Cast on Back
+2W55X3Z	1	Removal of Brace on Back
+2W55X4Z	1	Removal of Bandage on Back
+2W55X5Z	1	Removal of Packing Material on Back
+2W55X6Z	1	Removal of Pressure Dressing on Back
+2W55X7Z	1	Removal of Intermittent Pressure Device on Back
+2W55XYZ	1	Removal of Other Device on Back
+2W56X0Z	1	Removal of Traction Apparatus on Right Inguinal Region
+2W56X1Z	1	Removal of Splint on Right Inguinal Region
+2W56X2Z	1	Removal of Cast on Right Inguinal Region
+2W56X3Z	1	Removal of Brace on Right Inguinal Region
+2W56X4Z	1	Removal of Bandage on Right Inguinal Region
+2W56X5Z	1	Removal of Packing Material on Right Inguinal Region
+2W56X6Z	1	Removal of Pressure Dressing on Right Inguinal Region
+2W56X7Z	1	Removal of Intermittent Pressure Device on Right Inguinal Region
+2W56XYZ	1	Removal of Other Device on Right Inguinal Region
+2W57X0Z	1	Removal of Traction Apparatus on Left Inguinal Region
+2W57X1Z	1	Removal of Splint on Left Inguinal Region
+2W57X2Z	1	Removal of Cast on Left Inguinal Region
+2W57X3Z	1	Removal of Brace on Left Inguinal Region
+2W57X4Z	1	Removal of Bandage on Left Inguinal Region
+2W57X5Z	1	Removal of Packing Material on Left Inguinal Region
+2W57X6Z	1	Removal of Pressure Dressing on Left Inguinal Region
+2W57X7Z	1	Removal of Intermittent Pressure Device on Left Inguinal Region
+2W57XYZ	1	Removal of Other Device on Left Inguinal Region
+2W58X0Z	1	Removal of Traction Apparatus on Right Upper Extremity
+2W58X1Z	1	Removal of Splint on Right Upper Extremity
+2W58X2Z	1	Removal of Cast on Right Upper Extremity
+2W58X3Z	1	Removal of Brace on Right Upper Extremity
+2W58X4Z	1	Removal of Bandage on Right Upper Extremity
+2W58X5Z	1	Removal of Packing Material on Right Upper Extremity
+2W58X6Z	1	Removal of Pressure Dressing on Right Upper Extremity
+2W58X7Z	1	Removal of Intermittent Pressure Device on Right Upper Extremity
+2W58XYZ	1	Removal of Other Device on Right Upper Extremity
+2W59X0Z	1	Removal of Traction Apparatus on Left Upper Extremity
+2W59X1Z	1	Removal of Splint on Left Upper Extremity
+2W59X2Z	1	Removal of Cast on Left Upper Extremity
+2W59X3Z	1	Removal of Brace on Left Upper Extremity
+2W59X4Z	1	Removal of Bandage on Left Upper Extremity
+2W59X5Z	1	Removal of Packing Material on Left Upper Extremity
+2W59X6Z	1	Removal of Pressure Dressing on Left Upper Extremity
+2W59X7Z	1	Removal of Intermittent Pressure Device on Left Upper Extremity
+2W59XYZ	1	Removal of Other Device on Left Upper Extremity
+2W5AX0Z	1	Removal of Traction Apparatus on Right Upper Arm
+2W5AX1Z	1	Removal of Splint on Right Upper Arm
+2W5AX2Z	1	Removal of Cast on Right Upper Arm
+2W5AX3Z	1	Removal of Brace on Right Upper Arm
+2W5AX4Z	1	Removal of Bandage on Right Upper Arm
+2W5AX5Z	1	Removal of Packing Material on Right Upper Arm
+2W5AX6Z	1	Removal of Pressure Dressing on Right Upper Arm
+2W5AX7Z	1	Removal of Intermittent Pressure Device on Right Upper Arm
+2W5AXYZ	1	Removal of Other Device on Right Upper Arm
+2W5BX0Z	1	Removal of Traction Apparatus on Left Upper Arm
+2W5BX1Z	1	Removal of Splint on Left Upper Arm
+2W5BX2Z	1	Removal of Cast on Left Upper Arm
+2W5BX3Z	1	Removal of Brace on Left Upper Arm
+2W5BX4Z	1	Removal of Bandage on Left Upper Arm
+2W5BX5Z	1	Removal of Packing Material on Left Upper Arm
+2W5BX6Z	1	Removal of Pressure Dressing on Left Upper Arm
+2W5BX7Z	1	Removal of Intermittent Pressure Device on Left Upper Arm
+2W5BXYZ	1	Removal of Other Device on Left Upper Arm
+2W5CX0Z	1	Removal of Traction Apparatus on Right Lower Arm
+2W5CX1Z	1	Removal of Splint on Right Lower Arm
+2W5CX2Z	1	Removal of Cast on Right Lower Arm
+2W5CX3Z	1	Removal of Brace on Right Lower Arm
+2W5CX4Z	1	Removal of Bandage on Right Lower Arm
+2W5CX5Z	1	Removal of Packing Material on Right Lower Arm
+2W5CX6Z	1	Removal of Pressure Dressing on Right Lower Arm
+2W5CX7Z	1	Removal of Intermittent Pressure Device on Right Lower Arm
+2W5CXYZ	1	Removal of Other Device on Right Lower Arm
+2W5DX0Z	1	Removal of Traction Apparatus on Left Lower Arm
+2W5DX1Z	1	Removal of Splint on Left Lower Arm
+2W5DX2Z	1	Removal of Cast on Left Lower Arm
+2W5DX3Z	1	Removal of Brace on Left Lower Arm
+2W5DX4Z	1	Removal of Bandage on Left Lower Arm
+2W5DX5Z	1	Removal of Packing Material on Left Lower Arm
+2W5DX6Z	1	Removal of Pressure Dressing on Left Lower Arm
+2W5DX7Z	1	Removal of Intermittent Pressure Device on Left Lower Arm
+2W5DXYZ	1	Removal of Other Device on Left Lower Arm
+2W5EX0Z	1	Removal of Traction Apparatus on Right Hand
+2W5EX1Z	1	Removal of Splint on Right Hand
+2W5EX2Z	1	Removal of Cast on Right Hand
+2W5EX3Z	1	Removal of Brace on Right Hand
+2W5EX4Z	1	Removal of Bandage on Right Hand
+2W5EX5Z	1	Removal of Packing Material on Right Hand
+2W5EX6Z	1	Removal of Pressure Dressing on Right Hand
+2W5EX7Z	1	Removal of Intermittent Pressure Device on Right Hand
+2W5EXYZ	1	Removal of Other Device on Right Hand
+2W5FX0Z	1	Removal of Traction Apparatus on Left Hand
+2W5FX1Z	1	Removal of Splint on Left Hand
+2W5FX2Z	1	Removal of Cast on Left Hand
+2W5FX3Z	1	Removal of Brace on Left Hand
+2W5FX4Z	1	Removal of Bandage on Left Hand
+2W5FX5Z	1	Removal of Packing Material on Left Hand
+2W5FX6Z	1	Removal of Pressure Dressing on Left Hand
+2W5FX7Z	1	Removal of Intermittent Pressure Device on Left Hand
+2W5FXYZ	1	Removal of Other Device on Left Hand
+2W5GX0Z	1	Removal of Traction Apparatus on Right Thumb
+2W5GX1Z	1	Removal of Splint on Right Thumb
+2W5GX2Z	1	Removal of Cast on Right Thumb
+2W5GX3Z	1	Removal of Brace on Right Thumb
+2W5GX4Z	1	Removal of Bandage on Right Thumb
+2W5GX5Z	1	Removal of Packing Material on Right Thumb
+2W5GX6Z	1	Removal of Pressure Dressing on Right Thumb
+2W5GX7Z	1	Removal of Intermittent Pressure Device on Right Thumb
+2W5GXYZ	1	Removal of Other Device on Right Thumb
+2W5HX0Z	1	Removal of Traction Apparatus on Left Thumb
+2W5HX1Z	1	Removal of Splint on Left Thumb
+2W5HX2Z	1	Removal of Cast on Left Thumb
+2W5HX3Z	1	Removal of Brace on Left Thumb
+2W5HX4Z	1	Removal of Bandage on Left Thumb
+2W5HX5Z	1	Removal of Packing Material on Left Thumb
+2W5HX6Z	1	Removal of Pressure Dressing on Left Thumb
+2W5HX7Z	1	Removal of Intermittent Pressure Device on Left Thumb
+2W5HXYZ	1	Removal of Other Device on Left Thumb
+2W5JX0Z	1	Removal of Traction Apparatus on Right Finger
+2W5JX1Z	1	Removal of Splint on Right Finger
+2W5JX2Z	1	Removal of Cast on Right Finger
+2W5JX3Z	1	Removal of Brace on Right Finger
+2W5JX4Z	1	Removal of Bandage on Right Finger
+2W5JX5Z	1	Removal of Packing Material on Right Finger
+2W5JX6Z	1	Removal of Pressure Dressing on Right Finger
+2W5JX7Z	1	Removal of Intermittent Pressure Device on Right Finger
+2W5JXYZ	1	Removal of Other Device on Right Finger
+2W5KX0Z	1	Removal of Traction Apparatus on Left Finger
+2W5KX1Z	1	Removal of Splint on Left Finger
+2W5KX2Z	1	Removal of Cast on Left Finger
+2W5KX3Z	1	Removal of Brace on Left Finger
+2W5KX4Z	1	Removal of Bandage on Left Finger
+2W5KX5Z	1	Removal of Packing Material on Left Finger
+2W5KX6Z	1	Removal of Pressure Dressing on Left Finger
+2W5KX7Z	1	Removal of Intermittent Pressure Device on Left Finger
+2W5KXYZ	1	Removal of Other Device on Left Finger
+2W5LX0Z	1	Removal of Traction Apparatus on Right Lower Extremity
+2W5LX1Z	1	Removal of Splint on Right Lower Extremity
+2W5LX2Z	1	Removal of Cast on Right Lower Extremity
+2W5LX3Z	1	Removal of Brace on Right Lower Extremity
+2W5LX4Z	1	Removal of Bandage on Right Lower Extremity
+2W5LX5Z	1	Removal of Packing Material on Right Lower Extremity
+2W5LX6Z	1	Removal of Pressure Dressing on Right Lower Extremity
+2W5LX7Z	1	Removal of Intermittent Pressure Device on Right Lower Extremity
+2W5LXYZ	1	Removal of Other Device on Right Lower Extremity
+2W5MX0Z	1	Removal of Traction Apparatus on Left Lower Extremity
+2W5MX1Z	1	Removal of Splint on Left Lower Extremity
+2W5MX2Z	1	Removal of Cast on Left Lower Extremity
+2W5MX3Z	1	Removal of Brace on Left Lower Extremity
+2W5MX4Z	1	Removal of Bandage on Left Lower Extremity
+2W5MX5Z	1	Removal of Packing Material on Left Lower Extremity
+2W5MX6Z	1	Removal of Pressure Dressing on Left Lower Extremity
+2W5MX7Z	1	Removal of Intermittent Pressure Device on Left Lower Extremity
+2W5MXYZ	1	Removal of Other Device on Left Lower Extremity
+2W5NX0Z	1	Removal of Traction Apparatus on Right Upper Leg
+2W5NX1Z	1	Removal of Splint on Right Upper Leg
+2W5NX2Z	1	Removal of Cast on Right Upper Leg
+2W5NX3Z	1	Removal of Brace on Right Upper Leg
+2W5NX4Z	1	Removal of Bandage on Right Upper Leg
+2W5NX5Z	1	Removal of Packing Material on Right Upper Leg
+2W5NX6Z	1	Removal of Pressure Dressing on Right Upper Leg
+2W5NX7Z	1	Removal of Intermittent Pressure Device on Right Upper Leg
+2W5NXYZ	1	Removal of Other Device on Right Upper Leg
+2W5PX0Z	1	Removal of Traction Apparatus on Left Upper Leg
+2W5PX1Z	1	Removal of Splint on Left Upper Leg
+2W5PX2Z	1	Removal of Cast on Left Upper Leg
+2W5PX3Z	1	Removal of Brace on Left Upper Leg
+2W5PX4Z	1	Removal of Bandage on Left Upper Leg
+2W5PX5Z	1	Removal of Packing Material on Left Upper Leg
+2W5PX6Z	1	Removal of Pressure Dressing on Left Upper Leg
+2W5PX7Z	1	Removal of Intermittent Pressure Device on Left Upper Leg
+2W5PXYZ	1	Removal of Other Device on Left Upper Leg
+2W5QX0Z	1	Removal of Traction Apparatus on Right Lower Leg
+2W5QX1Z	1	Removal of Splint on Right Lower Leg
+2W5QX2Z	1	Removal of Cast on Right Lower Leg
+2W5QX3Z	1	Removal of Brace on Right Lower Leg
+2W5QX4Z	1	Removal of Bandage on Right Lower Leg
+2W5QX5Z	1	Removal of Packing Material on Right Lower Leg
+2W5QX6Z	1	Removal of Pressure Dressing on Right Lower Leg
+2W5QX7Z	1	Removal of Intermittent Pressure Device on Right Lower Leg
+2W5QXYZ	1	Removal of Other Device on Right Lower Leg
+2W5RX0Z	1	Removal of Traction Apparatus on Left Lower Leg
+2W5RX1Z	1	Removal of Splint on Left Lower Leg
+2W5RX2Z	1	Removal of Cast on Left Lower Leg
+2W5RX3Z	1	Removal of Brace on Left Lower Leg
+2W5RX4Z	1	Removal of Bandage on Left Lower Leg
+2W5RX5Z	1	Removal of Packing Material on Left Lower Leg
+2W5RX6Z	1	Removal of Pressure Dressing on Left Lower Leg
+2W5RX7Z	1	Removal of Intermittent Pressure Device on Left Lower Leg
+2W5RXYZ	1	Removal of Other Device on Left Lower Leg
+2W5SX0Z	1	Removal of Traction Apparatus on Right Foot
+2W5SX1Z	1	Removal of Splint on Right Foot
+2W5SX2Z	1	Removal of Cast on Right Foot
+2W5SX3Z	1	Removal of Brace on Right Foot
+2W5SX4Z	1	Removal of Bandage on Right Foot
+2W5SX5Z	1	Removal of Packing Material on Right Foot
+2W5SX6Z	1	Removal of Pressure Dressing on Right Foot
+2W5SX7Z	1	Removal of Intermittent Pressure Device on Right Foot
+2W5SXYZ	1	Removal of Other Device on Right Foot
+2W5TX0Z	1	Removal of Traction Apparatus on Left Foot
+2W5TX1Z	1	Removal of Splint on Left Foot
+2W5TX2Z	1	Removal of Cast on Left Foot
+2W5TX3Z	1	Removal of Brace on Left Foot
+2W5TX4Z	1	Removal of Bandage on Left Foot
+2W5TX5Z	1	Removal of Packing Material on Left Foot
+2W5TX6Z	1	Removal of Pressure Dressing on Left Foot
+2W5TX7Z	1	Removal of Intermittent Pressure Device on Left Foot
+2W5TXYZ	1	Removal of Other Device on Left Foot
+2W5UX0Z	1	Removal of Traction Apparatus on Right Toe
+2W5UX1Z	1	Removal of Splint on Right Toe
+2W5UX2Z	1	Removal of Cast on Right Toe
+2W5UX3Z	1	Removal of Brace on Right Toe
+2W5UX4Z	1	Removal of Bandage on Right Toe
+2W5UX5Z	1	Removal of Packing Material on Right Toe
+2W5UX6Z	1	Removal of Pressure Dressing on Right Toe
+2W5UX7Z	1	Removal of Intermittent Pressure Device on Right Toe
+2W5UXYZ	1	Removal of Other Device on Right Toe
+2W5VX0Z	1	Removal of Traction Apparatus on Left Toe
+2W5VX1Z	1	Removal of Splint on Left Toe
+2W5VX2Z	1	Removal of Cast on Left Toe
+2W5VX3Z	1	Removal of Brace on Left Toe
+2W5VX4Z	1	Removal of Bandage on Left Toe
+2W5VX5Z	1	Removal of Packing Material on Left Toe
+2W5VX6Z	1	Removal of Pressure Dressing on Left Toe
+2W5VX7Z	1	Removal of Intermittent Pressure Device on Left Toe
+2W5VXYZ	1	Removal of Other Device on Left Toe
+2W6	0	Placement, Anatomical Regions, Traction
+2W60X0Z	1	Traction of Head using Traction Apparatus
+2W60XZZ	1	Traction of Head
+2W61X0Z	1	Traction of Face using Traction Apparatus
+2W61XZZ	1	Traction of Face
+2W62X0Z	1	Traction of Neck using Traction Apparatus
+2W62XZZ	1	Traction of Neck
+2W63X0Z	1	Traction of Abdominal Wall using Traction Apparatus
+2W63XZZ	1	Traction of Abdominal Wall
+2W64X0Z	1	Traction of Chest Wall using Traction Apparatus
+2W64XZZ	1	Traction of Chest Wall
+2W65X0Z	1	Traction of Back using Traction Apparatus
+2W65XZZ	1	Traction of Back
+2W66X0Z	1	Traction of Right Inguinal Region using Traction Apparatus
+2W66XZZ	1	Traction of Right Inguinal Region
+2W67X0Z	1	Traction of Left Inguinal Region using Traction Apparatus
+2W67XZZ	1	Traction of Left Inguinal Region
+2W68X0Z	1	Traction of Right Upper Extremity using Traction Apparatus
+2W68XZZ	1	Traction of Right Upper Extremity
+2W69X0Z	1	Traction of Left Upper Extremity using Traction Apparatus
+2W69XZZ	1	Traction of Left Upper Extremity
+2W6AX0Z	1	Traction of Right Upper Arm using Traction Apparatus
+2W6AXZZ	1	Traction of Right Upper Arm
+2W6BX0Z	1	Traction of Left Upper Arm using Traction Apparatus
+2W6BXZZ	1	Traction of Left Upper Arm
+2W6CX0Z	1	Traction of Right Lower Arm using Traction Apparatus
+2W6CXZZ	1	Traction of Right Lower Arm
+2W6DX0Z	1	Traction of Left Lower Arm using Traction Apparatus
+2W6DXZZ	1	Traction of Left Lower Arm
+2W6EX0Z	1	Traction of Right Hand using Traction Apparatus
+2W6EXZZ	1	Traction of Right Hand
+2W6FX0Z	1	Traction of Left Hand using Traction Apparatus
+2W6FXZZ	1	Traction of Left Hand
+2W6GX0Z	1	Traction of Right Thumb using Traction Apparatus
+2W6GXZZ	1	Traction of Right Thumb
+2W6HX0Z	1	Traction of Left Thumb using Traction Apparatus
+2W6HXZZ	1	Traction of Left Thumb
+2W6JX0Z	1	Traction of Right Finger using Traction Apparatus
+2W6JXZZ	1	Traction of Right Finger
+2W6KX0Z	1	Traction of Left Finger using Traction Apparatus
+2W6KXZZ	1	Traction of Left Finger
+2W6LX0Z	1	Traction of Right Lower Extremity using Traction Apparatus
+2W6LXZZ	1	Traction of Right Lower Extremity
+2W6MX0Z	1	Traction of Left Lower Extremity using Traction Apparatus
+2W6MXZZ	1	Traction of Left Lower Extremity
+2W6NX0Z	1	Traction of Right Upper Leg using Traction Apparatus
+2W6NXZZ	1	Traction of Right Upper Leg
+2W6PX0Z	1	Traction of Left Upper Leg using Traction Apparatus
+2W6PXZZ	1	Traction of Left Upper Leg
+2W6QX0Z	1	Traction of Right Lower Leg using Traction Apparatus
+2W6QXZZ	1	Traction of Right Lower Leg
+2W6RX0Z	1	Traction of Left Lower Leg using Traction Apparatus
+2W6RXZZ	1	Traction of Left Lower Leg
+2W6SX0Z	1	Traction of Right Foot using Traction Apparatus
+2W6SXZZ	1	Traction of Right Foot
+2W6TX0Z	1	Traction of Left Foot using Traction Apparatus
+2W6TXZZ	1	Traction of Left Foot
+2W6UX0Z	1	Traction of Right Toe using Traction Apparatus
+2W6UXZZ	1	Traction of Right Toe
+2W6VX0Z	1	Traction of Left Toe using Traction Apparatus
+2W6VXZZ	1	Traction of Left Toe
+2Y0	0	Placement, Anatomical Orifices, Change
+2Y00X5Z	1	Change Mouth and Pharynx Packing Material
+2Y01X5Z	1	Change Nasal Packing Material
+2Y02X5Z	1	Change Ear Packing Material
+2Y03X5Z	1	Change Anorectal Packing Material
+2Y04X5Z	1	Change Female Genital Tract Packing Material
+2Y05X5Z	1	Change Urethra Packing Material
+2Y4	0	Placement, Anatomical Orifices, Packing
+2Y40X5Z	1	Packing of Mouth and Pharynx using Packing Material
+2Y41X5Z	1	Packing of Nasal Region using Packing Material
+2Y42X5Z	1	Packing of Ear using Packing Material
+2Y43X5Z	1	Packing of Anorectal Region using Packing Material
+2Y44X5Z	1	Packing of Female Genital Tract using Packing Material
+2Y45X5Z	1	Packing of Urethra using Packing Material
+2Y5	0	Placement, Anatomical Orifices, Removal
+2Y50X5Z	1	Removal of Mouth and Pharynx Packing Material
+2Y51X5Z	1	Removal of Nasal Packing Material
+2Y52X5Z	1	Removal of Ear Packing Material
+2Y53X5Z	1	Removal of Anorectal Packing Material
+2Y54X5Z	1	Removal of Female Genital Tract Packing Material
+2Y55X5Z	1	Removal of Urethra Packing Material

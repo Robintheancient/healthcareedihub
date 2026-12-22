@@ -1,0 +1,92 @@
+8C0	0	Other Procedures, Indwelling Device, Other Procedures
+8C01X6J	1	Collection of Cerebrospinal Fluid from Indwelling Device in Nervous System
+8C01X6L	1	Collection of Other Fluid from Indwelling Device in Nervous System
+8C02X6K	1	Collection of Blood from Indwelling Device in Circulatory System
+8C02X6L	1	Collection of Other Fluid from Indwelling Device in Circulatory System
+8E0	0	Other Procedures, Physiological Systems and Anatomical Regions, Other Procedures
+8E01XY7	1	Examination of Nervous System
+8E023DZ	1	Near Infrared Spectroscopy of Circulatory System, Percutaneous Approach
+8E023FZ	1	Fiber Optic 3D Guided Procedure of Circulatory System, Percutaneous Approach
+8E02XDZ	1	Near Infrared Spectroscopy of Circulatory System, External Approach
+8E090CZ	1	Robotic Assisted Procedure of Head and Neck Region, Open Approach
+8E090EM	1	Fluorescence Guided Procedure of Head and Neck Region using Aminolevulinic Acid, Open Approach
+8E090EZ	1	Fluorescence Guided Procedure of Head and Neck Region, Open Approach
+8E093CZ	1	Robotic Assisted Procedure of Head and Neck Region, Percutaneous Approach
+8E093EZ	1	Fluorescence Guided Procedure of Head and Neck Region, Percutaneous Approach
+8E094CZ	1	Robotic Assisted Procedure of Head and Neck Region, Percutaneous Endoscopic Approach
+8E094EZ	1	Fluorescence Guided Procedure of Head and Neck Region, Percutaneous Endoscopic Approach
+8E097CZ	1	Robotic Assisted Procedure of Head and Neck Region, Via Natural or Artificial Opening
+8E097EZ	1	Fluorescence Guided Procedure of Head and Neck Region, Via Natural or Artificial Opening
+8E098CZ	1	Robotic Assisted Procedure of Head and Neck Region, Via Natural or Artificial Opening Endoscopic
+8E098EZ	1	Fluorescence Guided Procedure of Head and Neck Region, Via Natural or Artificial Opening Endoscopic
+8E09XBF	1	Computer Assisted Procedure of Head and Neck Region, With Fluoroscopy
+8E09XBG	1	Computer Assisted Procedure of Head and Neck Region, With Computerized Tomography
+8E09XBH	1	Computer Assisted Procedure of Head and Neck Region, With Magnetic Resonance Imaging
+8E09XBZ	1	Computer Assisted Procedure of Head and Neck Region
+8E09XCZ	1	Robotic Assisted Procedure of Head and Neck Region
+8E09XY8	1	Suture Removal from Head and Neck Region
+8E0H300	1	Acupuncture using Anesthesia
+8E0H30Z	1	Acupuncture
+8E0HX62	1	Breast Milk Collection
+8E0HXY9	1	Piercing of Integumentary System and Breast
+8E0KX1Z	1	Therapeutic Massage
+8E0KXY7	1	Examination of Musculoskeletal System
+8E0U0EN	1	Fluorescence Guided Procedure of Female Reproductive System using Pafolacianine, Open Approach
+8E0U3EN	1	Fluorescence Guided Procedure of Female Reproductive System using Pafolacianine, Percutaneous Approach
+8E0U4EN	1	Fluorescence Guided Procedure of Female Reproductive System using Pafolacianine, Percutaneous Endoscopic Approach
+8E0U7EN	1	Fluorescence Guided Procedure of Female Reproductive System using Pafolacianine, Via Natural or Artificial Opening
+8E0U8EN	1	Fluorescence Guided Procedure of Female Reproductive System using Pafolacianine, Via Natural or Artificial Opening Endoscopic
+8E0UXY7	1	Examination of Female Reproductive System
+8E0VX1C	1	Therapeutic Massage of Prostate
+8E0VX1D	1	Therapeutic Massage of Rectum
+8E0VX63	1	Sperm Collection
+8E0W0CZ	1	Robotic Assisted Procedure of Trunk Region, Open Approach
+8E0W0EN	1	Fluorescence Guided Procedure of Trunk Region using Pafolacianine, Open Approach
+8E0W0EZ	1	Fluorescence Guided Procedure of Trunk Region, Open Approach
+8E0W3CZ	1	Robotic Assisted Procedure of Trunk Region, Percutaneous Approach
+8E0W3EN	1	Fluorescence Guided Procedure of Trunk Region using Pafolacianine, Percutaneous Approach
+8E0W3EZ	1	Fluorescence Guided Procedure of Trunk Region, Percutaneous Approach
+8E0W4CZ	1	Robotic Assisted Procedure of Trunk Region, Percutaneous Endoscopic Approach
+8E0W4EN	1	Fluorescence Guided Procedure of Trunk Region using Pafolacianine, Percutaneous Endoscopic Approach
+8E0W4EZ	1	Fluorescence Guided Procedure of Trunk Region, Percutaneous Endoscopic Approach
+8E0W7CZ	1	Robotic Assisted Procedure of Trunk Region, Via Natural or Artificial Opening
+8E0W7EN	1	Fluorescence Guided Procedure of Trunk Region using Pafolacianine, Via Natural or Artificial Opening
+8E0W7EZ	1	Fluorescence Guided Procedure of Trunk Region, Via Natural or Artificial Opening
+8E0W8CZ	1	Robotic Assisted Procedure of Trunk Region, Via Natural or Artificial Opening Endoscopic
+8E0W8EN	1	Fluorescence Guided Procedure of Trunk Region using Pafolacianine, Via Natural or Artificial Opening Endoscopic
+8E0W8EZ	1	Fluorescence Guided Procedure of Trunk Region, Via Natural or Artificial Opening Endoscopic
+8E0WXBF	1	Computer Assisted Procedure of Trunk Region, With Fluoroscopy
+8E0WXBG	1	Computer Assisted Procedure of Trunk Region, With Computerized Tomography
+8E0WXBH	1	Computer Assisted Procedure of Trunk Region, With Magnetic Resonance Imaging
+8E0WXBZ	1	Computer Assisted Procedure of Trunk Region
+8E0WXCZ	1	Robotic Assisted Procedure of Trunk Region
+8E0WXY8	1	Suture Removal from Trunk Region
+8E0X0CZ	1	Robotic Assisted Procedure of Upper Extremity, Open Approach
+8E0X0EZ	1	Fluorescence Guided Procedure of Upper Extremity, Open Approach
+8E0X3CZ	1	Robotic Assisted Procedure of Upper Extremity, Percutaneous Approach
+8E0X3EZ	1	Fluorescence Guided Procedure of Upper Extremity, Percutaneous Approach
+8E0X4CZ	1	Robotic Assisted Procedure of Upper Extremity, Percutaneous Endoscopic Approach
+8E0X4EZ	1	Fluorescence Guided Procedure of Upper Extremity, Percutaneous Endoscopic Approach
+8E0XXBF	1	Computer Assisted Procedure of Upper Extremity, With Fluoroscopy
+8E0XXBG	1	Computer Assisted Procedure of Upper Extremity, With Computerized Tomography
+8E0XXBH	1	Computer Assisted Procedure of Upper Extremity, With Magnetic Resonance Imaging
+8E0XXBZ	1	Computer Assisted Procedure of Upper Extremity
+8E0XXCZ	1	Robotic Assisted Procedure of Upper Extremity
+8E0XXY8	1	Suture Removal from Upper Extremity
+8E0Y0CZ	1	Robotic Assisted Procedure of Lower Extremity, Open Approach
+8E0Y0EZ	1	Fluorescence Guided Procedure of Lower Extremity, Open Approach
+8E0Y3CZ	1	Robotic Assisted Procedure of Lower Extremity, Percutaneous Approach
+8E0Y3EZ	1	Fluorescence Guided Procedure of Lower Extremity, Percutaneous Approach
+8E0Y4CZ	1	Robotic Assisted Procedure of Lower Extremity, Percutaneous Endoscopic Approach
+8E0Y4EZ	1	Fluorescence Guided Procedure of Lower Extremity, Percutaneous Endoscopic Approach
+8E0YXBF	1	Computer Assisted Procedure of Lower Extremity, With Fluoroscopy
+8E0YXBG	1	Computer Assisted Procedure of Lower Extremity, With Computerized Tomography
+8E0YXBH	1	Computer Assisted Procedure of Lower Extremity, With Magnetic Resonance Imaging
+8E0YXBZ	1	Computer Assisted Procedure of Lower Extremity
+8E0YXCZ	1	Robotic Assisted Procedure of Lower Extremity
+8E0YXY8	1	Suture Removal from Lower Extremity
+8E0ZXGP	1	External Confocal Microscopy, Intraoperative Specimen Analysis
+8E0ZXY1	1	In Vitro Fertilization
+8E0ZXY4	1	Yoga Therapy
+8E0ZXY5	1	Meditation
+8E0ZXY6	1	Isolation

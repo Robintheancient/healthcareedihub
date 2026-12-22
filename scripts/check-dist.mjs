@@ -77,7 +77,7 @@ for (const [set, list] of Object.entries(releases)) for (const r of list) {
     for (const line of readFileSync(p, 'utf8').trim().split('\n')) {
       rows++;
       const [code, kind, text] = line.split('\t');
-      const ok = set === 'icd10cm' ? /^[A-Z](?:[0-9][0-9A-Z]|[A-Z][0-9])[0-9A-Z]{0,4}$/ : kind === 'm' ? /^[A-Z][A-Z0-9]$/ : /^[A-CE-V][0-9]{4}$/;
+      const ok = set === 'icd10cm' ? /^[A-Z](?:[0-9][0-9A-Z]|[A-Z][0-9])[0-9A-Z]{0,4}$/ : set === 'pos' ? /^[0-9]{2}$/ : set === 'icd10pcs' ? /^[0-9A-HJ-NP-Z]{3}([0-9A-HJ-NP-Z]{4})?$/ : kind === 'm' ? /^[A-Z][A-Z0-9]$/ : /^[A-CE-V][0-9]{4}$/;
       if (!ok.test(code) || !text) errors.push(`${p}: unexpected line ${line.slice(0, 60)}`);
     }
   }

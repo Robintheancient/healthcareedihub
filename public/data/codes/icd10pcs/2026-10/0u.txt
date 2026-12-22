@@ -1,0 +1,1517 @@
+0U1	0	Female Reproductive System, Bypass
+0U15075	1	Bypass Right Fallopian Tube to Right Fallopian Tube with Autologous Tissue Substitute, Open Approach
+0U15076	1	Bypass Right Fallopian Tube to Left Fallopian Tube with Autologous Tissue Substitute, Open Approach
+0U15079	1	Bypass Right Fallopian Tube to Uterus with Autologous Tissue Substitute, Open Approach
+0U150J5	1	Bypass Right Fallopian Tube to Right Fallopian Tube with Synthetic Substitute, Open Approach
+0U150J6	1	Bypass Right Fallopian Tube to Left Fallopian Tube with Synthetic Substitute, Open Approach
+0U150J9	1	Bypass Right Fallopian Tube to Uterus with Synthetic Substitute, Open Approach
+0U150K5	1	Bypass Right Fallopian Tube to Right Fallopian Tube with Nonautologous Tissue Substitute, Open Approach
+0U150K6	1	Bypass Right Fallopian Tube to Left Fallopian Tube with Nonautologous Tissue Substitute, Open Approach
+0U150K9	1	Bypass Right Fallopian Tube to Uterus with Nonautologous Tissue Substitute, Open Approach
+0U150Z5	1	Bypass Right Fallopian Tube to Right Fallopian Tube, Open Approach
+0U150Z6	1	Bypass Right Fallopian Tube to Left Fallopian Tube, Open Approach
+0U150Z9	1	Bypass Right Fallopian Tube to Uterus, Open Approach
+0U15475	1	Bypass Right Fallopian Tube to Right Fallopian Tube with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U15476	1	Bypass Right Fallopian Tube to Left Fallopian Tube with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U15479	1	Bypass Right Fallopian Tube to Uterus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U154J5	1	Bypass Right Fallopian Tube to Right Fallopian Tube with Synthetic Substitute, Percutaneous Endoscopic Approach
+0U154J6	1	Bypass Right Fallopian Tube to Left Fallopian Tube with Synthetic Substitute, Percutaneous Endoscopic Approach
+0U154J9	1	Bypass Right Fallopian Tube to Uterus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0U154K5	1	Bypass Right Fallopian Tube to Right Fallopian Tube with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U154K6	1	Bypass Right Fallopian Tube to Left Fallopian Tube with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U154K9	1	Bypass Right Fallopian Tube to Uterus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U154Z5	1	Bypass Right Fallopian Tube to Right Fallopian Tube, Percutaneous Endoscopic Approach
+0U154Z6	1	Bypass Right Fallopian Tube to Left Fallopian Tube, Percutaneous Endoscopic Approach
+0U154Z9	1	Bypass Right Fallopian Tube to Uterus, Percutaneous Endoscopic Approach
+0U16075	1	Bypass Left Fallopian Tube to Right Fallopian Tube with Autologous Tissue Substitute, Open Approach
+0U16076	1	Bypass Left Fallopian Tube to Left Fallopian Tube with Autologous Tissue Substitute, Open Approach
+0U16079	1	Bypass Left Fallopian Tube to Uterus with Autologous Tissue Substitute, Open Approach
+0U160J5	1	Bypass Left Fallopian Tube to Right Fallopian Tube with Synthetic Substitute, Open Approach
+0U160J6	1	Bypass Left Fallopian Tube to Left Fallopian Tube with Synthetic Substitute, Open Approach
+0U160J9	1	Bypass Left Fallopian Tube to Uterus with Synthetic Substitute, Open Approach
+0U160K5	1	Bypass Left Fallopian Tube to Right Fallopian Tube with Nonautologous Tissue Substitute, Open Approach
+0U160K6	1	Bypass Left Fallopian Tube to Left Fallopian Tube with Nonautologous Tissue Substitute, Open Approach
+0U160K9	1	Bypass Left Fallopian Tube to Uterus with Nonautologous Tissue Substitute, Open Approach
+0U160Z5	1	Bypass Left Fallopian Tube to Right Fallopian Tube, Open Approach
+0U160Z6	1	Bypass Left Fallopian Tube to Left Fallopian Tube, Open Approach
+0U160Z9	1	Bypass Left Fallopian Tube to Uterus, Open Approach
+0U16475	1	Bypass Left Fallopian Tube to Right Fallopian Tube with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U16476	1	Bypass Left Fallopian Tube to Left Fallopian Tube with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U16479	1	Bypass Left Fallopian Tube to Uterus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U164J5	1	Bypass Left Fallopian Tube to Right Fallopian Tube with Synthetic Substitute, Percutaneous Endoscopic Approach
+0U164J6	1	Bypass Left Fallopian Tube to Left Fallopian Tube with Synthetic Substitute, Percutaneous Endoscopic Approach
+0U164J9	1	Bypass Left Fallopian Tube to Uterus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0U164K5	1	Bypass Left Fallopian Tube to Right Fallopian Tube with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U164K6	1	Bypass Left Fallopian Tube to Left Fallopian Tube with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U164K9	1	Bypass Left Fallopian Tube to Uterus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0U164Z5	1	Bypass Left Fallopian Tube to Right Fallopian Tube, Percutaneous Endoscopic Approach
+0U164Z6	1	Bypass Left Fallopian Tube to Left Fallopian Tube, Percutaneous Endoscopic Approach
+0U164Z9	1	Bypass Left Fallopian Tube to Uterus, Percutaneous Endoscopic Approach
+0U2	0	Female Reproductive System, Change
+0U23X0Z	1	Change Drainage Device in Ovary, External Approach
+0U23XYZ	1	Change Other Device in Ovary, External Approach
+0U28X0Z	1	Change Drainage Device in Fallopian Tube, External Approach
+0U28XYZ	1	Change Other Device in Fallopian Tube, External Approach
+0U2DX0Z	1	Change Drainage Device in Uterus and Cervix, External Approach
+0U2DXHZ	1	Change Contraceptive Device in Uterus and Cervix, External Approach
+0U2DXYZ	1	Change Other Device in Uterus and Cervix, External Approach
+0U2HX0Z	1	Change Drainage Device in Vagina and Cul-de-sac, External Approach
+0U2HXGZ	1	Change Pessary in Vagina and Cul-de-sac, External Approach
+0U2HXYZ	1	Change Other Device in Vagina and Cul-de-sac, External Approach
+0U2MX0Z	1	Change Drainage Device in Vulva, External Approach
+0U2MXYZ	1	Change Other Device in Vulva, External Approach
+0U5	0	Female Reproductive System, Destruction
+0U500ZZ	1	Destruction of Right Ovary, Open Approach
+0U503ZZ	1	Destruction of Right Ovary, Percutaneous Approach
+0U504ZZ	1	Destruction of Right Ovary, Percutaneous Endoscopic Approach
+0U508ZZ	1	Destruction of Right Ovary, Via Natural or Artificial Opening Endoscopic
+0U510ZZ	1	Destruction of Left Ovary, Open Approach
+0U513ZZ	1	Destruction of Left Ovary, Percutaneous Approach
+0U514ZZ	1	Destruction of Left Ovary, Percutaneous Endoscopic Approach
+0U518ZZ	1	Destruction of Left Ovary, Via Natural or Artificial Opening Endoscopic
+0U520ZZ	1	Destruction of Bilateral Ovaries, Open Approach
+0U523ZZ	1	Destruction of Bilateral Ovaries, Percutaneous Approach
+0U524ZZ	1	Destruction of Bilateral Ovaries, Percutaneous Endoscopic Approach
+0U528ZZ	1	Destruction of Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic
+0U540ZZ	1	Destruction of Uterine Supporting Structure, Open Approach
+0U543ZZ	1	Destruction of Uterine Supporting Structure, Percutaneous Approach
+0U544ZZ	1	Destruction of Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0U548ZZ	1	Destruction of Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic
+0U550ZZ	1	Destruction of Right Fallopian Tube, Open Approach
+0U553ZZ	1	Destruction of Right Fallopian Tube, Percutaneous Approach
+0U554ZZ	1	Destruction of Right Fallopian Tube, Percutaneous Endoscopic Approach
+0U557ZZ	1	Destruction of Right Fallopian Tube, Via Natural or Artificial Opening
+0U558ZZ	1	Destruction of Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0U560ZZ	1	Destruction of Left Fallopian Tube, Open Approach
+0U563ZZ	1	Destruction of Left Fallopian Tube, Percutaneous Approach
+0U564ZZ	1	Destruction of Left Fallopian Tube, Percutaneous Endoscopic Approach
+0U567ZZ	1	Destruction of Left Fallopian Tube, Via Natural or Artificial Opening
+0U568ZZ	1	Destruction of Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0U570ZZ	1	Destruction of Bilateral Fallopian Tubes, Open Approach
+0U573ZZ	1	Destruction of Bilateral Fallopian Tubes, Percutaneous Approach
+0U574ZZ	1	Destruction of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0U577ZZ	1	Destruction of Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0U578ZZ	1	Destruction of Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0U590ZZ	1	Destruction of Uterus, Open Approach
+0U593ZZ	1	Destruction of Uterus, Percutaneous Approach
+0U594ZZ	1	Destruction of Uterus, Percutaneous Endoscopic Approach
+0U597ZZ	1	Destruction of Uterus, Via Natural or Artificial Opening
+0U598ZZ	1	Destruction of Uterus, Via Natural or Artificial Opening Endoscopic
+0U5B0ZZ	1	Destruction of Endometrium, Open Approach
+0U5B3ZZ	1	Destruction of Endometrium, Percutaneous Approach
+0U5B4ZZ	1	Destruction of Endometrium, Percutaneous Endoscopic Approach
+0U5B7ZZ	1	Destruction of Endometrium, Via Natural or Artificial Opening
+0U5B8ZZ	1	Destruction of Endometrium, Via Natural or Artificial Opening Endoscopic
+0U5C0ZZ	1	Destruction of Cervix, Open Approach
+0U5C3ZZ	1	Destruction of Cervix, Percutaneous Approach
+0U5C4ZZ	1	Destruction of Cervix, Percutaneous Endoscopic Approach
+0U5C7ZZ	1	Destruction of Cervix, Via Natural or Artificial Opening
+0U5C8ZZ	1	Destruction of Cervix, Via Natural or Artificial Opening Endoscopic
+0U5F0ZZ	1	Destruction of Cul-de-sac, Open Approach
+0U5F3ZZ	1	Destruction of Cul-de-sac, Percutaneous Approach
+0U5F4ZZ	1	Destruction of Cul-de-sac, Percutaneous Endoscopic Approach
+0U5F7ZZ	1	Destruction of Cul-de-sac, Via Natural or Artificial Opening
+0U5F8ZZ	1	Destruction of Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0U5G0ZZ	1	Destruction of Vagina, Open Approach
+0U5G3ZZ	1	Destruction of Vagina, Percutaneous Approach
+0U5G4ZZ	1	Destruction of Vagina, Percutaneous Endoscopic Approach
+0U5G7ZZ	1	Destruction of Vagina, Via Natural or Artificial Opening
+0U5G8ZZ	1	Destruction of Vagina, Via Natural or Artificial Opening Endoscopic
+0U5GXZZ	1	Destruction of Vagina, External Approach
+0U5J0ZZ	1	Destruction of Clitoris, Open Approach
+0U5JXZZ	1	Destruction of Clitoris, External Approach
+0U5K0ZZ	1	Destruction of Hymen, Open Approach
+0U5K3ZZ	1	Destruction of Hymen, Percutaneous Approach
+0U5K4ZZ	1	Destruction of Hymen, Percutaneous Endoscopic Approach
+0U5K7ZZ	1	Destruction of Hymen, Via Natural or Artificial Opening
+0U5K8ZZ	1	Destruction of Hymen, Via Natural or Artificial Opening Endoscopic
+0U5KXZZ	1	Destruction of Hymen, External Approach
+0U5L0ZZ	1	Destruction of Vestibular Gland, Open Approach
+0U5LXZZ	1	Destruction of Vestibular Gland, External Approach
+0U5M0ZZ	1	Destruction of Vulva, Open Approach
+0U5MXZZ	1	Destruction of Vulva, External Approach
+0U7	0	Female Reproductive System, Dilation
+0U750DZ	1	Dilation of Right Fallopian Tube with Intraluminal Device, Open Approach
+0U750ZZ	1	Dilation of Right Fallopian Tube, Open Approach
+0U753DZ	1	Dilation of Right Fallopian Tube with Intraluminal Device, Percutaneous Approach
+0U753ZZ	1	Dilation of Right Fallopian Tube, Percutaneous Approach
+0U754DZ	1	Dilation of Right Fallopian Tube with Intraluminal Device, Percutaneous Endoscopic Approach
+0U754ZZ	1	Dilation of Right Fallopian Tube, Percutaneous Endoscopic Approach
+0U757DZ	1	Dilation of Right Fallopian Tube with Intraluminal Device, Via Natural or Artificial Opening
+0U757ZZ	1	Dilation of Right Fallopian Tube, Via Natural or Artificial Opening
+0U758DZ	1	Dilation of Right Fallopian Tube with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0U758ZZ	1	Dilation of Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0U760DZ	1	Dilation of Left Fallopian Tube with Intraluminal Device, Open Approach
+0U760ZZ	1	Dilation of Left Fallopian Tube, Open Approach
+0U763DZ	1	Dilation of Left Fallopian Tube with Intraluminal Device, Percutaneous Approach
+0U763ZZ	1	Dilation of Left Fallopian Tube, Percutaneous Approach
+0U764DZ	1	Dilation of Left Fallopian Tube with Intraluminal Device, Percutaneous Endoscopic Approach
+0U764ZZ	1	Dilation of Left Fallopian Tube, Percutaneous Endoscopic Approach
+0U767DZ	1	Dilation of Left Fallopian Tube with Intraluminal Device, Via Natural or Artificial Opening
+0U767ZZ	1	Dilation of Left Fallopian Tube, Via Natural or Artificial Opening
+0U768DZ	1	Dilation of Left Fallopian Tube with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0U768ZZ	1	Dilation of Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0U770DZ	1	Dilation of Bilateral Fallopian Tubes with Intraluminal Device, Open Approach
+0U770ZZ	1	Dilation of Bilateral Fallopian Tubes, Open Approach
+0U773DZ	1	Dilation of Bilateral Fallopian Tubes with Intraluminal Device, Percutaneous Approach
+0U773ZZ	1	Dilation of Bilateral Fallopian Tubes, Percutaneous Approach
+0U774DZ	1	Dilation of Bilateral Fallopian Tubes with Intraluminal Device, Percutaneous Endoscopic Approach
+0U774ZZ	1	Dilation of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0U777DZ	1	Dilation of Bilateral Fallopian Tubes with Intraluminal Device, Via Natural or Artificial Opening
+0U777ZZ	1	Dilation of Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0U778DZ	1	Dilation of Bilateral Fallopian Tubes with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0U778ZZ	1	Dilation of Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0U790DZ	1	Dilation of Uterus with Intraluminal Device, Open Approach
+0U790ZZ	1	Dilation of Uterus, Open Approach
+0U793DZ	1	Dilation of Uterus with Intraluminal Device, Percutaneous Approach
+0U793ZZ	1	Dilation of Uterus, Percutaneous Approach
+0U794DZ	1	Dilation of Uterus with Intraluminal Device, Percutaneous Endoscopic Approach
+0U794ZZ	1	Dilation of Uterus, Percutaneous Endoscopic Approach
+0U797DZ	1	Dilation of Uterus with Intraluminal Device, Via Natural or Artificial Opening
+0U797ZZ	1	Dilation of Uterus, Via Natural or Artificial Opening
+0U798DZ	1	Dilation of Uterus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0U798ZZ	1	Dilation of Uterus, Via Natural or Artificial Opening Endoscopic
+0U7C0DZ	1	Dilation of Cervix with Intraluminal Device, Open Approach
+0U7C0ZZ	1	Dilation of Cervix, Open Approach
+0U7C3DZ	1	Dilation of Cervix with Intraluminal Device, Percutaneous Approach
+0U7C3ZZ	1	Dilation of Cervix, Percutaneous Approach
+0U7C4DZ	1	Dilation of Cervix with Intraluminal Device, Percutaneous Endoscopic Approach
+0U7C4ZZ	1	Dilation of Cervix, Percutaneous Endoscopic Approach
+0U7C7DJ	1	Dilation of Cervix with Intraluminal Device, Temporary, Via Natural or Artificial Opening
+0U7C7DZ	1	Dilation of Cervix with Intraluminal Device, Via Natural or Artificial Opening
+0U7C7ZZ	1	Dilation of Cervix, Via Natural or Artificial Opening
+0U7C8DZ	1	Dilation of Cervix with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0U7C8ZZ	1	Dilation of Cervix, Via Natural or Artificial Opening Endoscopic
+0U7G0DZ	1	Dilation of Vagina with Intraluminal Device, Open Approach
+0U7G0ZZ	1	Dilation of Vagina, Open Approach
+0U7G3DZ	1	Dilation of Vagina with Intraluminal Device, Percutaneous Approach
+0U7G3ZZ	1	Dilation of Vagina, Percutaneous Approach
+0U7G4DZ	1	Dilation of Vagina with Intraluminal Device, Percutaneous Endoscopic Approach
+0U7G4ZZ	1	Dilation of Vagina, Percutaneous Endoscopic Approach
+0U7G7DZ	1	Dilation of Vagina with Intraluminal Device, Via Natural or Artificial Opening
+0U7G7ZZ	1	Dilation of Vagina, Via Natural or Artificial Opening
+0U7G8DZ	1	Dilation of Vagina with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0U7G8ZZ	1	Dilation of Vagina, Via Natural or Artificial Opening Endoscopic
+0U7K0DZ	1	Dilation of Hymen with Intraluminal Device, Open Approach
+0U7K0ZZ	1	Dilation of Hymen, Open Approach
+0U7K3DZ	1	Dilation of Hymen with Intraluminal Device, Percutaneous Approach
+0U7K3ZZ	1	Dilation of Hymen, Percutaneous Approach
+0U7K4DZ	1	Dilation of Hymen with Intraluminal Device, Percutaneous Endoscopic Approach
+0U7K4ZZ	1	Dilation of Hymen, Percutaneous Endoscopic Approach
+0U7K7DZ	1	Dilation of Hymen with Intraluminal Device, Via Natural or Artificial Opening
+0U7K7ZZ	1	Dilation of Hymen, Via Natural or Artificial Opening
+0U7K8DZ	1	Dilation of Hymen with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0U7K8ZZ	1	Dilation of Hymen, Via Natural or Artificial Opening Endoscopic
+0U7KXDZ	1	Dilation of Hymen with Intraluminal Device, External Approach
+0U7KXZZ	1	Dilation of Hymen, External Approach
+0U8	0	Female Reproductive System, Division
+0U800ZZ	1	Division of Right Ovary, Open Approach
+0U803ZZ	1	Division of Right Ovary, Percutaneous Approach
+0U804ZZ	1	Division of Right Ovary, Percutaneous Endoscopic Approach
+0U810ZZ	1	Division of Left Ovary, Open Approach
+0U813ZZ	1	Division of Left Ovary, Percutaneous Approach
+0U814ZZ	1	Division of Left Ovary, Percutaneous Endoscopic Approach
+0U820ZZ	1	Division of Bilateral Ovaries, Open Approach
+0U823ZZ	1	Division of Bilateral Ovaries, Percutaneous Approach
+0U824ZZ	1	Division of Bilateral Ovaries, Percutaneous Endoscopic Approach
+0U840ZZ	1	Division of Uterine Supporting Structure, Open Approach
+0U843ZZ	1	Division of Uterine Supporting Structure, Percutaneous Approach
+0U844ZZ	1	Division of Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0U8K7ZZ	1	Division of Hymen, Via Natural or Artificial Opening
+0U8K8ZZ	1	Division of Hymen, Via Natural or Artificial Opening Endoscopic
+0U8KXZZ	1	Division of Hymen, External Approach
+0U9	0	Female Reproductive System, Drainage
+0U9000Z	1	Drainage of Right Ovary with Drainage Device, Open Approach
+0U900ZX	1	Drainage of Right Ovary, Open Approach, Diagnostic
+0U900ZZ	1	Drainage of Right Ovary, Open Approach
+0U9030Z	1	Drainage of Right Ovary with Drainage Device, Percutaneous Approach
+0U903ZX	1	Drainage of Right Ovary, Percutaneous Approach, Diagnostic
+0U903ZZ	1	Drainage of Right Ovary, Percutaneous Approach
+0U9040Z	1	Drainage of Right Ovary with Drainage Device, Percutaneous Endoscopic Approach
+0U904ZX	1	Drainage of Right Ovary, Percutaneous Endoscopic Approach, Diagnostic
+0U904ZZ	1	Drainage of Right Ovary, Percutaneous Endoscopic Approach
+0U9080Z	1	Drainage of Right Ovary with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U908ZX	1	Drainage of Right Ovary, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U908ZZ	1	Drainage of Right Ovary, Via Natural or Artificial Opening Endoscopic
+0U90XZZ	1	Drainage of Right Ovary, External Approach
+0U9100Z	1	Drainage of Left Ovary with Drainage Device, Open Approach
+0U910ZX	1	Drainage of Left Ovary, Open Approach, Diagnostic
+0U910ZZ	1	Drainage of Left Ovary, Open Approach
+0U9130Z	1	Drainage of Left Ovary with Drainage Device, Percutaneous Approach
+0U913ZX	1	Drainage of Left Ovary, Percutaneous Approach, Diagnostic
+0U913ZZ	1	Drainage of Left Ovary, Percutaneous Approach
+0U9140Z	1	Drainage of Left Ovary with Drainage Device, Percutaneous Endoscopic Approach
+0U914ZX	1	Drainage of Left Ovary, Percutaneous Endoscopic Approach, Diagnostic
+0U914ZZ	1	Drainage of Left Ovary, Percutaneous Endoscopic Approach
+0U9180Z	1	Drainage of Left Ovary with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U918ZX	1	Drainage of Left Ovary, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U918ZZ	1	Drainage of Left Ovary, Via Natural or Artificial Opening Endoscopic
+0U91XZZ	1	Drainage of Left Ovary, External Approach
+0U9200Z	1	Drainage of Bilateral Ovaries with Drainage Device, Open Approach
+0U920ZX	1	Drainage of Bilateral Ovaries, Open Approach, Diagnostic
+0U920ZZ	1	Drainage of Bilateral Ovaries, Open Approach
+0U9230Z	1	Drainage of Bilateral Ovaries with Drainage Device, Percutaneous Approach
+0U923ZX	1	Drainage of Bilateral Ovaries, Percutaneous Approach, Diagnostic
+0U923ZZ	1	Drainage of Bilateral Ovaries, Percutaneous Approach
+0U9240Z	1	Drainage of Bilateral Ovaries with Drainage Device, Percutaneous Endoscopic Approach
+0U924ZX	1	Drainage of Bilateral Ovaries, Percutaneous Endoscopic Approach, Diagnostic
+0U924ZZ	1	Drainage of Bilateral Ovaries, Percutaneous Endoscopic Approach
+0U9280Z	1	Drainage of Bilateral Ovaries with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U928ZX	1	Drainage of Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U928ZZ	1	Drainage of Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic
+0U92XZZ	1	Drainage of Bilateral Ovaries, External Approach
+0U9400Z	1	Drainage of Uterine Supporting Structure with Drainage Device, Open Approach
+0U940ZX	1	Drainage of Uterine Supporting Structure, Open Approach, Diagnostic
+0U940ZZ	1	Drainage of Uterine Supporting Structure, Open Approach
+0U9430Z	1	Drainage of Uterine Supporting Structure with Drainage Device, Percutaneous Approach
+0U943ZX	1	Drainage of Uterine Supporting Structure, Percutaneous Approach, Diagnostic
+0U943ZZ	1	Drainage of Uterine Supporting Structure, Percutaneous Approach
+0U9440Z	1	Drainage of Uterine Supporting Structure with Drainage Device, Percutaneous Endoscopic Approach
+0U944ZX	1	Drainage of Uterine Supporting Structure, Percutaneous Endoscopic Approach, Diagnostic
+0U944ZZ	1	Drainage of Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0U9480Z	1	Drainage of Uterine Supporting Structure with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U948ZX	1	Drainage of Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U948ZZ	1	Drainage of Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic
+0U9500Z	1	Drainage of Right Fallopian Tube with Drainage Device, Open Approach
+0U950ZX	1	Drainage of Right Fallopian Tube, Open Approach, Diagnostic
+0U950ZZ	1	Drainage of Right Fallopian Tube, Open Approach
+0U9530Z	1	Drainage of Right Fallopian Tube with Drainage Device, Percutaneous Approach
+0U953ZX	1	Drainage of Right Fallopian Tube, Percutaneous Approach, Diagnostic
+0U953ZZ	1	Drainage of Right Fallopian Tube, Percutaneous Approach
+0U9540Z	1	Drainage of Right Fallopian Tube with Drainage Device, Percutaneous Endoscopic Approach
+0U954ZX	1	Drainage of Right Fallopian Tube, Percutaneous Endoscopic Approach, Diagnostic
+0U954ZZ	1	Drainage of Right Fallopian Tube, Percutaneous Endoscopic Approach
+0U9570Z	1	Drainage of Right Fallopian Tube with Drainage Device, Via Natural or Artificial Opening
+0U957ZX	1	Drainage of Right Fallopian Tube, Via Natural or Artificial Opening, Diagnostic
+0U957ZZ	1	Drainage of Right Fallopian Tube, Via Natural or Artificial Opening
+0U9580Z	1	Drainage of Right Fallopian Tube with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U958ZX	1	Drainage of Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U958ZZ	1	Drainage of Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0U9600Z	1	Drainage of Left Fallopian Tube with Drainage Device, Open Approach
+0U960ZX	1	Drainage of Left Fallopian Tube, Open Approach, Diagnostic
+0U960ZZ	1	Drainage of Left Fallopian Tube, Open Approach
+0U9630Z	1	Drainage of Left Fallopian Tube with Drainage Device, Percutaneous Approach
+0U963ZX	1	Drainage of Left Fallopian Tube, Percutaneous Approach, Diagnostic
+0U963ZZ	1	Drainage of Left Fallopian Tube, Percutaneous Approach
+0U9640Z	1	Drainage of Left Fallopian Tube with Drainage Device, Percutaneous Endoscopic Approach
+0U964ZX	1	Drainage of Left Fallopian Tube, Percutaneous Endoscopic Approach, Diagnostic
+0U964ZZ	1	Drainage of Left Fallopian Tube, Percutaneous Endoscopic Approach
+0U9670Z	1	Drainage of Left Fallopian Tube with Drainage Device, Via Natural or Artificial Opening
+0U967ZX	1	Drainage of Left Fallopian Tube, Via Natural or Artificial Opening, Diagnostic
+0U967ZZ	1	Drainage of Left Fallopian Tube, Via Natural or Artificial Opening
+0U9680Z	1	Drainage of Left Fallopian Tube with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U968ZX	1	Drainage of Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U968ZZ	1	Drainage of Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0U9700Z	1	Drainage of Bilateral Fallopian Tubes with Drainage Device, Open Approach
+0U970ZX	1	Drainage of Bilateral Fallopian Tubes, Open Approach, Diagnostic
+0U970ZZ	1	Drainage of Bilateral Fallopian Tubes, Open Approach
+0U9730Z	1	Drainage of Bilateral Fallopian Tubes with Drainage Device, Percutaneous Approach
+0U973ZX	1	Drainage of Bilateral Fallopian Tubes, Percutaneous Approach, Diagnostic
+0U973ZZ	1	Drainage of Bilateral Fallopian Tubes, Percutaneous Approach
+0U9740Z	1	Drainage of Bilateral Fallopian Tubes with Drainage Device, Percutaneous Endoscopic Approach
+0U974ZX	1	Drainage of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach, Diagnostic
+0U974ZZ	1	Drainage of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0U9770Z	1	Drainage of Bilateral Fallopian Tubes with Drainage Device, Via Natural or Artificial Opening
+0U977ZX	1	Drainage of Bilateral Fallopian Tubes, Via Natural or Artificial Opening, Diagnostic
+0U977ZZ	1	Drainage of Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0U9780Z	1	Drainage of Bilateral Fallopian Tubes with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U978ZX	1	Drainage of Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U978ZZ	1	Drainage of Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0U9900Z	1	Drainage of Uterus with Drainage Device, Open Approach
+0U990ZX	1	Drainage of Uterus, Open Approach, Diagnostic
+0U990ZZ	1	Drainage of Uterus, Open Approach
+0U9930Z	1	Drainage of Uterus with Drainage Device, Percutaneous Approach
+0U993ZX	1	Drainage of Uterus, Percutaneous Approach, Diagnostic
+0U993ZZ	1	Drainage of Uterus, Percutaneous Approach
+0U9940Z	1	Drainage of Uterus with Drainage Device, Percutaneous Endoscopic Approach
+0U994ZX	1	Drainage of Uterus, Percutaneous Endoscopic Approach, Diagnostic
+0U994ZZ	1	Drainage of Uterus, Percutaneous Endoscopic Approach
+0U9970Z	1	Drainage of Uterus with Drainage Device, Via Natural or Artificial Opening
+0U997ZX	1	Drainage of Uterus, Via Natural or Artificial Opening, Diagnostic
+0U997ZZ	1	Drainage of Uterus, Via Natural or Artificial Opening
+0U9980Z	1	Drainage of Uterus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U998ZX	1	Drainage of Uterus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U998ZZ	1	Drainage of Uterus, Via Natural or Artificial Opening Endoscopic
+0U9C00Z	1	Drainage of Cervix with Drainage Device, Open Approach
+0U9C0ZX	1	Drainage of Cervix, Open Approach, Diagnostic
+0U9C0ZZ	1	Drainage of Cervix, Open Approach
+0U9C30Z	1	Drainage of Cervix with Drainage Device, Percutaneous Approach
+0U9C3ZX	1	Drainage of Cervix, Percutaneous Approach, Diagnostic
+0U9C3ZZ	1	Drainage of Cervix, Percutaneous Approach
+0U9C40Z	1	Drainage of Cervix with Drainage Device, Percutaneous Endoscopic Approach
+0U9C4ZX	1	Drainage of Cervix, Percutaneous Endoscopic Approach, Diagnostic
+0U9C4ZZ	1	Drainage of Cervix, Percutaneous Endoscopic Approach
+0U9C70Z	1	Drainage of Cervix with Drainage Device, Via Natural or Artificial Opening
+0U9C7ZX	1	Drainage of Cervix, Via Natural or Artificial Opening, Diagnostic
+0U9C7ZZ	1	Drainage of Cervix, Via Natural or Artificial Opening
+0U9C80Z	1	Drainage of Cervix with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U9C8ZX	1	Drainage of Cervix, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U9C8ZZ	1	Drainage of Cervix, Via Natural or Artificial Opening Endoscopic
+0U9F00Z	1	Drainage of Cul-de-sac with Drainage Device, Open Approach
+0U9F0ZX	1	Drainage of Cul-de-sac, Open Approach, Diagnostic
+0U9F0ZZ	1	Drainage of Cul-de-sac, Open Approach
+0U9F30Z	1	Drainage of Cul-de-sac with Drainage Device, Percutaneous Approach
+0U9F3ZX	1	Drainage of Cul-de-sac, Percutaneous Approach, Diagnostic
+0U9F3ZZ	1	Drainage of Cul-de-sac, Percutaneous Approach
+0U9F40Z	1	Drainage of Cul-de-sac with Drainage Device, Percutaneous Endoscopic Approach
+0U9F4ZX	1	Drainage of Cul-de-sac, Percutaneous Endoscopic Approach, Diagnostic
+0U9F4ZZ	1	Drainage of Cul-de-sac, Percutaneous Endoscopic Approach
+0U9F70Z	1	Drainage of Cul-de-sac with Drainage Device, Via Natural or Artificial Opening
+0U9F7ZX	1	Drainage of Cul-de-sac, Via Natural or Artificial Opening, Diagnostic
+0U9F7ZZ	1	Drainage of Cul-de-sac, Via Natural or Artificial Opening
+0U9F80Z	1	Drainage of Cul-de-sac with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U9F8ZX	1	Drainage of Cul-de-sac, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U9F8ZZ	1	Drainage of Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0U9G00Z	1	Drainage of Vagina with Drainage Device, Open Approach
+0U9G0ZX	1	Drainage of Vagina, Open Approach, Diagnostic
+0U9G0ZZ	1	Drainage of Vagina, Open Approach
+0U9G30Z	1	Drainage of Vagina with Drainage Device, Percutaneous Approach
+0U9G3ZX	1	Drainage of Vagina, Percutaneous Approach, Diagnostic
+0U9G3ZZ	1	Drainage of Vagina, Percutaneous Approach
+0U9G40Z	1	Drainage of Vagina with Drainage Device, Percutaneous Endoscopic Approach
+0U9G4ZX	1	Drainage of Vagina, Percutaneous Endoscopic Approach, Diagnostic
+0U9G4ZZ	1	Drainage of Vagina, Percutaneous Endoscopic Approach
+0U9G70Z	1	Drainage of Vagina with Drainage Device, Via Natural or Artificial Opening
+0U9G7ZX	1	Drainage of Vagina, Via Natural or Artificial Opening, Diagnostic
+0U9G7ZZ	1	Drainage of Vagina, Via Natural or Artificial Opening
+0U9G80Z	1	Drainage of Vagina with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U9G8ZX	1	Drainage of Vagina, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U9G8ZZ	1	Drainage of Vagina, Via Natural or Artificial Opening Endoscopic
+0U9GX0Z	1	Drainage of Vagina with Drainage Device, External Approach
+0U9GXZX	1	Drainage of Vagina, External Approach, Diagnostic
+0U9GXZZ	1	Drainage of Vagina, External Approach
+0U9J00Z	1	Drainage of Clitoris with Drainage Device, Open Approach
+0U9J0ZX	1	Drainage of Clitoris, Open Approach, Diagnostic
+0U9J0ZZ	1	Drainage of Clitoris, Open Approach
+0U9JX0Z	1	Drainage of Clitoris with Drainage Device, External Approach
+0U9JXZX	1	Drainage of Clitoris, External Approach, Diagnostic
+0U9JXZZ	1	Drainage of Clitoris, External Approach
+0U9K00Z	1	Drainage of Hymen with Drainage Device, Open Approach
+0U9K0ZX	1	Drainage of Hymen, Open Approach, Diagnostic
+0U9K0ZZ	1	Drainage of Hymen, Open Approach
+0U9K30Z	1	Drainage of Hymen with Drainage Device, Percutaneous Approach
+0U9K3ZX	1	Drainage of Hymen, Percutaneous Approach, Diagnostic
+0U9K3ZZ	1	Drainage of Hymen, Percutaneous Approach
+0U9K40Z	1	Drainage of Hymen with Drainage Device, Percutaneous Endoscopic Approach
+0U9K4ZX	1	Drainage of Hymen, Percutaneous Endoscopic Approach, Diagnostic
+0U9K4ZZ	1	Drainage of Hymen, Percutaneous Endoscopic Approach
+0U9K70Z	1	Drainage of Hymen with Drainage Device, Via Natural or Artificial Opening
+0U9K7ZX	1	Drainage of Hymen, Via Natural or Artificial Opening, Diagnostic
+0U9K7ZZ	1	Drainage of Hymen, Via Natural or Artificial Opening
+0U9K80Z	1	Drainage of Hymen with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0U9K8ZX	1	Drainage of Hymen, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0U9K8ZZ	1	Drainage of Hymen, Via Natural or Artificial Opening Endoscopic
+0U9KX0Z	1	Drainage of Hymen with Drainage Device, External Approach
+0U9KXZX	1	Drainage of Hymen, External Approach, Diagnostic
+0U9KXZZ	1	Drainage of Hymen, External Approach
+0U9L00Z	1	Drainage of Vestibular Gland with Drainage Device, Open Approach
+0U9L0ZX	1	Drainage of Vestibular Gland, Open Approach, Diagnostic
+0U9L0ZZ	1	Drainage of Vestibular Gland, Open Approach
+0U9LX0Z	1	Drainage of Vestibular Gland with Drainage Device, External Approach
+0U9LXZX	1	Drainage of Vestibular Gland, External Approach, Diagnostic
+0U9LXZZ	1	Drainage of Vestibular Gland, External Approach
+0U9M00Z	1	Drainage of Vulva with Drainage Device, Open Approach
+0U9M0ZX	1	Drainage of Vulva, Open Approach, Diagnostic
+0U9M0ZZ	1	Drainage of Vulva, Open Approach
+0U9MX0Z	1	Drainage of Vulva with Drainage Device, External Approach
+0U9MXZX	1	Drainage of Vulva, External Approach, Diagnostic
+0U9MXZZ	1	Drainage of Vulva, External Approach
+0UB	0	Female Reproductive System, Excision
+0UB00ZX	1	Excision of Right Ovary, Open Approach, Diagnostic
+0UB00ZZ	1	Excision of Right Ovary, Open Approach
+0UB03ZX	1	Excision of Right Ovary, Percutaneous Approach, Diagnostic
+0UB03ZZ	1	Excision of Right Ovary, Percutaneous Approach
+0UB04ZX	1	Excision of Right Ovary, Percutaneous Endoscopic Approach, Diagnostic
+0UB04ZZ	1	Excision of Right Ovary, Percutaneous Endoscopic Approach
+0UB07ZX	1	Excision of Right Ovary, Via Natural or Artificial Opening, Diagnostic
+0UB07ZZ	1	Excision of Right Ovary, Via Natural or Artificial Opening
+0UB08ZX	1	Excision of Right Ovary, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UB08ZZ	1	Excision of Right Ovary, Via Natural or Artificial Opening Endoscopic
+0UB10ZX	1	Excision of Left Ovary, Open Approach, Diagnostic
+0UB10ZZ	1	Excision of Left Ovary, Open Approach
+0UB13ZX	1	Excision of Left Ovary, Percutaneous Approach, Diagnostic
+0UB13ZZ	1	Excision of Left Ovary, Percutaneous Approach
+0UB14ZX	1	Excision of Left Ovary, Percutaneous Endoscopic Approach, Diagnostic
+0UB14ZZ	1	Excision of Left Ovary, Percutaneous Endoscopic Approach
+0UB17ZX	1	Excision of Left Ovary, Via Natural or Artificial Opening, Diagnostic
+0UB17ZZ	1	Excision of Left Ovary, Via Natural or Artificial Opening
+0UB18ZX	1	Excision of Left Ovary, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UB18ZZ	1	Excision of Left Ovary, Via Natural or Artificial Opening Endoscopic
+0UB20ZX	1	Excision of Bilateral Ovaries, Open Approach, Diagnostic
+0UB20ZZ	1	Excision of Bilateral Ovaries, Open Approach
+0UB23ZX	1	Excision of Bilateral Ovaries, Percutaneous Approach, Diagnostic
+0UB23ZZ	1	Excision of Bilateral Ovaries, Percutaneous Approach
+0UB24ZX	1	Excision of Bilateral Ovaries, Percutaneous Endoscopic Approach, Diagnostic
+0UB24ZZ	1	Excision of Bilateral Ovaries, Percutaneous Endoscopic Approach
+0UB27ZX	1	Excision of Bilateral Ovaries, Via Natural or Artificial Opening, Diagnostic
+0UB27ZZ	1	Excision of Bilateral Ovaries, Via Natural or Artificial Opening
+0UB28ZX	1	Excision of Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UB28ZZ	1	Excision of Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic
+0UB40ZX	1	Excision of Uterine Supporting Structure, Open Approach, Diagnostic
+0UB40ZZ	1	Excision of Uterine Supporting Structure, Open Approach
+0UB43ZX	1	Excision of Uterine Supporting Structure, Percutaneous Approach, Diagnostic
+0UB43ZZ	1	Excision of Uterine Supporting Structure, Percutaneous Approach
+0UB44ZX	1	Excision of Uterine Supporting Structure, Percutaneous Endoscopic Approach, Diagnostic
+0UB44ZZ	1	Excision of Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0UB47ZX	1	Excision of Uterine Supporting Structure, Via Natural or Artificial Opening, Diagnostic
+0UB47ZZ	1	Excision of Uterine Supporting Structure, Via Natural or Artificial Opening
+0UB48ZX	1	Excision of Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UB48ZZ	1	Excision of Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic
+0UB50ZX	1	Excision of Right Fallopian Tube, Open Approach, Diagnostic
+0UB50ZZ	1	Excision of Right Fallopian Tube, Open Approach
+0UB53ZX	1	Excision of Right Fallopian Tube, Percutaneous Approach, Diagnostic
+0UB53ZZ	1	Excision of Right Fallopian Tube, Percutaneous Approach
+0UB54ZX	1	Excision of Right Fallopian Tube, Percutaneous Endoscopic Approach, Diagnostic
+0UB54ZZ	1	Excision of Right Fallopian Tube, Percutaneous Endoscopic Approach
+0UB57ZX	1	Excision of Right Fallopian Tube, Via Natural or Artificial Opening, Diagnostic
+0UB57ZZ	1	Excision of Right Fallopian Tube, Via Natural or Artificial Opening
+0UB58ZX	1	Excision of Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UB58ZZ	1	Excision of Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UB60ZX	1	Excision of Left Fallopian Tube, Open Approach, Diagnostic
+0UB60ZZ	1	Excision of Left Fallopian Tube, Open Approach
+0UB63ZX	1	Excision of Left Fallopian Tube, Percutaneous Approach, Diagnostic
+0UB63ZZ	1	Excision of Left Fallopian Tube, Percutaneous Approach
+0UB64ZX	1	Excision of Left Fallopian Tube, Percutaneous Endoscopic Approach, Diagnostic
+0UB64ZZ	1	Excision of Left Fallopian Tube, Percutaneous Endoscopic Approach
+0UB67ZX	1	Excision of Left Fallopian Tube, Via Natural or Artificial Opening, Diagnostic
+0UB67ZZ	1	Excision of Left Fallopian Tube, Via Natural or Artificial Opening
+0UB68ZX	1	Excision of Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UB68ZZ	1	Excision of Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UB70ZX	1	Excision of Bilateral Fallopian Tubes, Open Approach, Diagnostic
+0UB70ZZ	1	Excision of Bilateral Fallopian Tubes, Open Approach
+0UB73ZX	1	Excision of Bilateral Fallopian Tubes, Percutaneous Approach, Diagnostic
+0UB73ZZ	1	Excision of Bilateral Fallopian Tubes, Percutaneous Approach
+0UB74ZX	1	Excision of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach, Diagnostic
+0UB74ZZ	1	Excision of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0UB77ZX	1	Excision of Bilateral Fallopian Tubes, Via Natural or Artificial Opening, Diagnostic
+0UB77ZZ	1	Excision of Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0UB78ZX	1	Excision of Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UB78ZZ	1	Excision of Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0UB90ZX	1	Excision of Uterus, Open Approach, Diagnostic
+0UB90ZZ	1	Excision of Uterus, Open Approach
+0UB93ZX	1	Excision of Uterus, Percutaneous Approach, Diagnostic
+0UB93ZZ	1	Excision of Uterus, Percutaneous Approach
+0UB94ZX	1	Excision of Uterus, Percutaneous Endoscopic Approach, Diagnostic
+0UB94ZZ	1	Excision of Uterus, Percutaneous Endoscopic Approach
+0UB97ZX	1	Excision of Uterus, Via Natural or Artificial Opening, Diagnostic
+0UB97ZZ	1	Excision of Uterus, Via Natural or Artificial Opening
+0UB98ZX	1	Excision of Uterus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UB98ZZ	1	Excision of Uterus, Via Natural or Artificial Opening Endoscopic
+0UBC0ZX	1	Excision of Cervix, Open Approach, Diagnostic
+0UBC0ZZ	1	Excision of Cervix, Open Approach
+0UBC3ZX	1	Excision of Cervix, Percutaneous Approach, Diagnostic
+0UBC3ZZ	1	Excision of Cervix, Percutaneous Approach
+0UBC4ZX	1	Excision of Cervix, Percutaneous Endoscopic Approach, Diagnostic
+0UBC4ZZ	1	Excision of Cervix, Percutaneous Endoscopic Approach
+0UBC7ZX	1	Excision of Cervix, Via Natural or Artificial Opening, Diagnostic
+0UBC7ZZ	1	Excision of Cervix, Via Natural or Artificial Opening
+0UBC8ZX	1	Excision of Cervix, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UBC8ZZ	1	Excision of Cervix, Via Natural or Artificial Opening Endoscopic
+0UBF0ZX	1	Excision of Cul-de-sac, Open Approach, Diagnostic
+0UBF0ZZ	1	Excision of Cul-de-sac, Open Approach
+0UBF3ZX	1	Excision of Cul-de-sac, Percutaneous Approach, Diagnostic
+0UBF3ZZ	1	Excision of Cul-de-sac, Percutaneous Approach
+0UBF4ZX	1	Excision of Cul-de-sac, Percutaneous Endoscopic Approach, Diagnostic
+0UBF4ZZ	1	Excision of Cul-de-sac, Percutaneous Endoscopic Approach
+0UBF7ZX	1	Excision of Cul-de-sac, Via Natural or Artificial Opening, Diagnostic
+0UBF7ZZ	1	Excision of Cul-de-sac, Via Natural or Artificial Opening
+0UBF8ZX	1	Excision of Cul-de-sac, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UBF8ZZ	1	Excision of Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UBG0ZX	1	Excision of Vagina, Open Approach, Diagnostic
+0UBG0ZZ	1	Excision of Vagina, Open Approach
+0UBG3ZX	1	Excision of Vagina, Percutaneous Approach, Diagnostic
+0UBG3ZZ	1	Excision of Vagina, Percutaneous Approach
+0UBG4ZX	1	Excision of Vagina, Percutaneous Endoscopic Approach, Diagnostic
+0UBG4ZZ	1	Excision of Vagina, Percutaneous Endoscopic Approach
+0UBG7ZX	1	Excision of Vagina, Via Natural or Artificial Opening, Diagnostic
+0UBG7ZZ	1	Excision of Vagina, Via Natural or Artificial Opening
+0UBG8ZX	1	Excision of Vagina, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UBG8ZZ	1	Excision of Vagina, Via Natural or Artificial Opening Endoscopic
+0UBGXZX	1	Excision of Vagina, External Approach, Diagnostic
+0UBGXZZ	1	Excision of Vagina, External Approach
+0UBJ0ZX	1	Excision of Clitoris, Open Approach, Diagnostic
+0UBJ0ZZ	1	Excision of Clitoris, Open Approach
+0UBJXZX	1	Excision of Clitoris, External Approach, Diagnostic
+0UBJXZZ	1	Excision of Clitoris, External Approach
+0UBK0ZX	1	Excision of Hymen, Open Approach, Diagnostic
+0UBK0ZZ	1	Excision of Hymen, Open Approach
+0UBK3ZX	1	Excision of Hymen, Percutaneous Approach, Diagnostic
+0UBK3ZZ	1	Excision of Hymen, Percutaneous Approach
+0UBK4ZX	1	Excision of Hymen, Percutaneous Endoscopic Approach, Diagnostic
+0UBK4ZZ	1	Excision of Hymen, Percutaneous Endoscopic Approach
+0UBK7ZX	1	Excision of Hymen, Via Natural or Artificial Opening, Diagnostic
+0UBK7ZZ	1	Excision of Hymen, Via Natural or Artificial Opening
+0UBK8ZX	1	Excision of Hymen, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UBK8ZZ	1	Excision of Hymen, Via Natural or Artificial Opening Endoscopic
+0UBKXZX	1	Excision of Hymen, External Approach, Diagnostic
+0UBKXZZ	1	Excision of Hymen, External Approach
+0UBL0ZX	1	Excision of Vestibular Gland, Open Approach, Diagnostic
+0UBL0ZZ	1	Excision of Vestibular Gland, Open Approach
+0UBLXZX	1	Excision of Vestibular Gland, External Approach, Diagnostic
+0UBLXZZ	1	Excision of Vestibular Gland, External Approach
+0UBM0ZX	1	Excision of Vulva, Open Approach, Diagnostic
+0UBM0ZZ	1	Excision of Vulva, Open Approach
+0UBMXZX	1	Excision of Vulva, External Approach, Diagnostic
+0UBMXZZ	1	Excision of Vulva, External Approach
+0UC	0	Female Reproductive System, Extirpation
+0UC00ZZ	1	Extirpation of Matter from Right Ovary, Open Approach
+0UC03ZZ	1	Extirpation of Matter from Right Ovary, Percutaneous Approach
+0UC04ZZ	1	Extirpation of Matter from Right Ovary, Percutaneous Endoscopic Approach
+0UC08ZZ	1	Extirpation of Matter from Right Ovary, Via Natural or Artificial Opening Endoscopic
+0UC10ZZ	1	Extirpation of Matter from Left Ovary, Open Approach
+0UC13ZZ	1	Extirpation of Matter from Left Ovary, Percutaneous Approach
+0UC14ZZ	1	Extirpation of Matter from Left Ovary, Percutaneous Endoscopic Approach
+0UC18ZZ	1	Extirpation of Matter from Left Ovary, Via Natural or Artificial Opening Endoscopic
+0UC20ZZ	1	Extirpation of Matter from Bilateral Ovaries, Open Approach
+0UC23ZZ	1	Extirpation of Matter from Bilateral Ovaries, Percutaneous Approach
+0UC24ZZ	1	Extirpation of Matter from Bilateral Ovaries, Percutaneous Endoscopic Approach
+0UC28ZZ	1	Extirpation of Matter from Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic
+0UC40ZZ	1	Extirpation of Matter from Uterine Supporting Structure, Open Approach
+0UC43ZZ	1	Extirpation of Matter from Uterine Supporting Structure, Percutaneous Approach
+0UC44ZZ	1	Extirpation of Matter from Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0UC48ZZ	1	Extirpation of Matter from Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic
+0UC50ZZ	1	Extirpation of Matter from Right Fallopian Tube, Open Approach
+0UC53ZZ	1	Extirpation of Matter from Right Fallopian Tube, Percutaneous Approach
+0UC54ZZ	1	Extirpation of Matter from Right Fallopian Tube, Percutaneous Endoscopic Approach
+0UC57ZZ	1	Extirpation of Matter from Right Fallopian Tube, Via Natural or Artificial Opening
+0UC58ZZ	1	Extirpation of Matter from Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UC60ZZ	1	Extirpation of Matter from Left Fallopian Tube, Open Approach
+0UC63ZZ	1	Extirpation of Matter from Left Fallopian Tube, Percutaneous Approach
+0UC64ZZ	1	Extirpation of Matter from Left Fallopian Tube, Percutaneous Endoscopic Approach
+0UC67ZZ	1	Extirpation of Matter from Left Fallopian Tube, Via Natural or Artificial Opening
+0UC68ZZ	1	Extirpation of Matter from Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UC70ZZ	1	Extirpation of Matter from Bilateral Fallopian Tubes, Open Approach
+0UC73ZZ	1	Extirpation of Matter from Bilateral Fallopian Tubes, Percutaneous Approach
+0UC74ZZ	1	Extirpation of Matter from Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0UC77ZZ	1	Extirpation of Matter from Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0UC78ZZ	1	Extirpation of Matter from Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0UC90ZZ	1	Extirpation of Matter from Uterus, Open Approach
+0UC93ZZ	1	Extirpation of Matter from Uterus, Percutaneous Approach
+0UC94ZZ	1	Extirpation of Matter from Uterus, Percutaneous Endoscopic Approach
+0UC97ZZ	1	Extirpation of Matter from Uterus, Via Natural or Artificial Opening
+0UC98ZZ	1	Extirpation of Matter from Uterus, Via Natural or Artificial Opening Endoscopic
+0UCB0ZZ	1	Extirpation of Matter from Endometrium, Open Approach
+0UCB3ZZ	1	Extirpation of Matter from Endometrium, Percutaneous Approach
+0UCB4ZZ	1	Extirpation of Matter from Endometrium, Percutaneous Endoscopic Approach
+0UCB7ZZ	1	Extirpation of Matter from Endometrium, Via Natural or Artificial Opening
+0UCB8ZZ	1	Extirpation of Matter from Endometrium, Via Natural or Artificial Opening Endoscopic
+0UCC0ZZ	1	Extirpation of Matter from Cervix, Open Approach
+0UCC3ZZ	1	Extirpation of Matter from Cervix, Percutaneous Approach
+0UCC4ZZ	1	Extirpation of Matter from Cervix, Percutaneous Endoscopic Approach
+0UCC7ZZ	1	Extirpation of Matter from Cervix, Via Natural or Artificial Opening
+0UCC8ZZ	1	Extirpation of Matter from Cervix, Via Natural or Artificial Opening Endoscopic
+0UCF0ZZ	1	Extirpation of Matter from Cul-de-sac, Open Approach
+0UCF3ZZ	1	Extirpation of Matter from Cul-de-sac, Percutaneous Approach
+0UCF4ZZ	1	Extirpation of Matter from Cul-de-sac, Percutaneous Endoscopic Approach
+0UCF7ZZ	1	Extirpation of Matter from Cul-de-sac, Via Natural or Artificial Opening
+0UCF8ZZ	1	Extirpation of Matter from Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UCG0ZZ	1	Extirpation of Matter from Vagina, Open Approach
+0UCG3ZZ	1	Extirpation of Matter from Vagina, Percutaneous Approach
+0UCG4ZZ	1	Extirpation of Matter from Vagina, Percutaneous Endoscopic Approach
+0UCG7ZZ	1	Extirpation of Matter from Vagina, Via Natural or Artificial Opening
+0UCG8ZZ	1	Extirpation of Matter from Vagina, Via Natural or Artificial Opening Endoscopic
+0UCGXZZ	1	Extirpation of Matter from Vagina, External Approach
+0UCJ0ZZ	1	Extirpation of Matter from Clitoris, Open Approach
+0UCJXZZ	1	Extirpation of Matter from Clitoris, External Approach
+0UCK0ZZ	1	Extirpation of Matter from Hymen, Open Approach
+0UCK3ZZ	1	Extirpation of Matter from Hymen, Percutaneous Approach
+0UCK4ZZ	1	Extirpation of Matter from Hymen, Percutaneous Endoscopic Approach
+0UCK7ZZ	1	Extirpation of Matter from Hymen, Via Natural or Artificial Opening
+0UCK8ZZ	1	Extirpation of Matter from Hymen, Via Natural or Artificial Opening Endoscopic
+0UCKXZZ	1	Extirpation of Matter from Hymen, External Approach
+0UCL0ZZ	1	Extirpation of Matter from Vestibular Gland, Open Approach
+0UCLXZZ	1	Extirpation of Matter from Vestibular Gland, External Approach
+0UCM0ZZ	1	Extirpation of Matter from Vulva, Open Approach
+0UCMXZZ	1	Extirpation of Matter from Vulva, External Approach
+0UD	0	Female Reproductive System, Extraction
+0UDB7ZX	1	Extraction of Endometrium, Via Natural or Artificial Opening, Diagnostic
+0UDB7ZZ	1	Extraction of Endometrium, Via Natural or Artificial Opening
+0UDB8ZX	1	Extraction of Endometrium, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0UDB8ZZ	1	Extraction of Endometrium, Via Natural or Artificial Opening Endoscopic
+0UDN0ZZ	1	Extraction of Ova, Open
+0UDN3ZZ	1	Extraction of Ova, Percutaneous
+0UDN4ZZ	1	Extraction of Ova, Percutaneous Endoscopic
+0UF	0	Female Reproductive System, Fragmentation
+0UF50ZZ	1	Fragmentation in Right Fallopian Tube, Open Approach
+0UF53ZZ	1	Fragmentation in Right Fallopian Tube, Percutaneous Approach
+0UF54ZZ	1	Fragmentation in Right Fallopian Tube, Percutaneous Endoscopic Approach
+0UF57ZZ	1	Fragmentation in Right Fallopian Tube, Via Natural or Artificial Opening
+0UF58ZZ	1	Fragmentation in Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UF5XZZ	1	Fragmentation in Right Fallopian Tube, External Approach
+0UF60ZZ	1	Fragmentation in Left Fallopian Tube, Open Approach
+0UF63ZZ	1	Fragmentation in Left Fallopian Tube, Percutaneous Approach
+0UF64ZZ	1	Fragmentation in Left Fallopian Tube, Percutaneous Endoscopic Approach
+0UF67ZZ	1	Fragmentation in Left Fallopian Tube, Via Natural or Artificial Opening
+0UF68ZZ	1	Fragmentation in Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UF6XZZ	1	Fragmentation in Left Fallopian Tube, External Approach
+0UF70ZZ	1	Fragmentation in Bilateral Fallopian Tubes, Open Approach
+0UF73ZZ	1	Fragmentation in Bilateral Fallopian Tubes, Percutaneous Approach
+0UF74ZZ	1	Fragmentation in Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0UF77ZZ	1	Fragmentation in Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0UF78ZZ	1	Fragmentation in Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0UF7XZZ	1	Fragmentation in Bilateral Fallopian Tubes, External Approach
+0UF90ZZ	1	Fragmentation in Uterus, Open Approach
+0UF93ZZ	1	Fragmentation in Uterus, Percutaneous Approach
+0UF94ZZ	1	Fragmentation in Uterus, Percutaneous Endoscopic Approach
+0UF97ZZ	1	Fragmentation in Uterus, Via Natural or Artificial Opening
+0UF98ZZ	1	Fragmentation in Uterus, Via Natural or Artificial Opening Endoscopic
+0UF9XZZ	1	Fragmentation in Uterus, External Approach
+0UH	0	Female Reproductive System, Insertion
+0UH301Z	1	Insertion of Radioactive Element into Ovary, Open Approach
+0UH303Z	1	Insertion of Infusion Device into Ovary, Open Approach
+0UH30YZ	1	Insertion of Other Device into Ovary, Open Approach
+0UH331Z	1	Insertion of Radioactive Element into Ovary, Percutaneous Approach
+0UH333Z	1	Insertion of Infusion Device into Ovary, Percutaneous Approach
+0UH33YZ	1	Insertion of Other Device into Ovary, Percutaneous Approach
+0UH341Z	1	Insertion of Radioactive Element into Ovary, Percutaneous Endoscopic Approach
+0UH343Z	1	Insertion of Infusion Device into Ovary, Percutaneous Endoscopic Approach
+0UH34YZ	1	Insertion of Other Device into Ovary, Percutaneous Endoscopic Approach
+0UH371Z	1	Insertion of Radioactive Element into Ovary, Via Natural or Artificial Opening
+0UH37YZ	1	Insertion of Other Device into Ovary, Via Natural or Artificial Opening
+0UH381Z	1	Insertion of Radioactive Element into Ovary, Via Natural or Artificial Opening Endoscopic
+0UH38YZ	1	Insertion of Other Device into Ovary, Via Natural or Artificial Opening Endoscopic
+0UH803Z	1	Insertion of Infusion Device into Fallopian Tube, Open Approach
+0UH80YZ	1	Insertion of Other Device into Fallopian Tube, Open Approach
+0UH833Z	1	Insertion of Infusion Device into Fallopian Tube, Percutaneous Approach
+0UH83YZ	1	Insertion of Other Device into Fallopian Tube, Percutaneous Approach
+0UH843Z	1	Insertion of Infusion Device into Fallopian Tube, Percutaneous Endoscopic Approach
+0UH84YZ	1	Insertion of Other Device into Fallopian Tube, Percutaneous Endoscopic Approach
+0UH873Z	1	Insertion of Infusion Device into Fallopian Tube, Via Natural or Artificial Opening
+0UH87YZ	1	Insertion of Other Device into Fallopian Tube, Via Natural or Artificial Opening
+0UH883Z	1	Insertion of Infusion Device into Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UH88YZ	1	Insertion of Other Device into Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UH901Z	1	Insertion of Radioactive Element into Uterus, Open Approach
+0UH90HZ	1	Insertion of Contraceptive Device into Uterus, Open Approach
+0UH971Z	1	Insertion of Radioactive Element into Uterus, Via Natural or Artificial Opening
+0UH97HZ	1	Insertion of Contraceptive Device into Uterus, Via Natural or Artificial Opening
+0UH981Z	1	Insertion of Radioactive Element into Uterus, Via Natural or Artificial Opening Endoscopic
+0UH98HZ	1	Insertion of Contraceptive Device into Uterus, Via Natural or Artificial Opening Endoscopic
+0UHC01Z	1	Insertion of Radioactive Element into Cervix, Open Approach
+0UHC31Z	1	Insertion of Radioactive Element into Cervix, Percutaneous Approach
+0UHC41Z	1	Insertion of Radioactive Element into Cervix, Percutaneous Endoscopic Approach
+0UHC71Z	1	Insertion of Radioactive Element into Cervix, Via Natural or Artificial Opening
+0UHC7HZ	1	Insertion of Contraceptive Device into Cervix, Via Natural or Artificial Opening
+0UHC81Z	1	Insertion of Radioactive Element into Cervix, Via Natural or Artificial Opening Endoscopic
+0UHC8HZ	1	Insertion of Contraceptive Device into Cervix, Via Natural or Artificial Opening Endoscopic
+0UHD03Z	1	Insertion of Infusion Device into Uterus and Cervix, Open Approach
+0UHD0YZ	1	Insertion of Other Device into Uterus and Cervix, Open Approach
+0UHD33Z	1	Insertion of Infusion Device into Uterus and Cervix, Percutaneous Approach
+0UHD3YZ	1	Insertion of Other Device into Uterus and Cervix, Percutaneous Approach
+0UHD43Z	1	Insertion of Infusion Device into Uterus and Cervix, Percutaneous Endoscopic Approach
+0UHD4YZ	1	Insertion of Other Device into Uterus and Cervix, Percutaneous Endoscopic Approach
+0UHD73Z	1	Insertion of Infusion Device into Uterus and Cervix, Via Natural or Artificial Opening
+0UHD7YZ	1	Insertion of Other Device into Uterus and Cervix, Via Natural or Artificial Opening
+0UHD83Z	1	Insertion of Infusion Device into Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UHD8YZ	1	Insertion of Other Device into Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UHF7GZ	1	Insertion of Pessary into Cul-de-sac, Via Natural or Artificial Opening
+0UHF8GZ	1	Insertion of Pessary into Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UHG01Z	1	Insertion of Radioactive Element into Vagina, Open Approach
+0UHG31Z	1	Insertion of Radioactive Element into Vagina, Percutaneous Approach
+0UHG41Z	1	Insertion of Radioactive Element into Vagina, Percutaneous Endoscopic Approach
+0UHG71Z	1	Insertion of Radioactive Element into Vagina, Via Natural or Artificial Opening
+0UHG7GZ	1	Insertion of Pessary into Vagina, Via Natural or Artificial Opening
+0UHG81Z	1	Insertion of Radioactive Element into Vagina, Via Natural or Artificial Opening Endoscopic
+0UHG8GZ	1	Insertion of Pessary into Vagina, Via Natural or Artificial Opening Endoscopic
+0UHGX1Z	1	Insertion of Radioactive Element into Vagina, External Approach
+0UHH03Z	1	Insertion of Infusion Device into Vagina and Cul-de-sac, Open Approach
+0UHH0YZ	1	Insertion of Other Device into Vagina and Cul-de-sac, Open Approach
+0UHH33Z	1	Insertion of Infusion Device into Vagina and Cul-de-sac, Percutaneous Approach
+0UHH3YZ	1	Insertion of Other Device into Vagina and Cul-de-sac, Percutaneous Approach
+0UHH43Z	1	Insertion of Infusion Device into Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UHH4YZ	1	Insertion of Other Device into Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UHH73Z	1	Insertion of Infusion Device into Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UHH7YZ	1	Insertion of Other Device into Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UHH83Z	1	Insertion of Infusion Device into Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UHH8YZ	1	Insertion of Other Device into Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UJ	0	Female Reproductive System, Inspection
+0UJ30ZZ	1	Inspection of Ovary, Open Approach
+0UJ33ZZ	1	Inspection of Ovary, Percutaneous Approach
+0UJ34ZZ	1	Inspection of Ovary, Percutaneous Endoscopic Approach
+0UJ38ZZ	1	Inspection of Ovary, Via Natural or Artificial Opening Endoscopic
+0UJ3XZZ	1	Inspection of Ovary, External Approach
+0UJ80ZZ	1	Inspection of Fallopian Tube, Open Approach
+0UJ83ZZ	1	Inspection of Fallopian Tube, Percutaneous Approach
+0UJ84ZZ	1	Inspection of Fallopian Tube, Percutaneous Endoscopic Approach
+0UJ87ZZ	1	Inspection of Fallopian Tube, Via Natural or Artificial Opening
+0UJ88ZZ	1	Inspection of Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UJ8XZZ	1	Inspection of Fallopian Tube, External Approach
+0UJD0ZZ	1	Inspection of Uterus and Cervix, Open Approach
+0UJD3ZZ	1	Inspection of Uterus and Cervix, Percutaneous Approach
+0UJD4ZZ	1	Inspection of Uterus and Cervix, Percutaneous Endoscopic Approach
+0UJD7ZZ	1	Inspection of Uterus and Cervix, Via Natural or Artificial Opening
+0UJD8ZZ	1	Inspection of Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UJDXZZ	1	Inspection of Uterus and Cervix, External Approach
+0UJH0ZZ	1	Inspection of Vagina and Cul-de-sac, Open Approach
+0UJH3ZZ	1	Inspection of Vagina and Cul-de-sac, Percutaneous Approach
+0UJH4ZZ	1	Inspection of Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UJH7ZZ	1	Inspection of Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UJH8ZZ	1	Inspection of Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UJHXZZ	1	Inspection of Vagina and Cul-de-sac, External Approach
+0UJM0ZZ	1	Inspection of Vulva, Open Approach
+0UJMXZZ	1	Inspection of Vulva, External Approach
+0UL	0	Female Reproductive System, Occlusion
+0UL50CZ	1	Occlusion of Right Fallopian Tube with Extraluminal Device, Open Approach
+0UL50DZ	1	Occlusion of Right Fallopian Tube with Intraluminal Device, Open Approach
+0UL50ZZ	1	Occlusion of Right Fallopian Tube, Open Approach
+0UL53CZ	1	Occlusion of Right Fallopian Tube with Extraluminal Device, Percutaneous Approach
+0UL53DZ	1	Occlusion of Right Fallopian Tube with Intraluminal Device, Percutaneous Approach
+0UL53ZZ	1	Occlusion of Right Fallopian Tube, Percutaneous Approach
+0UL54CZ	1	Occlusion of Right Fallopian Tube with Extraluminal Device, Percutaneous Endoscopic Approach
+0UL54DZ	1	Occlusion of Right Fallopian Tube with Intraluminal Device, Percutaneous Endoscopic Approach
+0UL54ZZ	1	Occlusion of Right Fallopian Tube, Percutaneous Endoscopic Approach
+0UL57DZ	1	Occlusion of Right Fallopian Tube with Intraluminal Device, Via Natural or Artificial Opening
+0UL57ZZ	1	Occlusion of Right Fallopian Tube, Via Natural or Artificial Opening
+0UL58DZ	1	Occlusion of Right Fallopian Tube with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0UL58ZZ	1	Occlusion of Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UL60CZ	1	Occlusion of Left Fallopian Tube with Extraluminal Device, Open Approach
+0UL60DZ	1	Occlusion of Left Fallopian Tube with Intraluminal Device, Open Approach
+0UL60ZZ	1	Occlusion of Left Fallopian Tube, Open Approach
+0UL63CZ	1	Occlusion of Left Fallopian Tube with Extraluminal Device, Percutaneous Approach
+0UL63DZ	1	Occlusion of Left Fallopian Tube with Intraluminal Device, Percutaneous Approach
+0UL63ZZ	1	Occlusion of Left Fallopian Tube, Percutaneous Approach
+0UL64CZ	1	Occlusion of Left Fallopian Tube with Extraluminal Device, Percutaneous Endoscopic Approach
+0UL64DZ	1	Occlusion of Left Fallopian Tube with Intraluminal Device, Percutaneous Endoscopic Approach
+0UL64ZZ	1	Occlusion of Left Fallopian Tube, Percutaneous Endoscopic Approach
+0UL67DZ	1	Occlusion of Left Fallopian Tube with Intraluminal Device, Via Natural or Artificial Opening
+0UL67ZZ	1	Occlusion of Left Fallopian Tube, Via Natural or Artificial Opening
+0UL68DZ	1	Occlusion of Left Fallopian Tube with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0UL68ZZ	1	Occlusion of Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UL70CZ	1	Occlusion of Bilateral Fallopian Tubes with Extraluminal Device, Open Approach
+0UL70DZ	1	Occlusion of Bilateral Fallopian Tubes with Intraluminal Device, Open Approach
+0UL70ZZ	1	Occlusion of Bilateral Fallopian Tubes, Open Approach
+0UL73CZ	1	Occlusion of Bilateral Fallopian Tubes with Extraluminal Device, Percutaneous Approach
+0UL73DZ	1	Occlusion of Bilateral Fallopian Tubes with Intraluminal Device, Percutaneous Approach
+0UL73ZZ	1	Occlusion of Bilateral Fallopian Tubes, Percutaneous Approach
+0UL74CZ	1	Occlusion of Bilateral Fallopian Tubes with Extraluminal Device, Percutaneous Endoscopic Approach
+0UL74DZ	1	Occlusion of Bilateral Fallopian Tubes with Intraluminal Device, Percutaneous Endoscopic Approach
+0UL74ZZ	1	Occlusion of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0UL77DZ	1	Occlusion of Bilateral Fallopian Tubes with Intraluminal Device, Via Natural or Artificial Opening
+0UL77ZZ	1	Occlusion of Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0UL78DZ	1	Occlusion of Bilateral Fallopian Tubes with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0UL78ZZ	1	Occlusion of Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0ULF7DZ	1	Occlusion of Cul-de-sac with Intraluminal Device, Via Natural or Artificial Opening
+0ULF7ZZ	1	Occlusion of Cul-de-sac, Via Natural or Artificial Opening
+0ULF8DZ	1	Occlusion of Cul-de-sac with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0ULF8ZZ	1	Occlusion of Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0ULG7DZ	1	Occlusion of Vagina with Intraluminal Device, Via Natural or Artificial Opening
+0ULG7ZZ	1	Occlusion of Vagina, Via Natural or Artificial Opening
+0ULG8DZ	1	Occlusion of Vagina with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0ULG8ZZ	1	Occlusion of Vagina, Via Natural or Artificial Opening Endoscopic
+0UM	0	Female Reproductive System, Reattachment
+0UM00ZZ	1	Reattachment of Right Ovary, Open Approach
+0UM04ZZ	1	Reattachment of Right Ovary, Percutaneous Endoscopic Approach
+0UM10ZZ	1	Reattachment of Left Ovary, Open Approach
+0UM14ZZ	1	Reattachment of Left Ovary, Percutaneous Endoscopic Approach
+0UM20ZZ	1	Reattachment of Bilateral Ovaries, Open Approach
+0UM24ZZ	1	Reattachment of Bilateral Ovaries, Percutaneous Endoscopic Approach
+0UM40ZZ	1	Reattachment of Uterine Supporting Structure, Open Approach
+0UM44ZZ	1	Reattachment of Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0UM50ZZ	1	Reattachment of Right Fallopian Tube, Open Approach
+0UM54ZZ	1	Reattachment of Right Fallopian Tube, Percutaneous Endoscopic Approach
+0UM60ZZ	1	Reattachment of Left Fallopian Tube, Open Approach
+0UM64ZZ	1	Reattachment of Left Fallopian Tube, Percutaneous Endoscopic Approach
+0UM70ZZ	1	Reattachment of Bilateral Fallopian Tubes, Open Approach
+0UM74ZZ	1	Reattachment of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0UM90ZZ	1	Reattachment of Uterus, Open Approach
+0UM94ZZ	1	Reattachment of Uterus, Percutaneous Endoscopic Approach
+0UMC0ZZ	1	Reattachment of Cervix, Open Approach
+0UMC4ZZ	1	Reattachment of Cervix, Percutaneous Endoscopic Approach
+0UMF0ZZ	1	Reattachment of Cul-de-sac, Open Approach
+0UMF4ZZ	1	Reattachment of Cul-de-sac, Percutaneous Endoscopic Approach
+0UMG0ZZ	1	Reattachment of Vagina, Open Approach
+0UMG4ZZ	1	Reattachment of Vagina, Percutaneous Endoscopic Approach
+0UMJXZZ	1	Reattachment of Clitoris, External Approach
+0UMK0ZZ	1	Reattachment of Hymen, Open Approach
+0UMK4ZZ	1	Reattachment of Hymen, Percutaneous Endoscopic Approach
+0UMKXZZ	1	Reattachment of Hymen, External Approach
+0UMMXZZ	1	Reattachment of Vulva, External Approach
+0UN	0	Female Reproductive System, Release
+0UN00ZZ	1	Release Right Ovary, Open Approach
+0UN03ZZ	1	Release Right Ovary, Percutaneous Approach
+0UN04ZZ	1	Release Right Ovary, Percutaneous Endoscopic Approach
+0UN08ZZ	1	Release Right Ovary, Via Natural or Artificial Opening Endoscopic
+0UN10ZZ	1	Release Left Ovary, Open Approach
+0UN13ZZ	1	Release Left Ovary, Percutaneous Approach
+0UN14ZZ	1	Release Left Ovary, Percutaneous Endoscopic Approach
+0UN18ZZ	1	Release Left Ovary, Via Natural or Artificial Opening Endoscopic
+0UN20ZZ	1	Release Bilateral Ovaries, Open Approach
+0UN23ZZ	1	Release Bilateral Ovaries, Percutaneous Approach
+0UN24ZZ	1	Release Bilateral Ovaries, Percutaneous Endoscopic Approach
+0UN28ZZ	1	Release Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic
+0UN40ZZ	1	Release Uterine Supporting Structure, Open Approach
+0UN43ZZ	1	Release Uterine Supporting Structure, Percutaneous Approach
+0UN44ZZ	1	Release Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0UN48ZZ	1	Release Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic
+0UN50ZZ	1	Release Right Fallopian Tube, Open Approach
+0UN53ZZ	1	Release Right Fallopian Tube, Percutaneous Approach
+0UN54ZZ	1	Release Right Fallopian Tube, Percutaneous Endoscopic Approach
+0UN57ZZ	1	Release Right Fallopian Tube, Via Natural or Artificial Opening
+0UN58ZZ	1	Release Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UN60ZZ	1	Release Left Fallopian Tube, Open Approach
+0UN63ZZ	1	Release Left Fallopian Tube, Percutaneous Approach
+0UN64ZZ	1	Release Left Fallopian Tube, Percutaneous Endoscopic Approach
+0UN67ZZ	1	Release Left Fallopian Tube, Via Natural or Artificial Opening
+0UN68ZZ	1	Release Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UN70ZZ	1	Release Bilateral Fallopian Tubes, Open Approach
+0UN73ZZ	1	Release Bilateral Fallopian Tubes, Percutaneous Approach
+0UN74ZZ	1	Release Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0UN77ZZ	1	Release Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0UN78ZZ	1	Release Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0UN90ZZ	1	Release Uterus, Open Approach
+0UN93ZZ	1	Release Uterus, Percutaneous Approach
+0UN94ZZ	1	Release Uterus, Percutaneous Endoscopic Approach
+0UN97ZZ	1	Release Uterus, Via Natural or Artificial Opening
+0UN98ZZ	1	Release Uterus, Via Natural or Artificial Opening Endoscopic
+0UNC0ZZ	1	Release Cervix, Open Approach
+0UNC3ZZ	1	Release Cervix, Percutaneous Approach
+0UNC4ZZ	1	Release Cervix, Percutaneous Endoscopic Approach
+0UNC7ZZ	1	Release Cervix, Via Natural or Artificial Opening
+0UNC8ZZ	1	Release Cervix, Via Natural or Artificial Opening Endoscopic
+0UNF0ZZ	1	Release Cul-de-sac, Open Approach
+0UNF3ZZ	1	Release Cul-de-sac, Percutaneous Approach
+0UNF4ZZ	1	Release Cul-de-sac, Percutaneous Endoscopic Approach
+0UNF7ZZ	1	Release Cul-de-sac, Via Natural or Artificial Opening
+0UNF8ZZ	1	Release Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UNG0ZZ	1	Release Vagina, Open Approach
+0UNG3ZZ	1	Release Vagina, Percutaneous Approach
+0UNG4ZZ	1	Release Vagina, Percutaneous Endoscopic Approach
+0UNG7ZZ	1	Release Vagina, Via Natural or Artificial Opening
+0UNG8ZZ	1	Release Vagina, Via Natural or Artificial Opening Endoscopic
+0UNGXZZ	1	Release Vagina, External Approach
+0UNJ0ZZ	1	Release Clitoris, Open Approach
+0UNJXZZ	1	Release Clitoris, External Approach
+0UNK0ZZ	1	Release Hymen, Open Approach
+0UNK3ZZ	1	Release Hymen, Percutaneous Approach
+0UNK4ZZ	1	Release Hymen, Percutaneous Endoscopic Approach
+0UNK7ZZ	1	Release Hymen, Via Natural or Artificial Opening
+0UNK8ZZ	1	Release Hymen, Via Natural or Artificial Opening Endoscopic
+0UNKXZZ	1	Release Hymen, External Approach
+0UNL0ZZ	1	Release Vestibular Gland, Open Approach
+0UNLXZZ	1	Release Vestibular Gland, External Approach
+0UNM0ZZ	1	Release Vulva, Open Approach
+0UNMXZZ	1	Release Vulva, External Approach
+0UP	0	Female Reproductive System, Removal
+0UP300Z	1	Removal of Drainage Device from Ovary, Open Approach
+0UP303Z	1	Removal of Infusion Device from Ovary, Open Approach
+0UP30YZ	1	Removal of Other Device from Ovary, Open Approach
+0UP330Z	1	Removal of Drainage Device from Ovary, Percutaneous Approach
+0UP333Z	1	Removal of Infusion Device from Ovary, Percutaneous Approach
+0UP33YZ	1	Removal of Other Device from Ovary, Percutaneous Approach
+0UP340Z	1	Removal of Drainage Device from Ovary, Percutaneous Endoscopic Approach
+0UP343Z	1	Removal of Infusion Device from Ovary, Percutaneous Endoscopic Approach
+0UP34YZ	1	Removal of Other Device from Ovary, Percutaneous Endoscopic Approach
+0UP37YZ	1	Removal of Other Device from Ovary, Via Natural or Artificial Opening
+0UP38YZ	1	Removal of Other Device from Ovary, Via Natural or Artificial Opening Endoscopic
+0UP3X0Z	1	Removal of Drainage Device from Ovary, External Approach
+0UP3X3Z	1	Removal of Infusion Device from Ovary, External Approach
+0UP800Z	1	Removal of Drainage Device from Fallopian Tube, Open Approach
+0UP803Z	1	Removal of Infusion Device from Fallopian Tube, Open Approach
+0UP807Z	1	Removal of Autologous Tissue Substitute from Fallopian Tube, Open Approach
+0UP80CZ	1	Removal of Extraluminal Device from Fallopian Tube, Open Approach
+0UP80DZ	1	Removal of Intraluminal Device from Fallopian Tube, Open Approach
+0UP80JZ	1	Removal of Synthetic Substitute from Fallopian Tube, Open Approach
+0UP80KZ	1	Removal of Nonautologous Tissue Substitute from Fallopian Tube, Open Approach
+0UP80YZ	1	Removal of Other Device from Fallopian Tube, Open Approach
+0UP830Z	1	Removal of Drainage Device from Fallopian Tube, Percutaneous Approach
+0UP833Z	1	Removal of Infusion Device from Fallopian Tube, Percutaneous Approach
+0UP837Z	1	Removal of Autologous Tissue Substitute from Fallopian Tube, Percutaneous Approach
+0UP83CZ	1	Removal of Extraluminal Device from Fallopian Tube, Percutaneous Approach
+0UP83DZ	1	Removal of Intraluminal Device from Fallopian Tube, Percutaneous Approach
+0UP83JZ	1	Removal of Synthetic Substitute from Fallopian Tube, Percutaneous Approach
+0UP83KZ	1	Removal of Nonautologous Tissue Substitute from Fallopian Tube, Percutaneous Approach
+0UP83YZ	1	Removal of Other Device from Fallopian Tube, Percutaneous Approach
+0UP840Z	1	Removal of Drainage Device from Fallopian Tube, Percutaneous Endoscopic Approach
+0UP843Z	1	Removal of Infusion Device from Fallopian Tube, Percutaneous Endoscopic Approach
+0UP847Z	1	Removal of Autologous Tissue Substitute from Fallopian Tube, Percutaneous Endoscopic Approach
+0UP84CZ	1	Removal of Extraluminal Device from Fallopian Tube, Percutaneous Endoscopic Approach
+0UP84DZ	1	Removal of Intraluminal Device from Fallopian Tube, Percutaneous Endoscopic Approach
+0UP84JZ	1	Removal of Synthetic Substitute from Fallopian Tube, Percutaneous Endoscopic Approach
+0UP84KZ	1	Removal of Nonautologous Tissue Substitute from Fallopian Tube, Percutaneous Endoscopic Approach
+0UP84YZ	1	Removal of Other Device from Fallopian Tube, Percutaneous Endoscopic Approach
+0UP870Z	1	Removal of Drainage Device from Fallopian Tube, Via Natural or Artificial Opening
+0UP873Z	1	Removal of Infusion Device from Fallopian Tube, Via Natural or Artificial Opening
+0UP877Z	1	Removal of Autologous Tissue Substitute from Fallopian Tube, Via Natural or Artificial Opening
+0UP87CZ	1	Removal of Extraluminal Device from Fallopian Tube, Via Natural or Artificial Opening
+0UP87DZ	1	Removal of Intraluminal Device from Fallopian Tube, Via Natural or Artificial Opening
+0UP87JZ	1	Removal of Synthetic Substitute from Fallopian Tube, Via Natural or Artificial Opening
+0UP87KZ	1	Removal of Nonautologous Tissue Substitute from Fallopian Tube, Via Natural or Artificial Opening
+0UP87YZ	1	Removal of Other Device from Fallopian Tube, Via Natural or Artificial Opening
+0UP880Z	1	Removal of Drainage Device from Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UP883Z	1	Removal of Infusion Device from Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UP887Z	1	Removal of Autologous Tissue Substitute from Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UP88CZ	1	Removal of Extraluminal Device from Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UP88DZ	1	Removal of Intraluminal Device from Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UP88JZ	1	Removal of Synthetic Substitute from Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UP88KZ	1	Removal of Nonautologous Tissue Substitute from Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UP88YZ	1	Removal of Other Device from Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UP8X0Z	1	Removal of Drainage Device from Fallopian Tube, External Approach
+0UP8X3Z	1	Removal of Infusion Device from Fallopian Tube, External Approach
+0UP8XDZ	1	Removal of Intraluminal Device from Fallopian Tube, External Approach
+0UPD00Z	1	Removal of Drainage Device from Uterus and Cervix, Open Approach
+0UPD01Z	1	Removal of Radioactive Element from Uterus and Cervix, Open Approach
+0UPD03Z	1	Removal of Infusion Device from Uterus and Cervix, Open Approach
+0UPD07Z	1	Removal of Autologous Tissue Substitute from Uterus and Cervix, Open Approach
+0UPD0CZ	1	Removal of Extraluminal Device from Uterus and Cervix, Open Approach
+0UPD0DZ	1	Removal of Intraluminal Device from Uterus and Cervix, Open Approach
+0UPD0HZ	1	Removal of Contraceptive Device from Uterus and Cervix, Open Approach
+0UPD0JZ	1	Removal of Synthetic Substitute from Uterus and Cervix, Open Approach
+0UPD0KZ	1	Removal of Nonautologous Tissue Substitute from Uterus and Cervix, Open Approach
+0UPD0YZ	1	Removal of Other Device from Uterus and Cervix, Open Approach
+0UPD30Z	1	Removal of Drainage Device from Uterus and Cervix, Percutaneous Approach
+0UPD31Z	1	Removal of Radioactive Element from Uterus and Cervix, Percutaneous Approach
+0UPD33Z	1	Removal of Infusion Device from Uterus and Cervix, Percutaneous Approach
+0UPD37Z	1	Removal of Autologous Tissue Substitute from Uterus and Cervix, Percutaneous Approach
+0UPD3CZ	1	Removal of Extraluminal Device from Uterus and Cervix, Percutaneous Approach
+0UPD3DZ	1	Removal of Intraluminal Device from Uterus and Cervix, Percutaneous Approach
+0UPD3HZ	1	Removal of Contraceptive Device from Uterus and Cervix, Percutaneous Approach
+0UPD3JZ	1	Removal of Synthetic Substitute from Uterus and Cervix, Percutaneous Approach
+0UPD3KZ	1	Removal of Nonautologous Tissue Substitute from Uterus and Cervix, Percutaneous Approach
+0UPD3YZ	1	Removal of Other Device from Uterus and Cervix, Percutaneous Approach
+0UPD40Z	1	Removal of Drainage Device from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD41Z	1	Removal of Radioactive Element from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD43Z	1	Removal of Infusion Device from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD47Z	1	Removal of Autologous Tissue Substitute from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD4CZ	1	Removal of Extraluminal Device from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD4DZ	1	Removal of Intraluminal Device from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD4HZ	1	Removal of Contraceptive Device from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD4JZ	1	Removal of Synthetic Substitute from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD4KZ	1	Removal of Nonautologous Tissue Substitute from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD4YZ	1	Removal of Other Device from Uterus and Cervix, Percutaneous Endoscopic Approach
+0UPD70Z	1	Removal of Drainage Device from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD71Z	1	Removal of Radioactive Element from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD73Z	1	Removal of Infusion Device from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD77Z	1	Removal of Autologous Tissue Substitute from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD7CZ	1	Removal of Extraluminal Device from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD7DZ	1	Removal of Intraluminal Device from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD7HZ	1	Removal of Contraceptive Device from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD7JZ	1	Removal of Synthetic Substitute from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD7KZ	1	Removal of Nonautologous Tissue Substitute from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD7YZ	1	Removal of Other Device from Uterus and Cervix, Via Natural or Artificial Opening
+0UPD80Z	1	Removal of Drainage Device from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD81Z	1	Removal of Radioactive Element from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD83Z	1	Removal of Infusion Device from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD87Z	1	Removal of Autologous Tissue Substitute from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD8CZ	1	Removal of Extraluminal Device from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD8DZ	1	Removal of Intraluminal Device from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD8HZ	1	Removal of Contraceptive Device from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD8JZ	1	Removal of Synthetic Substitute from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD8KZ	1	Removal of Nonautologous Tissue Substitute from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPD8YZ	1	Removal of Other Device from Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UPDX0Z	1	Removal of Drainage Device from Uterus and Cervix, External Approach
+0UPDX3Z	1	Removal of Infusion Device from Uterus and Cervix, External Approach
+0UPDXDZ	1	Removal of Intraluminal Device from Uterus and Cervix, External Approach
+0UPDXHZ	1	Removal of Contraceptive Device from Uterus and Cervix, External Approach
+0UPH00Z	1	Removal of Drainage Device from Vagina and Cul-de-sac, Open Approach
+0UPH01Z	1	Removal of Radioactive Element from Vagina and Cul-de-sac, Open Approach
+0UPH03Z	1	Removal of Infusion Device from Vagina and Cul-de-sac, Open Approach
+0UPH07Z	1	Removal of Autologous Tissue Substitute from Vagina and Cul-de-sac, Open Approach
+0UPH0DZ	1	Removal of Intraluminal Device from Vagina and Cul-de-sac, Open Approach
+0UPH0JZ	1	Removal of Synthetic Substitute from Vagina and Cul-de-sac, Open Approach
+0UPH0KZ	1	Removal of Nonautologous Tissue Substitute from Vagina and Cul-de-sac, Open Approach
+0UPH0YZ	1	Removal of Other Device from Vagina and Cul-de-sac, Open Approach
+0UPH30Z	1	Removal of Drainage Device from Vagina and Cul-de-sac, Percutaneous Approach
+0UPH31Z	1	Removal of Radioactive Element from Vagina and Cul-de-sac, Percutaneous Approach
+0UPH33Z	1	Removal of Infusion Device from Vagina and Cul-de-sac, Percutaneous Approach
+0UPH37Z	1	Removal of Autologous Tissue Substitute from Vagina and Cul-de-sac, Percutaneous Approach
+0UPH3DZ	1	Removal of Intraluminal Device from Vagina and Cul-de-sac, Percutaneous Approach
+0UPH3JZ	1	Removal of Synthetic Substitute from Vagina and Cul-de-sac, Percutaneous Approach
+0UPH3KZ	1	Removal of Nonautologous Tissue Substitute from Vagina and Cul-de-sac, Percutaneous Approach
+0UPH3YZ	1	Removal of Other Device from Vagina and Cul-de-sac, Percutaneous Approach
+0UPH40Z	1	Removal of Drainage Device from Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UPH41Z	1	Removal of Radioactive Element from Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UPH43Z	1	Removal of Infusion Device from Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UPH47Z	1	Removal of Autologous Tissue Substitute from Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UPH4DZ	1	Removal of Intraluminal Device from Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UPH4JZ	1	Removal of Synthetic Substitute from Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UPH4KZ	1	Removal of Nonautologous Tissue Substitute from Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UPH4YZ	1	Removal of Other Device from Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UPH70Z	1	Removal of Drainage Device from Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UPH71Z	1	Removal of Radioactive Element from Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UPH73Z	1	Removal of Infusion Device from Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UPH77Z	1	Removal of Autologous Tissue Substitute from Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UPH7DZ	1	Removal of Intraluminal Device from Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UPH7JZ	1	Removal of Synthetic Substitute from Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UPH7KZ	1	Removal of Nonautologous Tissue Substitute from Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UPH7YZ	1	Removal of Other Device from Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UPH80Z	1	Removal of Drainage Device from Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UPH81Z	1	Removal of Radioactive Element from Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UPH83Z	1	Removal of Infusion Device from Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UPH87Z	1	Removal of Autologous Tissue Substitute from Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UPH8DZ	1	Removal of Intraluminal Device from Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UPH8JZ	1	Removal of Synthetic Substitute from Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UPH8KZ	1	Removal of Nonautologous Tissue Substitute from Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UPH8YZ	1	Removal of Other Device from Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UPHX0Z	1	Removal of Drainage Device from Vagina and Cul-de-sac, External Approach
+0UPHX1Z	1	Removal of Radioactive Element from Vagina and Cul-de-sac, External Approach
+0UPHX3Z	1	Removal of Infusion Device from Vagina and Cul-de-sac, External Approach
+0UPHXDZ	1	Removal of Intraluminal Device from Vagina and Cul-de-sac, External Approach
+0UPM00Z	1	Removal of Drainage Device from Vulva, Open Approach
+0UPM07Z	1	Removal of Autologous Tissue Substitute from Vulva, Open Approach
+0UPM0JZ	1	Removal of Synthetic Substitute from Vulva, Open Approach
+0UPM0KZ	1	Removal of Nonautologous Tissue Substitute from Vulva, Open Approach
+0UPMX0Z	1	Removal of Drainage Device from Vulva, External Approach
+0UQ	0	Female Reproductive System, Repair
+0UQ00ZZ	1	Repair Right Ovary, Open Approach
+0UQ03ZZ	1	Repair Right Ovary, Percutaneous Approach
+0UQ04ZZ	1	Repair Right Ovary, Percutaneous Endoscopic Approach
+0UQ08ZZ	1	Repair Right Ovary, Via Natural or Artificial Opening Endoscopic
+0UQ10ZZ	1	Repair Left Ovary, Open Approach
+0UQ13ZZ	1	Repair Left Ovary, Percutaneous Approach
+0UQ14ZZ	1	Repair Left Ovary, Percutaneous Endoscopic Approach
+0UQ18ZZ	1	Repair Left Ovary, Via Natural or Artificial Opening Endoscopic
+0UQ20ZZ	1	Repair Bilateral Ovaries, Open Approach
+0UQ23ZZ	1	Repair Bilateral Ovaries, Percutaneous Approach
+0UQ24ZZ	1	Repair Bilateral Ovaries, Percutaneous Endoscopic Approach
+0UQ28ZZ	1	Repair Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic
+0UQ40ZZ	1	Repair Uterine Supporting Structure, Open Approach
+0UQ43ZZ	1	Repair Uterine Supporting Structure, Percutaneous Approach
+0UQ44ZZ	1	Repair Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0UQ48ZZ	1	Repair Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic
+0UQ50ZZ	1	Repair Right Fallopian Tube, Open Approach
+0UQ53ZZ	1	Repair Right Fallopian Tube, Percutaneous Approach
+0UQ54ZZ	1	Repair Right Fallopian Tube, Percutaneous Endoscopic Approach
+0UQ57ZZ	1	Repair Right Fallopian Tube, Via Natural or Artificial Opening
+0UQ58ZZ	1	Repair Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UQ60ZZ	1	Repair Left Fallopian Tube, Open Approach
+0UQ63ZZ	1	Repair Left Fallopian Tube, Percutaneous Approach
+0UQ64ZZ	1	Repair Left Fallopian Tube, Percutaneous Endoscopic Approach
+0UQ67ZZ	1	Repair Left Fallopian Tube, Via Natural or Artificial Opening
+0UQ68ZZ	1	Repair Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UQ70ZZ	1	Repair Bilateral Fallopian Tubes, Open Approach
+0UQ73ZZ	1	Repair Bilateral Fallopian Tubes, Percutaneous Approach
+0UQ74ZZ	1	Repair Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0UQ77ZZ	1	Repair Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0UQ78ZZ	1	Repair Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0UQ90ZZ	1	Repair Uterus, Open Approach
+0UQ93ZZ	1	Repair Uterus, Percutaneous Approach
+0UQ94ZZ	1	Repair Uterus, Percutaneous Endoscopic Approach
+0UQ97ZZ	1	Repair Uterus, Via Natural or Artificial Opening
+0UQ98ZZ	1	Repair Uterus, Via Natural or Artificial Opening Endoscopic
+0UQC0ZZ	1	Repair Cervix, Open Approach
+0UQC3ZZ	1	Repair Cervix, Percutaneous Approach
+0UQC4ZZ	1	Repair Cervix, Percutaneous Endoscopic Approach
+0UQC7ZZ	1	Repair Cervix, Via Natural or Artificial Opening
+0UQC8ZZ	1	Repair Cervix, Via Natural or Artificial Opening Endoscopic
+0UQF0ZZ	1	Repair Cul-de-sac, Open Approach
+0UQF3ZZ	1	Repair Cul-de-sac, Percutaneous Approach
+0UQF4ZZ	1	Repair Cul-de-sac, Percutaneous Endoscopic Approach
+0UQF7ZZ	1	Repair Cul-de-sac, Via Natural or Artificial Opening
+0UQF8ZZ	1	Repair Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UQG0ZZ	1	Repair Vagina, Open Approach
+0UQG3ZZ	1	Repair Vagina, Percutaneous Approach
+0UQG4ZZ	1	Repair Vagina, Percutaneous Endoscopic Approach
+0UQG7ZZ	1	Repair Vagina, Via Natural or Artificial Opening
+0UQG8ZZ	1	Repair Vagina, Via Natural or Artificial Opening Endoscopic
+0UQGXZZ	1	Repair Vagina, External Approach
+0UQJ0ZZ	1	Repair Clitoris, Open Approach
+0UQJXZZ	1	Repair Clitoris, External Approach
+0UQK0ZZ	1	Repair Hymen, Open Approach
+0UQK3ZZ	1	Repair Hymen, Percutaneous Approach
+0UQK4ZZ	1	Repair Hymen, Percutaneous Endoscopic Approach
+0UQK7ZZ	1	Repair Hymen, Via Natural or Artificial Opening
+0UQK8ZZ	1	Repair Hymen, Via Natural or Artificial Opening Endoscopic
+0UQKXZZ	1	Repair Hymen, External Approach
+0UQL0ZZ	1	Repair Vestibular Gland, Open Approach
+0UQLXZZ	1	Repair Vestibular Gland, External Approach
+0UQM0ZZ	1	Repair Vulva, Open Approach
+0UQMXZZ	1	Repair Vulva, External Approach
+0US	0	Female Reproductive System, Reposition
+0US00ZZ	1	Reposition Right Ovary, Open Approach
+0US04ZZ	1	Reposition Right Ovary, Percutaneous Endoscopic Approach
+0US08ZZ	1	Reposition Right Ovary, Via Natural or Artificial Opening Endoscopic
+0US10ZZ	1	Reposition Left Ovary, Open Approach
+0US14ZZ	1	Reposition Left Ovary, Percutaneous Endoscopic Approach
+0US18ZZ	1	Reposition Left Ovary, Via Natural or Artificial Opening Endoscopic
+0US20ZZ	1	Reposition Bilateral Ovaries, Open Approach
+0US24ZZ	1	Reposition Bilateral Ovaries, Percutaneous Endoscopic Approach
+0US28ZZ	1	Reposition Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic
+0US40ZZ	1	Reposition Uterine Supporting Structure, Open Approach
+0US44ZZ	1	Reposition Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0US48ZZ	1	Reposition Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic
+0US50ZZ	1	Reposition Right Fallopian Tube, Open Approach
+0US54ZZ	1	Reposition Right Fallopian Tube, Percutaneous Endoscopic Approach
+0US58ZZ	1	Reposition Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0US60ZZ	1	Reposition Left Fallopian Tube, Open Approach
+0US64ZZ	1	Reposition Left Fallopian Tube, Percutaneous Endoscopic Approach
+0US68ZZ	1	Reposition Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0US70ZZ	1	Reposition Bilateral Fallopian Tubes, Open Approach
+0US74ZZ	1	Reposition Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0US78ZZ	1	Reposition Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0US90ZZ	1	Reposition Uterus, Open Approach
+0US94ZZ	1	Reposition Uterus, Percutaneous Endoscopic Approach
+0US97ZZ	1	Reposition Uterus, Via Natural or Artificial Opening
+0US98ZZ	1	Reposition Uterus, Via Natural or Artificial Opening Endoscopic
+0US9XZZ	1	Reposition Uterus, External Approach
+0USC0ZZ	1	Reposition Cervix, Open Approach
+0USC4ZZ	1	Reposition Cervix, Percutaneous Endoscopic Approach
+0USC8ZZ	1	Reposition Cervix, Via Natural or Artificial Opening Endoscopic
+0USF0ZZ	1	Reposition Cul-de-sac, Open Approach
+0USF4ZZ	1	Reposition Cul-de-sac, Percutaneous Endoscopic Approach
+0USF8ZZ	1	Reposition Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0USG0ZZ	1	Reposition Vagina, Open Approach
+0USG4ZZ	1	Reposition Vagina, Percutaneous Endoscopic Approach
+0USG7ZZ	1	Reposition Vagina, Via Natural or Artificial Opening
+0USG8ZZ	1	Reposition Vagina, Via Natural or Artificial Opening Endoscopic
+0USGXZZ	1	Reposition Vagina, External Approach
+0UT	0	Female Reproductive System, Resection
+0UT00ZZ	1	Resection of Right Ovary, Open Approach
+0UT04ZZ	1	Resection of Right Ovary, Percutaneous Endoscopic Approach
+0UT07ZZ	1	Resection of Right Ovary, Via Natural or Artificial Opening
+0UT08ZZ	1	Resection of Right Ovary, Via Natural or Artificial Opening Endoscopic
+0UT0FZZ	1	Resection of Right Ovary, Via Natural or Artificial Opening With Percutaneous Endoscopic Assistance
+0UT10ZZ	1	Resection of Left Ovary, Open Approach
+0UT14ZZ	1	Resection of Left Ovary, Percutaneous Endoscopic Approach
+0UT17ZZ	1	Resection of Left Ovary, Via Natural or Artificial Opening
+0UT18ZZ	1	Resection of Left Ovary, Via Natural or Artificial Opening Endoscopic
+0UT1FZZ	1	Resection of Left Ovary, Via Natural or Artificial Opening With Percutaneous Endoscopic Assistance
+0UT20ZZ	1	Resection of Bilateral Ovaries, Open Approach
+0UT24ZZ	1	Resection of Bilateral Ovaries, Percutaneous Endoscopic Approach
+0UT27ZZ	1	Resection of Bilateral Ovaries, Via Natural or Artificial Opening
+0UT28ZZ	1	Resection of Bilateral Ovaries, Via Natural or Artificial Opening Endoscopic
+0UT2FZZ	1	Resection of Bilateral Ovaries, Via Natural or Artificial Opening With Percutaneous Endoscopic Assistance
+0UT40ZZ	1	Resection of Uterine Supporting Structure, Open Approach
+0UT44ZZ	1	Resection of Uterine Supporting Structure, Percutaneous Endoscopic Approach
+0UT47ZZ	1	Resection of Uterine Supporting Structure, Via Natural or Artificial Opening
+0UT48ZZ	1	Resection of Uterine Supporting Structure, Via Natural or Artificial Opening Endoscopic
+0UT50ZZ	1	Resection of Right Fallopian Tube, Open Approach
+0UT54ZZ	1	Resection of Right Fallopian Tube, Percutaneous Endoscopic Approach
+0UT57ZZ	1	Resection of Right Fallopian Tube, Via Natural or Artificial Opening
+0UT58ZZ	1	Resection of Right Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UT5FZZ	1	Resection of Right Fallopian Tube, Via Natural or Artificial Opening With Percutaneous Endoscopic Assistance
+0UT60ZZ	1	Resection of Left Fallopian Tube, Open Approach
+0UT64ZZ	1	Resection of Left Fallopian Tube, Percutaneous Endoscopic Approach
+0UT67ZZ	1	Resection of Left Fallopian Tube, Via Natural or Artificial Opening
+0UT68ZZ	1	Resection of Left Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UT6FZZ	1	Resection of Left Fallopian Tube, Via Natural or Artificial Opening With Percutaneous Endoscopic Assistance
+0UT70ZZ	1	Resection of Bilateral Fallopian Tubes, Open Approach
+0UT74ZZ	1	Resection of Bilateral Fallopian Tubes, Percutaneous Endoscopic Approach
+0UT77ZZ	1	Resection of Bilateral Fallopian Tubes, Via Natural or Artificial Opening
+0UT78ZZ	1	Resection of Bilateral Fallopian Tubes, Via Natural or Artificial Opening Endoscopic
+0UT7FZZ	1	Resection of Bilateral Fallopian Tubes, Via Natural or Artificial Opening With Percutaneous Endoscopic Assistance
+0UT90ZL	1	Resection of Uterus, Supracervical, Open Approach
+0UT90ZZ	1	Resection of Uterus, Open Approach
+0UT94ZL	1	Resection of Uterus, Supracervical, Percutaneous Endoscopic Approach
+0UT94ZZ	1	Resection of Uterus, Percutaneous Endoscopic Approach
+0UT97ZL	1	Resection of Uterus, Supracervical, Via Natural or Artificial Opening
+0UT97ZZ	1	Resection of Uterus, Via Natural or Artificial Opening
+0UT98ZL	1	Resection of Uterus, Supracervical, Via Natural or Artificial Opening Endoscopic
+0UT98ZZ	1	Resection of Uterus, Via Natural or Artificial Opening Endoscopic
+0UT9FZL	1	Resection of Uterus, Supracervical, Via Natural or Artificial Opening With Percutaneous Endoscopic Assistance
+0UT9FZZ	1	Resection of Uterus, Via Natural or Artificial Opening With Percutaneous Endoscopic Assistance
+0UTC0ZZ	1	Resection of Cervix, Open Approach
+0UTC4ZZ	1	Resection of Cervix, Percutaneous Endoscopic Approach
+0UTC7ZZ	1	Resection of Cervix, Via Natural or Artificial Opening
+0UTC8ZZ	1	Resection of Cervix, Via Natural or Artificial Opening Endoscopic
+0UTF0ZZ	1	Resection of Cul-de-sac, Open Approach
+0UTF4ZZ	1	Resection of Cul-de-sac, Percutaneous Endoscopic Approach
+0UTF7ZZ	1	Resection of Cul-de-sac, Via Natural or Artificial Opening
+0UTF8ZZ	1	Resection of Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UTG0ZZ	1	Resection of Vagina, Open Approach
+0UTG4ZZ	1	Resection of Vagina, Percutaneous Endoscopic Approach
+0UTG7ZZ	1	Resection of Vagina, Via Natural or Artificial Opening
+0UTG8ZZ	1	Resection of Vagina, Via Natural or Artificial Opening Endoscopic
+0UTJ0ZZ	1	Resection of Clitoris, Open Approach
+0UTJXZZ	1	Resection of Clitoris, External Approach
+0UTK0ZZ	1	Resection of Hymen, Open Approach
+0UTK4ZZ	1	Resection of Hymen, Percutaneous Endoscopic Approach
+0UTK7ZZ	1	Resection of Hymen, Via Natural or Artificial Opening
+0UTK8ZZ	1	Resection of Hymen, Via Natural or Artificial Opening Endoscopic
+0UTKXZZ	1	Resection of Hymen, External Approach
+0UTL0ZZ	1	Resection of Vestibular Gland, Open Approach
+0UTLXZZ	1	Resection of Vestibular Gland, External Approach
+0UTM0ZZ	1	Resection of Vulva, Open Approach
+0UTMXZZ	1	Resection of Vulva, External Approach
+0UU	0	Female Reproductive System, Supplement
+0UU407Z	1	Supplement Uterine Supporting Structure with Autologous Tissue Substitute, Open Approach
+0UU40JZ	1	Supplement Uterine Supporting Structure with Synthetic Substitute, Open Approach
+0UU40KZ	1	Supplement Uterine Supporting Structure with Nonautologous Tissue Substitute, Open Approach
+0UU447Z	1	Supplement Uterine Supporting Structure with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UU44JZ	1	Supplement Uterine Supporting Structure with Synthetic Substitute, Percutaneous Endoscopic Approach
+0UU44KZ	1	Supplement Uterine Supporting Structure with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UU507Z	1	Supplement Right Fallopian Tube with Autologous Tissue Substitute, Open Approach
+0UU50JZ	1	Supplement Right Fallopian Tube with Synthetic Substitute, Open Approach
+0UU50KZ	1	Supplement Right Fallopian Tube with Nonautologous Tissue Substitute, Open Approach
+0UU547Z	1	Supplement Right Fallopian Tube with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UU54JZ	1	Supplement Right Fallopian Tube with Synthetic Substitute, Percutaneous Endoscopic Approach
+0UU54KZ	1	Supplement Right Fallopian Tube with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UU577Z	1	Supplement Right Fallopian Tube with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0UU57JZ	1	Supplement Right Fallopian Tube with Synthetic Substitute, Via Natural or Artificial Opening
+0UU57KZ	1	Supplement Right Fallopian Tube with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0UU587Z	1	Supplement Right Fallopian Tube with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UU58JZ	1	Supplement Right Fallopian Tube with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0UU58KZ	1	Supplement Right Fallopian Tube with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UU607Z	1	Supplement Left Fallopian Tube with Autologous Tissue Substitute, Open Approach
+0UU60JZ	1	Supplement Left Fallopian Tube with Synthetic Substitute, Open Approach
+0UU60KZ	1	Supplement Left Fallopian Tube with Nonautologous Tissue Substitute, Open Approach
+0UU647Z	1	Supplement Left Fallopian Tube with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UU64JZ	1	Supplement Left Fallopian Tube with Synthetic Substitute, Percutaneous Endoscopic Approach
+0UU64KZ	1	Supplement Left Fallopian Tube with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UU677Z	1	Supplement Left Fallopian Tube with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0UU67JZ	1	Supplement Left Fallopian Tube with Synthetic Substitute, Via Natural or Artificial Opening
+0UU67KZ	1	Supplement Left Fallopian Tube with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0UU687Z	1	Supplement Left Fallopian Tube with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UU68JZ	1	Supplement Left Fallopian Tube with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0UU68KZ	1	Supplement Left Fallopian Tube with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UU707Z	1	Supplement Bilateral Fallopian Tubes with Autologous Tissue Substitute, Open Approach
+0UU70JZ	1	Supplement Bilateral Fallopian Tubes with Synthetic Substitute, Open Approach
+0UU70KZ	1	Supplement Bilateral Fallopian Tubes with Nonautologous Tissue Substitute, Open Approach
+0UU747Z	1	Supplement Bilateral Fallopian Tubes with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UU74JZ	1	Supplement Bilateral Fallopian Tubes with Synthetic Substitute, Percutaneous Endoscopic Approach
+0UU74KZ	1	Supplement Bilateral Fallopian Tubes with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UU777Z	1	Supplement Bilateral Fallopian Tubes with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0UU77JZ	1	Supplement Bilateral Fallopian Tubes with Synthetic Substitute, Via Natural or Artificial Opening
+0UU77KZ	1	Supplement Bilateral Fallopian Tubes with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0UU787Z	1	Supplement Bilateral Fallopian Tubes with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UU78JZ	1	Supplement Bilateral Fallopian Tubes with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0UU78KZ	1	Supplement Bilateral Fallopian Tubes with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UUF07Z	1	Supplement Cul-de-sac with Autologous Tissue Substitute, Open Approach
+0UUF0JZ	1	Supplement Cul-de-sac with Synthetic Substitute, Open Approach
+0UUF0KZ	1	Supplement Cul-de-sac with Nonautologous Tissue Substitute, Open Approach
+0UUF47Z	1	Supplement Cul-de-sac with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UUF4JZ	1	Supplement Cul-de-sac with Synthetic Substitute, Percutaneous Endoscopic Approach
+0UUF4KZ	1	Supplement Cul-de-sac with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UUF77Z	1	Supplement Cul-de-sac with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0UUF7JZ	1	Supplement Cul-de-sac with Synthetic Substitute, Via Natural or Artificial Opening
+0UUF7KZ	1	Supplement Cul-de-sac with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0UUF87Z	1	Supplement Cul-de-sac with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UUF8JZ	1	Supplement Cul-de-sac with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0UUF8KZ	1	Supplement Cul-de-sac with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UUG07Z	1	Supplement Vagina with Autologous Tissue Substitute, Open Approach
+0UUG0JZ	1	Supplement Vagina with Synthetic Substitute, Open Approach
+0UUG0KZ	1	Supplement Vagina with Nonautologous Tissue Substitute, Open Approach
+0UUG47Z	1	Supplement Vagina with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UUG4JZ	1	Supplement Vagina with Synthetic Substitute, Percutaneous Endoscopic Approach
+0UUG4KZ	1	Supplement Vagina with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UUG77Z	1	Supplement Vagina with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0UUG7JZ	1	Supplement Vagina with Synthetic Substitute, Via Natural or Artificial Opening
+0UUG7KZ	1	Supplement Vagina with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0UUG87Z	1	Supplement Vagina with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UUG8JZ	1	Supplement Vagina with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0UUG8KZ	1	Supplement Vagina with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UUGX7Z	1	Supplement Vagina with Autologous Tissue Substitute, External Approach
+0UUGXJZ	1	Supplement Vagina with Synthetic Substitute, External Approach
+0UUGXKZ	1	Supplement Vagina with Nonautologous Tissue Substitute, External Approach
+0UUJ07Z	1	Supplement Clitoris with Autologous Tissue Substitute, Open Approach
+0UUJ0JZ	1	Supplement Clitoris with Synthetic Substitute, Open Approach
+0UUJ0KZ	1	Supplement Clitoris with Nonautologous Tissue Substitute, Open Approach
+0UUJX7Z	1	Supplement Clitoris with Autologous Tissue Substitute, External Approach
+0UUJXJZ	1	Supplement Clitoris with Synthetic Substitute, External Approach
+0UUJXKZ	1	Supplement Clitoris with Nonautologous Tissue Substitute, External Approach
+0UUK07Z	1	Supplement Hymen with Autologous Tissue Substitute, Open Approach
+0UUK0JZ	1	Supplement Hymen with Synthetic Substitute, Open Approach
+0UUK0KZ	1	Supplement Hymen with Nonautologous Tissue Substitute, Open Approach
+0UUK47Z	1	Supplement Hymen with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UUK4JZ	1	Supplement Hymen with Synthetic Substitute, Percutaneous Endoscopic Approach
+0UUK4KZ	1	Supplement Hymen with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0UUK77Z	1	Supplement Hymen with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0UUK7JZ	1	Supplement Hymen with Synthetic Substitute, Via Natural or Artificial Opening
+0UUK7KZ	1	Supplement Hymen with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0UUK87Z	1	Supplement Hymen with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UUK8JZ	1	Supplement Hymen with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0UUK8KZ	1	Supplement Hymen with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0UUKX7Z	1	Supplement Hymen with Autologous Tissue Substitute, External Approach
+0UUKXJZ	1	Supplement Hymen with Synthetic Substitute, External Approach
+0UUKXKZ	1	Supplement Hymen with Nonautologous Tissue Substitute, External Approach
+0UUM07Z	1	Supplement Vulva with Autologous Tissue Substitute, Open Approach
+0UUM0JZ	1	Supplement Vulva with Synthetic Substitute, Open Approach
+0UUM0KZ	1	Supplement Vulva with Nonautologous Tissue Substitute, Open Approach
+0UUMX7Z	1	Supplement Vulva with Autologous Tissue Substitute, External Approach
+0UUMXJZ	1	Supplement Vulva with Synthetic Substitute, External Approach
+0UUMXKZ	1	Supplement Vulva with Nonautologous Tissue Substitute, External Approach
+0UV	0	Female Reproductive System, Restriction
+0UVC0CZ	1	Restriction of Cervix with Extraluminal Device, Open Approach
+0UVC0DZ	1	Restriction of Cervix with Intraluminal Device, Open Approach
+0UVC0ZZ	1	Restriction of Cervix, Open Approach
+0UVC3CZ	1	Restriction of Cervix with Extraluminal Device, Percutaneous Approach
+0UVC3DZ	1	Restriction of Cervix with Intraluminal Device, Percutaneous Approach
+0UVC3ZZ	1	Restriction of Cervix, Percutaneous Approach
+0UVC4CZ	1	Restriction of Cervix with Extraluminal Device, Percutaneous Endoscopic Approach
+0UVC4DZ	1	Restriction of Cervix with Intraluminal Device, Percutaneous Endoscopic Approach
+0UVC4ZZ	1	Restriction of Cervix, Percutaneous Endoscopic Approach
+0UVC7DZ	1	Restriction of Cervix with Intraluminal Device, Via Natural or Artificial Opening
+0UVC7ZZ	1	Restriction of Cervix, Via Natural or Artificial Opening
+0UVC8DZ	1	Restriction of Cervix with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0UVC8ZZ	1	Restriction of Cervix, Via Natural or Artificial Opening Endoscopic
+0UW	0	Female Reproductive System, Revision
+0UW300Z	1	Revision of Drainage Device in Ovary, Open Approach
+0UW303Z	1	Revision of Infusion Device in Ovary, Open Approach
+0UW30YZ	1	Revision of Other Device in Ovary, Open Approach
+0UW330Z	1	Revision of Drainage Device in Ovary, Percutaneous Approach
+0UW333Z	1	Revision of Infusion Device in Ovary, Percutaneous Approach
+0UW33YZ	1	Revision of Other Device in Ovary, Percutaneous Approach
+0UW340Z	1	Revision of Drainage Device in Ovary, Percutaneous Endoscopic Approach
+0UW343Z	1	Revision of Infusion Device in Ovary, Percutaneous Endoscopic Approach
+0UW34YZ	1	Revision of Other Device in Ovary, Percutaneous Endoscopic Approach
+0UW37YZ	1	Revision of Other Device in Ovary, Via Natural or Artificial Opening
+0UW38YZ	1	Revision of Other Device in Ovary, Via Natural or Artificial Opening Endoscopic
+0UW3X0Z	1	Revision of Drainage Device in Ovary, External Approach
+0UW3X3Z	1	Revision of Infusion Device in Ovary, External Approach
+0UW800Z	1	Revision of Drainage Device in Fallopian Tube, Open Approach
+0UW803Z	1	Revision of Infusion Device in Fallopian Tube, Open Approach
+0UW807Z	1	Revision of Autologous Tissue Substitute in Fallopian Tube, Open Approach
+0UW80CZ	1	Revision of Extraluminal Device in Fallopian Tube, Open Approach
+0UW80DZ	1	Revision of Intraluminal Device in Fallopian Tube, Open Approach
+0UW80JZ	1	Revision of Synthetic Substitute in Fallopian Tube, Open Approach
+0UW80KZ	1	Revision of Nonautologous Tissue Substitute in Fallopian Tube, Open Approach
+0UW80YZ	1	Revision of Other Device in Fallopian Tube, Open Approach
+0UW830Z	1	Revision of Drainage Device in Fallopian Tube, Percutaneous Approach
+0UW833Z	1	Revision of Infusion Device in Fallopian Tube, Percutaneous Approach
+0UW837Z	1	Revision of Autologous Tissue Substitute in Fallopian Tube, Percutaneous Approach
+0UW83CZ	1	Revision of Extraluminal Device in Fallopian Tube, Percutaneous Approach
+0UW83DZ	1	Revision of Intraluminal Device in Fallopian Tube, Percutaneous Approach
+0UW83JZ	1	Revision of Synthetic Substitute in Fallopian Tube, Percutaneous Approach
+0UW83KZ	1	Revision of Nonautologous Tissue Substitute in Fallopian Tube, Percutaneous Approach
+0UW83YZ	1	Revision of Other Device in Fallopian Tube, Percutaneous Approach
+0UW840Z	1	Revision of Drainage Device in Fallopian Tube, Percutaneous Endoscopic Approach
+0UW843Z	1	Revision of Infusion Device in Fallopian Tube, Percutaneous Endoscopic Approach
+0UW847Z	1	Revision of Autologous Tissue Substitute in Fallopian Tube, Percutaneous Endoscopic Approach
+0UW84CZ	1	Revision of Extraluminal Device in Fallopian Tube, Percutaneous Endoscopic Approach
+0UW84DZ	1	Revision of Intraluminal Device in Fallopian Tube, Percutaneous Endoscopic Approach
+0UW84JZ	1	Revision of Synthetic Substitute in Fallopian Tube, Percutaneous Endoscopic Approach
+0UW84KZ	1	Revision of Nonautologous Tissue Substitute in Fallopian Tube, Percutaneous Endoscopic Approach
+0UW84YZ	1	Revision of Other Device in Fallopian Tube, Percutaneous Endoscopic Approach
+0UW870Z	1	Revision of Drainage Device in Fallopian Tube, Via Natural or Artificial Opening
+0UW873Z	1	Revision of Infusion Device in Fallopian Tube, Via Natural or Artificial Opening
+0UW877Z	1	Revision of Autologous Tissue Substitute in Fallopian Tube, Via Natural or Artificial Opening
+0UW87CZ	1	Revision of Extraluminal Device in Fallopian Tube, Via Natural or Artificial Opening
+0UW87DZ	1	Revision of Intraluminal Device in Fallopian Tube, Via Natural or Artificial Opening
+0UW87JZ	1	Revision of Synthetic Substitute in Fallopian Tube, Via Natural or Artificial Opening
+0UW87KZ	1	Revision of Nonautologous Tissue Substitute in Fallopian Tube, Via Natural or Artificial Opening
+0UW87YZ	1	Revision of Other Device in Fallopian Tube, Via Natural or Artificial Opening
+0UW880Z	1	Revision of Drainage Device in Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UW883Z	1	Revision of Infusion Device in Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UW887Z	1	Revision of Autologous Tissue Substitute in Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UW88CZ	1	Revision of Extraluminal Device in Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UW88DZ	1	Revision of Intraluminal Device in Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UW88JZ	1	Revision of Synthetic Substitute in Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UW88KZ	1	Revision of Nonautologous Tissue Substitute in Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UW88YZ	1	Revision of Other Device in Fallopian Tube, Via Natural or Artificial Opening Endoscopic
+0UW8X0Z	1	Revision of Drainage Device in Fallopian Tube, External Approach
+0UW8X3Z	1	Revision of Infusion Device in Fallopian Tube, External Approach
+0UW8X7Z	1	Revision of Autologous Tissue Substitute in Fallopian Tube, External Approach
+0UW8XCZ	1	Revision of Extraluminal Device in Fallopian Tube, External Approach
+0UW8XDZ	1	Revision of Intraluminal Device in Fallopian Tube, External Approach
+0UW8XJZ	1	Revision of Synthetic Substitute in Fallopian Tube, External Approach
+0UW8XKZ	1	Revision of Nonautologous Tissue Substitute in Fallopian Tube, External Approach
+0UWD00Z	1	Revision of Drainage Device in Uterus and Cervix, Open Approach
+0UWD01Z	1	Revision of Radioactive Element in Uterus and Cervix, Open Approach
+0UWD03Z	1	Revision of Infusion Device in Uterus and Cervix, Open Approach
+0UWD07Z	1	Revision of Autologous Tissue Substitute in Uterus and Cervix, Open Approach
+0UWD0CZ	1	Revision of Extraluminal Device in Uterus and Cervix, Open Approach
+0UWD0DZ	1	Revision of Intraluminal Device in Uterus and Cervix, Open Approach
+0UWD0HZ	1	Revision of Contraceptive Device in Uterus and Cervix, Open Approach
+0UWD0JZ	1	Revision of Synthetic Substitute in Uterus and Cervix, Open Approach
+0UWD0KZ	1	Revision of Nonautologous Tissue Substitute in Uterus and Cervix, Open Approach
+0UWD0YZ	1	Revision of Other Device in Uterus and Cervix, Open Approach
+0UWD30Z	1	Revision of Drainage Device in Uterus and Cervix, Percutaneous Approach
+0UWD31Z	1	Revision of Radioactive Element in Uterus and Cervix, Percutaneous Approach
+0UWD33Z	1	Revision of Infusion Device in Uterus and Cervix, Percutaneous Approach
+0UWD37Z	1	Revision of Autologous Tissue Substitute in Uterus and Cervix, Percutaneous Approach
+0UWD3CZ	1	Revision of Extraluminal Device in Uterus and Cervix, Percutaneous Approach
+0UWD3DZ	1	Revision of Intraluminal Device in Uterus and Cervix, Percutaneous Approach
+0UWD3HZ	1	Revision of Contraceptive Device in Uterus and Cervix, Percutaneous Approach
+0UWD3JZ	1	Revision of Synthetic Substitute in Uterus and Cervix, Percutaneous Approach
+0UWD3KZ	1	Revision of Nonautologous Tissue Substitute in Uterus and Cervix, Percutaneous Approach
+0UWD3YZ	1	Revision of Other Device in Uterus and Cervix, Percutaneous Approach
+0UWD40Z	1	Revision of Drainage Device in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD41Z	1	Revision of Radioactive Element in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD43Z	1	Revision of Infusion Device in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD47Z	1	Revision of Autologous Tissue Substitute in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD4CZ	1	Revision of Extraluminal Device in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD4DZ	1	Revision of Intraluminal Device in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD4HZ	1	Revision of Contraceptive Device in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD4JZ	1	Revision of Synthetic Substitute in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD4KZ	1	Revision of Nonautologous Tissue Substitute in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD4YZ	1	Revision of Other Device in Uterus and Cervix, Percutaneous Endoscopic Approach
+0UWD70Z	1	Revision of Drainage Device in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD71Z	1	Revision of Radioactive Element in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD73Z	1	Revision of Infusion Device in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD77Z	1	Revision of Autologous Tissue Substitute in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD7CZ	1	Revision of Extraluminal Device in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD7DZ	1	Revision of Intraluminal Device in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD7HZ	1	Revision of Contraceptive Device in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD7JZ	1	Revision of Synthetic Substitute in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD7KZ	1	Revision of Nonautologous Tissue Substitute in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD7YZ	1	Revision of Other Device in Uterus and Cervix, Via Natural or Artificial Opening
+0UWD80Z	1	Revision of Drainage Device in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD81Z	1	Revision of Radioactive Element in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD83Z	1	Revision of Infusion Device in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD87Z	1	Revision of Autologous Tissue Substitute in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD8CZ	1	Revision of Extraluminal Device in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD8DZ	1	Revision of Intraluminal Device in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD8HZ	1	Revision of Contraceptive Device in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD8JZ	1	Revision of Synthetic Substitute in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD8KZ	1	Revision of Nonautologous Tissue Substitute in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWD8YZ	1	Revision of Other Device in Uterus and Cervix, Via Natural or Artificial Opening Endoscopic
+0UWDX0Z	1	Revision of Drainage Device in Uterus and Cervix, External Approach
+0UWDX3Z	1	Revision of Infusion Device in Uterus and Cervix, External Approach
+0UWDX7Z	1	Revision of Autologous Tissue Substitute in Uterus and Cervix, External Approach
+0UWDXCZ	1	Revision of Extraluminal Device in Uterus and Cervix, External Approach
+0UWDXDZ	1	Revision of Intraluminal Device in Uterus and Cervix, External Approach
+0UWDXHZ	1	Revision of Contraceptive Device in Uterus and Cervix, External Approach
+0UWDXJZ	1	Revision of Synthetic Substitute in Uterus and Cervix, External Approach
+0UWDXKZ	1	Revision of Nonautologous Tissue Substitute in Uterus and Cervix, External Approach
+0UWH00Z	1	Revision of Drainage Device in Vagina and Cul-de-sac, Open Approach
+0UWH01Z	1	Revision of Radioactive Element in Vagina and Cul-de-sac, Open Approach
+0UWH03Z	1	Revision of Infusion Device in Vagina and Cul-de-sac, Open Approach
+0UWH07Z	1	Revision of Autologous Tissue Substitute in Vagina and Cul-de-sac, Open Approach
+0UWH0DZ	1	Revision of Intraluminal Device in Vagina and Cul-de-sac, Open Approach
+0UWH0JZ	1	Revision of Synthetic Substitute in Vagina and Cul-de-sac, Open Approach
+0UWH0KZ	1	Revision of Nonautologous Tissue Substitute in Vagina and Cul-de-sac, Open Approach
+0UWH0YZ	1	Revision of Other Device in Vagina and Cul-de-sac, Open Approach
+0UWH30Z	1	Revision of Drainage Device in Vagina and Cul-de-sac, Percutaneous Approach
+0UWH31Z	1	Revision of Radioactive Element in Vagina and Cul-de-sac, Percutaneous Approach
+0UWH33Z	1	Revision of Infusion Device in Vagina and Cul-de-sac, Percutaneous Approach
+0UWH37Z	1	Revision of Autologous Tissue Substitute in Vagina and Cul-de-sac, Percutaneous Approach
+0UWH3DZ	1	Revision of Intraluminal Device in Vagina and Cul-de-sac, Percutaneous Approach
+0UWH3JZ	1	Revision of Synthetic Substitute in Vagina and Cul-de-sac, Percutaneous Approach
+0UWH3KZ	1	Revision of Nonautologous Tissue Substitute in Vagina and Cul-de-sac, Percutaneous Approach
+0UWH3YZ	1	Revision of Other Device in Vagina and Cul-de-sac, Percutaneous Approach
+0UWH40Z	1	Revision of Drainage Device in Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UWH41Z	1	Revision of Radioactive Element in Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UWH43Z	1	Revision of Infusion Device in Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UWH47Z	1	Revision of Autologous Tissue Substitute in Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UWH4DZ	1	Revision of Intraluminal Device in Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UWH4JZ	1	Revision of Synthetic Substitute in Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UWH4KZ	1	Revision of Nonautologous Tissue Substitute in Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UWH4YZ	1	Revision of Other Device in Vagina and Cul-de-sac, Percutaneous Endoscopic Approach
+0UWH70Z	1	Revision of Drainage Device in Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UWH71Z	1	Revision of Radioactive Element in Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UWH73Z	1	Revision of Infusion Device in Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UWH77Z	1	Revision of Autologous Tissue Substitute in Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UWH7DZ	1	Revision of Intraluminal Device in Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UWH7JZ	1	Revision of Synthetic Substitute in Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UWH7KZ	1	Revision of Nonautologous Tissue Substitute in Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UWH7YZ	1	Revision of Other Device in Vagina and Cul-de-sac, Via Natural or Artificial Opening
+0UWH80Z	1	Revision of Drainage Device in Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UWH81Z	1	Revision of Radioactive Element in Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UWH83Z	1	Revision of Infusion Device in Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UWH87Z	1	Revision of Autologous Tissue Substitute in Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UWH8DZ	1	Revision of Intraluminal Device in Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UWH8JZ	1	Revision of Synthetic Substitute in Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UWH8KZ	1	Revision of Nonautologous Tissue Substitute in Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UWH8YZ	1	Revision of Other Device in Vagina and Cul-de-sac, Via Natural or Artificial Opening Endoscopic
+0UWHX0Z	1	Revision of Drainage Device in Vagina and Cul-de-sac, External Approach
+0UWHX3Z	1	Revision of Infusion Device in Vagina and Cul-de-sac, External Approach
+0UWHX7Z	1	Revision of Autologous Tissue Substitute in Vagina and Cul-de-sac, External Approach
+0UWHXDZ	1	Revision of Intraluminal Device in Vagina and Cul-de-sac, External Approach
+0UWHXJZ	1	Revision of Synthetic Substitute in Vagina and Cul-de-sac, External Approach
+0UWHXKZ	1	Revision of Nonautologous Tissue Substitute in Vagina and Cul-de-sac, External Approach
+0UWM00Z	1	Revision of Drainage Device in Vulva, Open Approach
+0UWM07Z	1	Revision of Autologous Tissue Substitute in Vulva, Open Approach
+0UWM0JZ	1	Revision of Synthetic Substitute in Vulva, Open Approach
+0UWM0KZ	1	Revision of Nonautologous Tissue Substitute in Vulva, Open Approach
+0UWMX0Z	1	Revision of Drainage Device in Vulva, External Approach
+0UWMX7Z	1	Revision of Autologous Tissue Substitute in Vulva, External Approach
+0UWMXJZ	1	Revision of Synthetic Substitute in Vulva, External Approach
+0UWMXKZ	1	Revision of Nonautologous Tissue Substitute in Vulva, External Approach
+0UY	0	Female Reproductive System, Transplantation
+0UY00Z0	1	Transplantation of Right Ovary, Allogeneic, Open Approach
+0UY00Z1	1	Transplantation of Right Ovary, Syngeneic, Open Approach
+0UY00Z2	1	Transplantation of Right Ovary, Zooplastic, Open Approach
+0UY10Z0	1	Transplantation of Left Ovary, Allogeneic, Open Approach
+0UY10Z1	1	Transplantation of Left Ovary, Syngeneic, Open Approach
+0UY10Z2	1	Transplantation of Left Ovary, Zooplastic, Open Approach
+0UY90Z0	1	Transplantation of Uterus, Allogeneic, Open Approach
+0UY90Z1	1	Transplantation of Uterus, Syngeneic, Open Approach
+0UY90Z2	1	Transplantation of Uterus, Zooplastic, Open Approach

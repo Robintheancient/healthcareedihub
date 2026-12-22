@@ -1,0 +1,1428 @@
+F00	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Speech Assessment
+F003GKZ	1	Communicative/Cognitive Integration Skills Assessment of Neurological System - Whole Body using Audiovisual Equipment
+F003GMZ	1	Communicative/Cognitive Integration Skills Assessment of Neurological System - Whole Body using Augmentative / Alternative Communication Equipment
+F003GPZ	1	Communicative/Cognitive Integration Skills Assessment of Neurological System - Whole Body using Computer
+F003GYZ	1	Communicative/Cognitive Integration Skills Assessment of Neurological System - Whole Body using Other Equipment
+F003GZZ	1	Communicative/Cognitive Integration Skills Assessment of Neurological System - Whole Body
+F00Z01Z	1	Filtered Speech Assessment using Audiometer
+F00Z02Z	1	Filtered Speech Assessment using Sound Field / Booth
+F00Z0KZ	1	Filtered Speech Assessment using Audiovisual Equipment
+F00Z0ZZ	1	Filtered Speech Assessment
+F00Z11Z	1	Speech Threshold Assessment using Audiometer
+F00Z12Z	1	Speech Threshold Assessment using Sound Field / Booth
+F00Z19Z	1	Speech Threshold Assessment using Cochlear Implant Equipment
+F00Z1KZ	1	Speech Threshold Assessment using Audiovisual Equipment
+F00Z1ZZ	1	Speech Threshold Assessment
+F00Z21Z	1	Speech/Word Recognition Assessment using Audiometer
+F00Z22Z	1	Speech/Word Recognition Assessment using Sound Field / Booth
+F00Z29Z	1	Speech/Word Recognition Assessment using Cochlear Implant Equipment
+F00Z2KZ	1	Speech/Word Recognition Assessment using Audiovisual Equipment
+F00Z2ZZ	1	Speech/Word Recognition Assessment
+F00Z31Z	1	Staggered Spondaic Word Assessment using Audiometer
+F00Z32Z	1	Staggered Spondaic Word Assessment using Sound Field / Booth
+F00Z3KZ	1	Staggered Spondaic Word Assessment using Audiovisual Equipment
+F00Z3ZZ	1	Staggered Spondaic Word Assessment
+F00Z41Z	1	Sensorineural Acuity Level Assessment using Audiometer
+F00Z42Z	1	Sensorineural Acuity Level Assessment using Sound Field / Booth
+F00Z4ZZ	1	Sensorineural Acuity Level Assessment
+F00Z51Z	1	Synthetic Sentence Identification Assessment using Audiometer
+F00Z52Z	1	Synthetic Sentence Identification Assessment using Sound Field / Booth
+F00Z59Z	1	Synthetic Sentence Identification Assessment using Cochlear Implant Equipment
+F00Z5KZ	1	Synthetic Sentence Identification Assessment using Audiovisual Equipment
+F00Z6KZ	1	Speech and/or Language Screening Assessment using Audiovisual Equipment
+F00Z6MZ	1	Speech and/or Language Screening Assessment using Augmentative / Alternative Communication Equipment
+F00Z6PZ	1	Speech and/or Language Screening Assessment using Computer
+F00Z6YZ	1	Speech and/or Language Screening Assessment using Other Equipment
+F00Z6ZZ	1	Speech and/or Language Screening Assessment
+F00Z7KZ	1	Nonspoken Language Assessment using Audiovisual Equipment
+F00Z7MZ	1	Nonspoken Language Assessment using Augmentative / Alternative Communication Equipment
+F00Z7PZ	1	Nonspoken Language Assessment using Computer
+F00Z7YZ	1	Nonspoken Language Assessment using Other Equipment
+F00Z7ZZ	1	Nonspoken Language Assessment
+F00Z8KZ	1	Receptive/Expressive Language Assessment using Audiovisual Equipment
+F00Z8MZ	1	Receptive/Expressive Language Assessment using Augmentative / Alternative Communication Equipment
+F00Z8PZ	1	Receptive/Expressive Language Assessment using Computer
+F00Z8YZ	1	Receptive/Expressive Language Assessment using Other Equipment
+F00Z8ZZ	1	Receptive/Expressive Language Assessment
+F00Z9KZ	1	Articulation/Phonology Assessment using Audiovisual Equipment
+F00Z9PZ	1	Articulation/Phonology Assessment using Computer
+F00Z9QZ	1	Articulation/Phonology Assessment using Speech Analysis Equipment
+F00Z9YZ	1	Articulation/Phonology Assessment using Other Equipment
+F00Z9ZZ	1	Articulation/Phonology Assessment
+F00ZBKZ	1	Motor Speech Assessment using Audiovisual Equipment
+F00ZBNZ	1	Motor Speech Assessment using Biosensory Feedback Equipment
+F00ZBPZ	1	Motor Speech Assessment using Computer
+F00ZBQZ	1	Motor Speech Assessment using Speech Analysis Equipment
+F00ZBTZ	1	Motor Speech Assessment using Aerodynamic Function Equipment
+F00ZBYZ	1	Motor Speech Assessment using Other Equipment
+F00ZBZZ	1	Motor Speech Assessment
+F00ZCKZ	1	Aphasia Assessment using Audiovisual Equipment
+F00ZCMZ	1	Aphasia Assessment using Augmentative / Alternative Communication Equipment
+F00ZCPZ	1	Aphasia Assessment using Computer
+F00ZCYZ	1	Aphasia Assessment using Other Equipment
+F00ZCZZ	1	Aphasia Assessment
+F00ZDKZ	1	Fluency Assessment using Audiovisual Equipment
+F00ZDNZ	1	Fluency Assessment using Biosensory Feedback Equipment
+F00ZDPZ	1	Fluency Assessment using Computer
+F00ZDQZ	1	Fluency Assessment using Speech Analysis Equipment
+F00ZDSZ	1	Fluency Assessment using Voice Analysis Equipment
+F00ZDTZ	1	Fluency Assessment using Aerodynamic Function Equipment
+F00ZDYZ	1	Fluency Assessment using Other Equipment
+F00ZDZZ	1	Fluency Assessment
+F00ZFKZ	1	Voice Assessment using Audiovisual Equipment
+F00ZFNZ	1	Voice Assessment using Biosensory Feedback Equipment
+F00ZFPZ	1	Voice Assessment using Computer
+F00ZFSZ	1	Voice Assessment using Voice Analysis Equipment
+F00ZFTZ	1	Voice Assessment using Aerodynamic Function Equipment
+F00ZFYZ	1	Voice Assessment using Other Equipment
+F00ZFZZ	1	Voice Assessment
+F00ZGKZ	1	Communicative/Cognitive Integration Skills Assessment using Audiovisual Equipment
+F00ZGMZ	1	Communicative/Cognitive Integration Skills Assessment using Augmentative / Alternative Communication Equipment
+F00ZGPZ	1	Communicative/Cognitive Integration Skills Assessment using Computer
+F00ZGYZ	1	Communicative/Cognitive Integration Skills Assessment using Other Equipment
+F00ZGZZ	1	Communicative/Cognitive Integration Skills Assessment
+F00ZHYZ	1	Bedside Swallowing and Oral Function Assessment using Other Equipment
+F00ZHZZ	1	Bedside Swallowing and Oral Function Assessment
+F00ZJTZ	1	Instrumental Swallowing and Oral Function Assessment using Aerodynamic Function Equipment
+F00ZJWZ	1	Instrumental Swallowing and Oral Function Assessment using Swallowing Equipment
+F00ZJYZ	1	Instrumental Swallowing and Oral Function Assessment using Other Equipment
+F00ZKKZ	1	Orofacial Myofunctional Assessment using Audiovisual Equipment
+F00ZKPZ	1	Orofacial Myofunctional Assessment using Computer
+F00ZKYZ	1	Orofacial Myofunctional Assessment using Other Equipment
+F00ZKZZ	1	Orofacial Myofunctional Assessment
+F00ZLKZ	1	Augmentative/Alternative Communication System Assessment using Audiovisual Equipment
+F00ZLMZ	1	Augmentative/Alternative Communication System Assessment using Augmentative / Alternative Communication Equipment
+F00ZLPZ	1	Augmentative/Alternative Communication System Assessment using Computer
+F00ZLYZ	1	Augmentative/Alternative Communication System Assessment using Other Equipment
+F00ZLZZ	1	Augmentative/Alternative Communication System Assessment
+F00ZMKZ	1	Voice Prosthetic Assessment using Audiovisual Equipment
+F00ZMPZ	1	Voice Prosthetic Assessment using Computer
+F00ZMSZ	1	Voice Prosthetic Assessment using Voice Analysis Equipment
+F00ZMVZ	1	Voice Prosthetic Assessment using Speech Prosthesis
+F00ZMYZ	1	Voice Prosthetic Assessment using Other Equipment
+F00ZMZZ	1	Voice Prosthetic Assessment
+F00ZNNZ	1	Non-invasive Instrumental Status Assessment using Biosensory Feedback Equipment
+F00ZNPZ	1	Non-invasive Instrumental Status Assessment using Computer
+F00ZNQZ	1	Non-invasive Instrumental Status Assessment using Speech Analysis Equipment
+F00ZNSZ	1	Non-invasive Instrumental Status Assessment using Voice Analysis Equipment
+F00ZNTZ	1	Non-invasive Instrumental Status Assessment using Aerodynamic Function Equipment
+F00ZNYZ	1	Non-invasive Instrumental Status Assessment using Other Equipment
+F00ZPYZ	1	Oral Peripheral Mechanism Assessment using Other Equipment
+F00ZPZZ	1	Oral Peripheral Mechanism Assessment
+F00ZQ1Z	1	Performance Intensity Phonetically Balanced Speech Discrimination Assessment using Audiometer
+F00ZQ2Z	1	Performance Intensity Phonetically Balanced Speech Discrimination Assessment using Sound Field / Booth
+F00ZQKZ	1	Performance Intensity Phonetically Balanced Speech Discrimination Assessment using Audiovisual Equipment
+F00ZQZZ	1	Performance Intensity Phonetically Balanced Speech Discrimination Assessment
+F00ZR1Z	1	Brief Tone Stimuli Assessment using Audiometer
+F00ZR2Z	1	Brief Tone Stimuli Assessment using Sound Field / Booth
+F00ZRKZ	1	Brief Tone Stimuli Assessment using Audiovisual Equipment
+F00ZRZZ	1	Brief Tone Stimuli Assessment
+F00ZS1Z	1	Distorted Speech Assessment using Audiometer
+F00ZS2Z	1	Distorted Speech Assessment using Sound Field / Booth
+F00ZSKZ	1	Distorted Speech Assessment using Audiovisual Equipment
+F00ZSZZ	1	Distorted Speech Assessment
+F00ZT1Z	1	Dichotic Stimuli Assessment using Audiometer
+F00ZT2Z	1	Dichotic Stimuli Assessment using Sound Field / Booth
+F00ZTKZ	1	Dichotic Stimuli Assessment using Audiovisual Equipment
+F00ZTZZ	1	Dichotic Stimuli Assessment
+F00ZV1Z	1	Temporal Ordering of Stimuli Assessment using Audiometer
+F00ZV2Z	1	Temporal Ordering of Stimuli Assessment using Sound Field / Booth
+F00ZVKZ	1	Temporal Ordering of Stimuli Assessment using Audiovisual Equipment
+F00ZVZZ	1	Temporal Ordering of Stimuli Assessment
+F00ZW1Z	1	Masking Patterns Assessment using Audiometer
+F00ZW2Z	1	Masking Patterns Assessment using Sound Field / Booth
+F00ZWKZ	1	Masking Patterns Assessment using Audiovisual Equipment
+F00ZWZZ	1	Masking Patterns Assessment
+F00ZXZZ	1	Other Specified Central Auditory Processing Assessment
+F01	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Motor and/or Nerve Function Assessment
+F0100EZ	1	Muscle Performance Assessment of Neurological System - Head and Neck using Orthosis
+F0100FZ	1	Muscle Performance Assessment of Neurological System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F0100UZ	1	Muscle Performance Assessment of Neurological System - Head and Neck using Prosthesis
+F0100YZ	1	Muscle Performance Assessment of Neurological System - Head and Neck using Other Equipment
+F0100ZZ	1	Muscle Performance Assessment of Neurological System - Head and Neck
+F0101ZZ	1	Integumentary Integrity Assessment of Neurological System - Head and Neck
+F0103ZZ	1	Coordination/Dexterity Assessment of Neurological System - Head and Neck
+F0104ZZ	1	Motor Function Assessment of Neurological System - Head and Neck
+F0105YZ	1	Range of Motion and Joint Integrity Assessment of Neurological System - Head and Neck using Other Equipment
+F0105ZZ	1	Range of Motion and Joint Integrity Assessment of Neurological System - Head and Neck
+F0106YZ	1	Sensory Awareness/Processing/Integrity Assessment of Neurological System - Head and Neck using Other Equipment
+F0106ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Neurological System - Head and Neck
+F010GZZ	1	Reflex Integrity Assessment of Neurological System - Head and Neck
+F0110EZ	1	Muscle Performance Assessment of Neurological System - Upper Back / Upper Extremity using Orthosis
+F0110FZ	1	Muscle Performance Assessment of Neurological System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0110UZ	1	Muscle Performance Assessment of Neurological System - Upper Back / Upper Extremity using Prosthesis
+F0110YZ	1	Muscle Performance Assessment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F0110ZZ	1	Muscle Performance Assessment of Neurological System - Upper Back / Upper Extremity
+F0111ZZ	1	Integumentary Integrity Assessment of Neurological System - Upper Back / Upper Extremity
+F0113ZZ	1	Coordination/Dexterity Assessment of Neurological System - Upper Back / Upper Extremity
+F0114ZZ	1	Motor Function Assessment of Neurological System - Upper Back / Upper Extremity
+F0115YZ	1	Range of Motion and Joint Integrity Assessment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F0115ZZ	1	Range of Motion and Joint Integrity Assessment of Neurological System - Upper Back / Upper Extremity
+F0116YZ	1	Sensory Awareness/Processing/Integrity Assessment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F0116ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Neurological System - Upper Back / Upper Extremity
+F011GZZ	1	Reflex Integrity Assessment of Neurological System - Upper Back / Upper Extremity
+F0120EZ	1	Muscle Performance Assessment of Neurological System - Lower Back / Lower Extremity using Orthosis
+F0120FZ	1	Muscle Performance Assessment of Neurological System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0120UZ	1	Muscle Performance Assessment of Neurological System - Lower Back / Lower Extremity using Prosthesis
+F0120YZ	1	Muscle Performance Assessment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F0120ZZ	1	Muscle Performance Assessment of Neurological System - Lower Back / Lower Extremity
+F0121ZZ	1	Integumentary Integrity Assessment of Neurological System - Lower Back / Lower Extremity
+F0123ZZ	1	Coordination/Dexterity Assessment of Neurological System - Lower Back / Lower Extremity
+F0124ZZ	1	Motor Function Assessment of Neurological System - Lower Back / Lower Extremity
+F0125YZ	1	Range of Motion and Joint Integrity Assessment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F0125ZZ	1	Range of Motion and Joint Integrity Assessment of Neurological System - Lower Back / Lower Extremity
+F0126YZ	1	Sensory Awareness/Processing/Integrity Assessment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F0126ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Neurological System - Lower Back / Lower Extremity
+F012GZZ	1	Reflex Integrity Assessment of Neurological System - Lower Back / Lower Extremity
+F0130EZ	1	Muscle Performance Assessment of Neurological System - Whole Body using Orthosis
+F0130FZ	1	Muscle Performance Assessment of Neurological System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0130UZ	1	Muscle Performance Assessment of Neurological System - Whole Body using Prosthesis
+F0130YZ	1	Muscle Performance Assessment of Neurological System - Whole Body using Other Equipment
+F0130ZZ	1	Muscle Performance Assessment of Neurological System - Whole Body
+F0131ZZ	1	Integumentary Integrity Assessment of Neurological System - Whole Body
+F0133ZZ	1	Coordination/Dexterity Assessment of Neurological System - Whole Body
+F0134ZZ	1	Motor Function Assessment of Neurological System - Whole Body
+F0135YZ	1	Range of Motion and Joint Integrity Assessment of Neurological System - Whole Body using Other Equipment
+F0135ZZ	1	Range of Motion and Joint Integrity Assessment of Neurological System - Whole Body
+F0136YZ	1	Sensory Awareness/Processing/Integrity Assessment of Neurological System - Whole Body using Other Equipment
+F0136ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Neurological System - Whole Body
+F013GZZ	1	Reflex Integrity Assessment of Neurological System - Whole Body
+F01D0EZ	1	Muscle Performance Assessment of Integumentary System - Head and Neck using Orthosis
+F01D0FZ	1	Muscle Performance Assessment of Integumentary System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F01D0UZ	1	Muscle Performance Assessment of Integumentary System - Head and Neck using Prosthesis
+F01D0YZ	1	Muscle Performance Assessment of Integumentary System - Head and Neck using Other Equipment
+F01D0ZZ	1	Muscle Performance Assessment of Integumentary System - Head and Neck
+F01D1ZZ	1	Integumentary Integrity Assessment of Integumentary System - Head and Neck
+F01D5YZ	1	Range of Motion and Joint Integrity Assessment of Integumentary System - Head and Neck using Other Equipment
+F01D5ZZ	1	Range of Motion and Joint Integrity Assessment of Integumentary System - Head and Neck
+F01D6YZ	1	Sensory Awareness/Processing/Integrity Assessment of Integumentary System - Head and Neck using Other Equipment
+F01D6ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Integumentary System - Head and Neck
+F01F0EZ	1	Muscle Performance Assessment of Integumentary System - Upper Back / Upper Extremity using Orthosis
+F01F0FZ	1	Muscle Performance Assessment of Integumentary System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F01F0UZ	1	Muscle Performance Assessment of Integumentary System - Upper Back / Upper Extremity using Prosthesis
+F01F0YZ	1	Muscle Performance Assessment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F01F0ZZ	1	Muscle Performance Assessment of Integumentary System - Upper Back / Upper Extremity
+F01F1ZZ	1	Integumentary Integrity Assessment of Integumentary System - Upper Back / Upper Extremity
+F01F5YZ	1	Range of Motion and Joint Integrity Assessment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F01F5ZZ	1	Range of Motion and Joint Integrity Assessment of Integumentary System - Upper Back / Upper Extremity
+F01F6YZ	1	Sensory Awareness/Processing/Integrity Assessment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F01F6ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Integumentary System - Upper Back / Upper Extremity
+F01G0EZ	1	Muscle Performance Assessment of Integumentary System - Lower Back / Lower Extremity using Orthosis
+F01G0FZ	1	Muscle Performance Assessment of Integumentary System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F01G0UZ	1	Muscle Performance Assessment of Integumentary System - Lower Back / Lower Extremity using Prosthesis
+F01G0YZ	1	Muscle Performance Assessment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F01G0ZZ	1	Muscle Performance Assessment of Integumentary System - Lower Back / Lower Extremity
+F01G1ZZ	1	Integumentary Integrity Assessment of Integumentary System - Lower Back / Lower Extremity
+F01G5YZ	1	Range of Motion and Joint Integrity Assessment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F01G5ZZ	1	Range of Motion and Joint Integrity Assessment of Integumentary System - Lower Back / Lower Extremity
+F01G6YZ	1	Sensory Awareness/Processing/Integrity Assessment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F01G6ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Integumentary System - Lower Back / Lower Extremity
+F01H0EZ	1	Muscle Performance Assessment of Integumentary System - Whole Body using Orthosis
+F01H0FZ	1	Muscle Performance Assessment of Integumentary System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F01H0UZ	1	Muscle Performance Assessment of Integumentary System - Whole Body using Prosthesis
+F01H0YZ	1	Muscle Performance Assessment of Integumentary System - Whole Body using Other Equipment
+F01H0ZZ	1	Muscle Performance Assessment of Integumentary System - Whole Body
+F01H1ZZ	1	Integumentary Integrity Assessment of Integumentary System - Whole Body
+F01H5YZ	1	Range of Motion and Joint Integrity Assessment of Integumentary System - Whole Body using Other Equipment
+F01H5ZZ	1	Range of Motion and Joint Integrity Assessment of Integumentary System - Whole Body
+F01H6YZ	1	Sensory Awareness/Processing/Integrity Assessment of Integumentary System - Whole Body using Other Equipment
+F01H6ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Integumentary System - Whole Body
+F01J0EZ	1	Muscle Performance Assessment of Musculoskeletal System - Head and Neck using Orthosis
+F01J0FZ	1	Muscle Performance Assessment of Musculoskeletal System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F01J0UZ	1	Muscle Performance Assessment of Musculoskeletal System - Head and Neck using Prosthesis
+F01J0YZ	1	Muscle Performance Assessment of Musculoskeletal System - Head and Neck using Other Equipment
+F01J0ZZ	1	Muscle Performance Assessment of Musculoskeletal System - Head and Neck
+F01J1ZZ	1	Integumentary Integrity Assessment of Musculoskeletal System - Head and Neck
+F01J5YZ	1	Range of Motion and Joint Integrity Assessment of Musculoskeletal System - Head and Neck using Other Equipment
+F01J5ZZ	1	Range of Motion and Joint Integrity Assessment of Musculoskeletal System - Head and Neck
+F01J6YZ	1	Sensory Awareness/Processing/Integrity Assessment of Musculoskeletal System - Head and Neck using Other Equipment
+F01J6ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Musculoskeletal System - Head and Neck
+F01K0EZ	1	Muscle Performance Assessment of Musculoskeletal System - Upper Back / Upper Extremity using Orthosis
+F01K0FZ	1	Muscle Performance Assessment of Musculoskeletal System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F01K0UZ	1	Muscle Performance Assessment of Musculoskeletal System - Upper Back / Upper Extremity using Prosthesis
+F01K0YZ	1	Muscle Performance Assessment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F01K0ZZ	1	Muscle Performance Assessment of Musculoskeletal System - Upper Back / Upper Extremity
+F01K1ZZ	1	Integumentary Integrity Assessment of Musculoskeletal System - Upper Back / Upper Extremity
+F01K5YZ	1	Range of Motion and Joint Integrity Assessment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F01K5ZZ	1	Range of Motion and Joint Integrity Assessment of Musculoskeletal System - Upper Back / Upper Extremity
+F01K6YZ	1	Sensory Awareness/Processing/Integrity Assessment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F01K6ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Musculoskeletal System - Upper Back / Upper Extremity
+F01L0EZ	1	Muscle Performance Assessment of Musculoskeletal System - Lower Back / Lower Extremity using Orthosis
+F01L0FZ	1	Muscle Performance Assessment of Musculoskeletal System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F01L0UZ	1	Muscle Performance Assessment of Musculoskeletal System - Lower Back / Lower Extremity using Prosthesis
+F01L0YZ	1	Muscle Performance Assessment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F01L0ZZ	1	Muscle Performance Assessment of Musculoskeletal System - Lower Back / Lower Extremity
+F01L1ZZ	1	Integumentary Integrity Assessment of Musculoskeletal System - Lower Back / Lower Extremity
+F01L5YZ	1	Range of Motion and Joint Integrity Assessment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F01L5ZZ	1	Range of Motion and Joint Integrity Assessment of Musculoskeletal System - Lower Back / Lower Extremity
+F01L6YZ	1	Sensory Awareness/Processing/Integrity Assessment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F01L6ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Musculoskeletal System - Lower Back / Lower Extremity
+F01M0EZ	1	Muscle Performance Assessment of Musculoskeletal System - Whole Body using Orthosis
+F01M0FZ	1	Muscle Performance Assessment of Musculoskeletal System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F01M0UZ	1	Muscle Performance Assessment of Musculoskeletal System - Whole Body using Prosthesis
+F01M0YZ	1	Muscle Performance Assessment of Musculoskeletal System - Whole Body using Other Equipment
+F01M0ZZ	1	Muscle Performance Assessment of Musculoskeletal System - Whole Body
+F01M1ZZ	1	Integumentary Integrity Assessment of Musculoskeletal System - Whole Body
+F01M5YZ	1	Range of Motion and Joint Integrity Assessment of Musculoskeletal System - Whole Body using Other Equipment
+F01M5ZZ	1	Range of Motion and Joint Integrity Assessment of Musculoskeletal System - Whole Body
+F01M6YZ	1	Sensory Awareness/Processing/Integrity Assessment of Musculoskeletal System - Whole Body using Other Equipment
+F01M6ZZ	1	Sensory Awareness/Processing/Integrity Assessment of Musculoskeletal System - Whole Body
+F01N0EZ	1	Muscle Performance Assessment of Genitourinary System using Orthosis
+F01N0FZ	1	Muscle Performance Assessment of Genitourinary System using Assistive, Adaptive, Supportive or Protective Equipment
+F01N0UZ	1	Muscle Performance Assessment of Genitourinary System using Prosthesis
+F01N0YZ	1	Muscle Performance Assessment of Genitourinary System using Other Equipment
+F01N0ZZ	1	Muscle Performance Assessment of Genitourinary System
+F01Z2KZ	1	Visual Motor Integration Assessment using Audiovisual Equipment
+F01Z2MZ	1	Visual Motor Integration Assessment using Augmentative / Alternative Communication Equipment
+F01Z2NZ	1	Visual Motor Integration Assessment using Biosensory Feedback Equipment
+F01Z2PZ	1	Visual Motor Integration Assessment using Computer
+F01Z2QZ	1	Visual Motor Integration Assessment using Speech Analysis Equipment
+F01Z2SZ	1	Visual Motor Integration Assessment using Voice Analysis Equipment
+F01Z2YZ	1	Visual Motor Integration Assessment using Other Equipment
+F01Z2ZZ	1	Visual Motor Integration Assessment
+F01Z77Z	1	Facial Nerve Function Assessment using Electrophysiologic Equipment
+F01Z9JZ	1	Somatosensory Evoked Potentials Assessment using Somatosensory Equipment
+F01ZBEZ	1	Bed Mobility Assessment using Orthosis
+F01ZBFZ	1	Bed Mobility Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F01ZBUZ	1	Bed Mobility Assessment using Prosthesis
+F01ZBZZ	1	Bed Mobility Assessment
+F01ZCEZ	1	Transfer Assessment using Orthosis
+F01ZCFZ	1	Transfer Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F01ZCUZ	1	Transfer Assessment using Prosthesis
+F01ZCZZ	1	Transfer Assessment
+F01ZDEZ	1	Gait and/or Balance Assessment using Orthosis
+F01ZDFZ	1	Gait and/or Balance Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F01ZDUZ	1	Gait and/or Balance Assessment using Prosthesis
+F01ZDYZ	1	Gait and/or Balance Assessment using Other Equipment
+F01ZDZZ	1	Gait and/or Balance Assessment
+F01ZFEZ	1	Wheelchair Mobility Assessment using Orthosis
+F01ZFFZ	1	Wheelchair Mobility Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F01ZFUZ	1	Wheelchair Mobility Assessment using Prosthesis
+F01ZFZZ	1	Wheelchair Mobility Assessment
+F02	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Activities of Daily Living Assessment
+F0209YZ	1	Cranial Nerve Integrity Assessment of Neurological System - Head and Neck using Other Equipment
+F0209ZZ	1	Cranial Nerve Integrity Assessment of Neurological System - Head and Neck
+F020DYZ	1	Neuromotor Development Assessment of Neurological System - Head and Neck using Other Equipment
+F020DZZ	1	Neuromotor Development Assessment of Neurological System - Head and Neck
+F021DYZ	1	Neuromotor Development Assessment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F021DZZ	1	Neuromotor Development Assessment of Neurological System - Upper Back / Upper Extremity
+F022DYZ	1	Neuromotor Development Assessment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F022DZZ	1	Neuromotor Development Assessment of Neurological System - Lower Back / Lower Extremity
+F023DYZ	1	Neuromotor Development Assessment of Neurological System - Whole Body using Other Equipment
+F023DZZ	1	Neuromotor Development Assessment of Neurological System - Whole Body
+F024GCZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Head and Neck using Mechanical Equipment
+F024GGZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Head and Neck using Aerobic Endurance and Conditioning Equipment
+F024GYZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Head and Neck using Other Equipment
+F024GZZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Head and Neck
+F025GCZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Upper Back / Upper Extremity using Mechanical Equipment
+F025GGZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Upper Back / Upper Extremity using Aerobic Endurance and Conditioning Equipment
+F025GYZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Upper Back / Upper Extremity using Other Equipment
+F025GZZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Upper Back / Upper Extremity
+F026GCZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Lower Back / Lower Extremity using Mechanical Equipment
+F026GGZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Lower Back / Lower Extremity using Aerobic Endurance and Conditioning Equipment
+F026GYZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Lower Back / Lower Extremity using Other Equipment
+F026GZZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Lower Back / Lower Extremity
+F0277EZ	1	Aerobic Capacity and Endurance Assessment of Circulatory System - Whole Body using Orthosis
+F0277GZ	1	Aerobic Capacity and Endurance Assessment of Circulatory System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F0277UZ	1	Aerobic Capacity and Endurance Assessment of Circulatory System - Whole Body using Prosthesis
+F0277YZ	1	Aerobic Capacity and Endurance Assessment of Circulatory System - Whole Body using Other Equipment
+F0277ZZ	1	Aerobic Capacity and Endurance Assessment of Circulatory System - Whole Body
+F027GCZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Whole Body using Mechanical Equipment
+F027GGZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F027GYZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Whole Body using Other Equipment
+F027GZZ	1	Ventilation, Respiration and Circulation Assessment of Circulatory System - Whole Body
+F028GCZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Head and Neck using Mechanical Equipment
+F028GGZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Head and Neck using Aerobic Endurance and Conditioning Equipment
+F028GYZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Head and Neck using Other Equipment
+F028GZZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Head and Neck
+F029GCZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Upper Back / Upper Extremity using Mechanical Equipment
+F029GGZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Upper Back / Upper Extremity using Aerobic Endurance and Conditioning Equipment
+F029GYZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Upper Back / Upper Extremity using Other Equipment
+F029GZZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Upper Back / Upper Extremity
+F02BGCZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Lower Back / Lower Extremity using Mechanical Equipment
+F02BGGZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Lower Back / Lower Extremity using Aerobic Endurance and Conditioning Equipment
+F02BGYZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Lower Back / Lower Extremity using Other Equipment
+F02BGZZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Lower Back / Lower Extremity
+F02C7EZ	1	Aerobic Capacity and Endurance Assessment of Respiratory System - Whole Body using Orthosis
+F02C7GZ	1	Aerobic Capacity and Endurance Assessment of Respiratory System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F02C7UZ	1	Aerobic Capacity and Endurance Assessment of Respiratory System - Whole Body using Prosthesis
+F02C7YZ	1	Aerobic Capacity and Endurance Assessment of Respiratory System - Whole Body using Other Equipment
+F02C7ZZ	1	Aerobic Capacity and Endurance Assessment of Respiratory System - Whole Body
+F02CGCZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Whole Body using Mechanical Equipment
+F02CGGZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F02CGYZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Whole Body using Other Equipment
+F02CGZZ	1	Ventilation, Respiration and Circulation Assessment of Respiratory System - Whole Body
+F02Z0EZ	1	Bathing/Showering Assessment using Orthosis
+F02Z0FZ	1	Bathing/Showering Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F02Z0UZ	1	Bathing/Showering Assessment using Prosthesis
+F02Z0ZZ	1	Bathing/Showering Assessment
+F02Z1EZ	1	Dressing Assessment using Orthosis
+F02Z1FZ	1	Dressing Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F02Z1UZ	1	Dressing Assessment using Prosthesis
+F02Z1ZZ	1	Dressing Assessment
+F02Z2YZ	1	Feeding/Eating Assessment using Other Equipment
+F02Z2ZZ	1	Feeding/Eating Assessment
+F02Z3EZ	1	Grooming/Personal Hygiene Assessment using Orthosis
+F02Z3FZ	1	Grooming/Personal Hygiene Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F02Z3UZ	1	Grooming/Personal Hygiene Assessment using Prosthesis
+F02Z3ZZ	1	Grooming/Personal Hygiene Assessment
+F02Z4EZ	1	Home Management Assessment using Orthosis
+F02Z4FZ	1	Home Management Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F02Z4UZ	1	Home Management Assessment using Prosthesis
+F02Z4ZZ	1	Home Management Assessment
+F02Z5KZ	1	Perceptual Processing Assessment using Audiovisual Equipment
+F02Z5MZ	1	Perceptual Processing Assessment using Augmentative / Alternative Communication Equipment
+F02Z5NZ	1	Perceptual Processing Assessment using Biosensory Feedback Equipment
+F02Z5PZ	1	Perceptual Processing Assessment using Computer
+F02Z5QZ	1	Perceptual Processing Assessment using Speech Analysis Equipment
+F02Z5SZ	1	Perceptual Processing Assessment using Voice Analysis Equipment
+F02Z5YZ	1	Perceptual Processing Assessment using Other Equipment
+F02Z5ZZ	1	Perceptual Processing Assessment
+F02Z6ZZ	1	Psychosocial Skills Assessment
+F02Z8YZ	1	Anthropometric Characteristics Assessment using Other Equipment
+F02Z8ZZ	1	Anthropometric Characteristics Assessment
+F02ZBEZ	1	Environmental, Home and Work Barriers Assessment using Orthosis
+F02ZBFZ	1	Environmental, Home and Work Barriers Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F02ZBUZ	1	Environmental, Home and Work Barriers Assessment using Prosthesis
+F02ZBYZ	1	Environmental, Home and Work Barriers Assessment using Other Equipment
+F02ZBZZ	1	Environmental, Home and Work Barriers Assessment
+F02ZCEZ	1	Ergonomics and Body Mechanics Assessment using Orthosis
+F02ZCFZ	1	Ergonomics and Body Mechanics Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F02ZCUZ	1	Ergonomics and Body Mechanics Assessment using Prosthesis
+F02ZCYZ	1	Ergonomics and Body Mechanics Assessment using Other Equipment
+F02ZCZZ	1	Ergonomics and Body Mechanics Assessment
+F02ZFYZ	1	Pain Assessment using Other Equipment
+F02ZFZZ	1	Pain Assessment
+F02ZHEZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Assessment using Orthosis
+F02ZHFZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Assessment using Assistive, Adaptive, Supportive or Protective Equipment
+F02ZHGZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Assessment using Aerobic Endurance and Conditioning Equipment
+F02ZHUZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Assessment using Prosthesis
+F02ZHYZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Assessment using Other Equipment
+F02ZHZZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Assessment
+F06	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Speech Treatment
+F0636KZ	1	Communicative/Cognitive Integration Skills Treatment of Neurological System - Whole Body using Audiovisual Equipment
+F0636MZ	1	Communicative/Cognitive Integration Skills Treatment of Neurological System - Whole Body using Augmentative / Alternative Communication Equipment
+F0636PZ	1	Communicative/Cognitive Integration Skills Treatment of Neurological System - Whole Body using Computer
+F0636YZ	1	Communicative/Cognitive Integration Skills Treatment of Neurological System - Whole Body using Other Equipment
+F0636ZZ	1	Communicative/Cognitive Integration Skills Treatment of Neurological System - Whole Body
+F06Z0KZ	1	Nonspoken Language Treatment using Audiovisual Equipment
+F06Z0MZ	1	Nonspoken Language Treatment using Augmentative / Alternative Communication Equipment
+F06Z0PZ	1	Nonspoken Language Treatment using Computer
+F06Z0YZ	1	Nonspoken Language Treatment using Other Equipment
+F06Z0ZZ	1	Nonspoken Language Treatment
+F06Z1KZ	1	Speech-Language Pathology and Related Disorders Counseling Treatment using Audiovisual Equipment
+F06Z1ZZ	1	Speech-Language Pathology and Related Disorders Counseling Treatment
+F06Z2KZ	1	Speech-Language Pathology and Related Disorders Prevention Treatment using Audiovisual Equipment
+F06Z2ZZ	1	Speech-Language Pathology and Related Disorders Prevention Treatment
+F06Z3KZ	1	Aphasia Treatment using Audiovisual Equipment
+F06Z3MZ	1	Aphasia Treatment using Augmentative / Alternative Communication Equipment
+F06Z3PZ	1	Aphasia Treatment using Computer
+F06Z3YZ	1	Aphasia Treatment using Other Equipment
+F06Z3ZZ	1	Aphasia Treatment
+F06Z4KZ	1	Articulation/Phonology Treatment using Audiovisual Equipment
+F06Z4PZ	1	Articulation/Phonology Treatment using Computer
+F06Z4QZ	1	Articulation/Phonology Treatment using Speech Analysis Equipment
+F06Z4TZ	1	Articulation/Phonology Treatment using Aerodynamic Function Equipment
+F06Z4YZ	1	Articulation/Phonology Treatment using Other Equipment
+F06Z4ZZ	1	Articulation/Phonology Treatment
+F06Z5KZ	1	Aural Rehabilitation Treatment using Audiovisual Equipment
+F06Z5LZ	1	Aural Rehabilitation Treatment using Assistive Listening Equipment
+F06Z5MZ	1	Aural Rehabilitation Treatment using Augmentative / Alternative Communication Equipment
+F06Z5NZ	1	Aural Rehabilitation Treatment using Biosensory Feedback Equipment
+F06Z5PZ	1	Aural Rehabilitation Treatment using Computer
+F06Z5QZ	1	Aural Rehabilitation Treatment using Speech Analysis Equipment
+F06Z5SZ	1	Aural Rehabilitation Treatment using Voice Analysis Equipment
+F06Z5YZ	1	Aural Rehabilitation Treatment using Other Equipment
+F06Z5ZZ	1	Aural Rehabilitation Treatment
+F06Z6KZ	1	Communicative/Cognitive Integration Skills Treatment using Audiovisual Equipment
+F06Z6MZ	1	Communicative/Cognitive Integration Skills Treatment using Augmentative / Alternative Communication Equipment
+F06Z6PZ	1	Communicative/Cognitive Integration Skills Treatment using Computer
+F06Z6YZ	1	Communicative/Cognitive Integration Skills Treatment using Other Equipment
+F06Z6ZZ	1	Communicative/Cognitive Integration Skills Treatment
+F06Z74Z	1	Fluency Treatment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F06Z7KZ	1	Fluency Treatment using Audiovisual Equipment
+F06Z7NZ	1	Fluency Treatment using Biosensory Feedback Equipment
+F06Z7QZ	1	Fluency Treatment using Speech Analysis Equipment
+F06Z7SZ	1	Fluency Treatment using Voice Analysis Equipment
+F06Z7TZ	1	Fluency Treatment using Aerodynamic Function Equipment
+F06Z7YZ	1	Fluency Treatment using Other Equipment
+F06Z7ZZ	1	Fluency Treatment
+F06Z8KZ	1	Motor Speech Treatment using Audiovisual Equipment
+F06Z8NZ	1	Motor Speech Treatment using Biosensory Feedback Equipment
+F06Z8PZ	1	Motor Speech Treatment using Computer
+F06Z8QZ	1	Motor Speech Treatment using Speech Analysis Equipment
+F06Z8SZ	1	Motor Speech Treatment using Voice Analysis Equipment
+F06Z8TZ	1	Motor Speech Treatment using Aerodynamic Function Equipment
+F06Z8YZ	1	Motor Speech Treatment using Other Equipment
+F06Z8ZZ	1	Motor Speech Treatment
+F06Z9KZ	1	Orofacial Myofunctional Treatment using Audiovisual Equipment
+F06Z9PZ	1	Orofacial Myofunctional Treatment using Computer
+F06Z9YZ	1	Orofacial Myofunctional Treatment using Other Equipment
+F06Z9ZZ	1	Orofacial Myofunctional Treatment
+F06ZBKZ	1	Receptive/Expressive Language Treatment using Audiovisual Equipment
+F06ZBLZ	1	Receptive/Expressive Language Treatment using Assistive Listening Equipment
+F06ZBMZ	1	Receptive/Expressive Language Treatment using Augmentative / Alternative Communication Equipment
+F06ZBPZ	1	Receptive/Expressive Language Treatment using Computer
+F06ZBYZ	1	Receptive/Expressive Language Treatment using Other Equipment
+F06ZBZZ	1	Receptive/Expressive Language Treatment
+F06ZCKZ	1	Voice Treatment using Audiovisual Equipment
+F06ZCNZ	1	Voice Treatment using Biosensory Feedback Equipment
+F06ZCPZ	1	Voice Treatment using Computer
+F06ZCSZ	1	Voice Treatment using Voice Analysis Equipment
+F06ZCTZ	1	Voice Treatment using Aerodynamic Function Equipment
+F06ZCVZ	1	Voice Treatment using Speech Prosthesis
+F06ZCYZ	1	Voice Treatment using Other Equipment
+F06ZCZZ	1	Voice Treatment
+F06ZDMZ	1	Swallowing Dysfunction Treatment using Augmentative / Alternative Communication Equipment
+F06ZDTZ	1	Swallowing Dysfunction Treatment using Aerodynamic Function Equipment
+F06ZDVZ	1	Swallowing Dysfunction Treatment using Speech Prosthesis
+F06ZDYZ	1	Swallowing Dysfunction Treatment using Other Equipment
+F06ZDZZ	1	Swallowing Dysfunction Treatment
+F07	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Motor Treatment
+F0700EZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Head and Neck using Orthosis
+F0700FZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F0700UZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Head and Neck using Prosthesis
+F0700YZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Head and Neck using Other Equipment
+F0700ZZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Head and Neck
+F0701EZ	1	Muscle Performance Treatment of Neurological System - Head and Neck using Orthosis
+F0701FZ	1	Muscle Performance Treatment of Neurological System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F0701UZ	1	Muscle Performance Treatment of Neurological System - Head and Neck using Prosthesis
+F0701YZ	1	Muscle Performance Treatment of Neurological System - Head and Neck using Other Equipment
+F0701ZZ	1	Muscle Performance Treatment of Neurological System - Head and Neck
+F0702EZ	1	Coordination/Dexterity Treatment of Neurological System - Head and Neck using Orthosis
+F0702FZ	1	Coordination/Dexterity Treatment of Neurological System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F0702UZ	1	Coordination/Dexterity Treatment of Neurological System - Head and Neck using Prosthesis
+F0702YZ	1	Coordination/Dexterity Treatment of Neurological System - Head and Neck using Other Equipment
+F0702ZZ	1	Coordination/Dexterity Treatment of Neurological System - Head and Neck
+F0703EZ	1	Motor Function Treatment of Neurological System - Head and Neck using Orthosis
+F0703FZ	1	Motor Function Treatment of Neurological System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F0703UZ	1	Motor Function Treatment of Neurological System - Head and Neck using Prosthesis
+F0703YZ	1	Motor Function Treatment of Neurological System - Head and Neck using Other Equipment
+F0703ZZ	1	Motor Function Treatment of Neurological System - Head and Neck
+F0706BZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Physical Agents
+F0706CZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Mechanical Equipment
+F0706DZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Electrotherapeutic Equipment
+F0706EZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Orthosis
+F0706FZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F0706GZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Aerobic Endurance and Conditioning Equipment
+F0706HZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Mechanical or Electromechanical Equipment
+F0706UZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Prosthesis
+F0706YZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck using Other Equipment
+F0706ZZ	1	Therapeutic Exercise Treatment of Neurological System - Head and Neck
+F0707ZZ	1	Manual Therapy Techniques Treatment of Neurological System - Head and Neck
+F070YD1	1	Electrotherapeutic Treatment of Neurological System - Head and Neck using Transcutaneous Spinal Cord Stimulation
+F0710EZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Upper Back / Upper Extremity using Orthosis
+F0710FZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0710UZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Upper Back / Upper Extremity using Prosthesis
+F0710YZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F0710ZZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Upper Back / Upper Extremity
+F0711EZ	1	Muscle Performance Treatment of Neurological System - Upper Back / Upper Extremity using Orthosis
+F0711FZ	1	Muscle Performance Treatment of Neurological System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0711UZ	1	Muscle Performance Treatment of Neurological System - Upper Back / Upper Extremity using Prosthesis
+F0711YZ	1	Muscle Performance Treatment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F0711ZZ	1	Muscle Performance Treatment of Neurological System - Upper Back / Upper Extremity
+F0712EZ	1	Coordination/Dexterity Treatment of Neurological System - Upper Back / Upper Extremity using Orthosis
+F0712FZ	1	Coordination/Dexterity Treatment of Neurological System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0712UZ	1	Coordination/Dexterity Treatment of Neurological System - Upper Back / Upper Extremity using Prosthesis
+F0712YZ	1	Coordination/Dexterity Treatment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F0712ZZ	1	Coordination/Dexterity Treatment of Neurological System - Upper Back / Upper Extremity
+F0713EZ	1	Motor Function Treatment of Neurological System - Upper Back / Upper Extremity using Orthosis
+F0713FZ	1	Motor Function Treatment of Neurological System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0713UZ	1	Motor Function Treatment of Neurological System - Upper Back / Upper Extremity using Prosthesis
+F0713YZ	1	Motor Function Treatment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F0713ZZ	1	Motor Function Treatment of Neurological System - Upper Back / Upper Extremity
+F0716BZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Physical Agents
+F0716CZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Mechanical Equipment
+F0716DZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Electrotherapeutic Equipment
+F0716EZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Orthosis
+F0716FZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0716GZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Aerobic Endurance and Conditioning Equipment
+F0716HZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Mechanical or Electromechanical Equipment
+F0716UZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Prosthesis
+F0716YZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity using Other Equipment
+F0716ZZ	1	Therapeutic Exercise Treatment of Neurological System - Upper Back / Upper Extremity
+F0717ZZ	1	Manual Therapy Techniques Treatment of Neurological System - Upper Back / Upper Extremity
+F071YD1	1	Electrotherapeutic Treatment of Neurological System - Upper Back / Upper Extremity using Transcutaneous Spinal Cord Stimulation
+F0720EZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Lower Back / Lower Extremity using Orthosis
+F0720FZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0720UZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Lower Back / Lower Extremity using Prosthesis
+F0720YZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F0720ZZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Lower Back / Lower Extremity
+F0721EZ	1	Muscle Performance Treatment of Neurological System - Lower Back / Lower Extremity using Orthosis
+F0721FZ	1	Muscle Performance Treatment of Neurological System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0721UZ	1	Muscle Performance Treatment of Neurological System - Lower Back / Lower Extremity using Prosthesis
+F0721YZ	1	Muscle Performance Treatment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F0721ZZ	1	Muscle Performance Treatment of Neurological System - Lower Back / Lower Extremity
+F0722EZ	1	Coordination/Dexterity Treatment of Neurological System - Lower Back / Lower Extremity using Orthosis
+F0722FZ	1	Coordination/Dexterity Treatment of Neurological System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0722UZ	1	Coordination/Dexterity Treatment of Neurological System - Lower Back / Lower Extremity using Prosthesis
+F0722YZ	1	Coordination/Dexterity Treatment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F0722ZZ	1	Coordination/Dexterity Treatment of Neurological System - Lower Back / Lower Extremity
+F0723EZ	1	Motor Function Treatment of Neurological System - Lower Back / Lower Extremity using Orthosis
+F0723FZ	1	Motor Function Treatment of Neurological System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0723UZ	1	Motor Function Treatment of Neurological System - Lower Back / Lower Extremity using Prosthesis
+F0723YZ	1	Motor Function Treatment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F0723ZZ	1	Motor Function Treatment of Neurological System - Lower Back / Lower Extremity
+F0726BZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Physical Agents
+F0726CZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Mechanical Equipment
+F0726DZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Electrotherapeutic Equipment
+F0726EZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Orthosis
+F0726FZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0726GZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Aerobic Endurance and Conditioning Equipment
+F0726HZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Mechanical or Electromechanical Equipment
+F0726UZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Prosthesis
+F0726YZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity using Other Equipment
+F0726ZZ	1	Therapeutic Exercise Treatment of Neurological System - Lower Back / Lower Extremity
+F0727ZZ	1	Manual Therapy Techniques Treatment of Neurological System - Lower Back / Lower Extremity
+F072YD1	1	Electrotherapeutic Treatment of Neurological System - Lower Back / Lower Extremity using Transcutaneous Spinal Cord Stimulation
+F0730EZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Whole Body using Orthosis
+F0730FZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0730UZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Whole Body using Prosthesis
+F0730YZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Whole Body using Other Equipment
+F0730ZZ	1	Range of Motion and Joint Mobility Treatment of Neurological System - Whole Body
+F0731EZ	1	Muscle Performance Treatment of Neurological System - Whole Body using Orthosis
+F0731FZ	1	Muscle Performance Treatment of Neurological System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0731UZ	1	Muscle Performance Treatment of Neurological System - Whole Body using Prosthesis
+F0731YZ	1	Muscle Performance Treatment of Neurological System - Whole Body using Other Equipment
+F0731ZZ	1	Muscle Performance Treatment of Neurological System - Whole Body
+F0732EZ	1	Coordination/Dexterity Treatment of Neurological System - Whole Body using Orthosis
+F0732FZ	1	Coordination/Dexterity Treatment of Neurological System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0732UZ	1	Coordination/Dexterity Treatment of Neurological System - Whole Body using Prosthesis
+F0732YZ	1	Coordination/Dexterity Treatment of Neurological System - Whole Body using Other Equipment
+F0732ZZ	1	Coordination/Dexterity Treatment of Neurological System - Whole Body
+F0733EZ	1	Motor Function Treatment of Neurological System - Whole Body using Orthosis
+F0733FZ	1	Motor Function Treatment of Neurological System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0733UZ	1	Motor Function Treatment of Neurological System - Whole Body using Prosthesis
+F0733YZ	1	Motor Function Treatment of Neurological System - Whole Body using Other Equipment
+F0733ZZ	1	Motor Function Treatment of Neurological System - Whole Body
+F0736BZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Physical Agents
+F0736CZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Mechanical Equipment
+F0736DZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Electrotherapeutic Equipment
+F0736EZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Orthosis
+F0736FZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0736GZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F0736HZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Mechanical or Electromechanical Equipment
+F0736UZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Prosthesis
+F0736YZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body using Other Equipment
+F0736ZZ	1	Therapeutic Exercise Treatment of Neurological System - Whole Body
+F0737ZZ	1	Manual Therapy Techniques Treatment of Neurological System - Whole Body
+F0746BZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Physical Agents
+F0746CZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Mechanical Equipment
+F0746DZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Electrotherapeutic Equipment
+F0746EZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Orthosis
+F0746FZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F0746GZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Aerobic Endurance and Conditioning Equipment
+F0746HZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Mechanical or Electromechanical Equipment
+F0746UZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Prosthesis
+F0746YZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck using Other Equipment
+F0746ZZ	1	Therapeutic Exercise Treatment of Circulatory System - Head and Neck
+F0756BZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Physical Agents
+F0756CZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Mechanical Equipment
+F0756DZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Electrotherapeutic Equipment
+F0756EZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Orthosis
+F0756FZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0756GZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Aerobic Endurance and Conditioning Equipment
+F0756HZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Mechanical or Electromechanical Equipment
+F0756UZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Prosthesis
+F0756YZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity using Other Equipment
+F0756ZZ	1	Therapeutic Exercise Treatment of Circulatory System - Upper Back / Upper Extremity
+F0766BZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Physical Agents
+F0766CZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Mechanical Equipment
+F0766DZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Electrotherapeutic Equipment
+F0766EZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Orthosis
+F0766FZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0766GZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Aerobic Endurance and Conditioning Equipment
+F0766HZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Mechanical or Electromechanical Equipment
+F0766UZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Prosthesis
+F0766YZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity using Other Equipment
+F0766ZZ	1	Therapeutic Exercise Treatment of Circulatory System - Lower Back / Lower Extremity
+F0776BZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Physical Agents
+F0776CZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Mechanical Equipment
+F0776DZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Electrotherapeutic Equipment
+F0776EZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Orthosis
+F0776FZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0776GZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F0776HZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Mechanical or Electromechanical Equipment
+F0776UZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Prosthesis
+F0776YZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body using Other Equipment
+F0776ZZ	1	Therapeutic Exercise Treatment of Circulatory System - Whole Body
+F0786BZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Physical Agents
+F0786CZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Mechanical Equipment
+F0786DZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Electrotherapeutic Equipment
+F0786EZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Orthosis
+F0786FZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F0786GZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Aerobic Endurance and Conditioning Equipment
+F0786HZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Mechanical or Electromechanical Equipment
+F0786UZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Prosthesis
+F0786YZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck using Other Equipment
+F0786ZZ	1	Therapeutic Exercise Treatment of Respiratory System - Head and Neck
+F0796BZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Physical Agents
+F0796CZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Mechanical Equipment
+F0796DZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Electrotherapeutic Equipment
+F0796EZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Orthosis
+F0796FZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F0796GZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Aerobic Endurance and Conditioning Equipment
+F0796HZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Mechanical or Electromechanical Equipment
+F0796UZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Prosthesis
+F0796YZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity using Other Equipment
+F0796ZZ	1	Therapeutic Exercise Treatment of Respiratory System - Upper Back / Upper Extremity
+F07B6BZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Physical Agents
+F07B6CZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Mechanical Equipment
+F07B6DZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Electrotherapeutic Equipment
+F07B6EZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Orthosis
+F07B6FZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07B6GZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Aerobic Endurance and Conditioning Equipment
+F07B6HZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Mechanical or Electromechanical Equipment
+F07B6UZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Prosthesis
+F07B6YZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity using Other Equipment
+F07B6ZZ	1	Therapeutic Exercise Treatment of Respiratory System - Lower Back / Lower Extremity
+F07C6BZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Physical Agents
+F07C6CZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Mechanical Equipment
+F07C6DZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Electrotherapeutic Equipment
+F07C6EZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Orthosis
+F07C6FZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07C6GZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F07C6HZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Mechanical or Electromechanical Equipment
+F07C6UZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Prosthesis
+F07C6YZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body using Other Equipment
+F07C6ZZ	1	Therapeutic Exercise Treatment of Respiratory System - Whole Body
+F07D0EZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Head and Neck using Orthosis
+F07D0FZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07D0UZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Head and Neck using Prosthesis
+F07D0YZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Head and Neck using Other Equipment
+F07D0ZZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Head and Neck
+F07D1EZ	1	Muscle Performance Treatment of Integumentary System - Head and Neck using Orthosis
+F07D1FZ	1	Muscle Performance Treatment of Integumentary System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07D1UZ	1	Muscle Performance Treatment of Integumentary System - Head and Neck using Prosthesis
+F07D1YZ	1	Muscle Performance Treatment of Integumentary System - Head and Neck using Other Equipment
+F07D1ZZ	1	Muscle Performance Treatment of Integumentary System - Head and Neck
+F07D2EZ	1	Coordination/Dexterity Treatment of Integumentary System - Head and Neck using Orthosis
+F07D2FZ	1	Coordination/Dexterity Treatment of Integumentary System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07D2UZ	1	Coordination/Dexterity Treatment of Integumentary System - Head and Neck using Prosthesis
+F07D2YZ	1	Coordination/Dexterity Treatment of Integumentary System - Head and Neck using Other Equipment
+F07D2ZZ	1	Coordination/Dexterity Treatment of Integumentary System - Head and Neck
+F07D3EZ	1	Motor Function Treatment of Integumentary System - Head and Neck using Orthosis
+F07D3FZ	1	Motor Function Treatment of Integumentary System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07D3UZ	1	Motor Function Treatment of Integumentary System - Head and Neck using Prosthesis
+F07D3YZ	1	Motor Function Treatment of Integumentary System - Head and Neck using Other Equipment
+F07D3ZZ	1	Motor Function Treatment of Integumentary System - Head and Neck
+F07D6BZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Physical Agents
+F07D6CZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Mechanical Equipment
+F07D6DZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Electrotherapeutic Equipment
+F07D6EZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Orthosis
+F07D6FZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07D6GZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Aerobic Endurance and Conditioning Equipment
+F07D6HZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Mechanical or Electromechanical Equipment
+F07D6UZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Prosthesis
+F07D6YZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck using Other Equipment
+F07D6ZZ	1	Therapeutic Exercise Treatment of Integumentary System - Head and Neck
+F07D7ZZ	1	Manual Therapy Techniques Treatment of Integumentary System - Head and Neck
+F07DYD0	1	Electrotherapeutic Treatment of Integumentary System - Head and Neck using Microcurrent Stimulation
+F07EYD0	1	Electrotherapeutic Treatment of Integumentary System - Thorax / Abdomen using Microcurrent Stimulation
+F07F0EZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Upper Back / Upper Extremity using Orthosis
+F07F0FZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07F0UZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Upper Back / Upper Extremity using Prosthesis
+F07F0YZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F07F0ZZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Upper Back / Upper Extremity
+F07F1EZ	1	Muscle Performance Treatment of Integumentary System - Upper Back / Upper Extremity using Orthosis
+F07F1FZ	1	Muscle Performance Treatment of Integumentary System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07F1UZ	1	Muscle Performance Treatment of Integumentary System - Upper Back / Upper Extremity using Prosthesis
+F07F1YZ	1	Muscle Performance Treatment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F07F1ZZ	1	Muscle Performance Treatment of Integumentary System - Upper Back / Upper Extremity
+F07F2EZ	1	Coordination/Dexterity Treatment of Integumentary System - Upper Back / Upper Extremity using Orthosis
+F07F2FZ	1	Coordination/Dexterity Treatment of Integumentary System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07F2UZ	1	Coordination/Dexterity Treatment of Integumentary System - Upper Back / Upper Extremity using Prosthesis
+F07F2YZ	1	Coordination/Dexterity Treatment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F07F2ZZ	1	Coordination/Dexterity Treatment of Integumentary System - Upper Back / Upper Extremity
+F07F3EZ	1	Motor Function Treatment of Integumentary System - Upper Back / Upper Extremity using Orthosis
+F07F3FZ	1	Motor Function Treatment of Integumentary System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07F3UZ	1	Motor Function Treatment of Integumentary System - Upper Back / Upper Extremity using Prosthesis
+F07F3YZ	1	Motor Function Treatment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F07F3ZZ	1	Motor Function Treatment of Integumentary System - Upper Back / Upper Extremity
+F07F6BZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Physical Agents
+F07F6CZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Mechanical Equipment
+F07F6DZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Electrotherapeutic Equipment
+F07F6EZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Orthosis
+F07F6FZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07F6GZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Aerobic Endurance and Conditioning Equipment
+F07F6HZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Mechanical or Electromechanical Equipment
+F07F6UZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Prosthesis
+F07F6YZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F07F6ZZ	1	Therapeutic Exercise Treatment of Integumentary System - Upper Back / Upper Extremity
+F07F7ZZ	1	Manual Therapy Techniques Treatment of Integumentary System - Upper Back / Upper Extremity
+F07FYD0	1	Electrotherapeutic Treatment of Integumentary System - Upper Back / Upper Extremity using Microcurrent Stimulation
+F07G0EZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Lower Back / Lower Extremity using Orthosis
+F07G0FZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07G0UZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Lower Back / Lower Extremity using Prosthesis
+F07G0YZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F07G0ZZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Lower Back / Lower Extremity
+F07G1EZ	1	Muscle Performance Treatment of Integumentary System - Lower Back / Lower Extremity using Orthosis
+F07G1FZ	1	Muscle Performance Treatment of Integumentary System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07G1UZ	1	Muscle Performance Treatment of Integumentary System - Lower Back / Lower Extremity using Prosthesis
+F07G1YZ	1	Muscle Performance Treatment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F07G1ZZ	1	Muscle Performance Treatment of Integumentary System - Lower Back / Lower Extremity
+F07G2EZ	1	Coordination/Dexterity Treatment of Integumentary System - Lower Back / Lower Extremity using Orthosis
+F07G2FZ	1	Coordination/Dexterity Treatment of Integumentary System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07G2UZ	1	Coordination/Dexterity Treatment of Integumentary System - Lower Back / Lower Extremity using Prosthesis
+F07G2YZ	1	Coordination/Dexterity Treatment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F07G2ZZ	1	Coordination/Dexterity Treatment of Integumentary System - Lower Back / Lower Extremity
+F07G3EZ	1	Motor Function Treatment of Integumentary System - Lower Back / Lower Extremity using Orthosis
+F07G3FZ	1	Motor Function Treatment of Integumentary System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07G3UZ	1	Motor Function Treatment of Integumentary System - Lower Back / Lower Extremity using Prosthesis
+F07G3YZ	1	Motor Function Treatment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F07G3ZZ	1	Motor Function Treatment of Integumentary System - Lower Back / Lower Extremity
+F07G6BZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Physical Agents
+F07G6CZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Mechanical Equipment
+F07G6DZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Electrotherapeutic Equipment
+F07G6EZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Orthosis
+F07G6FZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07G6GZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Aerobic Endurance and Conditioning Equipment
+F07G6HZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Mechanical or Electromechanical Equipment
+F07G6UZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Prosthesis
+F07G6YZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F07G6ZZ	1	Therapeutic Exercise Treatment of Integumentary System - Lower Back / Lower Extremity
+F07G7ZZ	1	Manual Therapy Techniques Treatment of Integumentary System - Lower Back / Lower Extremity
+F07GYD0	1	Electrotherapeutic Treatment of Integumentary System - Lower Back / Lower Extremity using Microcurrent Stimulation
+F07H0EZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Whole Body using Orthosis
+F07H0FZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07H0UZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Whole Body using Prosthesis
+F07H0YZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Whole Body using Other Equipment
+F07H0ZZ	1	Range of Motion and Joint Mobility Treatment of Integumentary System - Whole Body
+F07H1EZ	1	Muscle Performance Treatment of Integumentary System - Whole Body using Orthosis
+F07H1FZ	1	Muscle Performance Treatment of Integumentary System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07H1UZ	1	Muscle Performance Treatment of Integumentary System - Whole Body using Prosthesis
+F07H1YZ	1	Muscle Performance Treatment of Integumentary System - Whole Body using Other Equipment
+F07H1ZZ	1	Muscle Performance Treatment of Integumentary System - Whole Body
+F07H2EZ	1	Coordination/Dexterity Treatment of Integumentary System - Whole Body using Orthosis
+F07H2FZ	1	Coordination/Dexterity Treatment of Integumentary System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07H2UZ	1	Coordination/Dexterity Treatment of Integumentary System - Whole Body using Prosthesis
+F07H2YZ	1	Coordination/Dexterity Treatment of Integumentary System - Whole Body using Other Equipment
+F07H2ZZ	1	Coordination/Dexterity Treatment of Integumentary System - Whole Body
+F07H3EZ	1	Motor Function Treatment of Integumentary System - Whole Body using Orthosis
+F07H3FZ	1	Motor Function Treatment of Integumentary System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07H3UZ	1	Motor Function Treatment of Integumentary System - Whole Body using Prosthesis
+F07H3YZ	1	Motor Function Treatment of Integumentary System - Whole Body using Other Equipment
+F07H3ZZ	1	Motor Function Treatment of Integumentary System - Whole Body
+F07H6BZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Physical Agents
+F07H6CZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Mechanical Equipment
+F07H6DZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Electrotherapeutic Equipment
+F07H6EZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Orthosis
+F07H6FZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07H6GZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F07H6HZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Mechanical or Electromechanical Equipment
+F07H6UZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Prosthesis
+F07H6YZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body using Other Equipment
+F07H6ZZ	1	Therapeutic Exercise Treatment of Integumentary System - Whole Body
+F07H7ZZ	1	Manual Therapy Techniques Treatment of Integumentary System - Whole Body
+F07HYD0	1	Electrotherapeutic Treatment of Integumentary System - Whole Body using Microcurrent Stimulation
+F07J0EZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Head and Neck using Orthosis
+F07J0FZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07J0UZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Head and Neck using Prosthesis
+F07J0YZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Head and Neck using Other Equipment
+F07J0ZZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Head and Neck
+F07J1EZ	1	Muscle Performance Treatment of Musculoskeletal System - Head and Neck using Orthosis
+F07J1FZ	1	Muscle Performance Treatment of Musculoskeletal System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07J1UZ	1	Muscle Performance Treatment of Musculoskeletal System - Head and Neck using Prosthesis
+F07J1YZ	1	Muscle Performance Treatment of Musculoskeletal System - Head and Neck using Other Equipment
+F07J1ZZ	1	Muscle Performance Treatment of Musculoskeletal System - Head and Neck
+F07J2EZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Head and Neck using Orthosis
+F07J2FZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07J2UZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Head and Neck using Prosthesis
+F07J2YZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Head and Neck using Other Equipment
+F07J2ZZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Head and Neck
+F07J3EZ	1	Motor Function Treatment of Musculoskeletal System - Head and Neck using Orthosis
+F07J3FZ	1	Motor Function Treatment of Musculoskeletal System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07J3UZ	1	Motor Function Treatment of Musculoskeletal System - Head and Neck using Prosthesis
+F07J3YZ	1	Motor Function Treatment of Musculoskeletal System - Head and Neck using Other Equipment
+F07J3ZZ	1	Motor Function Treatment of Musculoskeletal System - Head and Neck
+F07J6BZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Physical Agents
+F07J6CZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Mechanical Equipment
+F07J6DZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Electrotherapeutic Equipment
+F07J6EZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Orthosis
+F07J6FZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F07J6GZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Aerobic Endurance and Conditioning Equipment
+F07J6HZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Mechanical or Electromechanical Equipment
+F07J6UZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Prosthesis
+F07J6YZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck using Other Equipment
+F07J6ZZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Head and Neck
+F07J7ZZ	1	Manual Therapy Techniques Treatment of Musculoskeletal System - Head and Neck
+F07K0EZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Orthosis
+F07K0FZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07K0UZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Prosthesis
+F07K0YZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F07K0ZZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Upper Back / Upper Extremity
+F07K1EZ	1	Muscle Performance Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Orthosis
+F07K1FZ	1	Muscle Performance Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07K1UZ	1	Muscle Performance Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Prosthesis
+F07K1YZ	1	Muscle Performance Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F07K1ZZ	1	Muscle Performance Treatment of Musculoskeletal System - Upper Back / Upper Extremity
+F07K2EZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Orthosis
+F07K2FZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07K2UZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Prosthesis
+F07K2YZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F07K2ZZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Upper Back / Upper Extremity
+F07K3EZ	1	Motor Function Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Orthosis
+F07K3FZ	1	Motor Function Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07K3UZ	1	Motor Function Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Prosthesis
+F07K3YZ	1	Motor Function Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F07K3ZZ	1	Motor Function Treatment of Musculoskeletal System - Upper Back / Upper Extremity
+F07K6BZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Physical Agents
+F07K6CZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Mechanical Equipment
+F07K6DZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Electrotherapeutic Equipment
+F07K6EZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Orthosis
+F07K6FZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07K6GZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Aerobic Endurance and Conditioning Equipment
+F07K6HZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Mechanical or Electromechanical Equipment
+F07K6UZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Prosthesis
+F07K6YZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F07K6ZZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Upper Back / Upper Extremity
+F07K7ZZ	1	Manual Therapy Techniques Treatment of Musculoskeletal System - Upper Back / Upper Extremity
+F07L0EZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Orthosis
+F07L0FZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07L0UZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Prosthesis
+F07L0YZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F07L0ZZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Lower Back / Lower Extremity
+F07L1EZ	1	Muscle Performance Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Orthosis
+F07L1FZ	1	Muscle Performance Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07L1UZ	1	Muscle Performance Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Prosthesis
+F07L1YZ	1	Muscle Performance Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F07L1ZZ	1	Muscle Performance Treatment of Musculoskeletal System - Lower Back / Lower Extremity
+F07L2EZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Orthosis
+F07L2FZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07L2UZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Prosthesis
+F07L2YZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F07L2ZZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Lower Back / Lower Extremity
+F07L3EZ	1	Motor Function Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Orthosis
+F07L3FZ	1	Motor Function Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07L3UZ	1	Motor Function Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Prosthesis
+F07L3YZ	1	Motor Function Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F07L3ZZ	1	Motor Function Treatment of Musculoskeletal System - Lower Back / Lower Extremity
+F07L6BZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Physical Agents
+F07L6CZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Mechanical Equipment
+F07L6DZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Electrotherapeutic Equipment
+F07L6EZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Orthosis
+F07L6FZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F07L6GZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Aerobic Endurance and Conditioning Equipment
+F07L6HZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Mechanical or Electromechanical Equipment
+F07L6UZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Prosthesis
+F07L6YZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F07L6ZZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Lower Back / Lower Extremity
+F07L7ZZ	1	Manual Therapy Techniques Treatment of Musculoskeletal System - Lower Back / Lower Extremity
+F07M0EZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Whole Body using Orthosis
+F07M0FZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07M0UZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Whole Body using Prosthesis
+F07M0YZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Whole Body using Other Equipment
+F07M0ZZ	1	Range of Motion and Joint Mobility Treatment of Musculoskeletal System - Whole Body
+F07M1EZ	1	Muscle Performance Treatment of Musculoskeletal System - Whole Body using Orthosis
+F07M1FZ	1	Muscle Performance Treatment of Musculoskeletal System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07M1UZ	1	Muscle Performance Treatment of Musculoskeletal System - Whole Body using Prosthesis
+F07M1YZ	1	Muscle Performance Treatment of Musculoskeletal System - Whole Body using Other Equipment
+F07M1ZZ	1	Muscle Performance Treatment of Musculoskeletal System - Whole Body
+F07M2EZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Whole Body using Orthosis
+F07M2FZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07M2UZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Whole Body using Prosthesis
+F07M2YZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Whole Body using Other Equipment
+F07M2ZZ	1	Coordination/Dexterity Treatment of Musculoskeletal System - Whole Body
+F07M3EZ	1	Motor Function Treatment of Musculoskeletal System - Whole Body using Orthosis
+F07M3FZ	1	Motor Function Treatment of Musculoskeletal System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07M3UZ	1	Motor Function Treatment of Musculoskeletal System - Whole Body using Prosthesis
+F07M3YZ	1	Motor Function Treatment of Musculoskeletal System - Whole Body using Other Equipment
+F07M3ZZ	1	Motor Function Treatment of Musculoskeletal System - Whole Body
+F07M6BZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Physical Agents
+F07M6CZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Mechanical Equipment
+F07M6DZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Electrotherapeutic Equipment
+F07M6EZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Orthosis
+F07M6FZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F07M6GZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Aerobic Endurance and Conditioning Equipment
+F07M6HZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Mechanical or Electromechanical Equipment
+F07M6UZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Prosthesis
+F07M6YZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body using Other Equipment
+F07M6ZZ	1	Therapeutic Exercise Treatment of Musculoskeletal System - Whole Body
+F07M7ZZ	1	Manual Therapy Techniques Treatment of Musculoskeletal System - Whole Body
+F07N1EZ	1	Muscle Performance Treatment of Genitourinary System using Orthosis
+F07N1FZ	1	Muscle Performance Treatment of Genitourinary System using Assistive, Adaptive, Supportive or Protective Equipment
+F07N1UZ	1	Muscle Performance Treatment of Genitourinary System using Prosthesis
+F07N1YZ	1	Muscle Performance Treatment of Genitourinary System using Other Equipment
+F07N1ZZ	1	Muscle Performance Treatment of Genitourinary System
+F07N6BZ	1	Therapeutic Exercise Treatment of Genitourinary System using Physical Agents
+F07N6CZ	1	Therapeutic Exercise Treatment of Genitourinary System using Mechanical Equipment
+F07N6DZ	1	Therapeutic Exercise Treatment of Genitourinary System using Electrotherapeutic Equipment
+F07N6EZ	1	Therapeutic Exercise Treatment of Genitourinary System using Orthosis
+F07N6FZ	1	Therapeutic Exercise Treatment of Genitourinary System using Assistive, Adaptive, Supportive or Protective Equipment
+F07N6GZ	1	Therapeutic Exercise Treatment of Genitourinary System using Aerobic Endurance and Conditioning Equipment
+F07N6HZ	1	Therapeutic Exercise Treatment of Genitourinary System using Mechanical or Electromechanical Equipment
+F07N6UZ	1	Therapeutic Exercise Treatment of Genitourinary System using Prosthesis
+F07N6YZ	1	Therapeutic Exercise Treatment of Genitourinary System using Other Equipment
+F07N6ZZ	1	Therapeutic Exercise Treatment of Genitourinary System
+F07Z4DZ	1	Wheelchair Mobility Treatment using Electrotherapeutic Equipment
+F07Z4EZ	1	Wheelchair Mobility Treatment using Orthosis
+F07Z4FZ	1	Wheelchair Mobility Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F07Z4UZ	1	Wheelchair Mobility Treatment using Prosthesis
+F07Z4YZ	1	Wheelchair Mobility Treatment using Other Equipment
+F07Z4ZZ	1	Wheelchair Mobility Treatment
+F07Z5CZ	1	Bed Mobility Treatment using Mechanical Equipment
+F07Z5EZ	1	Bed Mobility Treatment using Orthosis
+F07Z5FZ	1	Bed Mobility Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F07Z5UZ	1	Bed Mobility Treatment using Prosthesis
+F07Z5YZ	1	Bed Mobility Treatment using Other Equipment
+F07Z5ZZ	1	Bed Mobility Treatment
+F07Z8CZ	1	Transfer Training Treatment using Mechanical Equipment
+F07Z8DZ	1	Transfer Training Treatment using Electrotherapeutic Equipment
+F07Z8EZ	1	Transfer Training Treatment using Orthosis
+F07Z8FZ	1	Transfer Training Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F07Z8UZ	1	Transfer Training Treatment using Prosthesis
+F07Z8YZ	1	Transfer Training Treatment using Other Equipment
+F07Z8ZZ	1	Transfer Training Treatment
+F07Z9CZ	1	Gait Training/Functional Ambulation Treatment using Mechanical Equipment
+F07Z9DZ	1	Gait Training/Functional Ambulation Treatment using Electrotherapeutic Equipment
+F07Z9EZ	1	Gait Training/Functional Ambulation Treatment using Orthosis
+F07Z9FZ	1	Gait Training/Functional Ambulation Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F07Z9GZ	1	Gait Training/Functional Ambulation Treatment using Aerobic Endurance and Conditioning Equipment
+F07Z9UZ	1	Gait Training/Functional Ambulation Treatment using Prosthesis
+F07Z9YZ	1	Gait Training/Functional Ambulation Treatment using Other Equipment
+F07Z9ZZ	1	Gait Training/Functional Ambulation Treatment
+F08	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Activities of Daily Living Treatment
+F08D5AZ	1	Wound Management Treatment of Integumentary System - Head and Neck using Negative Pressure Therapy
+F08D5BZ	1	Wound Management Treatment of Integumentary System - Head and Neck using Physical Agents
+F08D5CZ	1	Wound Management Treatment of Integumentary System - Head and Neck using Mechanical Equipment
+F08D5DZ	1	Wound Management Treatment of Integumentary System - Head and Neck using Electrotherapeutic Equipment
+F08D5EZ	1	Wound Management Treatment of Integumentary System - Head and Neck using Orthosis
+F08D5FZ	1	Wound Management Treatment of Integumentary System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F08D5UZ	1	Wound Management Treatment of Integumentary System - Head and Neck using Prosthesis
+F08D5YZ	1	Wound Management Treatment of Integumentary System - Head and Neck using Other Equipment
+F08D5ZZ	1	Wound Management Treatment of Integumentary System - Head and Neck
+F08E5AZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen using Negative Pressure Therapy
+F08E5BZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen using Physical Agents
+F08E5CZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen using Mechanical Equipment
+F08E5DZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen using Electrotherapeutic Equipment
+F08E5EZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen using Orthosis
+F08E5FZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen using Assistive, Adaptive, Supportive or Protective Equipment
+F08E5UZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen using Prosthesis
+F08E5YZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen using Other Equipment
+F08E5ZZ	1	Wound Management Treatment of Integumentary System - Thorax / Abdomen
+F08F5AZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity using Negative Pressure Therapy
+F08F5BZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity using Physical Agents
+F08F5CZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity using Mechanical Equipment
+F08F5DZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity using Electrotherapeutic Equipment
+F08F5EZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity using Orthosis
+F08F5FZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F08F5UZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity using Prosthesis
+F08F5YZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity using Other Equipment
+F08F5ZZ	1	Wound Management Treatment of Integumentary System - Upper Back / Upper Extremity
+F08G5AZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity using Negative Pressure Therapy
+F08G5BZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity using Physical Agents
+F08G5CZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity using Mechanical Equipment
+F08G5DZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity using Electrotherapeutic Equipment
+F08G5EZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity using Orthosis
+F08G5FZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F08G5UZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity using Prosthesis
+F08G5YZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity using Other Equipment
+F08G5ZZ	1	Wound Management Treatment of Integumentary System - Lower Back / Lower Extremity
+F08H5AZ	1	Wound Management Treatment of Integumentary System - Whole Body using Negative Pressure Therapy
+F08H5BZ	1	Wound Management Treatment of Integumentary System - Whole Body using Physical Agents
+F08H5CZ	1	Wound Management Treatment of Integumentary System - Whole Body using Mechanical Equipment
+F08H5DZ	1	Wound Management Treatment of Integumentary System - Whole Body using Electrotherapeutic Equipment
+F08H5EZ	1	Wound Management Treatment of Integumentary System - Whole Body using Orthosis
+F08H5FZ	1	Wound Management Treatment of Integumentary System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F08H5UZ	1	Wound Management Treatment of Integumentary System - Whole Body using Prosthesis
+F08H5YZ	1	Wound Management Treatment of Integumentary System - Whole Body using Other Equipment
+F08H5ZZ	1	Wound Management Treatment of Integumentary System - Whole Body
+F08J5AZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck using Negative Pressure Therapy
+F08J5BZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck using Physical Agents
+F08J5CZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck using Mechanical Equipment
+F08J5DZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck using Electrotherapeutic Equipment
+F08J5EZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck using Orthosis
+F08J5FZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck using Assistive, Adaptive, Supportive or Protective Equipment
+F08J5UZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck using Prosthesis
+F08J5YZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck using Other Equipment
+F08J5ZZ	1	Wound Management Treatment of Musculoskeletal System - Head and Neck
+F08K5AZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Negative Pressure Therapy
+F08K5BZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Physical Agents
+F08K5CZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Mechanical Equipment
+F08K5DZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Electrotherapeutic Equipment
+F08K5EZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Orthosis
+F08K5FZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F08K5UZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Prosthesis
+F08K5YZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity using Other Equipment
+F08K5ZZ	1	Wound Management Treatment of Musculoskeletal System - Upper Back / Upper Extremity
+F08L5AZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Negative Pressure Therapy
+F08L5BZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Physical Agents
+F08L5CZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Mechanical Equipment
+F08L5DZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Electrotherapeutic Equipment
+F08L5EZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Orthosis
+F08L5FZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Assistive, Adaptive, Supportive or Protective Equipment
+F08L5UZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Prosthesis
+F08L5YZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity using Other Equipment
+F08L5ZZ	1	Wound Management Treatment of Musculoskeletal System - Lower Back / Lower Extremity
+F08M5AZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body using Negative Pressure Therapy
+F08M5BZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body using Physical Agents
+F08M5CZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body using Mechanical Equipment
+F08M5DZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body using Electrotherapeutic Equipment
+F08M5EZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body using Orthosis
+F08M5FZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F08M5UZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body using Prosthesis
+F08M5YZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body using Other Equipment
+F08M5ZZ	1	Wound Management Treatment of Musculoskeletal System - Whole Body
+F08P5AZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen using Negative Pressure Therapy
+F08P5BZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen using Physical Agents
+F08P5CZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen using Mechanical Equipment
+F08P5DZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen using Electrotherapeutic Equipment
+F08P5EZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen using Orthosis
+F08P5FZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen using Assistive, Adaptive, Supportive or Protective Equipment
+F08P5UZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen using Prosthesis
+F08P5YZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen using Other Equipment
+F08P5ZZ	1	Wound Management Treatment of Musculoskeletal System - Thorax / Abdomen
+F08Z0EZ	1	Bathing/Showering Techniques Treatment using Orthosis
+F08Z0FZ	1	Bathing/Showering Techniques Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F08Z0UZ	1	Bathing/Showering Techniques Treatment using Prosthesis
+F08Z0YZ	1	Bathing/Showering Techniques Treatment using Other Equipment
+F08Z0ZZ	1	Bathing/Showering Techniques Treatment
+F08Z1EZ	1	Dressing Techniques Treatment using Orthosis
+F08Z1FZ	1	Dressing Techniques Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F08Z1UZ	1	Dressing Techniques Treatment using Prosthesis
+F08Z1YZ	1	Dressing Techniques Treatment using Other Equipment
+F08Z1ZZ	1	Dressing Techniques Treatment
+F08Z2EZ	1	Grooming/Personal Hygiene Treatment using Orthosis
+F08Z2FZ	1	Grooming/Personal Hygiene Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F08Z2UZ	1	Grooming/Personal Hygiene Treatment using Prosthesis
+F08Z2YZ	1	Grooming/Personal Hygiene Treatment using Other Equipment
+F08Z2ZZ	1	Grooming/Personal Hygiene Treatment
+F08Z3CZ	1	Feeding/Eating Treatment using Mechanical Equipment
+F08Z3DZ	1	Feeding/Eating Treatment using Electrotherapeutic Equipment
+F08Z3EZ	1	Feeding/Eating Treatment using Orthosis
+F08Z3FZ	1	Feeding/Eating Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F08Z3UZ	1	Feeding/Eating Treatment using Prosthesis
+F08Z3YZ	1	Feeding/Eating Treatment using Other Equipment
+F08Z3ZZ	1	Feeding/Eating Treatment
+F08Z4DZ	1	Home Management Treatment using Electrotherapeutic Equipment
+F08Z4EZ	1	Home Management Treatment using Orthosis
+F08Z4FZ	1	Home Management Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F08Z4UZ	1	Home Management Treatment using Prosthesis
+F08Z4YZ	1	Home Management Treatment using Other Equipment
+F08Z4ZZ	1	Home Management Treatment
+F08Z6ZZ	1	Psychosocial Skills Treatment
+F08Z7BZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment using Physical Agents
+F08Z7CZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment using Mechanical Equipment
+F08Z7DZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment using Electrotherapeutic Equipment
+F08Z7EZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment using Orthosis
+F08Z7FZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment using Assistive, Adaptive, Supportive or Protective Equipment
+F08Z7GZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment using Aerobic Endurance and Conditioning Equipment
+F08Z7UZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment using Prosthesis
+F08Z7YZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment using Other Equipment
+F08Z7ZZ	1	Vocational Activities and Functional Community or Work Reintegration Skills Treatment
+F09	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Hearing Treatment
+F09Z0KZ	1	Hearing and Related Disorders Counseling Treatment using Audiovisual Equipment
+F09Z0ZZ	1	Hearing and Related Disorders Counseling Treatment
+F09Z1KZ	1	Hearing and Related Disorders Prevention Treatment using Audiovisual Equipment
+F09Z1ZZ	1	Hearing and Related Disorders Prevention Treatment
+F09Z2KZ	1	Auditory Processing Treatment using Audiovisual Equipment
+F09Z2LZ	1	Auditory Processing Treatment using Assistive Listening Equipment
+F09Z2PZ	1	Auditory Processing Treatment using Computer
+F09Z2YZ	1	Auditory Processing Treatment using Other Equipment
+F09Z2ZZ	1	Auditory Processing Treatment
+F09Z3XZ	1	Cerumen Management Treatment using Cerumen Management Equipment
+F09Z3ZZ	1	Cerumen Management Treatment
+F0B	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Cochlear Implant Treatment
+F0BZ01Z	1	Cochlear Implant Rehabilitation Treatment using Audiometer
+F0BZ02Z	1	Cochlear Implant Rehabilitation Treatment using Sound Field / Booth
+F0BZ09Z	1	Cochlear Implant Rehabilitation Treatment using Cochlear Implant Equipment
+F0BZ0KZ	1	Cochlear Implant Rehabilitation Treatment using Audiovisual Equipment
+F0BZ0PZ	1	Cochlear Implant Rehabilitation Treatment using Computer
+F0BZ0YZ	1	Cochlear Implant Rehabilitation Treatment using Other Equipment
+F0C	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Vestibular Treatment
+F0C33EZ	1	Postural Control Treatment of Neurological System - Whole Body using Orthosis
+F0C33FZ	1	Postural Control Treatment of Neurological System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0C33UZ	1	Postural Control Treatment of Neurological System - Whole Body using Prosthesis
+F0C33YZ	1	Postural Control Treatment of Neurological System - Whole Body using Other Equipment
+F0C33ZZ	1	Postural Control Treatment of Neurological System - Whole Body
+F0CH3EZ	1	Postural Control Treatment of Integumentary System - Whole Body using Orthosis
+F0CH3FZ	1	Postural Control Treatment of Integumentary System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0CH3UZ	1	Postural Control Treatment of Integumentary System - Whole Body using Prosthesis
+F0CH3YZ	1	Postural Control Treatment of Integumentary System - Whole Body using Other Equipment
+F0CH3ZZ	1	Postural Control Treatment of Integumentary System - Whole Body
+F0CM3EZ	1	Postural Control Treatment of Musculoskeletal System - Whole Body using Orthosis
+F0CM3FZ	1	Postural Control Treatment of Musculoskeletal System - Whole Body using Assistive, Adaptive, Supportive or Protective Equipment
+F0CM3UZ	1	Postural Control Treatment of Musculoskeletal System - Whole Body using Prosthesis
+F0CM3YZ	1	Postural Control Treatment of Musculoskeletal System - Whole Body using Other Equipment
+F0CM3ZZ	1	Postural Control Treatment of Musculoskeletal System - Whole Body
+F0CZ08Z	1	Vestibular Treatment using Vestibular / Balance Equipment
+F0CZ0ZZ	1	Vestibular Treatment
+F0CZ1KZ	1	Perceptual Processing Treatment using Audiovisual Equipment
+F0CZ1LZ	1	Perceptual Processing Treatment using Assistive Listening Equipment
+F0CZ1NZ	1	Perceptual Processing Treatment using Biosensory Feedback Equipment
+F0CZ1PZ	1	Perceptual Processing Treatment using Computer
+F0CZ1QZ	1	Perceptual Processing Treatment using Speech Analysis Equipment
+F0CZ1SZ	1	Perceptual Processing Treatment using Voice Analysis Equipment
+F0CZ1TZ	1	Perceptual Processing Treatment using Aerodynamic Function Equipment
+F0CZ1YZ	1	Perceptual Processing Treatment using Other Equipment
+F0CZ1ZZ	1	Perceptual Processing Treatment
+F0CZ2KZ	1	Visual Motor Integration Treatment using Audiovisual Equipment
+F0CZ2LZ	1	Visual Motor Integration Treatment using Assistive Listening Equipment
+F0CZ2NZ	1	Visual Motor Integration Treatment using Biosensory Feedback Equipment
+F0CZ2PZ	1	Visual Motor Integration Treatment using Computer
+F0CZ2QZ	1	Visual Motor Integration Treatment using Speech Analysis Equipment
+F0CZ2SZ	1	Visual Motor Integration Treatment using Voice Analysis Equipment
+F0CZ2TZ	1	Visual Motor Integration Treatment using Aerodynamic Function Equipment
+F0CZ2YZ	1	Visual Motor Integration Treatment using Other Equipment
+F0CZ2ZZ	1	Visual Motor Integration Treatment
+F0D	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Device Fitting
+F0DZ05Z	1	Tinnitus Masker Device Fitting using Hearing Aid Selection / Fitting / Test Equipment
+F0DZ0ZZ	1	Tinnitus Masker Device Fitting
+F0DZ11Z	1	Monaural Hearing Aid Device Fitting using Audiometer
+F0DZ12Z	1	Monaural Hearing Aid Device Fitting using Sound Field / Booth
+F0DZ15Z	1	Monaural Hearing Aid Device Fitting using Hearing Aid Selection / Fitting / Test Equipment
+F0DZ1KZ	1	Monaural Hearing Aid Device Fitting using Audiovisual Equipment
+F0DZ1LZ	1	Monaural Hearing Aid Device Fitting using Assistive Listening Equipment
+F0DZ1ZZ	1	Monaural Hearing Aid Device Fitting
+F0DZ21Z	1	Binaural Hearing Aid Device Fitting using Audiometer
+F0DZ22Z	1	Binaural Hearing Aid Device Fitting using Sound Field / Booth
+F0DZ25Z	1	Binaural Hearing Aid Device Fitting using Hearing Aid Selection / Fitting / Test Equipment
+F0DZ2KZ	1	Binaural Hearing Aid Device Fitting using Audiovisual Equipment
+F0DZ2LZ	1	Binaural Hearing Aid Device Fitting using Assistive Listening Equipment
+F0DZ2ZZ	1	Binaural Hearing Aid Device Fitting
+F0DZ3MZ	1	Augmentative/Alternative Communication System Device Fitting using Augmentative / Alternative Communication Equipment
+F0DZ4SZ	1	Voice Prosthetic Device Fitting using Voice Analysis Equipment
+F0DZ4VZ	1	Voice Prosthetic Device Fitting using Speech Prosthesis
+F0DZ51Z	1	Assistive Listening Device Device Fitting using Audiometer
+F0DZ52Z	1	Assistive Listening Device Device Fitting using Sound Field / Booth
+F0DZ55Z	1	Assistive Listening Device Device Fitting using Hearing Aid Selection / Fitting / Test Equipment
+F0DZ5KZ	1	Assistive Listening Device Device Fitting using Audiovisual Equipment
+F0DZ5LZ	1	Assistive Listening Device Device Fitting using Assistive Listening Equipment
+F0DZ5ZZ	1	Assistive Listening Device Device Fitting
+F0DZ6EZ	1	Dynamic Orthosis Device Fitting using Orthosis
+F0DZ6FZ	1	Dynamic Orthosis Device Fitting using Assistive, Adaptive, Supportive or Protective Equipment
+F0DZ6UZ	1	Dynamic Orthosis Device Fitting using Prosthesis
+F0DZ6ZZ	1	Dynamic Orthosis Device Fitting
+F0DZ7EZ	1	Static Orthosis Device Fitting using Orthosis
+F0DZ7FZ	1	Static Orthosis Device Fitting using Assistive, Adaptive, Supportive or Protective Equipment
+F0DZ7UZ	1	Static Orthosis Device Fitting using Prosthesis
+F0DZ7ZZ	1	Static Orthosis Device Fitting
+F0DZ8EZ	1	Prosthesis Device Fitting using Orthosis
+F0DZ8FZ	1	Prosthesis Device Fitting using Assistive, Adaptive, Supportive or Protective Equipment
+F0DZ8UZ	1	Prosthesis Device Fitting using Prosthesis
+F0DZ8ZZ	1	Prosthesis Device Fitting
+F0DZ9EZ	1	Assistive, Adaptive, Supportive or Protective Devices Device Fitting using Orthosis
+F0DZ9FZ	1	Assistive, Adaptive, Supportive or Protective Devices Device Fitting using Assistive, Adaptive, Supportive or Protective Equipment
+F0DZ9UZ	1	Assistive, Adaptive, Supportive or Protective Devices Device Fitting using Prosthesis
+F0DZ9ZZ	1	Assistive, Adaptive, Supportive or Protective Devices Device Fitting
+F0F	0	Physical Rehabilitation and Diagnostic Audiology, Rehabilitation, Caregiver Training
+F0FZ0EZ	1	Caregiver Training in Bathing/Showering Technique using Orthosis
+F0FZ0FZ	1	Caregiver Training in Bathing/Showering Technique using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ0UZ	1	Caregiver Training in Bathing/Showering Technique using Prosthesis
+F0FZ0ZZ	1	Caregiver Training in Bathing/Showering Technique
+F0FZ1EZ	1	Caregiver Training in Dressing using Orthosis
+F0FZ1FZ	1	Caregiver Training in Dressing using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ1UZ	1	Caregiver Training in Dressing using Prosthesis
+F0FZ1ZZ	1	Caregiver Training in Dressing
+F0FZ2EZ	1	Caregiver Training in Feeding and Eating using Orthosis
+F0FZ2FZ	1	Caregiver Training in Feeding and Eating using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ2UZ	1	Caregiver Training in Feeding and Eating using Prosthesis
+F0FZ2ZZ	1	Caregiver Training in Feeding and Eating
+F0FZ3EZ	1	Caregiver Training in Grooming/Personal Hygiene using Orthosis
+F0FZ3FZ	1	Caregiver Training in Grooming/Personal Hygiene using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ3UZ	1	Caregiver Training in Grooming/Personal Hygiene using Prosthesis
+F0FZ3ZZ	1	Caregiver Training in Grooming/Personal Hygiene
+F0FZ4EZ	1	Caregiver Training in Bed Mobility using Orthosis
+F0FZ4FZ	1	Caregiver Training in Bed Mobility using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ4UZ	1	Caregiver Training in Bed Mobility using Prosthesis
+F0FZ4ZZ	1	Caregiver Training in Bed Mobility
+F0FZ5EZ	1	Caregiver Training in Transfer using Orthosis
+F0FZ5FZ	1	Caregiver Training in Transfer using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ5UZ	1	Caregiver Training in Transfer using Prosthesis
+F0FZ5ZZ	1	Caregiver Training in Transfer
+F0FZ6EZ	1	Caregiver Training in Wheelchair Mobility using Orthosis
+F0FZ6FZ	1	Caregiver Training in Wheelchair Mobility using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ6UZ	1	Caregiver Training in Wheelchair Mobility using Prosthesis
+F0FZ6ZZ	1	Caregiver Training in Wheelchair Mobility
+F0FZ7EZ	1	Caregiver Training in Therapeutic Exercise using Orthosis
+F0FZ7FZ	1	Caregiver Training in Therapeutic Exercise using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ7UZ	1	Caregiver Training in Therapeutic Exercise using Prosthesis
+F0FZ7ZZ	1	Caregiver Training in Therapeutic Exercise
+F0FZ8EZ	1	Caregiver Training in Airway Clearance Techniques using Orthosis
+F0FZ8FZ	1	Caregiver Training in Airway Clearance Techniques using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ8UZ	1	Caregiver Training in Airway Clearance Techniques using Prosthesis
+F0FZ8ZZ	1	Caregiver Training in Airway Clearance Techniques
+F0FZ9EZ	1	Caregiver Training in Wound Management using Orthosis
+F0FZ9FZ	1	Caregiver Training in Wound Management using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZ9UZ	1	Caregiver Training in Wound Management using Prosthesis
+F0FZ9ZZ	1	Caregiver Training in Wound Management
+F0FZBEZ	1	Caregiver Training in Vocational Activities and Functional Community or Work Reintegration Skills using Orthosis
+F0FZBFZ	1	Caregiver Training in Vocational Activities and Functional Community or Work Reintegration Skills using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZBUZ	1	Caregiver Training in Vocational Activities and Functional Community or Work Reintegration Skills using Prosthesis
+F0FZBZZ	1	Caregiver Training in Vocational Activities and Functional Community or Work Reintegration Skills
+F0FZCEZ	1	Caregiver Training in Gait Training/Functional Ambulation using Orthosis
+F0FZCFZ	1	Caregiver Training in Gait Training/Functional Ambulation using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZCUZ	1	Caregiver Training in Gait Training/Functional Ambulation using Prosthesis
+F0FZCZZ	1	Caregiver Training in Gait Training/Functional Ambulation
+F0FZDEZ	1	Caregiver Training in Application, Proper Use and Care of Devices using Orthosis
+F0FZDFZ	1	Caregiver Training in Application, Proper Use and Care of Devices using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZDUZ	1	Caregiver Training in Application, Proper Use and Care of Devices using Prosthesis
+F0FZDZZ	1	Caregiver Training in Application, Proper Use and Care of Devices
+F0FZFEZ	1	Caregiver Training in Application, Proper Use and Care of Orthoses using Orthosis
+F0FZFFZ	1	Caregiver Training in Application, Proper Use and Care of Orthoses using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZFUZ	1	Caregiver Training in Application, Proper Use and Care of Orthoses using Prosthesis
+F0FZFZZ	1	Caregiver Training in Application, Proper Use and Care of Orthoses
+F0FZGEZ	1	Caregiver Training in Application, Proper Use and Care of Prosthesis using Orthosis
+F0FZGFZ	1	Caregiver Training in Application, Proper Use and Care of Prosthesis using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZGUZ	1	Caregiver Training in Application, Proper Use and Care of Prosthesis using Prosthesis
+F0FZGZZ	1	Caregiver Training in Application, Proper Use and Care of Prosthesis
+F0FZHEZ	1	Caregiver Training in Home Management using Orthosis
+F0FZHFZ	1	Caregiver Training in Home Management using Assistive, Adaptive, Supportive or Protective Equipment
+F0FZHUZ	1	Caregiver Training in Home Management using Prosthesis
+F0FZHZZ	1	Caregiver Training in Home Management
+F0FZJKZ	1	Caregiver Training in Communication Skills using Audiovisual Equipment
+F0FZJLZ	1	Caregiver Training in Communication Skills using Assistive Listening Equipment
+F0FZJMZ	1	Caregiver Training in Communication Skills using Augmentative / Alternative Communication Equipment
+F0FZJPZ	1	Caregiver Training in Communication Skills using Computer
+F0FZJZZ	1	Caregiver Training in Communication Skills
+F13	0	Physical Rehabilitation and Diagnostic Audiology, Diagnostic Audiology, Hearing Assessment
+F13Z00Z	1	Hearing Screening Assessment using Occupational Hearing Equipment
+F13Z01Z	1	Hearing Screening Assessment using Audiometer
+F13Z02Z	1	Hearing Screening Assessment using Sound Field / Booth
+F13Z03Z	1	Hearing Screening Assessment using Tympanometer
+F13Z08Z	1	Hearing Screening Assessment using Vestibular / Balance Equipment
+F13Z09Z	1	Hearing Screening Assessment using Cochlear Implant Equipment
+F13Z0ZZ	1	Hearing Screening Assessment
+F13Z10Z	1	Pure Tone Audiometry, Air Assessment using Occupational Hearing Equipment
+F13Z11Z	1	Pure Tone Audiometry, Air Assessment using Audiometer
+F13Z12Z	1	Pure Tone Audiometry, Air Assessment using Sound Field / Booth
+F13Z1ZZ	1	Pure Tone Audiometry, Air Assessment
+F13Z20Z	1	Pure Tone Audiometry, Air and Bone Assessment using Occupational Hearing Equipment
+F13Z21Z	1	Pure Tone Audiometry, Air and Bone Assessment using Audiometer
+F13Z22Z	1	Pure Tone Audiometry, Air and Bone Assessment using Sound Field / Booth
+F13Z2ZZ	1	Pure Tone Audiometry, Air and Bone Assessment
+F13Z31Z	1	Bekesy Audiometry Assessment using Audiometer
+F13Z32Z	1	Bekesy Audiometry Assessment using Sound Field / Booth
+F13Z3ZZ	1	Bekesy Audiometry Assessment
+F13Z41Z	1	Conditioned Play Audiometry Assessment using Audiometer
+F13Z42Z	1	Conditioned Play Audiometry Assessment using Sound Field / Booth
+F13Z4KZ	1	Conditioned Play Audiometry Assessment using Audiovisual Equipment
+F13Z4ZZ	1	Conditioned Play Audiometry Assessment
+F13Z51Z	1	Select Picture Audiometry Assessment using Audiometer
+F13Z52Z	1	Select Picture Audiometry Assessment using Sound Field / Booth
+F13Z5KZ	1	Select Picture Audiometry Assessment using Audiovisual Equipment
+F13Z5ZZ	1	Select Picture Audiometry Assessment
+F13Z61Z	1	Visual Reinforcement Audiometry Assessment using Audiometer
+F13Z62Z	1	Visual Reinforcement Audiometry Assessment using Sound Field / Booth
+F13Z6ZZ	1	Visual Reinforcement Audiometry Assessment
+F13Z71Z	1	Alternate Binaural or Monaural Loudness Balance Assessment using Audiometer
+F13Z7KZ	1	Alternate Binaural or Monaural Loudness Balance Assessment using Audiovisual Equipment
+F13Z7ZZ	1	Alternate Binaural or Monaural Loudness Balance Assessment
+F13Z83Z	1	Tone Decay Assessment using Tympanometer
+F13Z84Z	1	Tone Decay Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F13Z8ZZ	1	Tone Decay Assessment
+F13Z91Z	1	Short Increment Sensitivity Index Assessment using Audiometer
+F13Z92Z	1	Short Increment Sensitivity Index Assessment using Sound Field / Booth
+F13Z9ZZ	1	Short Increment Sensitivity Index Assessment
+F13ZB1Z	1	Stenger Assessment using Audiometer
+F13ZB2Z	1	Stenger Assessment using Sound Field / Booth
+F13ZBZZ	1	Stenger Assessment
+F13ZC1Z	1	Pure Tone Stenger Assessment using Audiometer
+F13ZC2Z	1	Pure Tone Stenger Assessment using Sound Field / Booth
+F13ZCZZ	1	Pure Tone Stenger Assessment
+F13ZD3Z	1	Tympanometry Assessment using Tympanometer
+F13ZD4Z	1	Tympanometry Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F13ZDZZ	1	Tympanometry Assessment
+F13ZF3Z	1	Eustachian Tube Function Assessment using Tympanometer
+F13ZF4Z	1	Eustachian Tube Function Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F13ZFZZ	1	Eustachian Tube Function Assessment
+F13ZG3Z	1	Acoustic Reflex Patterns Assessment using Tympanometer
+F13ZG4Z	1	Acoustic Reflex Patterns Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F13ZGZZ	1	Acoustic Reflex Patterns Assessment
+F13ZH3Z	1	Acoustic Reflex Threshold Assessment using Tympanometer
+F13ZH4Z	1	Acoustic Reflex Threshold Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F13ZHZZ	1	Acoustic Reflex Threshold Assessment
+F13ZJ3Z	1	Acoustic Reflex Decay Assessment using Tympanometer
+F13ZJ4Z	1	Acoustic Reflex Decay Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F13ZJZZ	1	Acoustic Reflex Decay Assessment
+F13ZK7Z	1	Electrocochleography Assessment using Electrophysiologic Equipment
+F13ZKZZ	1	Electrocochleography Assessment
+F13ZL7Z	1	Auditory Evoked Potentials Assessment using Electrophysiologic Equipment
+F13ZLZZ	1	Auditory Evoked Potentials Assessment
+F13ZM6Z	1	Evoked Otoacoustic Emissions, Screening Assessment using Otoacoustic Emission (OAE) Equipment
+F13ZMZZ	1	Evoked Otoacoustic Emissions, Screening Assessment
+F13ZN6Z	1	Evoked Otoacoustic Emissions, Diagnostic Assessment using Otoacoustic Emission (OAE) Equipment
+F13ZNZZ	1	Evoked Otoacoustic Emissions, Diagnostic Assessment
+F13ZP1Z	1	Aural Rehabilitation Status Assessment using Audiometer
+F13ZP2Z	1	Aural Rehabilitation Status Assessment using Sound Field / Booth
+F13ZP4Z	1	Aural Rehabilitation Status Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F13ZP9Z	1	Aural Rehabilitation Status Assessment using Cochlear Implant Equipment
+F13ZPKZ	1	Aural Rehabilitation Status Assessment using Audiovisual Equipment
+F13ZPLZ	1	Aural Rehabilitation Status Assessment using Assistive Listening Equipment
+F13ZPPZ	1	Aural Rehabilitation Status Assessment using Computer
+F13ZPZZ	1	Aural Rehabilitation Status Assessment
+F13ZQKZ	1	Auditory Processing Assessment using Audiovisual Equipment
+F13ZQPZ	1	Auditory Processing Assessment using Computer
+F13ZQYZ	1	Auditory Processing Assessment using Other Equipment
+F13ZQZZ	1	Auditory Processing Assessment
+F14	0	Physical Rehabilitation and Diagnostic Audiology, Diagnostic Audiology, Hearing Aid Assessment
+F14Z01Z	1	Cochlear Implant Assessment using Audiometer
+F14Z02Z	1	Cochlear Implant Assessment using Sound Field / Booth
+F14Z03Z	1	Cochlear Implant Assessment using Tympanometer
+F14Z04Z	1	Cochlear Implant Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F14Z05Z	1	Cochlear Implant Assessment using Hearing Aid Selection / Fitting / Test Equipment
+F14Z07Z	1	Cochlear Implant Assessment using Electrophysiologic Equipment
+F14Z09Z	1	Cochlear Implant Assessment using Cochlear Implant Equipment
+F14Z0KZ	1	Cochlear Implant Assessment using Audiovisual Equipment
+F14Z0LZ	1	Cochlear Implant Assessment using Assistive Listening Equipment
+F14Z0PZ	1	Cochlear Implant Assessment using Computer
+F14Z0YZ	1	Cochlear Implant Assessment using Other Equipment
+F14Z0ZZ	1	Cochlear Implant Assessment
+F14Z15Z	1	Ear Canal Probe Microphone Assessment using Hearing Aid Selection / Fitting / Test Equipment
+F14Z1ZZ	1	Ear Canal Probe Microphone Assessment
+F14Z21Z	1	Monaural Hearing Aid Assessment using Audiometer
+F14Z22Z	1	Monaural Hearing Aid Assessment using Sound Field / Booth
+F14Z23Z	1	Monaural Hearing Aid Assessment using Tympanometer
+F14Z24Z	1	Monaural Hearing Aid Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F14Z25Z	1	Monaural Hearing Aid Assessment using Hearing Aid Selection / Fitting / Test Equipment
+F14Z2KZ	1	Monaural Hearing Aid Assessment using Audiovisual Equipment
+F14Z2LZ	1	Monaural Hearing Aid Assessment using Assistive Listening Equipment
+F14Z2PZ	1	Monaural Hearing Aid Assessment using Computer
+F14Z2ZZ	1	Monaural Hearing Aid Assessment
+F14Z31Z	1	Binaural Hearing Aid Assessment using Audiometer
+F14Z32Z	1	Binaural Hearing Aid Assessment using Sound Field / Booth
+F14Z33Z	1	Binaural Hearing Aid Assessment using Tympanometer
+F14Z34Z	1	Binaural Hearing Aid Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F14Z35Z	1	Binaural Hearing Aid Assessment using Hearing Aid Selection / Fitting / Test Equipment
+F14Z3KZ	1	Binaural Hearing Aid Assessment using Audiovisual Equipment
+F14Z3LZ	1	Binaural Hearing Aid Assessment using Assistive Listening Equipment
+F14Z3PZ	1	Binaural Hearing Aid Assessment using Computer
+F14Z3ZZ	1	Binaural Hearing Aid Assessment
+F14Z41Z	1	Assistive Listening System/Device Selection Assessment using Audiometer
+F14Z42Z	1	Assistive Listening System/Device Selection Assessment using Sound Field / Booth
+F14Z43Z	1	Assistive Listening System/Device Selection Assessment using Tympanometer
+F14Z44Z	1	Assistive Listening System/Device Selection Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F14Z4KZ	1	Assistive Listening System/Device Selection Assessment using Audiovisual Equipment
+F14Z4LZ	1	Assistive Listening System/Device Selection Assessment using Assistive Listening Equipment
+F14Z4ZZ	1	Assistive Listening System/Device Selection Assessment
+F14Z51Z	1	Sensory Aids Assessment using Audiometer
+F14Z52Z	1	Sensory Aids Assessment using Sound Field / Booth
+F14Z53Z	1	Sensory Aids Assessment using Tympanometer
+F14Z54Z	1	Sensory Aids Assessment using Electroacoustic Immitance / Acoustic Reflex Equipment
+F14Z55Z	1	Sensory Aids Assessment using Hearing Aid Selection / Fitting / Test Equipment
+F14Z5KZ	1	Sensory Aids Assessment using Audiovisual Equipment
+F14Z5LZ	1	Sensory Aids Assessment using Assistive Listening Equipment
+F14Z5ZZ	1	Sensory Aids Assessment
+F14Z65Z	1	Binaural Electroacoustic Hearing Aid Check Assessment using Hearing Aid Selection / Fitting / Test Equipment
+F14Z6ZZ	1	Binaural Electroacoustic Hearing Aid Check Assessment
+F14Z70Z	1	Ear Protector Attentuation Assessment using Occupational Hearing Equipment
+F14Z7ZZ	1	Ear Protector Attentuation Assessment
+F14Z85Z	1	Monaural Electroacoustic Hearing Aid Check Assessment using Hearing Aid Selection / Fitting / Test Equipment
+F14Z8ZZ	1	Monaural Electroacoustic Hearing Aid Check Assessment
+F15	0	Physical Rehabilitation and Diagnostic Audiology, Diagnostic Audiology, Vestibular Assessment
+F15Z08Z	1	Bithermal, Binaural Caloric Irrigation Assessment using Vestibular / Balance Equipment
+F15Z0ZZ	1	Bithermal, Binaural Caloric Irrigation Assessment
+F15Z18Z	1	Bithermal, Monaural Caloric Irrigation Assessment using Vestibular / Balance Equipment
+F15Z1ZZ	1	Bithermal, Monaural Caloric Irrigation Assessment
+F15Z28Z	1	Unithermal Binaural Screen Assessment using Vestibular / Balance Equipment
+F15Z2ZZ	1	Unithermal Binaural Screen Assessment
+F15Z38Z	1	Oscillating Tracking Assessment using Vestibular / Balance Equipment
+F15Z3ZZ	1	Oscillating Tracking Assessment
+F15Z48Z	1	Sinusoidal Vertical Axis Rotational Assessment using Vestibular / Balance Equipment
+F15Z4ZZ	1	Sinusoidal Vertical Axis Rotational Assessment
+F15Z58Z	1	Dix-Hallpike Dynamic Assessment using Vestibular / Balance Equipment
+F15Z5ZZ	1	Dix-Hallpike Dynamic Assessment
+F15Z68Z	1	Computerized Dynamic Posturography Assessment using Vestibular / Balance Equipment
+F15Z6ZZ	1	Computerized Dynamic Posturography Assessment
+F15Z75Z	1	Tinnitus Masker Assessment using Hearing Aid Selection / Fitting / Test Equipment
+F15Z7ZZ	1	Tinnitus Masker Assessment

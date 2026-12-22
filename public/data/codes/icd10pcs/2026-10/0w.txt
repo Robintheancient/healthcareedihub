@@ -1,0 +1,2277 @@
+0W0	0	Anatomical Regions, General, Alteration
+0W0007Z	1	Alteration of Head with Autologous Tissue Substitute, Open Approach
+0W000JZ	1	Alteration of Head with Synthetic Substitute, Open Approach
+0W000KZ	1	Alteration of Head with Nonautologous Tissue Substitute, Open Approach
+0W000ZZ	1	Alteration of Head, Open Approach
+0W0037Z	1	Alteration of Head with Autologous Tissue Substitute, Percutaneous Approach
+0W003JZ	1	Alteration of Head with Synthetic Substitute, Percutaneous Approach
+0W003KZ	1	Alteration of Head with Nonautologous Tissue Substitute, Percutaneous Approach
+0W003ZZ	1	Alteration of Head, Percutaneous Approach
+0W0047Z	1	Alteration of Head with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W004JZ	1	Alteration of Head with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W004KZ	1	Alteration of Head with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W004ZZ	1	Alteration of Head, Percutaneous Endoscopic Approach
+0W0207Z	1	Alteration of Face with Autologous Tissue Substitute, Open Approach
+0W020JZ	1	Alteration of Face with Synthetic Substitute, Open Approach
+0W020KZ	1	Alteration of Face with Nonautologous Tissue Substitute, Open Approach
+0W020ZZ	1	Alteration of Face, Open Approach
+0W0237Z	1	Alteration of Face with Autologous Tissue Substitute, Percutaneous Approach
+0W023JZ	1	Alteration of Face with Synthetic Substitute, Percutaneous Approach
+0W023KZ	1	Alteration of Face with Nonautologous Tissue Substitute, Percutaneous Approach
+0W023ZZ	1	Alteration of Face, Percutaneous Approach
+0W0247Z	1	Alteration of Face with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W024JZ	1	Alteration of Face with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W024KZ	1	Alteration of Face with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W024ZZ	1	Alteration of Face, Percutaneous Endoscopic Approach
+0W0407Z	1	Alteration of Upper Jaw with Autologous Tissue Substitute, Open Approach
+0W040JZ	1	Alteration of Upper Jaw with Synthetic Substitute, Open Approach
+0W040KZ	1	Alteration of Upper Jaw with Nonautologous Tissue Substitute, Open Approach
+0W040ZZ	1	Alteration of Upper Jaw, Open Approach
+0W0437Z	1	Alteration of Upper Jaw with Autologous Tissue Substitute, Percutaneous Approach
+0W043JZ	1	Alteration of Upper Jaw with Synthetic Substitute, Percutaneous Approach
+0W043KZ	1	Alteration of Upper Jaw with Nonautologous Tissue Substitute, Percutaneous Approach
+0W043ZZ	1	Alteration of Upper Jaw, Percutaneous Approach
+0W0447Z	1	Alteration of Upper Jaw with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W044JZ	1	Alteration of Upper Jaw with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W044KZ	1	Alteration of Upper Jaw with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W044ZZ	1	Alteration of Upper Jaw, Percutaneous Endoscopic Approach
+0W0507Z	1	Alteration of Lower Jaw with Autologous Tissue Substitute, Open Approach
+0W050JZ	1	Alteration of Lower Jaw with Synthetic Substitute, Open Approach
+0W050KZ	1	Alteration of Lower Jaw with Nonautologous Tissue Substitute, Open Approach
+0W050ZZ	1	Alteration of Lower Jaw, Open Approach
+0W0537Z	1	Alteration of Lower Jaw with Autologous Tissue Substitute, Percutaneous Approach
+0W053JZ	1	Alteration of Lower Jaw with Synthetic Substitute, Percutaneous Approach
+0W053KZ	1	Alteration of Lower Jaw with Nonautologous Tissue Substitute, Percutaneous Approach
+0W053ZZ	1	Alteration of Lower Jaw, Percutaneous Approach
+0W0547Z	1	Alteration of Lower Jaw with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W054JZ	1	Alteration of Lower Jaw with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W054KZ	1	Alteration of Lower Jaw with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W054ZZ	1	Alteration of Lower Jaw, Percutaneous Endoscopic Approach
+0W0607Z	1	Alteration of Neck with Autologous Tissue Substitute, Open Approach
+0W060JZ	1	Alteration of Neck with Synthetic Substitute, Open Approach
+0W060KZ	1	Alteration of Neck with Nonautologous Tissue Substitute, Open Approach
+0W060ZZ	1	Alteration of Neck, Open Approach
+0W0637Z	1	Alteration of Neck with Autologous Tissue Substitute, Percutaneous Approach
+0W063JZ	1	Alteration of Neck with Synthetic Substitute, Percutaneous Approach
+0W063KZ	1	Alteration of Neck with Nonautologous Tissue Substitute, Percutaneous Approach
+0W063ZZ	1	Alteration of Neck, Percutaneous Approach
+0W0647Z	1	Alteration of Neck with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W064JZ	1	Alteration of Neck with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W064KZ	1	Alteration of Neck with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W064ZZ	1	Alteration of Neck, Percutaneous Endoscopic Approach
+0W0807Z	1	Alteration of Chest Wall with Autologous Tissue Substitute, Open Approach
+0W080JZ	1	Alteration of Chest Wall with Synthetic Substitute, Open Approach
+0W080KZ	1	Alteration of Chest Wall with Nonautologous Tissue Substitute, Open Approach
+0W080ZZ	1	Alteration of Chest Wall, Open Approach
+0W0837Z	1	Alteration of Chest Wall with Autologous Tissue Substitute, Percutaneous Approach
+0W083JZ	1	Alteration of Chest Wall with Synthetic Substitute, Percutaneous Approach
+0W083KZ	1	Alteration of Chest Wall with Nonautologous Tissue Substitute, Percutaneous Approach
+0W083ZZ	1	Alteration of Chest Wall, Percutaneous Approach
+0W0847Z	1	Alteration of Chest Wall with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W084JZ	1	Alteration of Chest Wall with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W084KZ	1	Alteration of Chest Wall with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W084ZZ	1	Alteration of Chest Wall, Percutaneous Endoscopic Approach
+0W0F07Z	1	Alteration of Abdominal Wall with Autologous Tissue Substitute, Open Approach
+0W0F0JZ	1	Alteration of Abdominal Wall with Synthetic Substitute, Open Approach
+0W0F0KZ	1	Alteration of Abdominal Wall with Nonautologous Tissue Substitute, Open Approach
+0W0F0ZZ	1	Alteration of Abdominal Wall, Open Approach
+0W0F37Z	1	Alteration of Abdominal Wall with Autologous Tissue Substitute, Percutaneous Approach
+0W0F3JZ	1	Alteration of Abdominal Wall with Synthetic Substitute, Percutaneous Approach
+0W0F3KZ	1	Alteration of Abdominal Wall with Nonautologous Tissue Substitute, Percutaneous Approach
+0W0F3ZZ	1	Alteration of Abdominal Wall, Percutaneous Approach
+0W0F47Z	1	Alteration of Abdominal Wall with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0F4JZ	1	Alteration of Abdominal Wall with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W0F4KZ	1	Alteration of Abdominal Wall with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0F4ZZ	1	Alteration of Abdominal Wall, Percutaneous Endoscopic Approach
+0W0K07Z	1	Alteration of Upper Back with Autologous Tissue Substitute, Open Approach
+0W0K0JZ	1	Alteration of Upper Back with Synthetic Substitute, Open Approach
+0W0K0KZ	1	Alteration of Upper Back with Nonautologous Tissue Substitute, Open Approach
+0W0K0ZZ	1	Alteration of Upper Back, Open Approach
+0W0K37Z	1	Alteration of Upper Back with Autologous Tissue Substitute, Percutaneous Approach
+0W0K3JZ	1	Alteration of Upper Back with Synthetic Substitute, Percutaneous Approach
+0W0K3KZ	1	Alteration of Upper Back with Nonautologous Tissue Substitute, Percutaneous Approach
+0W0K3ZZ	1	Alteration of Upper Back, Percutaneous Approach
+0W0K47Z	1	Alteration of Upper Back with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0K4JZ	1	Alteration of Upper Back with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W0K4KZ	1	Alteration of Upper Back with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0K4ZZ	1	Alteration of Upper Back, Percutaneous Endoscopic Approach
+0W0L07Z	1	Alteration of Lower Back with Autologous Tissue Substitute, Open Approach
+0W0L0JZ	1	Alteration of Lower Back with Synthetic Substitute, Open Approach
+0W0L0KZ	1	Alteration of Lower Back with Nonautologous Tissue Substitute, Open Approach
+0W0L0ZZ	1	Alteration of Lower Back, Open Approach
+0W0L37Z	1	Alteration of Lower Back with Autologous Tissue Substitute, Percutaneous Approach
+0W0L3JZ	1	Alteration of Lower Back with Synthetic Substitute, Percutaneous Approach
+0W0L3KZ	1	Alteration of Lower Back with Nonautologous Tissue Substitute, Percutaneous Approach
+0W0L3ZZ	1	Alteration of Lower Back, Percutaneous Approach
+0W0L47Z	1	Alteration of Lower Back with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0L4JZ	1	Alteration of Lower Back with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W0L4KZ	1	Alteration of Lower Back with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0L4ZZ	1	Alteration of Lower Back, Percutaneous Endoscopic Approach
+0W0M07Z	1	Alteration of Male Perineum with Autologous Tissue Substitute, Open Approach
+0W0M0JZ	1	Alteration of Male Perineum with Synthetic Substitute, Open Approach
+0W0M0KZ	1	Alteration of Male Perineum with Nonautologous Tissue Substitute, Open Approach
+0W0M0ZZ	1	Alteration of Male Perineum, Open Approach
+0W0M37Z	1	Alteration of Male Perineum with Autologous Tissue Substitute, Percutaneous Approach
+0W0M3JZ	1	Alteration of Male Perineum with Synthetic Substitute, Percutaneous Approach
+0W0M3KZ	1	Alteration of Male Perineum with Nonautologous Tissue Substitute, Percutaneous Approach
+0W0M3ZZ	1	Alteration of Male Perineum, Percutaneous Approach
+0W0M47Z	1	Alteration of Male Perineum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0M4JZ	1	Alteration of Male Perineum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W0M4KZ	1	Alteration of Male Perineum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0M4ZZ	1	Alteration of Male Perineum, Percutaneous Endoscopic Approach
+0W0N07Z	1	Alteration of Female Perineum with Autologous Tissue Substitute, Open Approach
+0W0N0JZ	1	Alteration of Female Perineum with Synthetic Substitute, Open Approach
+0W0N0KZ	1	Alteration of Female Perineum with Nonautologous Tissue Substitute, Open Approach
+0W0N0ZZ	1	Alteration of Female Perineum, Open Approach
+0W0N37Z	1	Alteration of Female Perineum with Autologous Tissue Substitute, Percutaneous Approach
+0W0N3JZ	1	Alteration of Female Perineum with Synthetic Substitute, Percutaneous Approach
+0W0N3KZ	1	Alteration of Female Perineum with Nonautologous Tissue Substitute, Percutaneous Approach
+0W0N3ZZ	1	Alteration of Female Perineum, Percutaneous Approach
+0W0N47Z	1	Alteration of Female Perineum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0N4JZ	1	Alteration of Female Perineum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W0N4KZ	1	Alteration of Female Perineum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0W0N4ZZ	1	Alteration of Female Perineum, Percutaneous Endoscopic Approach
+0W1	0	Anatomical Regions, General, Bypass
+0W110J9	1	Bypass Cranial Cavity to Right Pleural Cavity with Synthetic Substitute, Open Approach
+0W110JB	1	Bypass Cranial Cavity to Left Pleural Cavity with Synthetic Substitute, Open Approach
+0W110JG	1	Bypass Cranial Cavity to Peritoneal Cavity with Synthetic Substitute, Open Approach
+0W110JJ	1	Bypass Cranial Cavity to Pelvic Cavity with Synthetic Substitute, Open Approach
+0W190J4	1	Bypass Right Pleural Cavity to Cutaneous with Synthetic Substitute, Open Approach
+0W190J9	1	Bypass Right Pleural Cavity to Right Pleural Cavity with Synthetic Substitute, Open Approach
+0W190JB	1	Bypass Right Pleural Cavity to Left Pleural Cavity with Synthetic Substitute, Open Approach
+0W190JG	1	Bypass Right Pleural Cavity to Peritoneal Cavity with Synthetic Substitute, Open Approach
+0W190JJ	1	Bypass Right Pleural Cavity to Pelvic Cavity with Synthetic Substitute, Open Approach
+0W190JW	1	Bypass Right Pleural Cavity to Upper Vein with Synthetic Substitute, Open Approach
+0W190JY	1	Bypass Right Pleural Cavity to Lower Vein with Synthetic Substitute, Open Approach
+0W193J4	1	Bypass Right Pleural Cavity to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0W193J9	1	Bypass Right Pleural Cavity to Right Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+0W193JB	1	Bypass Right Pleural Cavity to Left Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+0W193JG	1	Bypass Right Pleural Cavity to Peritoneal Cavity with Synthetic Substitute, Percutaneous Approach
+0W193JJ	1	Bypass Right Pleural Cavity to Pelvic Cavity with Synthetic Substitute, Percutaneous Approach
+0W193JW	1	Bypass Right Pleural Cavity to Upper Vein with Synthetic Substitute, Percutaneous Approach
+0W193JY	1	Bypass Right Pleural Cavity to Lower Vein with Synthetic Substitute, Percutaneous Approach
+0W194J4	1	Bypass Right Pleural Cavity to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W194J9	1	Bypass Right Pleural Cavity to Right Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W194JB	1	Bypass Right Pleural Cavity to Left Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W194JG	1	Bypass Right Pleural Cavity to Peritoneal Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W194JJ	1	Bypass Right Pleural Cavity to Pelvic Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W194JW	1	Bypass Right Pleural Cavity to Upper Vein with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W194JY	1	Bypass Right Pleural Cavity to Lower Vein with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1B0J4	1	Bypass Left Pleural Cavity to Cutaneous with Synthetic Substitute, Open Approach
+0W1B0J9	1	Bypass Left Pleural Cavity to Right Pleural Cavity with Synthetic Substitute, Open Approach
+0W1B0JB	1	Bypass Left Pleural Cavity to Left Pleural Cavity with Synthetic Substitute, Open Approach
+0W1B0JG	1	Bypass Left Pleural Cavity to Peritoneal Cavity with Synthetic Substitute, Open Approach
+0W1B0JJ	1	Bypass Left Pleural Cavity to Pelvic Cavity with Synthetic Substitute, Open Approach
+0W1B0JW	1	Bypass Left Pleural Cavity to Upper Vein with Synthetic Substitute, Open Approach
+0W1B0JY	1	Bypass Left Pleural Cavity to Lower Vein with Synthetic Substitute, Open Approach
+0W1B3J4	1	Bypass Left Pleural Cavity to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0W1B3J9	1	Bypass Left Pleural Cavity to Right Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+0W1B3JB	1	Bypass Left Pleural Cavity to Left Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+0W1B3JG	1	Bypass Left Pleural Cavity to Peritoneal Cavity with Synthetic Substitute, Percutaneous Approach
+0W1B3JJ	1	Bypass Left Pleural Cavity to Pelvic Cavity with Synthetic Substitute, Percutaneous Approach
+0W1B3JW	1	Bypass Left Pleural Cavity to Upper Vein with Synthetic Substitute, Percutaneous Approach
+0W1B3JY	1	Bypass Left Pleural Cavity to Lower Vein with Synthetic Substitute, Percutaneous Approach
+0W1B4J4	1	Bypass Left Pleural Cavity to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1B4J9	1	Bypass Left Pleural Cavity to Right Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1B4JB	1	Bypass Left Pleural Cavity to Left Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1B4JG	1	Bypass Left Pleural Cavity to Peritoneal Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1B4JJ	1	Bypass Left Pleural Cavity to Pelvic Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1B4JW	1	Bypass Left Pleural Cavity to Upper Vein with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1B4JY	1	Bypass Left Pleural Cavity to Lower Vein with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1G0J4	1	Bypass Peritoneal Cavity to Cutaneous with Synthetic Substitute, Open Approach
+0W1G0J6	1	Bypass Peritoneal Cavity to Bladder with Synthetic Substitute, Open Approach
+0W1G0J9	1	Bypass Peritoneal Cavity to Right Pleural Cavity with Synthetic Substitute, Open Approach
+0W1G0JB	1	Bypass Peritoneal Cavity to Left Pleural Cavity with Synthetic Substitute, Open Approach
+0W1G0JG	1	Bypass Peritoneal Cavity to Peritoneal Cavity with Synthetic Substitute, Open Approach
+0W1G0JJ	1	Bypass Peritoneal Cavity to Pelvic Cavity with Synthetic Substitute, Open Approach
+0W1G0JW	1	Bypass Peritoneal Cavity to Upper Vein with Synthetic Substitute, Open Approach
+0W1G0JY	1	Bypass Peritoneal Cavity to Lower Vein with Synthetic Substitute, Open Approach
+0W1G3J4	1	Bypass Peritoneal Cavity to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0W1G3J6	1	Bypass Peritoneal Cavity to Bladder with Synthetic Substitute, Percutaneous Approach
+0W1G3J9	1	Bypass Peritoneal Cavity to Right Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+0W1G3JB	1	Bypass Peritoneal Cavity to Left Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+0W1G3JG	1	Bypass Peritoneal Cavity to Peritoneal Cavity with Synthetic Substitute, Percutaneous Approach
+0W1G3JJ	1	Bypass Peritoneal Cavity to Pelvic Cavity with Synthetic Substitute, Percutaneous Approach
+0W1G3JW	1	Bypass Peritoneal Cavity to Upper Vein with Synthetic Substitute, Percutaneous Approach
+0W1G3JY	1	Bypass Peritoneal Cavity to Lower Vein with Synthetic Substitute, Percutaneous Approach
+0W1G4J4	1	Bypass Peritoneal Cavity to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1G4J6	1	Bypass Peritoneal Cavity to Bladder with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1G4J9	1	Bypass Peritoneal Cavity to Right Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1G4JB	1	Bypass Peritoneal Cavity to Left Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1G4JG	1	Bypass Peritoneal Cavity to Peritoneal Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1G4JJ	1	Bypass Peritoneal Cavity to Pelvic Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1G4JW	1	Bypass Peritoneal Cavity to Upper Vein with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1G4JY	1	Bypass Peritoneal Cavity to Lower Vein with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1J0J4	1	Bypass Pelvic Cavity to Cutaneous with Synthetic Substitute, Open Approach
+0W1J0J9	1	Bypass Pelvic Cavity to Right Pleural Cavity with Synthetic Substitute, Open Approach
+0W1J0JB	1	Bypass Pelvic Cavity to Left Pleural Cavity with Synthetic Substitute, Open Approach
+0W1J0JG	1	Bypass Pelvic Cavity to Peritoneal Cavity with Synthetic Substitute, Open Approach
+0W1J0JJ	1	Bypass Pelvic Cavity to Pelvic Cavity with Synthetic Substitute, Open Approach
+0W1J0JW	1	Bypass Pelvic Cavity to Upper Vein with Synthetic Substitute, Open Approach
+0W1J0JY	1	Bypass Pelvic Cavity to Lower Vein with Synthetic Substitute, Open Approach
+0W1J3J4	1	Bypass Pelvic Cavity to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0W1J3J9	1	Bypass Pelvic Cavity to Right Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+0W1J3JB	1	Bypass Pelvic Cavity to Left Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+0W1J3JG	1	Bypass Pelvic Cavity to Peritoneal Cavity with Synthetic Substitute, Percutaneous Approach
+0W1J3JJ	1	Bypass Pelvic Cavity to Pelvic Cavity with Synthetic Substitute, Percutaneous Approach
+0W1J3JW	1	Bypass Pelvic Cavity to Upper Vein with Synthetic Substitute, Percutaneous Approach
+0W1J3JY	1	Bypass Pelvic Cavity to Lower Vein with Synthetic Substitute, Percutaneous Approach
+0W1J4J4	1	Bypass Pelvic Cavity to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1J4J9	1	Bypass Pelvic Cavity to Right Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1J4JB	1	Bypass Pelvic Cavity to Left Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1J4JG	1	Bypass Pelvic Cavity to Peritoneal Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1J4JJ	1	Bypass Pelvic Cavity to Pelvic Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1J4JW	1	Bypass Pelvic Cavity to Upper Vein with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W1J4JY	1	Bypass Pelvic Cavity to Lower Vein with Synthetic Substitute, Percutaneous Endoscopic Approach
+0W2	0	Anatomical Regions, General, Change
+0W20X0Z	1	Change Drainage Device in Head, External Approach
+0W20XYZ	1	Change Other Device in Head, External Approach
+0W21X0Z	1	Change Drainage Device in Cranial Cavity, External Approach
+0W21XYZ	1	Change Other Device in Cranial Cavity, External Approach
+0W22X0Z	1	Change Drainage Device in Face, External Approach
+0W22XYZ	1	Change Other Device in Face, External Approach
+0W24X0Z	1	Change Drainage Device in Upper Jaw, External Approach
+0W24XYZ	1	Change Other Device in Upper Jaw, External Approach
+0W25X0Z	1	Change Drainage Device in Lower Jaw, External Approach
+0W25XYZ	1	Change Other Device in Lower Jaw, External Approach
+0W26X0Z	1	Change Drainage Device in Neck, External Approach
+0W26XYZ	1	Change Other Device in Neck, External Approach
+0W28X0Z	1	Change Drainage Device in Chest Wall, External Approach
+0W28XYZ	1	Change Other Device in Chest Wall, External Approach
+0W29X0Z	1	Change Drainage Device in Right Pleural Cavity, External Approach
+0W29XYZ	1	Change Other Device in Right Pleural Cavity, External Approach
+0W2BX0Z	1	Change Drainage Device in Left Pleural Cavity, External Approach
+0W2BXYZ	1	Change Other Device in Left Pleural Cavity, External Approach
+0W2CX0Z	1	Change Drainage Device in Mediastinum, External Approach
+0W2CXYZ	1	Change Other Device in Mediastinum, External Approach
+0W2DX0Z	1	Change Drainage Device in Pericardial Cavity, External Approach
+0W2DXYZ	1	Change Other Device in Pericardial Cavity, External Approach
+0W2FX0Z	1	Change Drainage Device in Abdominal Wall, External Approach
+0W2FXYZ	1	Change Other Device in Abdominal Wall, External Approach
+0W2GX0Z	1	Change Drainage Device in Peritoneal Cavity, External Approach
+0W2GXYZ	1	Change Other Device in Peritoneal Cavity, External Approach
+0W2HX0Z	1	Change Drainage Device in Retroperitoneum, External Approach
+0W2HXYZ	1	Change Other Device in Retroperitoneum, External Approach
+0W2JX0Z	1	Change Drainage Device in Pelvic Cavity, External Approach
+0W2JXYZ	1	Change Other Device in Pelvic Cavity, External Approach
+0W2KX0Z	1	Change Drainage Device in Upper Back, External Approach
+0W2KXYZ	1	Change Other Device in Upper Back, External Approach
+0W2LX0Z	1	Change Drainage Device in Lower Back, External Approach
+0W2LXYZ	1	Change Other Device in Lower Back, External Approach
+0W2MX0Z	1	Change Drainage Device in Male Perineum, External Approach
+0W2MXYZ	1	Change Other Device in Male Perineum, External Approach
+0W2NX0Z	1	Change Drainage Device in Female Perineum, External Approach
+0W2NXYZ	1	Change Other Device in Female Perineum, External Approach
+0W3	0	Anatomical Regions, General, Control
+0W300ZZ	1	Control Bleeding in Head, Open Approach
+0W303ZZ	1	Control Bleeding in Head, Percutaneous Approach
+0W304ZZ	1	Control Bleeding in Head, Percutaneous Endoscopic Approach
+0W310ZZ	1	Control Bleeding in Cranial Cavity, Open Approach
+0W313ZZ	1	Control Bleeding in Cranial Cavity, Percutaneous Approach
+0W314ZZ	1	Control Bleeding in Cranial Cavity, Percutaneous Endoscopic Approach
+0W320ZZ	1	Control Bleeding in Face, Open Approach
+0W323ZZ	1	Control Bleeding in Face, Percutaneous Approach
+0W324ZZ	1	Control Bleeding in Face, Percutaneous Endoscopic Approach
+0W330ZZ	1	Control Bleeding in Oral Cavity and Throat, Open Approach
+0W333ZZ	1	Control Bleeding in Oral Cavity and Throat, Percutaneous Approach
+0W334ZZ	1	Control Bleeding in Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0W337ZZ	1	Control Bleeding in Oral Cavity and Throat, Via Natural or Artificial Opening
+0W338ZZ	1	Control Bleeding in Oral Cavity and Throat, Via Natural or Artificial Opening Endoscopic
+0W33XZZ	1	Control Bleeding in Oral Cavity and Throat, External Approach
+0W340ZZ	1	Control Bleeding in Upper Jaw, Open Approach
+0W343ZZ	1	Control Bleeding in Upper Jaw, Percutaneous Approach
+0W344ZZ	1	Control Bleeding in Upper Jaw, Percutaneous Endoscopic Approach
+0W350ZZ	1	Control Bleeding in Lower Jaw, Open Approach
+0W353ZZ	1	Control Bleeding in Lower Jaw, Percutaneous Approach
+0W354ZZ	1	Control Bleeding in Lower Jaw, Percutaneous Endoscopic Approach
+0W360ZZ	1	Control Bleeding in Neck, Open Approach
+0W363ZZ	1	Control Bleeding in Neck, Percutaneous Approach
+0W364ZZ	1	Control Bleeding in Neck, Percutaneous Endoscopic Approach
+0W380ZZ	1	Control Bleeding in Chest Wall, Open Approach
+0W383ZZ	1	Control Bleeding in Chest Wall, Percutaneous Approach
+0W384ZZ	1	Control Bleeding in Chest Wall, Percutaneous Endoscopic Approach
+0W390ZZ	1	Control Bleeding in Right Pleural Cavity, Open Approach
+0W393ZZ	1	Control Bleeding in Right Pleural Cavity, Percutaneous Approach
+0W394ZZ	1	Control Bleeding in Right Pleural Cavity, Percutaneous Endoscopic Approach
+0W3B0ZZ	1	Control Bleeding in Left Pleural Cavity, Open Approach
+0W3B3ZZ	1	Control Bleeding in Left Pleural Cavity, Percutaneous Approach
+0W3B4ZZ	1	Control Bleeding in Left Pleural Cavity, Percutaneous Endoscopic Approach
+0W3C0ZZ	1	Control Bleeding in Mediastinum, Open Approach
+0W3C3ZZ	1	Control Bleeding in Mediastinum, Percutaneous Approach
+0W3C4ZZ	1	Control Bleeding in Mediastinum, Percutaneous Endoscopic Approach
+0W3D0ZZ	1	Control Bleeding in Pericardial Cavity, Open Approach
+0W3D3ZZ	1	Control Bleeding in Pericardial Cavity, Percutaneous Approach
+0W3D4ZZ	1	Control Bleeding in Pericardial Cavity, Percutaneous Endoscopic Approach
+0W3F0ZZ	1	Control Bleeding in Abdominal Wall, Open Approach
+0W3F3ZZ	1	Control Bleeding in Abdominal Wall, Percutaneous Approach
+0W3F4ZZ	1	Control Bleeding in Abdominal Wall, Percutaneous Endoscopic Approach
+0W3G0ZZ	1	Control Bleeding in Peritoneal Cavity, Open Approach
+0W3G3ZZ	1	Control Bleeding in Peritoneal Cavity, Percutaneous Approach
+0W3G4ZZ	1	Control Bleeding in Peritoneal Cavity, Percutaneous Endoscopic Approach
+0W3H0ZZ	1	Control Bleeding in Retroperitoneum, Open Approach
+0W3H3ZZ	1	Control Bleeding in Retroperitoneum, Percutaneous Approach
+0W3H4ZZ	1	Control Bleeding in Retroperitoneum, Percutaneous Endoscopic Approach
+0W3J0ZZ	1	Control Bleeding in Pelvic Cavity, Open Approach
+0W3J3ZZ	1	Control Bleeding in Pelvic Cavity, Percutaneous Approach
+0W3J4ZZ	1	Control Bleeding in Pelvic Cavity, Percutaneous Endoscopic Approach
+0W3K0ZZ	1	Control Bleeding in Upper Back, Open Approach
+0W3K3ZZ	1	Control Bleeding in Upper Back, Percutaneous Approach
+0W3K4ZZ	1	Control Bleeding in Upper Back, Percutaneous Endoscopic Approach
+0W3L0ZZ	1	Control Bleeding in Lower Back, Open Approach
+0W3L3ZZ	1	Control Bleeding in Lower Back, Percutaneous Approach
+0W3L4ZZ	1	Control Bleeding in Lower Back, Percutaneous Endoscopic Approach
+0W3M0ZZ	1	Control Bleeding in Male Perineum, Open Approach
+0W3M3ZZ	1	Control Bleeding in Male Perineum, Percutaneous Approach
+0W3M4ZZ	1	Control Bleeding in Male Perineum, Percutaneous Endoscopic Approach
+0W3N0ZZ	1	Control Bleeding in Female Perineum, Open Approach
+0W3N3ZZ	1	Control Bleeding in Female Perineum, Percutaneous Approach
+0W3N4ZZ	1	Control Bleeding in Female Perineum, Percutaneous Endoscopic Approach
+0W3P0ZZ	1	Control Bleeding in Gastrointestinal Tract, Open Approach
+0W3P3ZZ	1	Control Bleeding in Gastrointestinal Tract, Percutaneous Approach
+0W3P4ZZ	1	Control Bleeding in Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0W3P7ZZ	1	Control Bleeding in Gastrointestinal Tract, Via Natural or Artificial Opening
+0W3P8ZZ	1	Control Bleeding in Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0W3Q0ZZ	1	Control Bleeding in Respiratory Tract, Open Approach
+0W3Q3ZZ	1	Control Bleeding in Respiratory Tract, Percutaneous Approach
+0W3Q4ZZ	1	Control Bleeding in Respiratory Tract, Percutaneous Endoscopic Approach
+0W3Q7ZZ	1	Control Bleeding in Respiratory Tract, Via Natural or Artificial Opening
+0W3Q8ZZ	1	Control Bleeding in Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0W3R0ZZ	1	Control Bleeding in Genitourinary Tract, Open Approach
+0W3R3ZZ	1	Control Bleeding in Genitourinary Tract, Percutaneous Approach
+0W3R4ZZ	1	Control Bleeding in Genitourinary Tract, Percutaneous Endoscopic Approach
+0W3R7ZZ	1	Control Bleeding in Genitourinary Tract, Via Natural or Artificial Opening
+0W3R8ZZ	1	Control Bleeding in Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0W4	0	Anatomical Regions, General, Creation
+0W4M070	1	Creation of Vagina in Male Perineum with Autologous Tissue Substitute, Open Approach
+0W4M0J0	1	Creation of Vagina in Male Perineum with Synthetic Substitute, Open Approach
+0W4M0K0	1	Creation of Vagina in Male Perineum with Nonautologous Tissue Substitute, Open Approach
+0W4N071	1	Creation of Penis in Female Perineum with Autologous Tissue Substitute, Open Approach
+0W4N0J1	1	Creation of Penis in Female Perineum with Synthetic Substitute, Open Approach
+0W4N0K1	1	Creation of Penis in Female Perineum with Nonautologous Tissue Substitute, Open Approach
+0W8	0	Anatomical Regions, General, Division
+0W8NXZZ	1	Division of Female Perineum, External Approach
+0W9	0	Anatomical Regions, General, Drainage
+0W9000Z	1	Drainage of Head with Drainage Device, Open Approach
+0W900ZX	1	Drainage of Head, Open Approach, Diagnostic
+0W900ZZ	1	Drainage of Head, Open Approach
+0W9030Z	1	Drainage of Head with Drainage Device, Percutaneous Approach
+0W903ZX	1	Drainage of Head, Percutaneous Approach, Diagnostic
+0W903ZZ	1	Drainage of Head, Percutaneous Approach
+0W9040Z	1	Drainage of Head with Drainage Device, Percutaneous Endoscopic Approach
+0W904ZX	1	Drainage of Head, Percutaneous Endoscopic Approach, Diagnostic
+0W904ZZ	1	Drainage of Head, Percutaneous Endoscopic Approach
+0W9100Z	1	Drainage of Cranial Cavity with Drainage Device, Open Approach
+0W910ZX	1	Drainage of Cranial Cavity, Open Approach, Diagnostic
+0W910ZZ	1	Drainage of Cranial Cavity, Open Approach
+0W9130Z	1	Drainage of Cranial Cavity with Drainage Device, Percutaneous Approach
+0W913ZX	1	Drainage of Cranial Cavity, Percutaneous Approach, Diagnostic
+0W913ZZ	1	Drainage of Cranial Cavity, Percutaneous Approach
+0W9140Z	1	Drainage of Cranial Cavity with Drainage Device, Percutaneous Endoscopic Approach
+0W914ZX	1	Drainage of Cranial Cavity, Percutaneous Endoscopic Approach, Diagnostic
+0W914ZZ	1	Drainage of Cranial Cavity, Percutaneous Endoscopic Approach
+0W9200Z	1	Drainage of Face with Drainage Device, Open Approach
+0W920ZX	1	Drainage of Face, Open Approach, Diagnostic
+0W920ZZ	1	Drainage of Face, Open Approach
+0W9230Z	1	Drainage of Face with Drainage Device, Percutaneous Approach
+0W923ZX	1	Drainage of Face, Percutaneous Approach, Diagnostic
+0W923ZZ	1	Drainage of Face, Percutaneous Approach
+0W9240Z	1	Drainage of Face with Drainage Device, Percutaneous Endoscopic Approach
+0W924ZX	1	Drainage of Face, Percutaneous Endoscopic Approach, Diagnostic
+0W924ZZ	1	Drainage of Face, Percutaneous Endoscopic Approach
+0W9300Z	1	Drainage of Oral Cavity and Throat with Drainage Device, Open Approach
+0W930ZX	1	Drainage of Oral Cavity and Throat, Open Approach, Diagnostic
+0W930ZZ	1	Drainage of Oral Cavity and Throat, Open Approach
+0W9330Z	1	Drainage of Oral Cavity and Throat with Drainage Device, Percutaneous Approach
+0W933ZX	1	Drainage of Oral Cavity and Throat, Percutaneous Approach, Diagnostic
+0W933ZZ	1	Drainage of Oral Cavity and Throat, Percutaneous Approach
+0W9340Z	1	Drainage of Oral Cavity and Throat with Drainage Device, Percutaneous Endoscopic Approach
+0W934ZX	1	Drainage of Oral Cavity and Throat, Percutaneous Endoscopic Approach, Diagnostic
+0W934ZZ	1	Drainage of Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0W9400Z	1	Drainage of Upper Jaw with Drainage Device, Open Approach
+0W940ZX	1	Drainage of Upper Jaw, Open Approach, Diagnostic
+0W940ZZ	1	Drainage of Upper Jaw, Open Approach
+0W9430Z	1	Drainage of Upper Jaw with Drainage Device, Percutaneous Approach
+0W943ZX	1	Drainage of Upper Jaw, Percutaneous Approach, Diagnostic
+0W943ZZ	1	Drainage of Upper Jaw, Percutaneous Approach
+0W9440Z	1	Drainage of Upper Jaw with Drainage Device, Percutaneous Endoscopic Approach
+0W944ZX	1	Drainage of Upper Jaw, Percutaneous Endoscopic Approach, Diagnostic
+0W944ZZ	1	Drainage of Upper Jaw, Percutaneous Endoscopic Approach
+0W9500Z	1	Drainage of Lower Jaw with Drainage Device, Open Approach
+0W950ZX	1	Drainage of Lower Jaw, Open Approach, Diagnostic
+0W950ZZ	1	Drainage of Lower Jaw, Open Approach
+0W9530Z	1	Drainage of Lower Jaw with Drainage Device, Percutaneous Approach
+0W953ZX	1	Drainage of Lower Jaw, Percutaneous Approach, Diagnostic
+0W953ZZ	1	Drainage of Lower Jaw, Percutaneous Approach
+0W9540Z	1	Drainage of Lower Jaw with Drainage Device, Percutaneous Endoscopic Approach
+0W954ZX	1	Drainage of Lower Jaw, Percutaneous Endoscopic Approach, Diagnostic
+0W954ZZ	1	Drainage of Lower Jaw, Percutaneous Endoscopic Approach
+0W9600Z	1	Drainage of Neck with Drainage Device, Open Approach
+0W960ZX	1	Drainage of Neck, Open Approach, Diagnostic
+0W960ZZ	1	Drainage of Neck, Open Approach
+0W9630Z	1	Drainage of Neck with Drainage Device, Percutaneous Approach
+0W963ZX	1	Drainage of Neck, Percutaneous Approach, Diagnostic
+0W963ZZ	1	Drainage of Neck, Percutaneous Approach
+0W9640Z	1	Drainage of Neck with Drainage Device, Percutaneous Endoscopic Approach
+0W964ZX	1	Drainage of Neck, Percutaneous Endoscopic Approach, Diagnostic
+0W964ZZ	1	Drainage of Neck, Percutaneous Endoscopic Approach
+0W9670Z	1	Drainage of Neck with Drainage Device, Via Natural or Artificial Opening
+0W967ZX	1	Drainage of Neck, Via Natural or Artificial Opening, Diagnostic
+0W967ZZ	1	Drainage of Neck, Via Natural or Artificial Opening
+0W9680Z	1	Drainage of Neck with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0W968ZX	1	Drainage of Neck, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0W968ZZ	1	Drainage of Neck, Via Natural or Artificial Opening Endoscopic
+0W9800Z	1	Drainage of Chest Wall with Drainage Device, Open Approach
+0W980ZX	1	Drainage of Chest Wall, Open Approach, Diagnostic
+0W980ZZ	1	Drainage of Chest Wall, Open Approach
+0W9830Z	1	Drainage of Chest Wall with Drainage Device, Percutaneous Approach
+0W983ZX	1	Drainage of Chest Wall, Percutaneous Approach, Diagnostic
+0W983ZZ	1	Drainage of Chest Wall, Percutaneous Approach
+0W9840Z	1	Drainage of Chest Wall with Drainage Device, Percutaneous Endoscopic Approach
+0W984ZX	1	Drainage of Chest Wall, Percutaneous Endoscopic Approach, Diagnostic
+0W984ZZ	1	Drainage of Chest Wall, Percutaneous Endoscopic Approach
+0W99003	1	Drainage of Right Pleural Cavity with Drainage Device, Active Mechanical Clearance, Open Approach
+0W9900Z	1	Drainage of Right Pleural Cavity with Drainage Device, Open Approach
+0W990ZX	1	Drainage of Right Pleural Cavity, Open Approach, Diagnostic
+0W990ZZ	1	Drainage of Right Pleural Cavity, Open Approach
+0W99303	1	Drainage of Right Pleural Cavity with Drainage Device, Active Mechanical Clearance, Percutaneous Approach
+0W9930Z	1	Drainage of Right Pleural Cavity with Drainage Device, Percutaneous Approach
+0W993ZX	1	Drainage of Right Pleural Cavity, Percutaneous Approach, Diagnostic
+0W993ZZ	1	Drainage of Right Pleural Cavity, Percutaneous Approach
+0W99403	1	Drainage of Right Pleural Cavity with Drainage Device, Active Mechanical Clearance, Percutaneous Endoscopic Approach
+0W9940Z	1	Drainage of Right Pleural Cavity with Drainage Device, Percutaneous Endoscopic Approach
+0W994ZX	1	Drainage of Right Pleural Cavity, Percutaneous Endoscopic Approach, Diagnostic
+0W994ZZ	1	Drainage of Right Pleural Cavity, Percutaneous Endoscopic Approach
+0W9B003	1	Drainage of Left Pleural Cavity with Drainage Device, Active Mechanical Clearance, Open Approach
+0W9B00Z	1	Drainage of Left Pleural Cavity with Drainage Device, Open Approach
+0W9B0ZX	1	Drainage of Left Pleural Cavity, Open Approach, Diagnostic
+0W9B0ZZ	1	Drainage of Left Pleural Cavity, Open Approach
+0W9B303	1	Drainage of Left Pleural Cavity with Drainage Device, Active Mechanical Clearance, Percutaneous Approach
+0W9B30Z	1	Drainage of Left Pleural Cavity with Drainage Device, Percutaneous Approach
+0W9B3ZX	1	Drainage of Left Pleural Cavity, Percutaneous Approach, Diagnostic
+0W9B3ZZ	1	Drainage of Left Pleural Cavity, Percutaneous Approach
+0W9B403	1	Drainage of Left Pleural Cavity with Drainage Device, Active Mechanical Clearance, Percutaneous Endoscopic Approach
+0W9B40Z	1	Drainage of Left Pleural Cavity with Drainage Device, Percutaneous Endoscopic Approach
+0W9B4ZX	1	Drainage of Left Pleural Cavity, Percutaneous Endoscopic Approach, Diagnostic
+0W9B4ZZ	1	Drainage of Left Pleural Cavity, Percutaneous Endoscopic Approach
+0W9C003	1	Drainage of Mediastinum with Drainage Device, Active Mechanical Clearance, Open Approach
+0W9C00Z	1	Drainage of Mediastinum with Drainage Device, Open Approach
+0W9C0ZX	1	Drainage of Mediastinum, Open Approach, Diagnostic
+0W9C0ZZ	1	Drainage of Mediastinum, Open Approach
+0W9C303	1	Drainage of Mediastinum with Drainage Device, Active Mechanical Clearance, Percutaneous Approach
+0W9C30Z	1	Drainage of Mediastinum with Drainage Device, Percutaneous Approach
+0W9C3ZX	1	Drainage of Mediastinum, Percutaneous Approach, Diagnostic
+0W9C3ZZ	1	Drainage of Mediastinum, Percutaneous Approach
+0W9C403	1	Drainage of Mediastinum with Drainage Device, Active Mechanical Clearance, Percutaneous Endoscopic Approach
+0W9C40Z	1	Drainage of Mediastinum with Drainage Device, Percutaneous Endoscopic Approach
+0W9C4ZX	1	Drainage of Mediastinum, Percutaneous Endoscopic Approach, Diagnostic
+0W9C4ZZ	1	Drainage of Mediastinum, Percutaneous Endoscopic Approach
+0W9D00Z	1	Drainage of Pericardial Cavity with Drainage Device, Open Approach
+0W9D0ZX	1	Drainage of Pericardial Cavity, Open Approach, Diagnostic
+0W9D0ZZ	1	Drainage of Pericardial Cavity, Open Approach
+0W9D30Z	1	Drainage of Pericardial Cavity with Drainage Device, Percutaneous Approach
+0W9D3ZX	1	Drainage of Pericardial Cavity, Percutaneous Approach, Diagnostic
+0W9D3ZZ	1	Drainage of Pericardial Cavity, Percutaneous Approach
+0W9D40Z	1	Drainage of Pericardial Cavity with Drainage Device, Percutaneous Endoscopic Approach
+0W9D4ZX	1	Drainage of Pericardial Cavity, Percutaneous Endoscopic Approach, Diagnostic
+0W9D4ZZ	1	Drainage of Pericardial Cavity, Percutaneous Endoscopic Approach
+0W9F00Z	1	Drainage of Abdominal Wall with Drainage Device, Open Approach
+0W9F0ZX	1	Drainage of Abdominal Wall, Open Approach, Diagnostic
+0W9F0ZZ	1	Drainage of Abdominal Wall, Open Approach
+0W9F30Z	1	Drainage of Abdominal Wall with Drainage Device, Percutaneous Approach
+0W9F3ZX	1	Drainage of Abdominal Wall, Percutaneous Approach, Diagnostic
+0W9F3ZZ	1	Drainage of Abdominal Wall, Percutaneous Approach
+0W9F40Z	1	Drainage of Abdominal Wall with Drainage Device, Percutaneous Endoscopic Approach
+0W9F4ZX	1	Drainage of Abdominal Wall, Percutaneous Endoscopic Approach, Diagnostic
+0W9F4ZZ	1	Drainage of Abdominal Wall, Percutaneous Endoscopic Approach
+0W9G00Z	1	Drainage of Peritoneal Cavity with Drainage Device, Open Approach
+0W9G0ZX	1	Drainage of Peritoneal Cavity, Open Approach, Diagnostic
+0W9G0ZZ	1	Drainage of Peritoneal Cavity, Open Approach
+0W9G30Z	1	Drainage of Peritoneal Cavity with Drainage Device, Percutaneous Approach
+0W9G3ZX	1	Drainage of Peritoneal Cavity, Percutaneous Approach, Diagnostic
+0W9G3ZZ	1	Drainage of Peritoneal Cavity, Percutaneous Approach
+0W9G40Z	1	Drainage of Peritoneal Cavity with Drainage Device, Percutaneous Endoscopic Approach
+0W9G4ZX	1	Drainage of Peritoneal Cavity, Percutaneous Endoscopic Approach, Diagnostic
+0W9G4ZZ	1	Drainage of Peritoneal Cavity, Percutaneous Endoscopic Approach
+0W9H00Z	1	Drainage of Retroperitoneum with Drainage Device, Open Approach
+0W9H0ZX	1	Drainage of Retroperitoneum, Open Approach, Diagnostic
+0W9H0ZZ	1	Drainage of Retroperitoneum, Open Approach
+0W9H30Z	1	Drainage of Retroperitoneum with Drainage Device, Percutaneous Approach
+0W9H3ZX	1	Drainage of Retroperitoneum, Percutaneous Approach, Diagnostic
+0W9H3ZZ	1	Drainage of Retroperitoneum, Percutaneous Approach
+0W9H40Z	1	Drainage of Retroperitoneum with Drainage Device, Percutaneous Endoscopic Approach
+0W9H4ZX	1	Drainage of Retroperitoneum, Percutaneous Endoscopic Approach, Diagnostic
+0W9H4ZZ	1	Drainage of Retroperitoneum, Percutaneous Endoscopic Approach
+0W9J00Z	1	Drainage of Pelvic Cavity with Drainage Device, Open Approach
+0W9J0ZX	1	Drainage of Pelvic Cavity, Open Approach, Diagnostic
+0W9J0ZZ	1	Drainage of Pelvic Cavity, Open Approach
+0W9J30Z	1	Drainage of Pelvic Cavity with Drainage Device, Percutaneous Approach
+0W9J3ZX	1	Drainage of Pelvic Cavity, Percutaneous Approach, Diagnostic
+0W9J3ZZ	1	Drainage of Pelvic Cavity, Percutaneous Approach
+0W9J40Z	1	Drainage of Pelvic Cavity with Drainage Device, Percutaneous Endoscopic Approach
+0W9J4ZX	1	Drainage of Pelvic Cavity, Percutaneous Endoscopic Approach, Diagnostic
+0W9J4ZZ	1	Drainage of Pelvic Cavity, Percutaneous Endoscopic Approach
+0W9J70Z	1	Drainage of Pelvic Cavity with Drainage Device, Via Natural or Artificial Opening
+0W9J7ZX	1	Drainage of Pelvic Cavity, Via Natural or Artificial Opening, Diagnostic
+0W9J7ZZ	1	Drainage of Pelvic Cavity, Via Natural or Artificial Opening
+0W9J80Z	1	Drainage of Pelvic Cavity with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0W9J8ZX	1	Drainage of Pelvic Cavity, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0W9J8ZZ	1	Drainage of Pelvic Cavity, Via Natural or Artificial Opening Endoscopic
+0W9K00Z	1	Drainage of Upper Back with Drainage Device, Open Approach
+0W9K0ZX	1	Drainage of Upper Back, Open Approach, Diagnostic
+0W9K0ZZ	1	Drainage of Upper Back, Open Approach
+0W9K30Z	1	Drainage of Upper Back with Drainage Device, Percutaneous Approach
+0W9K3ZX	1	Drainage of Upper Back, Percutaneous Approach, Diagnostic
+0W9K3ZZ	1	Drainage of Upper Back, Percutaneous Approach
+0W9K40Z	1	Drainage of Upper Back with Drainage Device, Percutaneous Endoscopic Approach
+0W9K4ZX	1	Drainage of Upper Back, Percutaneous Endoscopic Approach, Diagnostic
+0W9K4ZZ	1	Drainage of Upper Back, Percutaneous Endoscopic Approach
+0W9L00Z	1	Drainage of Lower Back with Drainage Device, Open Approach
+0W9L0ZX	1	Drainage of Lower Back, Open Approach, Diagnostic
+0W9L0ZZ	1	Drainage of Lower Back, Open Approach
+0W9L30Z	1	Drainage of Lower Back with Drainage Device, Percutaneous Approach
+0W9L3ZX	1	Drainage of Lower Back, Percutaneous Approach, Diagnostic
+0W9L3ZZ	1	Drainage of Lower Back, Percutaneous Approach
+0W9L40Z	1	Drainage of Lower Back with Drainage Device, Percutaneous Endoscopic Approach
+0W9L4ZX	1	Drainage of Lower Back, Percutaneous Endoscopic Approach, Diagnostic
+0W9L4ZZ	1	Drainage of Lower Back, Percutaneous Endoscopic Approach
+0W9M00Z	1	Drainage of Male Perineum with Drainage Device, Open Approach
+0W9M0ZX	1	Drainage of Male Perineum, Open Approach, Diagnostic
+0W9M0ZZ	1	Drainage of Male Perineum, Open Approach
+0W9M30Z	1	Drainage of Male Perineum with Drainage Device, Percutaneous Approach
+0W9M3ZX	1	Drainage of Male Perineum, Percutaneous Approach, Diagnostic
+0W9M3ZZ	1	Drainage of Male Perineum, Percutaneous Approach
+0W9M40Z	1	Drainage of Male Perineum with Drainage Device, Percutaneous Endoscopic Approach
+0W9M4ZX	1	Drainage of Male Perineum, Percutaneous Endoscopic Approach, Diagnostic
+0W9M4ZZ	1	Drainage of Male Perineum, Percutaneous Endoscopic Approach
+0W9N00Z	1	Drainage of Female Perineum with Drainage Device, Open Approach
+0W9N0ZX	1	Drainage of Female Perineum, Open Approach, Diagnostic
+0W9N0ZZ	1	Drainage of Female Perineum, Open Approach
+0W9N30Z	1	Drainage of Female Perineum with Drainage Device, Percutaneous Approach
+0W9N3ZX	1	Drainage of Female Perineum, Percutaneous Approach, Diagnostic
+0W9N3ZZ	1	Drainage of Female Perineum, Percutaneous Approach
+0W9N40Z	1	Drainage of Female Perineum with Drainage Device, Percutaneous Endoscopic Approach
+0W9N4ZX	1	Drainage of Female Perineum, Percutaneous Endoscopic Approach, Diagnostic
+0W9N4ZZ	1	Drainage of Female Perineum, Percutaneous Endoscopic Approach
+0WB	0	Anatomical Regions, General, Excision
+0WB00ZX	1	Excision of Head, Open Approach, Diagnostic
+0WB00ZZ	1	Excision of Head, Open Approach
+0WB03ZX	1	Excision of Head, Percutaneous Approach, Diagnostic
+0WB03ZZ	1	Excision of Head, Percutaneous Approach
+0WB04ZX	1	Excision of Head, Percutaneous Endoscopic Approach, Diagnostic
+0WB04ZZ	1	Excision of Head, Percutaneous Endoscopic Approach
+0WB0XZX	1	Excision of Head, External Approach, Diagnostic
+0WB0XZZ	1	Excision of Head, External Approach
+0WB20ZX	1	Excision of Face, Open Approach, Diagnostic
+0WB20ZZ	1	Excision of Face, Open Approach
+0WB23ZX	1	Excision of Face, Percutaneous Approach, Diagnostic
+0WB23ZZ	1	Excision of Face, Percutaneous Approach
+0WB24ZX	1	Excision of Face, Percutaneous Endoscopic Approach, Diagnostic
+0WB24ZZ	1	Excision of Face, Percutaneous Endoscopic Approach
+0WB2XZX	1	Excision of Face, External Approach, Diagnostic
+0WB2XZZ	1	Excision of Face, External Approach
+0WB30ZX	1	Excision of Oral Cavity and Throat, Open Approach, Diagnostic
+0WB30ZZ	1	Excision of Oral Cavity and Throat, Open Approach
+0WB33ZX	1	Excision of Oral Cavity and Throat, Percutaneous Approach, Diagnostic
+0WB33ZZ	1	Excision of Oral Cavity and Throat, Percutaneous Approach
+0WB34ZX	1	Excision of Oral Cavity and Throat, Percutaneous Endoscopic Approach, Diagnostic
+0WB34ZZ	1	Excision of Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0WB3XZX	1	Excision of Oral Cavity and Throat, External Approach, Diagnostic
+0WB3XZZ	1	Excision of Oral Cavity and Throat, External Approach
+0WB40ZX	1	Excision of Upper Jaw, Open Approach, Diagnostic
+0WB40ZZ	1	Excision of Upper Jaw, Open Approach
+0WB43ZX	1	Excision of Upper Jaw, Percutaneous Approach, Diagnostic
+0WB43ZZ	1	Excision of Upper Jaw, Percutaneous Approach
+0WB44ZX	1	Excision of Upper Jaw, Percutaneous Endoscopic Approach, Diagnostic
+0WB44ZZ	1	Excision of Upper Jaw, Percutaneous Endoscopic Approach
+0WB4XZX	1	Excision of Upper Jaw, External Approach, Diagnostic
+0WB4XZZ	1	Excision of Upper Jaw, External Approach
+0WB50ZX	1	Excision of Lower Jaw, Open Approach, Diagnostic
+0WB50ZZ	1	Excision of Lower Jaw, Open Approach
+0WB53ZX	1	Excision of Lower Jaw, Percutaneous Approach, Diagnostic
+0WB53ZZ	1	Excision of Lower Jaw, Percutaneous Approach
+0WB54ZX	1	Excision of Lower Jaw, Percutaneous Endoscopic Approach, Diagnostic
+0WB54ZZ	1	Excision of Lower Jaw, Percutaneous Endoscopic Approach
+0WB5XZX	1	Excision of Lower Jaw, External Approach, Diagnostic
+0WB5XZZ	1	Excision of Lower Jaw, External Approach
+0WB60ZX	1	Excision of Neck, Open Approach, Diagnostic
+0WB60ZZ	1	Excision of Neck, Open Approach
+0WB63ZX	1	Excision of Neck, Percutaneous Approach, Diagnostic
+0WB63ZZ	1	Excision of Neck, Percutaneous Approach
+0WB64ZX	1	Excision of Neck, Percutaneous Endoscopic Approach, Diagnostic
+0WB64ZZ	1	Excision of Neck, Percutaneous Endoscopic Approach
+0WB6XZ2	1	Excision of Neck, Stoma, External Approach
+0WB6XZX	1	Excision of Neck, External Approach, Diagnostic
+0WB6XZZ	1	Excision of Neck, External Approach
+0WB80ZX	1	Excision of Chest Wall, Open Approach, Diagnostic
+0WB80ZZ	1	Excision of Chest Wall, Open Approach
+0WB83ZX	1	Excision of Chest Wall, Percutaneous Approach, Diagnostic
+0WB83ZZ	1	Excision of Chest Wall, Percutaneous Approach
+0WB84ZX	1	Excision of Chest Wall, Percutaneous Endoscopic Approach, Diagnostic
+0WB84ZZ	1	Excision of Chest Wall, Percutaneous Endoscopic Approach
+0WB8XZX	1	Excision of Chest Wall, External Approach, Diagnostic
+0WB8XZZ	1	Excision of Chest Wall, External Approach
+0WBC0ZX	1	Excision of Mediastinum, Open Approach, Diagnostic
+0WBC0ZZ	1	Excision of Mediastinum, Open Approach
+0WBC3ZX	1	Excision of Mediastinum, Percutaneous Approach, Diagnostic
+0WBC3ZZ	1	Excision of Mediastinum, Percutaneous Approach
+0WBC4ZX	1	Excision of Mediastinum, Percutaneous Endoscopic Approach, Diagnostic
+0WBC4ZZ	1	Excision of Mediastinum, Percutaneous Endoscopic Approach
+0WBF0ZX	1	Excision of Abdominal Wall, Open Approach, Diagnostic
+0WBF0ZZ	1	Excision of Abdominal Wall, Open Approach
+0WBF3ZX	1	Excision of Abdominal Wall, Percutaneous Approach, Diagnostic
+0WBF3ZZ	1	Excision of Abdominal Wall, Percutaneous Approach
+0WBF4ZX	1	Excision of Abdominal Wall, Percutaneous Endoscopic Approach, Diagnostic
+0WBF4ZZ	1	Excision of Abdominal Wall, Percutaneous Endoscopic Approach
+0WBFXZ2	1	Excision of Abdominal Wall, Stoma, External Approach
+0WBFXZX	1	Excision of Abdominal Wall, External Approach, Diagnostic
+0WBFXZZ	1	Excision of Abdominal Wall, External Approach
+0WBH0ZX	1	Excision of Retroperitoneum, Open Approach, Diagnostic
+0WBH0ZZ	1	Excision of Retroperitoneum, Open Approach
+0WBH3ZX	1	Excision of Retroperitoneum, Percutaneous Approach, Diagnostic
+0WBH3ZZ	1	Excision of Retroperitoneum, Percutaneous Approach
+0WBH4ZX	1	Excision of Retroperitoneum, Percutaneous Endoscopic Approach, Diagnostic
+0WBH4ZZ	1	Excision of Retroperitoneum, Percutaneous Endoscopic Approach
+0WBK0ZX	1	Excision of Upper Back, Open Approach, Diagnostic
+0WBK0ZZ	1	Excision of Upper Back, Open Approach
+0WBK3ZX	1	Excision of Upper Back, Percutaneous Approach, Diagnostic
+0WBK3ZZ	1	Excision of Upper Back, Percutaneous Approach
+0WBK4ZX	1	Excision of Upper Back, Percutaneous Endoscopic Approach, Diagnostic
+0WBK4ZZ	1	Excision of Upper Back, Percutaneous Endoscopic Approach
+0WBKXZX	1	Excision of Upper Back, External Approach, Diagnostic
+0WBKXZZ	1	Excision of Upper Back, External Approach
+0WBL0ZX	1	Excision of Lower Back, Open Approach, Diagnostic
+0WBL0ZZ	1	Excision of Lower Back, Open Approach
+0WBL3ZX	1	Excision of Lower Back, Percutaneous Approach, Diagnostic
+0WBL3ZZ	1	Excision of Lower Back, Percutaneous Approach
+0WBL4ZX	1	Excision of Lower Back, Percutaneous Endoscopic Approach, Diagnostic
+0WBL4ZZ	1	Excision of Lower Back, Percutaneous Endoscopic Approach
+0WBLXZX	1	Excision of Lower Back, External Approach, Diagnostic
+0WBLXZZ	1	Excision of Lower Back, External Approach
+0WBM0ZX	1	Excision of Male Perineum, Open Approach, Diagnostic
+0WBM0ZZ	1	Excision of Male Perineum, Open Approach
+0WBM3ZX	1	Excision of Male Perineum, Percutaneous Approach, Diagnostic
+0WBM3ZZ	1	Excision of Male Perineum, Percutaneous Approach
+0WBM4ZX	1	Excision of Male Perineum, Percutaneous Endoscopic Approach, Diagnostic
+0WBM4ZZ	1	Excision of Male Perineum, Percutaneous Endoscopic Approach
+0WBMXZX	1	Excision of Male Perineum, External Approach, Diagnostic
+0WBMXZZ	1	Excision of Male Perineum, External Approach
+0WBN0ZX	1	Excision of Female Perineum, Open Approach, Diagnostic
+0WBN0ZZ	1	Excision of Female Perineum, Open Approach
+0WBN3ZX	1	Excision of Female Perineum, Percutaneous Approach, Diagnostic
+0WBN3ZZ	1	Excision of Female Perineum, Percutaneous Approach
+0WBN4ZX	1	Excision of Female Perineum, Percutaneous Endoscopic Approach, Diagnostic
+0WBN4ZZ	1	Excision of Female Perineum, Percutaneous Endoscopic Approach
+0WBNXZX	1	Excision of Female Perineum, External Approach, Diagnostic
+0WBNXZZ	1	Excision of Female Perineum, External Approach
+0WC	0	Anatomical Regions, General, Extirpation
+0WC10ZZ	1	Extirpation of Matter from Cranial Cavity, Open Approach
+0WC13ZZ	1	Extirpation of Matter from Cranial Cavity, Percutaneous Approach
+0WC14ZZ	1	Extirpation of Matter from Cranial Cavity, Percutaneous Endoscopic Approach
+0WC1XZZ	1	Extirpation of Matter from Cranial Cavity, External Approach
+0WC30ZZ	1	Extirpation of Matter from Oral Cavity and Throat, Open Approach
+0WC33ZZ	1	Extirpation of Matter from Oral Cavity and Throat, Percutaneous Approach
+0WC34ZZ	1	Extirpation of Matter from Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0WC3XZZ	1	Extirpation of Matter from Oral Cavity and Throat, External Approach
+0WC40ZZ	1	Extirpation of Matter from Upper Jaw, Open Approach
+0WC43ZZ	1	Extirpation of Matter from Upper Jaw, Percutaneous Approach
+0WC44ZZ	1	Extirpation of Matter from Upper Jaw, Percutaneous Endoscopic Approach
+0WC50ZZ	1	Extirpation of Matter from Lower Jaw, Open Approach
+0WC53ZZ	1	Extirpation of Matter from Lower Jaw, Percutaneous Approach
+0WC54ZZ	1	Extirpation of Matter from Lower Jaw, Percutaneous Endoscopic Approach
+0WC90ZZ	1	Extirpation of Matter from Right Pleural Cavity, Open Approach
+0WC93ZZ	1	Extirpation of Matter from Right Pleural Cavity, Percutaneous Approach
+0WC94ZZ	1	Extirpation of Matter from Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WC9XZZ	1	Extirpation of Matter from Right Pleural Cavity, External Approach
+0WCB0ZZ	1	Extirpation of Matter from Left Pleural Cavity, Open Approach
+0WCB3ZZ	1	Extirpation of Matter from Left Pleural Cavity, Percutaneous Approach
+0WCB4ZZ	1	Extirpation of Matter from Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WCBXZZ	1	Extirpation of Matter from Left Pleural Cavity, External Approach
+0WCC0ZZ	1	Extirpation of Matter from Mediastinum, Open Approach
+0WCC3ZZ	1	Extirpation of Matter from Mediastinum, Percutaneous Approach
+0WCC4ZZ	1	Extirpation of Matter from Mediastinum, Percutaneous Endoscopic Approach
+0WCCXZZ	1	Extirpation of Matter from Mediastinum, External Approach
+0WCD0ZZ	1	Extirpation of Matter from Pericardial Cavity, Open Approach
+0WCD3ZZ	1	Extirpation of Matter from Pericardial Cavity, Percutaneous Approach
+0WCD4ZZ	1	Extirpation of Matter from Pericardial Cavity, Percutaneous Endoscopic Approach
+0WCDXZZ	1	Extirpation of Matter from Pericardial Cavity, External Approach
+0WCG0ZZ	1	Extirpation of Matter from Peritoneal Cavity, Open Approach
+0WCG3ZZ	1	Extirpation of Matter from Peritoneal Cavity, Percutaneous Approach
+0WCG4ZZ	1	Extirpation of Matter from Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WCGXZZ	1	Extirpation of Matter from Peritoneal Cavity, External Approach
+0WCH0ZZ	1	Extirpation of Matter from Retroperitoneum, Open Approach
+0WCH3ZZ	1	Extirpation of Matter from Retroperitoneum, Percutaneous Approach
+0WCH4ZZ	1	Extirpation of Matter from Retroperitoneum, Percutaneous Endoscopic Approach
+0WCHXZZ	1	Extirpation of Matter from Retroperitoneum, External Approach
+0WCJ0ZZ	1	Extirpation of Matter from Pelvic Cavity, Open Approach
+0WCJ3ZZ	1	Extirpation of Matter from Pelvic Cavity, Percutaneous Approach
+0WCJ4ZZ	1	Extirpation of Matter from Pelvic Cavity, Percutaneous Endoscopic Approach
+0WCJXZZ	1	Extirpation of Matter from Pelvic Cavity, External Approach
+0WCP0ZZ	1	Extirpation of Matter from Gastrointestinal Tract, Open Approach
+0WCP3ZZ	1	Extirpation of Matter from Gastrointestinal Tract, Percutaneous Approach
+0WCP4ZZ	1	Extirpation of Matter from Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WCP7ZZ	1	Extirpation of Matter from Gastrointestinal Tract, Via Natural or Artificial Opening
+0WCP8ZZ	1	Extirpation of Matter from Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WCPXZZ	1	Extirpation of Matter from Gastrointestinal Tract, External Approach
+0WCQ0ZZ	1	Extirpation of Matter from Respiratory Tract, Open Approach
+0WCQ3ZZ	1	Extirpation of Matter from Respiratory Tract, Percutaneous Approach
+0WCQ4ZZ	1	Extirpation of Matter from Respiratory Tract, Percutaneous Endoscopic Approach
+0WCQ7ZZ	1	Extirpation of Matter from Respiratory Tract, Via Natural or Artificial Opening
+0WCQ8ZZ	1	Extirpation of Matter from Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WCQXZZ	1	Extirpation of Matter from Respiratory Tract, External Approach
+0WCR0ZZ	1	Extirpation of Matter from Genitourinary Tract, Open Approach
+0WCR3ZZ	1	Extirpation of Matter from Genitourinary Tract, Percutaneous Approach
+0WCR4ZZ	1	Extirpation of Matter from Genitourinary Tract, Percutaneous Endoscopic Approach
+0WCR7ZZ	1	Extirpation of Matter from Genitourinary Tract, Via Natural or Artificial Opening
+0WCR8ZZ	1	Extirpation of Matter from Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WCRXZZ	1	Extirpation of Matter from Genitourinary Tract, External Approach
+0WF	0	Anatomical Regions, General, Fragmentation
+0WF10ZZ	1	Fragmentation in Cranial Cavity, Open Approach
+0WF13ZZ	1	Fragmentation in Cranial Cavity, Percutaneous Approach
+0WF14ZZ	1	Fragmentation in Cranial Cavity, Percutaneous Endoscopic Approach
+0WF1XZZ	1	Fragmentation in Cranial Cavity, External Approach
+0WF30ZZ	1	Fragmentation in Oral Cavity and Throat, Open Approach
+0WF33ZZ	1	Fragmentation in Oral Cavity and Throat, Percutaneous Approach
+0WF34ZZ	1	Fragmentation in Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0WF3XZZ	1	Fragmentation in Oral Cavity and Throat, External Approach
+0WF90ZZ	1	Fragmentation in Right Pleural Cavity, Open Approach
+0WF93ZZ	1	Fragmentation in Right Pleural Cavity, Percutaneous Approach
+0WF94ZZ	1	Fragmentation in Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WF9XZZ	1	Fragmentation in Right Pleural Cavity, External Approach
+0WFB0ZZ	1	Fragmentation in Left Pleural Cavity, Open Approach
+0WFB3ZZ	1	Fragmentation in Left Pleural Cavity, Percutaneous Approach
+0WFB4ZZ	1	Fragmentation in Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WFBXZZ	1	Fragmentation in Left Pleural Cavity, External Approach
+0WFC0ZZ	1	Fragmentation in Mediastinum, Open Approach
+0WFC3ZZ	1	Fragmentation in Mediastinum, Percutaneous Approach
+0WFC4ZZ	1	Fragmentation in Mediastinum, Percutaneous Endoscopic Approach
+0WFCXZZ	1	Fragmentation in Mediastinum, External Approach
+0WFD0ZZ	1	Fragmentation in Pericardial Cavity, Open Approach
+0WFD3ZZ	1	Fragmentation in Pericardial Cavity, Percutaneous Approach
+0WFD4ZZ	1	Fragmentation in Pericardial Cavity, Percutaneous Endoscopic Approach
+0WFDXZZ	1	Fragmentation in Pericardial Cavity, External Approach
+0WFG0ZZ	1	Fragmentation in Peritoneal Cavity, Open Approach
+0WFG3ZZ	1	Fragmentation in Peritoneal Cavity, Percutaneous Approach
+0WFG4ZZ	1	Fragmentation in Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WFGXZZ	1	Fragmentation in Peritoneal Cavity, External Approach
+0WFJ0ZZ	1	Fragmentation in Pelvic Cavity, Open Approach
+0WFJ3ZZ	1	Fragmentation in Pelvic Cavity, Percutaneous Approach
+0WFJ4ZZ	1	Fragmentation in Pelvic Cavity, Percutaneous Endoscopic Approach
+0WFJXZZ	1	Fragmentation in Pelvic Cavity, External Approach
+0WFP0ZZ	1	Fragmentation in Gastrointestinal Tract, Open Approach
+0WFP3ZZ	1	Fragmentation in Gastrointestinal Tract, Percutaneous Approach
+0WFP4ZZ	1	Fragmentation in Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WFP7ZZ	1	Fragmentation in Gastrointestinal Tract, Via Natural or Artificial Opening
+0WFP8ZZ	1	Fragmentation in Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WFPXZZ	1	Fragmentation in Gastrointestinal Tract, External Approach
+0WFQ0ZZ	1	Fragmentation in Respiratory Tract, Open Approach
+0WFQ3ZZ	1	Fragmentation in Respiratory Tract, Percutaneous Approach
+0WFQ4ZZ	1	Fragmentation in Respiratory Tract, Percutaneous Endoscopic Approach
+0WFQ7ZZ	1	Fragmentation in Respiratory Tract, Via Natural or Artificial Opening
+0WFQ8ZZ	1	Fragmentation in Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WFQXZZ	1	Fragmentation in Respiratory Tract, External Approach
+0WFR0ZZ	1	Fragmentation in Genitourinary Tract, Open Approach
+0WFR3ZZ	1	Fragmentation in Genitourinary Tract, Percutaneous Approach
+0WFR4ZZ	1	Fragmentation in Genitourinary Tract, Percutaneous Endoscopic Approach
+0WFR7ZZ	1	Fragmentation in Genitourinary Tract, Via Natural or Artificial Opening
+0WFR8ZZ	1	Fragmentation in Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WFRXZZ	1	Fragmentation in Genitourinary Tract, External Approach
+0WH	0	Anatomical Regions, General, Insertion
+0WH001Z	1	Insertion of Radioactive Element into Head, Open Approach
+0WH003Z	1	Insertion of Infusion Device into Head, Open Approach
+0WH00YZ	1	Insertion of Other Device into Head, Open Approach
+0WH031Z	1	Insertion of Radioactive Element into Head, Percutaneous Approach
+0WH033Z	1	Insertion of Infusion Device into Head, Percutaneous Approach
+0WH03YZ	1	Insertion of Other Device into Head, Percutaneous Approach
+0WH041Z	1	Insertion of Radioactive Element into Head, Percutaneous Endoscopic Approach
+0WH043Z	1	Insertion of Infusion Device into Head, Percutaneous Endoscopic Approach
+0WH04YZ	1	Insertion of Other Device into Head, Percutaneous Endoscopic Approach
+0WH101Z	1	Insertion of Radioactive Element into Cranial Cavity, Open Approach
+0WH103Z	1	Insertion of Infusion Device into Cranial Cavity, Open Approach
+0WH10YZ	1	Insertion of Other Device into Cranial Cavity, Open Approach
+0WH131Z	1	Insertion of Radioactive Element into Cranial Cavity, Percutaneous Approach
+0WH133Z	1	Insertion of Infusion Device into Cranial Cavity, Percutaneous Approach
+0WH13YZ	1	Insertion of Other Device into Cranial Cavity, Percutaneous Approach
+0WH141Z	1	Insertion of Radioactive Element into Cranial Cavity, Percutaneous Endoscopic Approach
+0WH143Z	1	Insertion of Infusion Device into Cranial Cavity, Percutaneous Endoscopic Approach
+0WH14YZ	1	Insertion of Other Device into Cranial Cavity, Percutaneous Endoscopic Approach
+0WH201Z	1	Insertion of Radioactive Element into Face, Open Approach
+0WH203Z	1	Insertion of Infusion Device into Face, Open Approach
+0WH20YZ	1	Insertion of Other Device into Face, Open Approach
+0WH231Z	1	Insertion of Radioactive Element into Face, Percutaneous Approach
+0WH233Z	1	Insertion of Infusion Device into Face, Percutaneous Approach
+0WH23YZ	1	Insertion of Other Device into Face, Percutaneous Approach
+0WH241Z	1	Insertion of Radioactive Element into Face, Percutaneous Endoscopic Approach
+0WH243Z	1	Insertion of Infusion Device into Face, Percutaneous Endoscopic Approach
+0WH24YZ	1	Insertion of Other Device into Face, Percutaneous Endoscopic Approach
+0WH301Z	1	Insertion of Radioactive Element into Oral Cavity and Throat, Open Approach
+0WH303Z	1	Insertion of Infusion Device into Oral Cavity and Throat, Open Approach
+0WH30YZ	1	Insertion of Other Device into Oral Cavity and Throat, Open Approach
+0WH331Z	1	Insertion of Radioactive Element into Oral Cavity and Throat, Percutaneous Approach
+0WH333Z	1	Insertion of Infusion Device into Oral Cavity and Throat, Percutaneous Approach
+0WH33YZ	1	Insertion of Other Device into Oral Cavity and Throat, Percutaneous Approach
+0WH341Z	1	Insertion of Radioactive Element into Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0WH343Z	1	Insertion of Infusion Device into Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0WH34YZ	1	Insertion of Other Device into Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0WH401Z	1	Insertion of Radioactive Element into Upper Jaw, Open Approach
+0WH403Z	1	Insertion of Infusion Device into Upper Jaw, Open Approach
+0WH40YZ	1	Insertion of Other Device into Upper Jaw, Open Approach
+0WH431Z	1	Insertion of Radioactive Element into Upper Jaw, Percutaneous Approach
+0WH433Z	1	Insertion of Infusion Device into Upper Jaw, Percutaneous Approach
+0WH43YZ	1	Insertion of Other Device into Upper Jaw, Percutaneous Approach
+0WH441Z	1	Insertion of Radioactive Element into Upper Jaw, Percutaneous Endoscopic Approach
+0WH443Z	1	Insertion of Infusion Device into Upper Jaw, Percutaneous Endoscopic Approach
+0WH44YZ	1	Insertion of Other Device into Upper Jaw, Percutaneous Endoscopic Approach
+0WH501Z	1	Insertion of Radioactive Element into Lower Jaw, Open Approach
+0WH503Z	1	Insertion of Infusion Device into Lower Jaw, Open Approach
+0WH50YZ	1	Insertion of Other Device into Lower Jaw, Open Approach
+0WH531Z	1	Insertion of Radioactive Element into Lower Jaw, Percutaneous Approach
+0WH533Z	1	Insertion of Infusion Device into Lower Jaw, Percutaneous Approach
+0WH53YZ	1	Insertion of Other Device into Lower Jaw, Percutaneous Approach
+0WH541Z	1	Insertion of Radioactive Element into Lower Jaw, Percutaneous Endoscopic Approach
+0WH543Z	1	Insertion of Infusion Device into Lower Jaw, Percutaneous Endoscopic Approach
+0WH54YZ	1	Insertion of Other Device into Lower Jaw, Percutaneous Endoscopic Approach
+0WH601Z	1	Insertion of Radioactive Element into Neck, Open Approach
+0WH603Z	1	Insertion of Infusion Device into Neck, Open Approach
+0WH60YZ	1	Insertion of Other Device into Neck, Open Approach
+0WH631Z	1	Insertion of Radioactive Element into Neck, Percutaneous Approach
+0WH633Z	1	Insertion of Infusion Device into Neck, Percutaneous Approach
+0WH63YZ	1	Insertion of Other Device into Neck, Percutaneous Approach
+0WH641Z	1	Insertion of Radioactive Element into Neck, Percutaneous Endoscopic Approach
+0WH643Z	1	Insertion of Infusion Device into Neck, Percutaneous Endoscopic Approach
+0WH64YZ	1	Insertion of Other Device into Neck, Percutaneous Endoscopic Approach
+0WH801Z	1	Insertion of Radioactive Element into Chest Wall, Open Approach
+0WH803Z	1	Insertion of Infusion Device into Chest Wall, Open Approach
+0WH80YZ	1	Insertion of Other Device into Chest Wall, Open Approach
+0WH831Z	1	Insertion of Radioactive Element into Chest Wall, Percutaneous Approach
+0WH833Z	1	Insertion of Infusion Device into Chest Wall, Percutaneous Approach
+0WH83YZ	1	Insertion of Other Device into Chest Wall, Percutaneous Approach
+0WH841Z	1	Insertion of Radioactive Element into Chest Wall, Percutaneous Endoscopic Approach
+0WH843Z	1	Insertion of Infusion Device into Chest Wall, Percutaneous Endoscopic Approach
+0WH84YZ	1	Insertion of Other Device into Chest Wall, Percutaneous Endoscopic Approach
+0WH901Z	1	Insertion of Radioactive Element into Right Pleural Cavity, Open Approach
+0WH903Z	1	Insertion of Infusion Device into Right Pleural Cavity, Open Approach
+0WH90YZ	1	Insertion of Other Device into Right Pleural Cavity, Open Approach
+0WH931Z	1	Insertion of Radioactive Element into Right Pleural Cavity, Percutaneous Approach
+0WH933Z	1	Insertion of Infusion Device into Right Pleural Cavity, Percutaneous Approach
+0WH93YZ	1	Insertion of Other Device into Right Pleural Cavity, Percutaneous Approach
+0WH941Z	1	Insertion of Radioactive Element into Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WH943Z	1	Insertion of Infusion Device into Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WH94YZ	1	Insertion of Other Device into Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WHB01Z	1	Insertion of Radioactive Element into Left Pleural Cavity, Open Approach
+0WHB03Z	1	Insertion of Infusion Device into Left Pleural Cavity, Open Approach
+0WHB0YZ	1	Insertion of Other Device into Left Pleural Cavity, Open Approach
+0WHB31Z	1	Insertion of Radioactive Element into Left Pleural Cavity, Percutaneous Approach
+0WHB33Z	1	Insertion of Infusion Device into Left Pleural Cavity, Percutaneous Approach
+0WHB3YZ	1	Insertion of Other Device into Left Pleural Cavity, Percutaneous Approach
+0WHB41Z	1	Insertion of Radioactive Element into Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WHB43Z	1	Insertion of Infusion Device into Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WHB4YZ	1	Insertion of Other Device into Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WHC01Z	1	Insertion of Radioactive Element into Mediastinum, Open Approach
+0WHC03Z	1	Insertion of Infusion Device into Mediastinum, Open Approach
+0WHC0GZ	1	Insertion of Defibrillator Lead into Mediastinum, Open Approach
+0WHC0YZ	1	Insertion of Other Device into Mediastinum, Open Approach
+0WHC31Z	1	Insertion of Radioactive Element into Mediastinum, Percutaneous Approach
+0WHC33Z	1	Insertion of Infusion Device into Mediastinum, Percutaneous Approach
+0WHC3GZ	1	Insertion of Defibrillator Lead into Mediastinum, Percutaneous Approach
+0WHC3YZ	1	Insertion of Other Device into Mediastinum, Percutaneous Approach
+0WHC41Z	1	Insertion of Radioactive Element into Mediastinum, Percutaneous Endoscopic Approach
+0WHC43Z	1	Insertion of Infusion Device into Mediastinum, Percutaneous Endoscopic Approach
+0WHC4GZ	1	Insertion of Defibrillator Lead into Mediastinum, Percutaneous Endoscopic Approach
+0WHC4YZ	1	Insertion of Other Device into Mediastinum, Percutaneous Endoscopic Approach
+0WHD01Z	1	Insertion of Radioactive Element into Pericardial Cavity, Open Approach
+0WHD03Z	1	Insertion of Infusion Device into Pericardial Cavity, Open Approach
+0WHD0YZ	1	Insertion of Other Device into Pericardial Cavity, Open Approach
+0WHD31Z	1	Insertion of Radioactive Element into Pericardial Cavity, Percutaneous Approach
+0WHD33Z	1	Insertion of Infusion Device into Pericardial Cavity, Percutaneous Approach
+0WHD3YZ	1	Insertion of Other Device into Pericardial Cavity, Percutaneous Approach
+0WHD41Z	1	Insertion of Radioactive Element into Pericardial Cavity, Percutaneous Endoscopic Approach
+0WHD43Z	1	Insertion of Infusion Device into Pericardial Cavity, Percutaneous Endoscopic Approach
+0WHD4YZ	1	Insertion of Other Device into Pericardial Cavity, Percutaneous Endoscopic Approach
+0WHF01Z	1	Insertion of Radioactive Element into Abdominal Wall, Open Approach
+0WHF03Z	1	Insertion of Infusion Device into Abdominal Wall, Open Approach
+0WHF0YZ	1	Insertion of Other Device into Abdominal Wall, Open Approach
+0WHF31Z	1	Insertion of Radioactive Element into Abdominal Wall, Percutaneous Approach
+0WHF33Z	1	Insertion of Infusion Device into Abdominal Wall, Percutaneous Approach
+0WHF3YZ	1	Insertion of Other Device into Abdominal Wall, Percutaneous Approach
+0WHF41Z	1	Insertion of Radioactive Element into Abdominal Wall, Percutaneous Endoscopic Approach
+0WHF43Z	1	Insertion of Infusion Device into Abdominal Wall, Percutaneous Endoscopic Approach
+0WHF4YZ	1	Insertion of Other Device into Abdominal Wall, Percutaneous Endoscopic Approach
+0WHG01Z	1	Insertion of Radioactive Element into Peritoneal Cavity, Open Approach
+0WHG03Z	1	Insertion of Infusion Device into Peritoneal Cavity, Open Approach
+0WHG0YZ	1	Insertion of Other Device into Peritoneal Cavity, Open Approach
+0WHG31Z	1	Insertion of Radioactive Element into Peritoneal Cavity, Percutaneous Approach
+0WHG33Z	1	Insertion of Infusion Device into Peritoneal Cavity, Percutaneous Approach
+0WHG3YZ	1	Insertion of Other Device into Peritoneal Cavity, Percutaneous Approach
+0WHG41Z	1	Insertion of Radioactive Element into Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WHG43Z	1	Insertion of Infusion Device into Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WHG4YZ	1	Insertion of Other Device into Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WHH01Z	1	Insertion of Radioactive Element into Retroperitoneum, Open Approach
+0WHH03Z	1	Insertion of Infusion Device into Retroperitoneum, Open Approach
+0WHH0YZ	1	Insertion of Other Device into Retroperitoneum, Open Approach
+0WHH31Z	1	Insertion of Radioactive Element into Retroperitoneum, Percutaneous Approach
+0WHH33Z	1	Insertion of Infusion Device into Retroperitoneum, Percutaneous Approach
+0WHH3YZ	1	Insertion of Other Device into Retroperitoneum, Percutaneous Approach
+0WHH41Z	1	Insertion of Radioactive Element into Retroperitoneum, Percutaneous Endoscopic Approach
+0WHH43Z	1	Insertion of Infusion Device into Retroperitoneum, Percutaneous Endoscopic Approach
+0WHH4YZ	1	Insertion of Other Device into Retroperitoneum, Percutaneous Endoscopic Approach
+0WHJ01Z	1	Insertion of Radioactive Element into Pelvic Cavity, Open Approach
+0WHJ03Z	1	Insertion of Infusion Device into Pelvic Cavity, Open Approach
+0WHJ0YZ	1	Insertion of Other Device into Pelvic Cavity, Open Approach
+0WHJ31Z	1	Insertion of Radioactive Element into Pelvic Cavity, Percutaneous Approach
+0WHJ33Z	1	Insertion of Infusion Device into Pelvic Cavity, Percutaneous Approach
+0WHJ3YZ	1	Insertion of Other Device into Pelvic Cavity, Percutaneous Approach
+0WHJ41Z	1	Insertion of Radioactive Element into Pelvic Cavity, Percutaneous Endoscopic Approach
+0WHJ43Z	1	Insertion of Infusion Device into Pelvic Cavity, Percutaneous Endoscopic Approach
+0WHJ4YZ	1	Insertion of Other Device into Pelvic Cavity, Percutaneous Endoscopic Approach
+0WHK01Z	1	Insertion of Radioactive Element into Upper Back, Open Approach
+0WHK03Z	1	Insertion of Infusion Device into Upper Back, Open Approach
+0WHK0YZ	1	Insertion of Other Device into Upper Back, Open Approach
+0WHK31Z	1	Insertion of Radioactive Element into Upper Back, Percutaneous Approach
+0WHK33Z	1	Insertion of Infusion Device into Upper Back, Percutaneous Approach
+0WHK3YZ	1	Insertion of Other Device into Upper Back, Percutaneous Approach
+0WHK41Z	1	Insertion of Radioactive Element into Upper Back, Percutaneous Endoscopic Approach
+0WHK43Z	1	Insertion of Infusion Device into Upper Back, Percutaneous Endoscopic Approach
+0WHK4YZ	1	Insertion of Other Device into Upper Back, Percutaneous Endoscopic Approach
+0WHL01Z	1	Insertion of Radioactive Element into Lower Back, Open Approach
+0WHL03Z	1	Insertion of Infusion Device into Lower Back, Open Approach
+0WHL0YZ	1	Insertion of Other Device into Lower Back, Open Approach
+0WHL31Z	1	Insertion of Radioactive Element into Lower Back, Percutaneous Approach
+0WHL33Z	1	Insertion of Infusion Device into Lower Back, Percutaneous Approach
+0WHL3YZ	1	Insertion of Other Device into Lower Back, Percutaneous Approach
+0WHL41Z	1	Insertion of Radioactive Element into Lower Back, Percutaneous Endoscopic Approach
+0WHL43Z	1	Insertion of Infusion Device into Lower Back, Percutaneous Endoscopic Approach
+0WHL4YZ	1	Insertion of Other Device into Lower Back, Percutaneous Endoscopic Approach
+0WHM01Z	1	Insertion of Radioactive Element into Male Perineum, Open Approach
+0WHM03Z	1	Insertion of Infusion Device into Male Perineum, Open Approach
+0WHM0YZ	1	Insertion of Other Device into Male Perineum, Open Approach
+0WHM31Z	1	Insertion of Radioactive Element into Male Perineum, Percutaneous Approach
+0WHM33Z	1	Insertion of Infusion Device into Male Perineum, Percutaneous Approach
+0WHM3YZ	1	Insertion of Other Device into Male Perineum, Percutaneous Approach
+0WHM41Z	1	Insertion of Radioactive Element into Male Perineum, Percutaneous Endoscopic Approach
+0WHM43Z	1	Insertion of Infusion Device into Male Perineum, Percutaneous Endoscopic Approach
+0WHM4YZ	1	Insertion of Other Device into Male Perineum, Percutaneous Endoscopic Approach
+0WHN01Z	1	Insertion of Radioactive Element into Female Perineum, Open Approach
+0WHN03Z	1	Insertion of Infusion Device into Female Perineum, Open Approach
+0WHN0YZ	1	Insertion of Other Device into Female Perineum, Open Approach
+0WHN31Z	1	Insertion of Radioactive Element into Female Perineum, Percutaneous Approach
+0WHN33Z	1	Insertion of Infusion Device into Female Perineum, Percutaneous Approach
+0WHN3YZ	1	Insertion of Other Device into Female Perineum, Percutaneous Approach
+0WHN41Z	1	Insertion of Radioactive Element into Female Perineum, Percutaneous Endoscopic Approach
+0WHN43Z	1	Insertion of Infusion Device into Female Perineum, Percutaneous Endoscopic Approach
+0WHN4YZ	1	Insertion of Other Device into Female Perineum, Percutaneous Endoscopic Approach
+0WHP01Z	1	Insertion of Radioactive Element into Gastrointestinal Tract, Open Approach
+0WHP03Z	1	Insertion of Infusion Device into Gastrointestinal Tract, Open Approach
+0WHP0YZ	1	Insertion of Other Device into Gastrointestinal Tract, Open Approach
+0WHP31Z	1	Insertion of Radioactive Element into Gastrointestinal Tract, Percutaneous Approach
+0WHP33Z	1	Insertion of Infusion Device into Gastrointestinal Tract, Percutaneous Approach
+0WHP3YZ	1	Insertion of Other Device into Gastrointestinal Tract, Percutaneous Approach
+0WHP41Z	1	Insertion of Radioactive Element into Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WHP43Z	1	Insertion of Infusion Device into Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WHP4YZ	1	Insertion of Other Device into Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WHP71Z	1	Insertion of Radioactive Element into Gastrointestinal Tract, Via Natural or Artificial Opening
+0WHP73Z	1	Insertion of Infusion Device into Gastrointestinal Tract, Via Natural or Artificial Opening
+0WHP7YZ	1	Insertion of Other Device into Gastrointestinal Tract, Via Natural or Artificial Opening
+0WHP81Z	1	Insertion of Radioactive Element into Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WHP83Z	1	Insertion of Infusion Device into Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WHP8YZ	1	Insertion of Other Device into Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WHQ01Z	1	Insertion of Radioactive Element into Respiratory Tract, Open Approach
+0WHQ03Z	1	Insertion of Infusion Device into Respiratory Tract, Open Approach
+0WHQ0YZ	1	Insertion of Other Device into Respiratory Tract, Open Approach
+0WHQ31Z	1	Insertion of Radioactive Element into Respiratory Tract, Percutaneous Approach
+0WHQ33Z	1	Insertion of Infusion Device into Respiratory Tract, Percutaneous Approach
+0WHQ3YZ	1	Insertion of Other Device into Respiratory Tract, Percutaneous Approach
+0WHQ41Z	1	Insertion of Radioactive Element into Respiratory Tract, Percutaneous Endoscopic Approach
+0WHQ43Z	1	Insertion of Infusion Device into Respiratory Tract, Percutaneous Endoscopic Approach
+0WHQ4YZ	1	Insertion of Other Device into Respiratory Tract, Percutaneous Endoscopic Approach
+0WHQ71Z	1	Insertion of Radioactive Element into Respiratory Tract, Via Natural or Artificial Opening
+0WHQ73Z	1	Insertion of Infusion Device into Respiratory Tract, Via Natural or Artificial Opening
+0WHQ7YZ	1	Insertion of Other Device into Respiratory Tract, Via Natural or Artificial Opening
+0WHQ81Z	1	Insertion of Radioactive Element into Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WHQ83Z	1	Insertion of Infusion Device into Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WHQ8YZ	1	Insertion of Other Device into Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WHR01Z	1	Insertion of Radioactive Element into Genitourinary Tract, Open Approach
+0WHR03Z	1	Insertion of Infusion Device into Genitourinary Tract, Open Approach
+0WHR0YZ	1	Insertion of Other Device into Genitourinary Tract, Open Approach
+0WHR31Z	1	Insertion of Radioactive Element into Genitourinary Tract, Percutaneous Approach
+0WHR33Z	1	Insertion of Infusion Device into Genitourinary Tract, Percutaneous Approach
+0WHR3YZ	1	Insertion of Other Device into Genitourinary Tract, Percutaneous Approach
+0WHR41Z	1	Insertion of Radioactive Element into Genitourinary Tract, Percutaneous Endoscopic Approach
+0WHR43Z	1	Insertion of Infusion Device into Genitourinary Tract, Percutaneous Endoscopic Approach
+0WHR4YZ	1	Insertion of Other Device into Genitourinary Tract, Percutaneous Endoscopic Approach
+0WHR71Z	1	Insertion of Radioactive Element into Genitourinary Tract, Via Natural or Artificial Opening
+0WHR73Z	1	Insertion of Infusion Device into Genitourinary Tract, Via Natural or Artificial Opening
+0WHR7YZ	1	Insertion of Other Device into Genitourinary Tract, Via Natural or Artificial Opening
+0WHR81Z	1	Insertion of Radioactive Element into Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WHR83Z	1	Insertion of Infusion Device into Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WHR8YZ	1	Insertion of Other Device into Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WJ	0	Anatomical Regions, General, Inspection
+0WJ00ZZ	1	Inspection of Head, Open Approach
+0WJ03ZZ	1	Inspection of Head, Percutaneous Approach
+0WJ04ZZ	1	Inspection of Head, Percutaneous Endoscopic Approach
+0WJ0XZZ	1	Inspection of Head, External Approach
+0WJ10ZZ	1	Inspection of Cranial Cavity, Open Approach
+0WJ13ZZ	1	Inspection of Cranial Cavity, Percutaneous Approach
+0WJ14ZZ	1	Inspection of Cranial Cavity, Percutaneous Endoscopic Approach
+0WJ20ZZ	1	Inspection of Face, Open Approach
+0WJ23ZZ	1	Inspection of Face, Percutaneous Approach
+0WJ24ZZ	1	Inspection of Face, Percutaneous Endoscopic Approach
+0WJ2XZZ	1	Inspection of Face, External Approach
+0WJ30ZZ	1	Inspection of Oral Cavity and Throat, Open Approach
+0WJ33ZZ	1	Inspection of Oral Cavity and Throat, Percutaneous Approach
+0WJ34ZZ	1	Inspection of Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0WJ3XZZ	1	Inspection of Oral Cavity and Throat, External Approach
+0WJ40ZZ	1	Inspection of Upper Jaw, Open Approach
+0WJ43ZZ	1	Inspection of Upper Jaw, Percutaneous Approach
+0WJ44ZZ	1	Inspection of Upper Jaw, Percutaneous Endoscopic Approach
+0WJ4XZZ	1	Inspection of Upper Jaw, External Approach
+0WJ50ZZ	1	Inspection of Lower Jaw, Open Approach
+0WJ53ZZ	1	Inspection of Lower Jaw, Percutaneous Approach
+0WJ54ZZ	1	Inspection of Lower Jaw, Percutaneous Endoscopic Approach
+0WJ5XZZ	1	Inspection of Lower Jaw, External Approach
+0WJ60ZZ	1	Inspection of Neck, Open Approach
+0WJ63ZZ	1	Inspection of Neck, Percutaneous Approach
+0WJ64ZZ	1	Inspection of Neck, Percutaneous Endoscopic Approach
+0WJ6XZZ	1	Inspection of Neck, External Approach
+0WJ80ZZ	1	Inspection of Chest Wall, Open Approach
+0WJ83ZZ	1	Inspection of Chest Wall, Percutaneous Approach
+0WJ84ZZ	1	Inspection of Chest Wall, Percutaneous Endoscopic Approach
+0WJ8XZZ	1	Inspection of Chest Wall, External Approach
+0WJ90ZZ	1	Inspection of Right Pleural Cavity, Open Approach
+0WJ93ZZ	1	Inspection of Right Pleural Cavity, Percutaneous Approach
+0WJ94ZZ	1	Inspection of Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WJB0ZZ	1	Inspection of Left Pleural Cavity, Open Approach
+0WJB3ZZ	1	Inspection of Left Pleural Cavity, Percutaneous Approach
+0WJB4ZZ	1	Inspection of Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WJC0ZZ	1	Inspection of Mediastinum, Open Approach
+0WJC3ZZ	1	Inspection of Mediastinum, Percutaneous Approach
+0WJC4ZZ	1	Inspection of Mediastinum, Percutaneous Endoscopic Approach
+0WJD0ZZ	1	Inspection of Pericardial Cavity, Open Approach
+0WJD3ZZ	1	Inspection of Pericardial Cavity, Percutaneous Approach
+0WJD4ZZ	1	Inspection of Pericardial Cavity, Percutaneous Endoscopic Approach
+0WJF0ZZ	1	Inspection of Abdominal Wall, Open Approach
+0WJF3ZZ	1	Inspection of Abdominal Wall, Percutaneous Approach
+0WJF4ZZ	1	Inspection of Abdominal Wall, Percutaneous Endoscopic Approach
+0WJFXZZ	1	Inspection of Abdominal Wall, External Approach
+0WJG0ZZ	1	Inspection of Peritoneal Cavity, Open Approach
+0WJG3ZZ	1	Inspection of Peritoneal Cavity, Percutaneous Approach
+0WJG4ZZ	1	Inspection of Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WJH0ZZ	1	Inspection of Retroperitoneum, Open Approach
+0WJH3ZZ	1	Inspection of Retroperitoneum, Percutaneous Approach
+0WJH4ZZ	1	Inspection of Retroperitoneum, Percutaneous Endoscopic Approach
+0WJJ0ZZ	1	Inspection of Pelvic Cavity, Open Approach
+0WJJ3ZZ	1	Inspection of Pelvic Cavity, Percutaneous Approach
+0WJJ4ZZ	1	Inspection of Pelvic Cavity, Percutaneous Endoscopic Approach
+0WJK0ZZ	1	Inspection of Upper Back, Open Approach
+0WJK3ZZ	1	Inspection of Upper Back, Percutaneous Approach
+0WJK4ZZ	1	Inspection of Upper Back, Percutaneous Endoscopic Approach
+0WJKXZZ	1	Inspection of Upper Back, External Approach
+0WJL0ZZ	1	Inspection of Lower Back, Open Approach
+0WJL3ZZ	1	Inspection of Lower Back, Percutaneous Approach
+0WJL4ZZ	1	Inspection of Lower Back, Percutaneous Endoscopic Approach
+0WJLXZZ	1	Inspection of Lower Back, External Approach
+0WJM0ZZ	1	Inspection of Male Perineum, Open Approach
+0WJM3ZZ	1	Inspection of Male Perineum, Percutaneous Approach
+0WJM4ZZ	1	Inspection of Male Perineum, Percutaneous Endoscopic Approach
+0WJMXZZ	1	Inspection of Male Perineum, External Approach
+0WJN0ZZ	1	Inspection of Female Perineum, Open Approach
+0WJN3ZZ	1	Inspection of Female Perineum, Percutaneous Approach
+0WJN4ZZ	1	Inspection of Female Perineum, Percutaneous Endoscopic Approach
+0WJNXZZ	1	Inspection of Female Perineum, External Approach
+0WJP0ZZ	1	Inspection of Gastrointestinal Tract, Open Approach
+0WJP3ZZ	1	Inspection of Gastrointestinal Tract, Percutaneous Approach
+0WJP4ZZ	1	Inspection of Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WJP7ZZ	1	Inspection of Gastrointestinal Tract, Via Natural or Artificial Opening Approach
+0WJP8ZZ	1	Inspection of Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic Approach
+0WJQ0ZZ	1	Inspection of Respiratory Tract, Open Approach
+0WJQ3ZZ	1	Inspection of Respiratory Tract, Percutaneous Approach
+0WJQ4ZZ	1	Inspection of Respiratory Tract, Percutaneous Endoscopic Approach
+0WJQ7ZZ	1	Inspection of Respiratory Tract, Via Natural or Artificial Opening Approach
+0WJQ8ZZ	1	Inspection of Respiratory Tract, Via Natural or Artificial Opening Endoscopic Approach
+0WJR0ZZ	1	Inspection of Genitourinary Tract, Open Approach
+0WJR3ZZ	1	Inspection of Genitourinary Tract, Percutaneous Approach
+0WJR4ZZ	1	Inspection of Genitourinary Tract, Percutaneous Endoscopic Approach
+0WJR7ZZ	1	Inspection of Genitourinary Tract, Via Natural or Artificial Opening Approach
+0WJR8ZZ	1	Inspection of Genitourinary Tract, Via Natural or Artificial Opening Endoscopic Approach
+0WM	0	Anatomical Regions, General, Reattachment
+0WM20ZZ	1	Reattachment of Face, Open Approach
+0WM40ZZ	1	Reattachment of Upper Jaw, Open Approach
+0WM50ZZ	1	Reattachment of Lower Jaw, Open Approach
+0WM60ZZ	1	Reattachment of Neck, Open Approach
+0WM80ZZ	1	Reattachment of Chest Wall, Open Approach
+0WMF0ZZ	1	Reattachment of Abdominal Wall, Open Approach
+0WMK0ZZ	1	Reattachment of Upper Back, Open Approach
+0WML0ZZ	1	Reattachment of Lower Back, Open Approach
+0WMM0ZZ	1	Reattachment of Male Perineum, Open Approach
+0WMN0ZZ	1	Reattachment of Female Perineum, Open Approach
+0WP	0	Anatomical Regions, General, Removal
+0WP000Z	1	Removal of Drainage Device from Head, Open Approach
+0WP001Z	1	Removal of Radioactive Element from Head, Open Approach
+0WP003Z	1	Removal of Infusion Device from Head, Open Approach
+0WP007Z	1	Removal of Autologous Tissue Substitute from Head, Open Approach
+0WP00JZ	1	Removal of Synthetic Substitute from Head, Open Approach
+0WP00KZ	1	Removal of Nonautologous Tissue Substitute from Head, Open Approach
+0WP00YZ	1	Removal of Other Device from Head, Open Approach
+0WP030Z	1	Removal of Drainage Device from Head, Percutaneous Approach
+0WP031Z	1	Removal of Radioactive Element from Head, Percutaneous Approach
+0WP033Z	1	Removal of Infusion Device from Head, Percutaneous Approach
+0WP037Z	1	Removal of Autologous Tissue Substitute from Head, Percutaneous Approach
+0WP03JZ	1	Removal of Synthetic Substitute from Head, Percutaneous Approach
+0WP03KZ	1	Removal of Nonautologous Tissue Substitute from Head, Percutaneous Approach
+0WP03YZ	1	Removal of Other Device from Head, Percutaneous Approach
+0WP040Z	1	Removal of Drainage Device from Head, Percutaneous Endoscopic Approach
+0WP041Z	1	Removal of Radioactive Element from Head, Percutaneous Endoscopic Approach
+0WP043Z	1	Removal of Infusion Device from Head, Percutaneous Endoscopic Approach
+0WP047Z	1	Removal of Autologous Tissue Substitute from Head, Percutaneous Endoscopic Approach
+0WP04JZ	1	Removal of Synthetic Substitute from Head, Percutaneous Endoscopic Approach
+0WP04KZ	1	Removal of Nonautologous Tissue Substitute from Head, Percutaneous Endoscopic Approach
+0WP04YZ	1	Removal of Other Device from Head, Percutaneous Endoscopic Approach
+0WP0X0Z	1	Removal of Drainage Device from Head, External Approach
+0WP0X1Z	1	Removal of Radioactive Element from Head, External Approach
+0WP0X3Z	1	Removal of Infusion Device from Head, External Approach
+0WP0X7Z	1	Removal of Autologous Tissue Substitute from Head, External Approach
+0WP0XJZ	1	Removal of Synthetic Substitute from Head, External Approach
+0WP0XKZ	1	Removal of Nonautologous Tissue Substitute from Head, External Approach
+0WP0XYZ	1	Removal of Other Device from Head, External Approach
+0WP100Z	1	Removal of Drainage Device from Cranial Cavity, Open Approach
+0WP101Z	1	Removal of Radioactive Element from Cranial Cavity, Open Approach
+0WP103Z	1	Removal of Infusion Device from Cranial Cavity, Open Approach
+0WP10JZ	1	Removal of Synthetic Substitute from Cranial Cavity, Open Approach
+0WP10YZ	1	Removal of Other Device from Cranial Cavity, Open Approach
+0WP130Z	1	Removal of Drainage Device from Cranial Cavity, Percutaneous Approach
+0WP131Z	1	Removal of Radioactive Element from Cranial Cavity, Percutaneous Approach
+0WP133Z	1	Removal of Infusion Device from Cranial Cavity, Percutaneous Approach
+0WP13JZ	1	Removal of Synthetic Substitute from Cranial Cavity, Percutaneous Approach
+0WP13YZ	1	Removal of Other Device from Cranial Cavity, Percutaneous Approach
+0WP140Z	1	Removal of Drainage Device from Cranial Cavity, Percutaneous Endoscopic Approach
+0WP141Z	1	Removal of Radioactive Element from Cranial Cavity, Percutaneous Endoscopic Approach
+0WP143Z	1	Removal of Infusion Device from Cranial Cavity, Percutaneous Endoscopic Approach
+0WP14JZ	1	Removal of Synthetic Substitute from Cranial Cavity, Percutaneous Endoscopic Approach
+0WP14YZ	1	Removal of Other Device from Cranial Cavity, Percutaneous Endoscopic Approach
+0WP1X0Z	1	Removal of Drainage Device from Cranial Cavity, External Approach
+0WP1X1Z	1	Removal of Radioactive Element from Cranial Cavity, External Approach
+0WP1X3Z	1	Removal of Infusion Device from Cranial Cavity, External Approach
+0WP200Z	1	Removal of Drainage Device from Face, Open Approach
+0WP201Z	1	Removal of Radioactive Element from Face, Open Approach
+0WP203Z	1	Removal of Infusion Device from Face, Open Approach
+0WP207Z	1	Removal of Autologous Tissue Substitute from Face, Open Approach
+0WP20JZ	1	Removal of Synthetic Substitute from Face, Open Approach
+0WP20KZ	1	Removal of Nonautologous Tissue Substitute from Face, Open Approach
+0WP20YZ	1	Removal of Other Device from Face, Open Approach
+0WP230Z	1	Removal of Drainage Device from Face, Percutaneous Approach
+0WP231Z	1	Removal of Radioactive Element from Face, Percutaneous Approach
+0WP233Z	1	Removal of Infusion Device from Face, Percutaneous Approach
+0WP237Z	1	Removal of Autologous Tissue Substitute from Face, Percutaneous Approach
+0WP23JZ	1	Removal of Synthetic Substitute from Face, Percutaneous Approach
+0WP23KZ	1	Removal of Nonautologous Tissue Substitute from Face, Percutaneous Approach
+0WP23YZ	1	Removal of Other Device from Face, Percutaneous Approach
+0WP240Z	1	Removal of Drainage Device from Face, Percutaneous Endoscopic Approach
+0WP241Z	1	Removal of Radioactive Element from Face, Percutaneous Endoscopic Approach
+0WP243Z	1	Removal of Infusion Device from Face, Percutaneous Endoscopic Approach
+0WP247Z	1	Removal of Autologous Tissue Substitute from Face, Percutaneous Endoscopic Approach
+0WP24JZ	1	Removal of Synthetic Substitute from Face, Percutaneous Endoscopic Approach
+0WP24KZ	1	Removal of Nonautologous Tissue Substitute from Face, Percutaneous Endoscopic Approach
+0WP24YZ	1	Removal of Other Device from Face, Percutaneous Endoscopic Approach
+0WP2X0Z	1	Removal of Drainage Device from Face, External Approach
+0WP2X1Z	1	Removal of Radioactive Element from Face, External Approach
+0WP2X3Z	1	Removal of Infusion Device from Face, External Approach
+0WP2X7Z	1	Removal of Autologous Tissue Substitute from Face, External Approach
+0WP2XJZ	1	Removal of Synthetic Substitute from Face, External Approach
+0WP2XKZ	1	Removal of Nonautologous Tissue Substitute from Face, External Approach
+0WP2XYZ	1	Removal of Other Device from Face, External Approach
+0WP400Z	1	Removal of Drainage Device from Upper Jaw, Open Approach
+0WP401Z	1	Removal of Radioactive Element from Upper Jaw, Open Approach
+0WP403Z	1	Removal of Infusion Device from Upper Jaw, Open Approach
+0WP407Z	1	Removal of Autologous Tissue Substitute from Upper Jaw, Open Approach
+0WP40JZ	1	Removal of Synthetic Substitute from Upper Jaw, Open Approach
+0WP40KZ	1	Removal of Nonautologous Tissue Substitute from Upper Jaw, Open Approach
+0WP40YZ	1	Removal of Other Device from Upper Jaw, Open Approach
+0WP430Z	1	Removal of Drainage Device from Upper Jaw, Percutaneous Approach
+0WP431Z	1	Removal of Radioactive Element from Upper Jaw, Percutaneous Approach
+0WP433Z	1	Removal of Infusion Device from Upper Jaw, Percutaneous Approach
+0WP437Z	1	Removal of Autologous Tissue Substitute from Upper Jaw, Percutaneous Approach
+0WP43JZ	1	Removal of Synthetic Substitute from Upper Jaw, Percutaneous Approach
+0WP43KZ	1	Removal of Nonautologous Tissue Substitute from Upper Jaw, Percutaneous Approach
+0WP43YZ	1	Removal of Other Device from Upper Jaw, Percutaneous Approach
+0WP440Z	1	Removal of Drainage Device from Upper Jaw, Percutaneous Endoscopic Approach
+0WP441Z	1	Removal of Radioactive Element from Upper Jaw, Percutaneous Endoscopic Approach
+0WP443Z	1	Removal of Infusion Device from Upper Jaw, Percutaneous Endoscopic Approach
+0WP447Z	1	Removal of Autologous Tissue Substitute from Upper Jaw, Percutaneous Endoscopic Approach
+0WP44JZ	1	Removal of Synthetic Substitute from Upper Jaw, Percutaneous Endoscopic Approach
+0WP44KZ	1	Removal of Nonautologous Tissue Substitute from Upper Jaw, Percutaneous Endoscopic Approach
+0WP44YZ	1	Removal of Other Device from Upper Jaw, Percutaneous Endoscopic Approach
+0WP4X0Z	1	Removal of Drainage Device from Upper Jaw, External Approach
+0WP4X1Z	1	Removal of Radioactive Element from Upper Jaw, External Approach
+0WP4X3Z	1	Removal of Infusion Device from Upper Jaw, External Approach
+0WP4X7Z	1	Removal of Autologous Tissue Substitute from Upper Jaw, External Approach
+0WP4XJZ	1	Removal of Synthetic Substitute from Upper Jaw, External Approach
+0WP4XKZ	1	Removal of Nonautologous Tissue Substitute from Upper Jaw, External Approach
+0WP4XYZ	1	Removal of Other Device from Upper Jaw, External Approach
+0WP500Z	1	Removal of Drainage Device from Lower Jaw, Open Approach
+0WP501Z	1	Removal of Radioactive Element from Lower Jaw, Open Approach
+0WP503Z	1	Removal of Infusion Device from Lower Jaw, Open Approach
+0WP507Z	1	Removal of Autologous Tissue Substitute from Lower Jaw, Open Approach
+0WP50JZ	1	Removal of Synthetic Substitute from Lower Jaw, Open Approach
+0WP50KZ	1	Removal of Nonautologous Tissue Substitute from Lower Jaw, Open Approach
+0WP50YZ	1	Removal of Other Device from Lower Jaw, Open Approach
+0WP530Z	1	Removal of Drainage Device from Lower Jaw, Percutaneous Approach
+0WP531Z	1	Removal of Radioactive Element from Lower Jaw, Percutaneous Approach
+0WP533Z	1	Removal of Infusion Device from Lower Jaw, Percutaneous Approach
+0WP537Z	1	Removal of Autologous Tissue Substitute from Lower Jaw, Percutaneous Approach
+0WP53JZ	1	Removal of Synthetic Substitute from Lower Jaw, Percutaneous Approach
+0WP53KZ	1	Removal of Nonautologous Tissue Substitute from Lower Jaw, Percutaneous Approach
+0WP53YZ	1	Removal of Other Device from Lower Jaw, Percutaneous Approach
+0WP540Z	1	Removal of Drainage Device from Lower Jaw, Percutaneous Endoscopic Approach
+0WP541Z	1	Removal of Radioactive Element from Lower Jaw, Percutaneous Endoscopic Approach
+0WP543Z	1	Removal of Infusion Device from Lower Jaw, Percutaneous Endoscopic Approach
+0WP547Z	1	Removal of Autologous Tissue Substitute from Lower Jaw, Percutaneous Endoscopic Approach
+0WP54JZ	1	Removal of Synthetic Substitute from Lower Jaw, Percutaneous Endoscopic Approach
+0WP54KZ	1	Removal of Nonautologous Tissue Substitute from Lower Jaw, Percutaneous Endoscopic Approach
+0WP54YZ	1	Removal of Other Device from Lower Jaw, Percutaneous Endoscopic Approach
+0WP5X0Z	1	Removal of Drainage Device from Lower Jaw, External Approach
+0WP5X1Z	1	Removal of Radioactive Element from Lower Jaw, External Approach
+0WP5X3Z	1	Removal of Infusion Device from Lower Jaw, External Approach
+0WP5X7Z	1	Removal of Autologous Tissue Substitute from Lower Jaw, External Approach
+0WP5XJZ	1	Removal of Synthetic Substitute from Lower Jaw, External Approach
+0WP5XKZ	1	Removal of Nonautologous Tissue Substitute from Lower Jaw, External Approach
+0WP5XYZ	1	Removal of Other Device from Lower Jaw, External Approach
+0WP600Z	1	Removal of Drainage Device from Neck, Open Approach
+0WP601Z	1	Removal of Radioactive Element from Neck, Open Approach
+0WP603Z	1	Removal of Infusion Device from Neck, Open Approach
+0WP607Z	1	Removal of Autologous Tissue Substitute from Neck, Open Approach
+0WP60JZ	1	Removal of Synthetic Substitute from Neck, Open Approach
+0WP60KZ	1	Removal of Nonautologous Tissue Substitute from Neck, Open Approach
+0WP60YZ	1	Removal of Other Device from Neck, Open Approach
+0WP630Z	1	Removal of Drainage Device from Neck, Percutaneous Approach
+0WP631Z	1	Removal of Radioactive Element from Neck, Percutaneous Approach
+0WP633Z	1	Removal of Infusion Device from Neck, Percutaneous Approach
+0WP637Z	1	Removal of Autologous Tissue Substitute from Neck, Percutaneous Approach
+0WP63JZ	1	Removal of Synthetic Substitute from Neck, Percutaneous Approach
+0WP63KZ	1	Removal of Nonautologous Tissue Substitute from Neck, Percutaneous Approach
+0WP63YZ	1	Removal of Other Device from Neck, Percutaneous Approach
+0WP640Z	1	Removal of Drainage Device from Neck, Percutaneous Endoscopic Approach
+0WP641Z	1	Removal of Radioactive Element from Neck, Percutaneous Endoscopic Approach
+0WP643Z	1	Removal of Infusion Device from Neck, Percutaneous Endoscopic Approach
+0WP647Z	1	Removal of Autologous Tissue Substitute from Neck, Percutaneous Endoscopic Approach
+0WP64JZ	1	Removal of Synthetic Substitute from Neck, Percutaneous Endoscopic Approach
+0WP64KZ	1	Removal of Nonautologous Tissue Substitute from Neck, Percutaneous Endoscopic Approach
+0WP64YZ	1	Removal of Other Device from Neck, Percutaneous Endoscopic Approach
+0WP6X0Z	1	Removal of Drainage Device from Neck, External Approach
+0WP6X1Z	1	Removal of Radioactive Element from Neck, External Approach
+0WP6X3Z	1	Removal of Infusion Device from Neck, External Approach
+0WP6X7Z	1	Removal of Autologous Tissue Substitute from Neck, External Approach
+0WP6XJZ	1	Removal of Synthetic Substitute from Neck, External Approach
+0WP6XKZ	1	Removal of Nonautologous Tissue Substitute from Neck, External Approach
+0WP6XYZ	1	Removal of Other Device from Neck, External Approach
+0WP800Z	1	Removal of Drainage Device from Chest Wall, Open Approach
+0WP801Z	1	Removal of Radioactive Element from Chest Wall, Open Approach
+0WP803Z	1	Removal of Infusion Device from Chest Wall, Open Approach
+0WP807Z	1	Removal of Autologous Tissue Substitute from Chest Wall, Open Approach
+0WP80JZ	1	Removal of Synthetic Substitute from Chest Wall, Open Approach
+0WP80KZ	1	Removal of Nonautologous Tissue Substitute from Chest Wall, Open Approach
+0WP80YZ	1	Removal of Other Device from Chest Wall, Open Approach
+0WP830Z	1	Removal of Drainage Device from Chest Wall, Percutaneous Approach
+0WP831Z	1	Removal of Radioactive Element from Chest Wall, Percutaneous Approach
+0WP833Z	1	Removal of Infusion Device from Chest Wall, Percutaneous Approach
+0WP837Z	1	Removal of Autologous Tissue Substitute from Chest Wall, Percutaneous Approach
+0WP83JZ	1	Removal of Synthetic Substitute from Chest Wall, Percutaneous Approach
+0WP83KZ	1	Removal of Nonautologous Tissue Substitute from Chest Wall, Percutaneous Approach
+0WP83YZ	1	Removal of Other Device from Chest Wall, Percutaneous Approach
+0WP840Z	1	Removal of Drainage Device from Chest Wall, Percutaneous Endoscopic Approach
+0WP841Z	1	Removal of Radioactive Element from Chest Wall, Percutaneous Endoscopic Approach
+0WP843Z	1	Removal of Infusion Device from Chest Wall, Percutaneous Endoscopic Approach
+0WP847Z	1	Removal of Autologous Tissue Substitute from Chest Wall, Percutaneous Endoscopic Approach
+0WP84JZ	1	Removal of Synthetic Substitute from Chest Wall, Percutaneous Endoscopic Approach
+0WP84KZ	1	Removal of Nonautologous Tissue Substitute from Chest Wall, Percutaneous Endoscopic Approach
+0WP84YZ	1	Removal of Other Device from Chest Wall, Percutaneous Endoscopic Approach
+0WP8X0Z	1	Removal of Drainage Device from Chest Wall, External Approach
+0WP8X1Z	1	Removal of Radioactive Element from Chest Wall, External Approach
+0WP8X3Z	1	Removal of Infusion Device from Chest Wall, External Approach
+0WP8X7Z	1	Removal of Autologous Tissue Substitute from Chest Wall, External Approach
+0WP8XJZ	1	Removal of Synthetic Substitute from Chest Wall, External Approach
+0WP8XKZ	1	Removal of Nonautologous Tissue Substitute from Chest Wall, External Approach
+0WP8XYZ	1	Removal of Other Device from Chest Wall, External Approach
+0WP900Z	1	Removal of Drainage Device from Right Pleural Cavity, Open Approach
+0WP901Z	1	Removal of Radioactive Element from Right Pleural Cavity, Open Approach
+0WP903Z	1	Removal of Infusion Device from Right Pleural Cavity, Open Approach
+0WP90JZ	1	Removal of Synthetic Substitute from Right Pleural Cavity, Open Approach
+0WP90YZ	1	Removal of Other Device from Right Pleural Cavity, Open Approach
+0WP930Z	1	Removal of Drainage Device from Right Pleural Cavity, Percutaneous Approach
+0WP931Z	1	Removal of Radioactive Element from Right Pleural Cavity, Percutaneous Approach
+0WP933Z	1	Removal of Infusion Device from Right Pleural Cavity, Percutaneous Approach
+0WP93JZ	1	Removal of Synthetic Substitute from Right Pleural Cavity, Percutaneous Approach
+0WP93YZ	1	Removal of Other Device from Right Pleural Cavity, Percutaneous Approach
+0WP940Z	1	Removal of Drainage Device from Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WP941Z	1	Removal of Radioactive Element from Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WP943Z	1	Removal of Infusion Device from Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WP94JZ	1	Removal of Synthetic Substitute from Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WP94YZ	1	Removal of Other Device from Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WP9X0Z	1	Removal of Drainage Device from Right Pleural Cavity, External Approach
+0WP9X1Z	1	Removal of Radioactive Element from Right Pleural Cavity, External Approach
+0WP9X3Z	1	Removal of Infusion Device from Right Pleural Cavity, External Approach
+0WPB00Z	1	Removal of Drainage Device from Left Pleural Cavity, Open Approach
+0WPB01Z	1	Removal of Radioactive Element from Left Pleural Cavity, Open Approach
+0WPB03Z	1	Removal of Infusion Device from Left Pleural Cavity, Open Approach
+0WPB0JZ	1	Removal of Synthetic Substitute from Left Pleural Cavity, Open Approach
+0WPB0YZ	1	Removal of Other Device from Left Pleural Cavity, Open Approach
+0WPB30Z	1	Removal of Drainage Device from Left Pleural Cavity, Percutaneous Approach
+0WPB31Z	1	Removal of Radioactive Element from Left Pleural Cavity, Percutaneous Approach
+0WPB33Z	1	Removal of Infusion Device from Left Pleural Cavity, Percutaneous Approach
+0WPB3JZ	1	Removal of Synthetic Substitute from Left Pleural Cavity, Percutaneous Approach
+0WPB3YZ	1	Removal of Other Device from Left Pleural Cavity, Percutaneous Approach
+0WPB40Z	1	Removal of Drainage Device from Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WPB41Z	1	Removal of Radioactive Element from Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WPB43Z	1	Removal of Infusion Device from Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WPB4JZ	1	Removal of Synthetic Substitute from Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WPB4YZ	1	Removal of Other Device from Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WPBX0Z	1	Removal of Drainage Device from Left Pleural Cavity, External Approach
+0WPBX1Z	1	Removal of Radioactive Element from Left Pleural Cavity, External Approach
+0WPBX3Z	1	Removal of Infusion Device from Left Pleural Cavity, External Approach
+0WPC00Z	1	Removal of Drainage Device from Mediastinum, Open Approach
+0WPC01Z	1	Removal of Radioactive Element from Mediastinum, Open Approach
+0WPC03Z	1	Removal of Infusion Device from Mediastinum, Open Approach
+0WPC07Z	1	Removal of Autologous Tissue Substitute from Mediastinum, Open Approach
+0WPC0GZ	1	Removal of Defibrillator Lead from Mediastinum, Open Approach
+0WPC0JZ	1	Removal of Synthetic Substitute from Mediastinum, Open Approach
+0WPC0KZ	1	Removal of Nonautologous Tissue Substitute from Mediastinum, Open Approach
+0WPC0YZ	1	Removal of Other Device from Mediastinum, Open Approach
+0WPC30Z	1	Removal of Drainage Device from Mediastinum, Percutaneous Approach
+0WPC31Z	1	Removal of Radioactive Element from Mediastinum, Percutaneous Approach
+0WPC33Z	1	Removal of Infusion Device from Mediastinum, Percutaneous Approach
+0WPC37Z	1	Removal of Autologous Tissue Substitute from Mediastinum, Percutaneous Approach
+0WPC3GZ	1	Removal of Defibrillator Lead from Mediastinum, Percutaneous Approach
+0WPC3JZ	1	Removal of Synthetic Substitute from Mediastinum, Percutaneous Approach
+0WPC3KZ	1	Removal of Nonautologous Tissue Substitute from Mediastinum, Percutaneous Approach
+0WPC3YZ	1	Removal of Other Device from Mediastinum, Percutaneous Approach
+0WPC40Z	1	Removal of Drainage Device from Mediastinum, Percutaneous Endoscopic Approach
+0WPC41Z	1	Removal of Radioactive Element from Mediastinum, Percutaneous Endoscopic Approach
+0WPC43Z	1	Removal of Infusion Device from Mediastinum, Percutaneous Endoscopic Approach
+0WPC47Z	1	Removal of Autologous Tissue Substitute from Mediastinum, Percutaneous Endoscopic Approach
+0WPC4GZ	1	Removal of Defibrillator Lead from Mediastinum, Percutaneous Endoscopic Approach
+0WPC4JZ	1	Removal of Synthetic Substitute from Mediastinum, Percutaneous Endoscopic Approach
+0WPC4KZ	1	Removal of Nonautologous Tissue Substitute from Mediastinum, Percutaneous Endoscopic Approach
+0WPC4YZ	1	Removal of Other Device from Mediastinum, Percutaneous Endoscopic Approach
+0WPCX0Z	1	Removal of Drainage Device from Mediastinum, External Approach
+0WPCX1Z	1	Removal of Radioactive Element from Mediastinum, External Approach
+0WPCX3Z	1	Removal of Infusion Device from Mediastinum, External Approach
+0WPCX7Z	1	Removal of Autologous Tissue Substitute from Mediastinum, External Approach
+0WPCXGZ	1	Removal of Defibrillator Lead from Mediastinum, External Approach
+0WPCXJZ	1	Removal of Synthetic Substitute from Mediastinum, External Approach
+0WPCXKZ	1	Removal of Nonautologous Tissue Substitute from Mediastinum, External Approach
+0WPCXYZ	1	Removal of Other Device from Mediastinum, External Approach
+0WPD00Z	1	Removal of Drainage Device from Pericardial Cavity, Open Approach
+0WPD01Z	1	Removal of Radioactive Element from Pericardial Cavity, Open Approach
+0WPD03Z	1	Removal of Infusion Device from Pericardial Cavity, Open Approach
+0WPD0YZ	1	Removal of Other Device from Pericardial Cavity, Open Approach
+0WPD30Z	1	Removal of Drainage Device from Pericardial Cavity, Percutaneous Approach
+0WPD31Z	1	Removal of Radioactive Element from Pericardial Cavity, Percutaneous Approach
+0WPD33Z	1	Removal of Infusion Device from Pericardial Cavity, Percutaneous Approach
+0WPD3YZ	1	Removal of Other Device from Pericardial Cavity, Percutaneous Approach
+0WPD40Z	1	Removal of Drainage Device from Pericardial Cavity, Percutaneous Endoscopic Approach
+0WPD41Z	1	Removal of Radioactive Element from Pericardial Cavity, Percutaneous Endoscopic Approach
+0WPD43Z	1	Removal of Infusion Device from Pericardial Cavity, Percutaneous Endoscopic Approach
+0WPD4YZ	1	Removal of Other Device from Pericardial Cavity, Percutaneous Endoscopic Approach
+0WPDX0Z	1	Removal of Drainage Device from Pericardial Cavity, External Approach
+0WPDX1Z	1	Removal of Radioactive Element from Pericardial Cavity, External Approach
+0WPDX3Z	1	Removal of Infusion Device from Pericardial Cavity, External Approach
+0WPF00Z	1	Removal of Drainage Device from Abdominal Wall, Open Approach
+0WPF01Z	1	Removal of Radioactive Element from Abdominal Wall, Open Approach
+0WPF03Z	1	Removal of Infusion Device from Abdominal Wall, Open Approach
+0WPF07Z	1	Removal of Autologous Tissue Substitute from Abdominal Wall, Open Approach
+0WPF0JZ	1	Removal of Synthetic Substitute from Abdominal Wall, Open Approach
+0WPF0KZ	1	Removal of Nonautologous Tissue Substitute from Abdominal Wall, Open Approach
+0WPF0YZ	1	Removal of Other Device from Abdominal Wall, Open Approach
+0WPF30Z	1	Removal of Drainage Device from Abdominal Wall, Percutaneous Approach
+0WPF31Z	1	Removal of Radioactive Element from Abdominal Wall, Percutaneous Approach
+0WPF33Z	1	Removal of Infusion Device from Abdominal Wall, Percutaneous Approach
+0WPF37Z	1	Removal of Autologous Tissue Substitute from Abdominal Wall, Percutaneous Approach
+0WPF3JZ	1	Removal of Synthetic Substitute from Abdominal Wall, Percutaneous Approach
+0WPF3KZ	1	Removal of Nonautologous Tissue Substitute from Abdominal Wall, Percutaneous Approach
+0WPF3YZ	1	Removal of Other Device from Abdominal Wall, Percutaneous Approach
+0WPF40Z	1	Removal of Drainage Device from Abdominal Wall, Percutaneous Endoscopic Approach
+0WPF41Z	1	Removal of Radioactive Element from Abdominal Wall, Percutaneous Endoscopic Approach
+0WPF43Z	1	Removal of Infusion Device from Abdominal Wall, Percutaneous Endoscopic Approach
+0WPF47Z	1	Removal of Autologous Tissue Substitute from Abdominal Wall, Percutaneous Endoscopic Approach
+0WPF4JZ	1	Removal of Synthetic Substitute from Abdominal Wall, Percutaneous Endoscopic Approach
+0WPF4KZ	1	Removal of Nonautologous Tissue Substitute from Abdominal Wall, Percutaneous Endoscopic Approach
+0WPF4YZ	1	Removal of Other Device from Abdominal Wall, Percutaneous Endoscopic Approach
+0WPFX0Z	1	Removal of Drainage Device from Abdominal Wall, External Approach
+0WPFX1Z	1	Removal of Radioactive Element from Abdominal Wall, External Approach
+0WPFX3Z	1	Removal of Infusion Device from Abdominal Wall, External Approach
+0WPFX7Z	1	Removal of Autologous Tissue Substitute from Abdominal Wall, External Approach
+0WPFXJZ	1	Removal of Synthetic Substitute from Abdominal Wall, External Approach
+0WPFXKZ	1	Removal of Nonautologous Tissue Substitute from Abdominal Wall, External Approach
+0WPFXYZ	1	Removal of Other Device from Abdominal Wall, External Approach
+0WPG00Z	1	Removal of Drainage Device from Peritoneal Cavity, Open Approach
+0WPG01Z	1	Removal of Radioactive Element from Peritoneal Cavity, Open Approach
+0WPG03Z	1	Removal of Infusion Device from Peritoneal Cavity, Open Approach
+0WPG0JZ	1	Removal of Synthetic Substitute from Peritoneal Cavity, Open Approach
+0WPG0YZ	1	Removal of Other Device from Peritoneal Cavity, Open Approach
+0WPG30Z	1	Removal of Drainage Device from Peritoneal Cavity, Percutaneous Approach
+0WPG31Z	1	Removal of Radioactive Element from Peritoneal Cavity, Percutaneous Approach
+0WPG33Z	1	Removal of Infusion Device from Peritoneal Cavity, Percutaneous Approach
+0WPG3JZ	1	Removal of Synthetic Substitute from Peritoneal Cavity, Percutaneous Approach
+0WPG3YZ	1	Removal of Other Device from Peritoneal Cavity, Percutaneous Approach
+0WPG40Z	1	Removal of Drainage Device from Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WPG41Z	1	Removal of Radioactive Element from Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WPG43Z	1	Removal of Infusion Device from Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WPG4JZ	1	Removal of Synthetic Substitute from Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WPG4YZ	1	Removal of Other Device from Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WPGX0Z	1	Removal of Drainage Device from Peritoneal Cavity, External Approach
+0WPGX1Z	1	Removal of Radioactive Element from Peritoneal Cavity, External Approach
+0WPGX3Z	1	Removal of Infusion Device from Peritoneal Cavity, External Approach
+0WPH00Z	1	Removal of Drainage Device from Retroperitoneum, Open Approach
+0WPH01Z	1	Removal of Radioactive Element from Retroperitoneum, Open Approach
+0WPH03Z	1	Removal of Infusion Device from Retroperitoneum, Open Approach
+0WPH0YZ	1	Removal of Other Device from Retroperitoneum, Open Approach
+0WPH30Z	1	Removal of Drainage Device from Retroperitoneum, Percutaneous Approach
+0WPH31Z	1	Removal of Radioactive Element from Retroperitoneum, Percutaneous Approach
+0WPH33Z	1	Removal of Infusion Device from Retroperitoneum, Percutaneous Approach
+0WPH3YZ	1	Removal of Other Device from Retroperitoneum, Percutaneous Approach
+0WPH40Z	1	Removal of Drainage Device from Retroperitoneum, Percutaneous Endoscopic Approach
+0WPH41Z	1	Removal of Radioactive Element from Retroperitoneum, Percutaneous Endoscopic Approach
+0WPH43Z	1	Removal of Infusion Device from Retroperitoneum, Percutaneous Endoscopic Approach
+0WPH4YZ	1	Removal of Other Device from Retroperitoneum, Percutaneous Endoscopic Approach
+0WPHX0Z	1	Removal of Drainage Device from Retroperitoneum, External Approach
+0WPHX1Z	1	Removal of Radioactive Element from Retroperitoneum, External Approach
+0WPHX3Z	1	Removal of Infusion Device from Retroperitoneum, External Approach
+0WPJ00Z	1	Removal of Drainage Device from Pelvic Cavity, Open Approach
+0WPJ01Z	1	Removal of Radioactive Element from Pelvic Cavity, Open Approach
+0WPJ03Z	1	Removal of Infusion Device from Pelvic Cavity, Open Approach
+0WPJ0JZ	1	Removal of Synthetic Substitute from Pelvic Cavity, Open Approach
+0WPJ0YZ	1	Removal of Other Device from Pelvic Cavity, Open Approach
+0WPJ30Z	1	Removal of Drainage Device from Pelvic Cavity, Percutaneous Approach
+0WPJ31Z	1	Removal of Radioactive Element from Pelvic Cavity, Percutaneous Approach
+0WPJ33Z	1	Removal of Infusion Device from Pelvic Cavity, Percutaneous Approach
+0WPJ3JZ	1	Removal of Synthetic Substitute from Pelvic Cavity, Percutaneous Approach
+0WPJ3YZ	1	Removal of Other Device from Pelvic Cavity, Percutaneous Approach
+0WPJ40Z	1	Removal of Drainage Device from Pelvic Cavity, Percutaneous Endoscopic Approach
+0WPJ41Z	1	Removal of Radioactive Element from Pelvic Cavity, Percutaneous Endoscopic Approach
+0WPJ43Z	1	Removal of Infusion Device from Pelvic Cavity, Percutaneous Endoscopic Approach
+0WPJ4JZ	1	Removal of Synthetic Substitute from Pelvic Cavity, Percutaneous Endoscopic Approach
+0WPJ4YZ	1	Removal of Other Device from Pelvic Cavity, Percutaneous Endoscopic Approach
+0WPJX0Z	1	Removal of Drainage Device from Pelvic Cavity, External Approach
+0WPJX1Z	1	Removal of Radioactive Element from Pelvic Cavity, External Approach
+0WPJX3Z	1	Removal of Infusion Device from Pelvic Cavity, External Approach
+0WPK00Z	1	Removal of Drainage Device from Upper Back, Open Approach
+0WPK01Z	1	Removal of Radioactive Element from Upper Back, Open Approach
+0WPK03Z	1	Removal of Infusion Device from Upper Back, Open Approach
+0WPK07Z	1	Removal of Autologous Tissue Substitute from Upper Back, Open Approach
+0WPK0JZ	1	Removal of Synthetic Substitute from Upper Back, Open Approach
+0WPK0KZ	1	Removal of Nonautologous Tissue Substitute from Upper Back, Open Approach
+0WPK0YZ	1	Removal of Other Device from Upper Back, Open Approach
+0WPK30Z	1	Removal of Drainage Device from Upper Back, Percutaneous Approach
+0WPK31Z	1	Removal of Radioactive Element from Upper Back, Percutaneous Approach
+0WPK33Z	1	Removal of Infusion Device from Upper Back, Percutaneous Approach
+0WPK37Z	1	Removal of Autologous Tissue Substitute from Upper Back, Percutaneous Approach
+0WPK3JZ	1	Removal of Synthetic Substitute from Upper Back, Percutaneous Approach
+0WPK3KZ	1	Removal of Nonautologous Tissue Substitute from Upper Back, Percutaneous Approach
+0WPK3YZ	1	Removal of Other Device from Upper Back, Percutaneous Approach
+0WPK40Z	1	Removal of Drainage Device from Upper Back, Percutaneous Endoscopic Approach
+0WPK41Z	1	Removal of Radioactive Element from Upper Back, Percutaneous Endoscopic Approach
+0WPK43Z	1	Removal of Infusion Device from Upper Back, Percutaneous Endoscopic Approach
+0WPK47Z	1	Removal of Autologous Tissue Substitute from Upper Back, Percutaneous Endoscopic Approach
+0WPK4JZ	1	Removal of Synthetic Substitute from Upper Back, Percutaneous Endoscopic Approach
+0WPK4KZ	1	Removal of Nonautologous Tissue Substitute from Upper Back, Percutaneous Endoscopic Approach
+0WPK4YZ	1	Removal of Other Device from Upper Back, Percutaneous Endoscopic Approach
+0WPKX0Z	1	Removal of Drainage Device from Upper Back, External Approach
+0WPKX1Z	1	Removal of Radioactive Element from Upper Back, External Approach
+0WPKX3Z	1	Removal of Infusion Device from Upper Back, External Approach
+0WPKX7Z	1	Removal of Autologous Tissue Substitute from Upper Back, External Approach
+0WPKXJZ	1	Removal of Synthetic Substitute from Upper Back, External Approach
+0WPKXKZ	1	Removal of Nonautologous Tissue Substitute from Upper Back, External Approach
+0WPKXYZ	1	Removal of Other Device from Upper Back, External Approach
+0WPL00Z	1	Removal of Drainage Device from Lower Back, Open Approach
+0WPL01Z	1	Removal of Radioactive Element from Lower Back, Open Approach
+0WPL03Z	1	Removal of Infusion Device from Lower Back, Open Approach
+0WPL07Z	1	Removal of Autologous Tissue Substitute from Lower Back, Open Approach
+0WPL0JZ	1	Removal of Synthetic Substitute from Lower Back, Open Approach
+0WPL0KZ	1	Removal of Nonautologous Tissue Substitute from Lower Back, Open Approach
+0WPL0YZ	1	Removal of Other Device from Lower Back, Open Approach
+0WPL30Z	1	Removal of Drainage Device from Lower Back, Percutaneous Approach
+0WPL31Z	1	Removal of Radioactive Element from Lower Back, Percutaneous Approach
+0WPL33Z	1	Removal of Infusion Device from Lower Back, Percutaneous Approach
+0WPL37Z	1	Removal of Autologous Tissue Substitute from Lower Back, Percutaneous Approach
+0WPL3JZ	1	Removal of Synthetic Substitute from Lower Back, Percutaneous Approach
+0WPL3KZ	1	Removal of Nonautologous Tissue Substitute from Lower Back, Percutaneous Approach
+0WPL3YZ	1	Removal of Other Device from Lower Back, Percutaneous Approach
+0WPL40Z	1	Removal of Drainage Device from Lower Back, Percutaneous Endoscopic Approach
+0WPL41Z	1	Removal of Radioactive Element from Lower Back, Percutaneous Endoscopic Approach
+0WPL43Z	1	Removal of Infusion Device from Lower Back, Percutaneous Endoscopic Approach
+0WPL47Z	1	Removal of Autologous Tissue Substitute from Lower Back, Percutaneous Endoscopic Approach
+0WPL4JZ	1	Removal of Synthetic Substitute from Lower Back, Percutaneous Endoscopic Approach
+0WPL4KZ	1	Removal of Nonautologous Tissue Substitute from Lower Back, Percutaneous Endoscopic Approach
+0WPL4YZ	1	Removal of Other Device from Lower Back, Percutaneous Endoscopic Approach
+0WPLX0Z	1	Removal of Drainage Device from Lower Back, External Approach
+0WPLX1Z	1	Removal of Radioactive Element from Lower Back, External Approach
+0WPLX3Z	1	Removal of Infusion Device from Lower Back, External Approach
+0WPLX7Z	1	Removal of Autologous Tissue Substitute from Lower Back, External Approach
+0WPLXJZ	1	Removal of Synthetic Substitute from Lower Back, External Approach
+0WPLXKZ	1	Removal of Nonautologous Tissue Substitute from Lower Back, External Approach
+0WPLXYZ	1	Removal of Other Device from Lower Back, External Approach
+0WPM00Z	1	Removal of Drainage Device from Male Perineum, Open Approach
+0WPM01Z	1	Removal of Radioactive Element from Male Perineum, Open Approach
+0WPM03Z	1	Removal of Infusion Device from Male Perineum, Open Approach
+0WPM07Z	1	Removal of Autologous Tissue Substitute from Male Perineum, Open Approach
+0WPM0JZ	1	Removal of Synthetic Substitute from Male Perineum, Open Approach
+0WPM0KZ	1	Removal of Nonautologous Tissue Substitute from Male Perineum, Open Approach
+0WPM0YZ	1	Removal of Other Device from Male Perineum, Open Approach
+0WPM30Z	1	Removal of Drainage Device from Male Perineum, Percutaneous Approach
+0WPM31Z	1	Removal of Radioactive Element from Male Perineum, Percutaneous Approach
+0WPM33Z	1	Removal of Infusion Device from Male Perineum, Percutaneous Approach
+0WPM37Z	1	Removal of Autologous Tissue Substitute from Male Perineum, Percutaneous Approach
+0WPM3JZ	1	Removal of Synthetic Substitute from Male Perineum, Percutaneous Approach
+0WPM3KZ	1	Removal of Nonautologous Tissue Substitute from Male Perineum, Percutaneous Approach
+0WPM3YZ	1	Removal of Other Device from Male Perineum, Percutaneous Approach
+0WPM40Z	1	Removal of Drainage Device from Male Perineum, Percutaneous Endoscopic Approach
+0WPM41Z	1	Removal of Radioactive Element from Male Perineum, Percutaneous Endoscopic Approach
+0WPM43Z	1	Removal of Infusion Device from Male Perineum, Percutaneous Endoscopic Approach
+0WPM47Z	1	Removal of Autologous Tissue Substitute from Male Perineum, Percutaneous Endoscopic Approach
+0WPM4JZ	1	Removal of Synthetic Substitute from Male Perineum, Percutaneous Endoscopic Approach
+0WPM4KZ	1	Removal of Nonautologous Tissue Substitute from Male Perineum, Percutaneous Endoscopic Approach
+0WPM4YZ	1	Removal of Other Device from Male Perineum, Percutaneous Endoscopic Approach
+0WPMX0Z	1	Removal of Drainage Device from Male Perineum, External Approach
+0WPMX1Z	1	Removal of Radioactive Element from Male Perineum, External Approach
+0WPMX3Z	1	Removal of Infusion Device from Male Perineum, External Approach
+0WPMX7Z	1	Removal of Autologous Tissue Substitute from Male Perineum, External Approach
+0WPMXJZ	1	Removal of Synthetic Substitute from Male Perineum, External Approach
+0WPMXKZ	1	Removal of Nonautologous Tissue Substitute from Male Perineum, External Approach
+0WPMXYZ	1	Removal of Other Device from Male Perineum, External Approach
+0WPN00Z	1	Removal of Drainage Device from Female Perineum, Open Approach
+0WPN01Z	1	Removal of Radioactive Element from Female Perineum, Open Approach
+0WPN03Z	1	Removal of Infusion Device from Female Perineum, Open Approach
+0WPN07Z	1	Removal of Autologous Tissue Substitute from Female Perineum, Open Approach
+0WPN0JZ	1	Removal of Synthetic Substitute from Female Perineum, Open Approach
+0WPN0KZ	1	Removal of Nonautologous Tissue Substitute from Female Perineum, Open Approach
+0WPN0YZ	1	Removal of Other Device from Female Perineum, Open Approach
+0WPN30Z	1	Removal of Drainage Device from Female Perineum, Percutaneous Approach
+0WPN31Z	1	Removal of Radioactive Element from Female Perineum, Percutaneous Approach
+0WPN33Z	1	Removal of Infusion Device from Female Perineum, Percutaneous Approach
+0WPN37Z	1	Removal of Autologous Tissue Substitute from Female Perineum, Percutaneous Approach
+0WPN3JZ	1	Removal of Synthetic Substitute from Female Perineum, Percutaneous Approach
+0WPN3KZ	1	Removal of Nonautologous Tissue Substitute from Female Perineum, Percutaneous Approach
+0WPN3YZ	1	Removal of Other Device from Female Perineum, Percutaneous Approach
+0WPN40Z	1	Removal of Drainage Device from Female Perineum, Percutaneous Endoscopic Approach
+0WPN41Z	1	Removal of Radioactive Element from Female Perineum, Percutaneous Endoscopic Approach
+0WPN43Z	1	Removal of Infusion Device from Female Perineum, Percutaneous Endoscopic Approach
+0WPN47Z	1	Removal of Autologous Tissue Substitute from Female Perineum, Percutaneous Endoscopic Approach
+0WPN4JZ	1	Removal of Synthetic Substitute from Female Perineum, Percutaneous Endoscopic Approach
+0WPN4KZ	1	Removal of Nonautologous Tissue Substitute from Female Perineum, Percutaneous Endoscopic Approach
+0WPN4YZ	1	Removal of Other Device from Female Perineum, Percutaneous Endoscopic Approach
+0WPNX0Z	1	Removal of Drainage Device from Female Perineum, External Approach
+0WPNX1Z	1	Removal of Radioactive Element from Female Perineum, External Approach
+0WPNX3Z	1	Removal of Infusion Device from Female Perineum, External Approach
+0WPNX7Z	1	Removal of Autologous Tissue Substitute from Female Perineum, External Approach
+0WPNXJZ	1	Removal of Synthetic Substitute from Female Perineum, External Approach
+0WPNXKZ	1	Removal of Nonautologous Tissue Substitute from Female Perineum, External Approach
+0WPNXYZ	1	Removal of Other Device from Female Perineum, External Approach
+0WPP01Z	1	Removal of Radioactive Element from Gastrointestinal Tract, Open Approach
+0WPP03Z	1	Removal of Infusion Device from Gastrointestinal Tract, Open Approach
+0WPP0YZ	1	Removal of Other Device from Gastrointestinal Tract, Open Approach
+0WPP31Z	1	Removal of Radioactive Element from Gastrointestinal Tract, Percutaneous Approach
+0WPP33Z	1	Removal of Infusion Device from Gastrointestinal Tract, Percutaneous Approach
+0WPP3YZ	1	Removal of Other Device from Gastrointestinal Tract, Percutaneous Approach
+0WPP41Z	1	Removal of Radioactive Element from Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WPP43Z	1	Removal of Infusion Device from Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WPP4YZ	1	Removal of Other Device from Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WPP71Z	1	Removal of Radioactive Element from Gastrointestinal Tract, Via Natural or Artificial Opening
+0WPP73Z	1	Removal of Infusion Device from Gastrointestinal Tract, Via Natural or Artificial Opening
+0WPP7YZ	1	Removal of Other Device from Gastrointestinal Tract, Via Natural or Artificial Opening
+0WPP81Z	1	Removal of Radioactive Element from Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WPP83Z	1	Removal of Infusion Device from Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WPP8YZ	1	Removal of Other Device from Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WPPX1Z	1	Removal of Radioactive Element from Gastrointestinal Tract, External Approach
+0WPPX3Z	1	Removal of Infusion Device from Gastrointestinal Tract, External Approach
+0WPPXYZ	1	Removal of Other Device from Gastrointestinal Tract, External Approach
+0WPQ01Z	1	Removal of Radioactive Element from Respiratory Tract, Open Approach
+0WPQ03Z	1	Removal of Infusion Device from Respiratory Tract, Open Approach
+0WPQ0YZ	1	Removal of Other Device from Respiratory Tract, Open Approach
+0WPQ31Z	1	Removal of Radioactive Element from Respiratory Tract, Percutaneous Approach
+0WPQ33Z	1	Removal of Infusion Device from Respiratory Tract, Percutaneous Approach
+0WPQ3YZ	1	Removal of Other Device from Respiratory Tract, Percutaneous Approach
+0WPQ41Z	1	Removal of Radioactive Element from Respiratory Tract, Percutaneous Endoscopic Approach
+0WPQ43Z	1	Removal of Infusion Device from Respiratory Tract, Percutaneous Endoscopic Approach
+0WPQ4YZ	1	Removal of Other Device from Respiratory Tract, Percutaneous Endoscopic Approach
+0WPQ71Z	1	Removal of Radioactive Element from Respiratory Tract, Via Natural or Artificial Opening
+0WPQ73Z	1	Removal of Infusion Device from Respiratory Tract, Via Natural or Artificial Opening
+0WPQ7YZ	1	Removal of Other Device from Respiratory Tract, Via Natural or Artificial Opening
+0WPQ81Z	1	Removal of Radioactive Element from Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WPQ83Z	1	Removal of Infusion Device from Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WPQ8YZ	1	Removal of Other Device from Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WPQX1Z	1	Removal of Radioactive Element from Respiratory Tract, External Approach
+0WPQX3Z	1	Removal of Infusion Device from Respiratory Tract, External Approach
+0WPQXYZ	1	Removal of Other Device from Respiratory Tract, External Approach
+0WPR01Z	1	Removal of Radioactive Element from Genitourinary Tract, Open Approach
+0WPR03Z	1	Removal of Infusion Device from Genitourinary Tract, Open Approach
+0WPR0YZ	1	Removal of Other Device from Genitourinary Tract, Open Approach
+0WPR31Z	1	Removal of Radioactive Element from Genitourinary Tract, Percutaneous Approach
+0WPR33Z	1	Removal of Infusion Device from Genitourinary Tract, Percutaneous Approach
+0WPR3YZ	1	Removal of Other Device from Genitourinary Tract, Percutaneous Approach
+0WPR41Z	1	Removal of Radioactive Element from Genitourinary Tract, Percutaneous Endoscopic Approach
+0WPR43Z	1	Removal of Infusion Device from Genitourinary Tract, Percutaneous Endoscopic Approach
+0WPR4YZ	1	Removal of Other Device from Genitourinary Tract, Percutaneous Endoscopic Approach
+0WPR71Z	1	Removal of Radioactive Element from Genitourinary Tract, Via Natural or Artificial Opening
+0WPR73Z	1	Removal of Infusion Device from Genitourinary Tract, Via Natural or Artificial Opening
+0WPR7YZ	1	Removal of Other Device from Genitourinary Tract, Via Natural or Artificial Opening
+0WPR81Z	1	Removal of Radioactive Element from Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WPR83Z	1	Removal of Infusion Device from Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WPR8YZ	1	Removal of Other Device from Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WPRX1Z	1	Removal of Radioactive Element from Genitourinary Tract, External Approach
+0WPRX3Z	1	Removal of Infusion Device from Genitourinary Tract, External Approach
+0WPRXYZ	1	Removal of Other Device from Genitourinary Tract, External Approach
+0WQ	0	Anatomical Regions, General, Repair
+0WQ00ZZ	1	Repair Head, Open Approach
+0WQ03ZZ	1	Repair Head, Percutaneous Approach
+0WQ04ZZ	1	Repair Head, Percutaneous Endoscopic Approach
+0WQ0XZZ	1	Repair Head, External Approach
+0WQ20ZZ	1	Repair Face, Open Approach
+0WQ23ZZ	1	Repair Face, Percutaneous Approach
+0WQ24ZZ	1	Repair Face, Percutaneous Endoscopic Approach
+0WQ2XZZ	1	Repair Face, External Approach
+0WQ30ZZ	1	Repair Oral Cavity and Throat, Open Approach
+0WQ33ZZ	1	Repair Oral Cavity and Throat, Percutaneous Approach
+0WQ34ZZ	1	Repair Oral Cavity and Throat, Percutaneous Endoscopic Approach
+0WQ3XZZ	1	Repair Oral Cavity and Throat, External Approach
+0WQ40ZZ	1	Repair Upper Jaw, Open Approach
+0WQ43ZZ	1	Repair Upper Jaw, Percutaneous Approach
+0WQ44ZZ	1	Repair Upper Jaw, Percutaneous Endoscopic Approach
+0WQ4XZZ	1	Repair Upper Jaw, External Approach
+0WQ50ZZ	1	Repair Lower Jaw, Open Approach
+0WQ53ZZ	1	Repair Lower Jaw, Percutaneous Approach
+0WQ54ZZ	1	Repair Lower Jaw, Percutaneous Endoscopic Approach
+0WQ5XZZ	1	Repair Lower Jaw, External Approach
+0WQ60ZZ	1	Repair Neck, Open Approach
+0WQ63ZZ	1	Repair Neck, Percutaneous Approach
+0WQ64ZZ	1	Repair Neck, Percutaneous Endoscopic Approach
+0WQ6XZ2	1	Repair Neck, Stoma, External Approach
+0WQ6XZZ	1	Repair Neck, External Approach
+0WQ80ZZ	1	Repair Chest Wall, Open Approach
+0WQ83ZZ	1	Repair Chest Wall, Percutaneous Approach
+0WQ84ZZ	1	Repair Chest Wall, Percutaneous Endoscopic Approach
+0WQ8XZZ	1	Repair Chest Wall, External Approach
+0WQC0ZZ	1	Repair Mediastinum, Open Approach
+0WQC3ZZ	1	Repair Mediastinum, Percutaneous Approach
+0WQC4ZZ	1	Repair Mediastinum, Percutaneous Endoscopic Approach
+0WQF0ZZ	1	Repair Abdominal Wall, Open Approach
+0WQF3ZZ	1	Repair Abdominal Wall, Percutaneous Approach
+0WQF4ZZ	1	Repair Abdominal Wall, Percutaneous Endoscopic Approach
+0WQFXZ2	1	Repair Abdominal Wall, Stoma, External Approach
+0WQFXZZ	1	Repair Abdominal Wall, External Approach
+0WQK0ZZ	1	Repair Upper Back, Open Approach
+0WQK3ZZ	1	Repair Upper Back, Percutaneous Approach
+0WQK4ZZ	1	Repair Upper Back, Percutaneous Endoscopic Approach
+0WQKXZZ	1	Repair Upper Back, External Approach
+0WQL0ZZ	1	Repair Lower Back, Open Approach
+0WQL3ZZ	1	Repair Lower Back, Percutaneous Approach
+0WQL4ZZ	1	Repair Lower Back, Percutaneous Endoscopic Approach
+0WQLXZZ	1	Repair Lower Back, External Approach
+0WQM0ZZ	1	Repair Male Perineum, Open Approach
+0WQM3ZZ	1	Repair Male Perineum, Percutaneous Approach
+0WQM4ZZ	1	Repair Male Perineum, Percutaneous Endoscopic Approach
+0WQMXZZ	1	Repair Male Perineum, External Approach
+0WQN0ZZ	1	Repair Female Perineum, Open Approach
+0WQN3ZZ	1	Repair Female Perineum, Percutaneous Approach
+0WQN4ZZ	1	Repair Female Perineum, Percutaneous Endoscopic Approach
+0WQNXZZ	1	Repair Female Perineum, External Approach
+0WU	0	Anatomical Regions, General, Supplement
+0WU007Z	1	Supplement Head with Autologous Tissue Substitute, Open Approach
+0WU00JZ	1	Supplement Head with Synthetic Substitute, Open Approach
+0WU00KZ	1	Supplement Head with Nonautologous Tissue Substitute, Open Approach
+0WU047Z	1	Supplement Head with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU04JZ	1	Supplement Head with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WU04KZ	1	Supplement Head with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU207Z	1	Supplement Face with Autologous Tissue Substitute, Open Approach
+0WU20JZ	1	Supplement Face with Synthetic Substitute, Open Approach
+0WU20KZ	1	Supplement Face with Nonautologous Tissue Substitute, Open Approach
+0WU247Z	1	Supplement Face with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU24JZ	1	Supplement Face with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WU24KZ	1	Supplement Face with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU407Z	1	Supplement Upper Jaw with Autologous Tissue Substitute, Open Approach
+0WU40JZ	1	Supplement Upper Jaw with Synthetic Substitute, Open Approach
+0WU40KZ	1	Supplement Upper Jaw with Nonautologous Tissue Substitute, Open Approach
+0WU447Z	1	Supplement Upper Jaw with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU44JZ	1	Supplement Upper Jaw with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WU44KZ	1	Supplement Upper Jaw with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU507Z	1	Supplement Lower Jaw with Autologous Tissue Substitute, Open Approach
+0WU50JZ	1	Supplement Lower Jaw with Synthetic Substitute, Open Approach
+0WU50KZ	1	Supplement Lower Jaw with Nonautologous Tissue Substitute, Open Approach
+0WU547Z	1	Supplement Lower Jaw with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU54JZ	1	Supplement Lower Jaw with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WU54KZ	1	Supplement Lower Jaw with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU607Z	1	Supplement Neck with Autologous Tissue Substitute, Open Approach
+0WU60JZ	1	Supplement Neck with Synthetic Substitute, Open Approach
+0WU60KZ	1	Supplement Neck with Nonautologous Tissue Substitute, Open Approach
+0WU647Z	1	Supplement Neck with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU64JZ	1	Supplement Neck with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WU64KZ	1	Supplement Neck with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU807Z	1	Supplement Chest Wall with Autologous Tissue Substitute, Open Approach
+0WU80JZ	1	Supplement Chest Wall with Synthetic Substitute, Open Approach
+0WU80KZ	1	Supplement Chest Wall with Nonautologous Tissue Substitute, Open Approach
+0WU847Z	1	Supplement Chest Wall with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WU84JZ	1	Supplement Chest Wall with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WU84KZ	1	Supplement Chest Wall with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUC07Z	1	Supplement Mediastinum with Autologous Tissue Substitute, Open Approach
+0WUC0JZ	1	Supplement Mediastinum with Synthetic Substitute, Open Approach
+0WUC0KZ	1	Supplement Mediastinum with Nonautologous Tissue Substitute, Open Approach
+0WUC47Z	1	Supplement Mediastinum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUC4JZ	1	Supplement Mediastinum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WUC4KZ	1	Supplement Mediastinum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUF07Z	1	Supplement Abdominal Wall with Autologous Tissue Substitute, Open Approach
+0WUF0JZ	1	Supplement Abdominal Wall with Synthetic Substitute, Open Approach
+0WUF0KZ	1	Supplement Abdominal Wall with Nonautologous Tissue Substitute, Open Approach
+0WUF47Z	1	Supplement Abdominal Wall with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUF4JZ	1	Supplement Abdominal Wall with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WUF4KZ	1	Supplement Abdominal Wall with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUK07Z	1	Supplement Upper Back with Autologous Tissue Substitute, Open Approach
+0WUK0JZ	1	Supplement Upper Back with Synthetic Substitute, Open Approach
+0WUK0KZ	1	Supplement Upper Back with Nonautologous Tissue Substitute, Open Approach
+0WUK47Z	1	Supplement Upper Back with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUK4JZ	1	Supplement Upper Back with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WUK4KZ	1	Supplement Upper Back with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUL07Z	1	Supplement Lower Back with Autologous Tissue Substitute, Open Approach
+0WUL0JZ	1	Supplement Lower Back with Synthetic Substitute, Open Approach
+0WUL0KZ	1	Supplement Lower Back with Nonautologous Tissue Substitute, Open Approach
+0WUL47Z	1	Supplement Lower Back with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUL4JZ	1	Supplement Lower Back with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WUL4KZ	1	Supplement Lower Back with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUM07Z	1	Supplement Male Perineum with Autologous Tissue Substitute, Open Approach
+0WUM0JZ	1	Supplement Male Perineum with Synthetic Substitute, Open Approach
+0WUM0KZ	1	Supplement Male Perineum with Nonautologous Tissue Substitute, Open Approach
+0WUM47Z	1	Supplement Male Perineum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUM4JZ	1	Supplement Male Perineum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WUM4KZ	1	Supplement Male Perineum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUN07Z	1	Supplement Female Perineum with Autologous Tissue Substitute, Open Approach
+0WUN0JZ	1	Supplement Female Perineum with Synthetic Substitute, Open Approach
+0WUN0KZ	1	Supplement Female Perineum with Nonautologous Tissue Substitute, Open Approach
+0WUN47Z	1	Supplement Female Perineum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WUN4JZ	1	Supplement Female Perineum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0WUN4KZ	1	Supplement Female Perineum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0WW	0	Anatomical Regions, General, Revision
+0WW000Z	1	Revision of Drainage Device in Head, Open Approach
+0WW001Z	1	Revision of Radioactive Element in Head, Open Approach
+0WW003Z	1	Revision of Infusion Device in Head, Open Approach
+0WW007Z	1	Revision of Autologous Tissue Substitute in Head, Open Approach
+0WW00JZ	1	Revision of Synthetic Substitute in Head, Open Approach
+0WW00KZ	1	Revision of Nonautologous Tissue Substitute in Head, Open Approach
+0WW00YZ	1	Revision of Other Device in Head, Open Approach
+0WW030Z	1	Revision of Drainage Device in Head, Percutaneous Approach
+0WW031Z	1	Revision of Radioactive Element in Head, Percutaneous Approach
+0WW033Z	1	Revision of Infusion Device in Head, Percutaneous Approach
+0WW037Z	1	Revision of Autologous Tissue Substitute in Head, Percutaneous Approach
+0WW03JZ	1	Revision of Synthetic Substitute in Head, Percutaneous Approach
+0WW03KZ	1	Revision of Nonautologous Tissue Substitute in Head, Percutaneous Approach
+0WW03YZ	1	Revision of Other Device in Head, Percutaneous Approach
+0WW040Z	1	Revision of Drainage Device in Head, Percutaneous Endoscopic Approach
+0WW041Z	1	Revision of Radioactive Element in Head, Percutaneous Endoscopic Approach
+0WW043Z	1	Revision of Infusion Device in Head, Percutaneous Endoscopic Approach
+0WW047Z	1	Revision of Autologous Tissue Substitute in Head, Percutaneous Endoscopic Approach
+0WW04JZ	1	Revision of Synthetic Substitute in Head, Percutaneous Endoscopic Approach
+0WW04KZ	1	Revision of Nonautologous Tissue Substitute in Head, Percutaneous Endoscopic Approach
+0WW04YZ	1	Revision of Other Device in Head, Percutaneous Endoscopic Approach
+0WW0X0Z	1	Revision of Drainage Device in Head, External Approach
+0WW0X1Z	1	Revision of Radioactive Element in Head, External Approach
+0WW0X3Z	1	Revision of Infusion Device in Head, External Approach
+0WW0X7Z	1	Revision of Autologous Tissue Substitute in Head, External Approach
+0WW0XJZ	1	Revision of Synthetic Substitute in Head, External Approach
+0WW0XKZ	1	Revision of Nonautologous Tissue Substitute in Head, External Approach
+0WW0XYZ	1	Revision of Other Device in Head, External Approach
+0WW100Z	1	Revision of Drainage Device in Cranial Cavity, Open Approach
+0WW101Z	1	Revision of Radioactive Element in Cranial Cavity, Open Approach
+0WW103Z	1	Revision of Infusion Device in Cranial Cavity, Open Approach
+0WW10JZ	1	Revision of Synthetic Substitute in Cranial Cavity, Open Approach
+0WW10YZ	1	Revision of Other Device in Cranial Cavity, Open Approach
+0WW130Z	1	Revision of Drainage Device in Cranial Cavity, Percutaneous Approach
+0WW131Z	1	Revision of Radioactive Element in Cranial Cavity, Percutaneous Approach
+0WW133Z	1	Revision of Infusion Device in Cranial Cavity, Percutaneous Approach
+0WW13JZ	1	Revision of Synthetic Substitute in Cranial Cavity, Percutaneous Approach
+0WW13YZ	1	Revision of Other Device in Cranial Cavity, Percutaneous Approach
+0WW140Z	1	Revision of Drainage Device in Cranial Cavity, Percutaneous Endoscopic Approach
+0WW141Z	1	Revision of Radioactive Element in Cranial Cavity, Percutaneous Endoscopic Approach
+0WW143Z	1	Revision of Infusion Device in Cranial Cavity, Percutaneous Endoscopic Approach
+0WW14JZ	1	Revision of Synthetic Substitute in Cranial Cavity, Percutaneous Endoscopic Approach
+0WW14YZ	1	Revision of Other Device in Cranial Cavity, Percutaneous Endoscopic Approach
+0WW1X0Z	1	Revision of Drainage Device in Cranial Cavity, External Approach
+0WW1X1Z	1	Revision of Radioactive Element in Cranial Cavity, External Approach
+0WW1X3Z	1	Revision of Infusion Device in Cranial Cavity, External Approach
+0WW1XJZ	1	Revision of Synthetic Substitute in Cranial Cavity, External Approach
+0WW1XYZ	1	Revision of Other Device in Cranial Cavity, External Approach
+0WW200Z	1	Revision of Drainage Device in Face, Open Approach
+0WW201Z	1	Revision of Radioactive Element in Face, Open Approach
+0WW203Z	1	Revision of Infusion Device in Face, Open Approach
+0WW207Z	1	Revision of Autologous Tissue Substitute in Face, Open Approach
+0WW20JZ	1	Revision of Synthetic Substitute in Face, Open Approach
+0WW20KZ	1	Revision of Nonautologous Tissue Substitute in Face, Open Approach
+0WW20YZ	1	Revision of Other Device in Face, Open Approach
+0WW230Z	1	Revision of Drainage Device in Face, Percutaneous Approach
+0WW231Z	1	Revision of Radioactive Element in Face, Percutaneous Approach
+0WW233Z	1	Revision of Infusion Device in Face, Percutaneous Approach
+0WW237Z	1	Revision of Autologous Tissue Substitute in Face, Percutaneous Approach
+0WW23JZ	1	Revision of Synthetic Substitute in Face, Percutaneous Approach
+0WW23KZ	1	Revision of Nonautologous Tissue Substitute in Face, Percutaneous Approach
+0WW23YZ	1	Revision of Other Device in Face, Percutaneous Approach
+0WW240Z	1	Revision of Drainage Device in Face, Percutaneous Endoscopic Approach
+0WW241Z	1	Revision of Radioactive Element in Face, Percutaneous Endoscopic Approach
+0WW243Z	1	Revision of Infusion Device in Face, Percutaneous Endoscopic Approach
+0WW247Z	1	Revision of Autologous Tissue Substitute in Face, Percutaneous Endoscopic Approach
+0WW24JZ	1	Revision of Synthetic Substitute in Face, Percutaneous Endoscopic Approach
+0WW24KZ	1	Revision of Nonautologous Tissue Substitute in Face, Percutaneous Endoscopic Approach
+0WW24YZ	1	Revision of Other Device in Face, Percutaneous Endoscopic Approach
+0WW2X0Z	1	Revision of Drainage Device in Face, External Approach
+0WW2X1Z	1	Revision of Radioactive Element in Face, External Approach
+0WW2X3Z	1	Revision of Infusion Device in Face, External Approach
+0WW2X7Z	1	Revision of Autologous Tissue Substitute in Face, External Approach
+0WW2XJZ	1	Revision of Synthetic Substitute in Face, External Approach
+0WW2XKZ	1	Revision of Nonautologous Tissue Substitute in Face, External Approach
+0WW2XYZ	1	Revision of Other Device in Face, External Approach
+0WW400Z	1	Revision of Drainage Device in Upper Jaw, Open Approach
+0WW401Z	1	Revision of Radioactive Element in Upper Jaw, Open Approach
+0WW403Z	1	Revision of Infusion Device in Upper Jaw, Open Approach
+0WW407Z	1	Revision of Autologous Tissue Substitute in Upper Jaw, Open Approach
+0WW40JZ	1	Revision of Synthetic Substitute in Upper Jaw, Open Approach
+0WW40KZ	1	Revision of Nonautologous Tissue Substitute in Upper Jaw, Open Approach
+0WW40YZ	1	Revision of Other Device in Upper Jaw, Open Approach
+0WW430Z	1	Revision of Drainage Device in Upper Jaw, Percutaneous Approach
+0WW431Z	1	Revision of Radioactive Element in Upper Jaw, Percutaneous Approach
+0WW433Z	1	Revision of Infusion Device in Upper Jaw, Percutaneous Approach
+0WW437Z	1	Revision of Autologous Tissue Substitute in Upper Jaw, Percutaneous Approach
+0WW43JZ	1	Revision of Synthetic Substitute in Upper Jaw, Percutaneous Approach
+0WW43KZ	1	Revision of Nonautologous Tissue Substitute in Upper Jaw, Percutaneous Approach
+0WW43YZ	1	Revision of Other Device in Upper Jaw, Percutaneous Approach
+0WW440Z	1	Revision of Drainage Device in Upper Jaw, Percutaneous Endoscopic Approach
+0WW441Z	1	Revision of Radioactive Element in Upper Jaw, Percutaneous Endoscopic Approach
+0WW443Z	1	Revision of Infusion Device in Upper Jaw, Percutaneous Endoscopic Approach
+0WW447Z	1	Revision of Autologous Tissue Substitute in Upper Jaw, Percutaneous Endoscopic Approach
+0WW44JZ	1	Revision of Synthetic Substitute in Upper Jaw, Percutaneous Endoscopic Approach
+0WW44KZ	1	Revision of Nonautologous Tissue Substitute in Upper Jaw, Percutaneous Endoscopic Approach
+0WW44YZ	1	Revision of Other Device in Upper Jaw, Percutaneous Endoscopic Approach
+0WW4X0Z	1	Revision of Drainage Device in Upper Jaw, External Approach
+0WW4X1Z	1	Revision of Radioactive Element in Upper Jaw, External Approach
+0WW4X3Z	1	Revision of Infusion Device in Upper Jaw, External Approach
+0WW4X7Z	1	Revision of Autologous Tissue Substitute in Upper Jaw, External Approach
+0WW4XJZ	1	Revision of Synthetic Substitute in Upper Jaw, External Approach
+0WW4XKZ	1	Revision of Nonautologous Tissue Substitute in Upper Jaw, External Approach
+0WW4XYZ	1	Revision of Other Device in Upper Jaw, External Approach
+0WW500Z	1	Revision of Drainage Device in Lower Jaw, Open Approach
+0WW501Z	1	Revision of Radioactive Element in Lower Jaw, Open Approach
+0WW503Z	1	Revision of Infusion Device in Lower Jaw, Open Approach
+0WW507Z	1	Revision of Autologous Tissue Substitute in Lower Jaw, Open Approach
+0WW50JZ	1	Revision of Synthetic Substitute in Lower Jaw, Open Approach
+0WW50KZ	1	Revision of Nonautologous Tissue Substitute in Lower Jaw, Open Approach
+0WW50YZ	1	Revision of Other Device in Lower Jaw, Open Approach
+0WW530Z	1	Revision of Drainage Device in Lower Jaw, Percutaneous Approach
+0WW531Z	1	Revision of Radioactive Element in Lower Jaw, Percutaneous Approach
+0WW533Z	1	Revision of Infusion Device in Lower Jaw, Percutaneous Approach
+0WW537Z	1	Revision of Autologous Tissue Substitute in Lower Jaw, Percutaneous Approach
+0WW53JZ	1	Revision of Synthetic Substitute in Lower Jaw, Percutaneous Approach
+0WW53KZ	1	Revision of Nonautologous Tissue Substitute in Lower Jaw, Percutaneous Approach
+0WW53YZ	1	Revision of Other Device in Lower Jaw, Percutaneous Approach
+0WW540Z	1	Revision of Drainage Device in Lower Jaw, Percutaneous Endoscopic Approach
+0WW541Z	1	Revision of Radioactive Element in Lower Jaw, Percutaneous Endoscopic Approach
+0WW543Z	1	Revision of Infusion Device in Lower Jaw, Percutaneous Endoscopic Approach
+0WW547Z	1	Revision of Autologous Tissue Substitute in Lower Jaw, Percutaneous Endoscopic Approach
+0WW54JZ	1	Revision of Synthetic Substitute in Lower Jaw, Percutaneous Endoscopic Approach
+0WW54KZ	1	Revision of Nonautologous Tissue Substitute in Lower Jaw, Percutaneous Endoscopic Approach
+0WW54YZ	1	Revision of Other Device in Lower Jaw, Percutaneous Endoscopic Approach
+0WW5X0Z	1	Revision of Drainage Device in Lower Jaw, External Approach
+0WW5X1Z	1	Revision of Radioactive Element in Lower Jaw, External Approach
+0WW5X3Z	1	Revision of Infusion Device in Lower Jaw, External Approach
+0WW5X7Z	1	Revision of Autologous Tissue Substitute in Lower Jaw, External Approach
+0WW5XJZ	1	Revision of Synthetic Substitute in Lower Jaw, External Approach
+0WW5XKZ	1	Revision of Nonautologous Tissue Substitute in Lower Jaw, External Approach
+0WW5XYZ	1	Revision of Other Device in Lower Jaw, External Approach
+0WW600Z	1	Revision of Drainage Device in Neck, Open Approach
+0WW601Z	1	Revision of Radioactive Element in Neck, Open Approach
+0WW603Z	1	Revision of Infusion Device in Neck, Open Approach
+0WW607Z	1	Revision of Autologous Tissue Substitute in Neck, Open Approach
+0WW60JZ	1	Revision of Synthetic Substitute in Neck, Open Approach
+0WW60KZ	1	Revision of Nonautologous Tissue Substitute in Neck, Open Approach
+0WW60YZ	1	Revision of Other Device in Neck, Open Approach
+0WW630Z	1	Revision of Drainage Device in Neck, Percutaneous Approach
+0WW631Z	1	Revision of Radioactive Element in Neck, Percutaneous Approach
+0WW633Z	1	Revision of Infusion Device in Neck, Percutaneous Approach
+0WW637Z	1	Revision of Autologous Tissue Substitute in Neck, Percutaneous Approach
+0WW63JZ	1	Revision of Synthetic Substitute in Neck, Percutaneous Approach
+0WW63KZ	1	Revision of Nonautologous Tissue Substitute in Neck, Percutaneous Approach
+0WW63YZ	1	Revision of Other Device in Neck, Percutaneous Approach
+0WW640Z	1	Revision of Drainage Device in Neck, Percutaneous Endoscopic Approach
+0WW641Z	1	Revision of Radioactive Element in Neck, Percutaneous Endoscopic Approach
+0WW643Z	1	Revision of Infusion Device in Neck, Percutaneous Endoscopic Approach
+0WW647Z	1	Revision of Autologous Tissue Substitute in Neck, Percutaneous Endoscopic Approach
+0WW64JZ	1	Revision of Synthetic Substitute in Neck, Percutaneous Endoscopic Approach
+0WW64KZ	1	Revision of Nonautologous Tissue Substitute in Neck, Percutaneous Endoscopic Approach
+0WW64YZ	1	Revision of Other Device in Neck, Percutaneous Endoscopic Approach
+0WW6X0Z	1	Revision of Drainage Device in Neck, External Approach
+0WW6X1Z	1	Revision of Radioactive Element in Neck, External Approach
+0WW6X3Z	1	Revision of Infusion Device in Neck, External Approach
+0WW6X7Z	1	Revision of Autologous Tissue Substitute in Neck, External Approach
+0WW6XJZ	1	Revision of Synthetic Substitute in Neck, External Approach
+0WW6XKZ	1	Revision of Nonautologous Tissue Substitute in Neck, External Approach
+0WW6XYZ	1	Revision of Other Device in Neck, External Approach
+0WW800Z	1	Revision of Drainage Device in Chest Wall, Open Approach
+0WW801Z	1	Revision of Radioactive Element in Chest Wall, Open Approach
+0WW803Z	1	Revision of Infusion Device in Chest Wall, Open Approach
+0WW807Z	1	Revision of Autologous Tissue Substitute in Chest Wall, Open Approach
+0WW80JZ	1	Revision of Synthetic Substitute in Chest Wall, Open Approach
+0WW80KZ	1	Revision of Nonautologous Tissue Substitute in Chest Wall, Open Approach
+0WW80YZ	1	Revision of Other Device in Chest Wall, Open Approach
+0WW830Z	1	Revision of Drainage Device in Chest Wall, Percutaneous Approach
+0WW831Z	1	Revision of Radioactive Element in Chest Wall, Percutaneous Approach
+0WW833Z	1	Revision of Infusion Device in Chest Wall, Percutaneous Approach
+0WW837Z	1	Revision of Autologous Tissue Substitute in Chest Wall, Percutaneous Approach
+0WW83JZ	1	Revision of Synthetic Substitute in Chest Wall, Percutaneous Approach
+0WW83KZ	1	Revision of Nonautologous Tissue Substitute in Chest Wall, Percutaneous Approach
+0WW83YZ	1	Revision of Other Device in Chest Wall, Percutaneous Approach
+0WW840Z	1	Revision of Drainage Device in Chest Wall, Percutaneous Endoscopic Approach
+0WW841Z	1	Revision of Radioactive Element in Chest Wall, Percutaneous Endoscopic Approach
+0WW843Z	1	Revision of Infusion Device in Chest Wall, Percutaneous Endoscopic Approach
+0WW847Z	1	Revision of Autologous Tissue Substitute in Chest Wall, Percutaneous Endoscopic Approach
+0WW84JZ	1	Revision of Synthetic Substitute in Chest Wall, Percutaneous Endoscopic Approach
+0WW84KZ	1	Revision of Nonautologous Tissue Substitute in Chest Wall, Percutaneous Endoscopic Approach
+0WW84YZ	1	Revision of Other Device in Chest Wall, Percutaneous Endoscopic Approach
+0WW8X0Z	1	Revision of Drainage Device in Chest Wall, External Approach
+0WW8X1Z	1	Revision of Radioactive Element in Chest Wall, External Approach
+0WW8X3Z	1	Revision of Infusion Device in Chest Wall, External Approach
+0WW8X7Z	1	Revision of Autologous Tissue Substitute in Chest Wall, External Approach
+0WW8XJZ	1	Revision of Synthetic Substitute in Chest Wall, External Approach
+0WW8XKZ	1	Revision of Nonautologous Tissue Substitute in Chest Wall, External Approach
+0WW8XYZ	1	Revision of Other Device in Chest Wall, External Approach
+0WW900Z	1	Revision of Drainage Device in Right Pleural Cavity, Open Approach
+0WW901Z	1	Revision of Radioactive Element in Right Pleural Cavity, Open Approach
+0WW903Z	1	Revision of Infusion Device in Right Pleural Cavity, Open Approach
+0WW90JZ	1	Revision of Synthetic Substitute in Right Pleural Cavity, Open Approach
+0WW90YZ	1	Revision of Other Device in Right Pleural Cavity, Open Approach
+0WW930Z	1	Revision of Drainage Device in Right Pleural Cavity, Percutaneous Approach
+0WW931Z	1	Revision of Radioactive Element in Right Pleural Cavity, Percutaneous Approach
+0WW933Z	1	Revision of Infusion Device in Right Pleural Cavity, Percutaneous Approach
+0WW93JZ	1	Revision of Synthetic Substitute in Right Pleural Cavity, Percutaneous Approach
+0WW93YZ	1	Revision of Other Device in Right Pleural Cavity, Percutaneous Approach
+0WW940Z	1	Revision of Drainage Device in Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WW941Z	1	Revision of Radioactive Element in Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WW943Z	1	Revision of Infusion Device in Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WW94JZ	1	Revision of Synthetic Substitute in Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WW94YZ	1	Revision of Other Device in Right Pleural Cavity, Percutaneous Endoscopic Approach
+0WW9X0Z	1	Revision of Drainage Device in Right Pleural Cavity, External Approach
+0WW9X1Z	1	Revision of Radioactive Element in Right Pleural Cavity, External Approach
+0WW9X3Z	1	Revision of Infusion Device in Right Pleural Cavity, External Approach
+0WW9XJZ	1	Revision of Synthetic Substitute in Right Pleural Cavity, External Approach
+0WW9XYZ	1	Revision of Other Device in Right Pleural Cavity, External Approach
+0WWB00Z	1	Revision of Drainage Device in Left Pleural Cavity, Open Approach
+0WWB01Z	1	Revision of Radioactive Element in Left Pleural Cavity, Open Approach
+0WWB03Z	1	Revision of Infusion Device in Left Pleural Cavity, Open Approach
+0WWB0JZ	1	Revision of Synthetic Substitute in Left Pleural Cavity, Open Approach
+0WWB0YZ	1	Revision of Other Device in Left Pleural Cavity, Open Approach
+0WWB30Z	1	Revision of Drainage Device in Left Pleural Cavity, Percutaneous Approach
+0WWB31Z	1	Revision of Radioactive Element in Left Pleural Cavity, Percutaneous Approach
+0WWB33Z	1	Revision of Infusion Device in Left Pleural Cavity, Percutaneous Approach
+0WWB3JZ	1	Revision of Synthetic Substitute in Left Pleural Cavity, Percutaneous Approach
+0WWB3YZ	1	Revision of Other Device in Left Pleural Cavity, Percutaneous Approach
+0WWB40Z	1	Revision of Drainage Device in Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WWB41Z	1	Revision of Radioactive Element in Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WWB43Z	1	Revision of Infusion Device in Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WWB4JZ	1	Revision of Synthetic Substitute in Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WWB4YZ	1	Revision of Other Device in Left Pleural Cavity, Percutaneous Endoscopic Approach
+0WWBX0Z	1	Revision of Drainage Device in Left Pleural Cavity, External Approach
+0WWBX1Z	1	Revision of Radioactive Element in Left Pleural Cavity, External Approach
+0WWBX3Z	1	Revision of Infusion Device in Left Pleural Cavity, External Approach
+0WWBXJZ	1	Revision of Synthetic Substitute in Left Pleural Cavity, External Approach
+0WWBXYZ	1	Revision of Other Device in Left Pleural Cavity, External Approach
+0WWC00Z	1	Revision of Drainage Device in Mediastinum, Open Approach
+0WWC01Z	1	Revision of Radioactive Element in Mediastinum, Open Approach
+0WWC03Z	1	Revision of Infusion Device in Mediastinum, Open Approach
+0WWC07Z	1	Revision of Autologous Tissue Substitute in Mediastinum, Open Approach
+0WWC0GZ	1	Revision of Defibrillator Lead in Mediastinum, Open Approach
+0WWC0JZ	1	Revision of Synthetic Substitute in Mediastinum, Open Approach
+0WWC0KZ	1	Revision of Nonautologous Tissue Substitute in Mediastinum, Open Approach
+0WWC0YZ	1	Revision of Other Device in Mediastinum, Open Approach
+0WWC30Z	1	Revision of Drainage Device in Mediastinum, Percutaneous Approach
+0WWC31Z	1	Revision of Radioactive Element in Mediastinum, Percutaneous Approach
+0WWC33Z	1	Revision of Infusion Device in Mediastinum, Percutaneous Approach
+0WWC37Z	1	Revision of Autologous Tissue Substitute in Mediastinum, Percutaneous Approach
+0WWC3GZ	1	Revision of Defibrillator Lead in Mediastinum, Percutaneous Approach
+0WWC3JZ	1	Revision of Synthetic Substitute in Mediastinum, Percutaneous Approach
+0WWC3KZ	1	Revision of Nonautologous Tissue Substitute in Mediastinum, Percutaneous Approach
+0WWC3YZ	1	Revision of Other Device in Mediastinum, Percutaneous Approach
+0WWC40Z	1	Revision of Drainage Device in Mediastinum, Percutaneous Endoscopic Approach
+0WWC41Z	1	Revision of Radioactive Element in Mediastinum, Percutaneous Endoscopic Approach
+0WWC43Z	1	Revision of Infusion Device in Mediastinum, Percutaneous Endoscopic Approach
+0WWC47Z	1	Revision of Autologous Tissue Substitute in Mediastinum, Percutaneous Endoscopic Approach
+0WWC4GZ	1	Revision of Defibrillator Lead in Mediastinum, Percutaneous Endoscopic Approach
+0WWC4JZ	1	Revision of Synthetic Substitute in Mediastinum, Percutaneous Endoscopic Approach
+0WWC4KZ	1	Revision of Nonautologous Tissue Substitute in Mediastinum, Percutaneous Endoscopic Approach
+0WWC4YZ	1	Revision of Other Device in Mediastinum, Percutaneous Endoscopic Approach
+0WWCX0Z	1	Revision of Drainage Device in Mediastinum, External Approach
+0WWCX1Z	1	Revision of Radioactive Element in Mediastinum, External Approach
+0WWCX3Z	1	Revision of Infusion Device in Mediastinum, External Approach
+0WWCX7Z	1	Revision of Autologous Tissue Substitute in Mediastinum, External Approach
+0WWCXGZ	1	Revision of Defibrillator Lead in Mediastinum, External Approach
+0WWCXJZ	1	Revision of Synthetic Substitute in Mediastinum, External Approach
+0WWCXKZ	1	Revision of Nonautologous Tissue Substitute in Mediastinum, External Approach
+0WWCXYZ	1	Revision of Other Device in Mediastinum, External Approach
+0WWD00Z	1	Revision of Drainage Device in Pericardial Cavity, Open Approach
+0WWD01Z	1	Revision of Radioactive Element in Pericardial Cavity, Open Approach
+0WWD03Z	1	Revision of Infusion Device in Pericardial Cavity, Open Approach
+0WWD0YZ	1	Revision of Other Device in Pericardial Cavity, Open Approach
+0WWD30Z	1	Revision of Drainage Device in Pericardial Cavity, Percutaneous Approach
+0WWD31Z	1	Revision of Radioactive Element in Pericardial Cavity, Percutaneous Approach
+0WWD33Z	1	Revision of Infusion Device in Pericardial Cavity, Percutaneous Approach
+0WWD3YZ	1	Revision of Other Device in Pericardial Cavity, Percutaneous Approach
+0WWD40Z	1	Revision of Drainage Device in Pericardial Cavity, Percutaneous Endoscopic Approach
+0WWD41Z	1	Revision of Radioactive Element in Pericardial Cavity, Percutaneous Endoscopic Approach
+0WWD43Z	1	Revision of Infusion Device in Pericardial Cavity, Percutaneous Endoscopic Approach
+0WWD4YZ	1	Revision of Other Device in Pericardial Cavity, Percutaneous Endoscopic Approach
+0WWDX0Z	1	Revision of Drainage Device in Pericardial Cavity, External Approach
+0WWDX1Z	1	Revision of Radioactive Element in Pericardial Cavity, External Approach
+0WWDX3Z	1	Revision of Infusion Device in Pericardial Cavity, External Approach
+0WWDXYZ	1	Revision of Other Device in Pericardial Cavity, External Approach
+0WWF00Z	1	Revision of Drainage Device in Abdominal Wall, Open Approach
+0WWF01Z	1	Revision of Radioactive Element in Abdominal Wall, Open Approach
+0WWF03Z	1	Revision of Infusion Device in Abdominal Wall, Open Approach
+0WWF07Z	1	Revision of Autologous Tissue Substitute in Abdominal Wall, Open Approach
+0WWF0JZ	1	Revision of Synthetic Substitute in Abdominal Wall, Open Approach
+0WWF0KZ	1	Revision of Nonautologous Tissue Substitute in Abdominal Wall, Open Approach
+0WWF0YZ	1	Revision of Other Device in Abdominal Wall, Open Approach
+0WWF30Z	1	Revision of Drainage Device in Abdominal Wall, Percutaneous Approach
+0WWF31Z	1	Revision of Radioactive Element in Abdominal Wall, Percutaneous Approach
+0WWF33Z	1	Revision of Infusion Device in Abdominal Wall, Percutaneous Approach
+0WWF37Z	1	Revision of Autologous Tissue Substitute in Abdominal Wall, Percutaneous Approach
+0WWF3JZ	1	Revision of Synthetic Substitute in Abdominal Wall, Percutaneous Approach
+0WWF3KZ	1	Revision of Nonautologous Tissue Substitute in Abdominal Wall, Percutaneous Approach
+0WWF3YZ	1	Revision of Other Device in Abdominal Wall, Percutaneous Approach
+0WWF40Z	1	Revision of Drainage Device in Abdominal Wall, Percutaneous Endoscopic Approach
+0WWF41Z	1	Revision of Radioactive Element in Abdominal Wall, Percutaneous Endoscopic Approach
+0WWF43Z	1	Revision of Infusion Device in Abdominal Wall, Percutaneous Endoscopic Approach
+0WWF47Z	1	Revision of Autologous Tissue Substitute in Abdominal Wall, Percutaneous Endoscopic Approach
+0WWF4JZ	1	Revision of Synthetic Substitute in Abdominal Wall, Percutaneous Endoscopic Approach
+0WWF4KZ	1	Revision of Nonautologous Tissue Substitute in Abdominal Wall, Percutaneous Endoscopic Approach
+0WWF4YZ	1	Revision of Other Device in Abdominal Wall, Percutaneous Endoscopic Approach
+0WWFX0Z	1	Revision of Drainage Device in Abdominal Wall, External Approach
+0WWFX1Z	1	Revision of Radioactive Element in Abdominal Wall, External Approach
+0WWFX3Z	1	Revision of Infusion Device in Abdominal Wall, External Approach
+0WWFX7Z	1	Revision of Autologous Tissue Substitute in Abdominal Wall, External Approach
+0WWFXJZ	1	Revision of Synthetic Substitute in Abdominal Wall, External Approach
+0WWFXKZ	1	Revision of Nonautologous Tissue Substitute in Abdominal Wall, External Approach
+0WWFXYZ	1	Revision of Other Device in Abdominal Wall, External Approach
+0WWG00Z	1	Revision of Drainage Device in Peritoneal Cavity, Open Approach
+0WWG01Z	1	Revision of Radioactive Element in Peritoneal Cavity, Open Approach
+0WWG03Z	1	Revision of Infusion Device in Peritoneal Cavity, Open Approach
+0WWG0JZ	1	Revision of Synthetic Substitute in Peritoneal Cavity, Open Approach
+0WWG0YZ	1	Revision of Other Device in Peritoneal Cavity, Open Approach
+0WWG30Z	1	Revision of Drainage Device in Peritoneal Cavity, Percutaneous Approach
+0WWG31Z	1	Revision of Radioactive Element in Peritoneal Cavity, Percutaneous Approach
+0WWG33Z	1	Revision of Infusion Device in Peritoneal Cavity, Percutaneous Approach
+0WWG3JZ	1	Revision of Synthetic Substitute in Peritoneal Cavity, Percutaneous Approach
+0WWG3YZ	1	Revision of Other Device in Peritoneal Cavity, Percutaneous Approach
+0WWG40Z	1	Revision of Drainage Device in Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WWG41Z	1	Revision of Radioactive Element in Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WWG43Z	1	Revision of Infusion Device in Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WWG4JZ	1	Revision of Synthetic Substitute in Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WWG4YZ	1	Revision of Other Device in Peritoneal Cavity, Percutaneous Endoscopic Approach
+0WWGX0Z	1	Revision of Drainage Device in Peritoneal Cavity, External Approach
+0WWGX1Z	1	Revision of Radioactive Element in Peritoneal Cavity, External Approach
+0WWGX3Z	1	Revision of Infusion Device in Peritoneal Cavity, External Approach
+0WWGXJZ	1	Revision of Synthetic Substitute in Peritoneal Cavity, External Approach
+0WWGXYZ	1	Revision of Other Device in Peritoneal Cavity, External Approach
+0WWH00Z	1	Revision of Drainage Device in Retroperitoneum, Open Approach
+0WWH01Z	1	Revision of Radioactive Element in Retroperitoneum, Open Approach
+0WWH03Z	1	Revision of Infusion Device in Retroperitoneum, Open Approach
+0WWH0YZ	1	Revision of Other Device in Retroperitoneum, Open Approach
+0WWH30Z	1	Revision of Drainage Device in Retroperitoneum, Percutaneous Approach
+0WWH31Z	1	Revision of Radioactive Element in Retroperitoneum, Percutaneous Approach
+0WWH33Z	1	Revision of Infusion Device in Retroperitoneum, Percutaneous Approach
+0WWH3YZ	1	Revision of Other Device in Retroperitoneum, Percutaneous Approach
+0WWH40Z	1	Revision of Drainage Device in Retroperitoneum, Percutaneous Endoscopic Approach
+0WWH41Z	1	Revision of Radioactive Element in Retroperitoneum, Percutaneous Endoscopic Approach
+0WWH43Z	1	Revision of Infusion Device in Retroperitoneum, Percutaneous Endoscopic Approach
+0WWH4YZ	1	Revision of Other Device in Retroperitoneum, Percutaneous Endoscopic Approach
+0WWHX0Z	1	Revision of Drainage Device in Retroperitoneum, External Approach
+0WWHX1Z	1	Revision of Radioactive Element in Retroperitoneum, External Approach
+0WWHX3Z	1	Revision of Infusion Device in Retroperitoneum, External Approach
+0WWHXYZ	1	Revision of Other Device in Retroperitoneum, External Approach
+0WWJ00Z	1	Revision of Drainage Device in Pelvic Cavity, Open Approach
+0WWJ01Z	1	Revision of Radioactive Element in Pelvic Cavity, Open Approach
+0WWJ03Z	1	Revision of Infusion Device in Pelvic Cavity, Open Approach
+0WWJ0JZ	1	Revision of Synthetic Substitute in Pelvic Cavity, Open Approach
+0WWJ0YZ	1	Revision of Other Device in Pelvic Cavity, Open Approach
+0WWJ30Z	1	Revision of Drainage Device in Pelvic Cavity, Percutaneous Approach
+0WWJ31Z	1	Revision of Radioactive Element in Pelvic Cavity, Percutaneous Approach
+0WWJ33Z	1	Revision of Infusion Device in Pelvic Cavity, Percutaneous Approach
+0WWJ3JZ	1	Revision of Synthetic Substitute in Pelvic Cavity, Percutaneous Approach
+0WWJ3YZ	1	Revision of Other Device in Pelvic Cavity, Percutaneous Approach
+0WWJ40Z	1	Revision of Drainage Device in Pelvic Cavity, Percutaneous Endoscopic Approach
+0WWJ41Z	1	Revision of Radioactive Element in Pelvic Cavity, Percutaneous Endoscopic Approach
+0WWJ43Z	1	Revision of Infusion Device in Pelvic Cavity, Percutaneous Endoscopic Approach
+0WWJ4JZ	1	Revision of Synthetic Substitute in Pelvic Cavity, Percutaneous Endoscopic Approach
+0WWJ4YZ	1	Revision of Other Device in Pelvic Cavity, Percutaneous Endoscopic Approach
+0WWJX0Z	1	Revision of Drainage Device in Pelvic Cavity, External Approach
+0WWJX1Z	1	Revision of Radioactive Element in Pelvic Cavity, External Approach
+0WWJX3Z	1	Revision of Infusion Device in Pelvic Cavity, External Approach
+0WWJXJZ	1	Revision of Synthetic Substitute in Pelvic Cavity, External Approach
+0WWJXYZ	1	Revision of Other Device in Pelvic Cavity, External Approach
+0WWK00Z	1	Revision of Drainage Device in Upper Back, Open Approach
+0WWK01Z	1	Revision of Radioactive Element in Upper Back, Open Approach
+0WWK03Z	1	Revision of Infusion Device in Upper Back, Open Approach
+0WWK07Z	1	Revision of Autologous Tissue Substitute in Upper Back, Open Approach
+0WWK0JZ	1	Revision of Synthetic Substitute in Upper Back, Open Approach
+0WWK0KZ	1	Revision of Nonautologous Tissue Substitute in Upper Back, Open Approach
+0WWK0YZ	1	Revision of Other Device in Upper Back, Open Approach
+0WWK30Z	1	Revision of Drainage Device in Upper Back, Percutaneous Approach
+0WWK31Z	1	Revision of Radioactive Element in Upper Back, Percutaneous Approach
+0WWK33Z	1	Revision of Infusion Device in Upper Back, Percutaneous Approach
+0WWK37Z	1	Revision of Autologous Tissue Substitute in Upper Back, Percutaneous Approach
+0WWK3JZ	1	Revision of Synthetic Substitute in Upper Back, Percutaneous Approach
+0WWK3KZ	1	Revision of Nonautologous Tissue Substitute in Upper Back, Percutaneous Approach
+0WWK3YZ	1	Revision of Other Device in Upper Back, Percutaneous Approach
+0WWK40Z	1	Revision of Drainage Device in Upper Back, Percutaneous Endoscopic Approach
+0WWK41Z	1	Revision of Radioactive Element in Upper Back, Percutaneous Endoscopic Approach
+0WWK43Z	1	Revision of Infusion Device in Upper Back, Percutaneous Endoscopic Approach
+0WWK47Z	1	Revision of Autologous Tissue Substitute in Upper Back, Percutaneous Endoscopic Approach
+0WWK4JZ	1	Revision of Synthetic Substitute in Upper Back, Percutaneous Endoscopic Approach
+0WWK4KZ	1	Revision of Nonautologous Tissue Substitute in Upper Back, Percutaneous Endoscopic Approach
+0WWK4YZ	1	Revision of Other Device in Upper Back, Percutaneous Endoscopic Approach
+0WWKX0Z	1	Revision of Drainage Device in Upper Back, External Approach
+0WWKX1Z	1	Revision of Radioactive Element in Upper Back, External Approach
+0WWKX3Z	1	Revision of Infusion Device in Upper Back, External Approach
+0WWKX7Z	1	Revision of Autologous Tissue Substitute in Upper Back, External Approach
+0WWKXJZ	1	Revision of Synthetic Substitute in Upper Back, External Approach
+0WWKXKZ	1	Revision of Nonautologous Tissue Substitute in Upper Back, External Approach
+0WWKXYZ	1	Revision of Other Device in Upper Back, External Approach
+0WWL00Z	1	Revision of Drainage Device in Lower Back, Open Approach
+0WWL01Z	1	Revision of Radioactive Element in Lower Back, Open Approach
+0WWL03Z	1	Revision of Infusion Device in Lower Back, Open Approach
+0WWL07Z	1	Revision of Autologous Tissue Substitute in Lower Back, Open Approach
+0WWL0JZ	1	Revision of Synthetic Substitute in Lower Back, Open Approach
+0WWL0KZ	1	Revision of Nonautologous Tissue Substitute in Lower Back, Open Approach
+0WWL0YZ	1	Revision of Other Device in Lower Back, Open Approach
+0WWL30Z	1	Revision of Drainage Device in Lower Back, Percutaneous Approach
+0WWL31Z	1	Revision of Radioactive Element in Lower Back, Percutaneous Approach
+0WWL33Z	1	Revision of Infusion Device in Lower Back, Percutaneous Approach
+0WWL37Z	1	Revision of Autologous Tissue Substitute in Lower Back, Percutaneous Approach
+0WWL3JZ	1	Revision of Synthetic Substitute in Lower Back, Percutaneous Approach
+0WWL3KZ	1	Revision of Nonautologous Tissue Substitute in Lower Back, Percutaneous Approach
+0WWL3YZ	1	Revision of Other Device in Lower Back, Percutaneous Approach
+0WWL40Z	1	Revision of Drainage Device in Lower Back, Percutaneous Endoscopic Approach
+0WWL41Z	1	Revision of Radioactive Element in Lower Back, Percutaneous Endoscopic Approach
+0WWL43Z	1	Revision of Infusion Device in Lower Back, Percutaneous Endoscopic Approach
+0WWL47Z	1	Revision of Autologous Tissue Substitute in Lower Back, Percutaneous Endoscopic Approach
+0WWL4JZ	1	Revision of Synthetic Substitute in Lower Back, Percutaneous Endoscopic Approach
+0WWL4KZ	1	Revision of Nonautologous Tissue Substitute in Lower Back, Percutaneous Endoscopic Approach
+0WWL4YZ	1	Revision of Other Device in Lower Back, Percutaneous Endoscopic Approach
+0WWLX0Z	1	Revision of Drainage Device in Lower Back, External Approach
+0WWLX1Z	1	Revision of Radioactive Element in Lower Back, External Approach
+0WWLX3Z	1	Revision of Infusion Device in Lower Back, External Approach
+0WWLX7Z	1	Revision of Autologous Tissue Substitute in Lower Back, External Approach
+0WWLXJZ	1	Revision of Synthetic Substitute in Lower Back, External Approach
+0WWLXKZ	1	Revision of Nonautologous Tissue Substitute in Lower Back, External Approach
+0WWLXYZ	1	Revision of Other Device in Lower Back, External Approach
+0WWM00Z	1	Revision of Drainage Device in Male Perineum, Open Approach
+0WWM01Z	1	Revision of Radioactive Element in Male Perineum, Open Approach
+0WWM03Z	1	Revision of Infusion Device in Male Perineum, Open Approach
+0WWM07Z	1	Revision of Autologous Tissue Substitute in Male Perineum, Open Approach
+0WWM0JZ	1	Revision of Synthetic Substitute in Male Perineum, Open Approach
+0WWM0KZ	1	Revision of Nonautologous Tissue Substitute in Male Perineum, Open Approach
+0WWM0YZ	1	Revision of Other Device in Male Perineum, Open Approach
+0WWM30Z	1	Revision of Drainage Device in Male Perineum, Percutaneous Approach
+0WWM31Z	1	Revision of Radioactive Element in Male Perineum, Percutaneous Approach
+0WWM33Z	1	Revision of Infusion Device in Male Perineum, Percutaneous Approach
+0WWM37Z	1	Revision of Autologous Tissue Substitute in Male Perineum, Percutaneous Approach
+0WWM3JZ	1	Revision of Synthetic Substitute in Male Perineum, Percutaneous Approach
+0WWM3KZ	1	Revision of Nonautologous Tissue Substitute in Male Perineum, Percutaneous Approach
+0WWM3YZ	1	Revision of Other Device in Male Perineum, Percutaneous Approach
+0WWM40Z	1	Revision of Drainage Device in Male Perineum, Percutaneous Endoscopic Approach
+0WWM41Z	1	Revision of Radioactive Element in Male Perineum, Percutaneous Endoscopic Approach
+0WWM43Z	1	Revision of Infusion Device in Male Perineum, Percutaneous Endoscopic Approach
+0WWM47Z	1	Revision of Autologous Tissue Substitute in Male Perineum, Percutaneous Endoscopic Approach
+0WWM4JZ	1	Revision of Synthetic Substitute in Male Perineum, Percutaneous Endoscopic Approach
+0WWM4KZ	1	Revision of Nonautologous Tissue Substitute in Male Perineum, Percutaneous Endoscopic Approach
+0WWM4YZ	1	Revision of Other Device in Male Perineum, Percutaneous Endoscopic Approach
+0WWMX0Z	1	Revision of Drainage Device in Male Perineum, External Approach
+0WWMX1Z	1	Revision of Radioactive Element in Male Perineum, External Approach
+0WWMX3Z	1	Revision of Infusion Device in Male Perineum, External Approach
+0WWMX7Z	1	Revision of Autologous Tissue Substitute in Male Perineum, External Approach
+0WWMXJZ	1	Revision of Synthetic Substitute in Male Perineum, External Approach
+0WWMXKZ	1	Revision of Nonautologous Tissue Substitute in Male Perineum, External Approach
+0WWMXYZ	1	Revision of Other Device in Male Perineum, External Approach
+0WWN00Z	1	Revision of Drainage Device in Female Perineum, Open Approach
+0WWN01Z	1	Revision of Radioactive Element in Female Perineum, Open Approach
+0WWN03Z	1	Revision of Infusion Device in Female Perineum, Open Approach
+0WWN07Z	1	Revision of Autologous Tissue Substitute in Female Perineum, Open Approach
+0WWN0JZ	1	Revision of Synthetic Substitute in Female Perineum, Open Approach
+0WWN0KZ	1	Revision of Nonautologous Tissue Substitute in Female Perineum, Open Approach
+0WWN0YZ	1	Revision of Other Device in Female Perineum, Open Approach
+0WWN30Z	1	Revision of Drainage Device in Female Perineum, Percutaneous Approach
+0WWN31Z	1	Revision of Radioactive Element in Female Perineum, Percutaneous Approach
+0WWN33Z	1	Revision of Infusion Device in Female Perineum, Percutaneous Approach
+0WWN37Z	1	Revision of Autologous Tissue Substitute in Female Perineum, Percutaneous Approach
+0WWN3JZ	1	Revision of Synthetic Substitute in Female Perineum, Percutaneous Approach
+0WWN3KZ	1	Revision of Nonautologous Tissue Substitute in Female Perineum, Percutaneous Approach
+0WWN3YZ	1	Revision of Other Device in Female Perineum, Percutaneous Approach
+0WWN40Z	1	Revision of Drainage Device in Female Perineum, Percutaneous Endoscopic Approach
+0WWN41Z	1	Revision of Radioactive Element in Female Perineum, Percutaneous Endoscopic Approach
+0WWN43Z	1	Revision of Infusion Device in Female Perineum, Percutaneous Endoscopic Approach
+0WWN47Z	1	Revision of Autologous Tissue Substitute in Female Perineum, Percutaneous Endoscopic Approach
+0WWN4JZ	1	Revision of Synthetic Substitute in Female Perineum, Percutaneous Endoscopic Approach
+0WWN4KZ	1	Revision of Nonautologous Tissue Substitute in Female Perineum, Percutaneous Endoscopic Approach
+0WWN4YZ	1	Revision of Other Device in Female Perineum, Percutaneous Endoscopic Approach
+0WWNX0Z	1	Revision of Drainage Device in Female Perineum, External Approach
+0WWNX1Z	1	Revision of Radioactive Element in Female Perineum, External Approach
+0WWNX3Z	1	Revision of Infusion Device in Female Perineum, External Approach
+0WWNX7Z	1	Revision of Autologous Tissue Substitute in Female Perineum, External Approach
+0WWNXJZ	1	Revision of Synthetic Substitute in Female Perineum, External Approach
+0WWNXKZ	1	Revision of Nonautologous Tissue Substitute in Female Perineum, External Approach
+0WWNXYZ	1	Revision of Other Device in Female Perineum, External Approach
+0WWP01Z	1	Revision of Radioactive Element in Gastrointestinal Tract, Open Approach
+0WWP03Z	1	Revision of Infusion Device in Gastrointestinal Tract, Open Approach
+0WWP0YZ	1	Revision of Other Device in Gastrointestinal Tract, Open Approach
+0WWP31Z	1	Revision of Radioactive Element in Gastrointestinal Tract, Percutaneous Approach
+0WWP33Z	1	Revision of Infusion Device in Gastrointestinal Tract, Percutaneous Approach
+0WWP3YZ	1	Revision of Other Device in Gastrointestinal Tract, Percutaneous Approach
+0WWP41Z	1	Revision of Radioactive Element in Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WWP43Z	1	Revision of Infusion Device in Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WWP4YZ	1	Revision of Other Device in Gastrointestinal Tract, Percutaneous Endoscopic Approach
+0WWP71Z	1	Revision of Radioactive Element in Gastrointestinal Tract, Via Natural or Artificial Opening
+0WWP73Z	1	Revision of Infusion Device in Gastrointestinal Tract, Via Natural or Artificial Opening
+0WWP7YZ	1	Revision of Other Device in Gastrointestinal Tract, Via Natural or Artificial Opening
+0WWP81Z	1	Revision of Radioactive Element in Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WWP83Z	1	Revision of Infusion Device in Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WWP8YZ	1	Revision of Other Device in Gastrointestinal Tract, Via Natural or Artificial Opening Endoscopic
+0WWPX1Z	1	Revision of Radioactive Element in Gastrointestinal Tract, External Approach
+0WWPX3Z	1	Revision of Infusion Device in Gastrointestinal Tract, External Approach
+0WWPXYZ	1	Revision of Other Device in Gastrointestinal Tract, External Approach
+0WWQ01Z	1	Revision of Radioactive Element in Respiratory Tract, Open Approach
+0WWQ03Z	1	Revision of Infusion Device in Respiratory Tract, Open Approach
+0WWQ0YZ	1	Revision of Other Device in Respiratory Tract, Open Approach
+0WWQ31Z	1	Revision of Radioactive Element in Respiratory Tract, Percutaneous Approach
+0WWQ33Z	1	Revision of Infusion Device in Respiratory Tract, Percutaneous Approach
+0WWQ3YZ	1	Revision of Other Device in Respiratory Tract, Percutaneous Approach
+0WWQ41Z	1	Revision of Radioactive Element in Respiratory Tract, Percutaneous Endoscopic Approach
+0WWQ43Z	1	Revision of Infusion Device in Respiratory Tract, Percutaneous Endoscopic Approach
+0WWQ4YZ	1	Revision of Other Device in Respiratory Tract, Percutaneous Endoscopic Approach
+0WWQ71Z	1	Revision of Radioactive Element in Respiratory Tract, Via Natural or Artificial Opening
+0WWQ73Z	1	Revision of Infusion Device in Respiratory Tract, Via Natural or Artificial Opening
+0WWQ7YZ	1	Revision of Other Device in Respiratory Tract, Via Natural or Artificial Opening
+0WWQ81Z	1	Revision of Radioactive Element in Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WWQ83Z	1	Revision of Infusion Device in Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WWQ8YZ	1	Revision of Other Device in Respiratory Tract, Via Natural or Artificial Opening Endoscopic
+0WWQX1Z	1	Revision of Radioactive Element in Respiratory Tract, External Approach
+0WWQX3Z	1	Revision of Infusion Device in Respiratory Tract, External Approach
+0WWQXYZ	1	Revision of Other Device in Respiratory Tract, External Approach
+0WWR01Z	1	Revision of Radioactive Element in Genitourinary Tract, Open Approach
+0WWR03Z	1	Revision of Infusion Device in Genitourinary Tract, Open Approach
+0WWR0YZ	1	Revision of Other Device in Genitourinary Tract, Open Approach
+0WWR31Z	1	Revision of Radioactive Element in Genitourinary Tract, Percutaneous Approach
+0WWR33Z	1	Revision of Infusion Device in Genitourinary Tract, Percutaneous Approach
+0WWR3YZ	1	Revision of Other Device in Genitourinary Tract, Percutaneous Approach
+0WWR41Z	1	Revision of Radioactive Element in Genitourinary Tract, Percutaneous Endoscopic Approach
+0WWR43Z	1	Revision of Infusion Device in Genitourinary Tract, Percutaneous Endoscopic Approach
+0WWR4YZ	1	Revision of Other Device in Genitourinary Tract, Percutaneous Endoscopic Approach
+0WWR71Z	1	Revision of Radioactive Element in Genitourinary Tract, Via Natural or Artificial Opening
+0WWR73Z	1	Revision of Infusion Device in Genitourinary Tract, Via Natural or Artificial Opening
+0WWR7YZ	1	Revision of Other Device in Genitourinary Tract, Via Natural or Artificial Opening
+0WWR81Z	1	Revision of Radioactive Element in Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WWR83Z	1	Revision of Infusion Device in Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WWR8YZ	1	Revision of Other Device in Genitourinary Tract, Via Natural or Artificial Opening Endoscopic
+0WWRX1Z	1	Revision of Radioactive Element in Genitourinary Tract, External Approach
+0WWRX3Z	1	Revision of Infusion Device in Genitourinary Tract, External Approach
+0WWRXYZ	1	Revision of Other Device in Genitourinary Tract, External Approach
+0WY	0	Anatomical Regions, General, Transplantation
+0WY20Z0	1	Transplantation of Face, Allogeneic, Open Approach
+0WY20Z1	1	Transplantation of Face, Syngeneic, Open Approach

@@ -1,0 +1,1147 @@
+012	0	Peripheral Nervous System, Change
+012YX0Z	1	Change Drainage Device in Peripheral Nerve, External Approach
+012YXYZ	1	Change Other Device in Peripheral Nerve, External Approach
+015	0	Peripheral Nervous System, Destruction
+01500ZZ	1	Destruction of Cervical Plexus, Open Approach
+01503ZZ	1	Destruction of Cervical Plexus, Percutaneous Approach
+01504ZZ	1	Destruction of Cervical Plexus, Percutaneous Endoscopic Approach
+01510ZZ	1	Destruction of Cervical Nerve, Open Approach
+01513ZZ	1	Destruction of Cervical Nerve, Percutaneous Approach
+01514ZZ	1	Destruction of Cervical Nerve, Percutaneous Endoscopic Approach
+01520ZZ	1	Destruction of Phrenic Nerve, Open Approach
+01523ZZ	1	Destruction of Phrenic Nerve, Percutaneous Approach
+01524ZZ	1	Destruction of Phrenic Nerve, Percutaneous Endoscopic Approach
+01530ZZ	1	Destruction of Brachial Plexus, Open Approach
+01533ZZ	1	Destruction of Brachial Plexus, Percutaneous Approach
+01534ZZ	1	Destruction of Brachial Plexus, Percutaneous Endoscopic Approach
+01540ZZ	1	Destruction of Ulnar Nerve, Open Approach
+01543ZZ	1	Destruction of Ulnar Nerve, Percutaneous Approach
+01544ZZ	1	Destruction of Ulnar Nerve, Percutaneous Endoscopic Approach
+01550ZZ	1	Destruction of Median Nerve, Open Approach
+01553ZZ	1	Destruction of Median Nerve, Percutaneous Approach
+01554ZZ	1	Destruction of Median Nerve, Percutaneous Endoscopic Approach
+01560ZZ	1	Destruction of Radial Nerve, Open Approach
+01563ZZ	1	Destruction of Radial Nerve, Percutaneous Approach
+01564ZZ	1	Destruction of Radial Nerve, Percutaneous Endoscopic Approach
+01580ZZ	1	Destruction of Thoracic Nerve, Open Approach
+01583ZZ	1	Destruction of Thoracic Nerve, Percutaneous Approach
+01584ZZ	1	Destruction of Thoracic Nerve, Percutaneous Endoscopic Approach
+01590ZZ	1	Destruction of Lumbar Plexus, Open Approach
+01593ZZ	1	Destruction of Lumbar Plexus, Percutaneous Approach
+01594ZZ	1	Destruction of Lumbar Plexus, Percutaneous Endoscopic Approach
+015A0ZZ	1	Destruction of Lumbosacral Plexus, Open Approach
+015A3ZZ	1	Destruction of Lumbosacral Plexus, Percutaneous Approach
+015A4ZZ	1	Destruction of Lumbosacral Plexus, Percutaneous Endoscopic Approach
+015B0ZZ	1	Destruction of Lumbar Nerve, Open Approach
+015B3ZZ	1	Destruction of Lumbar Nerve, Percutaneous Approach
+015B4ZZ	1	Destruction of Lumbar Nerve, Percutaneous Endoscopic Approach
+015C0ZZ	1	Destruction of Pudendal Nerve, Open Approach
+015C3ZZ	1	Destruction of Pudendal Nerve, Percutaneous Approach
+015C4ZZ	1	Destruction of Pudendal Nerve, Percutaneous Endoscopic Approach
+015D0ZZ	1	Destruction of Femoral Nerve, Open Approach
+015D3ZZ	1	Destruction of Femoral Nerve, Percutaneous Approach
+015D4ZZ	1	Destruction of Femoral Nerve, Percutaneous Endoscopic Approach
+015F0ZZ	1	Destruction of Sciatic Nerve, Open Approach
+015F3ZZ	1	Destruction of Sciatic Nerve, Percutaneous Approach
+015F4ZZ	1	Destruction of Sciatic Nerve, Percutaneous Endoscopic Approach
+015G0ZZ	1	Destruction of Tibial Nerve, Open Approach
+015G3ZZ	1	Destruction of Tibial Nerve, Percutaneous Approach
+015G4ZZ	1	Destruction of Tibial Nerve, Percutaneous Endoscopic Approach
+015H0ZZ	1	Destruction of Peroneal Nerve, Open Approach
+015H3ZZ	1	Destruction of Peroneal Nerve, Percutaneous Approach
+015H4ZZ	1	Destruction of Peroneal Nerve, Percutaneous Endoscopic Approach
+015K0ZZ	1	Destruction of Head and Neck Sympathetic Nerve, Open Approach
+015K3ZZ	1	Destruction of Head and Neck Sympathetic Nerve, Percutaneous Approach
+015K4ZZ	1	Destruction of Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach
+015L0ZZ	1	Destruction of Thoracic Sympathetic Nerve, Open Approach
+015L3ZZ	1	Destruction of Thoracic Sympathetic Nerve, Percutaneous Approach
+015L4ZZ	1	Destruction of Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach
+015M0ZZ	1	Destruction of Abdominal Sympathetic Nerve, Open Approach
+015M3ZZ	1	Destruction of Abdominal Sympathetic Nerve, Percutaneous Approach
+015M4ZZ	1	Destruction of Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach
+015N0ZZ	1	Destruction of Lumbar Sympathetic Nerve, Open Approach
+015N3ZZ	1	Destruction of Lumbar Sympathetic Nerve, Percutaneous Approach
+015N4ZZ	1	Destruction of Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach
+015P0ZZ	1	Destruction of Sacral Sympathetic Nerve, Open Approach
+015P3ZZ	1	Destruction of Sacral Sympathetic Nerve, Percutaneous Approach
+015P4ZZ	1	Destruction of Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach
+015Q0ZZ	1	Destruction of Sacral Plexus, Open Approach
+015Q3ZZ	1	Destruction of Sacral Plexus, Percutaneous Approach
+015Q4ZZ	1	Destruction of Sacral Plexus, Percutaneous Endoscopic Approach
+015R0ZZ	1	Destruction of Sacral Nerve, Open Approach
+015R3ZZ	1	Destruction of Sacral Nerve, Percutaneous Approach
+015R4ZZ	1	Destruction of Sacral Nerve, Percutaneous Endoscopic Approach
+018	0	Peripheral Nervous System, Division
+01800ZZ	1	Division of Cervical Plexus, Open Approach
+01803ZZ	1	Division of Cervical Plexus, Percutaneous Approach
+01804ZZ	1	Division of Cervical Plexus, Percutaneous Endoscopic Approach
+01810ZZ	1	Division of Cervical Nerve, Open Approach
+01813ZZ	1	Division of Cervical Nerve, Percutaneous Approach
+01814ZZ	1	Division of Cervical Nerve, Percutaneous Endoscopic Approach
+01820ZZ	1	Division of Phrenic Nerve, Open Approach
+01823ZZ	1	Division of Phrenic Nerve, Percutaneous Approach
+01824ZZ	1	Division of Phrenic Nerve, Percutaneous Endoscopic Approach
+01830ZZ	1	Division of Brachial Plexus, Open Approach
+01833ZZ	1	Division of Brachial Plexus, Percutaneous Approach
+01834ZZ	1	Division of Brachial Plexus, Percutaneous Endoscopic Approach
+01840ZZ	1	Division of Ulnar Nerve, Open Approach
+01843ZZ	1	Division of Ulnar Nerve, Percutaneous Approach
+01844ZZ	1	Division of Ulnar Nerve, Percutaneous Endoscopic Approach
+01850ZZ	1	Division of Median Nerve, Open Approach
+01853ZZ	1	Division of Median Nerve, Percutaneous Approach
+01854ZZ	1	Division of Median Nerve, Percutaneous Endoscopic Approach
+01860ZZ	1	Division of Radial Nerve, Open Approach
+01863ZZ	1	Division of Radial Nerve, Percutaneous Approach
+01864ZZ	1	Division of Radial Nerve, Percutaneous Endoscopic Approach
+01880ZZ	1	Division of Thoracic Nerve, Open Approach
+01883ZZ	1	Division of Thoracic Nerve, Percutaneous Approach
+01884ZZ	1	Division of Thoracic Nerve, Percutaneous Endoscopic Approach
+01890ZZ	1	Division of Lumbar Plexus, Open Approach
+01893ZZ	1	Division of Lumbar Plexus, Percutaneous Approach
+01894ZZ	1	Division of Lumbar Plexus, Percutaneous Endoscopic Approach
+018A0ZZ	1	Division of Lumbosacral Plexus, Open Approach
+018A3ZZ	1	Division of Lumbosacral Plexus, Percutaneous Approach
+018A4ZZ	1	Division of Lumbosacral Plexus, Percutaneous Endoscopic Approach
+018B0ZZ	1	Division of Lumbar Nerve, Open Approach
+018B3ZZ	1	Division of Lumbar Nerve, Percutaneous Approach
+018B4ZZ	1	Division of Lumbar Nerve, Percutaneous Endoscopic Approach
+018C0ZZ	1	Division of Pudendal Nerve, Open Approach
+018C3ZZ	1	Division of Pudendal Nerve, Percutaneous Approach
+018C4ZZ	1	Division of Pudendal Nerve, Percutaneous Endoscopic Approach
+018D0ZZ	1	Division of Femoral Nerve, Open Approach
+018D3ZZ	1	Division of Femoral Nerve, Percutaneous Approach
+018D4ZZ	1	Division of Femoral Nerve, Percutaneous Endoscopic Approach
+018F0ZZ	1	Division of Sciatic Nerve, Open Approach
+018F3ZZ	1	Division of Sciatic Nerve, Percutaneous Approach
+018F4ZZ	1	Division of Sciatic Nerve, Percutaneous Endoscopic Approach
+018G0ZZ	1	Division of Tibial Nerve, Open Approach
+018G3ZZ	1	Division of Tibial Nerve, Percutaneous Approach
+018G4ZZ	1	Division of Tibial Nerve, Percutaneous Endoscopic Approach
+018H0ZZ	1	Division of Peroneal Nerve, Open Approach
+018H3ZZ	1	Division of Peroneal Nerve, Percutaneous Approach
+018H4ZZ	1	Division of Peroneal Nerve, Percutaneous Endoscopic Approach
+018K0ZZ	1	Division of Head and Neck Sympathetic Nerve, Open Approach
+018K3ZZ	1	Division of Head and Neck Sympathetic Nerve, Percutaneous Approach
+018K4ZZ	1	Division of Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach
+018L0ZZ	1	Division of Thoracic Sympathetic Nerve, Open Approach
+018L3ZZ	1	Division of Thoracic Sympathetic Nerve, Percutaneous Approach
+018L4ZZ	1	Division of Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach
+018M0ZZ	1	Division of Abdominal Sympathetic Nerve, Open Approach
+018M3ZZ	1	Division of Abdominal Sympathetic Nerve, Percutaneous Approach
+018M4ZZ	1	Division of Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach
+018N0ZZ	1	Division of Lumbar Sympathetic Nerve, Open Approach
+018N3ZZ	1	Division of Lumbar Sympathetic Nerve, Percutaneous Approach
+018N4ZZ	1	Division of Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach
+018P0ZZ	1	Division of Sacral Sympathetic Nerve, Open Approach
+018P3ZZ	1	Division of Sacral Sympathetic Nerve, Percutaneous Approach
+018P4ZZ	1	Division of Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach
+018Q0ZZ	1	Division of Sacral Plexus, Open Approach
+018Q3ZZ	1	Division of Sacral Plexus, Percutaneous Approach
+018Q4ZZ	1	Division of Sacral Plexus, Percutaneous Endoscopic Approach
+018R0ZZ	1	Division of Sacral Nerve, Open Approach
+018R3ZZ	1	Division of Sacral Nerve, Percutaneous Approach
+018R4ZZ	1	Division of Sacral Nerve, Percutaneous Endoscopic Approach
+019	0	Peripheral Nervous System, Drainage
+019000Z	1	Drainage of Cervical Plexus with Drainage Device, Open Approach
+01900ZX	1	Drainage of Cervical Plexus, Open Approach, Diagnostic
+01900ZZ	1	Drainage of Cervical Plexus, Open Approach
+019030Z	1	Drainage of Cervical Plexus with Drainage Device, Percutaneous Approach
+01903ZX	1	Drainage of Cervical Plexus, Percutaneous Approach, Diagnostic
+01903ZZ	1	Drainage of Cervical Plexus, Percutaneous Approach
+019040Z	1	Drainage of Cervical Plexus with Drainage Device, Percutaneous Endoscopic Approach
+01904ZX	1	Drainage of Cervical Plexus, Percutaneous Endoscopic Approach, Diagnostic
+01904ZZ	1	Drainage of Cervical Plexus, Percutaneous Endoscopic Approach
+019100Z	1	Drainage of Cervical Nerve with Drainage Device, Open Approach
+01910ZX	1	Drainage of Cervical Nerve, Open Approach, Diagnostic
+01910ZZ	1	Drainage of Cervical Nerve, Open Approach
+019130Z	1	Drainage of Cervical Nerve with Drainage Device, Percutaneous Approach
+01913ZX	1	Drainage of Cervical Nerve, Percutaneous Approach, Diagnostic
+01913ZZ	1	Drainage of Cervical Nerve, Percutaneous Approach
+019140Z	1	Drainage of Cervical Nerve with Drainage Device, Percutaneous Endoscopic Approach
+01914ZX	1	Drainage of Cervical Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01914ZZ	1	Drainage of Cervical Nerve, Percutaneous Endoscopic Approach
+019200Z	1	Drainage of Phrenic Nerve with Drainage Device, Open Approach
+01920ZX	1	Drainage of Phrenic Nerve, Open Approach, Diagnostic
+01920ZZ	1	Drainage of Phrenic Nerve, Open Approach
+019230Z	1	Drainage of Phrenic Nerve with Drainage Device, Percutaneous Approach
+01923ZX	1	Drainage of Phrenic Nerve, Percutaneous Approach, Diagnostic
+01923ZZ	1	Drainage of Phrenic Nerve, Percutaneous Approach
+019240Z	1	Drainage of Phrenic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+01924ZX	1	Drainage of Phrenic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01924ZZ	1	Drainage of Phrenic Nerve, Percutaneous Endoscopic Approach
+019300Z	1	Drainage of Brachial Plexus with Drainage Device, Open Approach
+01930ZX	1	Drainage of Brachial Plexus, Open Approach, Diagnostic
+01930ZZ	1	Drainage of Brachial Plexus, Open Approach
+019330Z	1	Drainage of Brachial Plexus with Drainage Device, Percutaneous Approach
+01933ZX	1	Drainage of Brachial Plexus, Percutaneous Approach, Diagnostic
+01933ZZ	1	Drainage of Brachial Plexus, Percutaneous Approach
+019340Z	1	Drainage of Brachial Plexus with Drainage Device, Percutaneous Endoscopic Approach
+01934ZX	1	Drainage of Brachial Plexus, Percutaneous Endoscopic Approach, Diagnostic
+01934ZZ	1	Drainage of Brachial Plexus, Percutaneous Endoscopic Approach
+019400Z	1	Drainage of Ulnar Nerve with Drainage Device, Open Approach
+01940ZX	1	Drainage of Ulnar Nerve, Open Approach, Diagnostic
+01940ZZ	1	Drainage of Ulnar Nerve, Open Approach
+019430Z	1	Drainage of Ulnar Nerve with Drainage Device, Percutaneous Approach
+01943ZX	1	Drainage of Ulnar Nerve, Percutaneous Approach, Diagnostic
+01943ZZ	1	Drainage of Ulnar Nerve, Percutaneous Approach
+019440Z	1	Drainage of Ulnar Nerve with Drainage Device, Percutaneous Endoscopic Approach
+01944ZX	1	Drainage of Ulnar Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01944ZZ	1	Drainage of Ulnar Nerve, Percutaneous Endoscopic Approach
+019500Z	1	Drainage of Median Nerve with Drainage Device, Open Approach
+01950ZX	1	Drainage of Median Nerve, Open Approach, Diagnostic
+01950ZZ	1	Drainage of Median Nerve, Open Approach
+019530Z	1	Drainage of Median Nerve with Drainage Device, Percutaneous Approach
+01953ZX	1	Drainage of Median Nerve, Percutaneous Approach, Diagnostic
+01953ZZ	1	Drainage of Median Nerve, Percutaneous Approach
+019540Z	1	Drainage of Median Nerve with Drainage Device, Percutaneous Endoscopic Approach
+01954ZX	1	Drainage of Median Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01954ZZ	1	Drainage of Median Nerve, Percutaneous Endoscopic Approach
+019600Z	1	Drainage of Radial Nerve with Drainage Device, Open Approach
+01960ZX	1	Drainage of Radial Nerve, Open Approach, Diagnostic
+01960ZZ	1	Drainage of Radial Nerve, Open Approach
+019630Z	1	Drainage of Radial Nerve with Drainage Device, Percutaneous Approach
+01963ZX	1	Drainage of Radial Nerve, Percutaneous Approach, Diagnostic
+01963ZZ	1	Drainage of Radial Nerve, Percutaneous Approach
+019640Z	1	Drainage of Radial Nerve with Drainage Device, Percutaneous Endoscopic Approach
+01964ZX	1	Drainage of Radial Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01964ZZ	1	Drainage of Radial Nerve, Percutaneous Endoscopic Approach
+019800Z	1	Drainage of Thoracic Nerve with Drainage Device, Open Approach
+01980ZX	1	Drainage of Thoracic Nerve, Open Approach, Diagnostic
+01980ZZ	1	Drainage of Thoracic Nerve, Open Approach
+019830Z	1	Drainage of Thoracic Nerve with Drainage Device, Percutaneous Approach
+01983ZX	1	Drainage of Thoracic Nerve, Percutaneous Approach, Diagnostic
+01983ZZ	1	Drainage of Thoracic Nerve, Percutaneous Approach
+019840Z	1	Drainage of Thoracic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+01984ZX	1	Drainage of Thoracic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01984ZZ	1	Drainage of Thoracic Nerve, Percutaneous Endoscopic Approach
+019900Z	1	Drainage of Lumbar Plexus with Drainage Device, Open Approach
+01990ZX	1	Drainage of Lumbar Plexus, Open Approach, Diagnostic
+01990ZZ	1	Drainage of Lumbar Plexus, Open Approach
+019930Z	1	Drainage of Lumbar Plexus with Drainage Device, Percutaneous Approach
+01993ZX	1	Drainage of Lumbar Plexus, Percutaneous Approach, Diagnostic
+01993ZZ	1	Drainage of Lumbar Plexus, Percutaneous Approach
+019940Z	1	Drainage of Lumbar Plexus with Drainage Device, Percutaneous Endoscopic Approach
+01994ZX	1	Drainage of Lumbar Plexus, Percutaneous Endoscopic Approach, Diagnostic
+01994ZZ	1	Drainage of Lumbar Plexus, Percutaneous Endoscopic Approach
+019A00Z	1	Drainage of Lumbosacral Plexus with Drainage Device, Open Approach
+019A0ZX	1	Drainage of Lumbosacral Plexus, Open Approach, Diagnostic
+019A0ZZ	1	Drainage of Lumbosacral Plexus, Open Approach
+019A30Z	1	Drainage of Lumbosacral Plexus with Drainage Device, Percutaneous Approach
+019A3ZX	1	Drainage of Lumbosacral Plexus, Percutaneous Approach, Diagnostic
+019A3ZZ	1	Drainage of Lumbosacral Plexus, Percutaneous Approach
+019A40Z	1	Drainage of Lumbosacral Plexus with Drainage Device, Percutaneous Endoscopic Approach
+019A4ZX	1	Drainage of Lumbosacral Plexus, Percutaneous Endoscopic Approach, Diagnostic
+019A4ZZ	1	Drainage of Lumbosacral Plexus, Percutaneous Endoscopic Approach
+019B00Z	1	Drainage of Lumbar Nerve with Drainage Device, Open Approach
+019B0ZX	1	Drainage of Lumbar Nerve, Open Approach, Diagnostic
+019B0ZZ	1	Drainage of Lumbar Nerve, Open Approach
+019B30Z	1	Drainage of Lumbar Nerve with Drainage Device, Percutaneous Approach
+019B3ZX	1	Drainage of Lumbar Nerve, Percutaneous Approach, Diagnostic
+019B3ZZ	1	Drainage of Lumbar Nerve, Percutaneous Approach
+019B40Z	1	Drainage of Lumbar Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019B4ZX	1	Drainage of Lumbar Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019B4ZZ	1	Drainage of Lumbar Nerve, Percutaneous Endoscopic Approach
+019C00Z	1	Drainage of Pudendal Nerve with Drainage Device, Open Approach
+019C0ZX	1	Drainage of Pudendal Nerve, Open Approach, Diagnostic
+019C0ZZ	1	Drainage of Pudendal Nerve, Open Approach
+019C30Z	1	Drainage of Pudendal Nerve with Drainage Device, Percutaneous Approach
+019C3ZX	1	Drainage of Pudendal Nerve, Percutaneous Approach, Diagnostic
+019C3ZZ	1	Drainage of Pudendal Nerve, Percutaneous Approach
+019C40Z	1	Drainage of Pudendal Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019C4ZX	1	Drainage of Pudendal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019C4ZZ	1	Drainage of Pudendal Nerve, Percutaneous Endoscopic Approach
+019D00Z	1	Drainage of Femoral Nerve with Drainage Device, Open Approach
+019D0ZX	1	Drainage of Femoral Nerve, Open Approach, Diagnostic
+019D0ZZ	1	Drainage of Femoral Nerve, Open Approach
+019D30Z	1	Drainage of Femoral Nerve with Drainage Device, Percutaneous Approach
+019D3ZX	1	Drainage of Femoral Nerve, Percutaneous Approach, Diagnostic
+019D3ZZ	1	Drainage of Femoral Nerve, Percutaneous Approach
+019D40Z	1	Drainage of Femoral Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019D4ZX	1	Drainage of Femoral Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019D4ZZ	1	Drainage of Femoral Nerve, Percutaneous Endoscopic Approach
+019F00Z	1	Drainage of Sciatic Nerve with Drainage Device, Open Approach
+019F0ZX	1	Drainage of Sciatic Nerve, Open Approach, Diagnostic
+019F0ZZ	1	Drainage of Sciatic Nerve, Open Approach
+019F30Z	1	Drainage of Sciatic Nerve with Drainage Device, Percutaneous Approach
+019F3ZX	1	Drainage of Sciatic Nerve, Percutaneous Approach, Diagnostic
+019F3ZZ	1	Drainage of Sciatic Nerve, Percutaneous Approach
+019F40Z	1	Drainage of Sciatic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019F4ZX	1	Drainage of Sciatic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019F4ZZ	1	Drainage of Sciatic Nerve, Percutaneous Endoscopic Approach
+019G00Z	1	Drainage of Tibial Nerve with Drainage Device, Open Approach
+019G0ZX	1	Drainage of Tibial Nerve, Open Approach, Diagnostic
+019G0ZZ	1	Drainage of Tibial Nerve, Open Approach
+019G30Z	1	Drainage of Tibial Nerve with Drainage Device, Percutaneous Approach
+019G3ZX	1	Drainage of Tibial Nerve, Percutaneous Approach, Diagnostic
+019G3ZZ	1	Drainage of Tibial Nerve, Percutaneous Approach
+019G40Z	1	Drainage of Tibial Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019G4ZX	1	Drainage of Tibial Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019G4ZZ	1	Drainage of Tibial Nerve, Percutaneous Endoscopic Approach
+019H00Z	1	Drainage of Peroneal Nerve with Drainage Device, Open Approach
+019H0ZX	1	Drainage of Peroneal Nerve, Open Approach, Diagnostic
+019H0ZZ	1	Drainage of Peroneal Nerve, Open Approach
+019H30Z	1	Drainage of Peroneal Nerve with Drainage Device, Percutaneous Approach
+019H3ZX	1	Drainage of Peroneal Nerve, Percutaneous Approach, Diagnostic
+019H3ZZ	1	Drainage of Peroneal Nerve, Percutaneous Approach
+019H40Z	1	Drainage of Peroneal Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019H4ZX	1	Drainage of Peroneal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019H4ZZ	1	Drainage of Peroneal Nerve, Percutaneous Endoscopic Approach
+019K00Z	1	Drainage of Head and Neck Sympathetic Nerve with Drainage Device, Open Approach
+019K0ZX	1	Drainage of Head and Neck Sympathetic Nerve, Open Approach, Diagnostic
+019K0ZZ	1	Drainage of Head and Neck Sympathetic Nerve, Open Approach
+019K30Z	1	Drainage of Head and Neck Sympathetic Nerve with Drainage Device, Percutaneous Approach
+019K3ZX	1	Drainage of Head and Neck Sympathetic Nerve, Percutaneous Approach, Diagnostic
+019K3ZZ	1	Drainage of Head and Neck Sympathetic Nerve, Percutaneous Approach
+019K40Z	1	Drainage of Head and Neck Sympathetic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019K4ZX	1	Drainage of Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019K4ZZ	1	Drainage of Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach
+019L00Z	1	Drainage of Thoracic Sympathetic Nerve with Drainage Device, Open Approach
+019L0ZX	1	Drainage of Thoracic Sympathetic Nerve, Open Approach, Diagnostic
+019L0ZZ	1	Drainage of Thoracic Sympathetic Nerve, Open Approach
+019L30Z	1	Drainage of Thoracic Sympathetic Nerve with Drainage Device, Percutaneous Approach
+019L3ZX	1	Drainage of Thoracic Sympathetic Nerve, Percutaneous Approach, Diagnostic
+019L3ZZ	1	Drainage of Thoracic Sympathetic Nerve, Percutaneous Approach
+019L40Z	1	Drainage of Thoracic Sympathetic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019L4ZX	1	Drainage of Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019L4ZZ	1	Drainage of Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach
+019M00Z	1	Drainage of Abdominal Sympathetic Nerve with Drainage Device, Open Approach
+019M0ZX	1	Drainage of Abdominal Sympathetic Nerve, Open Approach, Diagnostic
+019M0ZZ	1	Drainage of Abdominal Sympathetic Nerve, Open Approach
+019M30Z	1	Drainage of Abdominal Sympathetic Nerve with Drainage Device, Percutaneous Approach
+019M3ZX	1	Drainage of Abdominal Sympathetic Nerve, Percutaneous Approach, Diagnostic
+019M3ZZ	1	Drainage of Abdominal Sympathetic Nerve, Percutaneous Approach
+019M40Z	1	Drainage of Abdominal Sympathetic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019M4ZX	1	Drainage of Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019M4ZZ	1	Drainage of Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach
+019N00Z	1	Drainage of Lumbar Sympathetic Nerve with Drainage Device, Open Approach
+019N0ZX	1	Drainage of Lumbar Sympathetic Nerve, Open Approach, Diagnostic
+019N0ZZ	1	Drainage of Lumbar Sympathetic Nerve, Open Approach
+019N30Z	1	Drainage of Lumbar Sympathetic Nerve with Drainage Device, Percutaneous Approach
+019N3ZX	1	Drainage of Lumbar Sympathetic Nerve, Percutaneous Approach, Diagnostic
+019N3ZZ	1	Drainage of Lumbar Sympathetic Nerve, Percutaneous Approach
+019N40Z	1	Drainage of Lumbar Sympathetic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019N4ZX	1	Drainage of Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019N4ZZ	1	Drainage of Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach
+019P00Z	1	Drainage of Sacral Sympathetic Nerve with Drainage Device, Open Approach
+019P0ZX	1	Drainage of Sacral Sympathetic Nerve, Open Approach, Diagnostic
+019P0ZZ	1	Drainage of Sacral Sympathetic Nerve, Open Approach
+019P30Z	1	Drainage of Sacral Sympathetic Nerve with Drainage Device, Percutaneous Approach
+019P3ZX	1	Drainage of Sacral Sympathetic Nerve, Percutaneous Approach, Diagnostic
+019P3ZZ	1	Drainage of Sacral Sympathetic Nerve, Percutaneous Approach
+019P40Z	1	Drainage of Sacral Sympathetic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019P4ZX	1	Drainage of Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019P4ZZ	1	Drainage of Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach
+019Q00Z	1	Drainage of Sacral Plexus with Drainage Device, Open Approach
+019Q0ZX	1	Drainage of Sacral Plexus, Open Approach, Diagnostic
+019Q0ZZ	1	Drainage of Sacral Plexus, Open Approach
+019Q30Z	1	Drainage of Sacral Plexus with Drainage Device, Percutaneous Approach
+019Q3ZX	1	Drainage of Sacral Plexus, Percutaneous Approach, Diagnostic
+019Q3ZZ	1	Drainage of Sacral Plexus, Percutaneous Approach
+019Q40Z	1	Drainage of Sacral Plexus with Drainage Device, Percutaneous Endoscopic Approach
+019Q4ZX	1	Drainage of Sacral Plexus, Percutaneous Endoscopic Approach, Diagnostic
+019Q4ZZ	1	Drainage of Sacral Plexus, Percutaneous Endoscopic Approach
+019R00Z	1	Drainage of Sacral Nerve with Drainage Device, Open Approach
+019R0ZX	1	Drainage of Sacral Nerve, Open Approach, Diagnostic
+019R0ZZ	1	Drainage of Sacral Nerve, Open Approach
+019R30Z	1	Drainage of Sacral Nerve with Drainage Device, Percutaneous Approach
+019R3ZX	1	Drainage of Sacral Nerve, Percutaneous Approach, Diagnostic
+019R3ZZ	1	Drainage of Sacral Nerve, Percutaneous Approach
+019R40Z	1	Drainage of Sacral Nerve with Drainage Device, Percutaneous Endoscopic Approach
+019R4ZX	1	Drainage of Sacral Nerve, Percutaneous Endoscopic Approach, Diagnostic
+019R4ZZ	1	Drainage of Sacral Nerve, Percutaneous Endoscopic Approach
+01B	0	Peripheral Nervous System, Excision
+01B00ZX	1	Excision of Cervical Plexus, Open Approach, Diagnostic
+01B00ZZ	1	Excision of Cervical Plexus, Open Approach
+01B03ZX	1	Excision of Cervical Plexus, Percutaneous Approach, Diagnostic
+01B03ZZ	1	Excision of Cervical Plexus, Percutaneous Approach
+01B04ZX	1	Excision of Cervical Plexus, Percutaneous Endoscopic Approach, Diagnostic
+01B04ZZ	1	Excision of Cervical Plexus, Percutaneous Endoscopic Approach
+01B10ZX	1	Excision of Cervical Nerve, Open Approach, Diagnostic
+01B10ZZ	1	Excision of Cervical Nerve, Open Approach
+01B13ZX	1	Excision of Cervical Nerve, Percutaneous Approach, Diagnostic
+01B13ZZ	1	Excision of Cervical Nerve, Percutaneous Approach
+01B14ZX	1	Excision of Cervical Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01B14ZZ	1	Excision of Cervical Nerve, Percutaneous Endoscopic Approach
+01B20ZX	1	Excision of Phrenic Nerve, Open Approach, Diagnostic
+01B20ZZ	1	Excision of Phrenic Nerve, Open Approach
+01B23ZX	1	Excision of Phrenic Nerve, Percutaneous Approach, Diagnostic
+01B23ZZ	1	Excision of Phrenic Nerve, Percutaneous Approach
+01B24ZX	1	Excision of Phrenic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01B24ZZ	1	Excision of Phrenic Nerve, Percutaneous Endoscopic Approach
+01B30ZX	1	Excision of Brachial Plexus, Open Approach, Diagnostic
+01B30ZZ	1	Excision of Brachial Plexus, Open Approach
+01B33ZX	1	Excision of Brachial Plexus, Percutaneous Approach, Diagnostic
+01B33ZZ	1	Excision of Brachial Plexus, Percutaneous Approach
+01B34ZX	1	Excision of Brachial Plexus, Percutaneous Endoscopic Approach, Diagnostic
+01B34ZZ	1	Excision of Brachial Plexus, Percutaneous Endoscopic Approach
+01B40ZX	1	Excision of Ulnar Nerve, Open Approach, Diagnostic
+01B40ZZ	1	Excision of Ulnar Nerve, Open Approach
+01B43ZX	1	Excision of Ulnar Nerve, Percutaneous Approach, Diagnostic
+01B43ZZ	1	Excision of Ulnar Nerve, Percutaneous Approach
+01B44ZX	1	Excision of Ulnar Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01B44ZZ	1	Excision of Ulnar Nerve, Percutaneous Endoscopic Approach
+01B50ZX	1	Excision of Median Nerve, Open Approach, Diagnostic
+01B50ZZ	1	Excision of Median Nerve, Open Approach
+01B53ZX	1	Excision of Median Nerve, Percutaneous Approach, Diagnostic
+01B53ZZ	1	Excision of Median Nerve, Percutaneous Approach
+01B54ZX	1	Excision of Median Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01B54ZZ	1	Excision of Median Nerve, Percutaneous Endoscopic Approach
+01B60ZX	1	Excision of Radial Nerve, Open Approach, Diagnostic
+01B60ZZ	1	Excision of Radial Nerve, Open Approach
+01B63ZX	1	Excision of Radial Nerve, Percutaneous Approach, Diagnostic
+01B63ZZ	1	Excision of Radial Nerve, Percutaneous Approach
+01B64ZX	1	Excision of Radial Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01B64ZZ	1	Excision of Radial Nerve, Percutaneous Endoscopic Approach
+01B80ZX	1	Excision of Thoracic Nerve, Open Approach, Diagnostic
+01B80ZZ	1	Excision of Thoracic Nerve, Open Approach
+01B83ZX	1	Excision of Thoracic Nerve, Percutaneous Approach, Diagnostic
+01B83ZZ	1	Excision of Thoracic Nerve, Percutaneous Approach
+01B84ZX	1	Excision of Thoracic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01B84ZZ	1	Excision of Thoracic Nerve, Percutaneous Endoscopic Approach
+01B90ZX	1	Excision of Lumbar Plexus, Open Approach, Diagnostic
+01B90ZZ	1	Excision of Lumbar Plexus, Open Approach
+01B93ZX	1	Excision of Lumbar Plexus, Percutaneous Approach, Diagnostic
+01B93ZZ	1	Excision of Lumbar Plexus, Percutaneous Approach
+01B94ZX	1	Excision of Lumbar Plexus, Percutaneous Endoscopic Approach, Diagnostic
+01B94ZZ	1	Excision of Lumbar Plexus, Percutaneous Endoscopic Approach
+01BA0ZX	1	Excision of Lumbosacral Plexus, Open Approach, Diagnostic
+01BA0ZZ	1	Excision of Lumbosacral Plexus, Open Approach
+01BA3ZX	1	Excision of Lumbosacral Plexus, Percutaneous Approach, Diagnostic
+01BA3ZZ	1	Excision of Lumbosacral Plexus, Percutaneous Approach
+01BA4ZX	1	Excision of Lumbosacral Plexus, Percutaneous Endoscopic Approach, Diagnostic
+01BA4ZZ	1	Excision of Lumbosacral Plexus, Percutaneous Endoscopic Approach
+01BB0ZX	1	Excision of Lumbar Nerve, Open Approach, Diagnostic
+01BB0ZZ	1	Excision of Lumbar Nerve, Open Approach
+01BB3ZX	1	Excision of Lumbar Nerve, Percutaneous Approach, Diagnostic
+01BB3ZZ	1	Excision of Lumbar Nerve, Percutaneous Approach
+01BB4ZX	1	Excision of Lumbar Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BB4ZZ	1	Excision of Lumbar Nerve, Percutaneous Endoscopic Approach
+01BC0ZX	1	Excision of Pudendal Nerve, Open Approach, Diagnostic
+01BC0ZZ	1	Excision of Pudendal Nerve, Open Approach
+01BC3ZX	1	Excision of Pudendal Nerve, Percutaneous Approach, Diagnostic
+01BC3ZZ	1	Excision of Pudendal Nerve, Percutaneous Approach
+01BC4ZX	1	Excision of Pudendal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BC4ZZ	1	Excision of Pudendal Nerve, Percutaneous Endoscopic Approach
+01BD0ZX	1	Excision of Femoral Nerve, Open Approach, Diagnostic
+01BD0ZZ	1	Excision of Femoral Nerve, Open Approach
+01BD3ZX	1	Excision of Femoral Nerve, Percutaneous Approach, Diagnostic
+01BD3ZZ	1	Excision of Femoral Nerve, Percutaneous Approach
+01BD4ZX	1	Excision of Femoral Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BD4ZZ	1	Excision of Femoral Nerve, Percutaneous Endoscopic Approach
+01BF0ZX	1	Excision of Sciatic Nerve, Open Approach, Diagnostic
+01BF0ZZ	1	Excision of Sciatic Nerve, Open Approach
+01BF3ZX	1	Excision of Sciatic Nerve, Percutaneous Approach, Diagnostic
+01BF3ZZ	1	Excision of Sciatic Nerve, Percutaneous Approach
+01BF4ZX	1	Excision of Sciatic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BF4ZZ	1	Excision of Sciatic Nerve, Percutaneous Endoscopic Approach
+01BG0ZX	1	Excision of Tibial Nerve, Open Approach, Diagnostic
+01BG0ZZ	1	Excision of Tibial Nerve, Open Approach
+01BG3ZX	1	Excision of Tibial Nerve, Percutaneous Approach, Diagnostic
+01BG3ZZ	1	Excision of Tibial Nerve, Percutaneous Approach
+01BG4ZX	1	Excision of Tibial Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BG4ZZ	1	Excision of Tibial Nerve, Percutaneous Endoscopic Approach
+01BH0ZX	1	Excision of Peroneal Nerve, Open Approach, Diagnostic
+01BH0ZZ	1	Excision of Peroneal Nerve, Open Approach
+01BH3ZX	1	Excision of Peroneal Nerve, Percutaneous Approach, Diagnostic
+01BH3ZZ	1	Excision of Peroneal Nerve, Percutaneous Approach
+01BH4ZX	1	Excision of Peroneal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BH4ZZ	1	Excision of Peroneal Nerve, Percutaneous Endoscopic Approach
+01BK0ZX	1	Excision of Head and Neck Sympathetic Nerve, Open Approach, Diagnostic
+01BK0ZZ	1	Excision of Head and Neck Sympathetic Nerve, Open Approach
+01BK3ZX	1	Excision of Head and Neck Sympathetic Nerve, Percutaneous Approach, Diagnostic
+01BK3ZZ	1	Excision of Head and Neck Sympathetic Nerve, Percutaneous Approach
+01BK4ZX	1	Excision of Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BK4ZZ	1	Excision of Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach
+01BL0ZX	1	Excision of Thoracic Sympathetic Nerve, Open Approach, Diagnostic
+01BL0ZZ	1	Excision of Thoracic Sympathetic Nerve, Open Approach
+01BL3ZX	1	Excision of Thoracic Sympathetic Nerve, Percutaneous Approach, Diagnostic
+01BL3ZZ	1	Excision of Thoracic Sympathetic Nerve, Percutaneous Approach
+01BL4ZX	1	Excision of Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BL4ZZ	1	Excision of Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach
+01BM0ZX	1	Excision of Abdominal Sympathetic Nerve, Open Approach, Diagnostic
+01BM0ZZ	1	Excision of Abdominal Sympathetic Nerve, Open Approach
+01BM3ZX	1	Excision of Abdominal Sympathetic Nerve, Percutaneous Approach, Diagnostic
+01BM3ZZ	1	Excision of Abdominal Sympathetic Nerve, Percutaneous Approach
+01BM4ZX	1	Excision of Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BM4ZZ	1	Excision of Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach
+01BN0ZX	1	Excision of Lumbar Sympathetic Nerve, Open Approach, Diagnostic
+01BN0ZZ	1	Excision of Lumbar Sympathetic Nerve, Open Approach
+01BN3ZX	1	Excision of Lumbar Sympathetic Nerve, Percutaneous Approach, Diagnostic
+01BN3ZZ	1	Excision of Lumbar Sympathetic Nerve, Percutaneous Approach
+01BN4ZX	1	Excision of Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BN4ZZ	1	Excision of Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach
+01BP0ZX	1	Excision of Sacral Sympathetic Nerve, Open Approach, Diagnostic
+01BP0ZZ	1	Excision of Sacral Sympathetic Nerve, Open Approach
+01BP3ZX	1	Excision of Sacral Sympathetic Nerve, Percutaneous Approach, Diagnostic
+01BP3ZZ	1	Excision of Sacral Sympathetic Nerve, Percutaneous Approach
+01BP4ZX	1	Excision of Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BP4ZZ	1	Excision of Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach
+01BQ0ZX	1	Excision of Sacral Plexus, Open Approach, Diagnostic
+01BQ0ZZ	1	Excision of Sacral Plexus, Open Approach
+01BQ3ZX	1	Excision of Sacral Plexus, Percutaneous Approach, Diagnostic
+01BQ3ZZ	1	Excision of Sacral Plexus, Percutaneous Approach
+01BQ4ZX	1	Excision of Sacral Plexus, Percutaneous Endoscopic Approach, Diagnostic
+01BQ4ZZ	1	Excision of Sacral Plexus, Percutaneous Endoscopic Approach
+01BR0ZX	1	Excision of Sacral Nerve, Open Approach, Diagnostic
+01BR0ZZ	1	Excision of Sacral Nerve, Open Approach
+01BR3ZX	1	Excision of Sacral Nerve, Percutaneous Approach, Diagnostic
+01BR3ZZ	1	Excision of Sacral Nerve, Percutaneous Approach
+01BR4ZX	1	Excision of Sacral Nerve, Percutaneous Endoscopic Approach, Diagnostic
+01BR4ZZ	1	Excision of Sacral Nerve, Percutaneous Endoscopic Approach
+01C	0	Peripheral Nervous System, Extirpation
+01C00ZZ	1	Extirpation of Matter from Cervical Plexus, Open Approach
+01C03ZZ	1	Extirpation of Matter from Cervical Plexus, Percutaneous Approach
+01C04ZZ	1	Extirpation of Matter from Cervical Plexus, Percutaneous Endoscopic Approach
+01C10ZZ	1	Extirpation of Matter from Cervical Nerve, Open Approach
+01C13ZZ	1	Extirpation of Matter from Cervical Nerve, Percutaneous Approach
+01C14ZZ	1	Extirpation of Matter from Cervical Nerve, Percutaneous Endoscopic Approach
+01C20ZZ	1	Extirpation of Matter from Phrenic Nerve, Open Approach
+01C23ZZ	1	Extirpation of Matter from Phrenic Nerve, Percutaneous Approach
+01C24ZZ	1	Extirpation of Matter from Phrenic Nerve, Percutaneous Endoscopic Approach
+01C30ZZ	1	Extirpation of Matter from Brachial Plexus, Open Approach
+01C33ZZ	1	Extirpation of Matter from Brachial Plexus, Percutaneous Approach
+01C34ZZ	1	Extirpation of Matter from Brachial Plexus, Percutaneous Endoscopic Approach
+01C40ZZ	1	Extirpation of Matter from Ulnar Nerve, Open Approach
+01C43ZZ	1	Extirpation of Matter from Ulnar Nerve, Percutaneous Approach
+01C44ZZ	1	Extirpation of Matter from Ulnar Nerve, Percutaneous Endoscopic Approach
+01C50ZZ	1	Extirpation of Matter from Median Nerve, Open Approach
+01C53ZZ	1	Extirpation of Matter from Median Nerve, Percutaneous Approach
+01C54ZZ	1	Extirpation of Matter from Median Nerve, Percutaneous Endoscopic Approach
+01C60ZZ	1	Extirpation of Matter from Radial Nerve, Open Approach
+01C63ZZ	1	Extirpation of Matter from Radial Nerve, Percutaneous Approach
+01C64ZZ	1	Extirpation of Matter from Radial Nerve, Percutaneous Endoscopic Approach
+01C80ZZ	1	Extirpation of Matter from Thoracic Nerve, Open Approach
+01C83ZZ	1	Extirpation of Matter from Thoracic Nerve, Percutaneous Approach
+01C84ZZ	1	Extirpation of Matter from Thoracic Nerve, Percutaneous Endoscopic Approach
+01C90ZZ	1	Extirpation of Matter from Lumbar Plexus, Open Approach
+01C93ZZ	1	Extirpation of Matter from Lumbar Plexus, Percutaneous Approach
+01C94ZZ	1	Extirpation of Matter from Lumbar Plexus, Percutaneous Endoscopic Approach
+01CA0ZZ	1	Extirpation of Matter from Lumbosacral Plexus, Open Approach
+01CA3ZZ	1	Extirpation of Matter from Lumbosacral Plexus, Percutaneous Approach
+01CA4ZZ	1	Extirpation of Matter from Lumbosacral Plexus, Percutaneous Endoscopic Approach
+01CB0ZZ	1	Extirpation of Matter from Lumbar Nerve, Open Approach
+01CB3ZZ	1	Extirpation of Matter from Lumbar Nerve, Percutaneous Approach
+01CB4ZZ	1	Extirpation of Matter from Lumbar Nerve, Percutaneous Endoscopic Approach
+01CC0ZZ	1	Extirpation of Matter from Pudendal Nerve, Open Approach
+01CC3ZZ	1	Extirpation of Matter from Pudendal Nerve, Percutaneous Approach
+01CC4ZZ	1	Extirpation of Matter from Pudendal Nerve, Percutaneous Endoscopic Approach
+01CD0ZZ	1	Extirpation of Matter from Femoral Nerve, Open Approach
+01CD3ZZ	1	Extirpation of Matter from Femoral Nerve, Percutaneous Approach
+01CD4ZZ	1	Extirpation of Matter from Femoral Nerve, Percutaneous Endoscopic Approach
+01CF0ZZ	1	Extirpation of Matter from Sciatic Nerve, Open Approach
+01CF3ZZ	1	Extirpation of Matter from Sciatic Nerve, Percutaneous Approach
+01CF4ZZ	1	Extirpation of Matter from Sciatic Nerve, Percutaneous Endoscopic Approach
+01CG0ZZ	1	Extirpation of Matter from Tibial Nerve, Open Approach
+01CG3ZZ	1	Extirpation of Matter from Tibial Nerve, Percutaneous Approach
+01CG4ZZ	1	Extirpation of Matter from Tibial Nerve, Percutaneous Endoscopic Approach
+01CH0ZZ	1	Extirpation of Matter from Peroneal Nerve, Open Approach
+01CH3ZZ	1	Extirpation of Matter from Peroneal Nerve, Percutaneous Approach
+01CH4ZZ	1	Extirpation of Matter from Peroneal Nerve, Percutaneous Endoscopic Approach
+01CK0ZZ	1	Extirpation of Matter from Head and Neck Sympathetic Nerve, Open Approach
+01CK3ZZ	1	Extirpation of Matter from Head and Neck Sympathetic Nerve, Percutaneous Approach
+01CK4ZZ	1	Extirpation of Matter from Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach
+01CL0ZZ	1	Extirpation of Matter from Thoracic Sympathetic Nerve, Open Approach
+01CL3ZZ	1	Extirpation of Matter from Thoracic Sympathetic Nerve, Percutaneous Approach
+01CL4ZZ	1	Extirpation of Matter from Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach
+01CM0ZZ	1	Extirpation of Matter from Abdominal Sympathetic Nerve, Open Approach
+01CM3ZZ	1	Extirpation of Matter from Abdominal Sympathetic Nerve, Percutaneous Approach
+01CM4ZZ	1	Extirpation of Matter from Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach
+01CN0ZZ	1	Extirpation of Matter from Lumbar Sympathetic Nerve, Open Approach
+01CN3ZZ	1	Extirpation of Matter from Lumbar Sympathetic Nerve, Percutaneous Approach
+01CN4ZZ	1	Extirpation of Matter from Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach
+01CP0ZZ	1	Extirpation of Matter from Sacral Sympathetic Nerve, Open Approach
+01CP3ZZ	1	Extirpation of Matter from Sacral Sympathetic Nerve, Percutaneous Approach
+01CP4ZZ	1	Extirpation of Matter from Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach
+01CQ0ZZ	1	Extirpation of Matter from Sacral Plexus, Open Approach
+01CQ3ZZ	1	Extirpation of Matter from Sacral Plexus, Percutaneous Approach
+01CQ4ZZ	1	Extirpation of Matter from Sacral Plexus, Percutaneous Endoscopic Approach
+01CR0ZZ	1	Extirpation of Matter from Sacral Nerve, Open Approach
+01CR3ZZ	1	Extirpation of Matter from Sacral Nerve, Percutaneous Approach
+01CR4ZZ	1	Extirpation of Matter from Sacral Nerve, Percutaneous Endoscopic Approach
+01D	0	Peripheral Nervous System, Extraction
+01D00ZZ	1	Extraction of Cervical Plexus, Open Approach
+01D03ZZ	1	Extraction of Cervical Plexus, Percutaneous Approach
+01D04ZZ	1	Extraction of Cervical Plexus, Percutaneous Endoscopic Approach
+01D10ZZ	1	Extraction of Cervical Nerve, Open Approach
+01D13ZZ	1	Extraction of Cervical Nerve, Percutaneous Approach
+01D14ZZ	1	Extraction of Cervical Nerve, Percutaneous Endoscopic Approach
+01D20ZZ	1	Extraction of Phrenic Nerve, Open Approach
+01D23ZZ	1	Extraction of Phrenic Nerve, Percutaneous Approach
+01D24ZZ	1	Extraction of Phrenic Nerve, Percutaneous Endoscopic Approach
+01D30ZZ	1	Extraction of Brachial Plexus, Open Approach
+01D33ZZ	1	Extraction of Brachial Plexus, Percutaneous Approach
+01D34ZZ	1	Extraction of Brachial Plexus, Percutaneous Endoscopic Approach
+01D40ZZ	1	Extraction of Ulnar Nerve, Open Approach
+01D43ZZ	1	Extraction of Ulnar Nerve, Percutaneous Approach
+01D44ZZ	1	Extraction of Ulnar Nerve, Percutaneous Endoscopic Approach
+01D50ZZ	1	Extraction of Median Nerve, Open Approach
+01D53ZZ	1	Extraction of Median Nerve, Percutaneous Approach
+01D54ZZ	1	Extraction of Median Nerve, Percutaneous Endoscopic Approach
+01D60ZZ	1	Extraction of Radial Nerve, Open Approach
+01D63ZZ	1	Extraction of Radial Nerve, Percutaneous Approach
+01D64ZZ	1	Extraction of Radial Nerve, Percutaneous Endoscopic Approach
+01D80ZZ	1	Extraction of Thoracic Nerve, Open Approach
+01D83ZZ	1	Extraction of Thoracic Nerve, Percutaneous Approach
+01D84ZZ	1	Extraction of Thoracic Nerve, Percutaneous Endoscopic Approach
+01D90ZZ	1	Extraction of Lumbar Plexus, Open Approach
+01D93ZZ	1	Extraction of Lumbar Plexus, Percutaneous Approach
+01D94ZZ	1	Extraction of Lumbar Plexus, Percutaneous Endoscopic Approach
+01DA0ZZ	1	Extraction of Lumbosacral Plexus, Open Approach
+01DA3ZZ	1	Extraction of Lumbosacral Plexus, Percutaneous Approach
+01DA4ZZ	1	Extraction of Lumbosacral Plexus, Percutaneous Endoscopic Approach
+01DB0ZZ	1	Extraction of Lumbar Nerve, Open Approach
+01DB3ZZ	1	Extraction of Lumbar Nerve, Percutaneous Approach
+01DB4ZZ	1	Extraction of Lumbar Nerve, Percutaneous Endoscopic Approach
+01DC0ZZ	1	Extraction of Pudendal Nerve, Open Approach
+01DC3ZZ	1	Extraction of Pudendal Nerve, Percutaneous Approach
+01DC4ZZ	1	Extraction of Pudendal Nerve, Percutaneous Endoscopic Approach
+01DD0ZZ	1	Extraction of Femoral Nerve, Open Approach
+01DD3ZZ	1	Extraction of Femoral Nerve, Percutaneous Approach
+01DD4ZZ	1	Extraction of Femoral Nerve, Percutaneous Endoscopic Approach
+01DF0ZZ	1	Extraction of Sciatic Nerve, Open Approach
+01DF3ZZ	1	Extraction of Sciatic Nerve, Percutaneous Approach
+01DF4ZZ	1	Extraction of Sciatic Nerve, Percutaneous Endoscopic Approach
+01DG0ZZ	1	Extraction of Tibial Nerve, Open Approach
+01DG3ZZ	1	Extraction of Tibial Nerve, Percutaneous Approach
+01DG4ZZ	1	Extraction of Tibial Nerve, Percutaneous Endoscopic Approach
+01DH0ZZ	1	Extraction of Peroneal Nerve, Open Approach
+01DH3ZZ	1	Extraction of Peroneal Nerve, Percutaneous Approach
+01DH4ZZ	1	Extraction of Peroneal Nerve, Percutaneous Endoscopic Approach
+01DK0ZZ	1	Extraction of Head and Neck Sympathetic Nerve, Open Approach
+01DK3ZZ	1	Extraction of Head and Neck Sympathetic Nerve, Percutaneous Approach
+01DK4ZZ	1	Extraction of Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach
+01DL0ZZ	1	Extraction of Thoracic Sympathetic Nerve, Open Approach
+01DL3ZZ	1	Extraction of Thoracic Sympathetic Nerve, Percutaneous Approach
+01DL4ZZ	1	Extraction of Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach
+01DM0ZZ	1	Extraction of Abdominal Sympathetic Nerve, Open Approach
+01DM3ZZ	1	Extraction of Abdominal Sympathetic Nerve, Percutaneous Approach
+01DM4ZZ	1	Extraction of Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach
+01DN0ZZ	1	Extraction of Lumbar Sympathetic Nerve, Open Approach
+01DN3ZZ	1	Extraction of Lumbar Sympathetic Nerve, Percutaneous Approach
+01DN4ZZ	1	Extraction of Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach
+01DP0ZZ	1	Extraction of Sacral Sympathetic Nerve, Open Approach
+01DP3ZZ	1	Extraction of Sacral Sympathetic Nerve, Percutaneous Approach
+01DP4ZZ	1	Extraction of Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach
+01DQ0ZZ	1	Extraction of Sacral Plexus, Open Approach
+01DQ3ZZ	1	Extraction of Sacral Plexus, Percutaneous Approach
+01DQ4ZZ	1	Extraction of Sacral Plexus, Percutaneous Endoscopic Approach
+01DR0ZZ	1	Extraction of Sacral Nerve, Open Approach
+01DR3ZZ	1	Extraction of Sacral Nerve, Percutaneous Approach
+01DR4ZZ	1	Extraction of Sacral Nerve, Percutaneous Endoscopic Approach
+01H	0	Peripheral Nervous System, Insertion
+01HY01Z	1	Insertion of Radioactive Element into Peripheral Nerve, Open Approach
+01HY02Z	1	Insertion of Monitoring Device into Peripheral Nerve, Open Approach
+01HY0MZ	1	Insertion of Neurostimulator Lead into Peripheral Nerve, Open Approach
+01HY0YZ	1	Insertion of Other Device into Peripheral Nerve, Open Approach
+01HY31Z	1	Insertion of Radioactive Element into Peripheral Nerve, Percutaneous Approach
+01HY32Z	1	Insertion of Monitoring Device into Peripheral Nerve, Percutaneous Approach
+01HY3MZ	1	Insertion of Neurostimulator Lead into Peripheral Nerve, Percutaneous Approach
+01HY3YZ	1	Insertion of Other Device into Peripheral Nerve, Percutaneous Approach
+01HY41Z	1	Insertion of Radioactive Element into Peripheral Nerve, Percutaneous Endoscopic Approach
+01HY42Z	1	Insertion of Monitoring Device into Peripheral Nerve, Percutaneous Endoscopic Approach
+01HY4MZ	1	Insertion of Neurostimulator Lead into Peripheral Nerve, Percutaneous Endoscopic Approach
+01HY4YZ	1	Insertion of Other Device into Peripheral Nerve, Percutaneous Endoscopic Approach
+01J	0	Peripheral Nervous System, Inspection
+01JY0ZZ	1	Inspection of Peripheral Nerve, Open Approach
+01JY3ZZ	1	Inspection of Peripheral Nerve, Percutaneous Approach
+01JY4ZZ	1	Inspection of Peripheral Nerve, Percutaneous Endoscopic Approach
+01N	0	Peripheral Nervous System, Release
+01N00ZZ	1	Release Cervical Plexus, Open Approach
+01N03ZZ	1	Release Cervical Plexus, Percutaneous Approach
+01N04ZZ	1	Release Cervical Plexus, Percutaneous Endoscopic Approach
+01N10ZZ	1	Release Cervical Nerve, Open Approach
+01N13ZZ	1	Release Cervical Nerve, Percutaneous Approach
+01N14ZZ	1	Release Cervical Nerve, Percutaneous Endoscopic Approach
+01N20ZZ	1	Release Phrenic Nerve, Open Approach
+01N23ZZ	1	Release Phrenic Nerve, Percutaneous Approach
+01N24ZZ	1	Release Phrenic Nerve, Percutaneous Endoscopic Approach
+01N30ZZ	1	Release Brachial Plexus, Open Approach
+01N33ZZ	1	Release Brachial Plexus, Percutaneous Approach
+01N34ZZ	1	Release Brachial Plexus, Percutaneous Endoscopic Approach
+01N40ZZ	1	Release Ulnar Nerve, Open Approach
+01N43ZZ	1	Release Ulnar Nerve, Percutaneous Approach
+01N44ZZ	1	Release Ulnar Nerve, Percutaneous Endoscopic Approach
+01N50ZZ	1	Release Median Nerve, Open Approach
+01N53ZZ	1	Release Median Nerve, Percutaneous Approach
+01N54ZZ	1	Release Median Nerve, Percutaneous Endoscopic Approach
+01N60ZZ	1	Release Radial Nerve, Open Approach
+01N63ZZ	1	Release Radial Nerve, Percutaneous Approach
+01N64ZZ	1	Release Radial Nerve, Percutaneous Endoscopic Approach
+01N80ZZ	1	Release Thoracic Nerve, Open Approach
+01N83ZZ	1	Release Thoracic Nerve, Percutaneous Approach
+01N84ZZ	1	Release Thoracic Nerve, Percutaneous Endoscopic Approach
+01N90ZZ	1	Release Lumbar Plexus, Open Approach
+01N93ZZ	1	Release Lumbar Plexus, Percutaneous Approach
+01N94ZZ	1	Release Lumbar Plexus, Percutaneous Endoscopic Approach
+01NA0ZZ	1	Release Lumbosacral Plexus, Open Approach
+01NA3ZZ	1	Release Lumbosacral Plexus, Percutaneous Approach
+01NA4ZZ	1	Release Lumbosacral Plexus, Percutaneous Endoscopic Approach
+01NB0ZZ	1	Release Lumbar Nerve, Open Approach
+01NB3ZZ	1	Release Lumbar Nerve, Percutaneous Approach
+01NB4ZZ	1	Release Lumbar Nerve, Percutaneous Endoscopic Approach
+01NC0ZZ	1	Release Pudendal Nerve, Open Approach
+01NC3ZZ	1	Release Pudendal Nerve, Percutaneous Approach
+01NC4ZZ	1	Release Pudendal Nerve, Percutaneous Endoscopic Approach
+01ND0ZZ	1	Release Femoral Nerve, Open Approach
+01ND3ZZ	1	Release Femoral Nerve, Percutaneous Approach
+01ND4ZZ	1	Release Femoral Nerve, Percutaneous Endoscopic Approach
+01NF0ZZ	1	Release Sciatic Nerve, Open Approach
+01NF3ZZ	1	Release Sciatic Nerve, Percutaneous Approach
+01NF4ZZ	1	Release Sciatic Nerve, Percutaneous Endoscopic Approach
+01NG0ZZ	1	Release Tibial Nerve, Open Approach
+01NG3ZZ	1	Release Tibial Nerve, Percutaneous Approach
+01NG4ZZ	1	Release Tibial Nerve, Percutaneous Endoscopic Approach
+01NH0ZZ	1	Release Peroneal Nerve, Open Approach
+01NH3ZZ	1	Release Peroneal Nerve, Percutaneous Approach
+01NH4ZZ	1	Release Peroneal Nerve, Percutaneous Endoscopic Approach
+01NK0ZZ	1	Release Head and Neck Sympathetic Nerve, Open Approach
+01NK3ZZ	1	Release Head and Neck Sympathetic Nerve, Percutaneous Approach
+01NK4ZZ	1	Release Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach
+01NL0ZZ	1	Release Thoracic Sympathetic Nerve, Open Approach
+01NL3ZZ	1	Release Thoracic Sympathetic Nerve, Percutaneous Approach
+01NL4ZZ	1	Release Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach
+01NM0ZZ	1	Release Abdominal Sympathetic Nerve, Open Approach
+01NM3ZZ	1	Release Abdominal Sympathetic Nerve, Percutaneous Approach
+01NM4ZZ	1	Release Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach
+01NN0ZZ	1	Release Lumbar Sympathetic Nerve, Open Approach
+01NN3ZZ	1	Release Lumbar Sympathetic Nerve, Percutaneous Approach
+01NN4ZZ	1	Release Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach
+01NP0ZZ	1	Release Sacral Sympathetic Nerve, Open Approach
+01NP3ZZ	1	Release Sacral Sympathetic Nerve, Percutaneous Approach
+01NP4ZZ	1	Release Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach
+01NQ0ZZ	1	Release Sacral Plexus, Open Approach
+01NQ3ZZ	1	Release Sacral Plexus, Percutaneous Approach
+01NQ4ZZ	1	Release Sacral Plexus, Percutaneous Endoscopic Approach
+01NR0ZZ	1	Release Sacral Nerve, Open Approach
+01NR3ZZ	1	Release Sacral Nerve, Percutaneous Approach
+01NR4ZZ	1	Release Sacral Nerve, Percutaneous Endoscopic Approach
+01P	0	Peripheral Nervous System, Removal
+01PY00Z	1	Removal of Drainage Device from Peripheral Nerve, Open Approach
+01PY02Z	1	Removal of Monitoring Device from Peripheral Nerve, Open Approach
+01PY07Z	1	Removal of Autologous Tissue Substitute from Peripheral Nerve, Open Approach
+01PY0MZ	1	Removal of Neurostimulator Lead from Peripheral Nerve, Open Approach
+01PY0YZ	1	Removal of Other Device from Peripheral Nerve, Open Approach
+01PY30Z	1	Removal of Drainage Device from Peripheral Nerve, Percutaneous Approach
+01PY32Z	1	Removal of Monitoring Device from Peripheral Nerve, Percutaneous Approach
+01PY37Z	1	Removal of Autologous Tissue Substitute from Peripheral Nerve, Percutaneous Approach
+01PY3MZ	1	Removal of Neurostimulator Lead from Peripheral Nerve, Percutaneous Approach
+01PY3YZ	1	Removal of Other Device from Peripheral Nerve, Percutaneous Approach
+01PY40Z	1	Removal of Drainage Device from Peripheral Nerve, Percutaneous Endoscopic Approach
+01PY42Z	1	Removal of Monitoring Device from Peripheral Nerve, Percutaneous Endoscopic Approach
+01PY47Z	1	Removal of Autologous Tissue Substitute from Peripheral Nerve, Percutaneous Endoscopic Approach
+01PY4MZ	1	Removal of Neurostimulator Lead from Peripheral Nerve, Percutaneous Endoscopic Approach
+01PY4YZ	1	Removal of Other Device from Peripheral Nerve, Percutaneous Endoscopic Approach
+01PYX0Z	1	Removal of Drainage Device from Peripheral Nerve, External Approach
+01PYX2Z	1	Removal of Monitoring Device from Peripheral Nerve, External Approach
+01PYXMZ	1	Removal of Neurostimulator Lead from Peripheral Nerve, External Approach
+01Q	0	Peripheral Nervous System, Repair
+01Q00ZZ	1	Repair Cervical Plexus, Open Approach
+01Q03ZZ	1	Repair Cervical Plexus, Percutaneous Approach
+01Q04ZZ	1	Repair Cervical Plexus, Percutaneous Endoscopic Approach
+01Q10ZZ	1	Repair Cervical Nerve, Open Approach
+01Q13ZZ	1	Repair Cervical Nerve, Percutaneous Approach
+01Q14ZZ	1	Repair Cervical Nerve, Percutaneous Endoscopic Approach
+01Q20ZZ	1	Repair Phrenic Nerve, Open Approach
+01Q23ZZ	1	Repair Phrenic Nerve, Percutaneous Approach
+01Q24ZZ	1	Repair Phrenic Nerve, Percutaneous Endoscopic Approach
+01Q30ZZ	1	Repair Brachial Plexus, Open Approach
+01Q33ZZ	1	Repair Brachial Plexus, Percutaneous Approach
+01Q34ZZ	1	Repair Brachial Plexus, Percutaneous Endoscopic Approach
+01Q40ZZ	1	Repair Ulnar Nerve, Open Approach
+01Q43ZZ	1	Repair Ulnar Nerve, Percutaneous Approach
+01Q44ZZ	1	Repair Ulnar Nerve, Percutaneous Endoscopic Approach
+01Q50ZZ	1	Repair Median Nerve, Open Approach
+01Q53ZZ	1	Repair Median Nerve, Percutaneous Approach
+01Q54ZZ	1	Repair Median Nerve, Percutaneous Endoscopic Approach
+01Q60ZZ	1	Repair Radial Nerve, Open Approach
+01Q63ZZ	1	Repair Radial Nerve, Percutaneous Approach
+01Q64ZZ	1	Repair Radial Nerve, Percutaneous Endoscopic Approach
+01Q80ZZ	1	Repair Thoracic Nerve, Open Approach
+01Q83ZZ	1	Repair Thoracic Nerve, Percutaneous Approach
+01Q84ZZ	1	Repair Thoracic Nerve, Percutaneous Endoscopic Approach
+01Q90ZZ	1	Repair Lumbar Plexus, Open Approach
+01Q93ZZ	1	Repair Lumbar Plexus, Percutaneous Approach
+01Q94ZZ	1	Repair Lumbar Plexus, Percutaneous Endoscopic Approach
+01QA0ZZ	1	Repair Lumbosacral Plexus, Open Approach
+01QA3ZZ	1	Repair Lumbosacral Plexus, Percutaneous Approach
+01QA4ZZ	1	Repair Lumbosacral Plexus, Percutaneous Endoscopic Approach
+01QB0ZZ	1	Repair Lumbar Nerve, Open Approach
+01QB3ZZ	1	Repair Lumbar Nerve, Percutaneous Approach
+01QB4ZZ	1	Repair Lumbar Nerve, Percutaneous Endoscopic Approach
+01QC0ZZ	1	Repair Pudendal Nerve, Open Approach
+01QC3ZZ	1	Repair Pudendal Nerve, Percutaneous Approach
+01QC4ZZ	1	Repair Pudendal Nerve, Percutaneous Endoscopic Approach
+01QD0ZZ	1	Repair Femoral Nerve, Open Approach
+01QD3ZZ	1	Repair Femoral Nerve, Percutaneous Approach
+01QD4ZZ	1	Repair Femoral Nerve, Percutaneous Endoscopic Approach
+01QF0ZZ	1	Repair Sciatic Nerve, Open Approach
+01QF3ZZ	1	Repair Sciatic Nerve, Percutaneous Approach
+01QF4ZZ	1	Repair Sciatic Nerve, Percutaneous Endoscopic Approach
+01QG0ZZ	1	Repair Tibial Nerve, Open Approach
+01QG3ZZ	1	Repair Tibial Nerve, Percutaneous Approach
+01QG4ZZ	1	Repair Tibial Nerve, Percutaneous Endoscopic Approach
+01QH0ZZ	1	Repair Peroneal Nerve, Open Approach
+01QH3ZZ	1	Repair Peroneal Nerve, Percutaneous Approach
+01QH4ZZ	1	Repair Peroneal Nerve, Percutaneous Endoscopic Approach
+01QK0ZZ	1	Repair Head and Neck Sympathetic Nerve, Open Approach
+01QK3ZZ	1	Repair Head and Neck Sympathetic Nerve, Percutaneous Approach
+01QK4ZZ	1	Repair Head and Neck Sympathetic Nerve, Percutaneous Endoscopic Approach
+01QL0ZZ	1	Repair Thoracic Sympathetic Nerve, Open Approach
+01QL3ZZ	1	Repair Thoracic Sympathetic Nerve, Percutaneous Approach
+01QL4ZZ	1	Repair Thoracic Sympathetic Nerve, Percutaneous Endoscopic Approach
+01QM0ZZ	1	Repair Abdominal Sympathetic Nerve, Open Approach
+01QM3ZZ	1	Repair Abdominal Sympathetic Nerve, Percutaneous Approach
+01QM4ZZ	1	Repair Abdominal Sympathetic Nerve, Percutaneous Endoscopic Approach
+01QN0ZZ	1	Repair Lumbar Sympathetic Nerve, Open Approach
+01QN3ZZ	1	Repair Lumbar Sympathetic Nerve, Percutaneous Approach
+01QN4ZZ	1	Repair Lumbar Sympathetic Nerve, Percutaneous Endoscopic Approach
+01QP0ZZ	1	Repair Sacral Sympathetic Nerve, Open Approach
+01QP3ZZ	1	Repair Sacral Sympathetic Nerve, Percutaneous Approach
+01QP4ZZ	1	Repair Sacral Sympathetic Nerve, Percutaneous Endoscopic Approach
+01QQ0ZZ	1	Repair Sacral Plexus, Open Approach
+01QQ3ZZ	1	Repair Sacral Plexus, Percutaneous Approach
+01QQ4ZZ	1	Repair Sacral Plexus, Percutaneous Endoscopic Approach
+01QR0ZZ	1	Repair Sacral Nerve, Open Approach
+01QR3ZZ	1	Repair Sacral Nerve, Percutaneous Approach
+01QR4ZZ	1	Repair Sacral Nerve, Percutaneous Endoscopic Approach
+01R	0	Peripheral Nervous System, Replacement
+01R107Z	1	Replacement of Cervical Nerve with Autologous Tissue Substitute, Open Approach
+01R10JZ	1	Replacement of Cervical Nerve with Synthetic Substitute, Open Approach
+01R10KZ	1	Replacement of Cervical Nerve with Nonautologous Tissue Substitute, Open Approach
+01R147Z	1	Replacement of Cervical Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R14JZ	1	Replacement of Cervical Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01R14KZ	1	Replacement of Cervical Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R207Z	1	Replacement of Phrenic Nerve with Autologous Tissue Substitute, Open Approach
+01R20JZ	1	Replacement of Phrenic Nerve with Synthetic Substitute, Open Approach
+01R20KZ	1	Replacement of Phrenic Nerve with Nonautologous Tissue Substitute, Open Approach
+01R247Z	1	Replacement of Phrenic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R24JZ	1	Replacement of Phrenic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01R24KZ	1	Replacement of Phrenic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R407Z	1	Replacement of Ulnar Nerve with Autologous Tissue Substitute, Open Approach
+01R40JZ	1	Replacement of Ulnar Nerve with Synthetic Substitute, Open Approach
+01R40KZ	1	Replacement of Ulnar Nerve with Nonautologous Tissue Substitute, Open Approach
+01R447Z	1	Replacement of Ulnar Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R44JZ	1	Replacement of Ulnar Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01R44KZ	1	Replacement of Ulnar Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R507Z	1	Replacement of Median Nerve with Autologous Tissue Substitute, Open Approach
+01R50JZ	1	Replacement of Median Nerve with Synthetic Substitute, Open Approach
+01R50KZ	1	Replacement of Median Nerve with Nonautologous Tissue Substitute, Open Approach
+01R547Z	1	Replacement of Median Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R54JZ	1	Replacement of Median Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01R54KZ	1	Replacement of Median Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R607Z	1	Replacement of Radial Nerve with Autologous Tissue Substitute, Open Approach
+01R60JZ	1	Replacement of Radial Nerve with Synthetic Substitute, Open Approach
+01R60KZ	1	Replacement of Radial Nerve with Nonautologous Tissue Substitute, Open Approach
+01R647Z	1	Replacement of Radial Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R64JZ	1	Replacement of Radial Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01R64KZ	1	Replacement of Radial Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R807Z	1	Replacement of Thoracic Nerve with Autologous Tissue Substitute, Open Approach
+01R80JZ	1	Replacement of Thoracic Nerve with Synthetic Substitute, Open Approach
+01R80KZ	1	Replacement of Thoracic Nerve with Nonautologous Tissue Substitute, Open Approach
+01R847Z	1	Replacement of Thoracic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01R84JZ	1	Replacement of Thoracic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01R84KZ	1	Replacement of Thoracic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RB07Z	1	Replacement of Lumbar Nerve with Autologous Tissue Substitute, Open Approach
+01RB0JZ	1	Replacement of Lumbar Nerve with Synthetic Substitute, Open Approach
+01RB0KZ	1	Replacement of Lumbar Nerve with Nonautologous Tissue Substitute, Open Approach
+01RB47Z	1	Replacement of Lumbar Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RB4JZ	1	Replacement of Lumbar Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01RB4KZ	1	Replacement of Lumbar Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RC07Z	1	Replacement of Pudendal Nerve with Autologous Tissue Substitute, Open Approach
+01RC0JZ	1	Replacement of Pudendal Nerve with Synthetic Substitute, Open Approach
+01RC0KZ	1	Replacement of Pudendal Nerve with Nonautologous Tissue Substitute, Open Approach
+01RC47Z	1	Replacement of Pudendal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RC4JZ	1	Replacement of Pudendal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01RC4KZ	1	Replacement of Pudendal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RD07Z	1	Replacement of Femoral Nerve with Autologous Tissue Substitute, Open Approach
+01RD0JZ	1	Replacement of Femoral Nerve with Synthetic Substitute, Open Approach
+01RD0KZ	1	Replacement of Femoral Nerve with Nonautologous Tissue Substitute, Open Approach
+01RD47Z	1	Replacement of Femoral Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RD4JZ	1	Replacement of Femoral Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01RD4KZ	1	Replacement of Femoral Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RF07Z	1	Replacement of Sciatic Nerve with Autologous Tissue Substitute, Open Approach
+01RF0JZ	1	Replacement of Sciatic Nerve with Synthetic Substitute, Open Approach
+01RF0KZ	1	Replacement of Sciatic Nerve with Nonautologous Tissue Substitute, Open Approach
+01RF47Z	1	Replacement of Sciatic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RF4JZ	1	Replacement of Sciatic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01RF4KZ	1	Replacement of Sciatic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RG07Z	1	Replacement of Tibial Nerve with Autologous Tissue Substitute, Open Approach
+01RG0JZ	1	Replacement of Tibial Nerve with Synthetic Substitute, Open Approach
+01RG0KZ	1	Replacement of Tibial Nerve with Nonautologous Tissue Substitute, Open Approach
+01RG47Z	1	Replacement of Tibial Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RG4JZ	1	Replacement of Tibial Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01RG4KZ	1	Replacement of Tibial Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RH07Z	1	Replacement of Peroneal Nerve with Autologous Tissue Substitute, Open Approach
+01RH0JZ	1	Replacement of Peroneal Nerve with Synthetic Substitute, Open Approach
+01RH0KZ	1	Replacement of Peroneal Nerve with Nonautologous Tissue Substitute, Open Approach
+01RH47Z	1	Replacement of Peroneal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RH4JZ	1	Replacement of Peroneal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01RH4KZ	1	Replacement of Peroneal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RR07Z	1	Replacement of Sacral Nerve with Autologous Tissue Substitute, Open Approach
+01RR0JZ	1	Replacement of Sacral Nerve with Synthetic Substitute, Open Approach
+01RR0KZ	1	Replacement of Sacral Nerve with Nonautologous Tissue Substitute, Open Approach
+01RR47Z	1	Replacement of Sacral Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01RR4JZ	1	Replacement of Sacral Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01RR4KZ	1	Replacement of Sacral Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01S	0	Peripheral Nervous System, Reposition
+01S00ZZ	1	Reposition Cervical Plexus, Open Approach
+01S03ZZ	1	Reposition Cervical Plexus, Percutaneous Approach
+01S04ZZ	1	Reposition Cervical Plexus, Percutaneous Endoscopic Approach
+01S10ZZ	1	Reposition Cervical Nerve, Open Approach
+01S13ZZ	1	Reposition Cervical Nerve, Percutaneous Approach
+01S14ZZ	1	Reposition Cervical Nerve, Percutaneous Endoscopic Approach
+01S20ZZ	1	Reposition Phrenic Nerve, Open Approach
+01S23ZZ	1	Reposition Phrenic Nerve, Percutaneous Approach
+01S24ZZ	1	Reposition Phrenic Nerve, Percutaneous Endoscopic Approach
+01S30ZZ	1	Reposition Brachial Plexus, Open Approach
+01S33ZZ	1	Reposition Brachial Plexus, Percutaneous Approach
+01S34ZZ	1	Reposition Brachial Plexus, Percutaneous Endoscopic Approach
+01S40ZZ	1	Reposition Ulnar Nerve, Open Approach
+01S43ZZ	1	Reposition Ulnar Nerve, Percutaneous Approach
+01S44ZZ	1	Reposition Ulnar Nerve, Percutaneous Endoscopic Approach
+01S50ZZ	1	Reposition Median Nerve, Open Approach
+01S53ZZ	1	Reposition Median Nerve, Percutaneous Approach
+01S54ZZ	1	Reposition Median Nerve, Percutaneous Endoscopic Approach
+01S60ZZ	1	Reposition Radial Nerve, Open Approach
+01S63ZZ	1	Reposition Radial Nerve, Percutaneous Approach
+01S64ZZ	1	Reposition Radial Nerve, Percutaneous Endoscopic Approach
+01S80ZZ	1	Reposition Thoracic Nerve, Open Approach
+01S83ZZ	1	Reposition Thoracic Nerve, Percutaneous Approach
+01S84ZZ	1	Reposition Thoracic Nerve, Percutaneous Endoscopic Approach
+01S90ZZ	1	Reposition Lumbar Plexus, Open Approach
+01S93ZZ	1	Reposition Lumbar Plexus, Percutaneous Approach
+01S94ZZ	1	Reposition Lumbar Plexus, Percutaneous Endoscopic Approach
+01SA0ZZ	1	Reposition Lumbosacral Plexus, Open Approach
+01SA3ZZ	1	Reposition Lumbosacral Plexus, Percutaneous Approach
+01SA4ZZ	1	Reposition Lumbosacral Plexus, Percutaneous Endoscopic Approach
+01SB0ZZ	1	Reposition Lumbar Nerve, Open Approach
+01SB3ZZ	1	Reposition Lumbar Nerve, Percutaneous Approach
+01SB4ZZ	1	Reposition Lumbar Nerve, Percutaneous Endoscopic Approach
+01SC0ZZ	1	Reposition Pudendal Nerve, Open Approach
+01SC3ZZ	1	Reposition Pudendal Nerve, Percutaneous Approach
+01SC4ZZ	1	Reposition Pudendal Nerve, Percutaneous Endoscopic Approach
+01SD0ZZ	1	Reposition Femoral Nerve, Open Approach
+01SD3ZZ	1	Reposition Femoral Nerve, Percutaneous Approach
+01SD4ZZ	1	Reposition Femoral Nerve, Percutaneous Endoscopic Approach
+01SF0ZZ	1	Reposition Sciatic Nerve, Open Approach
+01SF3ZZ	1	Reposition Sciatic Nerve, Percutaneous Approach
+01SF4ZZ	1	Reposition Sciatic Nerve, Percutaneous Endoscopic Approach
+01SG0ZZ	1	Reposition Tibial Nerve, Open Approach
+01SG3ZZ	1	Reposition Tibial Nerve, Percutaneous Approach
+01SG4ZZ	1	Reposition Tibial Nerve, Percutaneous Endoscopic Approach
+01SH0ZZ	1	Reposition Peroneal Nerve, Open Approach
+01SH3ZZ	1	Reposition Peroneal Nerve, Percutaneous Approach
+01SH4ZZ	1	Reposition Peroneal Nerve, Percutaneous Endoscopic Approach
+01SQ0ZZ	1	Reposition Sacral Plexus, Open Approach
+01SQ3ZZ	1	Reposition Sacral Plexus, Percutaneous Approach
+01SQ4ZZ	1	Reposition Sacral Plexus, Percutaneous Endoscopic Approach
+01SR0ZZ	1	Reposition Sacral Nerve, Open Approach
+01SR3ZZ	1	Reposition Sacral Nerve, Percutaneous Approach
+01SR4ZZ	1	Reposition Sacral Nerve, Percutaneous Endoscopic Approach
+01U	0	Peripheral Nervous System, Supplement
+01U107Z	1	Supplement Cervical Nerve with Autologous Tissue Substitute, Open Approach
+01U10JZ	1	Supplement Cervical Nerve with Synthetic Substitute, Open Approach
+01U10KZ	1	Supplement Cervical Nerve with Nonautologous Tissue Substitute, Open Approach
+01U137Z	1	Supplement Cervical Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01U13JZ	1	Supplement Cervical Nerve with Synthetic Substitute, Percutaneous Approach
+01U13KZ	1	Supplement Cervical Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01U147Z	1	Supplement Cervical Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U14JZ	1	Supplement Cervical Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01U14KZ	1	Supplement Cervical Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U207Z	1	Supplement Phrenic Nerve with Autologous Tissue Substitute, Open Approach
+01U20JZ	1	Supplement Phrenic Nerve with Synthetic Substitute, Open Approach
+01U20KZ	1	Supplement Phrenic Nerve with Nonautologous Tissue Substitute, Open Approach
+01U237Z	1	Supplement Phrenic Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01U23JZ	1	Supplement Phrenic Nerve with Synthetic Substitute, Percutaneous Approach
+01U23KZ	1	Supplement Phrenic Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01U247Z	1	Supplement Phrenic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U24JZ	1	Supplement Phrenic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01U24KZ	1	Supplement Phrenic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U407Z	1	Supplement Ulnar Nerve with Autologous Tissue Substitute, Open Approach
+01U40JZ	1	Supplement Ulnar Nerve with Synthetic Substitute, Open Approach
+01U40KZ	1	Supplement Ulnar Nerve with Nonautologous Tissue Substitute, Open Approach
+01U437Z	1	Supplement Ulnar Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01U43JZ	1	Supplement Ulnar Nerve with Synthetic Substitute, Percutaneous Approach
+01U43KZ	1	Supplement Ulnar Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01U447Z	1	Supplement Ulnar Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U44JZ	1	Supplement Ulnar Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01U44KZ	1	Supplement Ulnar Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U507Z	1	Supplement Median Nerve with Autologous Tissue Substitute, Open Approach
+01U50JZ	1	Supplement Median Nerve with Synthetic Substitute, Open Approach
+01U50KZ	1	Supplement Median Nerve with Nonautologous Tissue Substitute, Open Approach
+01U537Z	1	Supplement Median Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01U53JZ	1	Supplement Median Nerve with Synthetic Substitute, Percutaneous Approach
+01U53KZ	1	Supplement Median Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01U547Z	1	Supplement Median Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U54JZ	1	Supplement Median Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01U54KZ	1	Supplement Median Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U607Z	1	Supplement Radial Nerve with Autologous Tissue Substitute, Open Approach
+01U60JZ	1	Supplement Radial Nerve with Synthetic Substitute, Open Approach
+01U60KZ	1	Supplement Radial Nerve with Nonautologous Tissue Substitute, Open Approach
+01U637Z	1	Supplement Radial Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01U63JZ	1	Supplement Radial Nerve with Synthetic Substitute, Percutaneous Approach
+01U63KZ	1	Supplement Radial Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01U647Z	1	Supplement Radial Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U64JZ	1	Supplement Radial Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01U64KZ	1	Supplement Radial Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U807Z	1	Supplement Thoracic Nerve with Autologous Tissue Substitute, Open Approach
+01U80JZ	1	Supplement Thoracic Nerve with Synthetic Substitute, Open Approach
+01U80KZ	1	Supplement Thoracic Nerve with Nonautologous Tissue Substitute, Open Approach
+01U837Z	1	Supplement Thoracic Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01U83JZ	1	Supplement Thoracic Nerve with Synthetic Substitute, Percutaneous Approach
+01U83KZ	1	Supplement Thoracic Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01U847Z	1	Supplement Thoracic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01U84JZ	1	Supplement Thoracic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01U84KZ	1	Supplement Thoracic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UB07Z	1	Supplement Lumbar Nerve with Autologous Tissue Substitute, Open Approach
+01UB0JZ	1	Supplement Lumbar Nerve with Synthetic Substitute, Open Approach
+01UB0KZ	1	Supplement Lumbar Nerve with Nonautologous Tissue Substitute, Open Approach
+01UB37Z	1	Supplement Lumbar Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01UB3JZ	1	Supplement Lumbar Nerve with Synthetic Substitute, Percutaneous Approach
+01UB3KZ	1	Supplement Lumbar Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01UB47Z	1	Supplement Lumbar Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UB4JZ	1	Supplement Lumbar Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01UB4KZ	1	Supplement Lumbar Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UC07Z	1	Supplement Pudendal Nerve with Autologous Tissue Substitute, Open Approach
+01UC0JZ	1	Supplement Pudendal Nerve with Synthetic Substitute, Open Approach
+01UC0KZ	1	Supplement Pudendal Nerve with Nonautologous Tissue Substitute, Open Approach
+01UC37Z	1	Supplement Pudendal Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01UC3JZ	1	Supplement Pudendal Nerve with Synthetic Substitute, Percutaneous Approach
+01UC3KZ	1	Supplement Pudendal Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01UC47Z	1	Supplement Pudendal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UC4JZ	1	Supplement Pudendal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01UC4KZ	1	Supplement Pudendal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UD07Z	1	Supplement Femoral Nerve with Autologous Tissue Substitute, Open Approach
+01UD0JZ	1	Supplement Femoral Nerve with Synthetic Substitute, Open Approach
+01UD0KZ	1	Supplement Femoral Nerve with Nonautologous Tissue Substitute, Open Approach
+01UD37Z	1	Supplement Femoral Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01UD3JZ	1	Supplement Femoral Nerve with Synthetic Substitute, Percutaneous Approach
+01UD3KZ	1	Supplement Femoral Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01UD47Z	1	Supplement Femoral Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UD4JZ	1	Supplement Femoral Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01UD4KZ	1	Supplement Femoral Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UF07Z	1	Supplement Sciatic Nerve with Autologous Tissue Substitute, Open Approach
+01UF0JZ	1	Supplement Sciatic Nerve with Synthetic Substitute, Open Approach
+01UF0KZ	1	Supplement Sciatic Nerve with Nonautologous Tissue Substitute, Open Approach
+01UF37Z	1	Supplement Sciatic Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01UF3JZ	1	Supplement Sciatic Nerve with Synthetic Substitute, Percutaneous Approach
+01UF3KZ	1	Supplement Sciatic Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01UF47Z	1	Supplement Sciatic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UF4JZ	1	Supplement Sciatic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01UF4KZ	1	Supplement Sciatic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UG07Z	1	Supplement Tibial Nerve with Autologous Tissue Substitute, Open Approach
+01UG0JZ	1	Supplement Tibial Nerve with Synthetic Substitute, Open Approach
+01UG0KZ	1	Supplement Tibial Nerve with Nonautologous Tissue Substitute, Open Approach
+01UG37Z	1	Supplement Tibial Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01UG3JZ	1	Supplement Tibial Nerve with Synthetic Substitute, Percutaneous Approach
+01UG3KZ	1	Supplement Tibial Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01UG47Z	1	Supplement Tibial Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UG4JZ	1	Supplement Tibial Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01UG4KZ	1	Supplement Tibial Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UH07Z	1	Supplement Peroneal Nerve with Autologous Tissue Substitute, Open Approach
+01UH0JZ	1	Supplement Peroneal Nerve with Synthetic Substitute, Open Approach
+01UH0KZ	1	Supplement Peroneal Nerve with Nonautologous Tissue Substitute, Open Approach
+01UH37Z	1	Supplement Peroneal Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01UH3JZ	1	Supplement Peroneal Nerve with Synthetic Substitute, Percutaneous Approach
+01UH3KZ	1	Supplement Peroneal Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01UH47Z	1	Supplement Peroneal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UH4JZ	1	Supplement Peroneal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01UH4KZ	1	Supplement Peroneal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UR07Z	1	Supplement Sacral Nerve with Autologous Tissue Substitute, Open Approach
+01UR0JZ	1	Supplement Sacral Nerve with Synthetic Substitute, Open Approach
+01UR0KZ	1	Supplement Sacral Nerve with Nonautologous Tissue Substitute, Open Approach
+01UR37Z	1	Supplement Sacral Nerve with Autologous Tissue Substitute, Percutaneous Approach
+01UR3JZ	1	Supplement Sacral Nerve with Synthetic Substitute, Percutaneous Approach
+01UR3KZ	1	Supplement Sacral Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+01UR47Z	1	Supplement Sacral Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+01UR4JZ	1	Supplement Sacral Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+01UR4KZ	1	Supplement Sacral Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+01W	0	Peripheral Nervous System, Revision
+01WY00Z	1	Revision of Drainage Device in Peripheral Nerve, Open Approach
+01WY02Z	1	Revision of Monitoring Device in Peripheral Nerve, Open Approach
+01WY07Z	1	Revision of Autologous Tissue Substitute in Peripheral Nerve, Open Approach
+01WY0MZ	1	Revision of Neurostimulator Lead in Peripheral Nerve, Open Approach
+01WY0YZ	1	Revision of Other Device in Peripheral Nerve, Open Approach
+01WY30Z	1	Revision of Drainage Device in Peripheral Nerve, Percutaneous Approach
+01WY32Z	1	Revision of Monitoring Device in Peripheral Nerve, Percutaneous Approach
+01WY37Z	1	Revision of Autologous Tissue Substitute in Peripheral Nerve, Percutaneous Approach
+01WY3MZ	1	Revision of Neurostimulator Lead in Peripheral Nerve, Percutaneous Approach
+01WY3YZ	1	Revision of Other Device in Peripheral Nerve, Percutaneous Approach
+01WY40Z	1	Revision of Drainage Device in Peripheral Nerve, Percutaneous Endoscopic Approach
+01WY42Z	1	Revision of Monitoring Device in Peripheral Nerve, Percutaneous Endoscopic Approach
+01WY47Z	1	Revision of Autologous Tissue Substitute in Peripheral Nerve, Percutaneous Endoscopic Approach
+01WY4MZ	1	Revision of Neurostimulator Lead in Peripheral Nerve, Percutaneous Endoscopic Approach
+01WY4YZ	1	Revision of Other Device in Peripheral Nerve, Percutaneous Endoscopic Approach
+01WYX0Z	1	Revision of Drainage Device in Peripheral Nerve, External Approach
+01WYX2Z	1	Revision of Monitoring Device in Peripheral Nerve, External Approach
+01WYX7Z	1	Revision of Autologous Tissue Substitute in Peripheral Nerve, External Approach
+01WYXMZ	1	Revision of Neurostimulator Lead in Peripheral Nerve, External Approach
+01X	0	Peripheral Nervous System, Transfer
+01X10Z1	1	Transfer Cervical Nerve to Cervical Nerve, Open Approach
+01X10Z2	1	Transfer Cervical Nerve to Phrenic Nerve, Open Approach
+01X14Z1	1	Transfer Cervical Nerve to Cervical Nerve, Percutaneous Endoscopic Approach
+01X14Z2	1	Transfer Cervical Nerve to Phrenic Nerve, Percutaneous Endoscopic Approach
+01X20Z1	1	Transfer Phrenic Nerve to Cervical Nerve, Open Approach
+01X20Z2	1	Transfer Phrenic Nerve to Phrenic Nerve, Open Approach
+01X24Z1	1	Transfer Phrenic Nerve to Cervical Nerve, Percutaneous Endoscopic Approach
+01X24Z2	1	Transfer Phrenic Nerve to Phrenic Nerve, Percutaneous Endoscopic Approach
+01X40Z4	1	Transfer Ulnar Nerve to Ulnar Nerve, Open Approach
+01X40Z5	1	Transfer Ulnar Nerve to Median Nerve, Open Approach
+01X40Z6	1	Transfer Ulnar Nerve to Radial Nerve, Open Approach
+01X44Z4	1	Transfer Ulnar Nerve to Ulnar Nerve, Percutaneous Endoscopic Approach
+01X44Z5	1	Transfer Ulnar Nerve to Median Nerve, Percutaneous Endoscopic Approach
+01X44Z6	1	Transfer Ulnar Nerve to Radial Nerve, Percutaneous Endoscopic Approach
+01X50Z4	1	Transfer Median Nerve to Ulnar Nerve, Open Approach
+01X50Z5	1	Transfer Median Nerve to Median Nerve, Open Approach
+01X50Z6	1	Transfer Median Nerve to Radial Nerve, Open Approach
+01X54Z4	1	Transfer Median Nerve to Ulnar Nerve, Percutaneous Endoscopic Approach
+01X54Z5	1	Transfer Median Nerve to Median Nerve, Percutaneous Endoscopic Approach
+01X54Z6	1	Transfer Median Nerve to Radial Nerve, Percutaneous Endoscopic Approach
+01X60Z4	1	Transfer Radial Nerve to Ulnar Nerve, Open Approach
+01X60Z5	1	Transfer Radial Nerve to Median Nerve, Open Approach
+01X60Z6	1	Transfer Radial Nerve to Radial Nerve, Open Approach
+01X64Z4	1	Transfer Radial Nerve to Ulnar Nerve, Percutaneous Endoscopic Approach
+01X64Z5	1	Transfer Radial Nerve to Median Nerve, Percutaneous Endoscopic Approach
+01X64Z6	1	Transfer Radial Nerve to Radial Nerve, Percutaneous Endoscopic Approach
+01X80Z8	1	Transfer Thoracic Nerve to Thoracic Nerve, Open Approach
+01X84Z8	1	Transfer Thoracic Nerve to Thoracic Nerve, Percutaneous Endoscopic Approach
+01XB0ZB	1	Transfer Lumbar Nerve to Lumbar Nerve, Open Approach
+01XB0ZC	1	Transfer Lumbar Nerve to Perineal Nerve, Open Approach
+01XB4ZB	1	Transfer Lumbar Nerve to Lumbar Nerve, Percutaneous Endoscopic Approach
+01XB4ZC	1	Transfer Lumbar Nerve to Perineal Nerve, Percutaneous Endoscopic Approach
+01XC0ZB	1	Transfer Pudendal Nerve to Lumbar Nerve, Open Approach
+01XC0ZC	1	Transfer Pudendal Nerve to Perineal Nerve, Open Approach
+01XC4ZB	1	Transfer Pudendal Nerve to Lumbar Nerve, Percutaneous Endoscopic Approach
+01XC4ZC	1	Transfer Pudendal Nerve to Perineal Nerve, Percutaneous Endoscopic Approach
+01XD0ZD	1	Transfer Femoral Nerve to Femoral Nerve, Open Approach
+01XD0ZF	1	Transfer Femoral Nerve to Sciatic Nerve, Open Approach
+01XD0ZG	1	Transfer Femoral Nerve to Tibial Nerve, Open Approach
+01XD0ZH	1	Transfer Femoral Nerve to Peroneal Nerve, Open Approach
+01XD4ZD	1	Transfer Femoral Nerve to Femoral Nerve, Percutaneous Endoscopic Approach
+01XD4ZF	1	Transfer Femoral Nerve to Sciatic Nerve, Percutaneous Endoscopic Approach
+01XD4ZG	1	Transfer Femoral Nerve to Tibial Nerve, Percutaneous Endoscopic Approach
+01XD4ZH	1	Transfer Femoral Nerve to Peroneal Nerve, Percutaneous Endoscopic Approach
+01XF0ZD	1	Transfer Sciatic Nerve to Femoral Nerve, Open Approach
+01XF0ZF	1	Transfer Sciatic Nerve to Sciatic Nerve, Open Approach
+01XF0ZG	1	Transfer Sciatic Nerve to Tibial Nerve, Open Approach
+01XF0ZH	1	Transfer Sciatic Nerve to Peroneal Nerve, Open Approach
+01XF4ZD	1	Transfer Sciatic Nerve to Femoral Nerve, Percutaneous Endoscopic Approach
+01XF4ZF	1	Transfer Sciatic Nerve to Sciatic Nerve, Percutaneous Endoscopic Approach
+01XF4ZG	1	Transfer Sciatic Nerve to Tibial Nerve, Percutaneous Endoscopic Approach
+01XF4ZH	1	Transfer Sciatic Nerve to Peroneal Nerve, Percutaneous Endoscopic Approach
+01XG0ZD	1	Transfer Tibial Nerve to Femoral Nerve, Open Approach
+01XG0ZF	1	Transfer Tibial Nerve to Sciatic Nerve, Open Approach
+01XG0ZG	1	Transfer Tibial Nerve to Tibial Nerve, Open Approach
+01XG0ZH	1	Transfer Tibial Nerve to Peroneal Nerve, Open Approach
+01XG4ZD	1	Transfer Tibial Nerve to Femoral Nerve, Percutaneous Endoscopic Approach
+01XG4ZF	1	Transfer Tibial Nerve to Sciatic Nerve, Percutaneous Endoscopic Approach
+01XG4ZG	1	Transfer Tibial Nerve to Tibial Nerve, Percutaneous Endoscopic Approach
+01XG4ZH	1	Transfer Tibial Nerve to Peroneal Nerve, Percutaneous Endoscopic Approach
+01XH0ZD	1	Transfer Peroneal Nerve to Femoral Nerve, Open Approach
+01XH0ZF	1	Transfer Peroneal Nerve to Sciatic Nerve, Open Approach
+01XH0ZG	1	Transfer Peroneal Nerve to Tibial Nerve, Open Approach
+01XH0ZH	1	Transfer Peroneal Nerve to Peroneal Nerve, Open Approach
+01XH4ZD	1	Transfer Peroneal Nerve to Femoral Nerve, Percutaneous Endoscopic Approach
+01XH4ZF	1	Transfer Peroneal Nerve to Sciatic Nerve, Percutaneous Endoscopic Approach
+01XH4ZG	1	Transfer Peroneal Nerve to Tibial Nerve, Percutaneous Endoscopic Approach
+01XH4ZH	1	Transfer Peroneal Nerve to Peroneal Nerve, Percutaneous Endoscopic Approach

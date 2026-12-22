@@ -1,0 +1,66 @@
+HZ2	0	Substance Abuse Treatment, Detoxification Services
+HZ2ZZZZ	1	Detoxification Services for Substance Abuse Treatment
+HZ3	0	Substance Abuse Treatment, Individual Counseling
+HZ30ZZZ	1	Individual Counseling for Substance Abuse Treatment, Cognitive
+HZ31ZZZ	1	Individual Counseling for Substance Abuse Treatment, Behavioral
+HZ32ZZZ	1	Individual Counseling for Substance Abuse Treatment, Cognitive-Behavioral
+HZ33ZZZ	1	Individual Counseling for Substance Abuse Treatment, 12-Step
+HZ34ZZZ	1	Individual Counseling for Substance Abuse Treatment, Interpersonal
+HZ35ZZZ	1	Individual Counseling for Substance Abuse Treatment, Vocational
+HZ36ZZZ	1	Individual Counseling for Substance Abuse Treatment, Psychoeducation
+HZ37ZZZ	1	Individual Counseling for Substance Abuse Treatment, Motivational Enhancement
+HZ38ZZZ	1	Individual Counseling for Substance Abuse Treatment, Confrontational
+HZ39ZZZ	1	Individual Counseling for Substance Abuse Treatment, Continuing Care
+HZ3BZZZ	1	Individual Counseling for Substance Abuse Treatment, Spiritual
+HZ3CZZZ	1	Individual Counseling for Substance Abuse Treatment, Pre/Post-Test Infectious Disease
+HZ4	0	Substance Abuse Treatment, Group Counseling
+HZ40ZZZ	1	Group Counseling for Substance Abuse Treatment, Cognitive
+HZ41ZZZ	1	Group Counseling for Substance Abuse Treatment, Behavioral
+HZ42ZZZ	1	Group Counseling for Substance Abuse Treatment, Cognitive-Behavioral
+HZ43ZZZ	1	Group Counseling for Substance Abuse Treatment, 12-Step
+HZ44ZZZ	1	Group Counseling for Substance Abuse Treatment, Interpersonal
+HZ45ZZZ	1	Group Counseling for Substance Abuse Treatment, Vocational
+HZ46ZZZ	1	Group Counseling for Substance Abuse Treatment, Psychoeducation
+HZ47ZZZ	1	Group Counseling for Substance Abuse Treatment, Motivational Enhancement
+HZ48ZZZ	1	Group Counseling for Substance Abuse Treatment, Confrontational
+HZ49ZZZ	1	Group Counseling for Substance Abuse Treatment, Continuing Care
+HZ4BZZZ	1	Group Counseling for Substance Abuse Treatment, Spiritual
+HZ4CZZZ	1	Group Counseling for Substance Abuse Treatment, Pre/Post-Test Infectious Disease
+HZ5	0	Substance Abuse Treatment, Individual Psychotherapy
+HZ50ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Cognitive
+HZ51ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Behavioral
+HZ52ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Cognitive-Behavioral
+HZ53ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, 12-Step
+HZ54ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Interpersonal
+HZ55ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Interactive
+HZ56ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Psychoeducation
+HZ57ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Motivational Enhancement
+HZ58ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Confrontational
+HZ59ZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Supportive
+HZ5BZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Psychoanalysis
+HZ5CZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Psychodynamic
+HZ5DZZZ	1	Individual Psychotherapy for Substance Abuse Treatment, Psychophysiological
+HZ6	0	Substance Abuse Treatment, Family Counseling
+HZ63ZZZ	1	Family Counseling for Substance Abuse Treatment
+HZ8	0	Substance Abuse Treatment, Medication Management
+HZ80ZZZ	1	Medication Management for Substance Abuse Treatment, Nicotine Replacement
+HZ81ZZZ	1	Medication Management for Substance Abuse Treatment, Methadone Maintenance
+HZ82ZZZ	1	Medication Management for Substance Abuse Treatment, Levo-alpha-acetyl-methadol (LAAM)
+HZ83ZZZ	1	Medication Management for Substance Abuse Treatment, Antabuse
+HZ84ZZZ	1	Medication Management for Substance Abuse Treatment, Naltrexone
+HZ85ZZZ	1	Medication Management for Substance Abuse Treatment, Naloxone
+HZ86ZZZ	1	Medication Management for Substance Abuse Treatment, Clonidine
+HZ87ZZZ	1	Medication Management for Substance Abuse Treatment, Bupropion
+HZ88ZZZ	1	Medication Management for Substance Abuse Treatment, Psychiatric Medication
+HZ89ZZZ	1	Medication Management for Substance Abuse Treatment, Other Replacement Medication
+HZ9	0	Substance Abuse Treatment, Pharmacotherapy
+HZ90ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Nicotine Replacement
+HZ91ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Methadone Maintenance
+HZ92ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Levo-alpha-acetyl-methadol (LAAM)
+HZ93ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Antabuse
+HZ94ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Naltrexone
+HZ95ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Naloxone
+HZ96ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Clonidine
+HZ97ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Bupropion
+HZ98ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Psychiatric Medication
+HZ99ZZZ	1	Pharmacotherapy for Substance Abuse Treatment, Other Replacement Medication

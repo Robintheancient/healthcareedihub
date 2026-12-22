@@ -1,0 +1,2192 @@
+090	0	Ear, Nose, Sinus, Alteration
+090007Z	1	Alteration of Right External Ear with Autologous Tissue Substitute, Open Approach
+09000JZ	1	Alteration of Right External Ear with Synthetic Substitute, Open Approach
+09000KZ	1	Alteration of Right External Ear with Nonautologous Tissue Substitute, Open Approach
+09000ZZ	1	Alteration of Right External Ear, Open Approach
+090037Z	1	Alteration of Right External Ear with Autologous Tissue Substitute, Percutaneous Approach
+09003JZ	1	Alteration of Right External Ear with Synthetic Substitute, Percutaneous Approach
+09003KZ	1	Alteration of Right External Ear with Nonautologous Tissue Substitute, Percutaneous Approach
+09003ZZ	1	Alteration of Right External Ear, Percutaneous Approach
+090047Z	1	Alteration of Right External Ear with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09004JZ	1	Alteration of Right External Ear with Synthetic Substitute, Percutaneous Endoscopic Approach
+09004KZ	1	Alteration of Right External Ear with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09004ZZ	1	Alteration of Right External Ear, Percutaneous Endoscopic Approach
+0900X7Z	1	Alteration of Right External Ear with Autologous Tissue Substitute, External Approach
+0900XJZ	1	Alteration of Right External Ear with Synthetic Substitute, External Approach
+0900XKZ	1	Alteration of Right External Ear with Nonautologous Tissue Substitute, External Approach
+0900XZZ	1	Alteration of Right External Ear, External Approach
+090107Z	1	Alteration of Left External Ear with Autologous Tissue Substitute, Open Approach
+09010JZ	1	Alteration of Left External Ear with Synthetic Substitute, Open Approach
+09010KZ	1	Alteration of Left External Ear with Nonautologous Tissue Substitute, Open Approach
+09010ZZ	1	Alteration of Left External Ear, Open Approach
+090137Z	1	Alteration of Left External Ear with Autologous Tissue Substitute, Percutaneous Approach
+09013JZ	1	Alteration of Left External Ear with Synthetic Substitute, Percutaneous Approach
+09013KZ	1	Alteration of Left External Ear with Nonautologous Tissue Substitute, Percutaneous Approach
+09013ZZ	1	Alteration of Left External Ear, Percutaneous Approach
+090147Z	1	Alteration of Left External Ear with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09014JZ	1	Alteration of Left External Ear with Synthetic Substitute, Percutaneous Endoscopic Approach
+09014KZ	1	Alteration of Left External Ear with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09014ZZ	1	Alteration of Left External Ear, Percutaneous Endoscopic Approach
+0901X7Z	1	Alteration of Left External Ear with Autologous Tissue Substitute, External Approach
+0901XJZ	1	Alteration of Left External Ear with Synthetic Substitute, External Approach
+0901XKZ	1	Alteration of Left External Ear with Nonautologous Tissue Substitute, External Approach
+0901XZZ	1	Alteration of Left External Ear, External Approach
+090207Z	1	Alteration of Bilateral External Ear with Autologous Tissue Substitute, Open Approach
+09020JZ	1	Alteration of Bilateral External Ear with Synthetic Substitute, Open Approach
+09020KZ	1	Alteration of Bilateral External Ear with Nonautologous Tissue Substitute, Open Approach
+09020ZZ	1	Alteration of Bilateral External Ear, Open Approach
+090237Z	1	Alteration of Bilateral External Ear with Autologous Tissue Substitute, Percutaneous Approach
+09023JZ	1	Alteration of Bilateral External Ear with Synthetic Substitute, Percutaneous Approach
+09023KZ	1	Alteration of Bilateral External Ear with Nonautologous Tissue Substitute, Percutaneous Approach
+09023ZZ	1	Alteration of Bilateral External Ear, Percutaneous Approach
+090247Z	1	Alteration of Bilateral External Ear with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09024JZ	1	Alteration of Bilateral External Ear with Synthetic Substitute, Percutaneous Endoscopic Approach
+09024KZ	1	Alteration of Bilateral External Ear with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09024ZZ	1	Alteration of Bilateral External Ear, Percutaneous Endoscopic Approach
+0902X7Z	1	Alteration of Bilateral External Ear with Autologous Tissue Substitute, External Approach
+0902XJZ	1	Alteration of Bilateral External Ear with Synthetic Substitute, External Approach
+0902XKZ	1	Alteration of Bilateral External Ear with Nonautologous Tissue Substitute, External Approach
+0902XZZ	1	Alteration of Bilateral External Ear, External Approach
+090K07Z	1	Alteration of Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, Open Approach
+090K0JZ	1	Alteration of Nasal Mucosa and Soft Tissue with Synthetic Substitute, Open Approach
+090K0KZ	1	Alteration of Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, Open Approach
+090K0ZZ	1	Alteration of Nasal Mucosa and Soft Tissue, Open Approach
+090K37Z	1	Alteration of Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, Percutaneous Approach
+090K3JZ	1	Alteration of Nasal Mucosa and Soft Tissue with Synthetic Substitute, Percutaneous Approach
+090K3KZ	1	Alteration of Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, Percutaneous Approach
+090K3ZZ	1	Alteration of Nasal Mucosa and Soft Tissue, Percutaneous Approach
+090K47Z	1	Alteration of Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+090K4JZ	1	Alteration of Nasal Mucosa and Soft Tissue with Synthetic Substitute, Percutaneous Endoscopic Approach
+090K4KZ	1	Alteration of Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+090K4ZZ	1	Alteration of Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+090KX7Z	1	Alteration of Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, External Approach
+090KXJZ	1	Alteration of Nasal Mucosa and Soft Tissue with Synthetic Substitute, External Approach
+090KXKZ	1	Alteration of Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, External Approach
+090KXZZ	1	Alteration of Nasal Mucosa and Soft Tissue, External Approach
+091	0	Ear, Nose, Sinus, Bypass
+091D070	1	Bypass Right Inner Ear to Endolymphatic with Autologous Tissue Substitute, Open Approach
+091D0J0	1	Bypass Right Inner Ear to Endolymphatic with Synthetic Substitute, Open Approach
+091D0K0	1	Bypass Right Inner Ear to Endolymphatic with Nonautologous Tissue Substitute, Open Approach
+091D0Z0	1	Bypass Right Inner Ear to Endolymphatic, Open Approach
+091E070	1	Bypass Left Inner Ear to Endolymphatic with Autologous Tissue Substitute, Open Approach
+091E0J0	1	Bypass Left Inner Ear to Endolymphatic with Synthetic Substitute, Open Approach
+091E0K0	1	Bypass Left Inner Ear to Endolymphatic with Nonautologous Tissue Substitute, Open Approach
+091E0Z0	1	Bypass Left Inner Ear to Endolymphatic, Open Approach
+092	0	Ear, Nose, Sinus, Change
+092HX0Z	1	Change Drainage Device in Right Ear, External Approach
+092HXYZ	1	Change Other Device in Right Ear, External Approach
+092JX0Z	1	Change Drainage Device in Left Ear, External Approach
+092JXYZ	1	Change Other Device in Left Ear, External Approach
+092KX0Z	1	Change Drainage Device in Nasal Mucosa and Soft Tissue, External Approach
+092KXYZ	1	Change Other Device in Nasal Mucosa and Soft Tissue, External Approach
+092YX0Z	1	Change Drainage Device in Sinus, External Approach
+092YXYZ	1	Change Other Device in Sinus, External Approach
+093	0	Ear, Nose, Sinus, Control
+093K7ZZ	1	Control Bleeding in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+093K8ZZ	1	Control Bleeding in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+095	0	Ear, Nose, Sinus, Destruction
+09500ZZ	1	Destruction of Right External Ear, Open Approach
+09503ZZ	1	Destruction of Right External Ear, Percutaneous Approach
+09504ZZ	1	Destruction of Right External Ear, Percutaneous Endoscopic Approach
+0950XZZ	1	Destruction of Right External Ear, External Approach
+09510ZZ	1	Destruction of Left External Ear, Open Approach
+09513ZZ	1	Destruction of Left External Ear, Percutaneous Approach
+09514ZZ	1	Destruction of Left External Ear, Percutaneous Endoscopic Approach
+0951XZZ	1	Destruction of Left External Ear, External Approach
+09530ZZ	1	Destruction of Right External Auditory Canal, Open Approach
+09533ZZ	1	Destruction of Right External Auditory Canal, Percutaneous Approach
+09534ZZ	1	Destruction of Right External Auditory Canal, Percutaneous Endoscopic Approach
+09537ZZ	1	Destruction of Right External Auditory Canal, Via Natural or Artificial Opening
+09538ZZ	1	Destruction of Right External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+0953XZZ	1	Destruction of Right External Auditory Canal, External Approach
+09540ZZ	1	Destruction of Left External Auditory Canal, Open Approach
+09543ZZ	1	Destruction of Left External Auditory Canal, Percutaneous Approach
+09544ZZ	1	Destruction of Left External Auditory Canal, Percutaneous Endoscopic Approach
+09547ZZ	1	Destruction of Left External Auditory Canal, Via Natural or Artificial Opening
+09548ZZ	1	Destruction of Left External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+0954XZZ	1	Destruction of Left External Auditory Canal, External Approach
+09550ZZ	1	Destruction of Right Middle Ear, Open Approach
+09558ZZ	1	Destruction of Right Middle Ear, Via Natural or Artificial Opening Endoscopic
+09560ZZ	1	Destruction of Left Middle Ear, Open Approach
+09568ZZ	1	Destruction of Left Middle Ear, Via Natural or Artificial Opening Endoscopic
+09570ZZ	1	Destruction of Right Tympanic Membrane, Open Approach
+09573ZZ	1	Destruction of Right Tympanic Membrane, Percutaneous Approach
+09574ZZ	1	Destruction of Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09577ZZ	1	Destruction of Right Tympanic Membrane, Via Natural or Artificial Opening
+09578ZZ	1	Destruction of Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09580ZZ	1	Destruction of Left Tympanic Membrane, Open Approach
+09583ZZ	1	Destruction of Left Tympanic Membrane, Percutaneous Approach
+09584ZZ	1	Destruction of Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09587ZZ	1	Destruction of Left Tympanic Membrane, Via Natural or Artificial Opening
+09588ZZ	1	Destruction of Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09590ZZ	1	Destruction of Right Auditory Ossicle, Open Approach
+09598ZZ	1	Destruction of Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+095A0ZZ	1	Destruction of Left Auditory Ossicle, Open Approach
+095A8ZZ	1	Destruction of Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+095B0ZZ	1	Destruction of Right Mastoid Sinus, Open Approach
+095B3ZZ	1	Destruction of Right Mastoid Sinus, Percutaneous Approach
+095B4ZZ	1	Destruction of Right Mastoid Sinus, Percutaneous Endoscopic Approach
+095B8ZZ	1	Destruction of Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+095C0ZZ	1	Destruction of Left Mastoid Sinus, Open Approach
+095C3ZZ	1	Destruction of Left Mastoid Sinus, Percutaneous Approach
+095C4ZZ	1	Destruction of Left Mastoid Sinus, Percutaneous Endoscopic Approach
+095C8ZZ	1	Destruction of Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+095D0ZZ	1	Destruction of Right Inner Ear, Open Approach
+095D8ZZ	1	Destruction of Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+095E0ZZ	1	Destruction of Left Inner Ear, Open Approach
+095E8ZZ	1	Destruction of Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+095F0ZZ	1	Destruction of Right Eustachian Tube, Open Approach
+095F3ZZ	1	Destruction of Right Eustachian Tube, Percutaneous Approach
+095F4ZZ	1	Destruction of Right Eustachian Tube, Percutaneous Endoscopic Approach
+095F7ZZ	1	Destruction of Right Eustachian Tube, Via Natural or Artificial Opening
+095F8ZZ	1	Destruction of Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+095G0ZZ	1	Destruction of Left Eustachian Tube, Open Approach
+095G3ZZ	1	Destruction of Left Eustachian Tube, Percutaneous Approach
+095G4ZZ	1	Destruction of Left Eustachian Tube, Percutaneous Endoscopic Approach
+095G7ZZ	1	Destruction of Left Eustachian Tube, Via Natural or Artificial Opening
+095G8ZZ	1	Destruction of Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+095K0ZZ	1	Destruction of Nasal Mucosa and Soft Tissue, Open Approach
+095K3ZZ	1	Destruction of Nasal Mucosa and Soft Tissue, Percutaneous Approach
+095K4ZZ	1	Destruction of Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+095K8ZZ	1	Destruction of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+095KXZZ	1	Destruction of Nasal Mucosa and Soft Tissue, External Approach
+095L0ZZ	1	Destruction of Nasal Turbinate, Open Approach
+095L3ZZ	1	Destruction of Nasal Turbinate, Percutaneous Approach
+095L4ZZ	1	Destruction of Nasal Turbinate, Percutaneous Endoscopic Approach
+095L7ZZ	1	Destruction of Nasal Turbinate, Via Natural or Artificial Opening
+095L8ZZ	1	Destruction of Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+095M0ZZ	1	Destruction of Nasal Septum, Open Approach
+095M3ZZ	1	Destruction of Nasal Septum, Percutaneous Approach
+095M4ZZ	1	Destruction of Nasal Septum, Percutaneous Endoscopic Approach
+095M8ZZ	1	Destruction of Nasal Septum, Via Natural or Artificial Opening Endoscopic
+095N0ZZ	1	Destruction of Nasopharynx, Open Approach
+095N3ZZ	1	Destruction of Nasopharynx, Percutaneous Approach
+095N4ZZ	1	Destruction of Nasopharynx, Percutaneous Endoscopic Approach
+095N7ZZ	1	Destruction of Nasopharynx, Via Natural or Artificial Opening
+095N8ZZ	1	Destruction of Nasopharynx, Via Natural or Artificial Opening Endoscopic
+095P0ZZ	1	Destruction of Accessory Sinus, Open Approach
+095P3ZZ	1	Destruction of Accessory Sinus, Percutaneous Approach
+095P4ZZ	1	Destruction of Accessory Sinus, Percutaneous Endoscopic Approach
+095P8ZZ	1	Destruction of Accessory Sinus, Via Natural or Artificial Opening Endoscopic
+095Q0ZZ	1	Destruction of Right Maxillary Sinus, Open Approach
+095Q3ZZ	1	Destruction of Right Maxillary Sinus, Percutaneous Approach
+095Q4ZZ	1	Destruction of Right Maxillary Sinus, Percutaneous Endoscopic Approach
+095Q8ZZ	1	Destruction of Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+095R0ZZ	1	Destruction of Left Maxillary Sinus, Open Approach
+095R3ZZ	1	Destruction of Left Maxillary Sinus, Percutaneous Approach
+095R4ZZ	1	Destruction of Left Maxillary Sinus, Percutaneous Endoscopic Approach
+095R8ZZ	1	Destruction of Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+095S0ZZ	1	Destruction of Right Frontal Sinus, Open Approach
+095S3ZZ	1	Destruction of Right Frontal Sinus, Percutaneous Approach
+095S4ZZ	1	Destruction of Right Frontal Sinus, Percutaneous Endoscopic Approach
+095S8ZZ	1	Destruction of Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+095T0ZZ	1	Destruction of Left Frontal Sinus, Open Approach
+095T3ZZ	1	Destruction of Left Frontal Sinus, Percutaneous Approach
+095T4ZZ	1	Destruction of Left Frontal Sinus, Percutaneous Endoscopic Approach
+095T8ZZ	1	Destruction of Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+095U0ZZ	1	Destruction of Right Ethmoid Sinus, Open Approach
+095U3ZZ	1	Destruction of Right Ethmoid Sinus, Percutaneous Approach
+095U4ZZ	1	Destruction of Right Ethmoid Sinus, Percutaneous Endoscopic Approach
+095U8ZZ	1	Destruction of Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+095V0ZZ	1	Destruction of Left Ethmoid Sinus, Open Approach
+095V3ZZ	1	Destruction of Left Ethmoid Sinus, Percutaneous Approach
+095V4ZZ	1	Destruction of Left Ethmoid Sinus, Percutaneous Endoscopic Approach
+095V8ZZ	1	Destruction of Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+095W0ZZ	1	Destruction of Right Sphenoid Sinus, Open Approach
+095W3ZZ	1	Destruction of Right Sphenoid Sinus, Percutaneous Approach
+095W4ZZ	1	Destruction of Right Sphenoid Sinus, Percutaneous Endoscopic Approach
+095W8ZZ	1	Destruction of Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+095X0ZZ	1	Destruction of Left Sphenoid Sinus, Open Approach
+095X3ZZ	1	Destruction of Left Sphenoid Sinus, Percutaneous Approach
+095X4ZZ	1	Destruction of Left Sphenoid Sinus, Percutaneous Endoscopic Approach
+095X8ZZ	1	Destruction of Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+097	0	Ear, Nose, Sinus, Dilation
+097F0DZ	1	Dilation of Right Eustachian Tube with Intraluminal Device, Open Approach
+097F0ZZ	1	Dilation of Right Eustachian Tube, Open Approach
+097F3ZZ	1	Dilation of Right Eustachian Tube, Percutaneous Approach
+097F4ZZ	1	Dilation of Right Eustachian Tube, Percutaneous Endoscopic Approach
+097F7DZ	1	Dilation of Right Eustachian Tube with Intraluminal Device, Via Natural or Artificial Opening
+097F7ZZ	1	Dilation of Right Eustachian Tube, Via Natural or Artificial Opening
+097F8DZ	1	Dilation of Right Eustachian Tube with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+097F8ZZ	1	Dilation of Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+097G0DZ	1	Dilation of Left Eustachian Tube with Intraluminal Device, Open Approach
+097G0ZZ	1	Dilation of Left Eustachian Tube, Open Approach
+097G3ZZ	1	Dilation of Left Eustachian Tube, Percutaneous Approach
+097G4ZZ	1	Dilation of Left Eustachian Tube, Percutaneous Endoscopic Approach
+097G7DZ	1	Dilation of Left Eustachian Tube with Intraluminal Device, Via Natural or Artificial Opening
+097G7ZZ	1	Dilation of Left Eustachian Tube, Via Natural or Artificial Opening
+097G8DZ	1	Dilation of Left Eustachian Tube with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+097G8ZZ	1	Dilation of Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+097N0ZZ	1	Dilation of Nasopharynx, Open Approach
+097N7ZZ	1	Dilation of Nasopharynx, Via Natural or Artificial Opening
+097N8ZZ	1	Dilation of Nasopharynx, Via Natural or Artificial Opening Endoscopic
+098	0	Ear, Nose, Sinus, Division
+098L0ZZ	1	Division of Nasal Turbinate, Open Approach
+098L3ZZ	1	Division of Nasal Turbinate, Percutaneous Approach
+098L4ZZ	1	Division of Nasal Turbinate, Percutaneous Endoscopic Approach
+098L7ZZ	1	Division of Nasal Turbinate, Via Natural or Artificial Opening
+098L8ZZ	1	Division of Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+099	0	Ear, Nose, Sinus, Drainage
+099000Z	1	Drainage of Right External Ear with Drainage Device, Open Approach
+09900ZX	1	Drainage of Right External Ear, Open Approach, Diagnostic
+09900ZZ	1	Drainage of Right External Ear, Open Approach
+099030Z	1	Drainage of Right External Ear with Drainage Device, Percutaneous Approach
+09903ZX	1	Drainage of Right External Ear, Percutaneous Approach, Diagnostic
+09903ZZ	1	Drainage of Right External Ear, Percutaneous Approach
+099040Z	1	Drainage of Right External Ear with Drainage Device, Percutaneous Endoscopic Approach
+09904ZX	1	Drainage of Right External Ear, Percutaneous Endoscopic Approach, Diagnostic
+09904ZZ	1	Drainage of Right External Ear, Percutaneous Endoscopic Approach
+0990X0Z	1	Drainage of Right External Ear with Drainage Device, External Approach
+0990XZX	1	Drainage of Right External Ear, External Approach, Diagnostic
+0990XZZ	1	Drainage of Right External Ear, External Approach
+099100Z	1	Drainage of Left External Ear with Drainage Device, Open Approach
+09910ZX	1	Drainage of Left External Ear, Open Approach, Diagnostic
+09910ZZ	1	Drainage of Left External Ear, Open Approach
+099130Z	1	Drainage of Left External Ear with Drainage Device, Percutaneous Approach
+09913ZX	1	Drainage of Left External Ear, Percutaneous Approach, Diagnostic
+09913ZZ	1	Drainage of Left External Ear, Percutaneous Approach
+099140Z	1	Drainage of Left External Ear with Drainage Device, Percutaneous Endoscopic Approach
+09914ZX	1	Drainage of Left External Ear, Percutaneous Endoscopic Approach, Diagnostic
+09914ZZ	1	Drainage of Left External Ear, Percutaneous Endoscopic Approach
+0991X0Z	1	Drainage of Left External Ear with Drainage Device, External Approach
+0991XZX	1	Drainage of Left External Ear, External Approach, Diagnostic
+0991XZZ	1	Drainage of Left External Ear, External Approach
+099300Z	1	Drainage of Right External Auditory Canal with Drainage Device, Open Approach
+09930ZX	1	Drainage of Right External Auditory Canal, Open Approach, Diagnostic
+09930ZZ	1	Drainage of Right External Auditory Canal, Open Approach
+099330Z	1	Drainage of Right External Auditory Canal with Drainage Device, Percutaneous Approach
+09933ZX	1	Drainage of Right External Auditory Canal, Percutaneous Approach, Diagnostic
+09933ZZ	1	Drainage of Right External Auditory Canal, Percutaneous Approach
+099340Z	1	Drainage of Right External Auditory Canal with Drainage Device, Percutaneous Endoscopic Approach
+09934ZX	1	Drainage of Right External Auditory Canal, Percutaneous Endoscopic Approach, Diagnostic
+09934ZZ	1	Drainage of Right External Auditory Canal, Percutaneous Endoscopic Approach
+099370Z	1	Drainage of Right External Auditory Canal with Drainage Device, Via Natural or Artificial Opening
+09937ZX	1	Drainage of Right External Auditory Canal, Via Natural or Artificial Opening, Diagnostic
+09937ZZ	1	Drainage of Right External Auditory Canal, Via Natural or Artificial Opening
+099380Z	1	Drainage of Right External Auditory Canal with Drainage Device, Via Natural or Artificial Opening Endoscopic
+09938ZX	1	Drainage of Right External Auditory Canal, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09938ZZ	1	Drainage of Right External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+0993X0Z	1	Drainage of Right External Auditory Canal with Drainage Device, External Approach
+0993XZX	1	Drainage of Right External Auditory Canal, External Approach, Diagnostic
+0993XZZ	1	Drainage of Right External Auditory Canal, External Approach
+099400Z	1	Drainage of Left External Auditory Canal with Drainage Device, Open Approach
+09940ZX	1	Drainage of Left External Auditory Canal, Open Approach, Diagnostic
+09940ZZ	1	Drainage of Left External Auditory Canal, Open Approach
+099430Z	1	Drainage of Left External Auditory Canal with Drainage Device, Percutaneous Approach
+09943ZX	1	Drainage of Left External Auditory Canal, Percutaneous Approach, Diagnostic
+09943ZZ	1	Drainage of Left External Auditory Canal, Percutaneous Approach
+099440Z	1	Drainage of Left External Auditory Canal with Drainage Device, Percutaneous Endoscopic Approach
+09944ZX	1	Drainage of Left External Auditory Canal, Percutaneous Endoscopic Approach, Diagnostic
+09944ZZ	1	Drainage of Left External Auditory Canal, Percutaneous Endoscopic Approach
+099470Z	1	Drainage of Left External Auditory Canal with Drainage Device, Via Natural or Artificial Opening
+09947ZX	1	Drainage of Left External Auditory Canal, Via Natural or Artificial Opening, Diagnostic
+09947ZZ	1	Drainage of Left External Auditory Canal, Via Natural or Artificial Opening
+099480Z	1	Drainage of Left External Auditory Canal with Drainage Device, Via Natural or Artificial Opening Endoscopic
+09948ZX	1	Drainage of Left External Auditory Canal, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09948ZZ	1	Drainage of Left External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+0994X0Z	1	Drainage of Left External Auditory Canal with Drainage Device, External Approach
+0994XZX	1	Drainage of Left External Auditory Canal, External Approach, Diagnostic
+0994XZZ	1	Drainage of Left External Auditory Canal, External Approach
+099500Z	1	Drainage of Right Middle Ear with Drainage Device, Open Approach
+09950ZX	1	Drainage of Right Middle Ear, Open Approach, Diagnostic
+09950ZZ	1	Drainage of Right Middle Ear, Open Approach
+099570Z	1	Drainage of Right Middle Ear with Drainage Device, Via Natural or Artificial Opening
+09957ZX	1	Drainage of Right Middle Ear, Via Natural or Artificial Opening, Diagnostic
+09957ZZ	1	Drainage of Right Middle Ear, Via Natural or Artificial Opening
+099580Z	1	Drainage of Right Middle Ear with Drainage Device, Via Natural or Artificial Opening Endoscopic
+09958ZX	1	Drainage of Right Middle Ear, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09958ZZ	1	Drainage of Right Middle Ear, Via Natural or Artificial Opening Endoscopic
+099600Z	1	Drainage of Left Middle Ear with Drainage Device, Open Approach
+09960ZX	1	Drainage of Left Middle Ear, Open Approach, Diagnostic
+09960ZZ	1	Drainage of Left Middle Ear, Open Approach
+099670Z	1	Drainage of Left Middle Ear with Drainage Device, Via Natural or Artificial Opening
+09967ZX	1	Drainage of Left Middle Ear, Via Natural or Artificial Opening, Diagnostic
+09967ZZ	1	Drainage of Left Middle Ear, Via Natural or Artificial Opening
+099680Z	1	Drainage of Left Middle Ear with Drainage Device, Via Natural or Artificial Opening Endoscopic
+09968ZX	1	Drainage of Left Middle Ear, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09968ZZ	1	Drainage of Left Middle Ear, Via Natural or Artificial Opening Endoscopic
+099700Z	1	Drainage of Right Tympanic Membrane with Drainage Device, Open Approach
+09970ZX	1	Drainage of Right Tympanic Membrane, Open Approach, Diagnostic
+09970ZZ	1	Drainage of Right Tympanic Membrane, Open Approach
+099730Z	1	Drainage of Right Tympanic Membrane with Drainage Device, Percutaneous Approach
+09973ZX	1	Drainage of Right Tympanic Membrane, Percutaneous Approach, Diagnostic
+09973ZZ	1	Drainage of Right Tympanic Membrane, Percutaneous Approach
+099740Z	1	Drainage of Right Tympanic Membrane with Drainage Device, Percutaneous Endoscopic Approach
+09974ZX	1	Drainage of Right Tympanic Membrane, Percutaneous Endoscopic Approach, Diagnostic
+09974ZZ	1	Drainage of Right Tympanic Membrane, Percutaneous Endoscopic Approach
+099770Z	1	Drainage of Right Tympanic Membrane with Drainage Device, Via Natural or Artificial Opening
+09977ZX	1	Drainage of Right Tympanic Membrane, Via Natural or Artificial Opening, Diagnostic
+09977ZZ	1	Drainage of Right Tympanic Membrane, Via Natural or Artificial Opening
+099780Z	1	Drainage of Right Tympanic Membrane with Drainage Device, Via Natural or Artificial Opening Endoscopic
+09978ZX	1	Drainage of Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09978ZZ	1	Drainage of Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+099800Z	1	Drainage of Left Tympanic Membrane with Drainage Device, Open Approach
+09980ZX	1	Drainage of Left Tympanic Membrane, Open Approach, Diagnostic
+09980ZZ	1	Drainage of Left Tympanic Membrane, Open Approach
+099830Z	1	Drainage of Left Tympanic Membrane with Drainage Device, Percutaneous Approach
+09983ZX	1	Drainage of Left Tympanic Membrane, Percutaneous Approach, Diagnostic
+09983ZZ	1	Drainage of Left Tympanic Membrane, Percutaneous Approach
+099840Z	1	Drainage of Left Tympanic Membrane with Drainage Device, Percutaneous Endoscopic Approach
+09984ZX	1	Drainage of Left Tympanic Membrane, Percutaneous Endoscopic Approach, Diagnostic
+09984ZZ	1	Drainage of Left Tympanic Membrane, Percutaneous Endoscopic Approach
+099870Z	1	Drainage of Left Tympanic Membrane with Drainage Device, Via Natural or Artificial Opening
+09987ZX	1	Drainage of Left Tympanic Membrane, Via Natural or Artificial Opening, Diagnostic
+09987ZZ	1	Drainage of Left Tympanic Membrane, Via Natural or Artificial Opening
+099880Z	1	Drainage of Left Tympanic Membrane with Drainage Device, Via Natural or Artificial Opening Endoscopic
+09988ZX	1	Drainage of Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09988ZZ	1	Drainage of Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+099900Z	1	Drainage of Right Auditory Ossicle with Drainage Device, Open Approach
+09990ZX	1	Drainage of Right Auditory Ossicle, Open Approach, Diagnostic
+09990ZZ	1	Drainage of Right Auditory Ossicle, Open Approach
+099970Z	1	Drainage of Right Auditory Ossicle with Drainage Device, Via Natural or Artificial Opening
+09997ZX	1	Drainage of Right Auditory Ossicle, Via Natural or Artificial Opening, Diagnostic
+09997ZZ	1	Drainage of Right Auditory Ossicle, Via Natural or Artificial Opening
+099980Z	1	Drainage of Right Auditory Ossicle with Drainage Device, Via Natural or Artificial Opening Endoscopic
+09998ZX	1	Drainage of Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09998ZZ	1	Drainage of Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+099A00Z	1	Drainage of Left Auditory Ossicle with Drainage Device, Open Approach
+099A0ZX	1	Drainage of Left Auditory Ossicle, Open Approach, Diagnostic
+099A0ZZ	1	Drainage of Left Auditory Ossicle, Open Approach
+099A70Z	1	Drainage of Left Auditory Ossicle with Drainage Device, Via Natural or Artificial Opening
+099A7ZX	1	Drainage of Left Auditory Ossicle, Via Natural or Artificial Opening, Diagnostic
+099A7ZZ	1	Drainage of Left Auditory Ossicle, Via Natural or Artificial Opening
+099A80Z	1	Drainage of Left Auditory Ossicle with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099A8ZX	1	Drainage of Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099A8ZZ	1	Drainage of Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+099B00Z	1	Drainage of Right Mastoid Sinus with Drainage Device, Open Approach
+099B0ZX	1	Drainage of Right Mastoid Sinus, Open Approach, Diagnostic
+099B0ZZ	1	Drainage of Right Mastoid Sinus, Open Approach
+099B30Z	1	Drainage of Right Mastoid Sinus with Drainage Device, Percutaneous Approach
+099B3ZX	1	Drainage of Right Mastoid Sinus, Percutaneous Approach, Diagnostic
+099B3ZZ	1	Drainage of Right Mastoid Sinus, Percutaneous Approach
+099B40Z	1	Drainage of Right Mastoid Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099B4ZX	1	Drainage of Right Mastoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099B4ZZ	1	Drainage of Right Mastoid Sinus, Percutaneous Endoscopic Approach
+099B70Z	1	Drainage of Right Mastoid Sinus with Drainage Device, Via Natural or Artificial Opening
+099B7ZX	1	Drainage of Right Mastoid Sinus, Via Natural or Artificial Opening, Diagnostic
+099B7ZZ	1	Drainage of Right Mastoid Sinus, Via Natural or Artificial Opening
+099B80Z	1	Drainage of Right Mastoid Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099B8ZX	1	Drainage of Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099B8ZZ	1	Drainage of Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+099C00Z	1	Drainage of Left Mastoid Sinus with Drainage Device, Open Approach
+099C0ZX	1	Drainage of Left Mastoid Sinus, Open Approach, Diagnostic
+099C0ZZ	1	Drainage of Left Mastoid Sinus, Open Approach
+099C30Z	1	Drainage of Left Mastoid Sinus with Drainage Device, Percutaneous Approach
+099C3ZX	1	Drainage of Left Mastoid Sinus, Percutaneous Approach, Diagnostic
+099C3ZZ	1	Drainage of Left Mastoid Sinus, Percutaneous Approach
+099C40Z	1	Drainage of Left Mastoid Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099C4ZX	1	Drainage of Left Mastoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099C4ZZ	1	Drainage of Left Mastoid Sinus, Percutaneous Endoscopic Approach
+099C70Z	1	Drainage of Left Mastoid Sinus with Drainage Device, Via Natural or Artificial Opening
+099C7ZX	1	Drainage of Left Mastoid Sinus, Via Natural or Artificial Opening, Diagnostic
+099C7ZZ	1	Drainage of Left Mastoid Sinus, Via Natural or Artificial Opening
+099C80Z	1	Drainage of Left Mastoid Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099C8ZX	1	Drainage of Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099C8ZZ	1	Drainage of Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+099D00Z	1	Drainage of Right Inner Ear with Drainage Device, Open Approach
+099D0ZX	1	Drainage of Right Inner Ear, Open Approach, Diagnostic
+099D0ZZ	1	Drainage of Right Inner Ear, Open Approach
+099D70Z	1	Drainage of Right Inner Ear with Drainage Device, Via Natural or Artificial Opening
+099D7ZX	1	Drainage of Right Inner Ear, Via Natural or Artificial Opening, Diagnostic
+099D7ZZ	1	Drainage of Right Inner Ear, Via Natural or Artificial Opening
+099D80Z	1	Drainage of Right Inner Ear with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099D8ZX	1	Drainage of Right Inner Ear, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099D8ZZ	1	Drainage of Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+099E00Z	1	Drainage of Left Inner Ear with Drainage Device, Open Approach
+099E0ZX	1	Drainage of Left Inner Ear, Open Approach, Diagnostic
+099E0ZZ	1	Drainage of Left Inner Ear, Open Approach
+099E70Z	1	Drainage of Left Inner Ear with Drainage Device, Via Natural or Artificial Opening
+099E7ZX	1	Drainage of Left Inner Ear, Via Natural or Artificial Opening, Diagnostic
+099E7ZZ	1	Drainage of Left Inner Ear, Via Natural or Artificial Opening
+099E80Z	1	Drainage of Left Inner Ear with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099E8ZX	1	Drainage of Left Inner Ear, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099E8ZZ	1	Drainage of Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+099F00Z	1	Drainage of Right Eustachian Tube with Drainage Device, Open Approach
+099F0ZX	1	Drainage of Right Eustachian Tube, Open Approach, Diagnostic
+099F0ZZ	1	Drainage of Right Eustachian Tube, Open Approach
+099F30Z	1	Drainage of Right Eustachian Tube with Drainage Device, Percutaneous Approach
+099F3ZX	1	Drainage of Right Eustachian Tube, Percutaneous Approach, Diagnostic
+099F3ZZ	1	Drainage of Right Eustachian Tube, Percutaneous Approach
+099F40Z	1	Drainage of Right Eustachian Tube with Drainage Device, Percutaneous Endoscopic Approach
+099F4ZX	1	Drainage of Right Eustachian Tube, Percutaneous Endoscopic Approach, Diagnostic
+099F4ZZ	1	Drainage of Right Eustachian Tube, Percutaneous Endoscopic Approach
+099F70Z	1	Drainage of Right Eustachian Tube with Drainage Device, Via Natural or Artificial Opening
+099F7ZX	1	Drainage of Right Eustachian Tube, Via Natural or Artificial Opening, Diagnostic
+099F7ZZ	1	Drainage of Right Eustachian Tube, Via Natural or Artificial Opening
+099F80Z	1	Drainage of Right Eustachian Tube with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099F8ZX	1	Drainage of Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099F8ZZ	1	Drainage of Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+099G00Z	1	Drainage of Left Eustachian Tube with Drainage Device, Open Approach
+099G0ZX	1	Drainage of Left Eustachian Tube, Open Approach, Diagnostic
+099G0ZZ	1	Drainage of Left Eustachian Tube, Open Approach
+099G30Z	1	Drainage of Left Eustachian Tube with Drainage Device, Percutaneous Approach
+099G3ZX	1	Drainage of Left Eustachian Tube, Percutaneous Approach, Diagnostic
+099G3ZZ	1	Drainage of Left Eustachian Tube, Percutaneous Approach
+099G40Z	1	Drainage of Left Eustachian Tube with Drainage Device, Percutaneous Endoscopic Approach
+099G4ZX	1	Drainage of Left Eustachian Tube, Percutaneous Endoscopic Approach, Diagnostic
+099G4ZZ	1	Drainage of Left Eustachian Tube, Percutaneous Endoscopic Approach
+099G70Z	1	Drainage of Left Eustachian Tube with Drainage Device, Via Natural or Artificial Opening
+099G7ZX	1	Drainage of Left Eustachian Tube, Via Natural or Artificial Opening, Diagnostic
+099G7ZZ	1	Drainage of Left Eustachian Tube, Via Natural or Artificial Opening
+099G80Z	1	Drainage of Left Eustachian Tube with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099G8ZX	1	Drainage of Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099G8ZZ	1	Drainage of Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+099K00Z	1	Drainage of Nasal Mucosa and Soft Tissue with Drainage Device, Open Approach
+099K0ZX	1	Drainage of Nasal Mucosa and Soft Tissue, Open Approach, Diagnostic
+099K0ZZ	1	Drainage of Nasal Mucosa and Soft Tissue, Open Approach
+099K30Z	1	Drainage of Nasal Mucosa and Soft Tissue with Drainage Device, Percutaneous Approach
+099K3ZX	1	Drainage of Nasal Mucosa and Soft Tissue, Percutaneous Approach, Diagnostic
+099K3ZZ	1	Drainage of Nasal Mucosa and Soft Tissue, Percutaneous Approach
+099K40Z	1	Drainage of Nasal Mucosa and Soft Tissue with Drainage Device, Percutaneous Endoscopic Approach
+099K4ZX	1	Drainage of Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach, Diagnostic
+099K4ZZ	1	Drainage of Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+099K70Z	1	Drainage of Nasal Mucosa and Soft Tissue with Drainage Device, Via Natural or Artificial Opening
+099K7ZX	1	Drainage of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening, Diagnostic
+099K7ZZ	1	Drainage of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+099K80Z	1	Drainage of Nasal Mucosa and Soft Tissue with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099K8ZX	1	Drainage of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099K8ZZ	1	Drainage of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+099KX0Z	1	Drainage of Nasal Mucosa and Soft Tissue with Drainage Device, External Approach
+099KXZX	1	Drainage of Nasal Mucosa and Soft Tissue, External Approach, Diagnostic
+099KXZZ	1	Drainage of Nasal Mucosa and Soft Tissue, External Approach
+099L00Z	1	Drainage of Nasal Turbinate with Drainage Device, Open Approach
+099L0ZX	1	Drainage of Nasal Turbinate, Open Approach, Diagnostic
+099L0ZZ	1	Drainage of Nasal Turbinate, Open Approach
+099L30Z	1	Drainage of Nasal Turbinate with Drainage Device, Percutaneous Approach
+099L3ZX	1	Drainage of Nasal Turbinate, Percutaneous Approach, Diagnostic
+099L3ZZ	1	Drainage of Nasal Turbinate, Percutaneous Approach
+099L40Z	1	Drainage of Nasal Turbinate with Drainage Device, Percutaneous Endoscopic Approach
+099L4ZX	1	Drainage of Nasal Turbinate, Percutaneous Endoscopic Approach, Diagnostic
+099L4ZZ	1	Drainage of Nasal Turbinate, Percutaneous Endoscopic Approach
+099L70Z	1	Drainage of Nasal Turbinate with Drainage Device, Via Natural or Artificial Opening
+099L7ZX	1	Drainage of Nasal Turbinate, Via Natural or Artificial Opening, Diagnostic
+099L7ZZ	1	Drainage of Nasal Turbinate, Via Natural or Artificial Opening
+099L80Z	1	Drainage of Nasal Turbinate with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099L8ZX	1	Drainage of Nasal Turbinate, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099L8ZZ	1	Drainage of Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+099M00Z	1	Drainage of Nasal Septum with Drainage Device, Open Approach
+099M0ZX	1	Drainage of Nasal Septum, Open Approach, Diagnostic
+099M0ZZ	1	Drainage of Nasal Septum, Open Approach
+099M30Z	1	Drainage of Nasal Septum with Drainage Device, Percutaneous Approach
+099M3ZX	1	Drainage of Nasal Septum, Percutaneous Approach, Diagnostic
+099M3ZZ	1	Drainage of Nasal Septum, Percutaneous Approach
+099M40Z	1	Drainage of Nasal Septum with Drainage Device, Percutaneous Endoscopic Approach
+099M4ZX	1	Drainage of Nasal Septum, Percutaneous Endoscopic Approach, Diagnostic
+099M4ZZ	1	Drainage of Nasal Septum, Percutaneous Endoscopic Approach
+099M70Z	1	Drainage of Nasal Septum with Drainage Device, Via Natural or Artificial Opening
+099M7ZX	1	Drainage of Nasal Septum, Via Natural or Artificial Opening, Diagnostic
+099M7ZZ	1	Drainage of Nasal Septum, Via Natural or Artificial Opening
+099M80Z	1	Drainage of Nasal Septum with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099M8ZX	1	Drainage of Nasal Septum, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099M8ZZ	1	Drainage of Nasal Septum, Via Natural or Artificial Opening Endoscopic
+099N00Z	1	Drainage of Nasopharynx with Drainage Device, Open Approach
+099N0ZX	1	Drainage of Nasopharynx, Open Approach, Diagnostic
+099N0ZZ	1	Drainage of Nasopharynx, Open Approach
+099N30Z	1	Drainage of Nasopharynx with Drainage Device, Percutaneous Approach
+099N3ZX	1	Drainage of Nasopharynx, Percutaneous Approach, Diagnostic
+099N3ZZ	1	Drainage of Nasopharynx, Percutaneous Approach
+099N40Z	1	Drainage of Nasopharynx with Drainage Device, Percutaneous Endoscopic Approach
+099N4ZX	1	Drainage of Nasopharynx, Percutaneous Endoscopic Approach, Diagnostic
+099N4ZZ	1	Drainage of Nasopharynx, Percutaneous Endoscopic Approach
+099N70Z	1	Drainage of Nasopharynx with Drainage Device, Via Natural or Artificial Opening
+099N7ZX	1	Drainage of Nasopharynx, Via Natural or Artificial Opening, Diagnostic
+099N7ZZ	1	Drainage of Nasopharynx, Via Natural or Artificial Opening
+099N80Z	1	Drainage of Nasopharynx with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099N8ZX	1	Drainage of Nasopharynx, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099N8ZZ	1	Drainage of Nasopharynx, Via Natural or Artificial Opening Endoscopic
+099P00Z	1	Drainage of Accessory Sinus with Drainage Device, Open Approach
+099P0ZX	1	Drainage of Accessory Sinus, Open Approach, Diagnostic
+099P0ZZ	1	Drainage of Accessory Sinus, Open Approach
+099P30Z	1	Drainage of Accessory Sinus with Drainage Device, Percutaneous Approach
+099P3ZX	1	Drainage of Accessory Sinus, Percutaneous Approach, Diagnostic
+099P3ZZ	1	Drainage of Accessory Sinus, Percutaneous Approach
+099P40Z	1	Drainage of Accessory Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099P4ZX	1	Drainage of Accessory Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099P4ZZ	1	Drainage of Accessory Sinus, Percutaneous Endoscopic Approach
+099P70Z	1	Drainage of Accessory Sinus with Drainage Device, Via Natural or Artificial Opening
+099P7ZX	1	Drainage of Accessory Sinus, Via Natural or Artificial Opening, Diagnostic
+099P7ZZ	1	Drainage of Accessory Sinus, Via Natural or Artificial Opening
+099P80Z	1	Drainage of Accessory Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099P8ZX	1	Drainage of Accessory Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099P8ZZ	1	Drainage of Accessory Sinus, Via Natural or Artificial Opening Endoscopic
+099Q00Z	1	Drainage of Right Maxillary Sinus with Drainage Device, Open Approach
+099Q0ZX	1	Drainage of Right Maxillary Sinus, Open Approach, Diagnostic
+099Q0ZZ	1	Drainage of Right Maxillary Sinus, Open Approach
+099Q30Z	1	Drainage of Right Maxillary Sinus with Drainage Device, Percutaneous Approach
+099Q3ZX	1	Drainage of Right Maxillary Sinus, Percutaneous Approach, Diagnostic
+099Q3ZZ	1	Drainage of Right Maxillary Sinus, Percutaneous Approach
+099Q40Z	1	Drainage of Right Maxillary Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099Q4ZX	1	Drainage of Right Maxillary Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099Q4ZZ	1	Drainage of Right Maxillary Sinus, Percutaneous Endoscopic Approach
+099Q70Z	1	Drainage of Right Maxillary Sinus with Drainage Device, Via Natural or Artificial Opening
+099Q7ZX	1	Drainage of Right Maxillary Sinus, Via Natural or Artificial Opening, Diagnostic
+099Q7ZZ	1	Drainage of Right Maxillary Sinus, Via Natural or Artificial Opening
+099Q80Z	1	Drainage of Right Maxillary Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099Q8ZX	1	Drainage of Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099Q8ZZ	1	Drainage of Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+099R00Z	1	Drainage of Left Maxillary Sinus with Drainage Device, Open Approach
+099R0ZX	1	Drainage of Left Maxillary Sinus, Open Approach, Diagnostic
+099R0ZZ	1	Drainage of Left Maxillary Sinus, Open Approach
+099R30Z	1	Drainage of Left Maxillary Sinus with Drainage Device, Percutaneous Approach
+099R3ZX	1	Drainage of Left Maxillary Sinus, Percutaneous Approach, Diagnostic
+099R3ZZ	1	Drainage of Left Maxillary Sinus, Percutaneous Approach
+099R40Z	1	Drainage of Left Maxillary Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099R4ZX	1	Drainage of Left Maxillary Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099R4ZZ	1	Drainage of Left Maxillary Sinus, Percutaneous Endoscopic Approach
+099R70Z	1	Drainage of Left Maxillary Sinus with Drainage Device, Via Natural or Artificial Opening
+099R7ZX	1	Drainage of Left Maxillary Sinus, Via Natural or Artificial Opening, Diagnostic
+099R7ZZ	1	Drainage of Left Maxillary Sinus, Via Natural or Artificial Opening
+099R80Z	1	Drainage of Left Maxillary Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099R8ZX	1	Drainage of Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099R8ZZ	1	Drainage of Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+099S00Z	1	Drainage of Right Frontal Sinus with Drainage Device, Open Approach
+099S0ZX	1	Drainage of Right Frontal Sinus, Open Approach, Diagnostic
+099S0ZZ	1	Drainage of Right Frontal Sinus, Open Approach
+099S30Z	1	Drainage of Right Frontal Sinus with Drainage Device, Percutaneous Approach
+099S3ZX	1	Drainage of Right Frontal Sinus, Percutaneous Approach, Diagnostic
+099S3ZZ	1	Drainage of Right Frontal Sinus, Percutaneous Approach
+099S40Z	1	Drainage of Right Frontal Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099S4ZX	1	Drainage of Right Frontal Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099S4ZZ	1	Drainage of Right Frontal Sinus, Percutaneous Endoscopic Approach
+099S70Z	1	Drainage of Right Frontal Sinus with Drainage Device, Via Natural or Artificial Opening
+099S7ZX	1	Drainage of Right Frontal Sinus, Via Natural or Artificial Opening, Diagnostic
+099S7ZZ	1	Drainage of Right Frontal Sinus, Via Natural or Artificial Opening
+099S80Z	1	Drainage of Right Frontal Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099S8ZX	1	Drainage of Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099S8ZZ	1	Drainage of Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+099T00Z	1	Drainage of Left Frontal Sinus with Drainage Device, Open Approach
+099T0ZX	1	Drainage of Left Frontal Sinus, Open Approach, Diagnostic
+099T0ZZ	1	Drainage of Left Frontal Sinus, Open Approach
+099T30Z	1	Drainage of Left Frontal Sinus with Drainage Device, Percutaneous Approach
+099T3ZX	1	Drainage of Left Frontal Sinus, Percutaneous Approach, Diagnostic
+099T3ZZ	1	Drainage of Left Frontal Sinus, Percutaneous Approach
+099T40Z	1	Drainage of Left Frontal Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099T4ZX	1	Drainage of Left Frontal Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099T4ZZ	1	Drainage of Left Frontal Sinus, Percutaneous Endoscopic Approach
+099T70Z	1	Drainage of Left Frontal Sinus with Drainage Device, Via Natural or Artificial Opening
+099T7ZX	1	Drainage of Left Frontal Sinus, Via Natural or Artificial Opening, Diagnostic
+099T7ZZ	1	Drainage of Left Frontal Sinus, Via Natural or Artificial Opening
+099T80Z	1	Drainage of Left Frontal Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099T8ZX	1	Drainage of Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099T8ZZ	1	Drainage of Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+099U00Z	1	Drainage of Right Ethmoid Sinus with Drainage Device, Open Approach
+099U0ZX	1	Drainage of Right Ethmoid Sinus, Open Approach, Diagnostic
+099U0ZZ	1	Drainage of Right Ethmoid Sinus, Open Approach
+099U30Z	1	Drainage of Right Ethmoid Sinus with Drainage Device, Percutaneous Approach
+099U3ZX	1	Drainage of Right Ethmoid Sinus, Percutaneous Approach, Diagnostic
+099U3ZZ	1	Drainage of Right Ethmoid Sinus, Percutaneous Approach
+099U40Z	1	Drainage of Right Ethmoid Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099U4ZX	1	Drainage of Right Ethmoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099U4ZZ	1	Drainage of Right Ethmoid Sinus, Percutaneous Endoscopic Approach
+099U70Z	1	Drainage of Right Ethmoid Sinus with Drainage Device, Via Natural or Artificial Opening
+099U7ZX	1	Drainage of Right Ethmoid Sinus, Via Natural or Artificial Opening, Diagnostic
+099U7ZZ	1	Drainage of Right Ethmoid Sinus, Via Natural or Artificial Opening
+099U80Z	1	Drainage of Right Ethmoid Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099U8ZX	1	Drainage of Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099U8ZZ	1	Drainage of Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+099V00Z	1	Drainage of Left Ethmoid Sinus with Drainage Device, Open Approach
+099V0ZX	1	Drainage of Left Ethmoid Sinus, Open Approach, Diagnostic
+099V0ZZ	1	Drainage of Left Ethmoid Sinus, Open Approach
+099V30Z	1	Drainage of Left Ethmoid Sinus with Drainage Device, Percutaneous Approach
+099V3ZX	1	Drainage of Left Ethmoid Sinus, Percutaneous Approach, Diagnostic
+099V3ZZ	1	Drainage of Left Ethmoid Sinus, Percutaneous Approach
+099V40Z	1	Drainage of Left Ethmoid Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099V4ZX	1	Drainage of Left Ethmoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099V4ZZ	1	Drainage of Left Ethmoid Sinus, Percutaneous Endoscopic Approach
+099V70Z	1	Drainage of Left Ethmoid Sinus with Drainage Device, Via Natural or Artificial Opening
+099V7ZX	1	Drainage of Left Ethmoid Sinus, Via Natural or Artificial Opening, Diagnostic
+099V7ZZ	1	Drainage of Left Ethmoid Sinus, Via Natural or Artificial Opening
+099V80Z	1	Drainage of Left Ethmoid Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099V8ZX	1	Drainage of Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099V8ZZ	1	Drainage of Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+099W00Z	1	Drainage of Right Sphenoid Sinus with Drainage Device, Open Approach
+099W0ZX	1	Drainage of Right Sphenoid Sinus, Open Approach, Diagnostic
+099W0ZZ	1	Drainage of Right Sphenoid Sinus, Open Approach
+099W30Z	1	Drainage of Right Sphenoid Sinus with Drainage Device, Percutaneous Approach
+099W3ZX	1	Drainage of Right Sphenoid Sinus, Percutaneous Approach, Diagnostic
+099W3ZZ	1	Drainage of Right Sphenoid Sinus, Percutaneous Approach
+099W40Z	1	Drainage of Right Sphenoid Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099W4ZX	1	Drainage of Right Sphenoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099W4ZZ	1	Drainage of Right Sphenoid Sinus, Percutaneous Endoscopic Approach
+099W70Z	1	Drainage of Right Sphenoid Sinus with Drainage Device, Via Natural or Artificial Opening
+099W7ZX	1	Drainage of Right Sphenoid Sinus, Via Natural or Artificial Opening, Diagnostic
+099W7ZZ	1	Drainage of Right Sphenoid Sinus, Via Natural or Artificial Opening
+099W80Z	1	Drainage of Right Sphenoid Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099W8ZX	1	Drainage of Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099W8ZZ	1	Drainage of Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+099X00Z	1	Drainage of Left Sphenoid Sinus with Drainage Device, Open Approach
+099X0ZX	1	Drainage of Left Sphenoid Sinus, Open Approach, Diagnostic
+099X0ZZ	1	Drainage of Left Sphenoid Sinus, Open Approach
+099X30Z	1	Drainage of Left Sphenoid Sinus with Drainage Device, Percutaneous Approach
+099X3ZX	1	Drainage of Left Sphenoid Sinus, Percutaneous Approach, Diagnostic
+099X3ZZ	1	Drainage of Left Sphenoid Sinus, Percutaneous Approach
+099X40Z	1	Drainage of Left Sphenoid Sinus with Drainage Device, Percutaneous Endoscopic Approach
+099X4ZX	1	Drainage of Left Sphenoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+099X4ZZ	1	Drainage of Left Sphenoid Sinus, Percutaneous Endoscopic Approach
+099X70Z	1	Drainage of Left Sphenoid Sinus with Drainage Device, Via Natural or Artificial Opening
+099X7ZX	1	Drainage of Left Sphenoid Sinus, Via Natural or Artificial Opening, Diagnostic
+099X7ZZ	1	Drainage of Left Sphenoid Sinus, Via Natural or Artificial Opening
+099X80Z	1	Drainage of Left Sphenoid Sinus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+099X8ZX	1	Drainage of Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+099X8ZZ	1	Drainage of Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09B	0	Ear, Nose, Sinus, Excision
+09B00ZX	1	Excision of Right External Ear, Open Approach, Diagnostic
+09B00ZZ	1	Excision of Right External Ear, Open Approach
+09B03ZX	1	Excision of Right External Ear, Percutaneous Approach, Diagnostic
+09B03ZZ	1	Excision of Right External Ear, Percutaneous Approach
+09B04ZX	1	Excision of Right External Ear, Percutaneous Endoscopic Approach, Diagnostic
+09B04ZZ	1	Excision of Right External Ear, Percutaneous Endoscopic Approach
+09B0XZX	1	Excision of Right External Ear, External Approach, Diagnostic
+09B0XZZ	1	Excision of Right External Ear, External Approach
+09B10ZX	1	Excision of Left External Ear, Open Approach, Diagnostic
+09B10ZZ	1	Excision of Left External Ear, Open Approach
+09B13ZX	1	Excision of Left External Ear, Percutaneous Approach, Diagnostic
+09B13ZZ	1	Excision of Left External Ear, Percutaneous Approach
+09B14ZX	1	Excision of Left External Ear, Percutaneous Endoscopic Approach, Diagnostic
+09B14ZZ	1	Excision of Left External Ear, Percutaneous Endoscopic Approach
+09B1XZX	1	Excision of Left External Ear, External Approach, Diagnostic
+09B1XZZ	1	Excision of Left External Ear, External Approach
+09B30ZX	1	Excision of Right External Auditory Canal, Open Approach, Diagnostic
+09B30ZZ	1	Excision of Right External Auditory Canal, Open Approach
+09B33ZX	1	Excision of Right External Auditory Canal, Percutaneous Approach, Diagnostic
+09B33ZZ	1	Excision of Right External Auditory Canal, Percutaneous Approach
+09B34ZX	1	Excision of Right External Auditory Canal, Percutaneous Endoscopic Approach, Diagnostic
+09B34ZZ	1	Excision of Right External Auditory Canal, Percutaneous Endoscopic Approach
+09B37ZX	1	Excision of Right External Auditory Canal, Via Natural or Artificial Opening, Diagnostic
+09B37ZZ	1	Excision of Right External Auditory Canal, Via Natural or Artificial Opening
+09B38ZX	1	Excision of Right External Auditory Canal, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09B38ZZ	1	Excision of Right External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+09B3XZX	1	Excision of Right External Auditory Canal, External Approach, Diagnostic
+09B3XZZ	1	Excision of Right External Auditory Canal, External Approach
+09B40ZX	1	Excision of Left External Auditory Canal, Open Approach, Diagnostic
+09B40ZZ	1	Excision of Left External Auditory Canal, Open Approach
+09B43ZX	1	Excision of Left External Auditory Canal, Percutaneous Approach, Diagnostic
+09B43ZZ	1	Excision of Left External Auditory Canal, Percutaneous Approach
+09B44ZX	1	Excision of Left External Auditory Canal, Percutaneous Endoscopic Approach, Diagnostic
+09B44ZZ	1	Excision of Left External Auditory Canal, Percutaneous Endoscopic Approach
+09B47ZX	1	Excision of Left External Auditory Canal, Via Natural or Artificial Opening, Diagnostic
+09B47ZZ	1	Excision of Left External Auditory Canal, Via Natural or Artificial Opening
+09B48ZX	1	Excision of Left External Auditory Canal, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09B48ZZ	1	Excision of Left External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+09B4XZX	1	Excision of Left External Auditory Canal, External Approach, Diagnostic
+09B4XZZ	1	Excision of Left External Auditory Canal, External Approach
+09B50ZX	1	Excision of Right Middle Ear, Open Approach, Diagnostic
+09B50ZZ	1	Excision of Right Middle Ear, Open Approach
+09B58ZX	1	Excision of Right Middle Ear, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09B58ZZ	1	Excision of Right Middle Ear, Via Natural or Artificial Opening Endoscopic
+09B60ZX	1	Excision of Left Middle Ear, Open Approach, Diagnostic
+09B60ZZ	1	Excision of Left Middle Ear, Open Approach
+09B68ZX	1	Excision of Left Middle Ear, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09B68ZZ	1	Excision of Left Middle Ear, Via Natural or Artificial Opening Endoscopic
+09B70ZX	1	Excision of Right Tympanic Membrane, Open Approach, Diagnostic
+09B70ZZ	1	Excision of Right Tympanic Membrane, Open Approach
+09B73ZX	1	Excision of Right Tympanic Membrane, Percutaneous Approach, Diagnostic
+09B73ZZ	1	Excision of Right Tympanic Membrane, Percutaneous Approach
+09B74ZX	1	Excision of Right Tympanic Membrane, Percutaneous Endoscopic Approach, Diagnostic
+09B74ZZ	1	Excision of Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09B77ZX	1	Excision of Right Tympanic Membrane, Via Natural or Artificial Opening, Diagnostic
+09B77ZZ	1	Excision of Right Tympanic Membrane, Via Natural or Artificial Opening
+09B78ZX	1	Excision of Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09B78ZZ	1	Excision of Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09B80ZX	1	Excision of Left Tympanic Membrane, Open Approach, Diagnostic
+09B80ZZ	1	Excision of Left Tympanic Membrane, Open Approach
+09B83ZX	1	Excision of Left Tympanic Membrane, Percutaneous Approach, Diagnostic
+09B83ZZ	1	Excision of Left Tympanic Membrane, Percutaneous Approach
+09B84ZX	1	Excision of Left Tympanic Membrane, Percutaneous Endoscopic Approach, Diagnostic
+09B84ZZ	1	Excision of Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09B87ZX	1	Excision of Left Tympanic Membrane, Via Natural or Artificial Opening, Diagnostic
+09B87ZZ	1	Excision of Left Tympanic Membrane, Via Natural or Artificial Opening
+09B88ZX	1	Excision of Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09B88ZZ	1	Excision of Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09B90ZX	1	Excision of Right Auditory Ossicle, Open Approach, Diagnostic
+09B90ZZ	1	Excision of Right Auditory Ossicle, Open Approach
+09B98ZX	1	Excision of Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09B98ZZ	1	Excision of Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09BA0ZX	1	Excision of Left Auditory Ossicle, Open Approach, Diagnostic
+09BA0ZZ	1	Excision of Left Auditory Ossicle, Open Approach
+09BA8ZX	1	Excision of Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BA8ZZ	1	Excision of Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09BB0ZX	1	Excision of Right Mastoid Sinus, Open Approach, Diagnostic
+09BB0ZZ	1	Excision of Right Mastoid Sinus, Open Approach
+09BB3ZX	1	Excision of Right Mastoid Sinus, Percutaneous Approach, Diagnostic
+09BB3ZZ	1	Excision of Right Mastoid Sinus, Percutaneous Approach
+09BB4ZX	1	Excision of Right Mastoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BB4ZZ	1	Excision of Right Mastoid Sinus, Percutaneous Endoscopic Approach
+09BB8ZX	1	Excision of Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BB8ZZ	1	Excision of Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09BC0ZX	1	Excision of Left Mastoid Sinus, Open Approach, Diagnostic
+09BC0ZZ	1	Excision of Left Mastoid Sinus, Open Approach
+09BC3ZX	1	Excision of Left Mastoid Sinus, Percutaneous Approach, Diagnostic
+09BC3ZZ	1	Excision of Left Mastoid Sinus, Percutaneous Approach
+09BC4ZX	1	Excision of Left Mastoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BC4ZZ	1	Excision of Left Mastoid Sinus, Percutaneous Endoscopic Approach
+09BC8ZX	1	Excision of Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BC8ZZ	1	Excision of Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09BD0ZX	1	Excision of Right Inner Ear, Open Approach, Diagnostic
+09BD0ZZ	1	Excision of Right Inner Ear, Open Approach
+09BD8ZX	1	Excision of Right Inner Ear, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BD8ZZ	1	Excision of Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+09BE0ZX	1	Excision of Left Inner Ear, Open Approach, Diagnostic
+09BE0ZZ	1	Excision of Left Inner Ear, Open Approach
+09BE8ZX	1	Excision of Left Inner Ear, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BE8ZZ	1	Excision of Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+09BF0ZX	1	Excision of Right Eustachian Tube, Open Approach, Diagnostic
+09BF0ZZ	1	Excision of Right Eustachian Tube, Open Approach
+09BF3ZX	1	Excision of Right Eustachian Tube, Percutaneous Approach, Diagnostic
+09BF3ZZ	1	Excision of Right Eustachian Tube, Percutaneous Approach
+09BF4ZX	1	Excision of Right Eustachian Tube, Percutaneous Endoscopic Approach, Diagnostic
+09BF4ZZ	1	Excision of Right Eustachian Tube, Percutaneous Endoscopic Approach
+09BF7ZX	1	Excision of Right Eustachian Tube, Via Natural or Artificial Opening, Diagnostic
+09BF7ZZ	1	Excision of Right Eustachian Tube, Via Natural or Artificial Opening
+09BF8ZX	1	Excision of Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BF8ZZ	1	Excision of Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09BG0ZX	1	Excision of Left Eustachian Tube, Open Approach, Diagnostic
+09BG0ZZ	1	Excision of Left Eustachian Tube, Open Approach
+09BG3ZX	1	Excision of Left Eustachian Tube, Percutaneous Approach, Diagnostic
+09BG3ZZ	1	Excision of Left Eustachian Tube, Percutaneous Approach
+09BG4ZX	1	Excision of Left Eustachian Tube, Percutaneous Endoscopic Approach, Diagnostic
+09BG4ZZ	1	Excision of Left Eustachian Tube, Percutaneous Endoscopic Approach
+09BG7ZX	1	Excision of Left Eustachian Tube, Via Natural or Artificial Opening, Diagnostic
+09BG7ZZ	1	Excision of Left Eustachian Tube, Via Natural or Artificial Opening
+09BG8ZX	1	Excision of Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BG8ZZ	1	Excision of Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09BK0ZX	1	Excision of Nasal Mucosa and Soft Tissue, Open Approach, Diagnostic
+09BK0ZZ	1	Excision of Nasal Mucosa and Soft Tissue, Open Approach
+09BK3ZX	1	Excision of Nasal Mucosa and Soft Tissue, Percutaneous Approach, Diagnostic
+09BK3ZZ	1	Excision of Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09BK4ZX	1	Excision of Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach, Diagnostic
+09BK4ZZ	1	Excision of Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09BK8ZX	1	Excision of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BK8ZZ	1	Excision of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09BKXZX	1	Excision of Nasal Mucosa and Soft Tissue, External Approach, Diagnostic
+09BKXZZ	1	Excision of Nasal Mucosa and Soft Tissue, External Approach
+09BL0ZX	1	Excision of Nasal Turbinate, Open Approach, Diagnostic
+09BL0ZZ	1	Excision of Nasal Turbinate, Open Approach
+09BL3ZX	1	Excision of Nasal Turbinate, Percutaneous Approach, Diagnostic
+09BL3ZZ	1	Excision of Nasal Turbinate, Percutaneous Approach
+09BL4ZX	1	Excision of Nasal Turbinate, Percutaneous Endoscopic Approach, Diagnostic
+09BL4ZZ	1	Excision of Nasal Turbinate, Percutaneous Endoscopic Approach
+09BL7ZX	1	Excision of Nasal Turbinate, Via Natural or Artificial Opening, Diagnostic
+09BL7ZZ	1	Excision of Nasal Turbinate, Via Natural or Artificial Opening
+09BL8ZX	1	Excision of Nasal Turbinate, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BL8ZZ	1	Excision of Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+09BM0ZX	1	Excision of Nasal Septum, Open Approach, Diagnostic
+09BM0ZZ	1	Excision of Nasal Septum, Open Approach
+09BM3ZX	1	Excision of Nasal Septum, Percutaneous Approach, Diagnostic
+09BM3ZZ	1	Excision of Nasal Septum, Percutaneous Approach
+09BM4ZX	1	Excision of Nasal Septum, Percutaneous Endoscopic Approach, Diagnostic
+09BM4ZZ	1	Excision of Nasal Septum, Percutaneous Endoscopic Approach
+09BM8ZX	1	Excision of Nasal Septum, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BM8ZZ	1	Excision of Nasal Septum, Via Natural or Artificial Opening Endoscopic
+09BN0ZX	1	Excision of Nasopharynx, Open Approach, Diagnostic
+09BN0ZZ	1	Excision of Nasopharynx, Open Approach
+09BN3ZX	1	Excision of Nasopharynx, Percutaneous Approach, Diagnostic
+09BN3ZZ	1	Excision of Nasopharynx, Percutaneous Approach
+09BN4ZX	1	Excision of Nasopharynx, Percutaneous Endoscopic Approach, Diagnostic
+09BN4ZZ	1	Excision of Nasopharynx, Percutaneous Endoscopic Approach
+09BN7ZX	1	Excision of Nasopharynx, Via Natural or Artificial Opening, Diagnostic
+09BN7ZZ	1	Excision of Nasopharynx, Via Natural or Artificial Opening
+09BN8ZX	1	Excision of Nasopharynx, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BN8ZZ	1	Excision of Nasopharynx, Via Natural or Artificial Opening Endoscopic
+09BP0ZX	1	Excision of Accessory Sinus, Open Approach, Diagnostic
+09BP0ZZ	1	Excision of Accessory Sinus, Open Approach
+09BP3ZX	1	Excision of Accessory Sinus, Percutaneous Approach, Diagnostic
+09BP3ZZ	1	Excision of Accessory Sinus, Percutaneous Approach
+09BP4ZX	1	Excision of Accessory Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BP4ZZ	1	Excision of Accessory Sinus, Percutaneous Endoscopic Approach
+09BP8ZX	1	Excision of Accessory Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BP8ZZ	1	Excision of Accessory Sinus, Via Natural or Artificial Opening Endoscopic
+09BQ0ZX	1	Excision of Right Maxillary Sinus, Open Approach, Diagnostic
+09BQ0ZZ	1	Excision of Right Maxillary Sinus, Open Approach
+09BQ3ZX	1	Excision of Right Maxillary Sinus, Percutaneous Approach, Diagnostic
+09BQ3ZZ	1	Excision of Right Maxillary Sinus, Percutaneous Approach
+09BQ4ZX	1	Excision of Right Maxillary Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BQ4ZZ	1	Excision of Right Maxillary Sinus, Percutaneous Endoscopic Approach
+09BQ8ZX	1	Excision of Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BQ8ZZ	1	Excision of Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09BR0ZX	1	Excision of Left Maxillary Sinus, Open Approach, Diagnostic
+09BR0ZZ	1	Excision of Left Maxillary Sinus, Open Approach
+09BR3ZX	1	Excision of Left Maxillary Sinus, Percutaneous Approach, Diagnostic
+09BR3ZZ	1	Excision of Left Maxillary Sinus, Percutaneous Approach
+09BR4ZX	1	Excision of Left Maxillary Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BR4ZZ	1	Excision of Left Maxillary Sinus, Percutaneous Endoscopic Approach
+09BR8ZX	1	Excision of Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BR8ZZ	1	Excision of Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09BS0ZX	1	Excision of Right Frontal Sinus, Open Approach, Diagnostic
+09BS0ZZ	1	Excision of Right Frontal Sinus, Open Approach
+09BS3ZX	1	Excision of Right Frontal Sinus, Percutaneous Approach, Diagnostic
+09BS3ZZ	1	Excision of Right Frontal Sinus, Percutaneous Approach
+09BS4ZX	1	Excision of Right Frontal Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BS4ZZ	1	Excision of Right Frontal Sinus, Percutaneous Endoscopic Approach
+09BS8ZX	1	Excision of Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BS8ZZ	1	Excision of Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09BT0ZX	1	Excision of Left Frontal Sinus, Open Approach, Diagnostic
+09BT0ZZ	1	Excision of Left Frontal Sinus, Open Approach
+09BT3ZX	1	Excision of Left Frontal Sinus, Percutaneous Approach, Diagnostic
+09BT3ZZ	1	Excision of Left Frontal Sinus, Percutaneous Approach
+09BT4ZX	1	Excision of Left Frontal Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BT4ZZ	1	Excision of Left Frontal Sinus, Percutaneous Endoscopic Approach
+09BT8ZX	1	Excision of Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BT8ZZ	1	Excision of Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09BU0ZX	1	Excision of Right Ethmoid Sinus, Open Approach, Diagnostic
+09BU0ZZ	1	Excision of Right Ethmoid Sinus, Open Approach
+09BU3ZX	1	Excision of Right Ethmoid Sinus, Percutaneous Approach, Diagnostic
+09BU3ZZ	1	Excision of Right Ethmoid Sinus, Percutaneous Approach
+09BU4ZX	1	Excision of Right Ethmoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BU4ZZ	1	Excision of Right Ethmoid Sinus, Percutaneous Endoscopic Approach
+09BU8ZX	1	Excision of Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BU8ZZ	1	Excision of Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09BV0ZX	1	Excision of Left Ethmoid Sinus, Open Approach, Diagnostic
+09BV0ZZ	1	Excision of Left Ethmoid Sinus, Open Approach
+09BV3ZX	1	Excision of Left Ethmoid Sinus, Percutaneous Approach, Diagnostic
+09BV3ZZ	1	Excision of Left Ethmoid Sinus, Percutaneous Approach
+09BV4ZX	1	Excision of Left Ethmoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BV4ZZ	1	Excision of Left Ethmoid Sinus, Percutaneous Endoscopic Approach
+09BV8ZX	1	Excision of Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BV8ZZ	1	Excision of Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09BW0ZX	1	Excision of Right Sphenoid Sinus, Open Approach, Diagnostic
+09BW0ZZ	1	Excision of Right Sphenoid Sinus, Open Approach
+09BW3ZX	1	Excision of Right Sphenoid Sinus, Percutaneous Approach, Diagnostic
+09BW3ZZ	1	Excision of Right Sphenoid Sinus, Percutaneous Approach
+09BW4ZX	1	Excision of Right Sphenoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BW4ZZ	1	Excision of Right Sphenoid Sinus, Percutaneous Endoscopic Approach
+09BW8ZX	1	Excision of Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BW8ZZ	1	Excision of Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09BX0ZX	1	Excision of Left Sphenoid Sinus, Open Approach, Diagnostic
+09BX0ZZ	1	Excision of Left Sphenoid Sinus, Open Approach
+09BX3ZX	1	Excision of Left Sphenoid Sinus, Percutaneous Approach, Diagnostic
+09BX3ZZ	1	Excision of Left Sphenoid Sinus, Percutaneous Approach
+09BX4ZX	1	Excision of Left Sphenoid Sinus, Percutaneous Endoscopic Approach, Diagnostic
+09BX4ZZ	1	Excision of Left Sphenoid Sinus, Percutaneous Endoscopic Approach
+09BX8ZX	1	Excision of Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+09BX8ZZ	1	Excision of Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09C	0	Ear, Nose, Sinus, Extirpation
+09C00ZZ	1	Extirpation of Matter from Right External Ear, Open Approach
+09C03ZZ	1	Extirpation of Matter from Right External Ear, Percutaneous Approach
+09C04ZZ	1	Extirpation of Matter from Right External Ear, Percutaneous Endoscopic Approach
+09C0XZZ	1	Extirpation of Matter from Right External Ear, External Approach
+09C10ZZ	1	Extirpation of Matter from Left External Ear, Open Approach
+09C13ZZ	1	Extirpation of Matter from Left External Ear, Percutaneous Approach
+09C14ZZ	1	Extirpation of Matter from Left External Ear, Percutaneous Endoscopic Approach
+09C1XZZ	1	Extirpation of Matter from Left External Ear, External Approach
+09C30ZZ	1	Extirpation of Matter from Right External Auditory Canal, Open Approach
+09C33ZZ	1	Extirpation of Matter from Right External Auditory Canal, Percutaneous Approach
+09C34ZZ	1	Extirpation of Matter from Right External Auditory Canal, Percutaneous Endoscopic Approach
+09C37ZZ	1	Extirpation of Matter from Right External Auditory Canal, Via Natural or Artificial Opening
+09C38ZZ	1	Extirpation of Matter from Right External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+09C3XZZ	1	Extirpation of Matter from Right External Auditory Canal, External Approach
+09C40ZZ	1	Extirpation of Matter from Left External Auditory Canal, Open Approach
+09C43ZZ	1	Extirpation of Matter from Left External Auditory Canal, Percutaneous Approach
+09C44ZZ	1	Extirpation of Matter from Left External Auditory Canal, Percutaneous Endoscopic Approach
+09C47ZZ	1	Extirpation of Matter from Left External Auditory Canal, Via Natural or Artificial Opening
+09C48ZZ	1	Extirpation of Matter from Left External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+09C4XZZ	1	Extirpation of Matter from Left External Auditory Canal, External Approach
+09C50ZZ	1	Extirpation of Matter from Right Middle Ear, Open Approach
+09C58ZZ	1	Extirpation of Matter from Right Middle Ear, Via Natural or Artificial Opening Endoscopic
+09C60ZZ	1	Extirpation of Matter from Left Middle Ear, Open Approach
+09C68ZZ	1	Extirpation of Matter from Left Middle Ear, Via Natural or Artificial Opening Endoscopic
+09C70ZZ	1	Extirpation of Matter from Right Tympanic Membrane, Open Approach
+09C73ZZ	1	Extirpation of Matter from Right Tympanic Membrane, Percutaneous Approach
+09C74ZZ	1	Extirpation of Matter from Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09C77ZZ	1	Extirpation of Matter from Right Tympanic Membrane, Via Natural or Artificial Opening
+09C78ZZ	1	Extirpation of Matter from Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09C80ZZ	1	Extirpation of Matter from Left Tympanic Membrane, Open Approach
+09C83ZZ	1	Extirpation of Matter from Left Tympanic Membrane, Percutaneous Approach
+09C84ZZ	1	Extirpation of Matter from Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09C87ZZ	1	Extirpation of Matter from Left Tympanic Membrane, Via Natural or Artificial Opening
+09C88ZZ	1	Extirpation of Matter from Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09C90ZZ	1	Extirpation of Matter from Right Auditory Ossicle, Open Approach
+09C98ZZ	1	Extirpation of Matter from Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09CA0ZZ	1	Extirpation of Matter from Left Auditory Ossicle, Open Approach
+09CA8ZZ	1	Extirpation of Matter from Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09CB0ZZ	1	Extirpation of Matter from Right Mastoid Sinus, Open Approach
+09CB3ZZ	1	Extirpation of Matter from Right Mastoid Sinus, Percutaneous Approach
+09CB4ZZ	1	Extirpation of Matter from Right Mastoid Sinus, Percutaneous Endoscopic Approach
+09CB8ZZ	1	Extirpation of Matter from Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09CC0ZZ	1	Extirpation of Matter from Left Mastoid Sinus, Open Approach
+09CC3ZZ	1	Extirpation of Matter from Left Mastoid Sinus, Percutaneous Approach
+09CC4ZZ	1	Extirpation of Matter from Left Mastoid Sinus, Percutaneous Endoscopic Approach
+09CC8ZZ	1	Extirpation of Matter from Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09CD0ZZ	1	Extirpation of Matter from Right Inner Ear, Open Approach
+09CD8ZZ	1	Extirpation of Matter from Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+09CE0ZZ	1	Extirpation of Matter from Left Inner Ear, Open Approach
+09CE8ZZ	1	Extirpation of Matter from Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+09CF0ZZ	1	Extirpation of Matter from Right Eustachian Tube, Open Approach
+09CF3ZZ	1	Extirpation of Matter from Right Eustachian Tube, Percutaneous Approach
+09CF4ZZ	1	Extirpation of Matter from Right Eustachian Tube, Percutaneous Endoscopic Approach
+09CF7ZZ	1	Extirpation of Matter from Right Eustachian Tube, Via Natural or Artificial Opening
+09CF8ZZ	1	Extirpation of Matter from Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09CG0ZZ	1	Extirpation of Matter from Left Eustachian Tube, Open Approach
+09CG3ZZ	1	Extirpation of Matter from Left Eustachian Tube, Percutaneous Approach
+09CG4ZZ	1	Extirpation of Matter from Left Eustachian Tube, Percutaneous Endoscopic Approach
+09CG7ZZ	1	Extirpation of Matter from Left Eustachian Tube, Via Natural or Artificial Opening
+09CG8ZZ	1	Extirpation of Matter from Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09CK0ZZ	1	Extirpation of Matter from Nasal Mucosa and Soft Tissue, Open Approach
+09CK3ZZ	1	Extirpation of Matter from Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09CK4ZZ	1	Extirpation of Matter from Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09CK8ZZ	1	Extirpation of Matter from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09CKXZZ	1	Extirpation of Matter from Nasal Mucosa and Soft Tissue, External Approach
+09CL0ZZ	1	Extirpation of Matter from Nasal Turbinate, Open Approach
+09CL3ZZ	1	Extirpation of Matter from Nasal Turbinate, Percutaneous Approach
+09CL4ZZ	1	Extirpation of Matter from Nasal Turbinate, Percutaneous Endoscopic Approach
+09CL7ZZ	1	Extirpation of Matter from Nasal Turbinate, Via Natural or Artificial Opening
+09CL8ZZ	1	Extirpation of Matter from Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+09CM0ZZ	1	Extirpation of Matter from Nasal Septum, Open Approach
+09CM3ZZ	1	Extirpation of Matter from Nasal Septum, Percutaneous Approach
+09CM4ZZ	1	Extirpation of Matter from Nasal Septum, Percutaneous Endoscopic Approach
+09CM8ZZ	1	Extirpation of Matter from Nasal Septum, Via Natural or Artificial Opening Endoscopic
+09CN0ZZ	1	Extirpation of Matter from Nasopharynx, Open Approach
+09CN3ZZ	1	Extirpation of Matter from Nasopharynx, Percutaneous Approach
+09CN4ZZ	1	Extirpation of Matter from Nasopharynx, Percutaneous Endoscopic Approach
+09CN7ZZ	1	Extirpation of Matter from Nasopharynx, Via Natural or Artificial Opening
+09CN8ZZ	1	Extirpation of Matter from Nasopharynx, Via Natural or Artificial Opening Endoscopic
+09CP0ZZ	1	Extirpation of Matter from Accessory Sinus, Open Approach
+09CP3ZZ	1	Extirpation of Matter from Accessory Sinus, Percutaneous Approach
+09CP4ZZ	1	Extirpation of Matter from Accessory Sinus, Percutaneous Endoscopic Approach
+09CP8ZZ	1	Extirpation of Matter from Accessory Sinus, Via Natural or Artificial Opening Endoscopic
+09CQ0ZZ	1	Extirpation of Matter from Right Maxillary Sinus, Open Approach
+09CQ3ZZ	1	Extirpation of Matter from Right Maxillary Sinus, Percutaneous Approach
+09CQ4ZZ	1	Extirpation of Matter from Right Maxillary Sinus, Percutaneous Endoscopic Approach
+09CQ8ZZ	1	Extirpation of Matter from Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09CR0ZZ	1	Extirpation of Matter from Left Maxillary Sinus, Open Approach
+09CR3ZZ	1	Extirpation of Matter from Left Maxillary Sinus, Percutaneous Approach
+09CR4ZZ	1	Extirpation of Matter from Left Maxillary Sinus, Percutaneous Endoscopic Approach
+09CR8ZZ	1	Extirpation of Matter from Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09CS0ZZ	1	Extirpation of Matter from Right Frontal Sinus, Open Approach
+09CS3ZZ	1	Extirpation of Matter from Right Frontal Sinus, Percutaneous Approach
+09CS4ZZ	1	Extirpation of Matter from Right Frontal Sinus, Percutaneous Endoscopic Approach
+09CS8ZZ	1	Extirpation of Matter from Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09CT0ZZ	1	Extirpation of Matter from Left Frontal Sinus, Open Approach
+09CT3ZZ	1	Extirpation of Matter from Left Frontal Sinus, Percutaneous Approach
+09CT4ZZ	1	Extirpation of Matter from Left Frontal Sinus, Percutaneous Endoscopic Approach
+09CT8ZZ	1	Extirpation of Matter from Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09CU0ZZ	1	Extirpation of Matter from Right Ethmoid Sinus, Open Approach
+09CU3ZZ	1	Extirpation of Matter from Right Ethmoid Sinus, Percutaneous Approach
+09CU4ZZ	1	Extirpation of Matter from Right Ethmoid Sinus, Percutaneous Endoscopic Approach
+09CU8ZZ	1	Extirpation of Matter from Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09CV0ZZ	1	Extirpation of Matter from Left Ethmoid Sinus, Open Approach
+09CV3ZZ	1	Extirpation of Matter from Left Ethmoid Sinus, Percutaneous Approach
+09CV4ZZ	1	Extirpation of Matter from Left Ethmoid Sinus, Percutaneous Endoscopic Approach
+09CV8ZZ	1	Extirpation of Matter from Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09CW0ZZ	1	Extirpation of Matter from Right Sphenoid Sinus, Open Approach
+09CW3ZZ	1	Extirpation of Matter from Right Sphenoid Sinus, Percutaneous Approach
+09CW4ZZ	1	Extirpation of Matter from Right Sphenoid Sinus, Percutaneous Endoscopic Approach
+09CW8ZZ	1	Extirpation of Matter from Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09CX0ZZ	1	Extirpation of Matter from Left Sphenoid Sinus, Open Approach
+09CX3ZZ	1	Extirpation of Matter from Left Sphenoid Sinus, Percutaneous Approach
+09CX4ZZ	1	Extirpation of Matter from Left Sphenoid Sinus, Percutaneous Endoscopic Approach
+09CX8ZZ	1	Extirpation of Matter from Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09D	0	Ear, Nose, Sinus, Extraction
+09D70ZZ	1	Extraction of Right Tympanic Membrane, Open Approach
+09D73ZZ	1	Extraction of Right Tympanic Membrane, Percutaneous Approach
+09D74ZZ	1	Extraction of Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09D77ZZ	1	Extraction of Right Tympanic Membrane, Via Natural or Artificial Opening
+09D78ZZ	1	Extraction of Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09D80ZZ	1	Extraction of Left Tympanic Membrane, Open Approach
+09D83ZZ	1	Extraction of Left Tympanic Membrane, Percutaneous Approach
+09D84ZZ	1	Extraction of Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09D87ZZ	1	Extraction of Left Tympanic Membrane, Via Natural or Artificial Opening
+09D88ZZ	1	Extraction of Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09D90ZZ	1	Extraction of Right Auditory Ossicle, Open Approach
+09DA0ZZ	1	Extraction of Left Auditory Ossicle, Open Approach
+09DB0ZZ	1	Extraction of Right Mastoid Sinus, Open Approach
+09DB3ZZ	1	Extraction of Right Mastoid Sinus, Percutaneous Approach
+09DB4ZZ	1	Extraction of Right Mastoid Sinus, Percutaneous Endoscopic Approach
+09DC0ZZ	1	Extraction of Left Mastoid Sinus, Open Approach
+09DC3ZZ	1	Extraction of Left Mastoid Sinus, Percutaneous Approach
+09DC4ZZ	1	Extraction of Left Mastoid Sinus, Percutaneous Endoscopic Approach
+09DL0ZZ	1	Extraction of Nasal Turbinate, Open Approach
+09DL3ZZ	1	Extraction of Nasal Turbinate, Percutaneous Approach
+09DL4ZZ	1	Extraction of Nasal Turbinate, Percutaneous Endoscopic Approach
+09DL7ZZ	1	Extraction of Nasal Turbinate, Via Natural or Artificial Opening
+09DL8ZZ	1	Extraction of Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+09DM0ZZ	1	Extraction of Nasal Septum, Open Approach
+09DM3ZZ	1	Extraction of Nasal Septum, Percutaneous Approach
+09DM4ZZ	1	Extraction of Nasal Septum, Percutaneous Endoscopic Approach
+09DP0ZZ	1	Extraction of Accessory Sinus, Open Approach
+09DP3ZZ	1	Extraction of Accessory Sinus, Percutaneous Approach
+09DP4ZZ	1	Extraction of Accessory Sinus, Percutaneous Endoscopic Approach
+09DQ0ZZ	1	Extraction of Right Maxillary Sinus, Open Approach
+09DQ3ZZ	1	Extraction of Right Maxillary Sinus, Percutaneous Approach
+09DQ4ZZ	1	Extraction of Right Maxillary Sinus, Percutaneous Endoscopic Approach
+09DR0ZZ	1	Extraction of Left Maxillary Sinus, Open Approach
+09DR3ZZ	1	Extraction of Left Maxillary Sinus, Percutaneous Approach
+09DR4ZZ	1	Extraction of Left Maxillary Sinus, Percutaneous Endoscopic Approach
+09DS0ZZ	1	Extraction of Right Frontal Sinus, Open Approach
+09DS3ZZ	1	Extraction of Right Frontal Sinus, Percutaneous Approach
+09DS4ZZ	1	Extraction of Right Frontal Sinus, Percutaneous Endoscopic Approach
+09DT0ZZ	1	Extraction of Left Frontal Sinus, Open Approach
+09DT3ZZ	1	Extraction of Left Frontal Sinus, Percutaneous Approach
+09DT4ZZ	1	Extraction of Left Frontal Sinus, Percutaneous Endoscopic Approach
+09DU0ZZ	1	Extraction of Right Ethmoid Sinus, Open Approach
+09DU3ZZ	1	Extraction of Right Ethmoid Sinus, Percutaneous Approach
+09DU4ZZ	1	Extraction of Right Ethmoid Sinus, Percutaneous Endoscopic Approach
+09DV0ZZ	1	Extraction of Left Ethmoid Sinus, Open Approach
+09DV3ZZ	1	Extraction of Left Ethmoid Sinus, Percutaneous Approach
+09DV4ZZ	1	Extraction of Left Ethmoid Sinus, Percutaneous Endoscopic Approach
+09DW0ZZ	1	Extraction of Right Sphenoid Sinus, Open Approach
+09DW3ZZ	1	Extraction of Right Sphenoid Sinus, Percutaneous Approach
+09DW4ZZ	1	Extraction of Right Sphenoid Sinus, Percutaneous Endoscopic Approach
+09DX0ZZ	1	Extraction of Left Sphenoid Sinus, Open Approach
+09DX3ZZ	1	Extraction of Left Sphenoid Sinus, Percutaneous Approach
+09DX4ZZ	1	Extraction of Left Sphenoid Sinus, Percutaneous Endoscopic Approach
+09H	0	Ear, Nose, Sinus, Insertion
+09HD01Z	1	Insertion of Radioactive Element into Right Inner Ear, Open Approach
+09HD04Z	1	Insertion of Bone Conduction Hearing Device into Right Inner Ear, Open Approach
+09HD05Z	1	Insertion of Single Channel Cochlear Prosthesis into Right Inner Ear, Open Approach
+09HD06Z	1	Insertion of Multiple Channel Cochlear Prosthesis into Right Inner Ear, Open Approach
+09HD0SZ	1	Insertion of Hearing Device into Right Inner Ear, Open Approach
+09HD31Z	1	Insertion of Radioactive Element into Right Inner Ear, Percutaneous Approach
+09HD34Z	1	Insertion of Bone Conduction Hearing Device into Right Inner Ear, Percutaneous Approach
+09HD35Z	1	Insertion of Single Channel Cochlear Prosthesis into Right Inner Ear, Percutaneous Approach
+09HD36Z	1	Insertion of Multiple Channel Cochlear Prosthesis into Right Inner Ear, Percutaneous Approach
+09HD3SZ	1	Insertion of Hearing Device into Right Inner Ear, Percutaneous Approach
+09HD41Z	1	Insertion of Radioactive Element into Right Inner Ear, Percutaneous Endoscopic Approach
+09HD44Z	1	Insertion of Bone Conduction Hearing Device into Right Inner Ear, Percutaneous Endoscopic Approach
+09HD45Z	1	Insertion of Single Channel Cochlear Prosthesis into Right Inner Ear, Percutaneous Endoscopic Approach
+09HD46Z	1	Insertion of Multiple Channel Cochlear Prosthesis into Right Inner Ear, Percutaneous Endoscopic Approach
+09HD4SZ	1	Insertion of Hearing Device into Right Inner Ear, Percutaneous Endoscopic Approach
+09HE01Z	1	Insertion of Radioactive Element into Left Inner Ear, Open Approach
+09HE04Z	1	Insertion of Bone Conduction Hearing Device into Left Inner Ear, Open Approach
+09HE05Z	1	Insertion of Single Channel Cochlear Prosthesis into Left Inner Ear, Open Approach
+09HE06Z	1	Insertion of Multiple Channel Cochlear Prosthesis into Left Inner Ear, Open Approach
+09HE0SZ	1	Insertion of Hearing Device into Left Inner Ear, Open Approach
+09HE31Z	1	Insertion of Radioactive Element into Left Inner Ear, Percutaneous Approach
+09HE34Z	1	Insertion of Bone Conduction Hearing Device into Left Inner Ear, Percutaneous Approach
+09HE35Z	1	Insertion of Single Channel Cochlear Prosthesis into Left Inner Ear, Percutaneous Approach
+09HE36Z	1	Insertion of Multiple Channel Cochlear Prosthesis into Left Inner Ear, Percutaneous Approach
+09HE3SZ	1	Insertion of Hearing Device into Left Inner Ear, Percutaneous Approach
+09HE41Z	1	Insertion of Radioactive Element into Left Inner Ear, Percutaneous Endoscopic Approach
+09HE44Z	1	Insertion of Bone Conduction Hearing Device into Left Inner Ear, Percutaneous Endoscopic Approach
+09HE45Z	1	Insertion of Single Channel Cochlear Prosthesis into Left Inner Ear, Percutaneous Endoscopic Approach
+09HE46Z	1	Insertion of Multiple Channel Cochlear Prosthesis into Left Inner Ear, Percutaneous Endoscopic Approach
+09HE4SZ	1	Insertion of Hearing Device into Left Inner Ear, Percutaneous Endoscopic Approach
+09HH01Z	1	Insertion of Radioactive Element into Right Ear, Open Approach
+09HH0YZ	1	Insertion of Other Device into Right Ear, Open Approach
+09HH31Z	1	Insertion of Radioactive Element into Right Ear, Percutaneous Approach
+09HH3YZ	1	Insertion of Other Device into Right Ear, Percutaneous Approach
+09HH41Z	1	Insertion of Radioactive Element into Right Ear, Percutaneous Endoscopic Approach
+09HH4YZ	1	Insertion of Other Device into Right Ear, Percutaneous Endoscopic Approach
+09HH71Z	1	Insertion of Radioactive Element into Right Ear, Via Natural or Artificial Opening
+09HH7YZ	1	Insertion of Other Device into Right Ear, Via Natural or Artificial Opening
+09HH81Z	1	Insertion of Radioactive Element into Right Ear, Via Natural or Artificial Opening Endoscopic
+09HH8YZ	1	Insertion of Other Device into Right Ear, Via Natural or Artificial Opening Endoscopic
+09HJ01Z	1	Insertion of Radioactive Element into Left Ear, Open Approach
+09HJ0YZ	1	Insertion of Other Device into Left Ear, Open Approach
+09HJ31Z	1	Insertion of Radioactive Element into Left Ear, Percutaneous Approach
+09HJ3YZ	1	Insertion of Other Device into Left Ear, Percutaneous Approach
+09HJ41Z	1	Insertion of Radioactive Element into Left Ear, Percutaneous Endoscopic Approach
+09HJ4YZ	1	Insertion of Other Device into Left Ear, Percutaneous Endoscopic Approach
+09HJ71Z	1	Insertion of Radioactive Element into Left Ear, Via Natural or Artificial Opening
+09HJ7YZ	1	Insertion of Other Device into Left Ear, Via Natural or Artificial Opening
+09HJ81Z	1	Insertion of Radioactive Element into Left Ear, Via Natural or Artificial Opening Endoscopic
+09HJ8YZ	1	Insertion of Other Device into Left Ear, Via Natural or Artificial Opening Endoscopic
+09HK01Z	1	Insertion of Radioactive Element into Nasal Mucosa and Soft Tissue, Open Approach
+09HK0YZ	1	Insertion of Other Device into Nasal Mucosa and Soft Tissue, Open Approach
+09HK31Z	1	Insertion of Radioactive Element into Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09HK3YZ	1	Insertion of Other Device into Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09HK41Z	1	Insertion of Radioactive Element into Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09HK4YZ	1	Insertion of Other Device into Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09HK71Z	1	Insertion of Radioactive Element into Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09HK7YZ	1	Insertion of Other Device into Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09HK81Z	1	Insertion of Radioactive Element into Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09HK8YZ	1	Insertion of Other Device into Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09HN71Z	1	Insertion of Radioactive Element into Nasopharynx, Via Natural or Artificial Opening
+09HN7BZ	1	Insertion of Airway into Nasopharynx, Via Natural or Artificial Opening
+09HN81Z	1	Insertion of Radioactive Element into Nasopharynx, Via Natural or Artificial Opening Endoscopic
+09HN8BZ	1	Insertion of Airway into Nasopharynx, Via Natural or Artificial Opening Endoscopic
+09HY01Z	1	Insertion of Radioactive Element into Sinus, Open Approach
+09HY0YZ	1	Insertion of Other Device into Sinus, Open Approach
+09HY31Z	1	Insertion of Radioactive Element into Sinus, Percutaneous Approach
+09HY3YZ	1	Insertion of Other Device into Sinus, Percutaneous Approach
+09HY41Z	1	Insertion of Radioactive Element into Sinus, Percutaneous Endoscopic Approach
+09HY4YZ	1	Insertion of Other Device into Sinus, Percutaneous Endoscopic Approach
+09HY71Z	1	Insertion of Radioactive Element into Sinus, Via Natural or Artificial Opening
+09HY7YZ	1	Insertion of Other Device into Sinus, Via Natural or Artificial Opening
+09HY81Z	1	Insertion of Radioactive Element into Sinus, Via Natural or Artificial Opening Endoscopic
+09HY8YZ	1	Insertion of Other Device into Sinus, Via Natural or Artificial Opening Endoscopic
+09J	0	Ear, Nose, Sinus, Inspection
+09J70ZZ	1	Inspection of Right Tympanic Membrane, Open Approach
+09J73ZZ	1	Inspection of Right Tympanic Membrane, Percutaneous Approach
+09J74ZZ	1	Inspection of Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09J77ZZ	1	Inspection of Right Tympanic Membrane, Via Natural or Artificial Opening
+09J78ZZ	1	Inspection of Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09J7XZZ	1	Inspection of Right Tympanic Membrane, External Approach
+09J80ZZ	1	Inspection of Left Tympanic Membrane, Open Approach
+09J83ZZ	1	Inspection of Left Tympanic Membrane, Percutaneous Approach
+09J84ZZ	1	Inspection of Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09J87ZZ	1	Inspection of Left Tympanic Membrane, Via Natural or Artificial Opening
+09J88ZZ	1	Inspection of Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09J8XZZ	1	Inspection of Left Tympanic Membrane, External Approach
+09JD0ZZ	1	Inspection of Right Inner Ear, Open Approach
+09JD3ZZ	1	Inspection of Right Inner Ear, Percutaneous Approach
+09JD4ZZ	1	Inspection of Right Inner Ear, Percutaneous Endoscopic Approach
+09JD8ZZ	1	Inspection of Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+09JDXZZ	1	Inspection of Right Inner Ear, External Approach
+09JE0ZZ	1	Inspection of Left Inner Ear, Open Approach
+09JE3ZZ	1	Inspection of Left Inner Ear, Percutaneous Approach
+09JE4ZZ	1	Inspection of Left Inner Ear, Percutaneous Endoscopic Approach
+09JE8ZZ	1	Inspection of Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+09JEXZZ	1	Inspection of Left Inner Ear, External Approach
+09JH0ZZ	1	Inspection of Right Ear, Open Approach
+09JH3ZZ	1	Inspection of Right Ear, Percutaneous Approach
+09JH4ZZ	1	Inspection of Right Ear, Percutaneous Endoscopic Approach
+09JH7ZZ	1	Inspection of Right Ear, Via Natural or Artificial Opening
+09JH8ZZ	1	Inspection of Right Ear, Via Natural or Artificial Opening Endoscopic
+09JHXZZ	1	Inspection of Right Ear, External Approach
+09JJ0ZZ	1	Inspection of Left Ear, Open Approach
+09JJ3ZZ	1	Inspection of Left Ear, Percutaneous Approach
+09JJ4ZZ	1	Inspection of Left Ear, Percutaneous Endoscopic Approach
+09JJ7ZZ	1	Inspection of Left Ear, Via Natural or Artificial Opening
+09JJ8ZZ	1	Inspection of Left Ear, Via Natural or Artificial Opening Endoscopic
+09JJXZZ	1	Inspection of Left Ear, External Approach
+09JK0ZZ	1	Inspection of Nasal Mucosa and Soft Tissue, Open Approach
+09JK3ZZ	1	Inspection of Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09JK4ZZ	1	Inspection of Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09JK8ZZ	1	Inspection of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09JKXZZ	1	Inspection of Nasal Mucosa and Soft Tissue, External Approach
+09JY0ZZ	1	Inspection of Sinus, Open Approach
+09JY3ZZ	1	Inspection of Sinus, Percutaneous Approach
+09JY4ZZ	1	Inspection of Sinus, Percutaneous Endoscopic Approach
+09JY8ZZ	1	Inspection of Sinus, Via Natural or Artificial Opening Endoscopic
+09JYXZZ	1	Inspection of Sinus, External Approach
+09M	0	Ear, Nose, Sinus, Reattachment
+09M0XZZ	1	Reattachment of Right External Ear, External Approach
+09M1XZZ	1	Reattachment of Left External Ear, External Approach
+09MKXZZ	1	Reattachment of Nasal Mucosa and Soft Tissue, External Approach
+09N	0	Ear, Nose, Sinus, Release
+09N00ZZ	1	Release Right External Ear, Open Approach
+09N03ZZ	1	Release Right External Ear, Percutaneous Approach
+09N04ZZ	1	Release Right External Ear, Percutaneous Endoscopic Approach
+09N0XZZ	1	Release Right External Ear, External Approach
+09N10ZZ	1	Release Left External Ear, Open Approach
+09N13ZZ	1	Release Left External Ear, Percutaneous Approach
+09N14ZZ	1	Release Left External Ear, Percutaneous Endoscopic Approach
+09N1XZZ	1	Release Left External Ear, External Approach
+09N30ZZ	1	Release Right External Auditory Canal, Open Approach
+09N33ZZ	1	Release Right External Auditory Canal, Percutaneous Approach
+09N34ZZ	1	Release Right External Auditory Canal, Percutaneous Endoscopic Approach
+09N37ZZ	1	Release Right External Auditory Canal, Via Natural or Artificial Opening
+09N38ZZ	1	Release Right External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+09N3XZZ	1	Release Right External Auditory Canal, External Approach
+09N40ZZ	1	Release Left External Auditory Canal, Open Approach
+09N43ZZ	1	Release Left External Auditory Canal, Percutaneous Approach
+09N44ZZ	1	Release Left External Auditory Canal, Percutaneous Endoscopic Approach
+09N47ZZ	1	Release Left External Auditory Canal, Via Natural or Artificial Opening
+09N48ZZ	1	Release Left External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+09N4XZZ	1	Release Left External Auditory Canal, External Approach
+09N50ZZ	1	Release Right Middle Ear, Open Approach
+09N58ZZ	1	Release Right Middle Ear, Via Natural or Artificial Opening Endoscopic
+09N60ZZ	1	Release Left Middle Ear, Open Approach
+09N68ZZ	1	Release Left Middle Ear, Via Natural or Artificial Opening Endoscopic
+09N70ZZ	1	Release Right Tympanic Membrane, Open Approach
+09N73ZZ	1	Release Right Tympanic Membrane, Percutaneous Approach
+09N74ZZ	1	Release Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09N77ZZ	1	Release Right Tympanic Membrane, Via Natural or Artificial Opening
+09N78ZZ	1	Release Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09N80ZZ	1	Release Left Tympanic Membrane, Open Approach
+09N83ZZ	1	Release Left Tympanic Membrane, Percutaneous Approach
+09N84ZZ	1	Release Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09N87ZZ	1	Release Left Tympanic Membrane, Via Natural or Artificial Opening
+09N88ZZ	1	Release Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09N90ZZ	1	Release Right Auditory Ossicle, Open Approach
+09N98ZZ	1	Release Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09NA0ZZ	1	Release Left Auditory Ossicle, Open Approach
+09NA8ZZ	1	Release Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09NB0ZZ	1	Release Right Mastoid Sinus, Open Approach
+09NB3ZZ	1	Release Right Mastoid Sinus, Percutaneous Approach
+09NB4ZZ	1	Release Right Mastoid Sinus, Percutaneous Endoscopic Approach
+09NB8ZZ	1	Release Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09NC0ZZ	1	Release Left Mastoid Sinus, Open Approach
+09NC3ZZ	1	Release Left Mastoid Sinus, Percutaneous Approach
+09NC4ZZ	1	Release Left Mastoid Sinus, Percutaneous Endoscopic Approach
+09NC8ZZ	1	Release Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09ND0ZZ	1	Release Right Inner Ear, Open Approach
+09ND8ZZ	1	Release Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+09NE0ZZ	1	Release Left Inner Ear, Open Approach
+09NE8ZZ	1	Release Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+09NF0ZZ	1	Release Right Eustachian Tube, Open Approach
+09NF3ZZ	1	Release Right Eustachian Tube, Percutaneous Approach
+09NF4ZZ	1	Release Right Eustachian Tube, Percutaneous Endoscopic Approach
+09NF7ZZ	1	Release Right Eustachian Tube, Via Natural or Artificial Opening
+09NF8ZZ	1	Release Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09NG0ZZ	1	Release Left Eustachian Tube, Open Approach
+09NG3ZZ	1	Release Left Eustachian Tube, Percutaneous Approach
+09NG4ZZ	1	Release Left Eustachian Tube, Percutaneous Endoscopic Approach
+09NG7ZZ	1	Release Left Eustachian Tube, Via Natural or Artificial Opening
+09NG8ZZ	1	Release Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09NK0ZZ	1	Release Nasal Mucosa and Soft Tissue, Open Approach
+09NK3ZZ	1	Release Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09NK4ZZ	1	Release Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09NK8ZZ	1	Release Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09NKXZZ	1	Release Nasal Mucosa and Soft Tissue, External Approach
+09NL0ZZ	1	Release Nasal Turbinate, Open Approach
+09NL3ZZ	1	Release Nasal Turbinate, Percutaneous Approach
+09NL4ZZ	1	Release Nasal Turbinate, Percutaneous Endoscopic Approach
+09NL7ZZ	1	Release Nasal Turbinate, Via Natural or Artificial Opening
+09NL8ZZ	1	Release Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+09NM0ZZ	1	Release Nasal Septum, Open Approach
+09NM3ZZ	1	Release Nasal Septum, Percutaneous Approach
+09NM4ZZ	1	Release Nasal Septum, Percutaneous Endoscopic Approach
+09NM8ZZ	1	Release Nasal Septum, Via Natural or Artificial Opening Endoscopic
+09NN0ZZ	1	Release Nasopharynx, Open Approach
+09NN3ZZ	1	Release Nasopharynx, Percutaneous Approach
+09NN4ZZ	1	Release Nasopharynx, Percutaneous Endoscopic Approach
+09NN7ZZ	1	Release Nasopharynx, Via Natural or Artificial Opening
+09NN8ZZ	1	Release Nasopharynx, Via Natural or Artificial Opening Endoscopic
+09NP0ZZ	1	Release Accessory Sinus, Open Approach
+09NP3ZZ	1	Release Accessory Sinus, Percutaneous Approach
+09NP4ZZ	1	Release Accessory Sinus, Percutaneous Endoscopic Approach
+09NP8ZZ	1	Release Accessory Sinus, Via Natural or Artificial Opening Endoscopic
+09NQ0ZZ	1	Release Right Maxillary Sinus, Open Approach
+09NQ3ZZ	1	Release Right Maxillary Sinus, Percutaneous Approach
+09NQ4ZZ	1	Release Right Maxillary Sinus, Percutaneous Endoscopic Approach
+09NQ8ZZ	1	Release Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09NR0ZZ	1	Release Left Maxillary Sinus, Open Approach
+09NR3ZZ	1	Release Left Maxillary Sinus, Percutaneous Approach
+09NR4ZZ	1	Release Left Maxillary Sinus, Percutaneous Endoscopic Approach
+09NR8ZZ	1	Release Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09NS0ZZ	1	Release Right Frontal Sinus, Open Approach
+09NS3ZZ	1	Release Right Frontal Sinus, Percutaneous Approach
+09NS4ZZ	1	Release Right Frontal Sinus, Percutaneous Endoscopic Approach
+09NS8ZZ	1	Release Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09NT0ZZ	1	Release Left Frontal Sinus, Open Approach
+09NT3ZZ	1	Release Left Frontal Sinus, Percutaneous Approach
+09NT4ZZ	1	Release Left Frontal Sinus, Percutaneous Endoscopic Approach
+09NT8ZZ	1	Release Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09NU0ZZ	1	Release Right Ethmoid Sinus, Open Approach
+09NU3ZZ	1	Release Right Ethmoid Sinus, Percutaneous Approach
+09NU4ZZ	1	Release Right Ethmoid Sinus, Percutaneous Endoscopic Approach
+09NU8ZZ	1	Release Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09NV0ZZ	1	Release Left Ethmoid Sinus, Open Approach
+09NV3ZZ	1	Release Left Ethmoid Sinus, Percutaneous Approach
+09NV4ZZ	1	Release Left Ethmoid Sinus, Percutaneous Endoscopic Approach
+09NV8ZZ	1	Release Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09NW0ZZ	1	Release Right Sphenoid Sinus, Open Approach
+09NW3ZZ	1	Release Right Sphenoid Sinus, Percutaneous Approach
+09NW4ZZ	1	Release Right Sphenoid Sinus, Percutaneous Endoscopic Approach
+09NW8ZZ	1	Release Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09NX0ZZ	1	Release Left Sphenoid Sinus, Open Approach
+09NX3ZZ	1	Release Left Sphenoid Sinus, Percutaneous Approach
+09NX4ZZ	1	Release Left Sphenoid Sinus, Percutaneous Endoscopic Approach
+09NX8ZZ	1	Release Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09P	0	Ear, Nose, Sinus, Removal
+09P700Z	1	Removal of Drainage Device from Right Tympanic Membrane, Open Approach
+09P770Z	1	Removal of Drainage Device from Right Tympanic Membrane, Via Natural or Artificial Opening
+09P780Z	1	Removal of Drainage Device from Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09P7X0Z	1	Removal of Drainage Device from Right Tympanic Membrane, External Approach
+09P800Z	1	Removal of Drainage Device from Left Tympanic Membrane, Open Approach
+09P870Z	1	Removal of Drainage Device from Left Tympanic Membrane, Via Natural or Artificial Opening
+09P880Z	1	Removal of Drainage Device from Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09P8X0Z	1	Removal of Drainage Device from Left Tympanic Membrane, External Approach
+09PD0SZ	1	Removal of Hearing Device from Right Inner Ear, Open Approach
+09PD7SZ	1	Removal of Hearing Device from Right Inner Ear, Via Natural or Artificial Opening
+09PD8SZ	1	Removal of Hearing Device from Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+09PE0SZ	1	Removal of Hearing Device from Left Inner Ear, Open Approach
+09PE7SZ	1	Removal of Hearing Device from Left Inner Ear, Via Natural or Artificial Opening
+09PE8SZ	1	Removal of Hearing Device from Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+09PH00Z	1	Removal of Drainage Device from Right Ear, Open Approach
+09PH07Z	1	Removal of Autologous Tissue Substitute from Right Ear, Open Approach
+09PH0DZ	1	Removal of Intraluminal Device from Right Ear, Open Approach
+09PH0JZ	1	Removal of Synthetic Substitute from Right Ear, Open Approach
+09PH0KZ	1	Removal of Nonautologous Tissue Substitute from Right Ear, Open Approach
+09PH0YZ	1	Removal of Other Device from Right Ear, Open Approach
+09PH30Z	1	Removal of Drainage Device from Right Ear, Percutaneous Approach
+09PH37Z	1	Removal of Autologous Tissue Substitute from Right Ear, Percutaneous Approach
+09PH3DZ	1	Removal of Intraluminal Device from Right Ear, Percutaneous Approach
+09PH3JZ	1	Removal of Synthetic Substitute from Right Ear, Percutaneous Approach
+09PH3KZ	1	Removal of Nonautologous Tissue Substitute from Right Ear, Percutaneous Approach
+09PH3YZ	1	Removal of Other Device from Right Ear, Percutaneous Approach
+09PH40Z	1	Removal of Drainage Device from Right Ear, Percutaneous Endoscopic Approach
+09PH47Z	1	Removal of Autologous Tissue Substitute from Right Ear, Percutaneous Endoscopic Approach
+09PH4DZ	1	Removal of Intraluminal Device from Right Ear, Percutaneous Endoscopic Approach
+09PH4JZ	1	Removal of Synthetic Substitute from Right Ear, Percutaneous Endoscopic Approach
+09PH4KZ	1	Removal of Nonautologous Tissue Substitute from Right Ear, Percutaneous Endoscopic Approach
+09PH4YZ	1	Removal of Other Device from Right Ear, Percutaneous Endoscopic Approach
+09PH70Z	1	Removal of Drainage Device from Right Ear, Via Natural or Artificial Opening
+09PH77Z	1	Removal of Autologous Tissue Substitute from Right Ear, Via Natural or Artificial Opening
+09PH7DZ	1	Removal of Intraluminal Device from Right Ear, Via Natural or Artificial Opening
+09PH7JZ	1	Removal of Synthetic Substitute from Right Ear, Via Natural or Artificial Opening
+09PH7KZ	1	Removal of Nonautologous Tissue Substitute from Right Ear, Via Natural or Artificial Opening
+09PH7YZ	1	Removal of Other Device from Right Ear, Via Natural or Artificial Opening
+09PH80Z	1	Removal of Drainage Device from Right Ear, Via Natural or Artificial Opening Endoscopic
+09PH87Z	1	Removal of Autologous Tissue Substitute from Right Ear, Via Natural or Artificial Opening Endoscopic
+09PH8DZ	1	Removal of Intraluminal Device from Right Ear, Via Natural or Artificial Opening Endoscopic
+09PH8JZ	1	Removal of Synthetic Substitute from Right Ear, Via Natural or Artificial Opening Endoscopic
+09PH8KZ	1	Removal of Nonautologous Tissue Substitute from Right Ear, Via Natural or Artificial Opening Endoscopic
+09PH8YZ	1	Removal of Other Device from Right Ear, Via Natural or Artificial Opening Endoscopic
+09PHX0Z	1	Removal of Drainage Device from Right Ear, External Approach
+09PHX7Z	1	Removal of Autologous Tissue Substitute from Right Ear, External Approach
+09PHXDZ	1	Removal of Intraluminal Device from Right Ear, External Approach
+09PHXJZ	1	Removal of Synthetic Substitute from Right Ear, External Approach
+09PHXKZ	1	Removal of Nonautologous Tissue Substitute from Right Ear, External Approach
+09PJ00Z	1	Removal of Drainage Device from Left Ear, Open Approach
+09PJ07Z	1	Removal of Autologous Tissue Substitute from Left Ear, Open Approach
+09PJ0DZ	1	Removal of Intraluminal Device from Left Ear, Open Approach
+09PJ0JZ	1	Removal of Synthetic Substitute from Left Ear, Open Approach
+09PJ0KZ	1	Removal of Nonautologous Tissue Substitute from Left Ear, Open Approach
+09PJ0YZ	1	Removal of Other Device from Left Ear, Open Approach
+09PJ30Z	1	Removal of Drainage Device from Left Ear, Percutaneous Approach
+09PJ37Z	1	Removal of Autologous Tissue Substitute from Left Ear, Percutaneous Approach
+09PJ3DZ	1	Removal of Intraluminal Device from Left Ear, Percutaneous Approach
+09PJ3JZ	1	Removal of Synthetic Substitute from Left Ear, Percutaneous Approach
+09PJ3KZ	1	Removal of Nonautologous Tissue Substitute from Left Ear, Percutaneous Approach
+09PJ3YZ	1	Removal of Other Device from Left Ear, Percutaneous Approach
+09PJ40Z	1	Removal of Drainage Device from Left Ear, Percutaneous Endoscopic Approach
+09PJ47Z	1	Removal of Autologous Tissue Substitute from Left Ear, Percutaneous Endoscopic Approach
+09PJ4DZ	1	Removal of Intraluminal Device from Left Ear, Percutaneous Endoscopic Approach
+09PJ4JZ	1	Removal of Synthetic Substitute from Left Ear, Percutaneous Endoscopic Approach
+09PJ4KZ	1	Removal of Nonautologous Tissue Substitute from Left Ear, Percutaneous Endoscopic Approach
+09PJ4YZ	1	Removal of Other Device from Left Ear, Percutaneous Endoscopic Approach
+09PJ70Z	1	Removal of Drainage Device from Left Ear, Via Natural or Artificial Opening
+09PJ77Z	1	Removal of Autologous Tissue Substitute from Left Ear, Via Natural or Artificial Opening
+09PJ7DZ	1	Removal of Intraluminal Device from Left Ear, Via Natural or Artificial Opening
+09PJ7JZ	1	Removal of Synthetic Substitute from Left Ear, Via Natural or Artificial Opening
+09PJ7KZ	1	Removal of Nonautologous Tissue Substitute from Left Ear, Via Natural or Artificial Opening
+09PJ7YZ	1	Removal of Other Device from Left Ear, Via Natural or Artificial Opening
+09PJ80Z	1	Removal of Drainage Device from Left Ear, Via Natural or Artificial Opening Endoscopic
+09PJ87Z	1	Removal of Autologous Tissue Substitute from Left Ear, Via Natural or Artificial Opening Endoscopic
+09PJ8DZ	1	Removal of Intraluminal Device from Left Ear, Via Natural or Artificial Opening Endoscopic
+09PJ8JZ	1	Removal of Synthetic Substitute from Left Ear, Via Natural or Artificial Opening Endoscopic
+09PJ8KZ	1	Removal of Nonautologous Tissue Substitute from Left Ear, Via Natural or Artificial Opening Endoscopic
+09PJ8YZ	1	Removal of Other Device from Left Ear, Via Natural or Artificial Opening Endoscopic
+09PJX0Z	1	Removal of Drainage Device from Left Ear, External Approach
+09PJX7Z	1	Removal of Autologous Tissue Substitute from Left Ear, External Approach
+09PJXDZ	1	Removal of Intraluminal Device from Left Ear, External Approach
+09PJXJZ	1	Removal of Synthetic Substitute from Left Ear, External Approach
+09PJXKZ	1	Removal of Nonautologous Tissue Substitute from Left Ear, External Approach
+09PK00Z	1	Removal of Drainage Device from Nasal Mucosa and Soft Tissue, Open Approach
+09PK07Z	1	Removal of Autologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Open Approach
+09PK0DZ	1	Removal of Intraluminal Device from Nasal Mucosa and Soft Tissue, Open Approach
+09PK0JZ	1	Removal of Synthetic Substitute from Nasal Mucosa and Soft Tissue, Open Approach
+09PK0KZ	1	Removal of Nonautologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Open Approach
+09PK0YZ	1	Removal of Other Device from Nasal Mucosa and Soft Tissue, Open Approach
+09PK30Z	1	Removal of Drainage Device from Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09PK37Z	1	Removal of Autologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09PK3DZ	1	Removal of Intraluminal Device from Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09PK3JZ	1	Removal of Synthetic Substitute from Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09PK3KZ	1	Removal of Nonautologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09PK3YZ	1	Removal of Other Device from Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09PK40Z	1	Removal of Drainage Device from Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09PK47Z	1	Removal of Autologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09PK4DZ	1	Removal of Intraluminal Device from Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09PK4JZ	1	Removal of Synthetic Substitute from Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09PK4KZ	1	Removal of Nonautologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09PK4YZ	1	Removal of Other Device from Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09PK70Z	1	Removal of Drainage Device from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09PK77Z	1	Removal of Autologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09PK7DZ	1	Removal of Intraluminal Device from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09PK7JZ	1	Removal of Synthetic Substitute from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09PK7KZ	1	Removal of Nonautologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09PK7YZ	1	Removal of Other Device from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09PK80Z	1	Removal of Drainage Device from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09PK87Z	1	Removal of Autologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09PK8DZ	1	Removal of Intraluminal Device from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09PK8JZ	1	Removal of Synthetic Substitute from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09PK8KZ	1	Removal of Nonautologous Tissue Substitute from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09PK8YZ	1	Removal of Other Device from Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09PKX0Z	1	Removal of Drainage Device from Nasal Mucosa and Soft Tissue, External Approach
+09PKX7Z	1	Removal of Autologous Tissue Substitute from Nasal Mucosa and Soft Tissue, External Approach
+09PKXDZ	1	Removal of Intraluminal Device from Nasal Mucosa and Soft Tissue, External Approach
+09PKXJZ	1	Removal of Synthetic Substitute from Nasal Mucosa and Soft Tissue, External Approach
+09PKXKZ	1	Removal of Nonautologous Tissue Substitute from Nasal Mucosa and Soft Tissue, External Approach
+09PY00Z	1	Removal of Drainage Device from Sinus, Open Approach
+09PY0YZ	1	Removal of Other Device from Sinus, Open Approach
+09PY30Z	1	Removal of Drainage Device from Sinus, Percutaneous Approach
+09PY3YZ	1	Removal of Other Device from Sinus, Percutaneous Approach
+09PY40Z	1	Removal of Drainage Device from Sinus, Percutaneous Endoscopic Approach
+09PY4YZ	1	Removal of Other Device from Sinus, Percutaneous Endoscopic Approach
+09PY7YZ	1	Removal of Other Device from Sinus, Via Natural or Artificial Opening
+09PY8YZ	1	Removal of Other Device from Sinus, Via Natural or Artificial Opening Endoscopic
+09PYX0Z	1	Removal of Drainage Device from Sinus, External Approach
+09Q	0	Ear, Nose, Sinus, Repair
+09Q00ZZ	1	Repair Right External Ear, Open Approach
+09Q03ZZ	1	Repair Right External Ear, Percutaneous Approach
+09Q04ZZ	1	Repair Right External Ear, Percutaneous Endoscopic Approach
+09Q0XZZ	1	Repair Right External Ear, External Approach
+09Q10ZZ	1	Repair Left External Ear, Open Approach
+09Q13ZZ	1	Repair Left External Ear, Percutaneous Approach
+09Q14ZZ	1	Repair Left External Ear, Percutaneous Endoscopic Approach
+09Q1XZZ	1	Repair Left External Ear, External Approach
+09Q20ZZ	1	Repair Bilateral External Ear, Open Approach
+09Q23ZZ	1	Repair Bilateral External Ear, Percutaneous Approach
+09Q24ZZ	1	Repair Bilateral External Ear, Percutaneous Endoscopic Approach
+09Q2XZZ	1	Repair Bilateral External Ear, External Approach
+09Q30ZZ	1	Repair Right External Auditory Canal, Open Approach
+09Q33ZZ	1	Repair Right External Auditory Canal, Percutaneous Approach
+09Q34ZZ	1	Repair Right External Auditory Canal, Percutaneous Endoscopic Approach
+09Q37ZZ	1	Repair Right External Auditory Canal, Via Natural or Artificial Opening
+09Q38ZZ	1	Repair Right External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+09Q3XZZ	1	Repair Right External Auditory Canal, External Approach
+09Q40ZZ	1	Repair Left External Auditory Canal, Open Approach
+09Q43ZZ	1	Repair Left External Auditory Canal, Percutaneous Approach
+09Q44ZZ	1	Repair Left External Auditory Canal, Percutaneous Endoscopic Approach
+09Q47ZZ	1	Repair Left External Auditory Canal, Via Natural or Artificial Opening
+09Q48ZZ	1	Repair Left External Auditory Canal, Via Natural or Artificial Opening Endoscopic
+09Q4XZZ	1	Repair Left External Auditory Canal, External Approach
+09Q50ZZ	1	Repair Right Middle Ear, Open Approach
+09Q58ZZ	1	Repair Right Middle Ear, Via Natural or Artificial Opening Endoscopic
+09Q60ZZ	1	Repair Left Middle Ear, Open Approach
+09Q68ZZ	1	Repair Left Middle Ear, Via Natural or Artificial Opening Endoscopic
+09Q70ZZ	1	Repair Right Tympanic Membrane, Open Approach
+09Q73ZZ	1	Repair Right Tympanic Membrane, Percutaneous Approach
+09Q74ZZ	1	Repair Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09Q77ZZ	1	Repair Right Tympanic Membrane, Via Natural or Artificial Opening
+09Q78ZZ	1	Repair Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09Q80ZZ	1	Repair Left Tympanic Membrane, Open Approach
+09Q83ZZ	1	Repair Left Tympanic Membrane, Percutaneous Approach
+09Q84ZZ	1	Repair Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09Q87ZZ	1	Repair Left Tympanic Membrane, Via Natural or Artificial Opening
+09Q88ZZ	1	Repair Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09Q90ZZ	1	Repair Right Auditory Ossicle, Open Approach
+09Q98ZZ	1	Repair Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09QA0ZZ	1	Repair Left Auditory Ossicle, Open Approach
+09QA8ZZ	1	Repair Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09QB0ZZ	1	Repair Right Mastoid Sinus, Open Approach
+09QB3ZZ	1	Repair Right Mastoid Sinus, Percutaneous Approach
+09QB4ZZ	1	Repair Right Mastoid Sinus, Percutaneous Endoscopic Approach
+09QB8ZZ	1	Repair Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09QC0ZZ	1	Repair Left Mastoid Sinus, Open Approach
+09QC3ZZ	1	Repair Left Mastoid Sinus, Percutaneous Approach
+09QC4ZZ	1	Repair Left Mastoid Sinus, Percutaneous Endoscopic Approach
+09QC8ZZ	1	Repair Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09QD0ZZ	1	Repair Right Inner Ear, Open Approach
+09QD8ZZ	1	Repair Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+09QE0ZZ	1	Repair Left Inner Ear, Open Approach
+09QE8ZZ	1	Repair Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+09QF0ZZ	1	Repair Right Eustachian Tube, Open Approach
+09QF3ZZ	1	Repair Right Eustachian Tube, Percutaneous Approach
+09QF4ZZ	1	Repair Right Eustachian Tube, Percutaneous Endoscopic Approach
+09QF7ZZ	1	Repair Right Eustachian Tube, Via Natural or Artificial Opening
+09QF8ZZ	1	Repair Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09QFXZZ	1	Repair Right Eustachian Tube, External Approach
+09QG0ZZ	1	Repair Left Eustachian Tube, Open Approach
+09QG3ZZ	1	Repair Left Eustachian Tube, Percutaneous Approach
+09QG4ZZ	1	Repair Left Eustachian Tube, Percutaneous Endoscopic Approach
+09QG7ZZ	1	Repair Left Eustachian Tube, Via Natural or Artificial Opening
+09QG8ZZ	1	Repair Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09QGXZZ	1	Repair Left Eustachian Tube, External Approach
+09QK0ZZ	1	Repair Nasal Mucosa and Soft Tissue, Open Approach
+09QK3ZZ	1	Repair Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09QK4ZZ	1	Repair Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09QK8ZZ	1	Repair Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09QKXZZ	1	Repair Nasal Mucosa and Soft Tissue, External Approach
+09QL0ZZ	1	Repair Nasal Turbinate, Open Approach
+09QL3ZZ	1	Repair Nasal Turbinate, Percutaneous Approach
+09QL4ZZ	1	Repair Nasal Turbinate, Percutaneous Endoscopic Approach
+09QL7ZZ	1	Repair Nasal Turbinate, Via Natural or Artificial Opening
+09QL8ZZ	1	Repair Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+09QM0ZZ	1	Repair Nasal Septum, Open Approach
+09QM3ZZ	1	Repair Nasal Septum, Percutaneous Approach
+09QM4ZZ	1	Repair Nasal Septum, Percutaneous Endoscopic Approach
+09QM8ZZ	1	Repair Nasal Septum, Via Natural or Artificial Opening Endoscopic
+09QN0ZZ	1	Repair Nasopharynx, Open Approach
+09QN3ZZ	1	Repair Nasopharynx, Percutaneous Approach
+09QN4ZZ	1	Repair Nasopharynx, Percutaneous Endoscopic Approach
+09QN7ZZ	1	Repair Nasopharynx, Via Natural or Artificial Opening
+09QN8ZZ	1	Repair Nasopharynx, Via Natural or Artificial Opening Endoscopic
+09QP0ZZ	1	Repair Accessory Sinus, Open Approach
+09QP3ZZ	1	Repair Accessory Sinus, Percutaneous Approach
+09QP4ZZ	1	Repair Accessory Sinus, Percutaneous Endoscopic Approach
+09QP8ZZ	1	Repair Accessory Sinus, Via Natural or Artificial Opening Endoscopic
+09QQ0ZZ	1	Repair Right Maxillary Sinus, Open Approach
+09QQ3ZZ	1	Repair Right Maxillary Sinus, Percutaneous Approach
+09QQ4ZZ	1	Repair Right Maxillary Sinus, Percutaneous Endoscopic Approach
+09QQ8ZZ	1	Repair Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09QR0ZZ	1	Repair Left Maxillary Sinus, Open Approach
+09QR3ZZ	1	Repair Left Maxillary Sinus, Percutaneous Approach
+09QR4ZZ	1	Repair Left Maxillary Sinus, Percutaneous Endoscopic Approach
+09QR8ZZ	1	Repair Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09QS0ZZ	1	Repair Right Frontal Sinus, Open Approach
+09QS3ZZ	1	Repair Right Frontal Sinus, Percutaneous Approach
+09QS4ZZ	1	Repair Right Frontal Sinus, Percutaneous Endoscopic Approach
+09QS8ZZ	1	Repair Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09QT0ZZ	1	Repair Left Frontal Sinus, Open Approach
+09QT3ZZ	1	Repair Left Frontal Sinus, Percutaneous Approach
+09QT4ZZ	1	Repair Left Frontal Sinus, Percutaneous Endoscopic Approach
+09QT8ZZ	1	Repair Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09QU0ZZ	1	Repair Right Ethmoid Sinus, Open Approach
+09QU3ZZ	1	Repair Right Ethmoid Sinus, Percutaneous Approach
+09QU4ZZ	1	Repair Right Ethmoid Sinus, Percutaneous Endoscopic Approach
+09QU8ZZ	1	Repair Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09QV0ZZ	1	Repair Left Ethmoid Sinus, Open Approach
+09QV3ZZ	1	Repair Left Ethmoid Sinus, Percutaneous Approach
+09QV4ZZ	1	Repair Left Ethmoid Sinus, Percutaneous Endoscopic Approach
+09QV8ZZ	1	Repair Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09QW0ZZ	1	Repair Right Sphenoid Sinus, Open Approach
+09QW3ZZ	1	Repair Right Sphenoid Sinus, Percutaneous Approach
+09QW4ZZ	1	Repair Right Sphenoid Sinus, Percutaneous Endoscopic Approach
+09QW8ZZ	1	Repair Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09QX0ZZ	1	Repair Left Sphenoid Sinus, Open Approach
+09QX3ZZ	1	Repair Left Sphenoid Sinus, Percutaneous Approach
+09QX4ZZ	1	Repair Left Sphenoid Sinus, Percutaneous Endoscopic Approach
+09QX8ZZ	1	Repair Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09R	0	Ear, Nose, Sinus, Replacement
+09R007Z	1	Replacement of Right External Ear with Autologous Tissue Substitute, Open Approach
+09R00JZ	1	Replacement of Right External Ear with Synthetic Substitute, Open Approach
+09R00KZ	1	Replacement of Right External Ear with Nonautologous Tissue Substitute, Open Approach
+09R0X7Z	1	Replacement of Right External Ear with Autologous Tissue Substitute, External Approach
+09R0XJZ	1	Replacement of Right External Ear with Synthetic Substitute, External Approach
+09R0XKZ	1	Replacement of Right External Ear with Nonautologous Tissue Substitute, External Approach
+09R107Z	1	Replacement of Left External Ear with Autologous Tissue Substitute, Open Approach
+09R10JZ	1	Replacement of Left External Ear with Synthetic Substitute, Open Approach
+09R10KZ	1	Replacement of Left External Ear with Nonautologous Tissue Substitute, Open Approach
+09R1X7Z	1	Replacement of Left External Ear with Autologous Tissue Substitute, External Approach
+09R1XJZ	1	Replacement of Left External Ear with Synthetic Substitute, External Approach
+09R1XKZ	1	Replacement of Left External Ear with Nonautologous Tissue Substitute, External Approach
+09R207Z	1	Replacement of Bilateral External Ear with Autologous Tissue Substitute, Open Approach
+09R20JZ	1	Replacement of Bilateral External Ear with Synthetic Substitute, Open Approach
+09R20KZ	1	Replacement of Bilateral External Ear with Nonautologous Tissue Substitute, Open Approach
+09R2X7Z	1	Replacement of Bilateral External Ear with Autologous Tissue Substitute, External Approach
+09R2XJZ	1	Replacement of Bilateral External Ear with Synthetic Substitute, External Approach
+09R2XKZ	1	Replacement of Bilateral External Ear with Nonautologous Tissue Substitute, External Approach
+09R507Z	1	Replacement of Right Middle Ear with Autologous Tissue Substitute, Open Approach
+09R50JZ	1	Replacement of Right Middle Ear with Synthetic Substitute, Open Approach
+09R50KZ	1	Replacement of Right Middle Ear with Nonautologous Tissue Substitute, Open Approach
+09R607Z	1	Replacement of Left Middle Ear with Autologous Tissue Substitute, Open Approach
+09R60JZ	1	Replacement of Left Middle Ear with Synthetic Substitute, Open Approach
+09R60KZ	1	Replacement of Left Middle Ear with Nonautologous Tissue Substitute, Open Approach
+09R707Z	1	Replacement of Right Tympanic Membrane with Autologous Tissue Substitute, Open Approach
+09R70JZ	1	Replacement of Right Tympanic Membrane with Synthetic Substitute, Open Approach
+09R70KZ	1	Replacement of Right Tympanic Membrane with Nonautologous Tissue Substitute, Open Approach
+09R777Z	1	Replacement of Right Tympanic Membrane with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09R77JZ	1	Replacement of Right Tympanic Membrane with Synthetic Substitute, Via Natural or Artificial Opening
+09R77KZ	1	Replacement of Right Tympanic Membrane with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09R787Z	1	Replacement of Right Tympanic Membrane with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09R78JZ	1	Replacement of Right Tympanic Membrane with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09R78KZ	1	Replacement of Right Tympanic Membrane with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09R807Z	1	Replacement of Left Tympanic Membrane with Autologous Tissue Substitute, Open Approach
+09R80JZ	1	Replacement of Left Tympanic Membrane with Synthetic Substitute, Open Approach
+09R80KZ	1	Replacement of Left Tympanic Membrane with Nonautologous Tissue Substitute, Open Approach
+09R877Z	1	Replacement of Left Tympanic Membrane with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09R87JZ	1	Replacement of Left Tympanic Membrane with Synthetic Substitute, Via Natural or Artificial Opening
+09R87KZ	1	Replacement of Left Tympanic Membrane with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09R887Z	1	Replacement of Left Tympanic Membrane with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09R88JZ	1	Replacement of Left Tympanic Membrane with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09R88KZ	1	Replacement of Left Tympanic Membrane with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09R907Z	1	Replacement of Right Auditory Ossicle with Autologous Tissue Substitute, Open Approach
+09R90JZ	1	Replacement of Right Auditory Ossicle with Synthetic Substitute, Open Approach
+09R90KZ	1	Replacement of Right Auditory Ossicle with Nonautologous Tissue Substitute, Open Approach
+09RA07Z	1	Replacement of Left Auditory Ossicle with Autologous Tissue Substitute, Open Approach
+09RA0JZ	1	Replacement of Left Auditory Ossicle with Synthetic Substitute, Open Approach
+09RA0KZ	1	Replacement of Left Auditory Ossicle with Nonautologous Tissue Substitute, Open Approach
+09RD07Z	1	Replacement of Right Inner Ear with Autologous Tissue Substitute, Open Approach
+09RD0JZ	1	Replacement of Right Inner Ear with Synthetic Substitute, Open Approach
+09RD0KZ	1	Replacement of Right Inner Ear with Nonautologous Tissue Substitute, Open Approach
+09RE07Z	1	Replacement of Left Inner Ear with Autologous Tissue Substitute, Open Approach
+09RE0JZ	1	Replacement of Left Inner Ear with Synthetic Substitute, Open Approach
+09RE0KZ	1	Replacement of Left Inner Ear with Nonautologous Tissue Substitute, Open Approach
+09RK07Z	1	Replacement of Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, Open Approach
+09RK0JZ	1	Replacement of Nasal Mucosa and Soft Tissue with Synthetic Substitute, Open Approach
+09RK0KZ	1	Replacement of Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, Open Approach
+09RKX7Z	1	Replacement of Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, External Approach
+09RKXJZ	1	Replacement of Nasal Mucosa and Soft Tissue with Synthetic Substitute, External Approach
+09RKXKZ	1	Replacement of Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, External Approach
+09RL07Z	1	Replacement of Nasal Turbinate with Autologous Tissue Substitute, Open Approach
+09RL0JZ	1	Replacement of Nasal Turbinate with Synthetic Substitute, Open Approach
+09RL0KZ	1	Replacement of Nasal Turbinate with Nonautologous Tissue Substitute, Open Approach
+09RL37Z	1	Replacement of Nasal Turbinate with Autologous Tissue Substitute, Percutaneous Approach
+09RL3JZ	1	Replacement of Nasal Turbinate with Synthetic Substitute, Percutaneous Approach
+09RL3KZ	1	Replacement of Nasal Turbinate with Nonautologous Tissue Substitute, Percutaneous Approach
+09RL47Z	1	Replacement of Nasal Turbinate with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09RL4JZ	1	Replacement of Nasal Turbinate with Synthetic Substitute, Percutaneous Endoscopic Approach
+09RL4KZ	1	Replacement of Nasal Turbinate with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09RL77Z	1	Replacement of Nasal Turbinate with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09RL7JZ	1	Replacement of Nasal Turbinate with Synthetic Substitute, Via Natural or Artificial Opening
+09RL7KZ	1	Replacement of Nasal Turbinate with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09RL87Z	1	Replacement of Nasal Turbinate with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09RL8JZ	1	Replacement of Nasal Turbinate with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09RL8KZ	1	Replacement of Nasal Turbinate with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09RM07Z	1	Replacement of Nasal Septum with Autologous Tissue Substitute, Open Approach
+09RM0JZ	1	Replacement of Nasal Septum with Synthetic Substitute, Open Approach
+09RM0KZ	1	Replacement of Nasal Septum with Nonautologous Tissue Substitute, Open Approach
+09RM37Z	1	Replacement of Nasal Septum with Autologous Tissue Substitute, Percutaneous Approach
+09RM3JZ	1	Replacement of Nasal Septum with Synthetic Substitute, Percutaneous Approach
+09RM3KZ	1	Replacement of Nasal Septum with Nonautologous Tissue Substitute, Percutaneous Approach
+09RM47Z	1	Replacement of Nasal Septum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09RM4JZ	1	Replacement of Nasal Septum with Synthetic Substitute, Percutaneous Endoscopic Approach
+09RM4KZ	1	Replacement of Nasal Septum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09RN07Z	1	Replacement of Nasopharynx with Autologous Tissue Substitute, Open Approach
+09RN0JZ	1	Replacement of Nasopharynx with Synthetic Substitute, Open Approach
+09RN0KZ	1	Replacement of Nasopharynx with Nonautologous Tissue Substitute, Open Approach
+09RN77Z	1	Replacement of Nasopharynx with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09RN7JZ	1	Replacement of Nasopharynx with Synthetic Substitute, Via Natural or Artificial Opening
+09RN7KZ	1	Replacement of Nasopharynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09RN87Z	1	Replacement of Nasopharynx with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09RN8JZ	1	Replacement of Nasopharynx with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09RN8KZ	1	Replacement of Nasopharynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09S	0	Ear, Nose, Sinus, Reposition
+09S00ZZ	1	Reposition Right External Ear, Open Approach
+09S04ZZ	1	Reposition Right External Ear, Percutaneous Endoscopic Approach
+09S0XZZ	1	Reposition Right External Ear, External Approach
+09S10ZZ	1	Reposition Left External Ear, Open Approach
+09S14ZZ	1	Reposition Left External Ear, Percutaneous Endoscopic Approach
+09S1XZZ	1	Reposition Left External Ear, External Approach
+09S20ZZ	1	Reposition Bilateral External Ear, Open Approach
+09S24ZZ	1	Reposition Bilateral External Ear, Percutaneous Endoscopic Approach
+09S2XZZ	1	Reposition Bilateral External Ear, External Approach
+09S70ZZ	1	Reposition Right Tympanic Membrane, Open Approach
+09S74ZZ	1	Reposition Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09S77ZZ	1	Reposition Right Tympanic Membrane, Via Natural or Artificial Opening
+09S78ZZ	1	Reposition Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09S80ZZ	1	Reposition Left Tympanic Membrane, Open Approach
+09S84ZZ	1	Reposition Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09S87ZZ	1	Reposition Left Tympanic Membrane, Via Natural or Artificial Opening
+09S88ZZ	1	Reposition Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09S90ZZ	1	Reposition Right Auditory Ossicle, Open Approach
+09S94ZZ	1	Reposition Right Auditory Ossicle, Percutaneous Endoscopic Approach
+09SA0ZZ	1	Reposition Left Auditory Ossicle, Open Approach
+09SA4ZZ	1	Reposition Left Auditory Ossicle, Percutaneous Endoscopic Approach
+09SF0ZZ	1	Reposition Right Eustachian Tube, Open Approach
+09SF4ZZ	1	Reposition Right Eustachian Tube, Percutaneous Endoscopic Approach
+09SF7ZZ	1	Reposition Right Eustachian Tube, Via Natural or Artificial Opening
+09SF8ZZ	1	Reposition Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09SG0ZZ	1	Reposition Left Eustachian Tube, Open Approach
+09SG4ZZ	1	Reposition Left Eustachian Tube, Percutaneous Endoscopic Approach
+09SG7ZZ	1	Reposition Left Eustachian Tube, Via Natural or Artificial Opening
+09SG8ZZ	1	Reposition Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09SK0ZZ	1	Reposition Nasal Mucosa and Soft Tissue, Open Approach
+09SK4ZZ	1	Reposition Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09SKXZZ	1	Reposition Nasal Mucosa and Soft Tissue, External Approach
+09SL0ZZ	1	Reposition Nasal Turbinate, Open Approach
+09SL4ZZ	1	Reposition Nasal Turbinate, Percutaneous Endoscopic Approach
+09SL7ZZ	1	Reposition Nasal Turbinate, Via Natural or Artificial Opening
+09SL8ZZ	1	Reposition Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+09SM0ZZ	1	Reposition Nasal Septum, Open Approach
+09SM4ZZ	1	Reposition Nasal Septum, Percutaneous Endoscopic Approach
+09T	0	Ear, Nose, Sinus, Resection
+09T00ZZ	1	Resection of Right External Ear, Open Approach
+09T04ZZ	1	Resection of Right External Ear, Percutaneous Endoscopic Approach
+09T0XZZ	1	Resection of Right External Ear, External Approach
+09T10ZZ	1	Resection of Left External Ear, Open Approach
+09T14ZZ	1	Resection of Left External Ear, Percutaneous Endoscopic Approach
+09T1XZZ	1	Resection of Left External Ear, External Approach
+09T50ZZ	1	Resection of Right Middle Ear, Open Approach
+09T58ZZ	1	Resection of Right Middle Ear, Via Natural or Artificial Opening Endoscopic
+09T60ZZ	1	Resection of Left Middle Ear, Open Approach
+09T68ZZ	1	Resection of Left Middle Ear, Via Natural or Artificial Opening Endoscopic
+09T70ZZ	1	Resection of Right Tympanic Membrane, Open Approach
+09T74ZZ	1	Resection of Right Tympanic Membrane, Percutaneous Endoscopic Approach
+09T77ZZ	1	Resection of Right Tympanic Membrane, Via Natural or Artificial Opening
+09T78ZZ	1	Resection of Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09T80ZZ	1	Resection of Left Tympanic Membrane, Open Approach
+09T84ZZ	1	Resection of Left Tympanic Membrane, Percutaneous Endoscopic Approach
+09T87ZZ	1	Resection of Left Tympanic Membrane, Via Natural or Artificial Opening
+09T88ZZ	1	Resection of Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09T90ZZ	1	Resection of Right Auditory Ossicle, Open Approach
+09T98ZZ	1	Resection of Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09TA0ZZ	1	Resection of Left Auditory Ossicle, Open Approach
+09TA8ZZ	1	Resection of Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09TB0ZZ	1	Resection of Right Mastoid Sinus, Open Approach
+09TB4ZZ	1	Resection of Right Mastoid Sinus, Percutaneous Endoscopic Approach
+09TB8ZZ	1	Resection of Right Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09TC0ZZ	1	Resection of Left Mastoid Sinus, Open Approach
+09TC4ZZ	1	Resection of Left Mastoid Sinus, Percutaneous Endoscopic Approach
+09TC8ZZ	1	Resection of Left Mastoid Sinus, Via Natural or Artificial Opening Endoscopic
+09TD0ZZ	1	Resection of Right Inner Ear, Open Approach
+09TD8ZZ	1	Resection of Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+09TE0ZZ	1	Resection of Left Inner Ear, Open Approach
+09TE8ZZ	1	Resection of Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+09TF0ZZ	1	Resection of Right Eustachian Tube, Open Approach
+09TF4ZZ	1	Resection of Right Eustachian Tube, Percutaneous Endoscopic Approach
+09TF7ZZ	1	Resection of Right Eustachian Tube, Via Natural or Artificial Opening
+09TF8ZZ	1	Resection of Right Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09TG0ZZ	1	Resection of Left Eustachian Tube, Open Approach
+09TG4ZZ	1	Resection of Left Eustachian Tube, Percutaneous Endoscopic Approach
+09TG7ZZ	1	Resection of Left Eustachian Tube, Via Natural or Artificial Opening
+09TG8ZZ	1	Resection of Left Eustachian Tube, Via Natural or Artificial Opening Endoscopic
+09TK0ZZ	1	Resection of Nasal Mucosa and Soft Tissue, Open Approach
+09TK4ZZ	1	Resection of Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09TK8ZZ	1	Resection of Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09TKXZZ	1	Resection of Nasal Mucosa and Soft Tissue, External Approach
+09TL0ZZ	1	Resection of Nasal Turbinate, Open Approach
+09TL4ZZ	1	Resection of Nasal Turbinate, Percutaneous Endoscopic Approach
+09TL7ZZ	1	Resection of Nasal Turbinate, Via Natural or Artificial Opening
+09TL8ZZ	1	Resection of Nasal Turbinate, Via Natural or Artificial Opening Endoscopic
+09TM0ZZ	1	Resection of Nasal Septum, Open Approach
+09TM4ZZ	1	Resection of Nasal Septum, Percutaneous Endoscopic Approach
+09TM8ZZ	1	Resection of Nasal Septum, Via Natural or Artificial Opening Endoscopic
+09TN0ZZ	1	Resection of Nasopharynx, Open Approach
+09TN4ZZ	1	Resection of Nasopharynx, Percutaneous Endoscopic Approach
+09TN7ZZ	1	Resection of Nasopharynx, Via Natural or Artificial Opening
+09TN8ZZ	1	Resection of Nasopharynx, Via Natural or Artificial Opening Endoscopic
+09TP0ZZ	1	Resection of Accessory Sinus, Open Approach
+09TP4ZZ	1	Resection of Accessory Sinus, Percutaneous Endoscopic Approach
+09TP8ZZ	1	Resection of Accessory Sinus, Via Natural or Artificial Opening Endoscopic
+09TQ0ZZ	1	Resection of Right Maxillary Sinus, Open Approach
+09TQ4ZZ	1	Resection of Right Maxillary Sinus, Percutaneous Endoscopic Approach
+09TQ8ZZ	1	Resection of Right Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09TR0ZZ	1	Resection of Left Maxillary Sinus, Open Approach
+09TR4ZZ	1	Resection of Left Maxillary Sinus, Percutaneous Endoscopic Approach
+09TR8ZZ	1	Resection of Left Maxillary Sinus, Via Natural or Artificial Opening Endoscopic
+09TS0ZZ	1	Resection of Right Frontal Sinus, Open Approach
+09TS4ZZ	1	Resection of Right Frontal Sinus, Percutaneous Endoscopic Approach
+09TS8ZZ	1	Resection of Right Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09TT0ZZ	1	Resection of Left Frontal Sinus, Open Approach
+09TT4ZZ	1	Resection of Left Frontal Sinus, Percutaneous Endoscopic Approach
+09TT8ZZ	1	Resection of Left Frontal Sinus, Via Natural or Artificial Opening Endoscopic
+09TU0ZZ	1	Resection of Right Ethmoid Sinus, Open Approach
+09TU4ZZ	1	Resection of Right Ethmoid Sinus, Percutaneous Endoscopic Approach
+09TU8ZZ	1	Resection of Right Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09TV0ZZ	1	Resection of Left Ethmoid Sinus, Open Approach
+09TV4ZZ	1	Resection of Left Ethmoid Sinus, Percutaneous Endoscopic Approach
+09TV8ZZ	1	Resection of Left Ethmoid Sinus, Via Natural or Artificial Opening Endoscopic
+09TW0ZZ	1	Resection of Right Sphenoid Sinus, Open Approach
+09TW4ZZ	1	Resection of Right Sphenoid Sinus, Percutaneous Endoscopic Approach
+09TW8ZZ	1	Resection of Right Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09TX0ZZ	1	Resection of Left Sphenoid Sinus, Open Approach
+09TX4ZZ	1	Resection of Left Sphenoid Sinus, Percutaneous Endoscopic Approach
+09TX8ZZ	1	Resection of Left Sphenoid Sinus, Via Natural or Artificial Opening Endoscopic
+09U	0	Ear, Nose, Sinus, Supplement
+09U007Z	1	Supplement Right External Ear with Autologous Tissue Substitute, Open Approach
+09U00JZ	1	Supplement Right External Ear with Synthetic Substitute, Open Approach
+09U00KZ	1	Supplement Right External Ear with Nonautologous Tissue Substitute, Open Approach
+09U0X7Z	1	Supplement Right External Ear with Autologous Tissue Substitute, External Approach
+09U0XJZ	1	Supplement Right External Ear with Synthetic Substitute, External Approach
+09U0XKZ	1	Supplement Right External Ear with Nonautologous Tissue Substitute, External Approach
+09U107Z	1	Supplement Left External Ear with Autologous Tissue Substitute, Open Approach
+09U10JZ	1	Supplement Left External Ear with Synthetic Substitute, Open Approach
+09U10KZ	1	Supplement Left External Ear with Nonautologous Tissue Substitute, Open Approach
+09U1X7Z	1	Supplement Left External Ear with Autologous Tissue Substitute, External Approach
+09U1XJZ	1	Supplement Left External Ear with Synthetic Substitute, External Approach
+09U1XKZ	1	Supplement Left External Ear with Nonautologous Tissue Substitute, External Approach
+09U207Z	1	Supplement Bilateral External Ear with Autologous Tissue Substitute, Open Approach
+09U20JZ	1	Supplement Bilateral External Ear with Synthetic Substitute, Open Approach
+09U20KZ	1	Supplement Bilateral External Ear with Nonautologous Tissue Substitute, Open Approach
+09U2X7Z	1	Supplement Bilateral External Ear with Autologous Tissue Substitute, External Approach
+09U2XJZ	1	Supplement Bilateral External Ear with Synthetic Substitute, External Approach
+09U2XKZ	1	Supplement Bilateral External Ear with Nonautologous Tissue Substitute, External Approach
+09U507Z	1	Supplement Right Middle Ear with Autologous Tissue Substitute, Open Approach
+09U50JZ	1	Supplement Right Middle Ear with Synthetic Substitute, Open Approach
+09U50KZ	1	Supplement Right Middle Ear with Nonautologous Tissue Substitute, Open Approach
+09U587Z	1	Supplement Right Middle Ear with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U58JZ	1	Supplement Right Middle Ear with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09U58KZ	1	Supplement Right Middle Ear with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U607Z	1	Supplement Left Middle Ear with Autologous Tissue Substitute, Open Approach
+09U60JZ	1	Supplement Left Middle Ear with Synthetic Substitute, Open Approach
+09U60KZ	1	Supplement Left Middle Ear with Nonautologous Tissue Substitute, Open Approach
+09U687Z	1	Supplement Left Middle Ear with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U68JZ	1	Supplement Left Middle Ear with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09U68KZ	1	Supplement Left Middle Ear with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U707Z	1	Supplement Right Tympanic Membrane with Autologous Tissue Substitute, Open Approach
+09U70JZ	1	Supplement Right Tympanic Membrane with Synthetic Substitute, Open Approach
+09U70KZ	1	Supplement Right Tympanic Membrane with Nonautologous Tissue Substitute, Open Approach
+09U777Z	1	Supplement Right Tympanic Membrane with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09U77JZ	1	Supplement Right Tympanic Membrane with Synthetic Substitute, Via Natural or Artificial Opening
+09U77KZ	1	Supplement Right Tympanic Membrane with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09U787Z	1	Supplement Right Tympanic Membrane with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U78JZ	1	Supplement Right Tympanic Membrane with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09U78KZ	1	Supplement Right Tympanic Membrane with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U807Z	1	Supplement Left Tympanic Membrane with Autologous Tissue Substitute, Open Approach
+09U80JZ	1	Supplement Left Tympanic Membrane with Synthetic Substitute, Open Approach
+09U80KZ	1	Supplement Left Tympanic Membrane with Nonautologous Tissue Substitute, Open Approach
+09U877Z	1	Supplement Left Tympanic Membrane with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09U87JZ	1	Supplement Left Tympanic Membrane with Synthetic Substitute, Via Natural or Artificial Opening
+09U87KZ	1	Supplement Left Tympanic Membrane with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09U887Z	1	Supplement Left Tympanic Membrane with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U88JZ	1	Supplement Left Tympanic Membrane with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09U88KZ	1	Supplement Left Tympanic Membrane with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U907Z	1	Supplement Right Auditory Ossicle with Autologous Tissue Substitute, Open Approach
+09U90JZ	1	Supplement Right Auditory Ossicle with Synthetic Substitute, Open Approach
+09U90KZ	1	Supplement Right Auditory Ossicle with Nonautologous Tissue Substitute, Open Approach
+09U987Z	1	Supplement Right Auditory Ossicle with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09U98JZ	1	Supplement Right Auditory Ossicle with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09U98KZ	1	Supplement Right Auditory Ossicle with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UA07Z	1	Supplement Left Auditory Ossicle with Autologous Tissue Substitute, Open Approach
+09UA0JZ	1	Supplement Left Auditory Ossicle with Synthetic Substitute, Open Approach
+09UA0KZ	1	Supplement Left Auditory Ossicle with Nonautologous Tissue Substitute, Open Approach
+09UA87Z	1	Supplement Left Auditory Ossicle with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UA8JZ	1	Supplement Left Auditory Ossicle with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UA8KZ	1	Supplement Left Auditory Ossicle with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UB07Z	1	Supplement Right Mastoid Sinus with Autologous Tissue Substitute, Open Approach
+09UB0JZ	1	Supplement Right Mastoid Sinus with Synthetic Substitute, Open Approach
+09UB0KZ	1	Supplement Right Mastoid Sinus with Nonautologous Tissue Substitute, Open Approach
+09UB37Z	1	Supplement Right Mastoid Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UB3JZ	1	Supplement Right Mastoid Sinus with Synthetic Substitute, Percutaneous Approach
+09UB3KZ	1	Supplement Right Mastoid Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UB47Z	1	Supplement Right Mastoid Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UB4JZ	1	Supplement Right Mastoid Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UB4KZ	1	Supplement Right Mastoid Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UB77Z	1	Supplement Right Mastoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UB7JZ	1	Supplement Right Mastoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UB7KZ	1	Supplement Right Mastoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UB87Z	1	Supplement Right Mastoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UB8JZ	1	Supplement Right Mastoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UB8KZ	1	Supplement Right Mastoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UC07Z	1	Supplement Left Mastoid Sinus with Autologous Tissue Substitute, Open Approach
+09UC0JZ	1	Supplement Left Mastoid Sinus with Synthetic Substitute, Open Approach
+09UC0KZ	1	Supplement Left Mastoid Sinus with Nonautologous Tissue Substitute, Open Approach
+09UC37Z	1	Supplement Left Mastoid Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UC3JZ	1	Supplement Left Mastoid Sinus with Synthetic Substitute, Percutaneous Approach
+09UC3KZ	1	Supplement Left Mastoid Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UC47Z	1	Supplement Left Mastoid Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UC4JZ	1	Supplement Left Mastoid Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UC4KZ	1	Supplement Left Mastoid Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UC77Z	1	Supplement Left Mastoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UC7JZ	1	Supplement Left Mastoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UC7KZ	1	Supplement Left Mastoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UC87Z	1	Supplement Left Mastoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UC8JZ	1	Supplement Left Mastoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UC8KZ	1	Supplement Left Mastoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UD07Z	1	Supplement Right Inner Ear with Autologous Tissue Substitute, Open Approach
+09UD0JZ	1	Supplement Right Inner Ear with Synthetic Substitute, Open Approach
+09UD0KZ	1	Supplement Right Inner Ear with Nonautologous Tissue Substitute, Open Approach
+09UD87Z	1	Supplement Right Inner Ear with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UD8JZ	1	Supplement Right Inner Ear with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UD8KZ	1	Supplement Right Inner Ear with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UE07Z	1	Supplement Left Inner Ear with Autologous Tissue Substitute, Open Approach
+09UE0JZ	1	Supplement Left Inner Ear with Synthetic Substitute, Open Approach
+09UE0KZ	1	Supplement Left Inner Ear with Nonautologous Tissue Substitute, Open Approach
+09UE87Z	1	Supplement Left Inner Ear with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UE8JZ	1	Supplement Left Inner Ear with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UE8KZ	1	Supplement Left Inner Ear with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UK07Z	1	Supplement Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, Open Approach
+09UK0JZ	1	Supplement Nasal Mucosa and Soft Tissue with Synthetic Substitute, Open Approach
+09UK0KZ	1	Supplement Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, Open Approach
+09UK87Z	1	Supplement Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UK8JZ	1	Supplement Nasal Mucosa and Soft Tissue with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UK8KZ	1	Supplement Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UKX7Z	1	Supplement Nasal Mucosa and Soft Tissue with Autologous Tissue Substitute, External Approach
+09UKXJZ	1	Supplement Nasal Mucosa and Soft Tissue with Synthetic Substitute, External Approach
+09UKXKZ	1	Supplement Nasal Mucosa and Soft Tissue with Nonautologous Tissue Substitute, External Approach
+09UL07Z	1	Supplement Nasal Turbinate with Autologous Tissue Substitute, Open Approach
+09UL0JZ	1	Supplement Nasal Turbinate with Synthetic Substitute, Open Approach
+09UL0KZ	1	Supplement Nasal Turbinate with Nonautologous Tissue Substitute, Open Approach
+09UL37Z	1	Supplement Nasal Turbinate with Autologous Tissue Substitute, Percutaneous Approach
+09UL3JZ	1	Supplement Nasal Turbinate with Synthetic Substitute, Percutaneous Approach
+09UL3KZ	1	Supplement Nasal Turbinate with Nonautologous Tissue Substitute, Percutaneous Approach
+09UL47Z	1	Supplement Nasal Turbinate with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UL4JZ	1	Supplement Nasal Turbinate with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UL4KZ	1	Supplement Nasal Turbinate with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UL77Z	1	Supplement Nasal Turbinate with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UL7JZ	1	Supplement Nasal Turbinate with Synthetic Substitute, Via Natural or Artificial Opening
+09UL7KZ	1	Supplement Nasal Turbinate with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UL87Z	1	Supplement Nasal Turbinate with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UL8JZ	1	Supplement Nasal Turbinate with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UL8KZ	1	Supplement Nasal Turbinate with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UM07Z	1	Supplement Nasal Septum with Autologous Tissue Substitute, Open Approach
+09UM0JZ	1	Supplement Nasal Septum with Synthetic Substitute, Open Approach
+09UM0KZ	1	Supplement Nasal Septum with Nonautologous Tissue Substitute, Open Approach
+09UM37Z	1	Supplement Nasal Septum with Autologous Tissue Substitute, Percutaneous Approach
+09UM3JZ	1	Supplement Nasal Septum with Synthetic Substitute, Percutaneous Approach
+09UM3KZ	1	Supplement Nasal Septum with Nonautologous Tissue Substitute, Percutaneous Approach
+09UM47Z	1	Supplement Nasal Septum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UM4JZ	1	Supplement Nasal Septum with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UM4KZ	1	Supplement Nasal Septum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UM87Z	1	Supplement Nasal Septum with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UM8JZ	1	Supplement Nasal Septum with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UM8KZ	1	Supplement Nasal Septum with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UN07Z	1	Supplement Nasopharynx with Autologous Tissue Substitute, Open Approach
+09UN0JZ	1	Supplement Nasopharynx with Synthetic Substitute, Open Approach
+09UN0KZ	1	Supplement Nasopharynx with Nonautologous Tissue Substitute, Open Approach
+09UN77Z	1	Supplement Nasopharynx with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UN7JZ	1	Supplement Nasopharynx with Synthetic Substitute, Via Natural or Artificial Opening
+09UN7KZ	1	Supplement Nasopharynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UN87Z	1	Supplement Nasopharynx with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UN8JZ	1	Supplement Nasopharynx with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UN8KZ	1	Supplement Nasopharynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UP07Z	1	Supplement Accessory Sinus with Autologous Tissue Substitute, Open Approach
+09UP0JZ	1	Supplement Accessory Sinus with Synthetic Substitute, Open Approach
+09UP0KZ	1	Supplement Accessory Sinus with Nonautologous Tissue Substitute, Open Approach
+09UP37Z	1	Supplement Accessory Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UP3JZ	1	Supplement Accessory Sinus with Synthetic Substitute, Percutaneous Approach
+09UP3KZ	1	Supplement Accessory Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UP47Z	1	Supplement Accessory Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UP4JZ	1	Supplement Accessory Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UP4KZ	1	Supplement Accessory Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UP77Z	1	Supplement Accessory Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UP7JZ	1	Supplement Accessory Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UP7KZ	1	Supplement Accessory Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UP87Z	1	Supplement Accessory Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UP8JZ	1	Supplement Accessory Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UP8KZ	1	Supplement Accessory Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UQ07Z	1	Supplement Right Maxillary Sinus with Autologous Tissue Substitute, Open Approach
+09UQ0JZ	1	Supplement Right Maxillary Sinus with Synthetic Substitute, Open Approach
+09UQ0KZ	1	Supplement Right Maxillary Sinus with Nonautologous Tissue Substitute, Open Approach
+09UQ37Z	1	Supplement Right Maxillary Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UQ3JZ	1	Supplement Right Maxillary Sinus with Synthetic Substitute, Percutaneous Approach
+09UQ3KZ	1	Supplement Right Maxillary Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UQ47Z	1	Supplement Right Maxillary Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UQ4JZ	1	Supplement Right Maxillary Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UQ4KZ	1	Supplement Right Maxillary Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UQ77Z	1	Supplement Right Maxillary Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UQ7JZ	1	Supplement Right Maxillary Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UQ7KZ	1	Supplement Right Maxillary Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UQ87Z	1	Supplement Right Maxillary Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UQ8JZ	1	Supplement Right Maxillary Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UQ8KZ	1	Supplement Right Maxillary Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UR07Z	1	Supplement Left Maxillary Sinus with Autologous Tissue Substitute, Open Approach
+09UR0JZ	1	Supplement Left Maxillary Sinus with Synthetic Substitute, Open Approach
+09UR0KZ	1	Supplement Left Maxillary Sinus with Nonautologous Tissue Substitute, Open Approach
+09UR37Z	1	Supplement Left Maxillary Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UR3JZ	1	Supplement Left Maxillary Sinus with Synthetic Substitute, Percutaneous Approach
+09UR3KZ	1	Supplement Left Maxillary Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UR47Z	1	Supplement Left Maxillary Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UR4JZ	1	Supplement Left Maxillary Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UR4KZ	1	Supplement Left Maxillary Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UR77Z	1	Supplement Left Maxillary Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UR7JZ	1	Supplement Left Maxillary Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UR7KZ	1	Supplement Left Maxillary Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UR87Z	1	Supplement Left Maxillary Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UR8JZ	1	Supplement Left Maxillary Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UR8KZ	1	Supplement Left Maxillary Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09US07Z	1	Supplement Right Frontal Sinus with Autologous Tissue Substitute, Open Approach
+09US0JZ	1	Supplement Right Frontal Sinus with Synthetic Substitute, Open Approach
+09US0KZ	1	Supplement Right Frontal Sinus with Nonautologous Tissue Substitute, Open Approach
+09US37Z	1	Supplement Right Frontal Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09US3JZ	1	Supplement Right Frontal Sinus with Synthetic Substitute, Percutaneous Approach
+09US3KZ	1	Supplement Right Frontal Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09US47Z	1	Supplement Right Frontal Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09US4JZ	1	Supplement Right Frontal Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09US4KZ	1	Supplement Right Frontal Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09US77Z	1	Supplement Right Frontal Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09US7JZ	1	Supplement Right Frontal Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09US7KZ	1	Supplement Right Frontal Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09US87Z	1	Supplement Right Frontal Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09US8JZ	1	Supplement Right Frontal Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09US8KZ	1	Supplement Right Frontal Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UT07Z	1	Supplement Left Frontal Sinus with Autologous Tissue Substitute, Open Approach
+09UT0JZ	1	Supplement Left Frontal Sinus with Synthetic Substitute, Open Approach
+09UT0KZ	1	Supplement Left Frontal Sinus with Nonautologous Tissue Substitute, Open Approach
+09UT37Z	1	Supplement Left Frontal Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UT3JZ	1	Supplement Left Frontal Sinus with Synthetic Substitute, Percutaneous Approach
+09UT3KZ	1	Supplement Left Frontal Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UT47Z	1	Supplement Left Frontal Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UT4JZ	1	Supplement Left Frontal Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UT4KZ	1	Supplement Left Frontal Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UT77Z	1	Supplement Left Frontal Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UT7JZ	1	Supplement Left Frontal Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UT7KZ	1	Supplement Left Frontal Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UT87Z	1	Supplement Left Frontal Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UT8JZ	1	Supplement Left Frontal Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UT8KZ	1	Supplement Left Frontal Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UU07Z	1	Supplement Right Ethmoid Sinus with Autologous Tissue Substitute, Open Approach
+09UU0JZ	1	Supplement Right Ethmoid Sinus with Synthetic Substitute, Open Approach
+09UU0KZ	1	Supplement Right Ethmoid Sinus with Nonautologous Tissue Substitute, Open Approach
+09UU37Z	1	Supplement Right Ethmoid Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UU3JZ	1	Supplement Right Ethmoid Sinus with Synthetic Substitute, Percutaneous Approach
+09UU3KZ	1	Supplement Right Ethmoid Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UU47Z	1	Supplement Right Ethmoid Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UU4JZ	1	Supplement Right Ethmoid Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UU4KZ	1	Supplement Right Ethmoid Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UU77Z	1	Supplement Right Ethmoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UU7JZ	1	Supplement Right Ethmoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UU7KZ	1	Supplement Right Ethmoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UU87Z	1	Supplement Right Ethmoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UU8JZ	1	Supplement Right Ethmoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UU8KZ	1	Supplement Right Ethmoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UV07Z	1	Supplement Left Ethmoid Sinus with Autologous Tissue Substitute, Open Approach
+09UV0JZ	1	Supplement Left Ethmoid Sinus with Synthetic Substitute, Open Approach
+09UV0KZ	1	Supplement Left Ethmoid Sinus with Nonautologous Tissue Substitute, Open Approach
+09UV37Z	1	Supplement Left Ethmoid Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UV3JZ	1	Supplement Left Ethmoid Sinus with Synthetic Substitute, Percutaneous Approach
+09UV3KZ	1	Supplement Left Ethmoid Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UV47Z	1	Supplement Left Ethmoid Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UV4JZ	1	Supplement Left Ethmoid Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UV4KZ	1	Supplement Left Ethmoid Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UV77Z	1	Supplement Left Ethmoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UV7JZ	1	Supplement Left Ethmoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UV7KZ	1	Supplement Left Ethmoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UV87Z	1	Supplement Left Ethmoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UV8JZ	1	Supplement Left Ethmoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UV8KZ	1	Supplement Left Ethmoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UW07Z	1	Supplement Right Sphenoid Sinus with Autologous Tissue Substitute, Open Approach
+09UW0JZ	1	Supplement Right Sphenoid Sinus with Synthetic Substitute, Open Approach
+09UW0KZ	1	Supplement Right Sphenoid Sinus with Nonautologous Tissue Substitute, Open Approach
+09UW37Z	1	Supplement Right Sphenoid Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UW3JZ	1	Supplement Right Sphenoid Sinus with Synthetic Substitute, Percutaneous Approach
+09UW3KZ	1	Supplement Right Sphenoid Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UW47Z	1	Supplement Right Sphenoid Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UW4JZ	1	Supplement Right Sphenoid Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UW4KZ	1	Supplement Right Sphenoid Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UW77Z	1	Supplement Right Sphenoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UW7JZ	1	Supplement Right Sphenoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UW7KZ	1	Supplement Right Sphenoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UW87Z	1	Supplement Right Sphenoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UW8JZ	1	Supplement Right Sphenoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UW8KZ	1	Supplement Right Sphenoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UX07Z	1	Supplement Left Sphenoid Sinus with Autologous Tissue Substitute, Open Approach
+09UX0JZ	1	Supplement Left Sphenoid Sinus with Synthetic Substitute, Open Approach
+09UX0KZ	1	Supplement Left Sphenoid Sinus with Nonautologous Tissue Substitute, Open Approach
+09UX37Z	1	Supplement Left Sphenoid Sinus with Autologous Tissue Substitute, Percutaneous Approach
+09UX3JZ	1	Supplement Left Sphenoid Sinus with Synthetic Substitute, Percutaneous Approach
+09UX3KZ	1	Supplement Left Sphenoid Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+09UX47Z	1	Supplement Left Sphenoid Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UX4JZ	1	Supplement Left Sphenoid Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+09UX4KZ	1	Supplement Left Sphenoid Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+09UX77Z	1	Supplement Left Sphenoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening
+09UX7JZ	1	Supplement Left Sphenoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening
+09UX7KZ	1	Supplement Left Sphenoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+09UX87Z	1	Supplement Left Sphenoid Sinus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09UX8JZ	1	Supplement Left Sphenoid Sinus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+09UX8KZ	1	Supplement Left Sphenoid Sinus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+09W	0	Ear, Nose, Sinus, Revision
+09W707Z	1	Revision of Autologous Tissue Substitute in Right Tympanic Membrane, Open Approach
+09W70JZ	1	Revision of Synthetic Substitute in Right Tympanic Membrane, Open Approach
+09W70KZ	1	Revision of Nonautologous Tissue Substitute in Right Tympanic Membrane, Open Approach
+09W777Z	1	Revision of Autologous Tissue Substitute in Right Tympanic Membrane, Via Natural or Artificial Opening
+09W77JZ	1	Revision of Synthetic Substitute in Right Tympanic Membrane, Via Natural or Artificial Opening
+09W77KZ	1	Revision of Nonautologous Tissue Substitute in Right Tympanic Membrane, Via Natural or Artificial Opening
+09W787Z	1	Revision of Autologous Tissue Substitute in Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09W78JZ	1	Revision of Synthetic Substitute in Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09W78KZ	1	Revision of Nonautologous Tissue Substitute in Right Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09W807Z	1	Revision of Autologous Tissue Substitute in Left Tympanic Membrane, Open Approach
+09W80JZ	1	Revision of Synthetic Substitute in Left Tympanic Membrane, Open Approach
+09W80KZ	1	Revision of Nonautologous Tissue Substitute in Left Tympanic Membrane, Open Approach
+09W877Z	1	Revision of Autologous Tissue Substitute in Left Tympanic Membrane, Via Natural or Artificial Opening
+09W87JZ	1	Revision of Synthetic Substitute in Left Tympanic Membrane, Via Natural or Artificial Opening
+09W87KZ	1	Revision of Nonautologous Tissue Substitute in Left Tympanic Membrane, Via Natural or Artificial Opening
+09W887Z	1	Revision of Autologous Tissue Substitute in Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09W88JZ	1	Revision of Synthetic Substitute in Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09W88KZ	1	Revision of Nonautologous Tissue Substitute in Left Tympanic Membrane, Via Natural or Artificial Opening Endoscopic
+09W907Z	1	Revision of Autologous Tissue Substitute in Right Auditory Ossicle, Open Approach
+09W90JZ	1	Revision of Synthetic Substitute in Right Auditory Ossicle, Open Approach
+09W90KZ	1	Revision of Nonautologous Tissue Substitute in Right Auditory Ossicle, Open Approach
+09W977Z	1	Revision of Autologous Tissue Substitute in Right Auditory Ossicle, Via Natural or Artificial Opening
+09W97JZ	1	Revision of Synthetic Substitute in Right Auditory Ossicle, Via Natural or Artificial Opening
+09W97KZ	1	Revision of Nonautologous Tissue Substitute in Right Auditory Ossicle, Via Natural or Artificial Opening
+09W987Z	1	Revision of Autologous Tissue Substitute in Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09W98JZ	1	Revision of Synthetic Substitute in Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09W98KZ	1	Revision of Nonautologous Tissue Substitute in Right Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09WA07Z	1	Revision of Autologous Tissue Substitute in Left Auditory Ossicle, Open Approach
+09WA0JZ	1	Revision of Synthetic Substitute in Left Auditory Ossicle, Open Approach
+09WA0KZ	1	Revision of Nonautologous Tissue Substitute in Left Auditory Ossicle, Open Approach
+09WA77Z	1	Revision of Autologous Tissue Substitute in Left Auditory Ossicle, Via Natural or Artificial Opening
+09WA7JZ	1	Revision of Synthetic Substitute in Left Auditory Ossicle, Via Natural or Artificial Opening
+09WA7KZ	1	Revision of Nonautologous Tissue Substitute in Left Auditory Ossicle, Via Natural or Artificial Opening
+09WA87Z	1	Revision of Autologous Tissue Substitute in Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09WA8JZ	1	Revision of Synthetic Substitute in Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09WA8KZ	1	Revision of Nonautologous Tissue Substitute in Left Auditory Ossicle, Via Natural or Artificial Opening Endoscopic
+09WD0SZ	1	Revision of Hearing Device in Right Inner Ear, Open Approach
+09WD7SZ	1	Revision of Hearing Device in Right Inner Ear, Via Natural or Artificial Opening
+09WD8SZ	1	Revision of Hearing Device in Right Inner Ear, Via Natural or Artificial Opening Endoscopic
+09WE0SZ	1	Revision of Hearing Device in Left Inner Ear, Open Approach
+09WE7SZ	1	Revision of Hearing Device in Left Inner Ear, Via Natural or Artificial Opening
+09WE8SZ	1	Revision of Hearing Device in Left Inner Ear, Via Natural or Artificial Opening Endoscopic
+09WH00Z	1	Revision of Drainage Device in Right Ear, Open Approach
+09WH07Z	1	Revision of Autologous Tissue Substitute in Right Ear, Open Approach
+09WH0DZ	1	Revision of Intraluminal Device in Right Ear, Open Approach
+09WH0JZ	1	Revision of Synthetic Substitute in Right Ear, Open Approach
+09WH0KZ	1	Revision of Nonautologous Tissue Substitute in Right Ear, Open Approach
+09WH0YZ	1	Revision of Other Device in Right Ear, Open Approach
+09WH30Z	1	Revision of Drainage Device in Right Ear, Percutaneous Approach
+09WH37Z	1	Revision of Autologous Tissue Substitute in Right Ear, Percutaneous Approach
+09WH3DZ	1	Revision of Intraluminal Device in Right Ear, Percutaneous Approach
+09WH3JZ	1	Revision of Synthetic Substitute in Right Ear, Percutaneous Approach
+09WH3KZ	1	Revision of Nonautologous Tissue Substitute in Right Ear, Percutaneous Approach
+09WH3YZ	1	Revision of Other Device in Right Ear, Percutaneous Approach
+09WH40Z	1	Revision of Drainage Device in Right Ear, Percutaneous Endoscopic Approach
+09WH47Z	1	Revision of Autologous Tissue Substitute in Right Ear, Percutaneous Endoscopic Approach
+09WH4DZ	1	Revision of Intraluminal Device in Right Ear, Percutaneous Endoscopic Approach
+09WH4JZ	1	Revision of Synthetic Substitute in Right Ear, Percutaneous Endoscopic Approach
+09WH4KZ	1	Revision of Nonautologous Tissue Substitute in Right Ear, Percutaneous Endoscopic Approach
+09WH4YZ	1	Revision of Other Device in Right Ear, Percutaneous Endoscopic Approach
+09WH70Z	1	Revision of Drainage Device in Right Ear, Via Natural or Artificial Opening
+09WH77Z	1	Revision of Autologous Tissue Substitute in Right Ear, Via Natural or Artificial Opening
+09WH7DZ	1	Revision of Intraluminal Device in Right Ear, Via Natural or Artificial Opening
+09WH7JZ	1	Revision of Synthetic Substitute in Right Ear, Via Natural or Artificial Opening
+09WH7KZ	1	Revision of Nonautologous Tissue Substitute in Right Ear, Via Natural or Artificial Opening
+09WH7YZ	1	Revision of Other Device in Right Ear, Via Natural or Artificial Opening
+09WH80Z	1	Revision of Drainage Device in Right Ear, Via Natural or Artificial Opening Endoscopic
+09WH87Z	1	Revision of Autologous Tissue Substitute in Right Ear, Via Natural or Artificial Opening Endoscopic
+09WH8DZ	1	Revision of Intraluminal Device in Right Ear, Via Natural or Artificial Opening Endoscopic
+09WH8JZ	1	Revision of Synthetic Substitute in Right Ear, Via Natural or Artificial Opening Endoscopic
+09WH8KZ	1	Revision of Nonautologous Tissue Substitute in Right Ear, Via Natural or Artificial Opening Endoscopic
+09WH8YZ	1	Revision of Other Device in Right Ear, Via Natural or Artificial Opening Endoscopic
+09WHX0Z	1	Revision of Drainage Device in Right Ear, External Approach
+09WHX7Z	1	Revision of Autologous Tissue Substitute in Right Ear, External Approach
+09WHXDZ	1	Revision of Intraluminal Device in Right Ear, External Approach
+09WHXJZ	1	Revision of Synthetic Substitute in Right Ear, External Approach
+09WHXKZ	1	Revision of Nonautologous Tissue Substitute in Right Ear, External Approach
+09WJ00Z	1	Revision of Drainage Device in Left Ear, Open Approach
+09WJ07Z	1	Revision of Autologous Tissue Substitute in Left Ear, Open Approach
+09WJ0DZ	1	Revision of Intraluminal Device in Left Ear, Open Approach
+09WJ0JZ	1	Revision of Synthetic Substitute in Left Ear, Open Approach
+09WJ0KZ	1	Revision of Nonautologous Tissue Substitute in Left Ear, Open Approach
+09WJ0YZ	1	Revision of Other Device in Left Ear, Open Approach
+09WJ30Z	1	Revision of Drainage Device in Left Ear, Percutaneous Approach
+09WJ37Z	1	Revision of Autologous Tissue Substitute in Left Ear, Percutaneous Approach
+09WJ3DZ	1	Revision of Intraluminal Device in Left Ear, Percutaneous Approach
+09WJ3JZ	1	Revision of Synthetic Substitute in Left Ear, Percutaneous Approach
+09WJ3KZ	1	Revision of Nonautologous Tissue Substitute in Left Ear, Percutaneous Approach
+09WJ3YZ	1	Revision of Other Device in Left Ear, Percutaneous Approach
+09WJ40Z	1	Revision of Drainage Device in Left Ear, Percutaneous Endoscopic Approach
+09WJ47Z	1	Revision of Autologous Tissue Substitute in Left Ear, Percutaneous Endoscopic Approach
+09WJ4DZ	1	Revision of Intraluminal Device in Left Ear, Percutaneous Endoscopic Approach
+09WJ4JZ	1	Revision of Synthetic Substitute in Left Ear, Percutaneous Endoscopic Approach
+09WJ4KZ	1	Revision of Nonautologous Tissue Substitute in Left Ear, Percutaneous Endoscopic Approach
+09WJ4YZ	1	Revision of Other Device in Left Ear, Percutaneous Endoscopic Approach
+09WJ70Z	1	Revision of Drainage Device in Left Ear, Via Natural or Artificial Opening
+09WJ77Z	1	Revision of Autologous Tissue Substitute in Left Ear, Via Natural or Artificial Opening
+09WJ7DZ	1	Revision of Intraluminal Device in Left Ear, Via Natural or Artificial Opening
+09WJ7JZ	1	Revision of Synthetic Substitute in Left Ear, Via Natural or Artificial Opening
+09WJ7KZ	1	Revision of Nonautologous Tissue Substitute in Left Ear, Via Natural or Artificial Opening
+09WJ7YZ	1	Revision of Other Device in Left Ear, Via Natural or Artificial Opening
+09WJ80Z	1	Revision of Drainage Device in Left Ear, Via Natural or Artificial Opening Endoscopic
+09WJ87Z	1	Revision of Autologous Tissue Substitute in Left Ear, Via Natural or Artificial Opening Endoscopic
+09WJ8DZ	1	Revision of Intraluminal Device in Left Ear, Via Natural or Artificial Opening Endoscopic
+09WJ8JZ	1	Revision of Synthetic Substitute in Left Ear, Via Natural or Artificial Opening Endoscopic
+09WJ8KZ	1	Revision of Nonautologous Tissue Substitute in Left Ear, Via Natural or Artificial Opening Endoscopic
+09WJ8YZ	1	Revision of Other Device in Left Ear, Via Natural or Artificial Opening Endoscopic
+09WJX0Z	1	Revision of Drainage Device in Left Ear, External Approach
+09WJX7Z	1	Revision of Autologous Tissue Substitute in Left Ear, External Approach
+09WJXDZ	1	Revision of Intraluminal Device in Left Ear, External Approach
+09WJXJZ	1	Revision of Synthetic Substitute in Left Ear, External Approach
+09WJXKZ	1	Revision of Nonautologous Tissue Substitute in Left Ear, External Approach
+09WK00Z	1	Revision of Drainage Device in Nasal Mucosa and Soft Tissue, Open Approach
+09WK07Z	1	Revision of Autologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Open Approach
+09WK0DZ	1	Revision of Intraluminal Device in Nasal Mucosa and Soft Tissue, Open Approach
+09WK0JZ	1	Revision of Synthetic Substitute in Nasal Mucosa and Soft Tissue, Open Approach
+09WK0KZ	1	Revision of Nonautologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Open Approach
+09WK0YZ	1	Revision of Other Device in Nasal Mucosa and Soft Tissue, Open Approach
+09WK30Z	1	Revision of Drainage Device in Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09WK37Z	1	Revision of Autologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09WK3DZ	1	Revision of Intraluminal Device in Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09WK3JZ	1	Revision of Synthetic Substitute in Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09WK3KZ	1	Revision of Nonautologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09WK3YZ	1	Revision of Other Device in Nasal Mucosa and Soft Tissue, Percutaneous Approach
+09WK40Z	1	Revision of Drainage Device in Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09WK47Z	1	Revision of Autologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09WK4DZ	1	Revision of Intraluminal Device in Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09WK4JZ	1	Revision of Synthetic Substitute in Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09WK4KZ	1	Revision of Nonautologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09WK4YZ	1	Revision of Other Device in Nasal Mucosa and Soft Tissue, Percutaneous Endoscopic Approach
+09WK70Z	1	Revision of Drainage Device in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09WK77Z	1	Revision of Autologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09WK7DZ	1	Revision of Intraluminal Device in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09WK7JZ	1	Revision of Synthetic Substitute in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09WK7KZ	1	Revision of Nonautologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09WK7YZ	1	Revision of Other Device in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening
+09WK80Z	1	Revision of Drainage Device in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09WK87Z	1	Revision of Autologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09WK8DZ	1	Revision of Intraluminal Device in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09WK8JZ	1	Revision of Synthetic Substitute in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09WK8KZ	1	Revision of Nonautologous Tissue Substitute in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09WK8YZ	1	Revision of Other Device in Nasal Mucosa and Soft Tissue, Via Natural or Artificial Opening Endoscopic
+09WKX0Z	1	Revision of Drainage Device in Nasal Mucosa and Soft Tissue, External Approach
+09WKX7Z	1	Revision of Autologous Tissue Substitute in Nasal Mucosa and Soft Tissue, External Approach
+09WKXDZ	1	Revision of Intraluminal Device in Nasal Mucosa and Soft Tissue, External Approach
+09WKXJZ	1	Revision of Synthetic Substitute in Nasal Mucosa and Soft Tissue, External Approach
+09WKXKZ	1	Revision of Nonautologous Tissue Substitute in Nasal Mucosa and Soft Tissue, External Approach
+09WY00Z	1	Revision of Drainage Device in Sinus, Open Approach
+09WY0YZ	1	Revision of Other Device in Sinus, Open Approach
+09WY30Z	1	Revision of Drainage Device in Sinus, Percutaneous Approach
+09WY3YZ	1	Revision of Other Device in Sinus, Percutaneous Approach
+09WY40Z	1	Revision of Drainage Device in Sinus, Percutaneous Endoscopic Approach
+09WY4YZ	1	Revision of Other Device in Sinus, Percutaneous Endoscopic Approach
+09WY7YZ	1	Revision of Other Device in Sinus, Via Natural or Artificial Opening
+09WY8YZ	1	Revision of Other Device in Sinus, Via Natural or Artificial Opening Endoscopic
+09WYX0Z	1	Revision of Drainage Device in Sinus, External Approach
+09X	0	Ear, Nose, Sinus, Transfer
+09XK0Z1	1	Transfer Nasal Mucosa and Soft Tissue to Frontal Bone, Open Approach
+09XK0Z2	1	Transfer Nasal Mucosa and Soft Tissue to Ethmoid Bone, Open Approach
+09XK0Z3	1	Transfer Nasal Mucosa and Soft Tissue to Sphenoid Bone, Open Approach
+09XK0Z4	1	Transfer Nasal Mucosa and Soft Tissue to Occipital Bone, Open Approach
+09XL0Z1	1	Transfer Nasal Turbinate to Frontal Bone, Open Approach
+09XL0Z2	1	Transfer Nasal Turbinate to Ethmoid Bone, Open Approach
+09XL0Z3	1	Transfer Nasal Turbinate to Sphenoid Bone, Open Approach
+09XL0Z4	1	Transfer Nasal Turbinate to Occipital Bone, Open Approach
+09XM0Z1	1	Transfer Nasal Septum to Frontal Bone, Open Approach
+09XM0Z2	1	Transfer Nasal Septum to Ethmoid Bone, Open Approach
+09XM0Z3	1	Transfer Nasal Septum to Sphenoid Bone, Open Approach
+09XM0Z4	1	Transfer Nasal Septum to Occipital Bone, Open Approach

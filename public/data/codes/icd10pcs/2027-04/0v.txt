@@ -1,0 +1,1682 @@
+0V1	0	Male Reproductive System, Bypass
+0V1N07J	1	Bypass Right Vas Deferens to Right Epididymis with Autologous Tissue Substitute, Open Approach
+0V1N07K	1	Bypass Right Vas Deferens to Left Epididymis with Autologous Tissue Substitute, Open Approach
+0V1N07N	1	Bypass Right Vas Deferens to Right Vas Deferens with Autologous Tissue Substitute, Open Approach
+0V1N07P	1	Bypass Right Vas Deferens to Left Vas Deferens with Autologous Tissue Substitute, Open Approach
+0V1N0JJ	1	Bypass Right Vas Deferens to Right Epididymis with Synthetic Substitute, Open Approach
+0V1N0JK	1	Bypass Right Vas Deferens to Left Epididymis with Synthetic Substitute, Open Approach
+0V1N0JN	1	Bypass Right Vas Deferens to Right Vas Deferens with Synthetic Substitute, Open Approach
+0V1N0JP	1	Bypass Right Vas Deferens to Left Vas Deferens with Synthetic Substitute, Open Approach
+0V1N0KJ	1	Bypass Right Vas Deferens to Right Epididymis with Nonautologous Tissue Substitute, Open Approach
+0V1N0KK	1	Bypass Right Vas Deferens to Left Epididymis with Nonautologous Tissue Substitute, Open Approach
+0V1N0KN	1	Bypass Right Vas Deferens to Right Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0V1N0KP	1	Bypass Right Vas Deferens to Left Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0V1N0ZJ	1	Bypass Right Vas Deferens to Right Epididymis, Open Approach
+0V1N0ZK	1	Bypass Right Vas Deferens to Left Epididymis, Open Approach
+0V1N0ZN	1	Bypass Right Vas Deferens to Right Vas Deferens, Open Approach
+0V1N0ZP	1	Bypass Right Vas Deferens to Left Vas Deferens, Open Approach
+0V1N47J	1	Bypass Right Vas Deferens to Right Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1N47K	1	Bypass Right Vas Deferens to Left Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1N47N	1	Bypass Right Vas Deferens to Right Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1N47P	1	Bypass Right Vas Deferens to Left Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1N4JJ	1	Bypass Right Vas Deferens to Right Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1N4JK	1	Bypass Right Vas Deferens to Left Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1N4JN	1	Bypass Right Vas Deferens to Right Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1N4JP	1	Bypass Right Vas Deferens to Left Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1N4KJ	1	Bypass Right Vas Deferens to Right Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1N4KK	1	Bypass Right Vas Deferens to Left Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1N4KN	1	Bypass Right Vas Deferens to Right Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1N4KP	1	Bypass Right Vas Deferens to Left Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1N4ZJ	1	Bypass Right Vas Deferens to Right Epididymis, Percutaneous Endoscopic Approach
+0V1N4ZK	1	Bypass Right Vas Deferens to Left Epididymis, Percutaneous Endoscopic Approach
+0V1N4ZN	1	Bypass Right Vas Deferens to Right Vas Deferens, Percutaneous Endoscopic Approach
+0V1N4ZP	1	Bypass Right Vas Deferens to Left Vas Deferens, Percutaneous Endoscopic Approach
+0V1P07J	1	Bypass Left Vas Deferens to Right Epididymis with Autologous Tissue Substitute, Open Approach
+0V1P07K	1	Bypass Left Vas Deferens to Left Epididymis with Autologous Tissue Substitute, Open Approach
+0V1P07N	1	Bypass Left Vas Deferens to Right Vas Deferens with Autologous Tissue Substitute, Open Approach
+0V1P07P	1	Bypass Left Vas Deferens to Left Vas Deferens with Autologous Tissue Substitute, Open Approach
+0V1P0JJ	1	Bypass Left Vas Deferens to Right Epididymis with Synthetic Substitute, Open Approach
+0V1P0JK	1	Bypass Left Vas Deferens to Left Epididymis with Synthetic Substitute, Open Approach
+0V1P0JN	1	Bypass Left Vas Deferens to Right Vas Deferens with Synthetic Substitute, Open Approach
+0V1P0JP	1	Bypass Left Vas Deferens to Left Vas Deferens with Synthetic Substitute, Open Approach
+0V1P0KJ	1	Bypass Left Vas Deferens to Right Epididymis with Nonautologous Tissue Substitute, Open Approach
+0V1P0KK	1	Bypass Left Vas Deferens to Left Epididymis with Nonautologous Tissue Substitute, Open Approach
+0V1P0KN	1	Bypass Left Vas Deferens to Right Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0V1P0KP	1	Bypass Left Vas Deferens to Left Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0V1P0ZJ	1	Bypass Left Vas Deferens to Right Epididymis, Open Approach
+0V1P0ZK	1	Bypass Left Vas Deferens to Left Epididymis, Open Approach
+0V1P0ZN	1	Bypass Left Vas Deferens to Right Vas Deferens, Open Approach
+0V1P0ZP	1	Bypass Left Vas Deferens to Left Vas Deferens, Open Approach
+0V1P47J	1	Bypass Left Vas Deferens to Right Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1P47K	1	Bypass Left Vas Deferens to Left Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1P47N	1	Bypass Left Vas Deferens to Right Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1P47P	1	Bypass Left Vas Deferens to Left Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1P4JJ	1	Bypass Left Vas Deferens to Right Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1P4JK	1	Bypass Left Vas Deferens to Left Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1P4JN	1	Bypass Left Vas Deferens to Right Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1P4JP	1	Bypass Left Vas Deferens to Left Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1P4KJ	1	Bypass Left Vas Deferens to Right Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1P4KK	1	Bypass Left Vas Deferens to Left Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1P4KN	1	Bypass Left Vas Deferens to Right Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1P4KP	1	Bypass Left Vas Deferens to Left Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1P4ZJ	1	Bypass Left Vas Deferens to Right Epididymis, Percutaneous Endoscopic Approach
+0V1P4ZK	1	Bypass Left Vas Deferens to Left Epididymis, Percutaneous Endoscopic Approach
+0V1P4ZN	1	Bypass Left Vas Deferens to Right Vas Deferens, Percutaneous Endoscopic Approach
+0V1P4ZP	1	Bypass Left Vas Deferens to Left Vas Deferens, Percutaneous Endoscopic Approach
+0V1Q07J	1	Bypass Bilateral Vas Deferens to Right Epididymis with Autologous Tissue Substitute, Open Approach
+0V1Q07K	1	Bypass Bilateral Vas Deferens to Left Epididymis with Autologous Tissue Substitute, Open Approach
+0V1Q07N	1	Bypass Bilateral Vas Deferens to Right Vas Deferens with Autologous Tissue Substitute, Open Approach
+0V1Q07P	1	Bypass Bilateral Vas Deferens to Left Vas Deferens with Autologous Tissue Substitute, Open Approach
+0V1Q0JJ	1	Bypass Bilateral Vas Deferens to Right Epididymis with Synthetic Substitute, Open Approach
+0V1Q0JK	1	Bypass Bilateral Vas Deferens to Left Epididymis with Synthetic Substitute, Open Approach
+0V1Q0JN	1	Bypass Bilateral Vas Deferens to Right Vas Deferens with Synthetic Substitute, Open Approach
+0V1Q0JP	1	Bypass Bilateral Vas Deferens to Left Vas Deferens with Synthetic Substitute, Open Approach
+0V1Q0KJ	1	Bypass Bilateral Vas Deferens to Right Epididymis with Nonautologous Tissue Substitute, Open Approach
+0V1Q0KK	1	Bypass Bilateral Vas Deferens to Left Epididymis with Nonautologous Tissue Substitute, Open Approach
+0V1Q0KN	1	Bypass Bilateral Vas Deferens to Right Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0V1Q0KP	1	Bypass Bilateral Vas Deferens to Left Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0V1Q0ZJ	1	Bypass Bilateral Vas Deferens to Right Epididymis, Open Approach
+0V1Q0ZK	1	Bypass Bilateral Vas Deferens to Left Epididymis, Open Approach
+0V1Q0ZN	1	Bypass Bilateral Vas Deferens to Right Vas Deferens, Open Approach
+0V1Q0ZP	1	Bypass Bilateral Vas Deferens to Left Vas Deferens, Open Approach
+0V1Q47J	1	Bypass Bilateral Vas Deferens to Right Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1Q47K	1	Bypass Bilateral Vas Deferens to Left Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1Q47N	1	Bypass Bilateral Vas Deferens to Right Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1Q47P	1	Bypass Bilateral Vas Deferens to Left Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1Q4JJ	1	Bypass Bilateral Vas Deferens to Right Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1Q4JK	1	Bypass Bilateral Vas Deferens to Left Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1Q4JN	1	Bypass Bilateral Vas Deferens to Right Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1Q4JP	1	Bypass Bilateral Vas Deferens to Left Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0V1Q4KJ	1	Bypass Bilateral Vas Deferens to Right Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1Q4KK	1	Bypass Bilateral Vas Deferens to Left Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1Q4KN	1	Bypass Bilateral Vas Deferens to Right Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1Q4KP	1	Bypass Bilateral Vas Deferens to Left Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0V1Q4ZJ	1	Bypass Bilateral Vas Deferens to Right Epididymis, Percutaneous Endoscopic Approach
+0V1Q4ZK	1	Bypass Bilateral Vas Deferens to Left Epididymis, Percutaneous Endoscopic Approach
+0V1Q4ZN	1	Bypass Bilateral Vas Deferens to Right Vas Deferens, Percutaneous Endoscopic Approach
+0V1Q4ZP	1	Bypass Bilateral Vas Deferens to Left Vas Deferens, Percutaneous Endoscopic Approach
+0V2	0	Male Reproductive System, Change
+0V24X0Z	1	Change Drainage Device in Prostate and Seminal Vesicles, External Approach
+0V24XYZ	1	Change Other Device in Prostate and Seminal Vesicles, External Approach
+0V28X0Z	1	Change Drainage Device in Scrotum and Tunica Vaginalis, External Approach
+0V28XYZ	1	Change Other Device in Scrotum and Tunica Vaginalis, External Approach
+0V2DX0Z	1	Change Drainage Device in Testis, External Approach
+0V2DXYZ	1	Change Other Device in Testis, External Approach
+0V2MX0Z	1	Change Drainage Device in Epididymis and Spermatic Cord, External Approach
+0V2MXYZ	1	Change Other Device in Epididymis and Spermatic Cord, External Approach
+0V2RX0Z	1	Change Drainage Device in Vas Deferens, External Approach
+0V2RXYZ	1	Change Other Device in Vas Deferens, External Approach
+0V2SX0Z	1	Change Drainage Device in Penis, External Approach
+0V2SXYZ	1	Change Other Device in Penis, External Approach
+0V5	0	Male Reproductive System, Destruction
+0V500Z3	1	Destruction of Prostate using Laser Interstitial Thermal Therapy, Open Approach
+0V500ZZ	1	Destruction of Prostate, Open Approach
+0V503Z3	1	Destruction of Prostate using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0V503ZZ	1	Destruction of Prostate, Percutaneous Approach
+0V504Z3	1	Destruction of Prostate using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0V504ZZ	1	Destruction of Prostate, Percutaneous Endoscopic Approach
+0V507ZZ	1	Destruction of Prostate, Via Natural or Artificial Opening
+0V508ZZ	1	Destruction of Prostate, Via Natural or Artificial Opening Endoscopic
+0V510ZZ	1	Destruction of Right Seminal Vesicle, Open Approach
+0V513ZZ	1	Destruction of Right Seminal Vesicle, Percutaneous Approach
+0V514ZZ	1	Destruction of Right Seminal Vesicle, Percutaneous Endoscopic Approach
+0V520ZZ	1	Destruction of Left Seminal Vesicle, Open Approach
+0V523ZZ	1	Destruction of Left Seminal Vesicle, Percutaneous Approach
+0V524ZZ	1	Destruction of Left Seminal Vesicle, Percutaneous Endoscopic Approach
+0V530ZZ	1	Destruction of Bilateral Seminal Vesicles, Open Approach
+0V533ZZ	1	Destruction of Bilateral Seminal Vesicles, Percutaneous Approach
+0V534ZZ	1	Destruction of Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach
+0V550ZZ	1	Destruction of Scrotum, Open Approach
+0V553ZZ	1	Destruction of Scrotum, Percutaneous Approach
+0V554ZZ	1	Destruction of Scrotum, Percutaneous Endoscopic Approach
+0V55XZZ	1	Destruction of Scrotum, External Approach
+0V560ZZ	1	Destruction of Right Tunica Vaginalis, Open Approach
+0V563ZZ	1	Destruction of Right Tunica Vaginalis, Percutaneous Approach
+0V564ZZ	1	Destruction of Right Tunica Vaginalis, Percutaneous Endoscopic Approach
+0V570ZZ	1	Destruction of Left Tunica Vaginalis, Open Approach
+0V573ZZ	1	Destruction of Left Tunica Vaginalis, Percutaneous Approach
+0V574ZZ	1	Destruction of Left Tunica Vaginalis, Percutaneous Endoscopic Approach
+0V590ZZ	1	Destruction of Right Testis, Open Approach
+0V593ZZ	1	Destruction of Right Testis, Percutaneous Approach
+0V594ZZ	1	Destruction of Right Testis, Percutaneous Endoscopic Approach
+0V5B0ZZ	1	Destruction of Left Testis, Open Approach
+0V5B3ZZ	1	Destruction of Left Testis, Percutaneous Approach
+0V5B4ZZ	1	Destruction of Left Testis, Percutaneous Endoscopic Approach
+0V5C0ZZ	1	Destruction of Bilateral Testes, Open Approach
+0V5C3ZZ	1	Destruction of Bilateral Testes, Percutaneous Approach
+0V5C4ZZ	1	Destruction of Bilateral Testes, Percutaneous Endoscopic Approach
+0V5F0ZZ	1	Destruction of Right Spermatic Cord, Open Approach
+0V5F3ZZ	1	Destruction of Right Spermatic Cord, Percutaneous Approach
+0V5F4ZZ	1	Destruction of Right Spermatic Cord, Percutaneous Endoscopic Approach
+0V5F8ZZ	1	Destruction of Right Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0V5G0ZZ	1	Destruction of Left Spermatic Cord, Open Approach
+0V5G3ZZ	1	Destruction of Left Spermatic Cord, Percutaneous Approach
+0V5G4ZZ	1	Destruction of Left Spermatic Cord, Percutaneous Endoscopic Approach
+0V5G8ZZ	1	Destruction of Left Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0V5H0ZZ	1	Destruction of Bilateral Spermatic Cords, Open Approach
+0V5H3ZZ	1	Destruction of Bilateral Spermatic Cords, Percutaneous Approach
+0V5H4ZZ	1	Destruction of Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0V5H8ZZ	1	Destruction of Bilateral Spermatic Cords, Via Natural or Artificial Opening Endoscopic
+0V5J0ZZ	1	Destruction of Right Epididymis, Open Approach
+0V5J3ZZ	1	Destruction of Right Epididymis, Percutaneous Approach
+0V5J4ZZ	1	Destruction of Right Epididymis, Percutaneous Endoscopic Approach
+0V5J8ZZ	1	Destruction of Right Epididymis, Via Natural or Artificial Opening Endoscopic
+0V5K0ZZ	1	Destruction of Left Epididymis, Open Approach
+0V5K3ZZ	1	Destruction of Left Epididymis, Percutaneous Approach
+0V5K4ZZ	1	Destruction of Left Epididymis, Percutaneous Endoscopic Approach
+0V5K8ZZ	1	Destruction of Left Epididymis, Via Natural or Artificial Opening Endoscopic
+0V5L0ZZ	1	Destruction of Bilateral Epididymis, Open Approach
+0V5L3ZZ	1	Destruction of Bilateral Epididymis, Percutaneous Approach
+0V5L4ZZ	1	Destruction of Bilateral Epididymis, Percutaneous Endoscopic Approach
+0V5L8ZZ	1	Destruction of Bilateral Epididymis, Via Natural or Artificial Opening Endoscopic
+0V5N0ZZ	1	Destruction of Right Vas Deferens, Open Approach
+0V5N3ZZ	1	Destruction of Right Vas Deferens, Percutaneous Approach
+0V5N4ZZ	1	Destruction of Right Vas Deferens, Percutaneous Endoscopic Approach
+0V5N8ZZ	1	Destruction of Right Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0V5P0ZZ	1	Destruction of Left Vas Deferens, Open Approach
+0V5P3ZZ	1	Destruction of Left Vas Deferens, Percutaneous Approach
+0V5P4ZZ	1	Destruction of Left Vas Deferens, Percutaneous Endoscopic Approach
+0V5P8ZZ	1	Destruction of Left Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0V5Q0ZZ	1	Destruction of Bilateral Vas Deferens, Open Approach
+0V5Q3ZZ	1	Destruction of Bilateral Vas Deferens, Percutaneous Approach
+0V5Q4ZZ	1	Destruction of Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0V5Q8ZZ	1	Destruction of Bilateral Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0V5S0ZZ	1	Destruction of Penis, Open Approach
+0V5S3ZZ	1	Destruction of Penis, Percutaneous Approach
+0V5S4ZZ	1	Destruction of Penis, Percutaneous Endoscopic Approach
+0V5SXZZ	1	Destruction of Penis, External Approach
+0V5T0ZZ	1	Destruction of Prepuce, Open Approach
+0V5T3ZZ	1	Destruction of Prepuce, Percutaneous Approach
+0V5T4ZZ	1	Destruction of Prepuce, Percutaneous Endoscopic Approach
+0V5TXZZ	1	Destruction of Prepuce, External Approach
+0V7	0	Male Reproductive System, Dilation
+0V7N0DZ	1	Dilation of Right Vas Deferens with Intraluminal Device, Open Approach
+0V7N0ZZ	1	Dilation of Right Vas Deferens, Open Approach
+0V7N3DZ	1	Dilation of Right Vas Deferens with Intraluminal Device, Percutaneous Approach
+0V7N3ZZ	1	Dilation of Right Vas Deferens, Percutaneous Approach
+0V7N4DZ	1	Dilation of Right Vas Deferens with Intraluminal Device, Percutaneous Endoscopic Approach
+0V7N4ZZ	1	Dilation of Right Vas Deferens, Percutaneous Endoscopic Approach
+0V7P0DZ	1	Dilation of Left Vas Deferens with Intraluminal Device, Open Approach
+0V7P0ZZ	1	Dilation of Left Vas Deferens, Open Approach
+0V7P3DZ	1	Dilation of Left Vas Deferens with Intraluminal Device, Percutaneous Approach
+0V7P3ZZ	1	Dilation of Left Vas Deferens, Percutaneous Approach
+0V7P4DZ	1	Dilation of Left Vas Deferens with Intraluminal Device, Percutaneous Endoscopic Approach
+0V7P4ZZ	1	Dilation of Left Vas Deferens, Percutaneous Endoscopic Approach
+0V7Q0DZ	1	Dilation of Bilateral Vas Deferens with Intraluminal Device, Open Approach
+0V7Q0ZZ	1	Dilation of Bilateral Vas Deferens, Open Approach
+0V7Q3DZ	1	Dilation of Bilateral Vas Deferens with Intraluminal Device, Percutaneous Approach
+0V7Q3ZZ	1	Dilation of Bilateral Vas Deferens, Percutaneous Approach
+0V7Q4DZ	1	Dilation of Bilateral Vas Deferens with Intraluminal Device, Percutaneous Endoscopic Approach
+0V7Q4ZZ	1	Dilation of Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0V9	0	Male Reproductive System, Drainage
+0V9000Z	1	Drainage of Prostate with Drainage Device, Open Approach
+0V900ZX	1	Drainage of Prostate, Open Approach, Diagnostic
+0V900ZZ	1	Drainage of Prostate, Open Approach
+0V9030Z	1	Drainage of Prostate with Drainage Device, Percutaneous Approach
+0V903ZX	1	Drainage of Prostate, Percutaneous Approach, Diagnostic
+0V903ZZ	1	Drainage of Prostate, Percutaneous Approach
+0V9040Z	1	Drainage of Prostate with Drainage Device, Percutaneous Endoscopic Approach
+0V904ZX	1	Drainage of Prostate, Percutaneous Endoscopic Approach, Diagnostic
+0V904ZZ	1	Drainage of Prostate, Percutaneous Endoscopic Approach
+0V9070Z	1	Drainage of Prostate with Drainage Device, Via Natural or Artificial Opening
+0V907ZX	1	Drainage of Prostate, Via Natural or Artificial Opening, Diagnostic
+0V907ZZ	1	Drainage of Prostate, Via Natural or Artificial Opening
+0V9080Z	1	Drainage of Prostate with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0V908ZX	1	Drainage of Prostate, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0V908ZZ	1	Drainage of Prostate, Via Natural or Artificial Opening Endoscopic
+0V9100Z	1	Drainage of Right Seminal Vesicle with Drainage Device, Open Approach
+0V910ZX	1	Drainage of Right Seminal Vesicle, Open Approach, Diagnostic
+0V910ZZ	1	Drainage of Right Seminal Vesicle, Open Approach
+0V9130Z	1	Drainage of Right Seminal Vesicle with Drainage Device, Percutaneous Approach
+0V913ZX	1	Drainage of Right Seminal Vesicle, Percutaneous Approach, Diagnostic
+0V913ZZ	1	Drainage of Right Seminal Vesicle, Percutaneous Approach
+0V9140Z	1	Drainage of Right Seminal Vesicle with Drainage Device, Percutaneous Endoscopic Approach
+0V914ZX	1	Drainage of Right Seminal Vesicle, Percutaneous Endoscopic Approach, Diagnostic
+0V914ZZ	1	Drainage of Right Seminal Vesicle, Percutaneous Endoscopic Approach
+0V9200Z	1	Drainage of Left Seminal Vesicle with Drainage Device, Open Approach
+0V920ZX	1	Drainage of Left Seminal Vesicle, Open Approach, Diagnostic
+0V920ZZ	1	Drainage of Left Seminal Vesicle, Open Approach
+0V9230Z	1	Drainage of Left Seminal Vesicle with Drainage Device, Percutaneous Approach
+0V923ZX	1	Drainage of Left Seminal Vesicle, Percutaneous Approach, Diagnostic
+0V923ZZ	1	Drainage of Left Seminal Vesicle, Percutaneous Approach
+0V9240Z	1	Drainage of Left Seminal Vesicle with Drainage Device, Percutaneous Endoscopic Approach
+0V924ZX	1	Drainage of Left Seminal Vesicle, Percutaneous Endoscopic Approach, Diagnostic
+0V924ZZ	1	Drainage of Left Seminal Vesicle, Percutaneous Endoscopic Approach
+0V9300Z	1	Drainage of Bilateral Seminal Vesicles with Drainage Device, Open Approach
+0V930ZX	1	Drainage of Bilateral Seminal Vesicles, Open Approach, Diagnostic
+0V930ZZ	1	Drainage of Bilateral Seminal Vesicles, Open Approach
+0V9330Z	1	Drainage of Bilateral Seminal Vesicles with Drainage Device, Percutaneous Approach
+0V933ZX	1	Drainage of Bilateral Seminal Vesicles, Percutaneous Approach, Diagnostic
+0V933ZZ	1	Drainage of Bilateral Seminal Vesicles, Percutaneous Approach
+0V9340Z	1	Drainage of Bilateral Seminal Vesicles with Drainage Device, Percutaneous Endoscopic Approach
+0V934ZX	1	Drainage of Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach, Diagnostic
+0V934ZZ	1	Drainage of Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach
+0V9500Z	1	Drainage of Scrotum with Drainage Device, Open Approach
+0V950ZX	1	Drainage of Scrotum, Open Approach, Diagnostic
+0V950ZZ	1	Drainage of Scrotum, Open Approach
+0V9530Z	1	Drainage of Scrotum with Drainage Device, Percutaneous Approach
+0V953ZX	1	Drainage of Scrotum, Percutaneous Approach, Diagnostic
+0V953ZZ	1	Drainage of Scrotum, Percutaneous Approach
+0V9540Z	1	Drainage of Scrotum with Drainage Device, Percutaneous Endoscopic Approach
+0V954ZX	1	Drainage of Scrotum, Percutaneous Endoscopic Approach, Diagnostic
+0V954ZZ	1	Drainage of Scrotum, Percutaneous Endoscopic Approach
+0V95X0Z	1	Drainage of Scrotum with Drainage Device, External Approach
+0V95XZX	1	Drainage of Scrotum, External Approach, Diagnostic
+0V95XZZ	1	Drainage of Scrotum, External Approach
+0V9600Z	1	Drainage of Right Tunica Vaginalis with Drainage Device, Open Approach
+0V960ZX	1	Drainage of Right Tunica Vaginalis, Open Approach, Diagnostic
+0V960ZZ	1	Drainage of Right Tunica Vaginalis, Open Approach
+0V9630Z	1	Drainage of Right Tunica Vaginalis with Drainage Device, Percutaneous Approach
+0V963ZX	1	Drainage of Right Tunica Vaginalis, Percutaneous Approach, Diagnostic
+0V963ZZ	1	Drainage of Right Tunica Vaginalis, Percutaneous Approach
+0V9640Z	1	Drainage of Right Tunica Vaginalis with Drainage Device, Percutaneous Endoscopic Approach
+0V964ZX	1	Drainage of Right Tunica Vaginalis, Percutaneous Endoscopic Approach, Diagnostic
+0V964ZZ	1	Drainage of Right Tunica Vaginalis, Percutaneous Endoscopic Approach
+0V9700Z	1	Drainage of Left Tunica Vaginalis with Drainage Device, Open Approach
+0V970ZX	1	Drainage of Left Tunica Vaginalis, Open Approach, Diagnostic
+0V970ZZ	1	Drainage of Left Tunica Vaginalis, Open Approach
+0V9730Z	1	Drainage of Left Tunica Vaginalis with Drainage Device, Percutaneous Approach
+0V973ZX	1	Drainage of Left Tunica Vaginalis, Percutaneous Approach, Diagnostic
+0V973ZZ	1	Drainage of Left Tunica Vaginalis, Percutaneous Approach
+0V9740Z	1	Drainage of Left Tunica Vaginalis with Drainage Device, Percutaneous Endoscopic Approach
+0V974ZX	1	Drainage of Left Tunica Vaginalis, Percutaneous Endoscopic Approach, Diagnostic
+0V974ZZ	1	Drainage of Left Tunica Vaginalis, Percutaneous Endoscopic Approach
+0V9900Z	1	Drainage of Right Testis with Drainage Device, Open Approach
+0V990ZX	1	Drainage of Right Testis, Open Approach, Diagnostic
+0V990ZZ	1	Drainage of Right Testis, Open Approach
+0V9930Z	1	Drainage of Right Testis with Drainage Device, Percutaneous Approach
+0V993ZX	1	Drainage of Right Testis, Percutaneous Approach, Diagnostic
+0V993ZZ	1	Drainage of Right Testis, Percutaneous Approach
+0V9940Z	1	Drainage of Right Testis with Drainage Device, Percutaneous Endoscopic Approach
+0V994ZX	1	Drainage of Right Testis, Percutaneous Endoscopic Approach, Diagnostic
+0V994ZZ	1	Drainage of Right Testis, Percutaneous Endoscopic Approach
+0V9B00Z	1	Drainage of Left Testis with Drainage Device, Open Approach
+0V9B0ZX	1	Drainage of Left Testis, Open Approach, Diagnostic
+0V9B0ZZ	1	Drainage of Left Testis, Open Approach
+0V9B30Z	1	Drainage of Left Testis with Drainage Device, Percutaneous Approach
+0V9B3ZX	1	Drainage of Left Testis, Percutaneous Approach, Diagnostic
+0V9B3ZZ	1	Drainage of Left Testis, Percutaneous Approach
+0V9B40Z	1	Drainage of Left Testis with Drainage Device, Percutaneous Endoscopic Approach
+0V9B4ZX	1	Drainage of Left Testis, Percutaneous Endoscopic Approach, Diagnostic
+0V9B4ZZ	1	Drainage of Left Testis, Percutaneous Endoscopic Approach
+0V9C00Z	1	Drainage of Bilateral Testes with Drainage Device, Open Approach
+0V9C0ZX	1	Drainage of Bilateral Testes, Open Approach, Diagnostic
+0V9C0ZZ	1	Drainage of Bilateral Testes, Open Approach
+0V9C30Z	1	Drainage of Bilateral Testes with Drainage Device, Percutaneous Approach
+0V9C3ZX	1	Drainage of Bilateral Testes, Percutaneous Approach, Diagnostic
+0V9C3ZZ	1	Drainage of Bilateral Testes, Percutaneous Approach
+0V9C40Z	1	Drainage of Bilateral Testes with Drainage Device, Percutaneous Endoscopic Approach
+0V9C4ZX	1	Drainage of Bilateral Testes, Percutaneous Endoscopic Approach, Diagnostic
+0V9C4ZZ	1	Drainage of Bilateral Testes, Percutaneous Endoscopic Approach
+0V9F00Z	1	Drainage of Right Spermatic Cord with Drainage Device, Open Approach
+0V9F0ZX	1	Drainage of Right Spermatic Cord, Open Approach, Diagnostic
+0V9F0ZZ	1	Drainage of Right Spermatic Cord, Open Approach
+0V9F30Z	1	Drainage of Right Spermatic Cord with Drainage Device, Percutaneous Approach
+0V9F3ZX	1	Drainage of Right Spermatic Cord, Percutaneous Approach, Diagnostic
+0V9F3ZZ	1	Drainage of Right Spermatic Cord, Percutaneous Approach
+0V9F40Z	1	Drainage of Right Spermatic Cord with Drainage Device, Percutaneous Endoscopic Approach
+0V9F4ZX	1	Drainage of Right Spermatic Cord, Percutaneous Endoscopic Approach, Diagnostic
+0V9F4ZZ	1	Drainage of Right Spermatic Cord, Percutaneous Endoscopic Approach
+0V9G00Z	1	Drainage of Left Spermatic Cord with Drainage Device, Open Approach
+0V9G0ZX	1	Drainage of Left Spermatic Cord, Open Approach, Diagnostic
+0V9G0ZZ	1	Drainage of Left Spermatic Cord, Open Approach
+0V9G30Z	1	Drainage of Left Spermatic Cord with Drainage Device, Percutaneous Approach
+0V9G3ZX	1	Drainage of Left Spermatic Cord, Percutaneous Approach, Diagnostic
+0V9G3ZZ	1	Drainage of Left Spermatic Cord, Percutaneous Approach
+0V9G40Z	1	Drainage of Left Spermatic Cord with Drainage Device, Percutaneous Endoscopic Approach
+0V9G4ZX	1	Drainage of Left Spermatic Cord, Percutaneous Endoscopic Approach, Diagnostic
+0V9G4ZZ	1	Drainage of Left Spermatic Cord, Percutaneous Endoscopic Approach
+0V9H00Z	1	Drainage of Bilateral Spermatic Cords with Drainage Device, Open Approach
+0V9H0ZX	1	Drainage of Bilateral Spermatic Cords, Open Approach, Diagnostic
+0V9H0ZZ	1	Drainage of Bilateral Spermatic Cords, Open Approach
+0V9H30Z	1	Drainage of Bilateral Spermatic Cords with Drainage Device, Percutaneous Approach
+0V9H3ZX	1	Drainage of Bilateral Spermatic Cords, Percutaneous Approach, Diagnostic
+0V9H3ZZ	1	Drainage of Bilateral Spermatic Cords, Percutaneous Approach
+0V9H40Z	1	Drainage of Bilateral Spermatic Cords with Drainage Device, Percutaneous Endoscopic Approach
+0V9H4ZX	1	Drainage of Bilateral Spermatic Cords, Percutaneous Endoscopic Approach, Diagnostic
+0V9H4ZZ	1	Drainage of Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0V9J00Z	1	Drainage of Right Epididymis with Drainage Device, Open Approach
+0V9J0ZX	1	Drainage of Right Epididymis, Open Approach, Diagnostic
+0V9J0ZZ	1	Drainage of Right Epididymis, Open Approach
+0V9J30Z	1	Drainage of Right Epididymis with Drainage Device, Percutaneous Approach
+0V9J3ZX	1	Drainage of Right Epididymis, Percutaneous Approach, Diagnostic
+0V9J3ZZ	1	Drainage of Right Epididymis, Percutaneous Approach
+0V9J40Z	1	Drainage of Right Epididymis with Drainage Device, Percutaneous Endoscopic Approach
+0V9J4ZX	1	Drainage of Right Epididymis, Percutaneous Endoscopic Approach, Diagnostic
+0V9J4ZZ	1	Drainage of Right Epididymis, Percutaneous Endoscopic Approach
+0V9K00Z	1	Drainage of Left Epididymis with Drainage Device, Open Approach
+0V9K0ZX	1	Drainage of Left Epididymis, Open Approach, Diagnostic
+0V9K0ZZ	1	Drainage of Left Epididymis, Open Approach
+0V9K30Z	1	Drainage of Left Epididymis with Drainage Device, Percutaneous Approach
+0V9K3ZX	1	Drainage of Left Epididymis, Percutaneous Approach, Diagnostic
+0V9K3ZZ	1	Drainage of Left Epididymis, Percutaneous Approach
+0V9K40Z	1	Drainage of Left Epididymis with Drainage Device, Percutaneous Endoscopic Approach
+0V9K4ZX	1	Drainage of Left Epididymis, Percutaneous Endoscopic Approach, Diagnostic
+0V9K4ZZ	1	Drainage of Left Epididymis, Percutaneous Endoscopic Approach
+0V9L00Z	1	Drainage of Bilateral Epididymis with Drainage Device, Open Approach
+0V9L0ZX	1	Drainage of Bilateral Epididymis, Open Approach, Diagnostic
+0V9L0ZZ	1	Drainage of Bilateral Epididymis, Open Approach
+0V9L30Z	1	Drainage of Bilateral Epididymis with Drainage Device, Percutaneous Approach
+0V9L3ZX	1	Drainage of Bilateral Epididymis, Percutaneous Approach, Diagnostic
+0V9L3ZZ	1	Drainage of Bilateral Epididymis, Percutaneous Approach
+0V9L40Z	1	Drainage of Bilateral Epididymis with Drainage Device, Percutaneous Endoscopic Approach
+0V9L4ZX	1	Drainage of Bilateral Epididymis, Percutaneous Endoscopic Approach, Diagnostic
+0V9L4ZZ	1	Drainage of Bilateral Epididymis, Percutaneous Endoscopic Approach
+0V9N00Z	1	Drainage of Right Vas Deferens with Drainage Device, Open Approach
+0V9N0ZX	1	Drainage of Right Vas Deferens, Open Approach, Diagnostic
+0V9N0ZZ	1	Drainage of Right Vas Deferens, Open Approach
+0V9N30Z	1	Drainage of Right Vas Deferens with Drainage Device, Percutaneous Approach
+0V9N3ZX	1	Drainage of Right Vas Deferens, Percutaneous Approach, Diagnostic
+0V9N3ZZ	1	Drainage of Right Vas Deferens, Percutaneous Approach
+0V9N40Z	1	Drainage of Right Vas Deferens with Drainage Device, Percutaneous Endoscopic Approach
+0V9N4ZX	1	Drainage of Right Vas Deferens, Percutaneous Endoscopic Approach, Diagnostic
+0V9N4ZZ	1	Drainage of Right Vas Deferens, Percutaneous Endoscopic Approach
+0V9P00Z	1	Drainage of Left Vas Deferens with Drainage Device, Open Approach
+0V9P0ZX	1	Drainage of Left Vas Deferens, Open Approach, Diagnostic
+0V9P0ZZ	1	Drainage of Left Vas Deferens, Open Approach
+0V9P30Z	1	Drainage of Left Vas Deferens with Drainage Device, Percutaneous Approach
+0V9P3ZX	1	Drainage of Left Vas Deferens, Percutaneous Approach, Diagnostic
+0V9P3ZZ	1	Drainage of Left Vas Deferens, Percutaneous Approach
+0V9P40Z	1	Drainage of Left Vas Deferens with Drainage Device, Percutaneous Endoscopic Approach
+0V9P4ZX	1	Drainage of Left Vas Deferens, Percutaneous Endoscopic Approach, Diagnostic
+0V9P4ZZ	1	Drainage of Left Vas Deferens, Percutaneous Endoscopic Approach
+0V9Q00Z	1	Drainage of Bilateral Vas Deferens with Drainage Device, Open Approach
+0V9Q0ZX	1	Drainage of Bilateral Vas Deferens, Open Approach, Diagnostic
+0V9Q0ZZ	1	Drainage of Bilateral Vas Deferens, Open Approach
+0V9Q30Z	1	Drainage of Bilateral Vas Deferens with Drainage Device, Percutaneous Approach
+0V9Q3ZX	1	Drainage of Bilateral Vas Deferens, Percutaneous Approach, Diagnostic
+0V9Q3ZZ	1	Drainage of Bilateral Vas Deferens, Percutaneous Approach
+0V9Q40Z	1	Drainage of Bilateral Vas Deferens with Drainage Device, Percutaneous Endoscopic Approach
+0V9Q4ZX	1	Drainage of Bilateral Vas Deferens, Percutaneous Endoscopic Approach, Diagnostic
+0V9Q4ZZ	1	Drainage of Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0V9S00Z	1	Drainage of Penis with Drainage Device, Open Approach
+0V9S0ZX	1	Drainage of Penis, Open Approach, Diagnostic
+0V9S0ZZ	1	Drainage of Penis, Open Approach
+0V9S30Z	1	Drainage of Penis with Drainage Device, Percutaneous Approach
+0V9S3ZX	1	Drainage of Penis, Percutaneous Approach, Diagnostic
+0V9S3ZZ	1	Drainage of Penis, Percutaneous Approach
+0V9S40Z	1	Drainage of Penis with Drainage Device, Percutaneous Endoscopic Approach
+0V9S4ZX	1	Drainage of Penis, Percutaneous Endoscopic Approach, Diagnostic
+0V9S4ZZ	1	Drainage of Penis, Percutaneous Endoscopic Approach
+0V9SX0Z	1	Drainage of Penis with Drainage Device, External Approach
+0V9SXZX	1	Drainage of Penis, External Approach, Diagnostic
+0V9SXZZ	1	Drainage of Penis, External Approach
+0V9T00Z	1	Drainage of Prepuce with Drainage Device, Open Approach
+0V9T0ZX	1	Drainage of Prepuce, Open Approach, Diagnostic
+0V9T0ZZ	1	Drainage of Prepuce, Open Approach
+0V9T30Z	1	Drainage of Prepuce with Drainage Device, Percutaneous Approach
+0V9T3ZX	1	Drainage of Prepuce, Percutaneous Approach, Diagnostic
+0V9T3ZZ	1	Drainage of Prepuce, Percutaneous Approach
+0V9T40Z	1	Drainage of Prepuce with Drainage Device, Percutaneous Endoscopic Approach
+0V9T4ZX	1	Drainage of Prepuce, Percutaneous Endoscopic Approach, Diagnostic
+0V9T4ZZ	1	Drainage of Prepuce, Percutaneous Endoscopic Approach
+0V9TX0Z	1	Drainage of Prepuce with Drainage Device, External Approach
+0V9TXZX	1	Drainage of Prepuce, External Approach, Diagnostic
+0V9TXZZ	1	Drainage of Prepuce, External Approach
+0VB	0	Male Reproductive System, Excision
+0VB00ZX	1	Excision of Prostate, Open Approach, Diagnostic
+0VB00ZZ	1	Excision of Prostate, Open Approach
+0VB03ZX	1	Excision of Prostate, Percutaneous Approach, Diagnostic
+0VB03ZZ	1	Excision of Prostate, Percutaneous Approach
+0VB04ZX	1	Excision of Prostate, Percutaneous Endoscopic Approach, Diagnostic
+0VB04ZZ	1	Excision of Prostate, Percutaneous Endoscopic Approach
+0VB07ZX	1	Excision of Prostate, Via Natural or Artificial Opening, Diagnostic
+0VB07ZZ	1	Excision of Prostate, Via Natural or Artificial Opening
+0VB08ZX	1	Excision of Prostate, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VB08ZZ	1	Excision of Prostate, Via Natural or Artificial Opening Endoscopic
+0VB10ZX	1	Excision of Right Seminal Vesicle, Open Approach, Diagnostic
+0VB10ZZ	1	Excision of Right Seminal Vesicle, Open Approach
+0VB13ZX	1	Excision of Right Seminal Vesicle, Percutaneous Approach, Diagnostic
+0VB13ZZ	1	Excision of Right Seminal Vesicle, Percutaneous Approach
+0VB14ZX	1	Excision of Right Seminal Vesicle, Percutaneous Endoscopic Approach, Diagnostic
+0VB14ZZ	1	Excision of Right Seminal Vesicle, Percutaneous Endoscopic Approach
+0VB20ZX	1	Excision of Left Seminal Vesicle, Open Approach, Diagnostic
+0VB20ZZ	1	Excision of Left Seminal Vesicle, Open Approach
+0VB23ZX	1	Excision of Left Seminal Vesicle, Percutaneous Approach, Diagnostic
+0VB23ZZ	1	Excision of Left Seminal Vesicle, Percutaneous Approach
+0VB24ZX	1	Excision of Left Seminal Vesicle, Percutaneous Endoscopic Approach, Diagnostic
+0VB24ZZ	1	Excision of Left Seminal Vesicle, Percutaneous Endoscopic Approach
+0VB30ZX	1	Excision of Bilateral Seminal Vesicles, Open Approach, Diagnostic
+0VB30ZZ	1	Excision of Bilateral Seminal Vesicles, Open Approach
+0VB33ZX	1	Excision of Bilateral Seminal Vesicles, Percutaneous Approach, Diagnostic
+0VB33ZZ	1	Excision of Bilateral Seminal Vesicles, Percutaneous Approach
+0VB34ZX	1	Excision of Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach, Diagnostic
+0VB34ZZ	1	Excision of Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach
+0VB50ZX	1	Excision of Scrotum, Open Approach, Diagnostic
+0VB50ZZ	1	Excision of Scrotum, Open Approach
+0VB53ZX	1	Excision of Scrotum, Percutaneous Approach, Diagnostic
+0VB53ZZ	1	Excision of Scrotum, Percutaneous Approach
+0VB54ZX	1	Excision of Scrotum, Percutaneous Endoscopic Approach, Diagnostic
+0VB54ZZ	1	Excision of Scrotum, Percutaneous Endoscopic Approach
+0VB5XZX	1	Excision of Scrotum, External Approach, Diagnostic
+0VB5XZZ	1	Excision of Scrotum, External Approach
+0VB60ZX	1	Excision of Right Tunica Vaginalis, Open Approach, Diagnostic
+0VB60ZZ	1	Excision of Right Tunica Vaginalis, Open Approach
+0VB63ZX	1	Excision of Right Tunica Vaginalis, Percutaneous Approach, Diagnostic
+0VB63ZZ	1	Excision of Right Tunica Vaginalis, Percutaneous Approach
+0VB64ZX	1	Excision of Right Tunica Vaginalis, Percutaneous Endoscopic Approach, Diagnostic
+0VB64ZZ	1	Excision of Right Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VB70ZX	1	Excision of Left Tunica Vaginalis, Open Approach, Diagnostic
+0VB70ZZ	1	Excision of Left Tunica Vaginalis, Open Approach
+0VB73ZX	1	Excision of Left Tunica Vaginalis, Percutaneous Approach, Diagnostic
+0VB73ZZ	1	Excision of Left Tunica Vaginalis, Percutaneous Approach
+0VB74ZX	1	Excision of Left Tunica Vaginalis, Percutaneous Endoscopic Approach, Diagnostic
+0VB74ZZ	1	Excision of Left Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VB90ZX	1	Excision of Right Testis, Open Approach, Diagnostic
+0VB90ZZ	1	Excision of Right Testis, Open Approach
+0VB93ZX	1	Excision of Right Testis, Percutaneous Approach, Diagnostic
+0VB93ZZ	1	Excision of Right Testis, Percutaneous Approach
+0VB94ZX	1	Excision of Right Testis, Percutaneous Endoscopic Approach, Diagnostic
+0VB94ZZ	1	Excision of Right Testis, Percutaneous Endoscopic Approach
+0VBB0ZX	1	Excision of Left Testis, Open Approach, Diagnostic
+0VBB0ZZ	1	Excision of Left Testis, Open Approach
+0VBB3ZX	1	Excision of Left Testis, Percutaneous Approach, Diagnostic
+0VBB3ZZ	1	Excision of Left Testis, Percutaneous Approach
+0VBB4ZX	1	Excision of Left Testis, Percutaneous Endoscopic Approach, Diagnostic
+0VBB4ZZ	1	Excision of Left Testis, Percutaneous Endoscopic Approach
+0VBC0ZX	1	Excision of Bilateral Testes, Open Approach, Diagnostic
+0VBC0ZZ	1	Excision of Bilateral Testes, Open Approach
+0VBC3ZX	1	Excision of Bilateral Testes, Percutaneous Approach, Diagnostic
+0VBC3ZZ	1	Excision of Bilateral Testes, Percutaneous Approach
+0VBC4ZX	1	Excision of Bilateral Testes, Percutaneous Endoscopic Approach, Diagnostic
+0VBC4ZZ	1	Excision of Bilateral Testes, Percutaneous Endoscopic Approach
+0VBF0ZX	1	Excision of Right Spermatic Cord, Open Approach, Diagnostic
+0VBF0ZZ	1	Excision of Right Spermatic Cord, Open Approach
+0VBF3ZX	1	Excision of Right Spermatic Cord, Percutaneous Approach, Diagnostic
+0VBF3ZZ	1	Excision of Right Spermatic Cord, Percutaneous Approach
+0VBF4ZX	1	Excision of Right Spermatic Cord, Percutaneous Endoscopic Approach, Diagnostic
+0VBF4ZZ	1	Excision of Right Spermatic Cord, Percutaneous Endoscopic Approach
+0VBF8ZX	1	Excision of Right Spermatic Cord, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBF8ZZ	1	Excision of Right Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VBG0ZX	1	Excision of Left Spermatic Cord, Open Approach, Diagnostic
+0VBG0ZZ	1	Excision of Left Spermatic Cord, Open Approach
+0VBG3ZX	1	Excision of Left Spermatic Cord, Percutaneous Approach, Diagnostic
+0VBG3ZZ	1	Excision of Left Spermatic Cord, Percutaneous Approach
+0VBG4ZX	1	Excision of Left Spermatic Cord, Percutaneous Endoscopic Approach, Diagnostic
+0VBG4ZZ	1	Excision of Left Spermatic Cord, Percutaneous Endoscopic Approach
+0VBG8ZX	1	Excision of Left Spermatic Cord, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBG8ZZ	1	Excision of Left Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VBH0ZX	1	Excision of Bilateral Spermatic Cords, Open Approach, Diagnostic
+0VBH0ZZ	1	Excision of Bilateral Spermatic Cords, Open Approach
+0VBH3ZX	1	Excision of Bilateral Spermatic Cords, Percutaneous Approach, Diagnostic
+0VBH3ZZ	1	Excision of Bilateral Spermatic Cords, Percutaneous Approach
+0VBH4ZX	1	Excision of Bilateral Spermatic Cords, Percutaneous Endoscopic Approach, Diagnostic
+0VBH4ZZ	1	Excision of Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0VBH8ZX	1	Excision of Bilateral Spermatic Cords, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBH8ZZ	1	Excision of Bilateral Spermatic Cords, Via Natural or Artificial Opening Endoscopic
+0VBJ0ZX	1	Excision of Right Epididymis, Open Approach, Diagnostic
+0VBJ0ZZ	1	Excision of Right Epididymis, Open Approach
+0VBJ3ZX	1	Excision of Right Epididymis, Percutaneous Approach, Diagnostic
+0VBJ3ZZ	1	Excision of Right Epididymis, Percutaneous Approach
+0VBJ4ZX	1	Excision of Right Epididymis, Percutaneous Endoscopic Approach, Diagnostic
+0VBJ4ZZ	1	Excision of Right Epididymis, Percutaneous Endoscopic Approach
+0VBJ8ZX	1	Excision of Right Epididymis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBJ8ZZ	1	Excision of Right Epididymis, Via Natural or Artificial Opening Endoscopic
+0VBK0ZX	1	Excision of Left Epididymis, Open Approach, Diagnostic
+0VBK0ZZ	1	Excision of Left Epididymis, Open Approach
+0VBK3ZX	1	Excision of Left Epididymis, Percutaneous Approach, Diagnostic
+0VBK3ZZ	1	Excision of Left Epididymis, Percutaneous Approach
+0VBK4ZX	1	Excision of Left Epididymis, Percutaneous Endoscopic Approach, Diagnostic
+0VBK4ZZ	1	Excision of Left Epididymis, Percutaneous Endoscopic Approach
+0VBK8ZX	1	Excision of Left Epididymis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBK8ZZ	1	Excision of Left Epididymis, Via Natural or Artificial Opening Endoscopic
+0VBL0ZX	1	Excision of Bilateral Epididymis, Open Approach, Diagnostic
+0VBL0ZZ	1	Excision of Bilateral Epididymis, Open Approach
+0VBL3ZX	1	Excision of Bilateral Epididymis, Percutaneous Approach, Diagnostic
+0VBL3ZZ	1	Excision of Bilateral Epididymis, Percutaneous Approach
+0VBL4ZX	1	Excision of Bilateral Epididymis, Percutaneous Endoscopic Approach, Diagnostic
+0VBL4ZZ	1	Excision of Bilateral Epididymis, Percutaneous Endoscopic Approach
+0VBL8ZX	1	Excision of Bilateral Epididymis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBL8ZZ	1	Excision of Bilateral Epididymis, Via Natural or Artificial Opening Endoscopic
+0VBN0ZX	1	Excision of Right Vas Deferens, Open Approach, Diagnostic
+0VBN0ZZ	1	Excision of Right Vas Deferens, Open Approach
+0VBN3ZX	1	Excision of Right Vas Deferens, Percutaneous Approach, Diagnostic
+0VBN3ZZ	1	Excision of Right Vas Deferens, Percutaneous Approach
+0VBN4ZX	1	Excision of Right Vas Deferens, Percutaneous Endoscopic Approach, Diagnostic
+0VBN4ZZ	1	Excision of Right Vas Deferens, Percutaneous Endoscopic Approach
+0VBN8ZX	1	Excision of Right Vas Deferens, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBN8ZZ	1	Excision of Right Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VBP0ZX	1	Excision of Left Vas Deferens, Open Approach, Diagnostic
+0VBP0ZZ	1	Excision of Left Vas Deferens, Open Approach
+0VBP3ZX	1	Excision of Left Vas Deferens, Percutaneous Approach, Diagnostic
+0VBP3ZZ	1	Excision of Left Vas Deferens, Percutaneous Approach
+0VBP4ZX	1	Excision of Left Vas Deferens, Percutaneous Endoscopic Approach, Diagnostic
+0VBP4ZZ	1	Excision of Left Vas Deferens, Percutaneous Endoscopic Approach
+0VBP8ZX	1	Excision of Left Vas Deferens, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBP8ZZ	1	Excision of Left Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VBQ0ZX	1	Excision of Bilateral Vas Deferens, Open Approach, Diagnostic
+0VBQ0ZZ	1	Excision of Bilateral Vas Deferens, Open Approach
+0VBQ3ZX	1	Excision of Bilateral Vas Deferens, Percutaneous Approach, Diagnostic
+0VBQ3ZZ	1	Excision of Bilateral Vas Deferens, Percutaneous Approach
+0VBQ4ZX	1	Excision of Bilateral Vas Deferens, Percutaneous Endoscopic Approach, Diagnostic
+0VBQ4ZZ	1	Excision of Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0VBQ8ZX	1	Excision of Bilateral Vas Deferens, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0VBQ8ZZ	1	Excision of Bilateral Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VBS0ZX	1	Excision of Penis, Open Approach, Diagnostic
+0VBS0ZZ	1	Excision of Penis, Open Approach
+0VBS3ZX	1	Excision of Penis, Percutaneous Approach, Diagnostic
+0VBS3ZZ	1	Excision of Penis, Percutaneous Approach
+0VBS4ZX	1	Excision of Penis, Percutaneous Endoscopic Approach, Diagnostic
+0VBS4ZZ	1	Excision of Penis, Percutaneous Endoscopic Approach
+0VBSXZX	1	Excision of Penis, External Approach, Diagnostic
+0VBSXZZ	1	Excision of Penis, External Approach
+0VBT0ZX	1	Excision of Prepuce, Open Approach, Diagnostic
+0VBT0ZZ	1	Excision of Prepuce, Open Approach
+0VBT3ZX	1	Excision of Prepuce, Percutaneous Approach, Diagnostic
+0VBT3ZZ	1	Excision of Prepuce, Percutaneous Approach
+0VBT4ZX	1	Excision of Prepuce, Percutaneous Endoscopic Approach, Diagnostic
+0VBT4ZZ	1	Excision of Prepuce, Percutaneous Endoscopic Approach
+0VBTXZX	1	Excision of Prepuce, External Approach, Diagnostic
+0VBTXZZ	1	Excision of Prepuce, External Approach
+0VC	0	Male Reproductive System, Extirpation
+0VC00ZZ	1	Extirpation of Matter from Prostate, Open Approach
+0VC03ZZ	1	Extirpation of Matter from Prostate, Percutaneous Approach
+0VC04ZZ	1	Extirpation of Matter from Prostate, Percutaneous Endoscopic Approach
+0VC07ZZ	1	Extirpation of Matter from Prostate, Via Natural or Artificial Opening
+0VC08ZZ	1	Extirpation of Matter from Prostate, Via Natural or Artificial Opening Endoscopic
+0VC10ZZ	1	Extirpation of Matter from Right Seminal Vesicle, Open Approach
+0VC13ZZ	1	Extirpation of Matter from Right Seminal Vesicle, Percutaneous Approach
+0VC14ZZ	1	Extirpation of Matter from Right Seminal Vesicle, Percutaneous Endoscopic Approach
+0VC20ZZ	1	Extirpation of Matter from Left Seminal Vesicle, Open Approach
+0VC23ZZ	1	Extirpation of Matter from Left Seminal Vesicle, Percutaneous Approach
+0VC24ZZ	1	Extirpation of Matter from Left Seminal Vesicle, Percutaneous Endoscopic Approach
+0VC30ZZ	1	Extirpation of Matter from Bilateral Seminal Vesicles, Open Approach
+0VC33ZZ	1	Extirpation of Matter from Bilateral Seminal Vesicles, Percutaneous Approach
+0VC34ZZ	1	Extirpation of Matter from Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach
+0VC50ZZ	1	Extirpation of Matter from Scrotum, Open Approach
+0VC53ZZ	1	Extirpation of Matter from Scrotum, Percutaneous Approach
+0VC54ZZ	1	Extirpation of Matter from Scrotum, Percutaneous Endoscopic Approach
+0VC5XZZ	1	Extirpation of Matter from Scrotum, External Approach
+0VC60ZZ	1	Extirpation of Matter from Right Tunica Vaginalis, Open Approach
+0VC63ZZ	1	Extirpation of Matter from Right Tunica Vaginalis, Percutaneous Approach
+0VC64ZZ	1	Extirpation of Matter from Right Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VC70ZZ	1	Extirpation of Matter from Left Tunica Vaginalis, Open Approach
+0VC73ZZ	1	Extirpation of Matter from Left Tunica Vaginalis, Percutaneous Approach
+0VC74ZZ	1	Extirpation of Matter from Left Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VC90ZZ	1	Extirpation of Matter from Right Testis, Open Approach
+0VC93ZZ	1	Extirpation of Matter from Right Testis, Percutaneous Approach
+0VC94ZZ	1	Extirpation of Matter from Right Testis, Percutaneous Endoscopic Approach
+0VCB0ZZ	1	Extirpation of Matter from Left Testis, Open Approach
+0VCB3ZZ	1	Extirpation of Matter from Left Testis, Percutaneous Approach
+0VCB4ZZ	1	Extirpation of Matter from Left Testis, Percutaneous Endoscopic Approach
+0VCC0ZZ	1	Extirpation of Matter from Bilateral Testes, Open Approach
+0VCC3ZZ	1	Extirpation of Matter from Bilateral Testes, Percutaneous Approach
+0VCC4ZZ	1	Extirpation of Matter from Bilateral Testes, Percutaneous Endoscopic Approach
+0VCF0ZZ	1	Extirpation of Matter from Right Spermatic Cord, Open Approach
+0VCF3ZZ	1	Extirpation of Matter from Right Spermatic Cord, Percutaneous Approach
+0VCF4ZZ	1	Extirpation of Matter from Right Spermatic Cord, Percutaneous Endoscopic Approach
+0VCG0ZZ	1	Extirpation of Matter from Left Spermatic Cord, Open Approach
+0VCG3ZZ	1	Extirpation of Matter from Left Spermatic Cord, Percutaneous Approach
+0VCG4ZZ	1	Extirpation of Matter from Left Spermatic Cord, Percutaneous Endoscopic Approach
+0VCH0ZZ	1	Extirpation of Matter from Bilateral Spermatic Cords, Open Approach
+0VCH3ZZ	1	Extirpation of Matter from Bilateral Spermatic Cords, Percutaneous Approach
+0VCH4ZZ	1	Extirpation of Matter from Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0VCJ0ZZ	1	Extirpation of Matter from Right Epididymis, Open Approach
+0VCJ3ZZ	1	Extirpation of Matter from Right Epididymis, Percutaneous Approach
+0VCJ4ZZ	1	Extirpation of Matter from Right Epididymis, Percutaneous Endoscopic Approach
+0VCK0ZZ	1	Extirpation of Matter from Left Epididymis, Open Approach
+0VCK3ZZ	1	Extirpation of Matter from Left Epididymis, Percutaneous Approach
+0VCK4ZZ	1	Extirpation of Matter from Left Epididymis, Percutaneous Endoscopic Approach
+0VCL0ZZ	1	Extirpation of Matter from Bilateral Epididymis, Open Approach
+0VCL3ZZ	1	Extirpation of Matter from Bilateral Epididymis, Percutaneous Approach
+0VCL4ZZ	1	Extirpation of Matter from Bilateral Epididymis, Percutaneous Endoscopic Approach
+0VCN0ZZ	1	Extirpation of Matter from Right Vas Deferens, Open Approach
+0VCN3ZZ	1	Extirpation of Matter from Right Vas Deferens, Percutaneous Approach
+0VCN4ZZ	1	Extirpation of Matter from Right Vas Deferens, Percutaneous Endoscopic Approach
+0VCP0ZZ	1	Extirpation of Matter from Left Vas Deferens, Open Approach
+0VCP3ZZ	1	Extirpation of Matter from Left Vas Deferens, Percutaneous Approach
+0VCP4ZZ	1	Extirpation of Matter from Left Vas Deferens, Percutaneous Endoscopic Approach
+0VCQ0ZZ	1	Extirpation of Matter from Bilateral Vas Deferens, Open Approach
+0VCQ3ZZ	1	Extirpation of Matter from Bilateral Vas Deferens, Percutaneous Approach
+0VCQ4ZZ	1	Extirpation of Matter from Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0VCS0ZZ	1	Extirpation of Matter from Penis, Open Approach
+0VCS3ZZ	1	Extirpation of Matter from Penis, Percutaneous Approach
+0VCS4ZZ	1	Extirpation of Matter from Penis, Percutaneous Endoscopic Approach
+0VCSXZZ	1	Extirpation of Matter from Penis, External Approach
+0VCT0ZZ	1	Extirpation of Matter from Prepuce, Open Approach
+0VCT3ZZ	1	Extirpation of Matter from Prepuce, Percutaneous Approach
+0VCT4ZZ	1	Extirpation of Matter from Prepuce, Percutaneous Endoscopic Approach
+0VCTXZZ	1	Extirpation of Matter from Prepuce, External Approach
+0VH	0	Male Reproductive System, Insertion
+0VH001Z	1	Insertion of Radioactive Element into Prostate, Open Approach
+0VH031Z	1	Insertion of Radioactive Element into Prostate, Percutaneous Approach
+0VH041Z	1	Insertion of Radioactive Element into Prostate, Percutaneous Endoscopic Approach
+0VH071Z	1	Insertion of Radioactive Element into Prostate, Via Natural or Artificial Opening
+0VH081Z	1	Insertion of Radioactive Element into Prostate, Via Natural or Artificial Opening Endoscopic
+0VH403Z	1	Insertion of Infusion Device into Prostate and Seminal Vesicles, Open Approach
+0VH40YZ	1	Insertion of Other Device into Prostate and Seminal Vesicles, Open Approach
+0VH433Z	1	Insertion of Infusion Device into Prostate and Seminal Vesicles, Percutaneous Approach
+0VH43YZ	1	Insertion of Other Device into Prostate and Seminal Vesicles, Percutaneous Approach
+0VH443Z	1	Insertion of Infusion Device into Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VH44YZ	1	Insertion of Other Device into Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VH473Z	1	Insertion of Infusion Device into Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VH47YZ	1	Insertion of Other Device into Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VH483Z	1	Insertion of Infusion Device into Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VH48YZ	1	Insertion of Other Device into Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VH803Z	1	Insertion of Infusion Device into Scrotum and Tunica Vaginalis, Open Approach
+0VH80YZ	1	Insertion of Other Device into Scrotum and Tunica Vaginalis, Open Approach
+0VH833Z	1	Insertion of Infusion Device into Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VH83YZ	1	Insertion of Other Device into Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VH843Z	1	Insertion of Infusion Device into Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VH84YZ	1	Insertion of Other Device into Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VH873Z	1	Insertion of Infusion Device into Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VH87YZ	1	Insertion of Other Device into Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VH883Z	1	Insertion of Infusion Device into Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VH88YZ	1	Insertion of Other Device into Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VHD01Z	1	Insertion of Radioactive Element into Testis, Open Approach
+0VHD03Z	1	Insertion of Infusion Device into Testis, Open Approach
+0VHD0YZ	1	Insertion of Other Device into Testis, Open Approach
+0VHD31Z	1	Insertion of Radioactive Element into Testis, Percutaneous Approach
+0VHD33Z	1	Insertion of Infusion Device into Testis, Percutaneous Approach
+0VHD3YZ	1	Insertion of Other Device into Testis, Percutaneous Approach
+0VHD41Z	1	Insertion of Radioactive Element into Testis, Percutaneous Endoscopic Approach
+0VHD43Z	1	Insertion of Infusion Device into Testis, Percutaneous Endoscopic Approach
+0VHD4YZ	1	Insertion of Other Device into Testis, Percutaneous Endoscopic Approach
+0VHD71Z	1	Insertion of Radioactive Element into Testis, Via Natural or Artificial Opening
+0VHD73Z	1	Insertion of Infusion Device into Testis, Via Natural or Artificial Opening
+0VHD7YZ	1	Insertion of Other Device into Testis, Via Natural or Artificial Opening
+0VHD81Z	1	Insertion of Radioactive Element into Testis, Via Natural or Artificial Opening Endoscopic
+0VHD83Z	1	Insertion of Infusion Device into Testis, Via Natural or Artificial Opening Endoscopic
+0VHD8YZ	1	Insertion of Other Device into Testis, Via Natural or Artificial Opening Endoscopic
+0VHM03Z	1	Insertion of Infusion Device into Epididymis and Spermatic Cord, Open Approach
+0VHM0YZ	1	Insertion of Other Device into Epididymis and Spermatic Cord, Open Approach
+0VHM33Z	1	Insertion of Infusion Device into Epididymis and Spermatic Cord, Percutaneous Approach
+0VHM3YZ	1	Insertion of Other Device into Epididymis and Spermatic Cord, Percutaneous Approach
+0VHM43Z	1	Insertion of Infusion Device into Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VHM4YZ	1	Insertion of Other Device into Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VHM73Z	1	Insertion of Infusion Device into Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VHM7YZ	1	Insertion of Other Device into Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VHM83Z	1	Insertion of Infusion Device into Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VHM8YZ	1	Insertion of Other Device into Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VHR03Z	1	Insertion of Infusion Device into Vas Deferens, Open Approach
+0VHR0YZ	1	Insertion of Other Device into Vas Deferens, Open Approach
+0VHR33Z	1	Insertion of Infusion Device into Vas Deferens, Percutaneous Approach
+0VHR3YZ	1	Insertion of Other Device into Vas Deferens, Percutaneous Approach
+0VHR43Z	1	Insertion of Infusion Device into Vas Deferens, Percutaneous Endoscopic Approach
+0VHR4YZ	1	Insertion of Other Device into Vas Deferens, Percutaneous Endoscopic Approach
+0VHR73Z	1	Insertion of Infusion Device into Vas Deferens, Via Natural or Artificial Opening
+0VHR7YZ	1	Insertion of Other Device into Vas Deferens, Via Natural or Artificial Opening
+0VHR83Z	1	Insertion of Infusion Device into Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VHR8YZ	1	Insertion of Other Device into Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VHS03Z	1	Insertion of Infusion Device into Penis, Open Approach
+0VHS0YZ	1	Insertion of Other Device into Penis, Open Approach
+0VHS33Z	1	Insertion of Infusion Device into Penis, Percutaneous Approach
+0VHS3YZ	1	Insertion of Other Device into Penis, Percutaneous Approach
+0VHS43Z	1	Insertion of Infusion Device into Penis, Percutaneous Endoscopic Approach
+0VHS4YZ	1	Insertion of Other Device into Penis, Percutaneous Endoscopic Approach
+0VHS7YZ	1	Insertion of Other Device into Penis, Via Natural or Artificial Opening
+0VHS8YZ	1	Insertion of Other Device into Penis, Via Natural or Artificial Opening Endoscopic
+0VHSX3Z	1	Insertion of Infusion Device into Penis, External Approach
+0VJ	0	Male Reproductive System, Inspection
+0VJ40ZZ	1	Inspection of Prostate and Seminal Vesicles, Open Approach
+0VJ43ZZ	1	Inspection of Prostate and Seminal Vesicles, Percutaneous Approach
+0VJ44ZZ	1	Inspection of Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VJ4XZZ	1	Inspection of Prostate and Seminal Vesicles, External Approach
+0VJ80ZZ	1	Inspection of Scrotum and Tunica Vaginalis, Open Approach
+0VJ83ZZ	1	Inspection of Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VJ84ZZ	1	Inspection of Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VJ8XZZ	1	Inspection of Scrotum and Tunica Vaginalis, External Approach
+0VJD0ZZ	1	Inspection of Testis, Open Approach
+0VJD3ZZ	1	Inspection of Testis, Percutaneous Approach
+0VJD4ZZ	1	Inspection of Testis, Percutaneous Endoscopic Approach
+0VJDXZZ	1	Inspection of Testis, External Approach
+0VJM0ZZ	1	Inspection of Epididymis and Spermatic Cord, Open Approach
+0VJM3ZZ	1	Inspection of Epididymis and Spermatic Cord, Percutaneous Approach
+0VJM4ZZ	1	Inspection of Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VJMXZZ	1	Inspection of Epididymis and Spermatic Cord, External Approach
+0VJR0ZZ	1	Inspection of Vas Deferens, Open Approach
+0VJR3ZZ	1	Inspection of Vas Deferens, Percutaneous Approach
+0VJR4ZZ	1	Inspection of Vas Deferens, Percutaneous Endoscopic Approach
+0VJRXZZ	1	Inspection of Vas Deferens, External Approach
+0VJS0ZZ	1	Inspection of Penis, Open Approach
+0VJS3ZZ	1	Inspection of Penis, Percutaneous Approach
+0VJS4ZZ	1	Inspection of Penis, Percutaneous Endoscopic Approach
+0VJSXZZ	1	Inspection of Penis, External Approach
+0VL	0	Male Reproductive System, Occlusion
+0VLF0CZ	1	Occlusion of Right Spermatic Cord with Extraluminal Device, Open Approach
+0VLF0DZ	1	Occlusion of Right Spermatic Cord with Intraluminal Device, Open Approach
+0VLF0ZZ	1	Occlusion of Right Spermatic Cord, Open Approach
+0VLF3CZ	1	Occlusion of Right Spermatic Cord with Extraluminal Device, Percutaneous Approach
+0VLF3DZ	1	Occlusion of Right Spermatic Cord with Intraluminal Device, Percutaneous Approach
+0VLF3ZZ	1	Occlusion of Right Spermatic Cord, Percutaneous Approach
+0VLF4CZ	1	Occlusion of Right Spermatic Cord with Extraluminal Device, Percutaneous Endoscopic Approach
+0VLF4DZ	1	Occlusion of Right Spermatic Cord with Intraluminal Device, Percutaneous Endoscopic Approach
+0VLF4ZZ	1	Occlusion of Right Spermatic Cord, Percutaneous Endoscopic Approach
+0VLF8CZ	1	Occlusion of Right Spermatic Cord with Extraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLF8DZ	1	Occlusion of Right Spermatic Cord with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLF8ZZ	1	Occlusion of Right Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VLG0CZ	1	Occlusion of Left Spermatic Cord with Extraluminal Device, Open Approach
+0VLG0DZ	1	Occlusion of Left Spermatic Cord with Intraluminal Device, Open Approach
+0VLG0ZZ	1	Occlusion of Left Spermatic Cord, Open Approach
+0VLG3CZ	1	Occlusion of Left Spermatic Cord with Extraluminal Device, Percutaneous Approach
+0VLG3DZ	1	Occlusion of Left Spermatic Cord with Intraluminal Device, Percutaneous Approach
+0VLG3ZZ	1	Occlusion of Left Spermatic Cord, Percutaneous Approach
+0VLG4CZ	1	Occlusion of Left Spermatic Cord with Extraluminal Device, Percutaneous Endoscopic Approach
+0VLG4DZ	1	Occlusion of Left Spermatic Cord with Intraluminal Device, Percutaneous Endoscopic Approach
+0VLG4ZZ	1	Occlusion of Left Spermatic Cord, Percutaneous Endoscopic Approach
+0VLG8CZ	1	Occlusion of Left Spermatic Cord with Extraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLG8DZ	1	Occlusion of Left Spermatic Cord with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLG8ZZ	1	Occlusion of Left Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VLH0CZ	1	Occlusion of Bilateral Spermatic Cords with Extraluminal Device, Open Approach
+0VLH0DZ	1	Occlusion of Bilateral Spermatic Cords with Intraluminal Device, Open Approach
+0VLH0ZZ	1	Occlusion of Bilateral Spermatic Cords, Open Approach
+0VLH3CZ	1	Occlusion of Bilateral Spermatic Cords with Extraluminal Device, Percutaneous Approach
+0VLH3DZ	1	Occlusion of Bilateral Spermatic Cords with Intraluminal Device, Percutaneous Approach
+0VLH3ZZ	1	Occlusion of Bilateral Spermatic Cords, Percutaneous Approach
+0VLH4CZ	1	Occlusion of Bilateral Spermatic Cords with Extraluminal Device, Percutaneous Endoscopic Approach
+0VLH4DZ	1	Occlusion of Bilateral Spermatic Cords with Intraluminal Device, Percutaneous Endoscopic Approach
+0VLH4ZZ	1	Occlusion of Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0VLH8CZ	1	Occlusion of Bilateral Spermatic Cords with Extraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLH8DZ	1	Occlusion of Bilateral Spermatic Cords with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLH8ZZ	1	Occlusion of Bilateral Spermatic Cords, Via Natural or Artificial Opening Endoscopic
+0VLN0CZ	1	Occlusion of Right Vas Deferens with Extraluminal Device, Open Approach
+0VLN0DZ	1	Occlusion of Right Vas Deferens with Intraluminal Device, Open Approach
+0VLN0ZZ	1	Occlusion of Right Vas Deferens, Open Approach
+0VLN3CZ	1	Occlusion of Right Vas Deferens with Extraluminal Device, Percutaneous Approach
+0VLN3DZ	1	Occlusion of Right Vas Deferens with Intraluminal Device, Percutaneous Approach
+0VLN3ZZ	1	Occlusion of Right Vas Deferens, Percutaneous Approach
+0VLN4CZ	1	Occlusion of Right Vas Deferens with Extraluminal Device, Percutaneous Endoscopic Approach
+0VLN4DZ	1	Occlusion of Right Vas Deferens with Intraluminal Device, Percutaneous Endoscopic Approach
+0VLN4ZZ	1	Occlusion of Right Vas Deferens, Percutaneous Endoscopic Approach
+0VLN8CZ	1	Occlusion of Right Vas Deferens with Extraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLN8DZ	1	Occlusion of Right Vas Deferens with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLN8ZZ	1	Occlusion of Right Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VLP0CZ	1	Occlusion of Left Vas Deferens with Extraluminal Device, Open Approach
+0VLP0DZ	1	Occlusion of Left Vas Deferens with Intraluminal Device, Open Approach
+0VLP0ZZ	1	Occlusion of Left Vas Deferens, Open Approach
+0VLP3CZ	1	Occlusion of Left Vas Deferens with Extraluminal Device, Percutaneous Approach
+0VLP3DZ	1	Occlusion of Left Vas Deferens with Intraluminal Device, Percutaneous Approach
+0VLP3ZZ	1	Occlusion of Left Vas Deferens, Percutaneous Approach
+0VLP4CZ	1	Occlusion of Left Vas Deferens with Extraluminal Device, Percutaneous Endoscopic Approach
+0VLP4DZ	1	Occlusion of Left Vas Deferens with Intraluminal Device, Percutaneous Endoscopic Approach
+0VLP4ZZ	1	Occlusion of Left Vas Deferens, Percutaneous Endoscopic Approach
+0VLP8CZ	1	Occlusion of Left Vas Deferens with Extraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLP8DZ	1	Occlusion of Left Vas Deferens with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLP8ZZ	1	Occlusion of Left Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VLQ0CZ	1	Occlusion of Bilateral Vas Deferens with Extraluminal Device, Open Approach
+0VLQ0DZ	1	Occlusion of Bilateral Vas Deferens with Intraluminal Device, Open Approach
+0VLQ0ZZ	1	Occlusion of Bilateral Vas Deferens, Open Approach
+0VLQ3CZ	1	Occlusion of Bilateral Vas Deferens with Extraluminal Device, Percutaneous Approach
+0VLQ3DZ	1	Occlusion of Bilateral Vas Deferens with Intraluminal Device, Percutaneous Approach
+0VLQ3ZZ	1	Occlusion of Bilateral Vas Deferens, Percutaneous Approach
+0VLQ4CZ	1	Occlusion of Bilateral Vas Deferens with Extraluminal Device, Percutaneous Endoscopic Approach
+0VLQ4DZ	1	Occlusion of Bilateral Vas Deferens with Intraluminal Device, Percutaneous Endoscopic Approach
+0VLQ4ZZ	1	Occlusion of Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0VLQ8CZ	1	Occlusion of Bilateral Vas Deferens with Extraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLQ8DZ	1	Occlusion of Bilateral Vas Deferens with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0VLQ8ZZ	1	Occlusion of Bilateral Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VM	0	Male Reproductive System, Reattachment
+0VM5XZZ	1	Reattachment of Scrotum, External Approach
+0VM60ZZ	1	Reattachment of Right Tunica Vaginalis, Open Approach
+0VM64ZZ	1	Reattachment of Right Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VM70ZZ	1	Reattachment of Left Tunica Vaginalis, Open Approach
+0VM74ZZ	1	Reattachment of Left Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VM90ZZ	1	Reattachment of Right Testis, Open Approach
+0VM94ZZ	1	Reattachment of Right Testis, Percutaneous Endoscopic Approach
+0VMB0ZZ	1	Reattachment of Left Testis, Open Approach
+0VMB4ZZ	1	Reattachment of Left Testis, Percutaneous Endoscopic Approach
+0VMC0ZZ	1	Reattachment of Bilateral Testes, Open Approach
+0VMC4ZZ	1	Reattachment of Bilateral Testes, Percutaneous Endoscopic Approach
+0VMF0ZZ	1	Reattachment of Right Spermatic Cord, Open Approach
+0VMF4ZZ	1	Reattachment of Right Spermatic Cord, Percutaneous Endoscopic Approach
+0VMG0ZZ	1	Reattachment of Left Spermatic Cord, Open Approach
+0VMG4ZZ	1	Reattachment of Left Spermatic Cord, Percutaneous Endoscopic Approach
+0VMH0ZZ	1	Reattachment of Bilateral Spermatic Cords, Open Approach
+0VMH4ZZ	1	Reattachment of Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0VMSXZZ	1	Reattachment of Penis, External Approach
+0VN	0	Male Reproductive System, Release
+0VN00ZZ	1	Release Prostate, Open Approach
+0VN03ZZ	1	Release Prostate, Percutaneous Approach
+0VN04ZZ	1	Release Prostate, Percutaneous Endoscopic Approach
+0VN07ZZ	1	Release Prostate, Via Natural or Artificial Opening
+0VN08ZZ	1	Release Prostate, Via Natural or Artificial Opening Endoscopic
+0VN10ZZ	1	Release Right Seminal Vesicle, Open Approach
+0VN13ZZ	1	Release Right Seminal Vesicle, Percutaneous Approach
+0VN14ZZ	1	Release Right Seminal Vesicle, Percutaneous Endoscopic Approach
+0VN20ZZ	1	Release Left Seminal Vesicle, Open Approach
+0VN23ZZ	1	Release Left Seminal Vesicle, Percutaneous Approach
+0VN24ZZ	1	Release Left Seminal Vesicle, Percutaneous Endoscopic Approach
+0VN30ZZ	1	Release Bilateral Seminal Vesicles, Open Approach
+0VN33ZZ	1	Release Bilateral Seminal Vesicles, Percutaneous Approach
+0VN34ZZ	1	Release Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach
+0VN50ZZ	1	Release Scrotum, Open Approach
+0VN53ZZ	1	Release Scrotum, Percutaneous Approach
+0VN54ZZ	1	Release Scrotum, Percutaneous Endoscopic Approach
+0VN5XZZ	1	Release Scrotum, External Approach
+0VN60ZZ	1	Release Right Tunica Vaginalis, Open Approach
+0VN63ZZ	1	Release Right Tunica Vaginalis, Percutaneous Approach
+0VN64ZZ	1	Release Right Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VN70ZZ	1	Release Left Tunica Vaginalis, Open Approach
+0VN73ZZ	1	Release Left Tunica Vaginalis, Percutaneous Approach
+0VN74ZZ	1	Release Left Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VN90ZZ	1	Release Right Testis, Open Approach
+0VN93ZZ	1	Release Right Testis, Percutaneous Approach
+0VN94ZZ	1	Release Right Testis, Percutaneous Endoscopic Approach
+0VNB0ZZ	1	Release Left Testis, Open Approach
+0VNB3ZZ	1	Release Left Testis, Percutaneous Approach
+0VNB4ZZ	1	Release Left Testis, Percutaneous Endoscopic Approach
+0VNC0ZZ	1	Release Bilateral Testes, Open Approach
+0VNC3ZZ	1	Release Bilateral Testes, Percutaneous Approach
+0VNC4ZZ	1	Release Bilateral Testes, Percutaneous Endoscopic Approach
+0VNF0ZZ	1	Release Right Spermatic Cord, Open Approach
+0VNF3ZZ	1	Release Right Spermatic Cord, Percutaneous Approach
+0VNF4ZZ	1	Release Right Spermatic Cord, Percutaneous Endoscopic Approach
+0VNF8ZZ	1	Release Right Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VNG0ZZ	1	Release Left Spermatic Cord, Open Approach
+0VNG3ZZ	1	Release Left Spermatic Cord, Percutaneous Approach
+0VNG4ZZ	1	Release Left Spermatic Cord, Percutaneous Endoscopic Approach
+0VNG8ZZ	1	Release Left Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VNH0ZZ	1	Release Bilateral Spermatic Cords, Open Approach
+0VNH3ZZ	1	Release Bilateral Spermatic Cords, Percutaneous Approach
+0VNH4ZZ	1	Release Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0VNH8ZZ	1	Release Bilateral Spermatic Cords, Via Natural or Artificial Opening Endoscopic
+0VNJ0ZZ	1	Release Right Epididymis, Open Approach
+0VNJ3ZZ	1	Release Right Epididymis, Percutaneous Approach
+0VNJ4ZZ	1	Release Right Epididymis, Percutaneous Endoscopic Approach
+0VNJ8ZZ	1	Release Right Epididymis, Via Natural or Artificial Opening Endoscopic
+0VNK0ZZ	1	Release Left Epididymis, Open Approach
+0VNK3ZZ	1	Release Left Epididymis, Percutaneous Approach
+0VNK4ZZ	1	Release Left Epididymis, Percutaneous Endoscopic Approach
+0VNK8ZZ	1	Release Left Epididymis, Via Natural or Artificial Opening Endoscopic
+0VNL0ZZ	1	Release Bilateral Epididymis, Open Approach
+0VNL3ZZ	1	Release Bilateral Epididymis, Percutaneous Approach
+0VNL4ZZ	1	Release Bilateral Epididymis, Percutaneous Endoscopic Approach
+0VNL8ZZ	1	Release Bilateral Epididymis, Via Natural or Artificial Opening Endoscopic
+0VNN0ZZ	1	Release Right Vas Deferens, Open Approach
+0VNN3ZZ	1	Release Right Vas Deferens, Percutaneous Approach
+0VNN4ZZ	1	Release Right Vas Deferens, Percutaneous Endoscopic Approach
+0VNN8ZZ	1	Release Right Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VNP0ZZ	1	Release Left Vas Deferens, Open Approach
+0VNP3ZZ	1	Release Left Vas Deferens, Percutaneous Approach
+0VNP4ZZ	1	Release Left Vas Deferens, Percutaneous Endoscopic Approach
+0VNP8ZZ	1	Release Left Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VNQ0ZZ	1	Release Bilateral Vas Deferens, Open Approach
+0VNQ3ZZ	1	Release Bilateral Vas Deferens, Percutaneous Approach
+0VNQ4ZZ	1	Release Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0VNQ8ZZ	1	Release Bilateral Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VNS0ZZ	1	Release Penis, Open Approach
+0VNS3ZZ	1	Release Penis, Percutaneous Approach
+0VNS4ZZ	1	Release Penis, Percutaneous Endoscopic Approach
+0VNSXZZ	1	Release Penis, External Approach
+0VNT0ZZ	1	Release Prepuce, Open Approach
+0VNT3ZZ	1	Release Prepuce, Percutaneous Approach
+0VNT4ZZ	1	Release Prepuce, Percutaneous Endoscopic Approach
+0VNTXZZ	1	Release Prepuce, External Approach
+0VP	0	Male Reproductive System, Removal
+0VP400Z	1	Removal of Drainage Device from Prostate and Seminal Vesicles, Open Approach
+0VP401Z	1	Removal of Radioactive Element from Prostate and Seminal Vesicles, Open Approach
+0VP403Z	1	Removal of Infusion Device from Prostate and Seminal Vesicles, Open Approach
+0VP407Z	1	Removal of Autologous Tissue Substitute from Prostate and Seminal Vesicles, Open Approach
+0VP40JZ	1	Removal of Synthetic Substitute from Prostate and Seminal Vesicles, Open Approach
+0VP40KZ	1	Removal of Nonautologous Tissue Substitute from Prostate and Seminal Vesicles, Open Approach
+0VP40YZ	1	Removal of Other Device from Prostate and Seminal Vesicles, Open Approach
+0VP430Z	1	Removal of Drainage Device from Prostate and Seminal Vesicles, Percutaneous Approach
+0VP431Z	1	Removal of Radioactive Element from Prostate and Seminal Vesicles, Percutaneous Approach
+0VP433Z	1	Removal of Infusion Device from Prostate and Seminal Vesicles, Percutaneous Approach
+0VP437Z	1	Removal of Autologous Tissue Substitute from Prostate and Seminal Vesicles, Percutaneous Approach
+0VP43JZ	1	Removal of Synthetic Substitute from Prostate and Seminal Vesicles, Percutaneous Approach
+0VP43KZ	1	Removal of Nonautologous Tissue Substitute from Prostate and Seminal Vesicles, Percutaneous Approach
+0VP43YZ	1	Removal of Other Device from Prostate and Seminal Vesicles, Percutaneous Approach
+0VP440Z	1	Removal of Drainage Device from Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VP441Z	1	Removal of Radioactive Element from Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VP443Z	1	Removal of Infusion Device from Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VP447Z	1	Removal of Autologous Tissue Substitute from Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VP44JZ	1	Removal of Synthetic Substitute from Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VP44KZ	1	Removal of Nonautologous Tissue Substitute from Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VP44YZ	1	Removal of Other Device from Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VP470Z	1	Removal of Drainage Device from Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VP471Z	1	Removal of Radioactive Element from Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VP473Z	1	Removal of Infusion Device from Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VP477Z	1	Removal of Autologous Tissue Substitute from Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VP47JZ	1	Removal of Synthetic Substitute from Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VP47KZ	1	Removal of Nonautologous Tissue Substitute from Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VP47YZ	1	Removal of Other Device from Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VP480Z	1	Removal of Drainage Device from Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VP481Z	1	Removal of Radioactive Element from Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VP483Z	1	Removal of Infusion Device from Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VP487Z	1	Removal of Autologous Tissue Substitute from Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VP48JZ	1	Removal of Synthetic Substitute from Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VP48KZ	1	Removal of Nonautologous Tissue Substitute from Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VP48YZ	1	Removal of Other Device from Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VP4X0Z	1	Removal of Drainage Device from Prostate and Seminal Vesicles, External Approach
+0VP4X1Z	1	Removal of Radioactive Element from Prostate and Seminal Vesicles, External Approach
+0VP4X3Z	1	Removal of Infusion Device from Prostate and Seminal Vesicles, External Approach
+0VP800Z	1	Removal of Drainage Device from Scrotum and Tunica Vaginalis, Open Approach
+0VP803Z	1	Removal of Infusion Device from Scrotum and Tunica Vaginalis, Open Approach
+0VP807Z	1	Removal of Autologous Tissue Substitute from Scrotum and Tunica Vaginalis, Open Approach
+0VP80JZ	1	Removal of Synthetic Substitute from Scrotum and Tunica Vaginalis, Open Approach
+0VP80KZ	1	Removal of Nonautologous Tissue Substitute from Scrotum and Tunica Vaginalis, Open Approach
+0VP80YZ	1	Removal of Other Device from Scrotum and Tunica Vaginalis, Open Approach
+0VP830Z	1	Removal of Drainage Device from Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VP833Z	1	Removal of Infusion Device from Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VP837Z	1	Removal of Autologous Tissue Substitute from Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VP83JZ	1	Removal of Synthetic Substitute from Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VP83KZ	1	Removal of Nonautologous Tissue Substitute from Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VP83YZ	1	Removal of Other Device from Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VP840Z	1	Removal of Drainage Device from Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VP843Z	1	Removal of Infusion Device from Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VP847Z	1	Removal of Autologous Tissue Substitute from Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VP84JZ	1	Removal of Synthetic Substitute from Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VP84KZ	1	Removal of Nonautologous Tissue Substitute from Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VP84YZ	1	Removal of Other Device from Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VP870Z	1	Removal of Drainage Device from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VP873Z	1	Removal of Infusion Device from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VP877Z	1	Removal of Autologous Tissue Substitute from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VP87JZ	1	Removal of Synthetic Substitute from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VP87KZ	1	Removal of Nonautologous Tissue Substitute from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VP87YZ	1	Removal of Other Device from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VP880Z	1	Removal of Drainage Device from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VP883Z	1	Removal of Infusion Device from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VP887Z	1	Removal of Autologous Tissue Substitute from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VP88JZ	1	Removal of Synthetic Substitute from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VP88KZ	1	Removal of Nonautologous Tissue Substitute from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VP88YZ	1	Removal of Other Device from Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VP8X0Z	1	Removal of Drainage Device from Scrotum and Tunica Vaginalis, External Approach
+0VP8X3Z	1	Removal of Infusion Device from Scrotum and Tunica Vaginalis, External Approach
+0VPD00Z	1	Removal of Drainage Device from Testis, Open Approach
+0VPD03Z	1	Removal of Infusion Device from Testis, Open Approach
+0VPD07Z	1	Removal of Autologous Tissue Substitute from Testis, Open Approach
+0VPD0JZ	1	Removal of Synthetic Substitute from Testis, Open Approach
+0VPD0KZ	1	Removal of Nonautologous Tissue Substitute from Testis, Open Approach
+0VPD0YZ	1	Removal of Other Device from Testis, Open Approach
+0VPD30Z	1	Removal of Drainage Device from Testis, Percutaneous Approach
+0VPD33Z	1	Removal of Infusion Device from Testis, Percutaneous Approach
+0VPD37Z	1	Removal of Autologous Tissue Substitute from Testis, Percutaneous Approach
+0VPD3JZ	1	Removal of Synthetic Substitute from Testis, Percutaneous Approach
+0VPD3KZ	1	Removal of Nonautologous Tissue Substitute from Testis, Percutaneous Approach
+0VPD3YZ	1	Removal of Other Device from Testis, Percutaneous Approach
+0VPD40Z	1	Removal of Drainage Device from Testis, Percutaneous Endoscopic Approach
+0VPD43Z	1	Removal of Infusion Device from Testis, Percutaneous Endoscopic Approach
+0VPD47Z	1	Removal of Autologous Tissue Substitute from Testis, Percutaneous Endoscopic Approach
+0VPD4JZ	1	Removal of Synthetic Substitute from Testis, Percutaneous Endoscopic Approach
+0VPD4KZ	1	Removal of Nonautologous Tissue Substitute from Testis, Percutaneous Endoscopic Approach
+0VPD4YZ	1	Removal of Other Device from Testis, Percutaneous Endoscopic Approach
+0VPD70Z	1	Removal of Drainage Device from Testis, Via Natural or Artificial Opening
+0VPD73Z	1	Removal of Infusion Device from Testis, Via Natural or Artificial Opening
+0VPD77Z	1	Removal of Autologous Tissue Substitute from Testis, Via Natural or Artificial Opening
+0VPD7JZ	1	Removal of Synthetic Substitute from Testis, Via Natural or Artificial Opening
+0VPD7KZ	1	Removal of Nonautologous Tissue Substitute from Testis, Via Natural or Artificial Opening
+0VPD7YZ	1	Removal of Other Device from Testis, Via Natural or Artificial Opening
+0VPD80Z	1	Removal of Drainage Device from Testis, Via Natural or Artificial Opening Endoscopic
+0VPD83Z	1	Removal of Infusion Device from Testis, Via Natural or Artificial Opening Endoscopic
+0VPD87Z	1	Removal of Autologous Tissue Substitute from Testis, Via Natural or Artificial Opening Endoscopic
+0VPD8JZ	1	Removal of Synthetic Substitute from Testis, Via Natural or Artificial Opening Endoscopic
+0VPD8KZ	1	Removal of Nonautologous Tissue Substitute from Testis, Via Natural or Artificial Opening Endoscopic
+0VPD8YZ	1	Removal of Other Device from Testis, Via Natural or Artificial Opening Endoscopic
+0VPDX0Z	1	Removal of Drainage Device from Testis, External Approach
+0VPDX3Z	1	Removal of Infusion Device from Testis, External Approach
+0VPM00Z	1	Removal of Drainage Device from Epididymis and Spermatic Cord, Open Approach
+0VPM03Z	1	Removal of Infusion Device from Epididymis and Spermatic Cord, Open Approach
+0VPM07Z	1	Removal of Autologous Tissue Substitute from Epididymis and Spermatic Cord, Open Approach
+0VPM0CZ	1	Removal of Extraluminal Device from Epididymis and Spermatic Cord, Open Approach
+0VPM0JZ	1	Removal of Synthetic Substitute from Epididymis and Spermatic Cord, Open Approach
+0VPM0KZ	1	Removal of Nonautologous Tissue Substitute from Epididymis and Spermatic Cord, Open Approach
+0VPM0YZ	1	Removal of Other Device from Epididymis and Spermatic Cord, Open Approach
+0VPM30Z	1	Removal of Drainage Device from Epididymis and Spermatic Cord, Percutaneous Approach
+0VPM33Z	1	Removal of Infusion Device from Epididymis and Spermatic Cord, Percutaneous Approach
+0VPM37Z	1	Removal of Autologous Tissue Substitute from Epididymis and Spermatic Cord, Percutaneous Approach
+0VPM3CZ	1	Removal of Extraluminal Device from Epididymis and Spermatic Cord, Percutaneous Approach
+0VPM3JZ	1	Removal of Synthetic Substitute from Epididymis and Spermatic Cord, Percutaneous Approach
+0VPM3KZ	1	Removal of Nonautologous Tissue Substitute from Epididymis and Spermatic Cord, Percutaneous Approach
+0VPM3YZ	1	Removal of Other Device from Epididymis and Spermatic Cord, Percutaneous Approach
+0VPM40Z	1	Removal of Drainage Device from Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VPM43Z	1	Removal of Infusion Device from Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VPM47Z	1	Removal of Autologous Tissue Substitute from Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VPM4CZ	1	Removal of Extraluminal Device from Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VPM4JZ	1	Removal of Synthetic Substitute from Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VPM4KZ	1	Removal of Nonautologous Tissue Substitute from Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VPM4YZ	1	Removal of Other Device from Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VPM70Z	1	Removal of Drainage Device from Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VPM73Z	1	Removal of Infusion Device from Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VPM77Z	1	Removal of Autologous Tissue Substitute from Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VPM7CZ	1	Removal of Extraluminal Device from Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VPM7JZ	1	Removal of Synthetic Substitute from Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VPM7KZ	1	Removal of Nonautologous Tissue Substitute from Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VPM7YZ	1	Removal of Other Device from Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VPM80Z	1	Removal of Drainage Device from Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VPM83Z	1	Removal of Infusion Device from Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VPM87Z	1	Removal of Autologous Tissue Substitute from Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VPM8CZ	1	Removal of Extraluminal Device from Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VPM8JZ	1	Removal of Synthetic Substitute from Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VPM8KZ	1	Removal of Nonautologous Tissue Substitute from Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VPM8YZ	1	Removal of Other Device from Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VPMX0Z	1	Removal of Drainage Device from Epididymis and Spermatic Cord, External Approach
+0VPMX3Z	1	Removal of Infusion Device from Epididymis and Spermatic Cord, External Approach
+0VPR00Z	1	Removal of Drainage Device from Vas Deferens, Open Approach
+0VPR03Z	1	Removal of Infusion Device from Vas Deferens, Open Approach
+0VPR07Z	1	Removal of Autologous Tissue Substitute from Vas Deferens, Open Approach
+0VPR0CZ	1	Removal of Extraluminal Device from Vas Deferens, Open Approach
+0VPR0DZ	1	Removal of Intraluminal Device from Vas Deferens, Open Approach
+0VPR0JZ	1	Removal of Synthetic Substitute from Vas Deferens, Open Approach
+0VPR0KZ	1	Removal of Nonautologous Tissue Substitute from Vas Deferens, Open Approach
+0VPR0YZ	1	Removal of Other Device from Vas Deferens, Open Approach
+0VPR30Z	1	Removal of Drainage Device from Vas Deferens, Percutaneous Approach
+0VPR33Z	1	Removal of Infusion Device from Vas Deferens, Percutaneous Approach
+0VPR37Z	1	Removal of Autologous Tissue Substitute from Vas Deferens, Percutaneous Approach
+0VPR3CZ	1	Removal of Extraluminal Device from Vas Deferens, Percutaneous Approach
+0VPR3DZ	1	Removal of Intraluminal Device from Vas Deferens, Percutaneous Approach
+0VPR3JZ	1	Removal of Synthetic Substitute from Vas Deferens, Percutaneous Approach
+0VPR3KZ	1	Removal of Nonautologous Tissue Substitute from Vas Deferens, Percutaneous Approach
+0VPR3YZ	1	Removal of Other Device from Vas Deferens, Percutaneous Approach
+0VPR40Z	1	Removal of Drainage Device from Vas Deferens, Percutaneous Endoscopic Approach
+0VPR43Z	1	Removal of Infusion Device from Vas Deferens, Percutaneous Endoscopic Approach
+0VPR47Z	1	Removal of Autologous Tissue Substitute from Vas Deferens, Percutaneous Endoscopic Approach
+0VPR4CZ	1	Removal of Extraluminal Device from Vas Deferens, Percutaneous Endoscopic Approach
+0VPR4DZ	1	Removal of Intraluminal Device from Vas Deferens, Percutaneous Endoscopic Approach
+0VPR4JZ	1	Removal of Synthetic Substitute from Vas Deferens, Percutaneous Endoscopic Approach
+0VPR4KZ	1	Removal of Nonautologous Tissue Substitute from Vas Deferens, Percutaneous Endoscopic Approach
+0VPR4YZ	1	Removal of Other Device from Vas Deferens, Percutaneous Endoscopic Approach
+0VPR70Z	1	Removal of Drainage Device from Vas Deferens, Via Natural or Artificial Opening
+0VPR73Z	1	Removal of Infusion Device from Vas Deferens, Via Natural or Artificial Opening
+0VPR77Z	1	Removal of Autologous Tissue Substitute from Vas Deferens, Via Natural or Artificial Opening
+0VPR7CZ	1	Removal of Extraluminal Device from Vas Deferens, Via Natural or Artificial Opening
+0VPR7DZ	1	Removal of Intraluminal Device from Vas Deferens, Via Natural or Artificial Opening
+0VPR7JZ	1	Removal of Synthetic Substitute from Vas Deferens, Via Natural or Artificial Opening
+0VPR7KZ	1	Removal of Nonautologous Tissue Substitute from Vas Deferens, Via Natural or Artificial Opening
+0VPR7YZ	1	Removal of Other Device from Vas Deferens, Via Natural or Artificial Opening
+0VPR80Z	1	Removal of Drainage Device from Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VPR83Z	1	Removal of Infusion Device from Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VPR87Z	1	Removal of Autologous Tissue Substitute from Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VPR8CZ	1	Removal of Extraluminal Device from Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VPR8DZ	1	Removal of Intraluminal Device from Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VPR8JZ	1	Removal of Synthetic Substitute from Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VPR8KZ	1	Removal of Nonautologous Tissue Substitute from Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VPR8YZ	1	Removal of Other Device from Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VPRX0Z	1	Removal of Drainage Device from Vas Deferens, External Approach
+0VPRX3Z	1	Removal of Infusion Device from Vas Deferens, External Approach
+0VPRXDZ	1	Removal of Intraluminal Device from Vas Deferens, External Approach
+0VPS00Z	1	Removal of Drainage Device from Penis, Open Approach
+0VPS03Z	1	Removal of Infusion Device from Penis, Open Approach
+0VPS07Z	1	Removal of Autologous Tissue Substitute from Penis, Open Approach
+0VPS0JZ	1	Removal of Synthetic Substitute from Penis, Open Approach
+0VPS0KZ	1	Removal of Nonautologous Tissue Substitute from Penis, Open Approach
+0VPS0YZ	1	Removal of Other Device from Penis, Open Approach
+0VPS30Z	1	Removal of Drainage Device from Penis, Percutaneous Approach
+0VPS33Z	1	Removal of Infusion Device from Penis, Percutaneous Approach
+0VPS37Z	1	Removal of Autologous Tissue Substitute from Penis, Percutaneous Approach
+0VPS3JZ	1	Removal of Synthetic Substitute from Penis, Percutaneous Approach
+0VPS3KZ	1	Removal of Nonautologous Tissue Substitute from Penis, Percutaneous Approach
+0VPS3YZ	1	Removal of Other Device from Penis, Percutaneous Approach
+0VPS40Z	1	Removal of Drainage Device from Penis, Percutaneous Endoscopic Approach
+0VPS43Z	1	Removal of Infusion Device from Penis, Percutaneous Endoscopic Approach
+0VPS47Z	1	Removal of Autologous Tissue Substitute from Penis, Percutaneous Endoscopic Approach
+0VPS4JZ	1	Removal of Synthetic Substitute from Penis, Percutaneous Endoscopic Approach
+0VPS4KZ	1	Removal of Nonautologous Tissue Substitute from Penis, Percutaneous Endoscopic Approach
+0VPS4YZ	1	Removal of Other Device from Penis, Percutaneous Endoscopic Approach
+0VPS70Z	1	Removal of Drainage Device from Penis, Via Natural or Artificial Opening
+0VPS73Z	1	Removal of Infusion Device from Penis, Via Natural or Artificial Opening
+0VPS77Z	1	Removal of Autologous Tissue Substitute from Penis, Via Natural or Artificial Opening
+0VPS7JZ	1	Removal of Synthetic Substitute from Penis, Via Natural or Artificial Opening
+0VPS7KZ	1	Removal of Nonautologous Tissue Substitute from Penis, Via Natural or Artificial Opening
+0VPS7YZ	1	Removal of Other Device from Penis, Via Natural or Artificial Opening
+0VPS80Z	1	Removal of Drainage Device from Penis, Via Natural or Artificial Opening Endoscopic
+0VPS83Z	1	Removal of Infusion Device from Penis, Via Natural or Artificial Opening Endoscopic
+0VPS87Z	1	Removal of Autologous Tissue Substitute from Penis, Via Natural or Artificial Opening Endoscopic
+0VPS8JZ	1	Removal of Synthetic Substitute from Penis, Via Natural or Artificial Opening Endoscopic
+0VPS8KZ	1	Removal of Nonautologous Tissue Substitute from Penis, Via Natural or Artificial Opening Endoscopic
+0VPS8YZ	1	Removal of Other Device from Penis, Via Natural or Artificial Opening Endoscopic
+0VPSX0Z	1	Removal of Drainage Device from Penis, External Approach
+0VPSX3Z	1	Removal of Infusion Device from Penis, External Approach
+0VQ	0	Male Reproductive System, Repair
+0VQ00ZZ	1	Repair Prostate, Open Approach
+0VQ03ZZ	1	Repair Prostate, Percutaneous Approach
+0VQ04ZZ	1	Repair Prostate, Percutaneous Endoscopic Approach
+0VQ07ZZ	1	Repair Prostate, Via Natural or Artificial Opening
+0VQ08ZZ	1	Repair Prostate, Via Natural or Artificial Opening Endoscopic
+0VQ10ZZ	1	Repair Right Seminal Vesicle, Open Approach
+0VQ13ZZ	1	Repair Right Seminal Vesicle, Percutaneous Approach
+0VQ14ZZ	1	Repair Right Seminal Vesicle, Percutaneous Endoscopic Approach
+0VQ20ZZ	1	Repair Left Seminal Vesicle, Open Approach
+0VQ23ZZ	1	Repair Left Seminal Vesicle, Percutaneous Approach
+0VQ24ZZ	1	Repair Left Seminal Vesicle, Percutaneous Endoscopic Approach
+0VQ30ZZ	1	Repair Bilateral Seminal Vesicles, Open Approach
+0VQ33ZZ	1	Repair Bilateral Seminal Vesicles, Percutaneous Approach
+0VQ34ZZ	1	Repair Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach
+0VQ50ZZ	1	Repair Scrotum, Open Approach
+0VQ53ZZ	1	Repair Scrotum, Percutaneous Approach
+0VQ54ZZ	1	Repair Scrotum, Percutaneous Endoscopic Approach
+0VQ5XZZ	1	Repair Scrotum, External Approach
+0VQ60ZZ	1	Repair Right Tunica Vaginalis, Open Approach
+0VQ63ZZ	1	Repair Right Tunica Vaginalis, Percutaneous Approach
+0VQ64ZZ	1	Repair Right Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VQ70ZZ	1	Repair Left Tunica Vaginalis, Open Approach
+0VQ73ZZ	1	Repair Left Tunica Vaginalis, Percutaneous Approach
+0VQ74ZZ	1	Repair Left Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VQ90ZZ	1	Repair Right Testis, Open Approach
+0VQ93ZZ	1	Repair Right Testis, Percutaneous Approach
+0VQ94ZZ	1	Repair Right Testis, Percutaneous Endoscopic Approach
+0VQB0ZZ	1	Repair Left Testis, Open Approach
+0VQB3ZZ	1	Repair Left Testis, Percutaneous Approach
+0VQB4ZZ	1	Repair Left Testis, Percutaneous Endoscopic Approach
+0VQC0ZZ	1	Repair Bilateral Testes, Open Approach
+0VQC3ZZ	1	Repair Bilateral Testes, Percutaneous Approach
+0VQC4ZZ	1	Repair Bilateral Testes, Percutaneous Endoscopic Approach
+0VQF0ZZ	1	Repair Right Spermatic Cord, Open Approach
+0VQF3ZZ	1	Repair Right Spermatic Cord, Percutaneous Approach
+0VQF4ZZ	1	Repair Right Spermatic Cord, Percutaneous Endoscopic Approach
+0VQF8ZZ	1	Repair Right Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VQG0ZZ	1	Repair Left Spermatic Cord, Open Approach
+0VQG3ZZ	1	Repair Left Spermatic Cord, Percutaneous Approach
+0VQG4ZZ	1	Repair Left Spermatic Cord, Percutaneous Endoscopic Approach
+0VQG8ZZ	1	Repair Left Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VQH0ZZ	1	Repair Bilateral Spermatic Cords, Open Approach
+0VQH3ZZ	1	Repair Bilateral Spermatic Cords, Percutaneous Approach
+0VQH4ZZ	1	Repair Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0VQH8ZZ	1	Repair Bilateral Spermatic Cords, Via Natural or Artificial Opening Endoscopic
+0VQJ0ZZ	1	Repair Right Epididymis, Open Approach
+0VQJ3ZZ	1	Repair Right Epididymis, Percutaneous Approach
+0VQJ4ZZ	1	Repair Right Epididymis, Percutaneous Endoscopic Approach
+0VQJ8ZZ	1	Repair Right Epididymis, Via Natural or Artificial Opening Endoscopic
+0VQK0ZZ	1	Repair Left Epididymis, Open Approach
+0VQK3ZZ	1	Repair Left Epididymis, Percutaneous Approach
+0VQK4ZZ	1	Repair Left Epididymis, Percutaneous Endoscopic Approach
+0VQK8ZZ	1	Repair Left Epididymis, Via Natural or Artificial Opening Endoscopic
+0VQL0ZZ	1	Repair Bilateral Epididymis, Open Approach
+0VQL3ZZ	1	Repair Bilateral Epididymis, Percutaneous Approach
+0VQL4ZZ	1	Repair Bilateral Epididymis, Percutaneous Endoscopic Approach
+0VQL8ZZ	1	Repair Bilateral Epididymis, Via Natural or Artificial Opening Endoscopic
+0VQN0ZZ	1	Repair Right Vas Deferens, Open Approach
+0VQN3ZZ	1	Repair Right Vas Deferens, Percutaneous Approach
+0VQN4ZZ	1	Repair Right Vas Deferens, Percutaneous Endoscopic Approach
+0VQN8ZZ	1	Repair Right Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VQP0ZZ	1	Repair Left Vas Deferens, Open Approach
+0VQP3ZZ	1	Repair Left Vas Deferens, Percutaneous Approach
+0VQP4ZZ	1	Repair Left Vas Deferens, Percutaneous Endoscopic Approach
+0VQP8ZZ	1	Repair Left Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VQQ0ZZ	1	Repair Bilateral Vas Deferens, Open Approach
+0VQQ3ZZ	1	Repair Bilateral Vas Deferens, Percutaneous Approach
+0VQQ4ZZ	1	Repair Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0VQQ8ZZ	1	Repair Bilateral Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VQS0ZZ	1	Repair Penis, Open Approach
+0VQS3ZZ	1	Repair Penis, Percutaneous Approach
+0VQS4ZZ	1	Repair Penis, Percutaneous Endoscopic Approach
+0VQSXZZ	1	Repair Penis, External Approach
+0VQT0ZZ	1	Repair Prepuce, Open Approach
+0VQT3ZZ	1	Repair Prepuce, Percutaneous Approach
+0VQT4ZZ	1	Repair Prepuce, Percutaneous Endoscopic Approach
+0VQTXZZ	1	Repair Prepuce, External Approach
+0VR	0	Male Reproductive System, Replacement
+0VR90JZ	1	Replacement of Right Testis with Synthetic Substitute, Open Approach
+0VRB0JZ	1	Replacement of Left Testis with Synthetic Substitute, Open Approach
+0VRC0JZ	1	Replacement of Bilateral Testes with Synthetic Substitute, Open Approach
+0VS	0	Male Reproductive System, Reposition
+0VS90ZZ	1	Reposition Right Testis, Open Approach
+0VS93ZZ	1	Reposition Right Testis, Percutaneous Approach
+0VS94ZZ	1	Reposition Right Testis, Percutaneous Endoscopic Approach
+0VS98ZZ	1	Reposition Right Testis, Via Natural or Artificial Opening Endoscopic
+0VSB0ZZ	1	Reposition Left Testis, Open Approach
+0VSB3ZZ	1	Reposition Left Testis, Percutaneous Approach
+0VSB4ZZ	1	Reposition Left Testis, Percutaneous Endoscopic Approach
+0VSB8ZZ	1	Reposition Left Testis, Via Natural or Artificial Opening Endoscopic
+0VSC0ZZ	1	Reposition Bilateral Testes, Open Approach
+0VSC3ZZ	1	Reposition Bilateral Testes, Percutaneous Approach
+0VSC4ZZ	1	Reposition Bilateral Testes, Percutaneous Endoscopic Approach
+0VSC8ZZ	1	Reposition Bilateral Testes, Via Natural or Artificial Opening Endoscopic
+0VSF0ZZ	1	Reposition Right Spermatic Cord, Open Approach
+0VSF3ZZ	1	Reposition Right Spermatic Cord, Percutaneous Approach
+0VSF4ZZ	1	Reposition Right Spermatic Cord, Percutaneous Endoscopic Approach
+0VSF8ZZ	1	Reposition Right Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VSG0ZZ	1	Reposition Left Spermatic Cord, Open Approach
+0VSG3ZZ	1	Reposition Left Spermatic Cord, Percutaneous Approach
+0VSG4ZZ	1	Reposition Left Spermatic Cord, Percutaneous Endoscopic Approach
+0VSG8ZZ	1	Reposition Left Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VSH0ZZ	1	Reposition Bilateral Spermatic Cords, Open Approach
+0VSH3ZZ	1	Reposition Bilateral Spermatic Cords, Percutaneous Approach
+0VSH4ZZ	1	Reposition Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0VSH8ZZ	1	Reposition Bilateral Spermatic Cords, Via Natural or Artificial Opening Endoscopic
+0VT	0	Male Reproductive System, Resection
+0VT00ZE	1	Resection of Prostate, Open Approach, Capsule Intact
+0VT00ZZ	1	Resection of Prostate, Open Approach
+0VT04ZE	1	Resection of Prostate, Percutaneous Endoscopic Approach, Capsule Intact
+0VT04ZZ	1	Resection of Prostate, Percutaneous Endoscopic Approach
+0VT07ZE	1	Resection of Prostate, Via Natural or Artificial Opening, Capsule Intact
+0VT07ZZ	1	Resection of Prostate, Via Natural or Artificial Opening
+0VT08ZE	1	Resection of Prostate, Via Natural or Artificial Opening Endoscopic, Capsule Intact
+0VT08ZZ	1	Resection of Prostate, Via Natural or Artificial Opening Endoscopic
+0VT10ZZ	1	Resection of Right Seminal Vesicle, Open Approach
+0VT14ZZ	1	Resection of Right Seminal Vesicle, Percutaneous Endoscopic Approach
+0VT20ZZ	1	Resection of Left Seminal Vesicle, Open Approach
+0VT24ZZ	1	Resection of Left Seminal Vesicle, Percutaneous Endoscopic Approach
+0VT30ZZ	1	Resection of Bilateral Seminal Vesicles, Open Approach
+0VT34ZZ	1	Resection of Bilateral Seminal Vesicles, Percutaneous Endoscopic Approach
+0VT50ZZ	1	Resection of Scrotum, Open Approach
+0VT54ZZ	1	Resection of Scrotum, Percutaneous Endoscopic Approach
+0VT5XZZ	1	Resection of Scrotum, External Approach
+0VT60ZZ	1	Resection of Right Tunica Vaginalis, Open Approach
+0VT64ZZ	1	Resection of Right Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VT70ZZ	1	Resection of Left Tunica Vaginalis, Open Approach
+0VT74ZZ	1	Resection of Left Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VT90ZZ	1	Resection of Right Testis, Open Approach
+0VT94ZZ	1	Resection of Right Testis, Percutaneous Endoscopic Approach
+0VTB0ZZ	1	Resection of Left Testis, Open Approach
+0VTB4ZZ	1	Resection of Left Testis, Percutaneous Endoscopic Approach
+0VTC0ZZ	1	Resection of Bilateral Testes, Open Approach
+0VTC4ZZ	1	Resection of Bilateral Testes, Percutaneous Endoscopic Approach
+0VTF0ZZ	1	Resection of Right Spermatic Cord, Open Approach
+0VTF4ZZ	1	Resection of Right Spermatic Cord, Percutaneous Endoscopic Approach
+0VTG0ZZ	1	Resection of Left Spermatic Cord, Open Approach
+0VTG4ZZ	1	Resection of Left Spermatic Cord, Percutaneous Endoscopic Approach
+0VTH0ZZ	1	Resection of Bilateral Spermatic Cords, Open Approach
+0VTH4ZZ	1	Resection of Bilateral Spermatic Cords, Percutaneous Endoscopic Approach
+0VTJ0ZZ	1	Resection of Right Epididymis, Open Approach
+0VTJ4ZZ	1	Resection of Right Epididymis, Percutaneous Endoscopic Approach
+0VTK0ZZ	1	Resection of Left Epididymis, Open Approach
+0VTK4ZZ	1	Resection of Left Epididymis, Percutaneous Endoscopic Approach
+0VTL0ZZ	1	Resection of Bilateral Epididymis, Open Approach
+0VTL4ZZ	1	Resection of Bilateral Epididymis, Percutaneous Endoscopic Approach
+0VTN0ZZ	1	Resection of Right Vas Deferens, Open Approach
+0VTN4ZZ	1	Resection of Right Vas Deferens, Percutaneous Endoscopic Approach
+0VTP0ZZ	1	Resection of Left Vas Deferens, Open Approach
+0VTP4ZZ	1	Resection of Left Vas Deferens, Percutaneous Endoscopic Approach
+0VTQ0ZZ	1	Resection of Bilateral Vas Deferens, Open Approach
+0VTQ4ZZ	1	Resection of Bilateral Vas Deferens, Percutaneous Endoscopic Approach
+0VTS0ZZ	1	Resection of Penis, Open Approach
+0VTS4ZZ	1	Resection of Penis, Percutaneous Endoscopic Approach
+0VTSXZZ	1	Resection of Penis, External Approach
+0VTT0ZZ	1	Resection of Prepuce, Open Approach
+0VTT4ZZ	1	Resection of Prepuce, Percutaneous Endoscopic Approach
+0VTTXZZ	1	Resection of Prepuce, External Approach
+0VU	0	Male Reproductive System, Supplement
+0VU107Z	1	Supplement Right Seminal Vesicle with Autologous Tissue Substitute, Open Approach
+0VU10JZ	1	Supplement Right Seminal Vesicle with Synthetic Substitute, Open Approach
+0VU10KZ	1	Supplement Right Seminal Vesicle with Nonautologous Tissue Substitute, Open Approach
+0VU147Z	1	Supplement Right Seminal Vesicle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU14JZ	1	Supplement Right Seminal Vesicle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VU14KZ	1	Supplement Right Seminal Vesicle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU187Z	1	Supplement Right Seminal Vesicle with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU18JZ	1	Supplement Right Seminal Vesicle with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VU18KZ	1	Supplement Right Seminal Vesicle with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU207Z	1	Supplement Left Seminal Vesicle with Autologous Tissue Substitute, Open Approach
+0VU20JZ	1	Supplement Left Seminal Vesicle with Synthetic Substitute, Open Approach
+0VU20KZ	1	Supplement Left Seminal Vesicle with Nonautologous Tissue Substitute, Open Approach
+0VU247Z	1	Supplement Left Seminal Vesicle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU24JZ	1	Supplement Left Seminal Vesicle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VU24KZ	1	Supplement Left Seminal Vesicle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU287Z	1	Supplement Left Seminal Vesicle with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU28JZ	1	Supplement Left Seminal Vesicle with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VU28KZ	1	Supplement Left Seminal Vesicle with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU307Z	1	Supplement Bilateral Seminal Vesicles with Autologous Tissue Substitute, Open Approach
+0VU30JZ	1	Supplement Bilateral Seminal Vesicles with Synthetic Substitute, Open Approach
+0VU30KZ	1	Supplement Bilateral Seminal Vesicles with Nonautologous Tissue Substitute, Open Approach
+0VU347Z	1	Supplement Bilateral Seminal Vesicles with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU34JZ	1	Supplement Bilateral Seminal Vesicles with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VU34KZ	1	Supplement Bilateral Seminal Vesicles with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU387Z	1	Supplement Bilateral Seminal Vesicles with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU38JZ	1	Supplement Bilateral Seminal Vesicles with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VU38KZ	1	Supplement Bilateral Seminal Vesicles with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU507Z	1	Supplement Scrotum with Autologous Tissue Substitute, Open Approach
+0VU50JZ	1	Supplement Scrotum with Synthetic Substitute, Open Approach
+0VU50KZ	1	Supplement Scrotum with Nonautologous Tissue Substitute, Open Approach
+0VU547Z	1	Supplement Scrotum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU54JZ	1	Supplement Scrotum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VU54KZ	1	Supplement Scrotum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU5X7Z	1	Supplement Scrotum with Autologous Tissue Substitute, External Approach
+0VU5XJZ	1	Supplement Scrotum with Synthetic Substitute, External Approach
+0VU5XKZ	1	Supplement Scrotum with Nonautologous Tissue Substitute, External Approach
+0VU607Z	1	Supplement Right Tunica Vaginalis with Autologous Tissue Substitute, Open Approach
+0VU60JZ	1	Supplement Right Tunica Vaginalis with Synthetic Substitute, Open Approach
+0VU60KZ	1	Supplement Right Tunica Vaginalis with Nonautologous Tissue Substitute, Open Approach
+0VU647Z	1	Supplement Right Tunica Vaginalis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU64JZ	1	Supplement Right Tunica Vaginalis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VU64KZ	1	Supplement Right Tunica Vaginalis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU687Z	1	Supplement Right Tunica Vaginalis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU68JZ	1	Supplement Right Tunica Vaginalis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VU68KZ	1	Supplement Right Tunica Vaginalis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU707Z	1	Supplement Left Tunica Vaginalis with Autologous Tissue Substitute, Open Approach
+0VU70JZ	1	Supplement Left Tunica Vaginalis with Synthetic Substitute, Open Approach
+0VU70KZ	1	Supplement Left Tunica Vaginalis with Nonautologous Tissue Substitute, Open Approach
+0VU747Z	1	Supplement Left Tunica Vaginalis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU74JZ	1	Supplement Left Tunica Vaginalis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VU74KZ	1	Supplement Left Tunica Vaginalis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VU787Z	1	Supplement Left Tunica Vaginalis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU78JZ	1	Supplement Left Tunica Vaginalis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VU78KZ	1	Supplement Left Tunica Vaginalis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VU907Z	1	Supplement Right Testis with Autologous Tissue Substitute, Open Approach
+0VU90JZ	1	Supplement Right Testis with Synthetic Substitute, Open Approach
+0VU90KZ	1	Supplement Right Testis with Nonautologous Tissue Substitute, Open Approach
+0VUB07Z	1	Supplement Left Testis with Autologous Tissue Substitute, Open Approach
+0VUB0JZ	1	Supplement Left Testis with Synthetic Substitute, Open Approach
+0VUB0KZ	1	Supplement Left Testis with Nonautologous Tissue Substitute, Open Approach
+0VUC07Z	1	Supplement Bilateral Testes with Autologous Tissue Substitute, Open Approach
+0VUC0JZ	1	Supplement Bilateral Testes with Synthetic Substitute, Open Approach
+0VUC0KZ	1	Supplement Bilateral Testes with Nonautologous Tissue Substitute, Open Approach
+0VUF07Z	1	Supplement Right Spermatic Cord with Autologous Tissue Substitute, Open Approach
+0VUF0JZ	1	Supplement Right Spermatic Cord with Synthetic Substitute, Open Approach
+0VUF0KZ	1	Supplement Right Spermatic Cord with Nonautologous Tissue Substitute, Open Approach
+0VUF47Z	1	Supplement Right Spermatic Cord with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUF4JZ	1	Supplement Right Spermatic Cord with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUF4KZ	1	Supplement Right Spermatic Cord with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUF87Z	1	Supplement Right Spermatic Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUF8JZ	1	Supplement Right Spermatic Cord with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUF8KZ	1	Supplement Right Spermatic Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUG07Z	1	Supplement Left Spermatic Cord with Autologous Tissue Substitute, Open Approach
+0VUG0JZ	1	Supplement Left Spermatic Cord with Synthetic Substitute, Open Approach
+0VUG0KZ	1	Supplement Left Spermatic Cord with Nonautologous Tissue Substitute, Open Approach
+0VUG47Z	1	Supplement Left Spermatic Cord with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUG4JZ	1	Supplement Left Spermatic Cord with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUG4KZ	1	Supplement Left Spermatic Cord with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUG87Z	1	Supplement Left Spermatic Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUG8JZ	1	Supplement Left Spermatic Cord with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUG8KZ	1	Supplement Left Spermatic Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUH07Z	1	Supplement Bilateral Spermatic Cords with Autologous Tissue Substitute, Open Approach
+0VUH0JZ	1	Supplement Bilateral Spermatic Cords with Synthetic Substitute, Open Approach
+0VUH0KZ	1	Supplement Bilateral Spermatic Cords with Nonautologous Tissue Substitute, Open Approach
+0VUH47Z	1	Supplement Bilateral Spermatic Cords with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUH4JZ	1	Supplement Bilateral Spermatic Cords with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUH4KZ	1	Supplement Bilateral Spermatic Cords with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUH87Z	1	Supplement Bilateral Spermatic Cords with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUH8JZ	1	Supplement Bilateral Spermatic Cords with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUH8KZ	1	Supplement Bilateral Spermatic Cords with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUJ07Z	1	Supplement Right Epididymis with Autologous Tissue Substitute, Open Approach
+0VUJ0JZ	1	Supplement Right Epididymis with Synthetic Substitute, Open Approach
+0VUJ0KZ	1	Supplement Right Epididymis with Nonautologous Tissue Substitute, Open Approach
+0VUJ47Z	1	Supplement Right Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUJ4JZ	1	Supplement Right Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUJ4KZ	1	Supplement Right Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUJ87Z	1	Supplement Right Epididymis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUJ8JZ	1	Supplement Right Epididymis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUJ8KZ	1	Supplement Right Epididymis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUK07Z	1	Supplement Left Epididymis with Autologous Tissue Substitute, Open Approach
+0VUK0JZ	1	Supplement Left Epididymis with Synthetic Substitute, Open Approach
+0VUK0KZ	1	Supplement Left Epididymis with Nonautologous Tissue Substitute, Open Approach
+0VUK47Z	1	Supplement Left Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUK4JZ	1	Supplement Left Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUK4KZ	1	Supplement Left Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUK87Z	1	Supplement Left Epididymis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUK8JZ	1	Supplement Left Epididymis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUK8KZ	1	Supplement Left Epididymis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUL07Z	1	Supplement Bilateral Epididymis with Autologous Tissue Substitute, Open Approach
+0VUL0JZ	1	Supplement Bilateral Epididymis with Synthetic Substitute, Open Approach
+0VUL0KZ	1	Supplement Bilateral Epididymis with Nonautologous Tissue Substitute, Open Approach
+0VUL47Z	1	Supplement Bilateral Epididymis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUL4JZ	1	Supplement Bilateral Epididymis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUL4KZ	1	Supplement Bilateral Epididymis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUL87Z	1	Supplement Bilateral Epididymis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUL8JZ	1	Supplement Bilateral Epididymis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUL8KZ	1	Supplement Bilateral Epididymis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUN07Z	1	Supplement Right Vas Deferens with Autologous Tissue Substitute, Open Approach
+0VUN0JZ	1	Supplement Right Vas Deferens with Synthetic Substitute, Open Approach
+0VUN0KZ	1	Supplement Right Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0VUN47Z	1	Supplement Right Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUN4JZ	1	Supplement Right Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUN4KZ	1	Supplement Right Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUN87Z	1	Supplement Right Vas Deferens with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUN8JZ	1	Supplement Right Vas Deferens with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUN8KZ	1	Supplement Right Vas Deferens with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUP07Z	1	Supplement Left Vas Deferens with Autologous Tissue Substitute, Open Approach
+0VUP0JZ	1	Supplement Left Vas Deferens with Synthetic Substitute, Open Approach
+0VUP0KZ	1	Supplement Left Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0VUP47Z	1	Supplement Left Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUP4JZ	1	Supplement Left Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUP4KZ	1	Supplement Left Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUP87Z	1	Supplement Left Vas Deferens with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUP8JZ	1	Supplement Left Vas Deferens with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUP8KZ	1	Supplement Left Vas Deferens with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUQ07Z	1	Supplement Bilateral Vas Deferens with Autologous Tissue Substitute, Open Approach
+0VUQ0JZ	1	Supplement Bilateral Vas Deferens with Synthetic Substitute, Open Approach
+0VUQ0KZ	1	Supplement Bilateral Vas Deferens with Nonautologous Tissue Substitute, Open Approach
+0VUQ47Z	1	Supplement Bilateral Vas Deferens with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUQ4JZ	1	Supplement Bilateral Vas Deferens with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUQ4KZ	1	Supplement Bilateral Vas Deferens with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUQ87Z	1	Supplement Bilateral Vas Deferens with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUQ8JZ	1	Supplement Bilateral Vas Deferens with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0VUQ8KZ	1	Supplement Bilateral Vas Deferens with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0VUS07Z	1	Supplement Penis with Autologous Tissue Substitute, Open Approach
+0VUS0JZ	1	Supplement Penis with Synthetic Substitute, Open Approach
+0VUS0KZ	1	Supplement Penis with Nonautologous Tissue Substitute, Open Approach
+0VUS47Z	1	Supplement Penis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUS4JZ	1	Supplement Penis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUS4KZ	1	Supplement Penis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUSX7Z	1	Supplement Penis with Autologous Tissue Substitute, External Approach
+0VUSXJZ	1	Supplement Penis with Synthetic Substitute, External Approach
+0VUSXKZ	1	Supplement Penis with Nonautologous Tissue Substitute, External Approach
+0VUT07Z	1	Supplement Prepuce with Autologous Tissue Substitute, Open Approach
+0VUT0JZ	1	Supplement Prepuce with Synthetic Substitute, Open Approach
+0VUT0KZ	1	Supplement Prepuce with Nonautologous Tissue Substitute, Open Approach
+0VUT47Z	1	Supplement Prepuce with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUT4JZ	1	Supplement Prepuce with Synthetic Substitute, Percutaneous Endoscopic Approach
+0VUT4KZ	1	Supplement Prepuce with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0VUTX7Z	1	Supplement Prepuce with Autologous Tissue Substitute, External Approach
+0VUTXJZ	1	Supplement Prepuce with Synthetic Substitute, External Approach
+0VUTXKZ	1	Supplement Prepuce with Nonautologous Tissue Substitute, External Approach
+0VW	0	Male Reproductive System, Revision
+0VW400Z	1	Revision of Drainage Device in Prostate and Seminal Vesicles, Open Approach
+0VW403Z	1	Revision of Infusion Device in Prostate and Seminal Vesicles, Open Approach
+0VW407Z	1	Revision of Autologous Tissue Substitute in Prostate and Seminal Vesicles, Open Approach
+0VW40JZ	1	Revision of Synthetic Substitute in Prostate and Seminal Vesicles, Open Approach
+0VW40KZ	1	Revision of Nonautologous Tissue Substitute in Prostate and Seminal Vesicles, Open Approach
+0VW40YZ	1	Revision of Other Device in Prostate and Seminal Vesicles, Open Approach
+0VW430Z	1	Revision of Drainage Device in Prostate and Seminal Vesicles, Percutaneous Approach
+0VW433Z	1	Revision of Infusion Device in Prostate and Seminal Vesicles, Percutaneous Approach
+0VW437Z	1	Revision of Autologous Tissue Substitute in Prostate and Seminal Vesicles, Percutaneous Approach
+0VW43JZ	1	Revision of Synthetic Substitute in Prostate and Seminal Vesicles, Percutaneous Approach
+0VW43KZ	1	Revision of Nonautologous Tissue Substitute in Prostate and Seminal Vesicles, Percutaneous Approach
+0VW43YZ	1	Revision of Other Device in Prostate and Seminal Vesicles, Percutaneous Approach
+0VW440Z	1	Revision of Drainage Device in Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VW443Z	1	Revision of Infusion Device in Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VW447Z	1	Revision of Autologous Tissue Substitute in Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VW44JZ	1	Revision of Synthetic Substitute in Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VW44KZ	1	Revision of Nonautologous Tissue Substitute in Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VW44YZ	1	Revision of Other Device in Prostate and Seminal Vesicles, Percutaneous Endoscopic Approach
+0VW470Z	1	Revision of Drainage Device in Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VW473Z	1	Revision of Infusion Device in Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VW477Z	1	Revision of Autologous Tissue Substitute in Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VW47JZ	1	Revision of Synthetic Substitute in Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VW47KZ	1	Revision of Nonautologous Tissue Substitute in Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VW47YZ	1	Revision of Other Device in Prostate and Seminal Vesicles, Via Natural or Artificial Opening
+0VW480Z	1	Revision of Drainage Device in Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VW483Z	1	Revision of Infusion Device in Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VW487Z	1	Revision of Autologous Tissue Substitute in Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VW48JZ	1	Revision of Synthetic Substitute in Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VW48KZ	1	Revision of Nonautologous Tissue Substitute in Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VW48YZ	1	Revision of Other Device in Prostate and Seminal Vesicles, Via Natural or Artificial Opening Endoscopic
+0VW4X0Z	1	Revision of Drainage Device in Prostate and Seminal Vesicles, External Approach
+0VW4X3Z	1	Revision of Infusion Device in Prostate and Seminal Vesicles, External Approach
+0VW4X7Z	1	Revision of Autologous Tissue Substitute in Prostate and Seminal Vesicles, External Approach
+0VW4XJZ	1	Revision of Synthetic Substitute in Prostate and Seminal Vesicles, External Approach
+0VW4XKZ	1	Revision of Nonautologous Tissue Substitute in Prostate and Seminal Vesicles, External Approach
+0VW800Z	1	Revision of Drainage Device in Scrotum and Tunica Vaginalis, Open Approach
+0VW803Z	1	Revision of Infusion Device in Scrotum and Tunica Vaginalis, Open Approach
+0VW807Z	1	Revision of Autologous Tissue Substitute in Scrotum and Tunica Vaginalis, Open Approach
+0VW80JZ	1	Revision of Synthetic Substitute in Scrotum and Tunica Vaginalis, Open Approach
+0VW80KZ	1	Revision of Nonautologous Tissue Substitute in Scrotum and Tunica Vaginalis, Open Approach
+0VW80YZ	1	Revision of Other Device in Scrotum and Tunica Vaginalis, Open Approach
+0VW830Z	1	Revision of Drainage Device in Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VW833Z	1	Revision of Infusion Device in Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VW837Z	1	Revision of Autologous Tissue Substitute in Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VW83JZ	1	Revision of Synthetic Substitute in Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VW83KZ	1	Revision of Nonautologous Tissue Substitute in Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VW83YZ	1	Revision of Other Device in Scrotum and Tunica Vaginalis, Percutaneous Approach
+0VW840Z	1	Revision of Drainage Device in Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VW843Z	1	Revision of Infusion Device in Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VW847Z	1	Revision of Autologous Tissue Substitute in Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VW84JZ	1	Revision of Synthetic Substitute in Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VW84KZ	1	Revision of Nonautologous Tissue Substitute in Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VW84YZ	1	Revision of Other Device in Scrotum and Tunica Vaginalis, Percutaneous Endoscopic Approach
+0VW870Z	1	Revision of Drainage Device in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VW873Z	1	Revision of Infusion Device in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VW877Z	1	Revision of Autologous Tissue Substitute in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VW87JZ	1	Revision of Synthetic Substitute in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VW87KZ	1	Revision of Nonautologous Tissue Substitute in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VW87YZ	1	Revision of Other Device in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening
+0VW880Z	1	Revision of Drainage Device in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VW883Z	1	Revision of Infusion Device in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VW887Z	1	Revision of Autologous Tissue Substitute in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VW88JZ	1	Revision of Synthetic Substitute in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VW88KZ	1	Revision of Nonautologous Tissue Substitute in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VW88YZ	1	Revision of Other Device in Scrotum and Tunica Vaginalis, Via Natural or Artificial Opening Endoscopic
+0VW8X0Z	1	Revision of Drainage Device in Scrotum and Tunica Vaginalis, External Approach
+0VW8X3Z	1	Revision of Infusion Device in Scrotum and Tunica Vaginalis, External Approach
+0VW8X7Z	1	Revision of Autologous Tissue Substitute in Scrotum and Tunica Vaginalis, External Approach
+0VW8XJZ	1	Revision of Synthetic Substitute in Scrotum and Tunica Vaginalis, External Approach
+0VW8XKZ	1	Revision of Nonautologous Tissue Substitute in Scrotum and Tunica Vaginalis, External Approach
+0VWD00Z	1	Revision of Drainage Device in Testis, Open Approach
+0VWD03Z	1	Revision of Infusion Device in Testis, Open Approach
+0VWD07Z	1	Revision of Autologous Tissue Substitute in Testis, Open Approach
+0VWD0JZ	1	Revision of Synthetic Substitute in Testis, Open Approach
+0VWD0KZ	1	Revision of Nonautologous Tissue Substitute in Testis, Open Approach
+0VWD0YZ	1	Revision of Other Device in Testis, Open Approach
+0VWD30Z	1	Revision of Drainage Device in Testis, Percutaneous Approach
+0VWD33Z	1	Revision of Infusion Device in Testis, Percutaneous Approach
+0VWD37Z	1	Revision of Autologous Tissue Substitute in Testis, Percutaneous Approach
+0VWD3JZ	1	Revision of Synthetic Substitute in Testis, Percutaneous Approach
+0VWD3KZ	1	Revision of Nonautologous Tissue Substitute in Testis, Percutaneous Approach
+0VWD3YZ	1	Revision of Other Device in Testis, Percutaneous Approach
+0VWD40Z	1	Revision of Drainage Device in Testis, Percutaneous Endoscopic Approach
+0VWD43Z	1	Revision of Infusion Device in Testis, Percutaneous Endoscopic Approach
+0VWD47Z	1	Revision of Autologous Tissue Substitute in Testis, Percutaneous Endoscopic Approach
+0VWD4JZ	1	Revision of Synthetic Substitute in Testis, Percutaneous Endoscopic Approach
+0VWD4KZ	1	Revision of Nonautologous Tissue Substitute in Testis, Percutaneous Endoscopic Approach
+0VWD4YZ	1	Revision of Other Device in Testis, Percutaneous Endoscopic Approach
+0VWD70Z	1	Revision of Drainage Device in Testis, Via Natural or Artificial Opening
+0VWD73Z	1	Revision of Infusion Device in Testis, Via Natural or Artificial Opening
+0VWD77Z	1	Revision of Autologous Tissue Substitute in Testis, Via Natural or Artificial Opening
+0VWD7JZ	1	Revision of Synthetic Substitute in Testis, Via Natural or Artificial Opening
+0VWD7KZ	1	Revision of Nonautologous Tissue Substitute in Testis, Via Natural or Artificial Opening
+0VWD7YZ	1	Revision of Other Device in Testis, Via Natural or Artificial Opening
+0VWD80Z	1	Revision of Drainage Device in Testis, Via Natural or Artificial Opening Endoscopic
+0VWD83Z	1	Revision of Infusion Device in Testis, Via Natural or Artificial Opening Endoscopic
+0VWD87Z	1	Revision of Autologous Tissue Substitute in Testis, Via Natural or Artificial Opening Endoscopic
+0VWD8JZ	1	Revision of Synthetic Substitute in Testis, Via Natural or Artificial Opening Endoscopic
+0VWD8KZ	1	Revision of Nonautologous Tissue Substitute in Testis, Via Natural or Artificial Opening Endoscopic
+0VWD8YZ	1	Revision of Other Device in Testis, Via Natural or Artificial Opening Endoscopic
+0VWDX0Z	1	Revision of Drainage Device in Testis, External Approach
+0VWDX3Z	1	Revision of Infusion Device in Testis, External Approach
+0VWDX7Z	1	Revision of Autologous Tissue Substitute in Testis, External Approach
+0VWDXJZ	1	Revision of Synthetic Substitute in Testis, External Approach
+0VWDXKZ	1	Revision of Nonautologous Tissue Substitute in Testis, External Approach
+0VWM00Z	1	Revision of Drainage Device in Epididymis and Spermatic Cord, Open Approach
+0VWM03Z	1	Revision of Infusion Device in Epididymis and Spermatic Cord, Open Approach
+0VWM07Z	1	Revision of Autologous Tissue Substitute in Epididymis and Spermatic Cord, Open Approach
+0VWM0CZ	1	Revision of Extraluminal Device in Epididymis and Spermatic Cord, Open Approach
+0VWM0JZ	1	Revision of Synthetic Substitute in Epididymis and Spermatic Cord, Open Approach
+0VWM0KZ	1	Revision of Nonautologous Tissue Substitute in Epididymis and Spermatic Cord, Open Approach
+0VWM0YZ	1	Revision of Other Device in Epididymis and Spermatic Cord, Open Approach
+0VWM30Z	1	Revision of Drainage Device in Epididymis and Spermatic Cord, Percutaneous Approach
+0VWM33Z	1	Revision of Infusion Device in Epididymis and Spermatic Cord, Percutaneous Approach
+0VWM37Z	1	Revision of Autologous Tissue Substitute in Epididymis and Spermatic Cord, Percutaneous Approach
+0VWM3CZ	1	Revision of Extraluminal Device in Epididymis and Spermatic Cord, Percutaneous Approach
+0VWM3JZ	1	Revision of Synthetic Substitute in Epididymis and Spermatic Cord, Percutaneous Approach
+0VWM3KZ	1	Revision of Nonautologous Tissue Substitute in Epididymis and Spermatic Cord, Percutaneous Approach
+0VWM3YZ	1	Revision of Other Device in Epididymis and Spermatic Cord, Percutaneous Approach
+0VWM40Z	1	Revision of Drainage Device in Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VWM43Z	1	Revision of Infusion Device in Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VWM47Z	1	Revision of Autologous Tissue Substitute in Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VWM4CZ	1	Revision of Extraluminal Device in Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VWM4JZ	1	Revision of Synthetic Substitute in Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VWM4KZ	1	Revision of Nonautologous Tissue Substitute in Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VWM4YZ	1	Revision of Other Device in Epididymis and Spermatic Cord, Percutaneous Endoscopic Approach
+0VWM70Z	1	Revision of Drainage Device in Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VWM73Z	1	Revision of Infusion Device in Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VWM77Z	1	Revision of Autologous Tissue Substitute in Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VWM7CZ	1	Revision of Extraluminal Device in Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VWM7JZ	1	Revision of Synthetic Substitute in Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VWM7KZ	1	Revision of Nonautologous Tissue Substitute in Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VWM7YZ	1	Revision of Other Device in Epididymis and Spermatic Cord, Via Natural or Artificial Opening
+0VWM80Z	1	Revision of Drainage Device in Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VWM83Z	1	Revision of Infusion Device in Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VWM87Z	1	Revision of Autologous Tissue Substitute in Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VWM8CZ	1	Revision of Extraluminal Device in Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VWM8JZ	1	Revision of Synthetic Substitute in Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VWM8KZ	1	Revision of Nonautologous Tissue Substitute in Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VWM8YZ	1	Revision of Other Device in Epididymis and Spermatic Cord, Via Natural or Artificial Opening Endoscopic
+0VWMX0Z	1	Revision of Drainage Device in Epididymis and Spermatic Cord, External Approach
+0VWMX3Z	1	Revision of Infusion Device in Epididymis and Spermatic Cord, External Approach
+0VWMX7Z	1	Revision of Autologous Tissue Substitute in Epididymis and Spermatic Cord, External Approach
+0VWMXCZ	1	Revision of Extraluminal Device in Epididymis and Spermatic Cord, External Approach
+0VWMXJZ	1	Revision of Synthetic Substitute in Epididymis and Spermatic Cord, External Approach
+0VWMXKZ	1	Revision of Nonautologous Tissue Substitute in Epididymis and Spermatic Cord, External Approach
+0VWR00Z	1	Revision of Drainage Device in Vas Deferens, Open Approach
+0VWR03Z	1	Revision of Infusion Device in Vas Deferens, Open Approach
+0VWR07Z	1	Revision of Autologous Tissue Substitute in Vas Deferens, Open Approach
+0VWR0CZ	1	Revision of Extraluminal Device in Vas Deferens, Open Approach
+0VWR0DZ	1	Revision of Intraluminal Device in Vas Deferens, Open Approach
+0VWR0JZ	1	Revision of Synthetic Substitute in Vas Deferens, Open Approach
+0VWR0KZ	1	Revision of Nonautologous Tissue Substitute in Vas Deferens, Open Approach
+0VWR0YZ	1	Revision of Other Device in Vas Deferens, Open Approach
+0VWR30Z	1	Revision of Drainage Device in Vas Deferens, Percutaneous Approach
+0VWR33Z	1	Revision of Infusion Device in Vas Deferens, Percutaneous Approach
+0VWR37Z	1	Revision of Autologous Tissue Substitute in Vas Deferens, Percutaneous Approach
+0VWR3CZ	1	Revision of Extraluminal Device in Vas Deferens, Percutaneous Approach
+0VWR3DZ	1	Revision of Intraluminal Device in Vas Deferens, Percutaneous Approach
+0VWR3JZ	1	Revision of Synthetic Substitute in Vas Deferens, Percutaneous Approach
+0VWR3KZ	1	Revision of Nonautologous Tissue Substitute in Vas Deferens, Percutaneous Approach
+0VWR3YZ	1	Revision of Other Device in Vas Deferens, Percutaneous Approach
+0VWR40Z	1	Revision of Drainage Device in Vas Deferens, Percutaneous Endoscopic Approach
+0VWR43Z	1	Revision of Infusion Device in Vas Deferens, Percutaneous Endoscopic Approach
+0VWR47Z	1	Revision of Autologous Tissue Substitute in Vas Deferens, Percutaneous Endoscopic Approach
+0VWR4CZ	1	Revision of Extraluminal Device in Vas Deferens, Percutaneous Endoscopic Approach
+0VWR4DZ	1	Revision of Intraluminal Device in Vas Deferens, Percutaneous Endoscopic Approach
+0VWR4JZ	1	Revision of Synthetic Substitute in Vas Deferens, Percutaneous Endoscopic Approach
+0VWR4KZ	1	Revision of Nonautologous Tissue Substitute in Vas Deferens, Percutaneous Endoscopic Approach
+0VWR4YZ	1	Revision of Other Device in Vas Deferens, Percutaneous Endoscopic Approach
+0VWR70Z	1	Revision of Drainage Device in Vas Deferens, Via Natural or Artificial Opening
+0VWR73Z	1	Revision of Infusion Device in Vas Deferens, Via Natural or Artificial Opening
+0VWR77Z	1	Revision of Autologous Tissue Substitute in Vas Deferens, Via Natural or Artificial Opening
+0VWR7CZ	1	Revision of Extraluminal Device in Vas Deferens, Via Natural or Artificial Opening
+0VWR7DZ	1	Revision of Intraluminal Device in Vas Deferens, Via Natural or Artificial Opening
+0VWR7JZ	1	Revision of Synthetic Substitute in Vas Deferens, Via Natural or Artificial Opening
+0VWR7KZ	1	Revision of Nonautologous Tissue Substitute in Vas Deferens, Via Natural or Artificial Opening
+0VWR7YZ	1	Revision of Other Device in Vas Deferens, Via Natural or Artificial Opening
+0VWR80Z	1	Revision of Drainage Device in Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VWR83Z	1	Revision of Infusion Device in Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VWR87Z	1	Revision of Autologous Tissue Substitute in Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VWR8CZ	1	Revision of Extraluminal Device in Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VWR8DZ	1	Revision of Intraluminal Device in Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VWR8JZ	1	Revision of Synthetic Substitute in Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VWR8KZ	1	Revision of Nonautologous Tissue Substitute in Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VWR8YZ	1	Revision of Other Device in Vas Deferens, Via Natural or Artificial Opening Endoscopic
+0VWRX0Z	1	Revision of Drainage Device in Vas Deferens, External Approach
+0VWRX3Z	1	Revision of Infusion Device in Vas Deferens, External Approach
+0VWRX7Z	1	Revision of Autologous Tissue Substitute in Vas Deferens, External Approach
+0VWRXCZ	1	Revision of Extraluminal Device in Vas Deferens, External Approach
+0VWRXDZ	1	Revision of Intraluminal Device in Vas Deferens, External Approach
+0VWRXJZ	1	Revision of Synthetic Substitute in Vas Deferens, External Approach
+0VWRXKZ	1	Revision of Nonautologous Tissue Substitute in Vas Deferens, External Approach
+0VWS00Z	1	Revision of Drainage Device in Penis, Open Approach
+0VWS03Z	1	Revision of Infusion Device in Penis, Open Approach
+0VWS07Z	1	Revision of Autologous Tissue Substitute in Penis, Open Approach
+0VWS0JZ	1	Revision of Synthetic Substitute in Penis, Open Approach
+0VWS0KZ	1	Revision of Nonautologous Tissue Substitute in Penis, Open Approach
+0VWS0YZ	1	Revision of Other Device in Penis, Open Approach
+0VWS30Z	1	Revision of Drainage Device in Penis, Percutaneous Approach
+0VWS33Z	1	Revision of Infusion Device in Penis, Percutaneous Approach
+0VWS37Z	1	Revision of Autologous Tissue Substitute in Penis, Percutaneous Approach
+0VWS3JZ	1	Revision of Synthetic Substitute in Penis, Percutaneous Approach
+0VWS3KZ	1	Revision of Nonautologous Tissue Substitute in Penis, Percutaneous Approach
+0VWS3YZ	1	Revision of Other Device in Penis, Percutaneous Approach
+0VWS40Z	1	Revision of Drainage Device in Penis, Percutaneous Endoscopic Approach
+0VWS43Z	1	Revision of Infusion Device in Penis, Percutaneous Endoscopic Approach
+0VWS47Z	1	Revision of Autologous Tissue Substitute in Penis, Percutaneous Endoscopic Approach
+0VWS4JZ	1	Revision of Synthetic Substitute in Penis, Percutaneous Endoscopic Approach
+0VWS4KZ	1	Revision of Nonautologous Tissue Substitute in Penis, Percutaneous Endoscopic Approach
+0VWS4YZ	1	Revision of Other Device in Penis, Percutaneous Endoscopic Approach
+0VWS70Z	1	Revision of Drainage Device in Penis, Via Natural or Artificial Opening
+0VWS73Z	1	Revision of Infusion Device in Penis, Via Natural or Artificial Opening
+0VWS77Z	1	Revision of Autologous Tissue Substitute in Penis, Via Natural or Artificial Opening
+0VWS7JZ	1	Revision of Synthetic Substitute in Penis, Via Natural or Artificial Opening
+0VWS7KZ	1	Revision of Nonautologous Tissue Substitute in Penis, Via Natural or Artificial Opening
+0VWS7YZ	1	Revision of Other Device in Penis, Via Natural or Artificial Opening
+0VWS80Z	1	Revision of Drainage Device in Penis, Via Natural or Artificial Opening Endoscopic
+0VWS83Z	1	Revision of Infusion Device in Penis, Via Natural or Artificial Opening Endoscopic
+0VWS87Z	1	Revision of Autologous Tissue Substitute in Penis, Via Natural or Artificial Opening Endoscopic
+0VWS8JZ	1	Revision of Synthetic Substitute in Penis, Via Natural or Artificial Opening Endoscopic
+0VWS8KZ	1	Revision of Nonautologous Tissue Substitute in Penis, Via Natural or Artificial Opening Endoscopic
+0VWS8YZ	1	Revision of Other Device in Penis, Via Natural or Artificial Opening Endoscopic
+0VWSX0Z	1	Revision of Drainage Device in Penis, External Approach
+0VWSX3Z	1	Revision of Infusion Device in Penis, External Approach
+0VWSX7Z	1	Revision of Autologous Tissue Substitute in Penis, External Approach
+0VWSXJZ	1	Revision of Synthetic Substitute in Penis, External Approach
+0VWSXKZ	1	Revision of Nonautologous Tissue Substitute in Penis, External Approach
+0VX	0	Male Reproductive System, Transfer
+0VXT0ZD	1	Transfer Prepuce to Urethra, Open Approach
+0VXT0ZS	1	Transfer Prepuce to Penis, Open Approach
+0VXTXZD	1	Transfer Prepuce to Urethra, External Approach
+0VXTXZS	1	Transfer Prepuce to Penis, External Approach
+0VY	0	Male Reproductive System, Transplantation
+0VY50Z0	1	Transplantation of Scrotum, Allogeneic, Open Approach
+0VY50Z1	1	Transplantation of Scrotum, Syngeneic, Open Approach
+0VY50Z2	1	Transplantation of Scrotum, Zooplastic, Open Approach
+0VYS0Z0	1	Transplantation of Penis, Allogeneic, Open Approach
+0VYS0Z1	1	Transplantation of Penis, Syngeneic, Open Approach
+0VYS0Z2	1	Transplantation of Penis, Zooplastic, Open Approach
