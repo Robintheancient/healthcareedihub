@@ -1,0 +1,50 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/url';
+import { SITE } from '../../config';
+import { quiz } from '../../data/quiz';
+
+const L = ['A', 'B', 'C', 'D'];
+const pageUrl = new URL(u('/free/quiz/'), Astro.site).href;
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'Quiz', name: 'Healthcare EDI quiz', url: pageUrl,
+  educationalLevel: 'Beginner', inLanguage: 'en-US', isAccessibleForFree: true,
+  about: ['Healthcare EDI', 'X12 transactions', 'Payer operations'],
+  publisher: { '@type': 'Organization', name: SITE.owner },
+  hasPart: quiz.map((x) => ({
+    '@type': 'Question', name: x.q, eduQuestionType: 'Multiple choice',
+    acceptedAnswer: { '@type': 'Answer', text: x.choices[x.answer] },
+    suggestedAnswer: x.choices.filter((_, i) => i !== x.answer).map((c) => ({ '@type': 'Answer', text: c })),
+  })),
+}];
+---
+<Base title="Healthcare EDI Quiz: Test Your Knowledge" description={`A free ${quiz.length}-question healthcare EDI quiz: enrollment (834), acknowledgments (999, 277CA), rejections vs denials and the 835. Answers explained.`}
+  crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Quiz', path: '/free/quiz/' }]} jsonLd={ld}>
+  <div class="page">
+    <div class="kicker">Free · {quiz.length} questions · about 3 minutes</div>
+    <h1>Healthcare EDI quiz</h1>
+    <p class="lede">Test what you know about the files that move between employers, providers and health plans. Pick a letter for each question to see if you are right and why.</p>
+    <form class="quiz" id="quiz" novalidate>
+      {quiz.map((x, qi) => (
+        <fieldset class="quiz-q" id={x.id} data-answer={x.answer}>
+          <legend><span class="quiz-n">Question {qi + 1} of {quiz.length}</span>{x.q}</legend>
+          <ol class="quiz-choices">
+            {x.choices.map((c, ci) => (
+              <li><label><input type="radio" name={x.id} value={ci} /><span class="quiz-letter" aria-hidden="true">{L[ci]}</span><span class="quiz-text"><span class="sr-only">{L[ci]}. </span>{c}</span></label></li>
+            ))}
+          </ol>
+          <div class="quiz-feedback" role="status" aria-live="polite" hidden></div>
+          <details class="quiz-reveal">
+            <summary>Show answer</summary>
+            <p><b>{L[x.answer]}. {x.choices[x.answer]}.</b> {x.explain} <a href={u(x.learn.href)}>{x.learn.text}</a></p>
+          </details>
+          <template class="quiz-explain"><span>{x.explain} <a href={u(x.learn.href)}>{x.learn.text}</a></span></template>
+        </fieldset>
+      ))}
+      <div class="quiz-score" id="quiz-score" role="status" aria-live="polite" hidden></div>
+      <button type="reset" class="btn" id="quiz-reset" hidden>Try again</button>
+    </form>
+    <p class="meta">Want more? Browse the <a href={u('/glossary/')}>glossary</a>, work through a <a href={u('/playbooks/')}>troubleshooting playbook</a> or read the free <a href={u('/book/prologue/')}>Prologue</a>.</p>
+  </div>
+  <script src={u('/js/quiz.js')} defer></script>
+</Base>

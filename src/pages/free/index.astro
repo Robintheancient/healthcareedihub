@@ -3,20 +3,22 @@ import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import { u } from '../../lib/url';
 import { playbooks } from '../../data/playbooks';
+import { quiz } from '../../data/quiz';
 
 const items = [
   { icon: 'wrench', title: 'Troubleshooting playbooks', href: '/playbooks/', tag: `${playbooks.length} playbooks`, text: 'Start from the symptom you can see, walk the checks in order, and find who acts next.' },
   { icon: 'play', title: 'Videos', href: '/free/videos/', tag: 'YouTube', text: 'Short videos that explain one EDI topic at a time, starting with how an 837 claim is processed.' },
+  { icon: 'quiz', title: 'Quiz', href: '/free/quiz/', tag: `${quiz.length} questions`, text: 'Test what you know about EDI transactions, acknowledgments and claim outcomes, with every answer explained.' },
   { icon: 'az', title: 'Glossary', href: '/glossary/', tag: 'Plain English', text: 'Short definitions of the EDI and payer terms used across the site.' },
   { icon: 'open-book', title: 'From the book', href: '/book/#readers', tag: 'Free sample + companions', text: 'The free Prologue, chapter companions with full answer keys, and trace exercises now live under Book.' },
 ] as const;
 ---
-<Base title="Free Healthcare EDI Resources" description="Free healthcare EDI resources from the payer\'s perspective: troubleshooting playbooks, short videos and a plain-English glossary. No email needed." crumbs={[{ name: 'Free resources', path: '/free/' }]}>
+<Base title="Free Healthcare EDI Resources" description="Free healthcare EDI resources from the payer\'s perspective: playbooks, short videos, a quiz and a plain-English glossary. No email needed." crumbs={[{ name: 'Free resources', path: '/free/' }]}>
   <div class="page wide">
     <div class="kicker">Free · no email needed</div>
     <h1>Free resources</h1>
-    <p class="lede">Everything here is free to use. Jump to a playbook when you have a problem in front of you, watch a short video, or look up a term. Readers of the book will find the Prologue and chapter companions under <a href={u('/book/#readers')}>Book</a>.</p>
-    <div class="tiles">
+    <p class="lede">Everything here is free to use. Jump to a playbook when you have a problem in front of you, watch a short video, test yourself with the quiz, or look up a term. Readers of the book will find the Prologue and chapter companions under <a href={u('/book/#readers')}>Book</a>.</p>
+    <div class="tiles tiles-3">
       {items.map((i) => (
         <a class="tile" href={u(i.href)}>
           <span class="tile-icon"><Icon name={i.icon} /></span>
