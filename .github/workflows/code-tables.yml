@@ -1,6 +1,6 @@
-name: Check for new ICD-10-CM and HCPCS files
+name: Check for new ICD-10 and HCPCS files
 
-# CMS posts HCPCS every quarter and ICD-10-CM for October 1 and (some years) April 1.
+# CMS posts HCPCS every quarter, and ICD-10-CM and ICD-10-PCS for October 1 and (some years) April 1.
 # When a new file is up, this pushes a branch and opens an issue with a link to turn it into a pull request.
 # Nothing reaches the live site until that pull request is merged.
 on:

@@ -8,18 +8,19 @@ import releases from '../../data/code-releases.json';
 const today = new Date().toISOString().slice(0, 10);
 const now = <T extends { from: string }>(list: T[]) => [...list].reverse().find((r) => r.from <= today) ?? list[0];
 const icd = now(releases.icd10cm);
+const pcs = now(releases.icd10pcs);
 const hcpcs = now(releases.hcpcs);
-const thousands = (Math.floor(icd.billable / 1000) * 1000).toLocaleString('en-US');
+const thousands = (x: number) => (Math.floor(x / 1000) * 1000).toLocaleString('en-US');
 const pageUrl = new URL(u('/free/code-lookup/'), Astro.site).href;
-const examples = ['heart attack', 'J45.909', 'type 2 diabetes', 'wheelchair', 'E1390'];
+const examples = ['heart attack', 'J45.909', 'knee replacement', 'wheelchair', '0DTJ4ZZ'];
 const ld = [{
-  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'ICD-10-CM and HCPCS code lookup', url: pageUrl,
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'ICD-10-CM, ICD-10-PCS and HCPCS code lookup', url: pageUrl,
   applicationCategory: 'ReferenceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
   isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   publisher: { '@type': 'Organization', name: SITE.owner },
 }];
 ---
-<Base title="ICD-10 and HCPCS Code Lookup" description="Free ICD-10-CM and HCPCS Level II lookup. Search by code or by everyday words like heart attack, and see where the code goes in an 837 claim."
+<Base title="ICD-10 and HCPCS Code Lookup" description="Free lookup for ICD-10-CM, ICD-10-PCS, HCPCS and place of service codes. Search by code or everyday words, and see where each code goes in an 837."
   crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Code lookup', path: '/free/code-lookup/' }]} jsonLd={ld}>
   <div class="page">
     <div class="kicker">Free · no sign-in</div>
@@ -35,23 +36,24 @@ const ld = [{
     <div class="search-filters" id="code-filters" role="group" aria-label="Which codes to search">
       <button type="button" data-set="" aria-pressed="true">All codes</button>
       <button type="button" data-set="icd10cm" aria-pressed="false">Diagnoses (ICD-10-CM)</button>
+      <button type="button" data-set="icd10pcs" aria-pressed="false">Inpatient procedures (ICD-10-PCS)</button>
       <button type="button" data-set="hcpcs" aria-pressed="false">Supplies, drugs, services (HCPCS)</button>
+      <button type="button" data-set="pos" aria-pressed="false">Place of service</button>
     </div>
     <p class="search-status" id="code-status" role="status" aria-live="polite"></p>
     <div id="code-note" class="notice" hidden></div>
     <ol class="code-results" id="code-results"></ol>
     <button type="button" class="btn outline" id="code-more" hidden>Show more</button>
-    <noscript><p>The lookup needs JavaScript. You can download the same code files from CMS: <a href="https://www.cms.gov/medicare/coding-billing/ICD-10-codes">ICD-10-CM</a> and <a href="https://www.cms.gov/medicare/coding/hcpcsreleasecodesets/hcpcs-quarterly-update">HCPCS Level II</a>.</p></noscript>
+    <noscript><p>The lookup needs JavaScript. You can download the same code files from CMS: <a href="https://www.cms.gov/medicare/coding-billing/ICD-10-codes">ICD-10-CM and ICD-10-PCS</a> and <a href="https://www.cms.gov/medicare/coding/hcpcsreleasecodesets/hcpcs-quarterly-update">HCPCS Level II</a>.</p></noscript>
 
     <h2>Which codes are here</h2>
-    <StackTable head={['Code set', 'What it covers', 'Here?']} rows={[
-      ['ICD-10-CM', `Diagnoses: why the patient was seen. More than ${thousands} can go on a claim; the rest are headings above them.`, 'Yes'],
-      ['HCPCS Level II', 'Supplies, equipment, ambulance rides, drugs given by a provider, and some services. One letter and four digits.', 'Yes'],
-      ['CPT', 'Office visits, surgery, imaging, lab tests. Mostly five digits, such as 99213.', 'No. The American Medical Association owns it and requires a license.'],
-      ['CDT', 'Dental procedures. D and four digits.', 'No. The American Dental Association owns it and requires a license.'],
-      ['ICD-10-PCS', 'Procedures done during an inpatient hospital stay. Seven characters.', 'Not yet'],
+    <StackTable head={['Code set', 'What it covers']} rows={[
+      ['ICD-10-CM', `Diagnoses: why the patient was seen. More than ${thousands(icd.billable)} can go on a claim; the rest are headings above them.`],
+      ['ICD-10-PCS', `Procedures done during an inpatient hospital stay, such as a knee replacement. More than ${thousands(pcs.billable)} codes, all seven characters.`],
+      ['HCPCS Level II', 'Supplies, equipment, ambulance rides, drugs given by a provider, and some services. One letter and four digits.'],
+      ['Place of service', `Where the care happened, such as 11 for an office. ${releases.pos[0].codes} two-digit codes, used on professional claims.`],
     ]} />
-    <p id="code-release">In effect today: ICD-10-CM {icd.label} and HCPCS {hcpcs.label}.</p>
+    <p id="code-release">In effect today: ICD-10-CM {icd.label}, ICD-10-PCS {pcs.label} and HCPCS {hcpcs.label}.</p>
     <p>When the government posts a new list, it is loaded here ahead of time and takes over on the day it starts.</p>
 
     <h2>Before you use a code</h2>
@@ -61,7 +63,7 @@ const ld = [{
       <li><b>Words only get you close.</b> Coders confirm the choice against the official index, notes and guidelines, which this page does not include.</li>
       <li><b>Never type patient details here.</b> Your searches run inside your browser. We don't send them to our server or to Google Analytics.</li>
     </ul>
-    <p class="meta">Sources: CMS, <a href="https://www.cms.gov/medicare/coding-billing/ICD-10-codes">ICD-10-CM code descriptions</a> and <a href="https://www.cms.gov/medicare/coding/hcpcsreleasecodesets/hcpcs-quarterly-update">HCPCS Level II quarterly file</a>. ICD-10-CM is maintained by the National Center for Health Statistics. The everyday-word matches are ours. For education, not coding advice.</p>
+    <p class="meta">Sources: CMS, <a href="https://www.cms.gov/medicare/coding-billing/ICD-10-codes">ICD-10-CM and ICD-10-PCS code files</a> and <a href="https://www.cms.gov/medicare/coding/hcpcsreleasecodesets/hcpcs-quarterly-update">HCPCS Level II quarterly file</a> and <a href="https://www.cms.gov/medicare/coding-billing/place-of-service-codes/code-sets">place of service codes</a>. ICD-10-CM is maintained by the National Center for Health Statistics, ICD-10-PCS and HCPCS Level II by CMS. The everyday-word matches are ours. For education, not coding advice.</p>
     <p class="meta">Next: see how a claim is built in the <a href={u('/b/1/11/')}>Chapter 11 companion</a>, or look up a term in the <a href={u('/glossary/')}>glossary</a>.</p>
   </div>
   <script is:inline src={u('/js/code-lookup.js')} defer></script>

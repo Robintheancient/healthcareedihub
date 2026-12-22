@@ -1,0 +1,1758 @@
+071	0	Lymphatic and Hemic Systems, Bypass
+07100Z3	1	Bypass Head Lymphatic to Peripheral Vein, Open Approach
+07100Z4	1	Bypass Head Lymphatic to Central Vein, Open Approach
+07100Z7	1	Bypass Head Lymphatic to Lymphatic, Open Approach
+07100ZK	1	Bypass Head Lymphatic to Thoracic Duct, Open Approach
+07100ZL	1	Bypass Head Lymphatic to Cisterna Chyli, Open Approach
+07104Z3	1	Bypass Head Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07104Z4	1	Bypass Head Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07104Z7	1	Bypass Head Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07104ZK	1	Bypass Head Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07104ZL	1	Bypass Head Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07110Z3	1	Bypass Right Neck Lymphatic to Peripheral Vein, Open Approach
+07110Z4	1	Bypass Right Neck Lymphatic to Central Vein, Open Approach
+07110Z7	1	Bypass Right Neck Lymphatic to Lymphatic, Open Approach
+07110ZK	1	Bypass Right Neck Lymphatic to Thoracic Duct, Open Approach
+07110ZL	1	Bypass Right Neck Lymphatic to Cisterna Chyli, Open Approach
+07114Z3	1	Bypass Right Neck Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07114Z4	1	Bypass Right Neck Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07114Z7	1	Bypass Right Neck Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07114ZK	1	Bypass Right Neck Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07114ZL	1	Bypass Right Neck Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07120Z3	1	Bypass Left Neck Lymphatic to Peripheral Vein, Open Approach
+07120Z4	1	Bypass Left Neck Lymphatic to Central Vein, Open Approach
+07120Z7	1	Bypass Left Neck Lymphatic to Lymphatic, Open Approach
+07120ZK	1	Bypass Left Neck Lymphatic to Thoracic Duct, Open Approach
+07120ZL	1	Bypass Left Neck Lymphatic to Cisterna Chyli, Open Approach
+07124Z3	1	Bypass Left Neck Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07124Z4	1	Bypass Left Neck Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07124Z7	1	Bypass Left Neck Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07124ZK	1	Bypass Left Neck Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07124ZL	1	Bypass Left Neck Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07130Z3	1	Bypass Right Upper Extremity Lymphatic to Peripheral Vein, Open Approach
+07130Z4	1	Bypass Right Upper Extremity Lymphatic to Central Vein, Open Approach
+07130Z7	1	Bypass Right Upper Extremity Lymphatic to Lymphatic, Open Approach
+07130ZK	1	Bypass Right Upper Extremity Lymphatic to Thoracic Duct, Open Approach
+07130ZL	1	Bypass Right Upper Extremity Lymphatic to Cisterna Chyli, Open Approach
+07134Z3	1	Bypass Right Upper Extremity Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07134Z4	1	Bypass Right Upper Extremity Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07134Z7	1	Bypass Right Upper Extremity Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07134ZK	1	Bypass Right Upper Extremity Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07134ZL	1	Bypass Right Upper Extremity Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07140Z3	1	Bypass Left Upper Extremity Lymphatic to Peripheral Vein, Open Approach
+07140Z4	1	Bypass Left Upper Extremity Lymphatic to Central Vein, Open Approach
+07140Z7	1	Bypass Left Upper Extremity Lymphatic to Lymphatic, Open Approach
+07140ZK	1	Bypass Left Upper Extremity Lymphatic to Thoracic Duct, Open Approach
+07140ZL	1	Bypass Left Upper Extremity Lymphatic to Cisterna Chyli, Open Approach
+07144Z3	1	Bypass Left Upper Extremity Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07144Z4	1	Bypass Left Upper Extremity Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07144Z7	1	Bypass Left Upper Extremity Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07144ZK	1	Bypass Left Upper Extremity Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07144ZL	1	Bypass Left Upper Extremity Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07150Z3	1	Bypass Right Axillary Lymphatic to Peripheral Vein, Open Approach
+07150Z4	1	Bypass Right Axillary Lymphatic to Central Vein, Open Approach
+07150Z7	1	Bypass Right Axillary Lymphatic to Lymphatic, Open Approach
+07150ZK	1	Bypass Right Axillary Lymphatic to Thoracic Duct, Open Approach
+07150ZL	1	Bypass Right Axillary Lymphatic to Cisterna Chyli, Open Approach
+07154Z3	1	Bypass Right Axillary Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07154Z4	1	Bypass Right Axillary Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07154Z7	1	Bypass Right Axillary Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07154ZK	1	Bypass Right Axillary Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07154ZL	1	Bypass Right Axillary Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07160Z3	1	Bypass Left Axillary Lymphatic to Peripheral Vein, Open Approach
+07160Z4	1	Bypass Left Axillary Lymphatic to Central Vein, Open Approach
+07160Z7	1	Bypass Left Axillary Lymphatic to Lymphatic, Open Approach
+07160ZK	1	Bypass Left Axillary Lymphatic to Thoracic Duct, Open Approach
+07160ZL	1	Bypass Left Axillary Lymphatic to Cisterna Chyli, Open Approach
+07164Z3	1	Bypass Left Axillary Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07164Z4	1	Bypass Left Axillary Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07164Z7	1	Bypass Left Axillary Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07164ZK	1	Bypass Left Axillary Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07164ZL	1	Bypass Left Axillary Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07170Z3	1	Bypass Thorax Lymphatic to Peripheral Vein, Open Approach
+07170Z4	1	Bypass Thorax Lymphatic to Central Vein, Open Approach
+07170Z7	1	Bypass Thorax Lymphatic to Lymphatic, Open Approach
+07170ZK	1	Bypass Thorax Lymphatic to Thoracic Duct, Open Approach
+07170ZL	1	Bypass Thorax Lymphatic to Cisterna Chyli, Open Approach
+07174Z3	1	Bypass Thorax Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07174Z4	1	Bypass Thorax Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07174Z7	1	Bypass Thorax Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07174ZK	1	Bypass Thorax Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07174ZL	1	Bypass Thorax Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07180Z3	1	Bypass Right Internal Mammary Lymphatic to Peripheral Vein, Open Approach
+07180Z4	1	Bypass Right Internal Mammary Lymphatic to Central Vein, Open Approach
+07180Z7	1	Bypass Right Internal Mammary Lymphatic to Lymphatic, Open Approach
+07180ZK	1	Bypass Right Internal Mammary Lymphatic to Thoracic Duct, Open Approach
+07180ZL	1	Bypass Right Internal Mammary Lymphatic to Cisterna Chyli, Open Approach
+07184Z3	1	Bypass Right Internal Mammary Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07184Z4	1	Bypass Right Internal Mammary Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07184Z7	1	Bypass Right Internal Mammary Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07184ZK	1	Bypass Right Internal Mammary Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07184ZL	1	Bypass Right Internal Mammary Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+07190Z3	1	Bypass Left Internal Mammary Lymphatic to Peripheral Vein, Open Approach
+07190Z4	1	Bypass Left Internal Mammary Lymphatic to Central Vein, Open Approach
+07190Z7	1	Bypass Left Internal Mammary Lymphatic to Lymphatic, Open Approach
+07190ZK	1	Bypass Left Internal Mammary Lymphatic to Thoracic Duct, Open Approach
+07190ZL	1	Bypass Left Internal Mammary Lymphatic to Cisterna Chyli, Open Approach
+07194Z3	1	Bypass Left Internal Mammary Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+07194Z4	1	Bypass Left Internal Mammary Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+07194Z7	1	Bypass Left Internal Mammary Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+07194ZK	1	Bypass Left Internal Mammary Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+07194ZL	1	Bypass Left Internal Mammary Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+071B0Z3	1	Bypass Mesenteric Lymphatic to Peripheral Vein, Open Approach
+071B0Z4	1	Bypass Mesenteric Lymphatic to Central Vein, Open Approach
+071B0Z7	1	Bypass Mesenteric Lymphatic to Lymphatic, Open Approach
+071B0ZK	1	Bypass Mesenteric Lymphatic to Thoracic Duct, Open Approach
+071B0ZL	1	Bypass Mesenteric Lymphatic to Cisterna Chyli, Open Approach
+071B4Z3	1	Bypass Mesenteric Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+071B4Z4	1	Bypass Mesenteric Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+071B4Z7	1	Bypass Mesenteric Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+071B4ZK	1	Bypass Mesenteric Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+071B4ZL	1	Bypass Mesenteric Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+071C0Z3	1	Bypass Pelvis Lymphatic to Peripheral Vein, Open Approach
+071C0Z4	1	Bypass Pelvis Lymphatic to Central Vein, Open Approach
+071C0Z7	1	Bypass Pelvis Lymphatic to Lymphatic, Open Approach
+071C0ZK	1	Bypass Pelvis Lymphatic to Thoracic Duct, Open Approach
+071C0ZL	1	Bypass Pelvis Lymphatic to Cisterna Chyli, Open Approach
+071C4Z3	1	Bypass Pelvis Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+071C4Z4	1	Bypass Pelvis Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+071C4Z7	1	Bypass Pelvis Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+071C4ZK	1	Bypass Pelvis Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+071C4ZL	1	Bypass Pelvis Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+071D0Z3	1	Bypass Aortic Lymphatic to Peripheral Vein, Open Approach
+071D0Z4	1	Bypass Aortic Lymphatic to Central Vein, Open Approach
+071D0Z7	1	Bypass Aortic Lymphatic to Lymphatic, Open Approach
+071D0ZK	1	Bypass Aortic Lymphatic to Thoracic Duct, Open Approach
+071D0ZL	1	Bypass Aortic Lymphatic to Cisterna Chyli, Open Approach
+071D4Z3	1	Bypass Aortic Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+071D4Z4	1	Bypass Aortic Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+071D4Z7	1	Bypass Aortic Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+071D4ZK	1	Bypass Aortic Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+071D4ZL	1	Bypass Aortic Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+071F0Z3	1	Bypass Right Lower Extremity Lymphatic to Peripheral Vein, Open Approach
+071F0Z4	1	Bypass Right Lower Extremity Lymphatic to Central Vein, Open Approach
+071F0Z7	1	Bypass Right Lower Extremity Lymphatic to Lymphatic, Open Approach
+071F0ZK	1	Bypass Right Lower Extremity Lymphatic to Thoracic Duct, Open Approach
+071F0ZL	1	Bypass Right Lower Extremity Lymphatic to Cisterna Chyli, Open Approach
+071F4Z3	1	Bypass Right Lower Extremity Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+071F4Z4	1	Bypass Right Lower Extremity Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+071F4Z7	1	Bypass Right Lower Extremity Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+071F4ZK	1	Bypass Right Lower Extremity Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+071F4ZL	1	Bypass Right Lower Extremity Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+071G0Z3	1	Bypass Left Lower Extremity Lymphatic to Peripheral Vein, Open Approach
+071G0Z4	1	Bypass Left Lower Extremity Lymphatic to Central Vein, Open Approach
+071G0Z7	1	Bypass Left Lower Extremity Lymphatic to Lymphatic, Open Approach
+071G0ZK	1	Bypass Left Lower Extremity Lymphatic to Thoracic Duct, Open Approach
+071G0ZL	1	Bypass Left Lower Extremity Lymphatic to Cisterna Chyli, Open Approach
+071G4Z3	1	Bypass Left Lower Extremity Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+071G4Z4	1	Bypass Left Lower Extremity Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+071G4Z7	1	Bypass Left Lower Extremity Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+071G4ZK	1	Bypass Left Lower Extremity Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+071G4ZL	1	Bypass Left Lower Extremity Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+071H0Z3	1	Bypass Right Inguinal Lymphatic to Peripheral Vein, Open Approach
+071H0Z4	1	Bypass Right Inguinal Lymphatic to Central Vein, Open Approach
+071H0Z7	1	Bypass Right Inguinal Lymphatic to Lymphatic, Open Approach
+071H0ZK	1	Bypass Right Inguinal Lymphatic to Thoracic Duct, Open Approach
+071H0ZL	1	Bypass Right Inguinal Lymphatic to Cisterna Chyli, Open Approach
+071H4Z3	1	Bypass Right Inguinal Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+071H4Z4	1	Bypass Right Inguinal Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+071H4Z7	1	Bypass Right Inguinal Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+071H4ZK	1	Bypass Right Inguinal Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+071H4ZL	1	Bypass Right Inguinal Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+071J0Z3	1	Bypass Left Inguinal Lymphatic to Peripheral Vein, Open Approach
+071J0Z4	1	Bypass Left Inguinal Lymphatic to Central Vein, Open Approach
+071J0Z7	1	Bypass Left Inguinal Lymphatic to Lymphatic, Open Approach
+071J0ZK	1	Bypass Left Inguinal Lymphatic to Thoracic Duct, Open Approach
+071J0ZL	1	Bypass Left Inguinal Lymphatic to Cisterna Chyli, Open Approach
+071J4Z3	1	Bypass Left Inguinal Lymphatic to Peripheral Vein, Percutaneous Endoscopic Approach
+071J4Z4	1	Bypass Left Inguinal Lymphatic to Central Vein, Percutaneous Endoscopic Approach
+071J4Z7	1	Bypass Left Inguinal Lymphatic to Lymphatic, Percutaneous Endoscopic Approach
+071J4ZK	1	Bypass Left Inguinal Lymphatic to Thoracic Duct, Percutaneous Endoscopic Approach
+071J4ZL	1	Bypass Left Inguinal Lymphatic to Cisterna Chyli, Percutaneous Endoscopic Approach
+071K0Z3	1	Bypass Thoracic Duct to Peripheral Vein, Open Approach
+071K0Z4	1	Bypass Thoracic Duct to Central Vein, Open Approach
+071K0Z7	1	Bypass Thoracic Duct to Lymphatic, Open Approach
+071K0ZK	1	Bypass Thoracic Duct to Thoracic Duct, Open Approach
+071K0ZL	1	Bypass Thoracic Duct to Cisterna Chyli, Open Approach
+071K4Z3	1	Bypass Thoracic Duct to Peripheral Vein, Percutaneous Endoscopic Approach
+071K4Z4	1	Bypass Thoracic Duct to Central Vein, Percutaneous Endoscopic Approach
+071K4Z7	1	Bypass Thoracic Duct to Lymphatic, Percutaneous Endoscopic Approach
+071K4ZK	1	Bypass Thoracic Duct to Thoracic Duct, Percutaneous Endoscopic Approach
+071K4ZL	1	Bypass Thoracic Duct to Cisterna Chyli, Percutaneous Endoscopic Approach
+071L0Z3	1	Bypass Cisterna Chyli to Peripheral Vein, Open Approach
+071L0Z4	1	Bypass Cisterna Chyli to Central Vein, Open Approach
+071L0Z7	1	Bypass Cisterna Chyli to Lymphatic, Open Approach
+071L0ZK	1	Bypass Cisterna Chyli to Thoracic Duct, Open Approach
+071L0ZL	1	Bypass Cisterna Chyli to Cisterna Chyli, Open Approach
+071L4Z3	1	Bypass Cisterna Chyli to Peripheral Vein, Percutaneous Endoscopic Approach
+071L4Z4	1	Bypass Cisterna Chyli to Central Vein, Percutaneous Endoscopic Approach
+071L4Z7	1	Bypass Cisterna Chyli to Lymphatic, Percutaneous Endoscopic Approach
+071L4ZK	1	Bypass Cisterna Chyli to Thoracic Duct, Percutaneous Endoscopic Approach
+071L4ZL	1	Bypass Cisterna Chyli to Cisterna Chyli, Percutaneous Endoscopic Approach
+072	0	Lymphatic and Hemic Systems, Change
+072KX0Z	1	Change Drainage Device in Thoracic Duct, External Approach
+072KXYZ	1	Change Other Device in Thoracic Duct, External Approach
+072LX0Z	1	Change Drainage Device in Cisterna Chyli, External Approach
+072LXYZ	1	Change Other Device in Cisterna Chyli, External Approach
+072MX0Z	1	Change Drainage Device in Thymus, External Approach
+072MXYZ	1	Change Other Device in Thymus, External Approach
+072NX0Z	1	Change Drainage Device in Lymphatic, External Approach
+072NXYZ	1	Change Other Device in Lymphatic, External Approach
+072PX0Z	1	Change Drainage Device in Spleen, External Approach
+072PXYZ	1	Change Other Device in Spleen, External Approach
+072TX0Z	1	Change Drainage Device in Bone Marrow, External Approach
+072TXYZ	1	Change Other Device in Bone Marrow, External Approach
+075	0	Lymphatic and Hemic Systems, Destruction
+07500ZZ	1	Destruction of Head Lymphatic, Open Approach
+07503ZZ	1	Destruction of Head Lymphatic, Percutaneous Approach
+07504ZZ	1	Destruction of Head Lymphatic, Percutaneous Endoscopic Approach
+07510ZZ	1	Destruction of Right Neck Lymphatic, Open Approach
+07513ZZ	1	Destruction of Right Neck Lymphatic, Percutaneous Approach
+07514ZZ	1	Destruction of Right Neck Lymphatic, Percutaneous Endoscopic Approach
+07520ZZ	1	Destruction of Left Neck Lymphatic, Open Approach
+07523ZZ	1	Destruction of Left Neck Lymphatic, Percutaneous Approach
+07524ZZ	1	Destruction of Left Neck Lymphatic, Percutaneous Endoscopic Approach
+07530ZZ	1	Destruction of Right Upper Extremity Lymphatic, Open Approach
+07533ZZ	1	Destruction of Right Upper Extremity Lymphatic, Percutaneous Approach
+07534ZZ	1	Destruction of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07540ZZ	1	Destruction of Left Upper Extremity Lymphatic, Open Approach
+07543ZZ	1	Destruction of Left Upper Extremity Lymphatic, Percutaneous Approach
+07544ZZ	1	Destruction of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07550ZZ	1	Destruction of Right Axillary Lymphatic, Open Approach
+07553ZZ	1	Destruction of Right Axillary Lymphatic, Percutaneous Approach
+07554ZZ	1	Destruction of Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+07560ZZ	1	Destruction of Left Axillary Lymphatic, Open Approach
+07563ZZ	1	Destruction of Left Axillary Lymphatic, Percutaneous Approach
+07564ZZ	1	Destruction of Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+07570ZZ	1	Destruction of Thorax Lymphatic, Open Approach
+07573ZZ	1	Destruction of Thorax Lymphatic, Percutaneous Approach
+07574ZZ	1	Destruction of Thorax Lymphatic, Percutaneous Endoscopic Approach
+07580ZZ	1	Destruction of Right Internal Mammary Lymphatic, Open Approach
+07583ZZ	1	Destruction of Right Internal Mammary Lymphatic, Percutaneous Approach
+07584ZZ	1	Destruction of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07590ZZ	1	Destruction of Left Internal Mammary Lymphatic, Open Approach
+07593ZZ	1	Destruction of Left Internal Mammary Lymphatic, Percutaneous Approach
+07594ZZ	1	Destruction of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+075B0ZZ	1	Destruction of Mesenteric Lymphatic, Open Approach
+075B3ZZ	1	Destruction of Mesenteric Lymphatic, Percutaneous Approach
+075B4ZZ	1	Destruction of Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+075C0ZZ	1	Destruction of Pelvis Lymphatic, Open Approach
+075C3ZZ	1	Destruction of Pelvis Lymphatic, Percutaneous Approach
+075C4ZZ	1	Destruction of Pelvis Lymphatic, Percutaneous Endoscopic Approach
+075D0ZZ	1	Destruction of Aortic Lymphatic, Open Approach
+075D3ZZ	1	Destruction of Aortic Lymphatic, Percutaneous Approach
+075D4ZZ	1	Destruction of Aortic Lymphatic, Percutaneous Endoscopic Approach
+075F0ZZ	1	Destruction of Right Lower Extremity Lymphatic, Open Approach
+075F3ZZ	1	Destruction of Right Lower Extremity Lymphatic, Percutaneous Approach
+075F4ZZ	1	Destruction of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+075G0ZZ	1	Destruction of Left Lower Extremity Lymphatic, Open Approach
+075G3ZZ	1	Destruction of Left Lower Extremity Lymphatic, Percutaneous Approach
+075G4ZZ	1	Destruction of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+075H0ZZ	1	Destruction of Right Inguinal Lymphatic, Open Approach
+075H3ZZ	1	Destruction of Right Inguinal Lymphatic, Percutaneous Approach
+075H4ZZ	1	Destruction of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+075J0ZZ	1	Destruction of Left Inguinal Lymphatic, Open Approach
+075J3ZZ	1	Destruction of Left Inguinal Lymphatic, Percutaneous Approach
+075J4ZZ	1	Destruction of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+075K0ZZ	1	Destruction of Thoracic Duct, Open Approach
+075K3ZZ	1	Destruction of Thoracic Duct, Percutaneous Approach
+075K4ZZ	1	Destruction of Thoracic Duct, Percutaneous Endoscopic Approach
+075L0ZZ	1	Destruction of Cisterna Chyli, Open Approach
+075L3ZZ	1	Destruction of Cisterna Chyli, Percutaneous Approach
+075L4ZZ	1	Destruction of Cisterna Chyli, Percutaneous Endoscopic Approach
+075M0ZZ	1	Destruction of Thymus, Open Approach
+075M3ZZ	1	Destruction of Thymus, Percutaneous Approach
+075M4ZZ	1	Destruction of Thymus, Percutaneous Endoscopic Approach
+075P0ZZ	1	Destruction of Spleen, Open Approach
+075P3ZZ	1	Destruction of Spleen, Percutaneous Approach
+075P4ZZ	1	Destruction of Spleen, Percutaneous Endoscopic Approach
+079	0	Lymphatic and Hemic Systems, Drainage
+079000Z	1	Drainage of Head Lymphatic with Drainage Device, Open Approach
+07900ZX	1	Drainage of Head Lymphatic, Open Approach, Diagnostic
+07900ZZ	1	Drainage of Head Lymphatic, Open Approach
+079030Z	1	Drainage of Head Lymphatic with Drainage Device, Percutaneous Approach
+07903ZX	1	Drainage of Head Lymphatic, Percutaneous Approach, Diagnostic
+07903ZZ	1	Drainage of Head Lymphatic, Percutaneous Approach
+079040Z	1	Drainage of Head Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07904ZX	1	Drainage of Head Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07904ZZ	1	Drainage of Head Lymphatic, Percutaneous Endoscopic Approach
+079080Z	1	Drainage of Head Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07908ZX	1	Drainage of Head Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07908ZZ	1	Drainage of Head Lymphatic, Via Natural or Artificial Opening Endoscopic
+079100Z	1	Drainage of Right Neck Lymphatic with Drainage Device, Open Approach
+07910ZX	1	Drainage of Right Neck Lymphatic, Open Approach, Diagnostic
+07910ZZ	1	Drainage of Right Neck Lymphatic, Open Approach
+079130Z	1	Drainage of Right Neck Lymphatic with Drainage Device, Percutaneous Approach
+07913ZX	1	Drainage of Right Neck Lymphatic, Percutaneous Approach, Diagnostic
+07913ZZ	1	Drainage of Right Neck Lymphatic, Percutaneous Approach
+079140Z	1	Drainage of Right Neck Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07914ZX	1	Drainage of Right Neck Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07914ZZ	1	Drainage of Right Neck Lymphatic, Percutaneous Endoscopic Approach
+079180Z	1	Drainage of Right Neck Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07918ZX	1	Drainage of Right Neck Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07918ZZ	1	Drainage of Right Neck Lymphatic, Via Natural or Artificial Opening Endoscopic
+079200Z	1	Drainage of Left Neck Lymphatic with Drainage Device, Open Approach
+07920ZX	1	Drainage of Left Neck Lymphatic, Open Approach, Diagnostic
+07920ZZ	1	Drainage of Left Neck Lymphatic, Open Approach
+079230Z	1	Drainage of Left Neck Lymphatic with Drainage Device, Percutaneous Approach
+07923ZX	1	Drainage of Left Neck Lymphatic, Percutaneous Approach, Diagnostic
+07923ZZ	1	Drainage of Left Neck Lymphatic, Percutaneous Approach
+079240Z	1	Drainage of Left Neck Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07924ZX	1	Drainage of Left Neck Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07924ZZ	1	Drainage of Left Neck Lymphatic, Percutaneous Endoscopic Approach
+079280Z	1	Drainage of Left Neck Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07928ZX	1	Drainage of Left Neck Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07928ZZ	1	Drainage of Left Neck Lymphatic, Via Natural or Artificial Opening Endoscopic
+079300Z	1	Drainage of Right Upper Extremity Lymphatic with Drainage Device, Open Approach
+07930ZX	1	Drainage of Right Upper Extremity Lymphatic, Open Approach, Diagnostic
+07930ZZ	1	Drainage of Right Upper Extremity Lymphatic, Open Approach
+079330Z	1	Drainage of Right Upper Extremity Lymphatic with Drainage Device, Percutaneous Approach
+07933ZX	1	Drainage of Right Upper Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07933ZZ	1	Drainage of Right Upper Extremity Lymphatic, Percutaneous Approach
+079340Z	1	Drainage of Right Upper Extremity Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07934ZX	1	Drainage of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07934ZZ	1	Drainage of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+079380Z	1	Drainage of Right Upper Extremity Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07938ZX	1	Drainage of Right Upper Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07938ZZ	1	Drainage of Right Upper Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic
+079400Z	1	Drainage of Left Upper Extremity Lymphatic with Drainage Device, Open Approach
+07940ZX	1	Drainage of Left Upper Extremity Lymphatic, Open Approach, Diagnostic
+07940ZZ	1	Drainage of Left Upper Extremity Lymphatic, Open Approach
+079430Z	1	Drainage of Left Upper Extremity Lymphatic with Drainage Device, Percutaneous Approach
+07943ZX	1	Drainage of Left Upper Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07943ZZ	1	Drainage of Left Upper Extremity Lymphatic, Percutaneous Approach
+079440Z	1	Drainage of Left Upper Extremity Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07944ZX	1	Drainage of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07944ZZ	1	Drainage of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+079480Z	1	Drainage of Left Upper Extremity Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07948ZX	1	Drainage of Left Upper Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07948ZZ	1	Drainage of Left Upper Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic
+079500Z	1	Drainage of Right Axillary Lymphatic with Drainage Device, Open Approach
+07950ZX	1	Drainage of Right Axillary Lymphatic, Open Approach, Diagnostic
+07950ZZ	1	Drainage of Right Axillary Lymphatic, Open Approach
+079530Z	1	Drainage of Right Axillary Lymphatic with Drainage Device, Percutaneous Approach
+07953ZX	1	Drainage of Right Axillary Lymphatic, Percutaneous Approach, Diagnostic
+07953ZZ	1	Drainage of Right Axillary Lymphatic, Percutaneous Approach
+079540Z	1	Drainage of Right Axillary Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07954ZX	1	Drainage of Right Axillary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07954ZZ	1	Drainage of Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+079580Z	1	Drainage of Right Axillary Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07958ZX	1	Drainage of Right Axillary Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07958ZZ	1	Drainage of Right Axillary Lymphatic, Via Natural or Artificial Opening Endoscopic
+079600Z	1	Drainage of Left Axillary Lymphatic with Drainage Device, Open Approach
+07960ZX	1	Drainage of Left Axillary Lymphatic, Open Approach, Diagnostic
+07960ZZ	1	Drainage of Left Axillary Lymphatic, Open Approach
+079630Z	1	Drainage of Left Axillary Lymphatic with Drainage Device, Percutaneous Approach
+07963ZX	1	Drainage of Left Axillary Lymphatic, Percutaneous Approach, Diagnostic
+07963ZZ	1	Drainage of Left Axillary Lymphatic, Percutaneous Approach
+079640Z	1	Drainage of Left Axillary Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07964ZX	1	Drainage of Left Axillary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07964ZZ	1	Drainage of Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+079680Z	1	Drainage of Left Axillary Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07968ZX	1	Drainage of Left Axillary Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07968ZZ	1	Drainage of Left Axillary Lymphatic, Via Natural or Artificial Opening Endoscopic
+079700Z	1	Drainage of Thorax Lymphatic with Drainage Device, Open Approach
+07970ZX	1	Drainage of Thorax Lymphatic, Open Approach, Diagnostic
+07970ZZ	1	Drainage of Thorax Lymphatic, Open Approach
+079730Z	1	Drainage of Thorax Lymphatic with Drainage Device, Percutaneous Approach
+07973ZX	1	Drainage of Thorax Lymphatic, Percutaneous Approach, Diagnostic
+07973ZZ	1	Drainage of Thorax Lymphatic, Percutaneous Approach
+079740Z	1	Drainage of Thorax Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07974ZX	1	Drainage of Thorax Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07974ZZ	1	Drainage of Thorax Lymphatic, Percutaneous Endoscopic Approach
+079780Z	1	Drainage of Thorax Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07978ZX	1	Drainage of Thorax Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07978ZZ	1	Drainage of Thorax Lymphatic, Via Natural or Artificial Opening Endoscopic
+079800Z	1	Drainage of Right Internal Mammary Lymphatic with Drainage Device, Open Approach
+07980ZX	1	Drainage of Right Internal Mammary Lymphatic, Open Approach, Diagnostic
+07980ZZ	1	Drainage of Right Internal Mammary Lymphatic, Open Approach
+079830Z	1	Drainage of Right Internal Mammary Lymphatic with Drainage Device, Percutaneous Approach
+07983ZX	1	Drainage of Right Internal Mammary Lymphatic, Percutaneous Approach, Diagnostic
+07983ZZ	1	Drainage of Right Internal Mammary Lymphatic, Percutaneous Approach
+079840Z	1	Drainage of Right Internal Mammary Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07984ZX	1	Drainage of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07984ZZ	1	Drainage of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+079880Z	1	Drainage of Right Internal Mammary Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07988ZX	1	Drainage of Right Internal Mammary Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07988ZZ	1	Drainage of Right Internal Mammary Lymphatic, Via Natural or Artificial Opening Endoscopic
+079900Z	1	Drainage of Left Internal Mammary Lymphatic with Drainage Device, Open Approach
+07990ZX	1	Drainage of Left Internal Mammary Lymphatic, Open Approach, Diagnostic
+07990ZZ	1	Drainage of Left Internal Mammary Lymphatic, Open Approach
+079930Z	1	Drainage of Left Internal Mammary Lymphatic with Drainage Device, Percutaneous Approach
+07993ZX	1	Drainage of Left Internal Mammary Lymphatic, Percutaneous Approach, Diagnostic
+07993ZZ	1	Drainage of Left Internal Mammary Lymphatic, Percutaneous Approach
+079940Z	1	Drainage of Left Internal Mammary Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+07994ZX	1	Drainage of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07994ZZ	1	Drainage of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+079980Z	1	Drainage of Left Internal Mammary Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+07998ZX	1	Drainage of Left Internal Mammary Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+07998ZZ	1	Drainage of Left Internal Mammary Lymphatic, Via Natural or Artificial Opening Endoscopic
+079B00Z	1	Drainage of Mesenteric Lymphatic with Drainage Device, Open Approach
+079B0ZX	1	Drainage of Mesenteric Lymphatic, Open Approach, Diagnostic
+079B0ZZ	1	Drainage of Mesenteric Lymphatic, Open Approach
+079B30Z	1	Drainage of Mesenteric Lymphatic with Drainage Device, Percutaneous Approach
+079B3ZX	1	Drainage of Mesenteric Lymphatic, Percutaneous Approach, Diagnostic
+079B3ZZ	1	Drainage of Mesenteric Lymphatic, Percutaneous Approach
+079B40Z	1	Drainage of Mesenteric Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+079B4ZX	1	Drainage of Mesenteric Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+079B4ZZ	1	Drainage of Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+079B80Z	1	Drainage of Mesenteric Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079B8ZX	1	Drainage of Mesenteric Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079B8ZZ	1	Drainage of Mesenteric Lymphatic, Via Natural or Artificial Opening Endoscopic
+079C00Z	1	Drainage of Pelvis Lymphatic with Drainage Device, Open Approach
+079C0ZX	1	Drainage of Pelvis Lymphatic, Open Approach, Diagnostic
+079C0ZZ	1	Drainage of Pelvis Lymphatic, Open Approach
+079C30Z	1	Drainage of Pelvis Lymphatic with Drainage Device, Percutaneous Approach
+079C3ZX	1	Drainage of Pelvis Lymphatic, Percutaneous Approach, Diagnostic
+079C3ZZ	1	Drainage of Pelvis Lymphatic, Percutaneous Approach
+079C40Z	1	Drainage of Pelvis Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+079C4ZX	1	Drainage of Pelvis Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+079C4ZZ	1	Drainage of Pelvis Lymphatic, Percutaneous Endoscopic Approach
+079C80Z	1	Drainage of Pelvis Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079C8ZX	1	Drainage of Pelvis Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079C8ZZ	1	Drainage of Pelvis Lymphatic, Via Natural or Artificial Opening Endoscopic
+079D00Z	1	Drainage of Aortic Lymphatic with Drainage Device, Open Approach
+079D0ZX	1	Drainage of Aortic Lymphatic, Open Approach, Diagnostic
+079D0ZZ	1	Drainage of Aortic Lymphatic, Open Approach
+079D30Z	1	Drainage of Aortic Lymphatic with Drainage Device, Percutaneous Approach
+079D3ZX	1	Drainage of Aortic Lymphatic, Percutaneous Approach, Diagnostic
+079D3ZZ	1	Drainage of Aortic Lymphatic, Percutaneous Approach
+079D40Z	1	Drainage of Aortic Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+079D4ZX	1	Drainage of Aortic Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+079D4ZZ	1	Drainage of Aortic Lymphatic, Percutaneous Endoscopic Approach
+079D80Z	1	Drainage of Aortic Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079D8ZX	1	Drainage of Aortic Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079D8ZZ	1	Drainage of Aortic Lymphatic, Via Natural or Artificial Opening Endoscopic
+079F00Z	1	Drainage of Right Lower Extremity Lymphatic with Drainage Device, Open Approach
+079F0ZX	1	Drainage of Right Lower Extremity Lymphatic, Open Approach, Diagnostic
+079F0ZZ	1	Drainage of Right Lower Extremity Lymphatic, Open Approach
+079F30Z	1	Drainage of Right Lower Extremity Lymphatic with Drainage Device, Percutaneous Approach
+079F3ZX	1	Drainage of Right Lower Extremity Lymphatic, Percutaneous Approach, Diagnostic
+079F3ZZ	1	Drainage of Right Lower Extremity Lymphatic, Percutaneous Approach
+079F40Z	1	Drainage of Right Lower Extremity Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+079F4ZX	1	Drainage of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+079F4ZZ	1	Drainage of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+079F80Z	1	Drainage of Right Lower Extremity Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079F8ZX	1	Drainage of Right Lower Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079F8ZZ	1	Drainage of Right Lower Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic
+079G00Z	1	Drainage of Left Lower Extremity Lymphatic with Drainage Device, Open Approach
+079G0ZX	1	Drainage of Left Lower Extremity Lymphatic, Open Approach, Diagnostic
+079G0ZZ	1	Drainage of Left Lower Extremity Lymphatic, Open Approach
+079G30Z	1	Drainage of Left Lower Extremity Lymphatic with Drainage Device, Percutaneous Approach
+079G3ZX	1	Drainage of Left Lower Extremity Lymphatic, Percutaneous Approach, Diagnostic
+079G3ZZ	1	Drainage of Left Lower Extremity Lymphatic, Percutaneous Approach
+079G40Z	1	Drainage of Left Lower Extremity Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+079G4ZX	1	Drainage of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+079G4ZZ	1	Drainage of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+079G80Z	1	Drainage of Left Lower Extremity Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079G8ZX	1	Drainage of Left Lower Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079G8ZZ	1	Drainage of Left Lower Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic
+079H00Z	1	Drainage of Right Inguinal Lymphatic with Drainage Device, Open Approach
+079H0ZX	1	Drainage of Right Inguinal Lymphatic, Open Approach, Diagnostic
+079H0ZZ	1	Drainage of Right Inguinal Lymphatic, Open Approach
+079H30Z	1	Drainage of Right Inguinal Lymphatic with Drainage Device, Percutaneous Approach
+079H3ZX	1	Drainage of Right Inguinal Lymphatic, Percutaneous Approach, Diagnostic
+079H3ZZ	1	Drainage of Right Inguinal Lymphatic, Percutaneous Approach
+079H40Z	1	Drainage of Right Inguinal Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+079H4ZX	1	Drainage of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+079H4ZZ	1	Drainage of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+079H80Z	1	Drainage of Right Inguinal Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079H8ZX	1	Drainage of Right Inguinal Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079H8ZZ	1	Drainage of Right Inguinal Lymphatic, Via Natural or Artificial Opening Endoscopic
+079J00Z	1	Drainage of Left Inguinal Lymphatic with Drainage Device, Open Approach
+079J0ZX	1	Drainage of Left Inguinal Lymphatic, Open Approach, Diagnostic
+079J0ZZ	1	Drainage of Left Inguinal Lymphatic, Open Approach
+079J30Z	1	Drainage of Left Inguinal Lymphatic with Drainage Device, Percutaneous Approach
+079J3ZX	1	Drainage of Left Inguinal Lymphatic, Percutaneous Approach, Diagnostic
+079J3ZZ	1	Drainage of Left Inguinal Lymphatic, Percutaneous Approach
+079J40Z	1	Drainage of Left Inguinal Lymphatic with Drainage Device, Percutaneous Endoscopic Approach
+079J4ZX	1	Drainage of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+079J4ZZ	1	Drainage of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+079J80Z	1	Drainage of Left Inguinal Lymphatic with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079J8ZX	1	Drainage of Left Inguinal Lymphatic, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079J8ZZ	1	Drainage of Left Inguinal Lymphatic, Via Natural or Artificial Opening Endoscopic
+079K00Z	1	Drainage of Thoracic Duct with Drainage Device, Open Approach
+079K0ZX	1	Drainage of Thoracic Duct, Open Approach, Diagnostic
+079K0ZZ	1	Drainage of Thoracic Duct, Open Approach
+079K30Z	1	Drainage of Thoracic Duct with Drainage Device, Percutaneous Approach
+079K3ZX	1	Drainage of Thoracic Duct, Percutaneous Approach, Diagnostic
+079K3ZZ	1	Drainage of Thoracic Duct, Percutaneous Approach
+079K40Z	1	Drainage of Thoracic Duct with Drainage Device, Percutaneous Endoscopic Approach
+079K4ZX	1	Drainage of Thoracic Duct, Percutaneous Endoscopic Approach, Diagnostic
+079K4ZZ	1	Drainage of Thoracic Duct, Percutaneous Endoscopic Approach
+079K80Z	1	Drainage of Thoracic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079K8ZX	1	Drainage of Thoracic Duct, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079K8ZZ	1	Drainage of Thoracic Duct, Via Natural or Artificial Opening Endoscopic
+079L00Z	1	Drainage of Cisterna Chyli with Drainage Device, Open Approach
+079L0ZX	1	Drainage of Cisterna Chyli, Open Approach, Diagnostic
+079L0ZZ	1	Drainage of Cisterna Chyli, Open Approach
+079L30Z	1	Drainage of Cisterna Chyli with Drainage Device, Percutaneous Approach
+079L3ZX	1	Drainage of Cisterna Chyli, Percutaneous Approach, Diagnostic
+079L3ZZ	1	Drainage of Cisterna Chyli, Percutaneous Approach
+079L40Z	1	Drainage of Cisterna Chyli with Drainage Device, Percutaneous Endoscopic Approach
+079L4ZX	1	Drainage of Cisterna Chyli, Percutaneous Endoscopic Approach, Diagnostic
+079L4ZZ	1	Drainage of Cisterna Chyli, Percutaneous Endoscopic Approach
+079L80Z	1	Drainage of Cisterna Chyli with Drainage Device, Via Natural or Artificial Opening Endoscopic
+079L8ZX	1	Drainage of Cisterna Chyli, Via Natural or Artificial Opening Endoscopic Approach, Diagnostic
+079L8ZZ	1	Drainage of Cisterna Chyli, Via Natural or Artificial Opening Endoscopic
+079M00Z	1	Drainage of Thymus with Drainage Device, Open Approach
+079M0ZX	1	Drainage of Thymus, Open Approach, Diagnostic
+079M0ZZ	1	Drainage of Thymus, Open Approach
+079M30Z	1	Drainage of Thymus with Drainage Device, Percutaneous Approach
+079M3ZX	1	Drainage of Thymus, Percutaneous Approach, Diagnostic
+079M3ZZ	1	Drainage of Thymus, Percutaneous Approach
+079M40Z	1	Drainage of Thymus with Drainage Device, Percutaneous Endoscopic Approach
+079M4ZX	1	Drainage of Thymus, Percutaneous Endoscopic Approach, Diagnostic
+079M4ZZ	1	Drainage of Thymus, Percutaneous Endoscopic Approach
+079P00Z	1	Drainage of Spleen with Drainage Device, Open Approach
+079P0ZX	1	Drainage of Spleen, Open Approach, Diagnostic
+079P0ZZ	1	Drainage of Spleen, Open Approach
+079P30Z	1	Drainage of Spleen with Drainage Device, Percutaneous Approach
+079P3ZX	1	Drainage of Spleen, Percutaneous Approach, Diagnostic
+079P3ZZ	1	Drainage of Spleen, Percutaneous Approach
+079P40Z	1	Drainage of Spleen with Drainage Device, Percutaneous Endoscopic Approach
+079P4ZX	1	Drainage of Spleen, Percutaneous Endoscopic Approach, Diagnostic
+079P4ZZ	1	Drainage of Spleen, Percutaneous Endoscopic Approach
+079T00Z	1	Drainage of Bone Marrow with Drainage Device, Open Approach
+079T0ZX	1	Drainage of Bone Marrow, Open Approach, Diagnostic
+079T0ZZ	1	Drainage of Bone Marrow, Open Approach
+079T30Z	1	Drainage of Bone Marrow with Drainage Device, Percutaneous Approach
+079T3ZX	1	Drainage of Bone Marrow, Percutaneous Approach, Diagnostic
+079T3ZZ	1	Drainage of Bone Marrow, Percutaneous Approach
+079T40Z	1	Drainage of Bone Marrow with Drainage Device, Percutaneous Endoscopic Approach
+079T4ZX	1	Drainage of Bone Marrow, Percutaneous Endoscopic Approach, Diagnostic
+079T4ZZ	1	Drainage of Bone Marrow, Percutaneous Endoscopic Approach
+07B	0	Lymphatic and Hemic Systems, Excision
+07B00ZX	1	Excision of Head Lymphatic, Open Approach, Diagnostic
+07B00ZZ	1	Excision of Head Lymphatic, Open Approach
+07B03ZX	1	Excision of Head Lymphatic, Percutaneous Approach, Diagnostic
+07B03ZZ	1	Excision of Head Lymphatic, Percutaneous Approach
+07B04ZX	1	Excision of Head Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B04ZZ	1	Excision of Head Lymphatic, Percutaneous Endoscopic Approach
+07B10ZX	1	Excision of Right Neck Lymphatic, Open Approach, Diagnostic
+07B10ZZ	1	Excision of Right Neck Lymphatic, Open Approach
+07B13ZX	1	Excision of Right Neck Lymphatic, Percutaneous Approach, Diagnostic
+07B13ZZ	1	Excision of Right Neck Lymphatic, Percutaneous Approach
+07B14ZX	1	Excision of Right Neck Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B14ZZ	1	Excision of Right Neck Lymphatic, Percutaneous Endoscopic Approach
+07B20ZX	1	Excision of Left Neck Lymphatic, Open Approach, Diagnostic
+07B20ZZ	1	Excision of Left Neck Lymphatic, Open Approach
+07B23ZX	1	Excision of Left Neck Lymphatic, Percutaneous Approach, Diagnostic
+07B23ZZ	1	Excision of Left Neck Lymphatic, Percutaneous Approach
+07B24ZX	1	Excision of Left Neck Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B24ZZ	1	Excision of Left Neck Lymphatic, Percutaneous Endoscopic Approach
+07B30ZX	1	Excision of Right Upper Extremity Lymphatic, Open Approach, Diagnostic
+07B30ZZ	1	Excision of Right Upper Extremity Lymphatic, Open Approach
+07B33ZX	1	Excision of Right Upper Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07B33ZZ	1	Excision of Right Upper Extremity Lymphatic, Percutaneous Approach
+07B34ZX	1	Excision of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B34ZZ	1	Excision of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07B40ZX	1	Excision of Left Upper Extremity Lymphatic, Open Approach, Diagnostic
+07B40ZZ	1	Excision of Left Upper Extremity Lymphatic, Open Approach
+07B43ZX	1	Excision of Left Upper Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07B43ZZ	1	Excision of Left Upper Extremity Lymphatic, Percutaneous Approach
+07B44ZX	1	Excision of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B44ZZ	1	Excision of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07B50ZX	1	Excision of Right Axillary Lymphatic, Open Approach, Diagnostic
+07B50ZZ	1	Excision of Right Axillary Lymphatic, Open Approach
+07B53ZX	1	Excision of Right Axillary Lymphatic, Percutaneous Approach, Diagnostic
+07B53ZZ	1	Excision of Right Axillary Lymphatic, Percutaneous Approach
+07B54ZX	1	Excision of Right Axillary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B54ZZ	1	Excision of Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+07B60ZX	1	Excision of Left Axillary Lymphatic, Open Approach, Diagnostic
+07B60ZZ	1	Excision of Left Axillary Lymphatic, Open Approach
+07B63ZX	1	Excision of Left Axillary Lymphatic, Percutaneous Approach, Diagnostic
+07B63ZZ	1	Excision of Left Axillary Lymphatic, Percutaneous Approach
+07B64ZX	1	Excision of Left Axillary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B64ZZ	1	Excision of Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+07B70ZX	1	Excision of Thorax Lymphatic, Open Approach, Diagnostic
+07B70ZZ	1	Excision of Thorax Lymphatic, Open Approach
+07B73ZX	1	Excision of Thorax Lymphatic, Percutaneous Approach, Diagnostic
+07B73ZZ	1	Excision of Thorax Lymphatic, Percutaneous Approach
+07B74ZX	1	Excision of Thorax Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B74ZZ	1	Excision of Thorax Lymphatic, Percutaneous Endoscopic Approach
+07B80ZX	1	Excision of Right Internal Mammary Lymphatic, Open Approach, Diagnostic
+07B80ZZ	1	Excision of Right Internal Mammary Lymphatic, Open Approach
+07B83ZX	1	Excision of Right Internal Mammary Lymphatic, Percutaneous Approach, Diagnostic
+07B83ZZ	1	Excision of Right Internal Mammary Lymphatic, Percutaneous Approach
+07B84ZX	1	Excision of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B84ZZ	1	Excision of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07B90ZX	1	Excision of Left Internal Mammary Lymphatic, Open Approach, Diagnostic
+07B90ZZ	1	Excision of Left Internal Mammary Lymphatic, Open Approach
+07B93ZX	1	Excision of Left Internal Mammary Lymphatic, Percutaneous Approach, Diagnostic
+07B93ZZ	1	Excision of Left Internal Mammary Lymphatic, Percutaneous Approach
+07B94ZX	1	Excision of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07B94ZZ	1	Excision of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07BB0ZX	1	Excision of Mesenteric Lymphatic, Open Approach, Diagnostic
+07BB0ZZ	1	Excision of Mesenteric Lymphatic, Open Approach
+07BB3ZX	1	Excision of Mesenteric Lymphatic, Percutaneous Approach, Diagnostic
+07BB3ZZ	1	Excision of Mesenteric Lymphatic, Percutaneous Approach
+07BB4ZX	1	Excision of Mesenteric Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07BB4ZZ	1	Excision of Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+07BC0ZX	1	Excision of Pelvis Lymphatic, Open Approach, Diagnostic
+07BC0ZZ	1	Excision of Pelvis Lymphatic, Open Approach
+07BC3ZX	1	Excision of Pelvis Lymphatic, Percutaneous Approach, Diagnostic
+07BC3ZZ	1	Excision of Pelvis Lymphatic, Percutaneous Approach
+07BC4ZX	1	Excision of Pelvis Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07BC4ZZ	1	Excision of Pelvis Lymphatic, Percutaneous Endoscopic Approach
+07BD0ZX	1	Excision of Aortic Lymphatic, Open Approach, Diagnostic
+07BD0ZZ	1	Excision of Aortic Lymphatic, Open Approach
+07BD3ZX	1	Excision of Aortic Lymphatic, Percutaneous Approach, Diagnostic
+07BD3ZZ	1	Excision of Aortic Lymphatic, Percutaneous Approach
+07BD4ZX	1	Excision of Aortic Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07BD4ZZ	1	Excision of Aortic Lymphatic, Percutaneous Endoscopic Approach
+07BF0ZX	1	Excision of Right Lower Extremity Lymphatic, Open Approach, Diagnostic
+07BF0ZZ	1	Excision of Right Lower Extremity Lymphatic, Open Approach
+07BF3ZX	1	Excision of Right Lower Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07BF3ZZ	1	Excision of Right Lower Extremity Lymphatic, Percutaneous Approach
+07BF4ZX	1	Excision of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07BF4ZZ	1	Excision of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07BG0ZX	1	Excision of Left Lower Extremity Lymphatic, Open Approach, Diagnostic
+07BG0ZZ	1	Excision of Left Lower Extremity Lymphatic, Open Approach
+07BG3ZX	1	Excision of Left Lower Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07BG3ZZ	1	Excision of Left Lower Extremity Lymphatic, Percutaneous Approach
+07BG4ZX	1	Excision of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07BG4ZZ	1	Excision of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07BH0ZX	1	Excision of Right Inguinal Lymphatic, Open Approach, Diagnostic
+07BH0ZZ	1	Excision of Right Inguinal Lymphatic, Open Approach
+07BH3ZX	1	Excision of Right Inguinal Lymphatic, Percutaneous Approach, Diagnostic
+07BH3ZZ	1	Excision of Right Inguinal Lymphatic, Percutaneous Approach
+07BH4ZX	1	Excision of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07BH4ZZ	1	Excision of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07BJ0ZX	1	Excision of Left Inguinal Lymphatic, Open Approach, Diagnostic
+07BJ0ZZ	1	Excision of Left Inguinal Lymphatic, Open Approach
+07BJ3ZX	1	Excision of Left Inguinal Lymphatic, Percutaneous Approach, Diagnostic
+07BJ3ZZ	1	Excision of Left Inguinal Lymphatic, Percutaneous Approach
+07BJ4ZX	1	Excision of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07BJ4ZZ	1	Excision of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07BK0ZX	1	Excision of Thoracic Duct, Open Approach, Diagnostic
+07BK0ZZ	1	Excision of Thoracic Duct, Open Approach
+07BK3ZX	1	Excision of Thoracic Duct, Percutaneous Approach, Diagnostic
+07BK3ZZ	1	Excision of Thoracic Duct, Percutaneous Approach
+07BK4ZX	1	Excision of Thoracic Duct, Percutaneous Endoscopic Approach, Diagnostic
+07BK4ZZ	1	Excision of Thoracic Duct, Percutaneous Endoscopic Approach
+07BL0ZX	1	Excision of Cisterna Chyli, Open Approach, Diagnostic
+07BL0ZZ	1	Excision of Cisterna Chyli, Open Approach
+07BL3ZX	1	Excision of Cisterna Chyli, Percutaneous Approach, Diagnostic
+07BL3ZZ	1	Excision of Cisterna Chyli, Percutaneous Approach
+07BL4ZX	1	Excision of Cisterna Chyli, Percutaneous Endoscopic Approach, Diagnostic
+07BL4ZZ	1	Excision of Cisterna Chyli, Percutaneous Endoscopic Approach
+07BM0ZX	1	Excision of Thymus, Open Approach, Diagnostic
+07BM0ZZ	1	Excision of Thymus, Open Approach
+07BM3ZX	1	Excision of Thymus, Percutaneous Approach, Diagnostic
+07BM3ZZ	1	Excision of Thymus, Percutaneous Approach
+07BM4ZX	1	Excision of Thymus, Percutaneous Endoscopic Approach, Diagnostic
+07BM4ZZ	1	Excision of Thymus, Percutaneous Endoscopic Approach
+07BP0ZX	1	Excision of Spleen, Open Approach, Diagnostic
+07BP0ZZ	1	Excision of Spleen, Open Approach
+07BP3ZX	1	Excision of Spleen, Percutaneous Approach, Diagnostic
+07BP3ZZ	1	Excision of Spleen, Percutaneous Approach
+07BP4ZX	1	Excision of Spleen, Percutaneous Endoscopic Approach, Diagnostic
+07BP4ZZ	1	Excision of Spleen, Percutaneous Endoscopic Approach
+07C	0	Lymphatic and Hemic Systems, Extirpation
+07C00ZZ	1	Extirpation of Matter from Head Lymphatic, Open Approach
+07C03ZZ	1	Extirpation of Matter from Head Lymphatic, Percutaneous Approach
+07C04ZZ	1	Extirpation of Matter from Head Lymphatic, Percutaneous Endoscopic Approach
+07C10ZZ	1	Extirpation of Matter from Right Neck Lymphatic, Open Approach
+07C13ZZ	1	Extirpation of Matter from Right Neck Lymphatic, Percutaneous Approach
+07C14ZZ	1	Extirpation of Matter from Right Neck Lymphatic, Percutaneous Endoscopic Approach
+07C20ZZ	1	Extirpation of Matter from Left Neck Lymphatic, Open Approach
+07C23ZZ	1	Extirpation of Matter from Left Neck Lymphatic, Percutaneous Approach
+07C24ZZ	1	Extirpation of Matter from Left Neck Lymphatic, Percutaneous Endoscopic Approach
+07C30ZZ	1	Extirpation of Matter from Right Upper Extremity Lymphatic, Open Approach
+07C33ZZ	1	Extirpation of Matter from Right Upper Extremity Lymphatic, Percutaneous Approach
+07C34ZZ	1	Extirpation of Matter from Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07C40ZZ	1	Extirpation of Matter from Left Upper Extremity Lymphatic, Open Approach
+07C43ZZ	1	Extirpation of Matter from Left Upper Extremity Lymphatic, Percutaneous Approach
+07C44ZZ	1	Extirpation of Matter from Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07C50ZZ	1	Extirpation of Matter from Right Axillary Lymphatic, Open Approach
+07C53ZZ	1	Extirpation of Matter from Right Axillary Lymphatic, Percutaneous Approach
+07C54ZZ	1	Extirpation of Matter from Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+07C60ZZ	1	Extirpation of Matter from Left Axillary Lymphatic, Open Approach
+07C63ZZ	1	Extirpation of Matter from Left Axillary Lymphatic, Percutaneous Approach
+07C64ZZ	1	Extirpation of Matter from Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+07C70ZZ	1	Extirpation of Matter from Thorax Lymphatic, Open Approach
+07C73ZZ	1	Extirpation of Matter from Thorax Lymphatic, Percutaneous Approach
+07C74ZZ	1	Extirpation of Matter from Thorax Lymphatic, Percutaneous Endoscopic Approach
+07C80ZZ	1	Extirpation of Matter from Right Internal Mammary Lymphatic, Open Approach
+07C83ZZ	1	Extirpation of Matter from Right Internal Mammary Lymphatic, Percutaneous Approach
+07C84ZZ	1	Extirpation of Matter from Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07C90ZZ	1	Extirpation of Matter from Left Internal Mammary Lymphatic, Open Approach
+07C93ZZ	1	Extirpation of Matter from Left Internal Mammary Lymphatic, Percutaneous Approach
+07C94ZZ	1	Extirpation of Matter from Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07CB0ZZ	1	Extirpation of Matter from Mesenteric Lymphatic, Open Approach
+07CB3ZZ	1	Extirpation of Matter from Mesenteric Lymphatic, Percutaneous Approach
+07CB4ZZ	1	Extirpation of Matter from Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+07CC0ZZ	1	Extirpation of Matter from Pelvis Lymphatic, Open Approach
+07CC3ZZ	1	Extirpation of Matter from Pelvis Lymphatic, Percutaneous Approach
+07CC4ZZ	1	Extirpation of Matter from Pelvis Lymphatic, Percutaneous Endoscopic Approach
+07CD0ZZ	1	Extirpation of Matter from Aortic Lymphatic, Open Approach
+07CD3ZZ	1	Extirpation of Matter from Aortic Lymphatic, Percutaneous Approach
+07CD4ZZ	1	Extirpation of Matter from Aortic Lymphatic, Percutaneous Endoscopic Approach
+07CF0ZZ	1	Extirpation of Matter from Right Lower Extremity Lymphatic, Open Approach
+07CF3ZZ	1	Extirpation of Matter from Right Lower Extremity Lymphatic, Percutaneous Approach
+07CF4ZZ	1	Extirpation of Matter from Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07CG0ZZ	1	Extirpation of Matter from Left Lower Extremity Lymphatic, Open Approach
+07CG3ZZ	1	Extirpation of Matter from Left Lower Extremity Lymphatic, Percutaneous Approach
+07CG4ZZ	1	Extirpation of Matter from Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07CH0ZZ	1	Extirpation of Matter from Right Inguinal Lymphatic, Open Approach
+07CH3ZZ	1	Extirpation of Matter from Right Inguinal Lymphatic, Percutaneous Approach
+07CH4ZZ	1	Extirpation of Matter from Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07CJ0ZZ	1	Extirpation of Matter from Left Inguinal Lymphatic, Open Approach
+07CJ3ZZ	1	Extirpation of Matter from Left Inguinal Lymphatic, Percutaneous Approach
+07CJ4ZZ	1	Extirpation of Matter from Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07CK0ZZ	1	Extirpation of Matter from Thoracic Duct, Open Approach
+07CK3ZZ	1	Extirpation of Matter from Thoracic Duct, Percutaneous Approach
+07CK4ZZ	1	Extirpation of Matter from Thoracic Duct, Percutaneous Endoscopic Approach
+07CL0ZZ	1	Extirpation of Matter from Cisterna Chyli, Open Approach
+07CL3ZZ	1	Extirpation of Matter from Cisterna Chyli, Percutaneous Approach
+07CL4ZZ	1	Extirpation of Matter from Cisterna Chyli, Percutaneous Endoscopic Approach
+07CM0ZZ	1	Extirpation of Matter from Thymus, Open Approach
+07CM3ZZ	1	Extirpation of Matter from Thymus, Percutaneous Approach
+07CM4ZZ	1	Extirpation of Matter from Thymus, Percutaneous Endoscopic Approach
+07CP0ZZ	1	Extirpation of Matter from Spleen, Open Approach
+07CP3ZZ	1	Extirpation of Matter from Spleen, Percutaneous Approach
+07CP4ZZ	1	Extirpation of Matter from Spleen, Percutaneous Endoscopic Approach
+07D	0	Lymphatic and Hemic Systems, Extraction
+07D03ZX	1	Extraction of Head Lymphatic, Percutaneous Approach, Diagnostic
+07D04ZX	1	Extraction of Head Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D08ZX	1	Extraction of Head Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D13ZX	1	Extraction of Right Neck Lymphatic, Percutaneous Approach, Diagnostic
+07D14ZX	1	Extraction of Right Neck Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D18ZX	1	Extraction of Right Neck Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D23ZX	1	Extraction of Left Neck Lymphatic, Percutaneous Approach, Diagnostic
+07D24ZX	1	Extraction of Left Neck Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D28ZX	1	Extraction of Left Neck Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D33ZX	1	Extraction of Right Upper Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07D34ZX	1	Extraction of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D38ZX	1	Extraction of Right Upper Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D43ZX	1	Extraction of Left Upper Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07D44ZX	1	Extraction of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D48ZX	1	Extraction of Left Upper Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D53ZX	1	Extraction of Right Axillary Lymphatic, Percutaneous Approach, Diagnostic
+07D54ZX	1	Extraction of Right Axillary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D58ZX	1	Extraction of Right Axillary Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D63ZX	1	Extraction of Left Axillary Lymphatic, Percutaneous Approach, Diagnostic
+07D64ZX	1	Extraction of Left Axillary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D68ZX	1	Extraction of Left Axillary Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D73ZX	1	Extraction of Thorax Lymphatic, Percutaneous Approach, Diagnostic
+07D74ZX	1	Extraction of Thorax Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D78ZX	1	Extraction of Thorax Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D83ZX	1	Extraction of Right Internal Mammary Lymphatic, Percutaneous Approach, Diagnostic
+07D84ZX	1	Extraction of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D88ZX	1	Extraction of Right Internal Mammary Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07D93ZX	1	Extraction of Left Internal Mammary Lymphatic, Percutaneous Approach, Diagnostic
+07D94ZX	1	Extraction of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07D98ZX	1	Extraction of Left Internal Mammary Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DB3ZX	1	Extraction of Mesenteric Lymphatic, Percutaneous Approach, Diagnostic
+07DB4ZX	1	Extraction of Mesenteric Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07DB8ZX	1	Extraction of Mesenteric Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DC3ZX	1	Extraction of Pelvis Lymphatic, Percutaneous Approach, Diagnostic
+07DC4ZX	1	Extraction of Pelvis Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07DC8ZX	1	Extraction of Pelvis Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DD3ZX	1	Extraction of Aortic Lymphatic, Percutaneous Approach, Diagnostic
+07DD4ZX	1	Extraction of Aortic Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07DD8ZX	1	Extraction of Aortic Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DF3ZX	1	Extraction of Right Lower Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07DF4ZX	1	Extraction of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07DF8ZX	1	Extraction of Right Lower Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DG3ZX	1	Extraction of Left Lower Extremity Lymphatic, Percutaneous Approach, Diagnostic
+07DG4ZX	1	Extraction of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07DG8ZX	1	Extraction of Left Lower Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DH3ZX	1	Extraction of Right Inguinal Lymphatic, Percutaneous Approach, Diagnostic
+07DH4ZX	1	Extraction of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07DH8ZX	1	Extraction of Right Inguinal Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DJ3ZX	1	Extraction of Left Inguinal Lymphatic, Percutaneous Approach, Diagnostic
+07DJ4ZX	1	Extraction of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach, Diagnostic
+07DJ8ZX	1	Extraction of Left Inguinal Lymphatic, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DK3ZX	1	Extraction of Thoracic Duct, Percutaneous Approach, Diagnostic
+07DK4ZX	1	Extraction of Thoracic Duct, Percutaneous Endoscopic Approach, Diagnostic
+07DK8ZX	1	Extraction of Thoracic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DL3ZX	1	Extraction of Cisterna Chyli, Percutaneous Approach, Diagnostic
+07DL4ZX	1	Extraction of Cisterna Chyli, Percutaneous Endoscopic Approach, Diagnostic
+07DL8ZX	1	Extraction of Cisterna Chyli, Via Natural or Artificial Opening Endoscopic, Diagnostic
+07DM3ZX	1	Extraction of Thymus, Percutaneous Approach, Diagnostic
+07DM4ZX	1	Extraction of Thymus, Percutaneous Endoscopic Approach, Diagnostic
+07DP3ZX	1	Extraction of Spleen, Percutaneous Approach, Diagnostic
+07DP4ZX	1	Extraction of Spleen, Percutaneous Endoscopic Approach, Diagnostic
+07DQ0ZX	1	Extraction of Sternum Bone Marrow, Open Approach, Diagnostic
+07DQ0ZZ	1	Extraction of Sternum Bone Marrow, Open Approach
+07DQ3ZX	1	Extraction of Sternum Bone Marrow, Percutaneous Approach, Diagnostic
+07DQ3ZZ	1	Extraction of Sternum Bone Marrow, Percutaneous Approach
+07DR0ZX	1	Extraction of Iliac Bone Marrow, Open Approach, Diagnostic
+07DR0ZZ	1	Extraction of Iliac Bone Marrow, Open Approach
+07DR3ZX	1	Extraction of Iliac Bone Marrow, Percutaneous Approach, Diagnostic
+07DR3ZZ	1	Extraction of Iliac Bone Marrow, Percutaneous Approach
+07DS0ZX	1	Extraction of Vertebral Bone Marrow, Open Approach, Diagnostic
+07DS0ZZ	1	Extraction of Vertebral Bone Marrow, Open Approach
+07DS3ZX	1	Extraction of Vertebral Bone Marrow, Percutaneous Approach, Diagnostic
+07DS3ZZ	1	Extraction of Vertebral Bone Marrow, Percutaneous Approach
+07DT0ZX	1	Extraction of Bone Marrow, Open Approach, Diagnostic
+07DT0ZZ	1	Extraction of Bone Marrow, Open Approach
+07DT3ZX	1	Extraction of Bone Marrow, Percutaneous Approach, Diagnostic
+07DT3ZZ	1	Extraction of Bone Marrow, Percutaneous Approach
+07H	0	Lymphatic and Hemic Systems, Insertion
+07HK01Z	1	Insertion of Radioactive Element into Thoracic Duct, Open Approach
+07HK03Z	1	Insertion of Infusion Device into Thoracic Duct, Open Approach
+07HK0YZ	1	Insertion of Other Device into Thoracic Duct, Open Approach
+07HK31Z	1	Insertion of Radioactive Element into Thoracic Duct, Percutaneous Approach
+07HK33Z	1	Insertion of Infusion Device into Thoracic Duct, Percutaneous Approach
+07HK3YZ	1	Insertion of Other Device into Thoracic Duct, Percutaneous Approach
+07HK41Z	1	Insertion of Radioactive Element into Thoracic Duct, Percutaneous Endoscopic Approach
+07HK43Z	1	Insertion of Infusion Device into Thoracic Duct, Percutaneous Endoscopic Approach
+07HK4YZ	1	Insertion of Other Device into Thoracic Duct, Percutaneous Endoscopic Approach
+07HL01Z	1	Insertion of Radioactive Element into Cisterna Chyli, Open Approach
+07HL03Z	1	Insertion of Infusion Device into Cisterna Chyli, Open Approach
+07HL0YZ	1	Insertion of Other Device into Cisterna Chyli, Open Approach
+07HL31Z	1	Insertion of Radioactive Element into Cisterna Chyli, Percutaneous Approach
+07HL33Z	1	Insertion of Infusion Device into Cisterna Chyli, Percutaneous Approach
+07HL3YZ	1	Insertion of Other Device into Cisterna Chyli, Percutaneous Approach
+07HL41Z	1	Insertion of Radioactive Element into Cisterna Chyli, Percutaneous Endoscopic Approach
+07HL43Z	1	Insertion of Infusion Device into Cisterna Chyli, Percutaneous Endoscopic Approach
+07HL4YZ	1	Insertion of Other Device into Cisterna Chyli, Percutaneous Endoscopic Approach
+07HM01Z	1	Insertion of Radioactive Element into Thymus, Open Approach
+07HM03Z	1	Insertion of Infusion Device into Thymus, Open Approach
+07HM0YZ	1	Insertion of Other Device into Thymus, Open Approach
+07HM31Z	1	Insertion of Radioactive Element into Thymus, Percutaneous Approach
+07HM33Z	1	Insertion of Infusion Device into Thymus, Percutaneous Approach
+07HM3YZ	1	Insertion of Other Device into Thymus, Percutaneous Approach
+07HM41Z	1	Insertion of Radioactive Element into Thymus, Percutaneous Endoscopic Approach
+07HM43Z	1	Insertion of Infusion Device into Thymus, Percutaneous Endoscopic Approach
+07HM4YZ	1	Insertion of Other Device into Thymus, Percutaneous Endoscopic Approach
+07HN01Z	1	Insertion of Radioactive Element into Lymphatic, Open Approach
+07HN03Z	1	Insertion of Infusion Device into Lymphatic, Open Approach
+07HN0YZ	1	Insertion of Other Device into Lymphatic, Open Approach
+07HN31Z	1	Insertion of Radioactive Element into Lymphatic, Percutaneous Approach
+07HN33Z	1	Insertion of Infusion Device into Lymphatic, Percutaneous Approach
+07HN3YZ	1	Insertion of Other Device into Lymphatic, Percutaneous Approach
+07HN41Z	1	Insertion of Radioactive Element into Lymphatic, Percutaneous Endoscopic Approach
+07HN43Z	1	Insertion of Infusion Device into Lymphatic, Percutaneous Endoscopic Approach
+07HN4YZ	1	Insertion of Other Device into Lymphatic, Percutaneous Endoscopic Approach
+07HP01Z	1	Insertion of Radioactive Element into Spleen, Open Approach
+07HP03Z	1	Insertion of Infusion Device into Spleen, Open Approach
+07HP0YZ	1	Insertion of Other Device into Spleen, Open Approach
+07HP31Z	1	Insertion of Radioactive Element into Spleen, Percutaneous Approach
+07HP33Z	1	Insertion of Infusion Device into Spleen, Percutaneous Approach
+07HP3YZ	1	Insertion of Other Device into Spleen, Percutaneous Approach
+07HP41Z	1	Insertion of Radioactive Element into Spleen, Percutaneous Endoscopic Approach
+07HP43Z	1	Insertion of Infusion Device into Spleen, Percutaneous Endoscopic Approach
+07HP4YZ	1	Insertion of Other Device into Spleen, Percutaneous Endoscopic Approach
+07HT01Z	1	Insertion of Radioactive Element into Bone Marrow, Open Approach
+07HT03Z	1	Insertion of Infusion Device into Bone Marrow, Open Approach
+07HT0YZ	1	Insertion of Other Device into Bone Marrow, Open Approach
+07HT31Z	1	Insertion of Radioactive Element into Bone Marrow, Percutaneous Approach
+07HT33Z	1	Insertion of Infusion Device into Bone Marrow, Percutaneous Approach
+07HT3YZ	1	Insertion of Other Device into Bone Marrow, Percutaneous Approach
+07HT41Z	1	Insertion of Radioactive Element into Bone Marrow, Percutaneous Endoscopic Approach
+07HT43Z	1	Insertion of Infusion Device into Bone Marrow, Percutaneous Endoscopic Approach
+07HT4YZ	1	Insertion of Other Device into Bone Marrow, Percutaneous Endoscopic Approach
+07J	0	Lymphatic and Hemic Systems, Inspection
+07JK0ZZ	1	Inspection of Thoracic Duct, Open Approach
+07JK3ZZ	1	Inspection of Thoracic Duct, Percutaneous Approach
+07JK4ZZ	1	Inspection of Thoracic Duct, Percutaneous Endoscopic Approach
+07JL0ZZ	1	Inspection of Cisterna Chyli, Open Approach
+07JL3ZZ	1	Inspection of Cisterna Chyli, Percutaneous Approach
+07JL4ZZ	1	Inspection of Cisterna Chyli, Percutaneous Endoscopic Approach
+07JM0ZZ	1	Inspection of Thymus, Open Approach
+07JM3ZZ	1	Inspection of Thymus, Percutaneous Approach
+07JM4ZZ	1	Inspection of Thymus, Percutaneous Endoscopic Approach
+07JN0ZZ	1	Inspection of Lymphatic, Open Approach
+07JN3ZZ	1	Inspection of Lymphatic, Percutaneous Approach
+07JN4ZZ	1	Inspection of Lymphatic, Percutaneous Endoscopic Approach
+07JN8ZZ	1	Inspection of Lymphatic, Via Natural or Artificial Opening Endoscopic
+07JNXZZ	1	Inspection of Lymphatic, External Approach
+07JP0ZZ	1	Inspection of Spleen, Open Approach
+07JP3ZZ	1	Inspection of Spleen, Percutaneous Approach
+07JP4ZZ	1	Inspection of Spleen, Percutaneous Endoscopic Approach
+07JPXZZ	1	Inspection of Spleen, External Approach
+07JT0ZZ	1	Inspection of Bone Marrow, Open Approach
+07JT3ZZ	1	Inspection of Bone Marrow, Percutaneous Approach
+07JT4ZZ	1	Inspection of Bone Marrow, Percutaneous Endoscopic Approach
+07L	0	Lymphatic and Hemic Systems, Occlusion
+07L00CZ	1	Occlusion of Head Lymphatic with Extraluminal Device, Open Approach
+07L00DZ	1	Occlusion of Head Lymphatic with Intraluminal Device, Open Approach
+07L00ZZ	1	Occlusion of Head Lymphatic, Open Approach
+07L03CZ	1	Occlusion of Head Lymphatic with Extraluminal Device, Percutaneous Approach
+07L03DZ	1	Occlusion of Head Lymphatic with Intraluminal Device, Percutaneous Approach
+07L03ZZ	1	Occlusion of Head Lymphatic, Percutaneous Approach
+07L04CZ	1	Occlusion of Head Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L04DZ	1	Occlusion of Head Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L04ZZ	1	Occlusion of Head Lymphatic, Percutaneous Endoscopic Approach
+07L10CZ	1	Occlusion of Right Neck Lymphatic with Extraluminal Device, Open Approach
+07L10DZ	1	Occlusion of Right Neck Lymphatic with Intraluminal Device, Open Approach
+07L10ZZ	1	Occlusion of Right Neck Lymphatic, Open Approach
+07L13CZ	1	Occlusion of Right Neck Lymphatic with Extraluminal Device, Percutaneous Approach
+07L13DZ	1	Occlusion of Right Neck Lymphatic with Intraluminal Device, Percutaneous Approach
+07L13ZZ	1	Occlusion of Right Neck Lymphatic, Percutaneous Approach
+07L14CZ	1	Occlusion of Right Neck Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L14DZ	1	Occlusion of Right Neck Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L14ZZ	1	Occlusion of Right Neck Lymphatic, Percutaneous Endoscopic Approach
+07L20CZ	1	Occlusion of Left Neck Lymphatic with Extraluminal Device, Open Approach
+07L20DZ	1	Occlusion of Left Neck Lymphatic with Intraluminal Device, Open Approach
+07L20ZZ	1	Occlusion of Left Neck Lymphatic, Open Approach
+07L23CZ	1	Occlusion of Left Neck Lymphatic with Extraluminal Device, Percutaneous Approach
+07L23DZ	1	Occlusion of Left Neck Lymphatic with Intraluminal Device, Percutaneous Approach
+07L23ZZ	1	Occlusion of Left Neck Lymphatic, Percutaneous Approach
+07L24CZ	1	Occlusion of Left Neck Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L24DZ	1	Occlusion of Left Neck Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L24ZZ	1	Occlusion of Left Neck Lymphatic, Percutaneous Endoscopic Approach
+07L30CZ	1	Occlusion of Right Upper Extremity Lymphatic with Extraluminal Device, Open Approach
+07L30DZ	1	Occlusion of Right Upper Extremity Lymphatic with Intraluminal Device, Open Approach
+07L30ZZ	1	Occlusion of Right Upper Extremity Lymphatic, Open Approach
+07L33CZ	1	Occlusion of Right Upper Extremity Lymphatic with Extraluminal Device, Percutaneous Approach
+07L33DZ	1	Occlusion of Right Upper Extremity Lymphatic with Intraluminal Device, Percutaneous Approach
+07L33ZZ	1	Occlusion of Right Upper Extremity Lymphatic, Percutaneous Approach
+07L34CZ	1	Occlusion of Right Upper Extremity Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L34DZ	1	Occlusion of Right Upper Extremity Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L34ZZ	1	Occlusion of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07L40CZ	1	Occlusion of Left Upper Extremity Lymphatic with Extraluminal Device, Open Approach
+07L40DZ	1	Occlusion of Left Upper Extremity Lymphatic with Intraluminal Device, Open Approach
+07L40ZZ	1	Occlusion of Left Upper Extremity Lymphatic, Open Approach
+07L43CZ	1	Occlusion of Left Upper Extremity Lymphatic with Extraluminal Device, Percutaneous Approach
+07L43DZ	1	Occlusion of Left Upper Extremity Lymphatic with Intraluminal Device, Percutaneous Approach
+07L43ZZ	1	Occlusion of Left Upper Extremity Lymphatic, Percutaneous Approach
+07L44CZ	1	Occlusion of Left Upper Extremity Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L44DZ	1	Occlusion of Left Upper Extremity Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L44ZZ	1	Occlusion of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07L50CZ	1	Occlusion of Right Axillary Lymphatic with Extraluminal Device, Open Approach
+07L50DZ	1	Occlusion of Right Axillary Lymphatic with Intraluminal Device, Open Approach
+07L50ZZ	1	Occlusion of Right Axillary Lymphatic, Open Approach
+07L53CZ	1	Occlusion of Right Axillary Lymphatic with Extraluminal Device, Percutaneous Approach
+07L53DZ	1	Occlusion of Right Axillary Lymphatic with Intraluminal Device, Percutaneous Approach
+07L53ZZ	1	Occlusion of Right Axillary Lymphatic, Percutaneous Approach
+07L54CZ	1	Occlusion of Right Axillary Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L54DZ	1	Occlusion of Right Axillary Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L54ZZ	1	Occlusion of Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+07L60CZ	1	Occlusion of Left Axillary Lymphatic with Extraluminal Device, Open Approach
+07L60DZ	1	Occlusion of Left Axillary Lymphatic with Intraluminal Device, Open Approach
+07L60ZZ	1	Occlusion of Left Axillary Lymphatic, Open Approach
+07L63CZ	1	Occlusion of Left Axillary Lymphatic with Extraluminal Device, Percutaneous Approach
+07L63DZ	1	Occlusion of Left Axillary Lymphatic with Intraluminal Device, Percutaneous Approach
+07L63ZZ	1	Occlusion of Left Axillary Lymphatic, Percutaneous Approach
+07L64CZ	1	Occlusion of Left Axillary Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L64DZ	1	Occlusion of Left Axillary Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L64ZZ	1	Occlusion of Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+07L70CZ	1	Occlusion of Thorax Lymphatic with Extraluminal Device, Open Approach
+07L70DZ	1	Occlusion of Thorax Lymphatic with Intraluminal Device, Open Approach
+07L70ZZ	1	Occlusion of Thorax Lymphatic, Open Approach
+07L73CZ	1	Occlusion of Thorax Lymphatic with Extraluminal Device, Percutaneous Approach
+07L73DZ	1	Occlusion of Thorax Lymphatic with Intraluminal Device, Percutaneous Approach
+07L73ZZ	1	Occlusion of Thorax Lymphatic, Percutaneous Approach
+07L74CZ	1	Occlusion of Thorax Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L74DZ	1	Occlusion of Thorax Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L74ZZ	1	Occlusion of Thorax Lymphatic, Percutaneous Endoscopic Approach
+07L80CZ	1	Occlusion of Right Internal Mammary Lymphatic with Extraluminal Device, Open Approach
+07L80DZ	1	Occlusion of Right Internal Mammary Lymphatic with Intraluminal Device, Open Approach
+07L80ZZ	1	Occlusion of Right Internal Mammary Lymphatic, Open Approach
+07L83CZ	1	Occlusion of Right Internal Mammary Lymphatic with Extraluminal Device, Percutaneous Approach
+07L83DZ	1	Occlusion of Right Internal Mammary Lymphatic with Intraluminal Device, Percutaneous Approach
+07L83ZZ	1	Occlusion of Right Internal Mammary Lymphatic, Percutaneous Approach
+07L84CZ	1	Occlusion of Right Internal Mammary Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L84DZ	1	Occlusion of Right Internal Mammary Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L84ZZ	1	Occlusion of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07L90CZ	1	Occlusion of Left Internal Mammary Lymphatic with Extraluminal Device, Open Approach
+07L90DZ	1	Occlusion of Left Internal Mammary Lymphatic with Intraluminal Device, Open Approach
+07L90ZZ	1	Occlusion of Left Internal Mammary Lymphatic, Open Approach
+07L93CZ	1	Occlusion of Left Internal Mammary Lymphatic with Extraluminal Device, Percutaneous Approach
+07L93DZ	1	Occlusion of Left Internal Mammary Lymphatic with Intraluminal Device, Percutaneous Approach
+07L93ZZ	1	Occlusion of Left Internal Mammary Lymphatic, Percutaneous Approach
+07L94CZ	1	Occlusion of Left Internal Mammary Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07L94DZ	1	Occlusion of Left Internal Mammary Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07L94ZZ	1	Occlusion of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07LB0CZ	1	Occlusion of Mesenteric Lymphatic with Extraluminal Device, Open Approach
+07LB0DZ	1	Occlusion of Mesenteric Lymphatic with Intraluminal Device, Open Approach
+07LB0ZZ	1	Occlusion of Mesenteric Lymphatic, Open Approach
+07LB3CZ	1	Occlusion of Mesenteric Lymphatic with Extraluminal Device, Percutaneous Approach
+07LB3DZ	1	Occlusion of Mesenteric Lymphatic with Intraluminal Device, Percutaneous Approach
+07LB3ZZ	1	Occlusion of Mesenteric Lymphatic, Percutaneous Approach
+07LB4CZ	1	Occlusion of Mesenteric Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07LB4DZ	1	Occlusion of Mesenteric Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07LB4ZZ	1	Occlusion of Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+07LC0CZ	1	Occlusion of Pelvis Lymphatic with Extraluminal Device, Open Approach
+07LC0DZ	1	Occlusion of Pelvis Lymphatic with Intraluminal Device, Open Approach
+07LC0ZZ	1	Occlusion of Pelvis Lymphatic, Open Approach
+07LC3CZ	1	Occlusion of Pelvis Lymphatic with Extraluminal Device, Percutaneous Approach
+07LC3DZ	1	Occlusion of Pelvis Lymphatic with Intraluminal Device, Percutaneous Approach
+07LC3ZZ	1	Occlusion of Pelvis Lymphatic, Percutaneous Approach
+07LC4CZ	1	Occlusion of Pelvis Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07LC4DZ	1	Occlusion of Pelvis Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07LC4ZZ	1	Occlusion of Pelvis Lymphatic, Percutaneous Endoscopic Approach
+07LD0CZ	1	Occlusion of Aortic Lymphatic with Extraluminal Device, Open Approach
+07LD0DZ	1	Occlusion of Aortic Lymphatic with Intraluminal Device, Open Approach
+07LD0ZZ	1	Occlusion of Aortic Lymphatic, Open Approach
+07LD3CZ	1	Occlusion of Aortic Lymphatic with Extraluminal Device, Percutaneous Approach
+07LD3DZ	1	Occlusion of Aortic Lymphatic with Intraluminal Device, Percutaneous Approach
+07LD3ZZ	1	Occlusion of Aortic Lymphatic, Percutaneous Approach
+07LD4CZ	1	Occlusion of Aortic Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07LD4DZ	1	Occlusion of Aortic Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07LD4ZZ	1	Occlusion of Aortic Lymphatic, Percutaneous Endoscopic Approach
+07LF0CZ	1	Occlusion of Right Lower Extremity Lymphatic with Extraluminal Device, Open Approach
+07LF0DZ	1	Occlusion of Right Lower Extremity Lymphatic with Intraluminal Device, Open Approach
+07LF0ZZ	1	Occlusion of Right Lower Extremity Lymphatic, Open Approach
+07LF3CZ	1	Occlusion of Right Lower Extremity Lymphatic with Extraluminal Device, Percutaneous Approach
+07LF3DZ	1	Occlusion of Right Lower Extremity Lymphatic with Intraluminal Device, Percutaneous Approach
+07LF3ZZ	1	Occlusion of Right Lower Extremity Lymphatic, Percutaneous Approach
+07LF4CZ	1	Occlusion of Right Lower Extremity Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07LF4DZ	1	Occlusion of Right Lower Extremity Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07LF4ZZ	1	Occlusion of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07LG0CZ	1	Occlusion of Left Lower Extremity Lymphatic with Extraluminal Device, Open Approach
+07LG0DZ	1	Occlusion of Left Lower Extremity Lymphatic with Intraluminal Device, Open Approach
+07LG0ZZ	1	Occlusion of Left Lower Extremity Lymphatic, Open Approach
+07LG3CZ	1	Occlusion of Left Lower Extremity Lymphatic with Extraluminal Device, Percutaneous Approach
+07LG3DZ	1	Occlusion of Left Lower Extremity Lymphatic with Intraluminal Device, Percutaneous Approach
+07LG3ZZ	1	Occlusion of Left Lower Extremity Lymphatic, Percutaneous Approach
+07LG4CZ	1	Occlusion of Left Lower Extremity Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07LG4DZ	1	Occlusion of Left Lower Extremity Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07LG4ZZ	1	Occlusion of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07LH0CZ	1	Occlusion of Right Inguinal Lymphatic with Extraluminal Device, Open Approach
+07LH0DZ	1	Occlusion of Right Inguinal Lymphatic with Intraluminal Device, Open Approach
+07LH0ZZ	1	Occlusion of Right Inguinal Lymphatic, Open Approach
+07LH3CZ	1	Occlusion of Right Inguinal Lymphatic with Extraluminal Device, Percutaneous Approach
+07LH3DZ	1	Occlusion of Right Inguinal Lymphatic with Intraluminal Device, Percutaneous Approach
+07LH3ZZ	1	Occlusion of Right Inguinal Lymphatic, Percutaneous Approach
+07LH4CZ	1	Occlusion of Right Inguinal Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07LH4DZ	1	Occlusion of Right Inguinal Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07LH4ZZ	1	Occlusion of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07LJ0CZ	1	Occlusion of Left Inguinal Lymphatic with Extraluminal Device, Open Approach
+07LJ0DZ	1	Occlusion of Left Inguinal Lymphatic with Intraluminal Device, Open Approach
+07LJ0ZZ	1	Occlusion of Left Inguinal Lymphatic, Open Approach
+07LJ3CZ	1	Occlusion of Left Inguinal Lymphatic with Extraluminal Device, Percutaneous Approach
+07LJ3DZ	1	Occlusion of Left Inguinal Lymphatic with Intraluminal Device, Percutaneous Approach
+07LJ3ZZ	1	Occlusion of Left Inguinal Lymphatic, Percutaneous Approach
+07LJ4CZ	1	Occlusion of Left Inguinal Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07LJ4DZ	1	Occlusion of Left Inguinal Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07LJ4ZZ	1	Occlusion of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07LK0CZ	1	Occlusion of Thoracic Duct with Extraluminal Device, Open Approach
+07LK0DZ	1	Occlusion of Thoracic Duct with Intraluminal Device, Open Approach
+07LK0ZZ	1	Occlusion of Thoracic Duct, Open Approach
+07LK3CZ	1	Occlusion of Thoracic Duct with Extraluminal Device, Percutaneous Approach
+07LK3DZ	1	Occlusion of Thoracic Duct with Intraluminal Device, Percutaneous Approach
+07LK3ZZ	1	Occlusion of Thoracic Duct, Percutaneous Approach
+07LK4CZ	1	Occlusion of Thoracic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+07LK4DZ	1	Occlusion of Thoracic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+07LK4ZZ	1	Occlusion of Thoracic Duct, Percutaneous Endoscopic Approach
+07LL0CZ	1	Occlusion of Cisterna Chyli with Extraluminal Device, Open Approach
+07LL0DZ	1	Occlusion of Cisterna Chyli with Intraluminal Device, Open Approach
+07LL0ZZ	1	Occlusion of Cisterna Chyli, Open Approach
+07LL3CZ	1	Occlusion of Cisterna Chyli with Extraluminal Device, Percutaneous Approach
+07LL3DZ	1	Occlusion of Cisterna Chyli with Intraluminal Device, Percutaneous Approach
+07LL3ZZ	1	Occlusion of Cisterna Chyli, Percutaneous Approach
+07LL4CZ	1	Occlusion of Cisterna Chyli with Extraluminal Device, Percutaneous Endoscopic Approach
+07LL4DZ	1	Occlusion of Cisterna Chyli with Intraluminal Device, Percutaneous Endoscopic Approach
+07LL4ZZ	1	Occlusion of Cisterna Chyli, Percutaneous Endoscopic Approach
+07N	0	Lymphatic and Hemic Systems, Release
+07N00ZZ	1	Release Head Lymphatic, Open Approach
+07N03ZZ	1	Release Head Lymphatic, Percutaneous Approach
+07N04ZZ	1	Release Head Lymphatic, Percutaneous Endoscopic Approach
+07N10ZZ	1	Release Right Neck Lymphatic, Open Approach
+07N13ZZ	1	Release Right Neck Lymphatic, Percutaneous Approach
+07N14ZZ	1	Release Right Neck Lymphatic, Percutaneous Endoscopic Approach
+07N20ZZ	1	Release Left Neck Lymphatic, Open Approach
+07N23ZZ	1	Release Left Neck Lymphatic, Percutaneous Approach
+07N24ZZ	1	Release Left Neck Lymphatic, Percutaneous Endoscopic Approach
+07N30ZZ	1	Release Right Upper Extremity Lymphatic, Open Approach
+07N33ZZ	1	Release Right Upper Extremity Lymphatic, Percutaneous Approach
+07N34ZZ	1	Release Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07N40ZZ	1	Release Left Upper Extremity Lymphatic, Open Approach
+07N43ZZ	1	Release Left Upper Extremity Lymphatic, Percutaneous Approach
+07N44ZZ	1	Release Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07N50ZZ	1	Release Right Axillary Lymphatic, Open Approach
+07N53ZZ	1	Release Right Axillary Lymphatic, Percutaneous Approach
+07N54ZZ	1	Release Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+07N60ZZ	1	Release Left Axillary Lymphatic, Open Approach
+07N63ZZ	1	Release Left Axillary Lymphatic, Percutaneous Approach
+07N64ZZ	1	Release Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+07N70ZZ	1	Release Thorax Lymphatic, Open Approach
+07N73ZZ	1	Release Thorax Lymphatic, Percutaneous Approach
+07N74ZZ	1	Release Thorax Lymphatic, Percutaneous Endoscopic Approach
+07N80ZZ	1	Release Right Internal Mammary Lymphatic, Open Approach
+07N83ZZ	1	Release Right Internal Mammary Lymphatic, Percutaneous Approach
+07N84ZZ	1	Release Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07N90ZZ	1	Release Left Internal Mammary Lymphatic, Open Approach
+07N93ZZ	1	Release Left Internal Mammary Lymphatic, Percutaneous Approach
+07N94ZZ	1	Release Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07NB0ZZ	1	Release Mesenteric Lymphatic, Open Approach
+07NB3ZZ	1	Release Mesenteric Lymphatic, Percutaneous Approach
+07NB4ZZ	1	Release Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+07NC0ZZ	1	Release Pelvis Lymphatic, Open Approach
+07NC3ZZ	1	Release Pelvis Lymphatic, Percutaneous Approach
+07NC4ZZ	1	Release Pelvis Lymphatic, Percutaneous Endoscopic Approach
+07ND0ZZ	1	Release Aortic Lymphatic, Open Approach
+07ND3ZZ	1	Release Aortic Lymphatic, Percutaneous Approach
+07ND4ZZ	1	Release Aortic Lymphatic, Percutaneous Endoscopic Approach
+07NF0ZZ	1	Release Right Lower Extremity Lymphatic, Open Approach
+07NF3ZZ	1	Release Right Lower Extremity Lymphatic, Percutaneous Approach
+07NF4ZZ	1	Release Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07NG0ZZ	1	Release Left Lower Extremity Lymphatic, Open Approach
+07NG3ZZ	1	Release Left Lower Extremity Lymphatic, Percutaneous Approach
+07NG4ZZ	1	Release Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07NH0ZZ	1	Release Right Inguinal Lymphatic, Open Approach
+07NH3ZZ	1	Release Right Inguinal Lymphatic, Percutaneous Approach
+07NH4ZZ	1	Release Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07NJ0ZZ	1	Release Left Inguinal Lymphatic, Open Approach
+07NJ3ZZ	1	Release Left Inguinal Lymphatic, Percutaneous Approach
+07NJ4ZZ	1	Release Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07NK0ZZ	1	Release Thoracic Duct, Open Approach
+07NK3ZZ	1	Release Thoracic Duct, Percutaneous Approach
+07NK4ZZ	1	Release Thoracic Duct, Percutaneous Endoscopic Approach
+07NL0ZZ	1	Release Cisterna Chyli, Open Approach
+07NL3ZZ	1	Release Cisterna Chyli, Percutaneous Approach
+07NL4ZZ	1	Release Cisterna Chyli, Percutaneous Endoscopic Approach
+07NM0ZZ	1	Release Thymus, Open Approach
+07NM3ZZ	1	Release Thymus, Percutaneous Approach
+07NM4ZZ	1	Release Thymus, Percutaneous Endoscopic Approach
+07NP0ZZ	1	Release Spleen, Open Approach
+07NP3ZZ	1	Release Spleen, Percutaneous Approach
+07NP4ZZ	1	Release Spleen, Percutaneous Endoscopic Approach
+07P	0	Lymphatic and Hemic Systems, Removal
+07PK00Z	1	Removal of Drainage Device from Thoracic Duct, Open Approach
+07PK03Z	1	Removal of Infusion Device from Thoracic Duct, Open Approach
+07PK07Z	1	Removal of Autologous Tissue Substitute from Thoracic Duct, Open Approach
+07PK0CZ	1	Removal of Extraluminal Device from Thoracic Duct, Open Approach
+07PK0DZ	1	Removal of Intraluminal Device from Thoracic Duct, Open Approach
+07PK0JZ	1	Removal of Synthetic Substitute from Thoracic Duct, Open Approach
+07PK0KZ	1	Removal of Nonautologous Tissue Substitute from Thoracic Duct, Open Approach
+07PK0YZ	1	Removal of Other Device from Thoracic Duct, Open Approach
+07PK30Z	1	Removal of Drainage Device from Thoracic Duct, Percutaneous Approach
+07PK33Z	1	Removal of Infusion Device from Thoracic Duct, Percutaneous Approach
+07PK37Z	1	Removal of Autologous Tissue Substitute from Thoracic Duct, Percutaneous Approach
+07PK3CZ	1	Removal of Extraluminal Device from Thoracic Duct, Percutaneous Approach
+07PK3DZ	1	Removal of Intraluminal Device from Thoracic Duct, Percutaneous Approach
+07PK3JZ	1	Removal of Synthetic Substitute from Thoracic Duct, Percutaneous Approach
+07PK3KZ	1	Removal of Nonautologous Tissue Substitute from Thoracic Duct, Percutaneous Approach
+07PK3YZ	1	Removal of Other Device from Thoracic Duct, Percutaneous Approach
+07PK40Z	1	Removal of Drainage Device from Thoracic Duct, Percutaneous Endoscopic Approach
+07PK43Z	1	Removal of Infusion Device from Thoracic Duct, Percutaneous Endoscopic Approach
+07PK47Z	1	Removal of Autologous Tissue Substitute from Thoracic Duct, Percutaneous Endoscopic Approach
+07PK4CZ	1	Removal of Extraluminal Device from Thoracic Duct, Percutaneous Endoscopic Approach
+07PK4DZ	1	Removal of Intraluminal Device from Thoracic Duct, Percutaneous Endoscopic Approach
+07PK4JZ	1	Removal of Synthetic Substitute from Thoracic Duct, Percutaneous Endoscopic Approach
+07PK4KZ	1	Removal of Nonautologous Tissue Substitute from Thoracic Duct, Percutaneous Endoscopic Approach
+07PK4YZ	1	Removal of Other Device from Thoracic Duct, Percutaneous Endoscopic Approach
+07PKX0Z	1	Removal of Drainage Device from Thoracic Duct, External Approach
+07PKX3Z	1	Removal of Infusion Device from Thoracic Duct, External Approach
+07PKXDZ	1	Removal of Intraluminal Device from Thoracic Duct, External Approach
+07PL00Z	1	Removal of Drainage Device from Cisterna Chyli, Open Approach
+07PL03Z	1	Removal of Infusion Device from Cisterna Chyli, Open Approach
+07PL07Z	1	Removal of Autologous Tissue Substitute from Cisterna Chyli, Open Approach
+07PL0CZ	1	Removal of Extraluminal Device from Cisterna Chyli, Open Approach
+07PL0DZ	1	Removal of Intraluminal Device from Cisterna Chyli, Open Approach
+07PL0JZ	1	Removal of Synthetic Substitute from Cisterna Chyli, Open Approach
+07PL0KZ	1	Removal of Nonautologous Tissue Substitute from Cisterna Chyli, Open Approach
+07PL0YZ	1	Removal of Other Device from Cisterna Chyli, Open Approach
+07PL30Z	1	Removal of Drainage Device from Cisterna Chyli, Percutaneous Approach
+07PL33Z	1	Removal of Infusion Device from Cisterna Chyli, Percutaneous Approach
+07PL37Z	1	Removal of Autologous Tissue Substitute from Cisterna Chyli, Percutaneous Approach
+07PL3CZ	1	Removal of Extraluminal Device from Cisterna Chyli, Percutaneous Approach
+07PL3DZ	1	Removal of Intraluminal Device from Cisterna Chyli, Percutaneous Approach
+07PL3JZ	1	Removal of Synthetic Substitute from Cisterna Chyli, Percutaneous Approach
+07PL3KZ	1	Removal of Nonautologous Tissue Substitute from Cisterna Chyli, Percutaneous Approach
+07PL3YZ	1	Removal of Other Device from Cisterna Chyli, Percutaneous Approach
+07PL40Z	1	Removal of Drainage Device from Cisterna Chyli, Percutaneous Endoscopic Approach
+07PL43Z	1	Removal of Infusion Device from Cisterna Chyli, Percutaneous Endoscopic Approach
+07PL47Z	1	Removal of Autologous Tissue Substitute from Cisterna Chyli, Percutaneous Endoscopic Approach
+07PL4CZ	1	Removal of Extraluminal Device from Cisterna Chyli, Percutaneous Endoscopic Approach
+07PL4DZ	1	Removal of Intraluminal Device from Cisterna Chyli, Percutaneous Endoscopic Approach
+07PL4JZ	1	Removal of Synthetic Substitute from Cisterna Chyli, Percutaneous Endoscopic Approach
+07PL4KZ	1	Removal of Nonautologous Tissue Substitute from Cisterna Chyli, Percutaneous Endoscopic Approach
+07PL4YZ	1	Removal of Other Device from Cisterna Chyli, Percutaneous Endoscopic Approach
+07PLX0Z	1	Removal of Drainage Device from Cisterna Chyli, External Approach
+07PLX3Z	1	Removal of Infusion Device from Cisterna Chyli, External Approach
+07PLXDZ	1	Removal of Intraluminal Device from Cisterna Chyli, External Approach
+07PM00Z	1	Removal of Drainage Device from Thymus, Open Approach
+07PM03Z	1	Removal of Infusion Device from Thymus, Open Approach
+07PM0YZ	1	Removal of Other Device from Thymus, Open Approach
+07PM30Z	1	Removal of Drainage Device from Thymus, Percutaneous Approach
+07PM33Z	1	Removal of Infusion Device from Thymus, Percutaneous Approach
+07PM3YZ	1	Removal of Other Device from Thymus, Percutaneous Approach
+07PM40Z	1	Removal of Drainage Device from Thymus, Percutaneous Endoscopic Approach
+07PM43Z	1	Removal of Infusion Device from Thymus, Percutaneous Endoscopic Approach
+07PM4YZ	1	Removal of Other Device from Thymus, Percutaneous Endoscopic Approach
+07PMX0Z	1	Removal of Drainage Device from Thymus, External Approach
+07PMX3Z	1	Removal of Infusion Device from Thymus, External Approach
+07PN00Z	1	Removal of Drainage Device from Lymphatic, Open Approach
+07PN03Z	1	Removal of Infusion Device from Lymphatic, Open Approach
+07PN07Z	1	Removal of Autologous Tissue Substitute from Lymphatic, Open Approach
+07PN0CZ	1	Removal of Extraluminal Device from Lymphatic, Open Approach
+07PN0DZ	1	Removal of Intraluminal Device from Lymphatic, Open Approach
+07PN0JZ	1	Removal of Synthetic Substitute from Lymphatic, Open Approach
+07PN0KZ	1	Removal of Nonautologous Tissue Substitute from Lymphatic, Open Approach
+07PN0YZ	1	Removal of Other Device from Lymphatic, Open Approach
+07PN30Z	1	Removal of Drainage Device from Lymphatic, Percutaneous Approach
+07PN33Z	1	Removal of Infusion Device from Lymphatic, Percutaneous Approach
+07PN37Z	1	Removal of Autologous Tissue Substitute from Lymphatic, Percutaneous Approach
+07PN3CZ	1	Removal of Extraluminal Device from Lymphatic, Percutaneous Approach
+07PN3DZ	1	Removal of Intraluminal Device from Lymphatic, Percutaneous Approach
+07PN3JZ	1	Removal of Synthetic Substitute from Lymphatic, Percutaneous Approach
+07PN3KZ	1	Removal of Nonautologous Tissue Substitute from Lymphatic, Percutaneous Approach
+07PN3YZ	1	Removal of Other Device from Lymphatic, Percutaneous Approach
+07PN40Z	1	Removal of Drainage Device from Lymphatic, Percutaneous Endoscopic Approach
+07PN43Z	1	Removal of Infusion Device from Lymphatic, Percutaneous Endoscopic Approach
+07PN47Z	1	Removal of Autologous Tissue Substitute from Lymphatic, Percutaneous Endoscopic Approach
+07PN4CZ	1	Removal of Extraluminal Device from Lymphatic, Percutaneous Endoscopic Approach
+07PN4DZ	1	Removal of Intraluminal Device from Lymphatic, Percutaneous Endoscopic Approach
+07PN4JZ	1	Removal of Synthetic Substitute from Lymphatic, Percutaneous Endoscopic Approach
+07PN4KZ	1	Removal of Nonautologous Tissue Substitute from Lymphatic, Percutaneous Endoscopic Approach
+07PN4YZ	1	Removal of Other Device from Lymphatic, Percutaneous Endoscopic Approach
+07PNX0Z	1	Removal of Drainage Device from Lymphatic, External Approach
+07PNX3Z	1	Removal of Infusion Device from Lymphatic, External Approach
+07PNXDZ	1	Removal of Intraluminal Device from Lymphatic, External Approach
+07PP00Z	1	Removal of Drainage Device from Spleen, Open Approach
+07PP03Z	1	Removal of Infusion Device from Spleen, Open Approach
+07PP0YZ	1	Removal of Other Device from Spleen, Open Approach
+07PP30Z	1	Removal of Drainage Device from Spleen, Percutaneous Approach
+07PP33Z	1	Removal of Infusion Device from Spleen, Percutaneous Approach
+07PP3YZ	1	Removal of Other Device from Spleen, Percutaneous Approach
+07PP40Z	1	Removal of Drainage Device from Spleen, Percutaneous Endoscopic Approach
+07PP43Z	1	Removal of Infusion Device from Spleen, Percutaneous Endoscopic Approach
+07PP4YZ	1	Removal of Other Device from Spleen, Percutaneous Endoscopic Approach
+07PPX0Z	1	Removal of Drainage Device from Spleen, External Approach
+07PPX3Z	1	Removal of Infusion Device from Spleen, External Approach
+07PT00Z	1	Removal of Drainage Device from Bone Marrow, Open Approach
+07PT30Z	1	Removal of Drainage Device from Bone Marrow, Percutaneous Approach
+07PT40Z	1	Removal of Drainage Device from Bone Marrow, Percutaneous Endoscopic Approach
+07PTX0Z	1	Removal of Drainage Device from Bone Marrow, External Approach
+07Q	0	Lymphatic and Hemic Systems, Repair
+07Q00ZZ	1	Repair Head Lymphatic, Open Approach
+07Q03ZZ	1	Repair Head Lymphatic, Percutaneous Approach
+07Q04ZZ	1	Repair Head Lymphatic, Percutaneous Endoscopic Approach
+07Q08ZZ	1	Repair Head Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q10ZZ	1	Repair Right Neck Lymphatic, Open Approach
+07Q13ZZ	1	Repair Right Neck Lymphatic, Percutaneous Approach
+07Q14ZZ	1	Repair Right Neck Lymphatic, Percutaneous Endoscopic Approach
+07Q18ZZ	1	Repair Right Neck Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q20ZZ	1	Repair Left Neck Lymphatic, Open Approach
+07Q23ZZ	1	Repair Left Neck Lymphatic, Percutaneous Approach
+07Q24ZZ	1	Repair Left Neck Lymphatic, Percutaneous Endoscopic Approach
+07Q28ZZ	1	Repair Left Neck Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q30ZZ	1	Repair Right Upper Extremity Lymphatic, Open Approach
+07Q33ZZ	1	Repair Right Upper Extremity Lymphatic, Percutaneous Approach
+07Q34ZZ	1	Repair Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07Q38ZZ	1	Repair Right Upper Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q40ZZ	1	Repair Left Upper Extremity Lymphatic, Open Approach
+07Q43ZZ	1	Repair Left Upper Extremity Lymphatic, Percutaneous Approach
+07Q44ZZ	1	Repair Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07Q48ZZ	1	Repair Left Upper Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q50ZZ	1	Repair Right Axillary Lymphatic, Open Approach
+07Q53ZZ	1	Repair Right Axillary Lymphatic, Percutaneous Approach
+07Q54ZZ	1	Repair Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+07Q58ZZ	1	Repair Right Axillary Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q60ZZ	1	Repair Left Axillary Lymphatic, Open Approach
+07Q63ZZ	1	Repair Left Axillary Lymphatic, Percutaneous Approach
+07Q64ZZ	1	Repair Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+07Q68ZZ	1	Repair Left Axillary Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q70ZZ	1	Repair Thorax Lymphatic, Open Approach
+07Q73ZZ	1	Repair Thorax Lymphatic, Percutaneous Approach
+07Q74ZZ	1	Repair Thorax Lymphatic, Percutaneous Endoscopic Approach
+07Q78ZZ	1	Repair Thorax Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q80ZZ	1	Repair Right Internal Mammary Lymphatic, Open Approach
+07Q83ZZ	1	Repair Right Internal Mammary Lymphatic, Percutaneous Approach
+07Q84ZZ	1	Repair Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07Q88ZZ	1	Repair Right Internal Mammary Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07Q90ZZ	1	Repair Left Internal Mammary Lymphatic, Open Approach
+07Q93ZZ	1	Repair Left Internal Mammary Lymphatic, Percutaneous Approach
+07Q94ZZ	1	Repair Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07Q98ZZ	1	Repair Left Internal Mammary Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07QB0ZZ	1	Repair Mesenteric Lymphatic, Open Approach
+07QB3ZZ	1	Repair Mesenteric Lymphatic, Percutaneous Approach
+07QB4ZZ	1	Repair Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+07QB8ZZ	1	Repair Mesenteric Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07QC0ZZ	1	Repair Pelvis Lymphatic, Open Approach
+07QC3ZZ	1	Repair Pelvis Lymphatic, Percutaneous Approach
+07QC4ZZ	1	Repair Pelvis Lymphatic, Percutaneous Endoscopic Approach
+07QC8ZZ	1	Repair Pelvis Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07QD0ZZ	1	Repair Aortic Lymphatic, Open Approach
+07QD3ZZ	1	Repair Aortic Lymphatic, Percutaneous Approach
+07QD4ZZ	1	Repair Aortic Lymphatic, Percutaneous Endoscopic Approach
+07QD8ZZ	1	Repair Aortic Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07QF0ZZ	1	Repair Right Lower Extremity Lymphatic, Open Approach
+07QF3ZZ	1	Repair Right Lower Extremity Lymphatic, Percutaneous Approach
+07QF4ZZ	1	Repair Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07QF8ZZ	1	Repair Right Lower Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07QG0ZZ	1	Repair Left Lower Extremity Lymphatic, Open Approach
+07QG3ZZ	1	Repair Left Lower Extremity Lymphatic, Percutaneous Approach
+07QG4ZZ	1	Repair Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07QG8ZZ	1	Repair Left Lower Extremity Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07QH0ZZ	1	Repair Right Inguinal Lymphatic, Open Approach
+07QH3ZZ	1	Repair Right Inguinal Lymphatic, Percutaneous Approach
+07QH4ZZ	1	Repair Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07QH8ZZ	1	Repair Right Inguinal Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07QJ0ZZ	1	Repair Left Inguinal Lymphatic, Open Approach
+07QJ3ZZ	1	Repair Left Inguinal Lymphatic, Percutaneous Approach
+07QJ4ZZ	1	Repair Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07QJ8ZZ	1	Repair Left Inguinal Lymphatic, Via Natural or Artificial Opening Endoscopic Approach
+07QK0ZZ	1	Repair Thoracic Duct, Open Approach
+07QK3ZZ	1	Repair Thoracic Duct, Percutaneous Approach
+07QK4ZZ	1	Repair Thoracic Duct, Percutaneous Endoscopic Approach
+07QK8ZZ	1	Repair Thoracic Duct, Via Natural or Artificial Opening Endoscopic Approach
+07QL0ZZ	1	Repair Cisterna Chyli, Open Approach
+07QL3ZZ	1	Repair Cisterna Chyli, Percutaneous Approach
+07QL4ZZ	1	Repair Cisterna Chyli, Percutaneous Endoscopic Approach
+07QL8ZZ	1	Repair Cisterna Chyli, Via Natural or Artificial Opening Endoscopic Approach
+07QM0ZZ	1	Repair Thymus, Open Approach
+07QM3ZZ	1	Repair Thymus, Percutaneous Approach
+07QM4ZZ	1	Repair Thymus, Percutaneous Endoscopic Approach
+07QP0ZZ	1	Repair Spleen, Open Approach
+07QP3ZZ	1	Repair Spleen, Percutaneous Approach
+07QP4ZZ	1	Repair Spleen, Percutaneous Endoscopic Approach
+07S	0	Lymphatic and Hemic Systems, Reposition
+07SM0ZZ	1	Reposition Thymus, Open Approach
+07SP0ZZ	1	Reposition Spleen, Open Approach
+07T	0	Lymphatic and Hemic Systems, Resection
+07T00ZZ	1	Resection of Head Lymphatic, Open Approach
+07T04ZZ	1	Resection of Head Lymphatic, Percutaneous Endoscopic Approach
+07T10ZZ	1	Resection of Right Neck Lymphatic, Open Approach
+07T14ZZ	1	Resection of Right Neck Lymphatic, Percutaneous Endoscopic Approach
+07T20ZZ	1	Resection of Left Neck Lymphatic, Open Approach
+07T24ZZ	1	Resection of Left Neck Lymphatic, Percutaneous Endoscopic Approach
+07T30ZZ	1	Resection of Right Upper Extremity Lymphatic, Open Approach
+07T34ZZ	1	Resection of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07T40ZZ	1	Resection of Left Upper Extremity Lymphatic, Open Approach
+07T44ZZ	1	Resection of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07T50ZZ	1	Resection of Right Axillary Lymphatic, Open Approach
+07T54ZZ	1	Resection of Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+07T60ZZ	1	Resection of Left Axillary Lymphatic, Open Approach
+07T64ZZ	1	Resection of Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+07T70ZZ	1	Resection of Thorax Lymphatic, Open Approach
+07T74ZZ	1	Resection of Thorax Lymphatic, Percutaneous Endoscopic Approach
+07T80ZZ	1	Resection of Right Internal Mammary Lymphatic, Open Approach
+07T84ZZ	1	Resection of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07T90ZZ	1	Resection of Left Internal Mammary Lymphatic, Open Approach
+07T94ZZ	1	Resection of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07TB0ZZ	1	Resection of Mesenteric Lymphatic, Open Approach
+07TB4ZZ	1	Resection of Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+07TC0ZZ	1	Resection of Pelvis Lymphatic, Open Approach
+07TC4ZZ	1	Resection of Pelvis Lymphatic, Percutaneous Endoscopic Approach
+07TD0ZZ	1	Resection of Aortic Lymphatic, Open Approach
+07TD4ZZ	1	Resection of Aortic Lymphatic, Percutaneous Endoscopic Approach
+07TF0ZZ	1	Resection of Right Lower Extremity Lymphatic, Open Approach
+07TF4ZZ	1	Resection of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07TG0ZZ	1	Resection of Left Lower Extremity Lymphatic, Open Approach
+07TG4ZZ	1	Resection of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07TH0ZZ	1	Resection of Right Inguinal Lymphatic, Open Approach
+07TH4ZZ	1	Resection of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07TJ0ZZ	1	Resection of Left Inguinal Lymphatic, Open Approach
+07TJ4ZZ	1	Resection of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07TK0ZZ	1	Resection of Thoracic Duct, Open Approach
+07TK4ZZ	1	Resection of Thoracic Duct, Percutaneous Endoscopic Approach
+07TL0ZZ	1	Resection of Cisterna Chyli, Open Approach
+07TL4ZZ	1	Resection of Cisterna Chyli, Percutaneous Endoscopic Approach
+07TM0ZZ	1	Resection of Thymus, Open Approach
+07TM4ZZ	1	Resection of Thymus, Percutaneous Endoscopic Approach
+07TP0ZZ	1	Resection of Spleen, Open Approach
+07TP4ZG	1	Resection of Spleen, Percutaneous Endoscopic Approach, Hand-Assisted
+07TP4ZZ	1	Resection of Spleen, Percutaneous Endoscopic Approach
+07U	0	Lymphatic and Hemic Systems, Supplement
+07U007Z	1	Supplement Head Lymphatic with Autologous Tissue Substitute, Open Approach
+07U00JZ	1	Supplement Head Lymphatic with Synthetic Substitute, Open Approach
+07U00KZ	1	Supplement Head Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U047Z	1	Supplement Head Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U04JZ	1	Supplement Head Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U04KZ	1	Supplement Head Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U107Z	1	Supplement Right Neck Lymphatic with Autologous Tissue Substitute, Open Approach
+07U10JZ	1	Supplement Right Neck Lymphatic with Synthetic Substitute, Open Approach
+07U10KZ	1	Supplement Right Neck Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U147Z	1	Supplement Right Neck Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U14JZ	1	Supplement Right Neck Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U14KZ	1	Supplement Right Neck Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U207Z	1	Supplement Left Neck Lymphatic with Autologous Tissue Substitute, Open Approach
+07U20JZ	1	Supplement Left Neck Lymphatic with Synthetic Substitute, Open Approach
+07U20KZ	1	Supplement Left Neck Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U247Z	1	Supplement Left Neck Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U24JZ	1	Supplement Left Neck Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U24KZ	1	Supplement Left Neck Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U307Z	1	Supplement Right Upper Extremity Lymphatic with Autologous Tissue Substitute, Open Approach
+07U30JZ	1	Supplement Right Upper Extremity Lymphatic with Synthetic Substitute, Open Approach
+07U30KZ	1	Supplement Right Upper Extremity Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U347Z	1	Supplement Right Upper Extremity Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U34JZ	1	Supplement Right Upper Extremity Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U34KZ	1	Supplement Right Upper Extremity Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U407Z	1	Supplement Left Upper Extremity Lymphatic with Autologous Tissue Substitute, Open Approach
+07U40JZ	1	Supplement Left Upper Extremity Lymphatic with Synthetic Substitute, Open Approach
+07U40KZ	1	Supplement Left Upper Extremity Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U447Z	1	Supplement Left Upper Extremity Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U44JZ	1	Supplement Left Upper Extremity Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U44KZ	1	Supplement Left Upper Extremity Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U507Z	1	Supplement Right Axillary Lymphatic with Autologous Tissue Substitute, Open Approach
+07U50JZ	1	Supplement Right Axillary Lymphatic with Synthetic Substitute, Open Approach
+07U50KZ	1	Supplement Right Axillary Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U547Z	1	Supplement Right Axillary Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U54JZ	1	Supplement Right Axillary Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U54KZ	1	Supplement Right Axillary Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U607Z	1	Supplement Left Axillary Lymphatic with Autologous Tissue Substitute, Open Approach
+07U60JZ	1	Supplement Left Axillary Lymphatic with Synthetic Substitute, Open Approach
+07U60KZ	1	Supplement Left Axillary Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U647Z	1	Supplement Left Axillary Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U64JZ	1	Supplement Left Axillary Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U64KZ	1	Supplement Left Axillary Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U707Z	1	Supplement Thorax Lymphatic with Autologous Tissue Substitute, Open Approach
+07U70JZ	1	Supplement Thorax Lymphatic with Synthetic Substitute, Open Approach
+07U70KZ	1	Supplement Thorax Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U747Z	1	Supplement Thorax Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U74JZ	1	Supplement Thorax Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U74KZ	1	Supplement Thorax Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U807Z	1	Supplement Right Internal Mammary Lymphatic with Autologous Tissue Substitute, Open Approach
+07U80JZ	1	Supplement Right Internal Mammary Lymphatic with Synthetic Substitute, Open Approach
+07U80KZ	1	Supplement Right Internal Mammary Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U847Z	1	Supplement Right Internal Mammary Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U84JZ	1	Supplement Right Internal Mammary Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U84KZ	1	Supplement Right Internal Mammary Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U907Z	1	Supplement Left Internal Mammary Lymphatic with Autologous Tissue Substitute, Open Approach
+07U90JZ	1	Supplement Left Internal Mammary Lymphatic with Synthetic Substitute, Open Approach
+07U90KZ	1	Supplement Left Internal Mammary Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07U947Z	1	Supplement Left Internal Mammary Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07U94JZ	1	Supplement Left Internal Mammary Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07U94KZ	1	Supplement Left Internal Mammary Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UB07Z	1	Supplement Mesenteric Lymphatic with Autologous Tissue Substitute, Open Approach
+07UB0JZ	1	Supplement Mesenteric Lymphatic with Synthetic Substitute, Open Approach
+07UB0KZ	1	Supplement Mesenteric Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07UB47Z	1	Supplement Mesenteric Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UB4JZ	1	Supplement Mesenteric Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UB4KZ	1	Supplement Mesenteric Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UC07Z	1	Supplement Pelvis Lymphatic with Autologous Tissue Substitute, Open Approach
+07UC0JZ	1	Supplement Pelvis Lymphatic with Synthetic Substitute, Open Approach
+07UC0KZ	1	Supplement Pelvis Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07UC47Z	1	Supplement Pelvis Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UC4JZ	1	Supplement Pelvis Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UC4KZ	1	Supplement Pelvis Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UD07Z	1	Supplement Aortic Lymphatic with Autologous Tissue Substitute, Open Approach
+07UD0JZ	1	Supplement Aortic Lymphatic with Synthetic Substitute, Open Approach
+07UD0KZ	1	Supplement Aortic Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07UD47Z	1	Supplement Aortic Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UD4JZ	1	Supplement Aortic Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UD4KZ	1	Supplement Aortic Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UF07Z	1	Supplement Right Lower Extremity Lymphatic with Autologous Tissue Substitute, Open Approach
+07UF0JZ	1	Supplement Right Lower Extremity Lymphatic with Synthetic Substitute, Open Approach
+07UF0KZ	1	Supplement Right Lower Extremity Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07UF47Z	1	Supplement Right Lower Extremity Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UF4JZ	1	Supplement Right Lower Extremity Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UF4KZ	1	Supplement Right Lower Extremity Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UG07Z	1	Supplement Left Lower Extremity Lymphatic with Autologous Tissue Substitute, Open Approach
+07UG0JZ	1	Supplement Left Lower Extremity Lymphatic with Synthetic Substitute, Open Approach
+07UG0KZ	1	Supplement Left Lower Extremity Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07UG47Z	1	Supplement Left Lower Extremity Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UG4JZ	1	Supplement Left Lower Extremity Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UG4KZ	1	Supplement Left Lower Extremity Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UH07Z	1	Supplement Right Inguinal Lymphatic with Autologous Tissue Substitute, Open Approach
+07UH0JZ	1	Supplement Right Inguinal Lymphatic with Synthetic Substitute, Open Approach
+07UH0KZ	1	Supplement Right Inguinal Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07UH47Z	1	Supplement Right Inguinal Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UH4JZ	1	Supplement Right Inguinal Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UH4KZ	1	Supplement Right Inguinal Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UJ07Z	1	Supplement Left Inguinal Lymphatic with Autologous Tissue Substitute, Open Approach
+07UJ0JZ	1	Supplement Left Inguinal Lymphatic with Synthetic Substitute, Open Approach
+07UJ0KZ	1	Supplement Left Inguinal Lymphatic with Nonautologous Tissue Substitute, Open Approach
+07UJ47Z	1	Supplement Left Inguinal Lymphatic with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UJ4JZ	1	Supplement Left Inguinal Lymphatic with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UJ4KZ	1	Supplement Left Inguinal Lymphatic with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UK07Z	1	Supplement Thoracic Duct with Autologous Tissue Substitute, Open Approach
+07UK0JZ	1	Supplement Thoracic Duct with Synthetic Substitute, Open Approach
+07UK0KZ	1	Supplement Thoracic Duct with Nonautologous Tissue Substitute, Open Approach
+07UK47Z	1	Supplement Thoracic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UK4JZ	1	Supplement Thoracic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UK4KZ	1	Supplement Thoracic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UL07Z	1	Supplement Cisterna Chyli with Autologous Tissue Substitute, Open Approach
+07UL0JZ	1	Supplement Cisterna Chyli with Synthetic Substitute, Open Approach
+07UL0KZ	1	Supplement Cisterna Chyli with Nonautologous Tissue Substitute, Open Approach
+07UL47Z	1	Supplement Cisterna Chyli with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+07UL4JZ	1	Supplement Cisterna Chyli with Synthetic Substitute, Percutaneous Endoscopic Approach
+07UL4KZ	1	Supplement Cisterna Chyli with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+07V	0	Lymphatic and Hemic Systems, Restriction
+07V00CZ	1	Restriction of Head Lymphatic with Extraluminal Device, Open Approach
+07V00DZ	1	Restriction of Head Lymphatic with Intraluminal Device, Open Approach
+07V00ZZ	1	Restriction of Head Lymphatic, Open Approach
+07V03CZ	1	Restriction of Head Lymphatic with Extraluminal Device, Percutaneous Approach
+07V03DZ	1	Restriction of Head Lymphatic with Intraluminal Device, Percutaneous Approach
+07V03ZZ	1	Restriction of Head Lymphatic, Percutaneous Approach
+07V04CZ	1	Restriction of Head Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V04DZ	1	Restriction of Head Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V04ZZ	1	Restriction of Head Lymphatic, Percutaneous Endoscopic Approach
+07V10CZ	1	Restriction of Right Neck Lymphatic with Extraluminal Device, Open Approach
+07V10DZ	1	Restriction of Right Neck Lymphatic with Intraluminal Device, Open Approach
+07V10ZZ	1	Restriction of Right Neck Lymphatic, Open Approach
+07V13CZ	1	Restriction of Right Neck Lymphatic with Extraluminal Device, Percutaneous Approach
+07V13DZ	1	Restriction of Right Neck Lymphatic with Intraluminal Device, Percutaneous Approach
+07V13ZZ	1	Restriction of Right Neck Lymphatic, Percutaneous Approach
+07V14CZ	1	Restriction of Right Neck Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V14DZ	1	Restriction of Right Neck Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V14ZZ	1	Restriction of Right Neck Lymphatic, Percutaneous Endoscopic Approach
+07V20CZ	1	Restriction of Left Neck Lymphatic with Extraluminal Device, Open Approach
+07V20DZ	1	Restriction of Left Neck Lymphatic with Intraluminal Device, Open Approach
+07V20ZZ	1	Restriction of Left Neck Lymphatic, Open Approach
+07V23CZ	1	Restriction of Left Neck Lymphatic with Extraluminal Device, Percutaneous Approach
+07V23DZ	1	Restriction of Left Neck Lymphatic with Intraluminal Device, Percutaneous Approach
+07V23ZZ	1	Restriction of Left Neck Lymphatic, Percutaneous Approach
+07V24CZ	1	Restriction of Left Neck Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V24DZ	1	Restriction of Left Neck Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V24ZZ	1	Restriction of Left Neck Lymphatic, Percutaneous Endoscopic Approach
+07V30CZ	1	Restriction of Right Upper Extremity Lymphatic with Extraluminal Device, Open Approach
+07V30DZ	1	Restriction of Right Upper Extremity Lymphatic with Intraluminal Device, Open Approach
+07V30ZZ	1	Restriction of Right Upper Extremity Lymphatic, Open Approach
+07V33CZ	1	Restriction of Right Upper Extremity Lymphatic with Extraluminal Device, Percutaneous Approach
+07V33DZ	1	Restriction of Right Upper Extremity Lymphatic with Intraluminal Device, Percutaneous Approach
+07V33ZZ	1	Restriction of Right Upper Extremity Lymphatic, Percutaneous Approach
+07V34CZ	1	Restriction of Right Upper Extremity Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V34DZ	1	Restriction of Right Upper Extremity Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V34ZZ	1	Restriction of Right Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07V40CZ	1	Restriction of Left Upper Extremity Lymphatic with Extraluminal Device, Open Approach
+07V40DZ	1	Restriction of Left Upper Extremity Lymphatic with Intraluminal Device, Open Approach
+07V40ZZ	1	Restriction of Left Upper Extremity Lymphatic, Open Approach
+07V43CZ	1	Restriction of Left Upper Extremity Lymphatic with Extraluminal Device, Percutaneous Approach
+07V43DZ	1	Restriction of Left Upper Extremity Lymphatic with Intraluminal Device, Percutaneous Approach
+07V43ZZ	1	Restriction of Left Upper Extremity Lymphatic, Percutaneous Approach
+07V44CZ	1	Restriction of Left Upper Extremity Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V44DZ	1	Restriction of Left Upper Extremity Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V44ZZ	1	Restriction of Left Upper Extremity Lymphatic, Percutaneous Endoscopic Approach
+07V50CZ	1	Restriction of Right Axillary Lymphatic with Extraluminal Device, Open Approach
+07V50DZ	1	Restriction of Right Axillary Lymphatic with Intraluminal Device, Open Approach
+07V50ZZ	1	Restriction of Right Axillary Lymphatic, Open Approach
+07V53CZ	1	Restriction of Right Axillary Lymphatic with Extraluminal Device, Percutaneous Approach
+07V53DZ	1	Restriction of Right Axillary Lymphatic with Intraluminal Device, Percutaneous Approach
+07V53ZZ	1	Restriction of Right Axillary Lymphatic, Percutaneous Approach
+07V54CZ	1	Restriction of Right Axillary Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V54DZ	1	Restriction of Right Axillary Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V54ZZ	1	Restriction of Right Axillary Lymphatic, Percutaneous Endoscopic Approach
+07V60CZ	1	Restriction of Left Axillary Lymphatic with Extraluminal Device, Open Approach
+07V60DZ	1	Restriction of Left Axillary Lymphatic with Intraluminal Device, Open Approach
+07V60ZZ	1	Restriction of Left Axillary Lymphatic, Open Approach
+07V63CZ	1	Restriction of Left Axillary Lymphatic with Extraluminal Device, Percutaneous Approach
+07V63DZ	1	Restriction of Left Axillary Lymphatic with Intraluminal Device, Percutaneous Approach
+07V63ZZ	1	Restriction of Left Axillary Lymphatic, Percutaneous Approach
+07V64CZ	1	Restriction of Left Axillary Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V64DZ	1	Restriction of Left Axillary Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V64ZZ	1	Restriction of Left Axillary Lymphatic, Percutaneous Endoscopic Approach
+07V70CZ	1	Restriction of Thorax Lymphatic with Extraluminal Device, Open Approach
+07V70DZ	1	Restriction of Thorax Lymphatic with Intraluminal Device, Open Approach
+07V70ZZ	1	Restriction of Thorax Lymphatic, Open Approach
+07V73CZ	1	Restriction of Thorax Lymphatic with Extraluminal Device, Percutaneous Approach
+07V73DZ	1	Restriction of Thorax Lymphatic with Intraluminal Device, Percutaneous Approach
+07V73ZZ	1	Restriction of Thorax Lymphatic, Percutaneous Approach
+07V74CZ	1	Restriction of Thorax Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V74DZ	1	Restriction of Thorax Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V74ZZ	1	Restriction of Thorax Lymphatic, Percutaneous Endoscopic Approach
+07V80CZ	1	Restriction of Right Internal Mammary Lymphatic with Extraluminal Device, Open Approach
+07V80DZ	1	Restriction of Right Internal Mammary Lymphatic with Intraluminal Device, Open Approach
+07V80ZZ	1	Restriction of Right Internal Mammary Lymphatic, Open Approach
+07V83CZ	1	Restriction of Right Internal Mammary Lymphatic with Extraluminal Device, Percutaneous Approach
+07V83DZ	1	Restriction of Right Internal Mammary Lymphatic with Intraluminal Device, Percutaneous Approach
+07V83ZZ	1	Restriction of Right Internal Mammary Lymphatic, Percutaneous Approach
+07V84CZ	1	Restriction of Right Internal Mammary Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V84DZ	1	Restriction of Right Internal Mammary Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V84ZZ	1	Restriction of Right Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07V90CZ	1	Restriction of Left Internal Mammary Lymphatic with Extraluminal Device, Open Approach
+07V90DZ	1	Restriction of Left Internal Mammary Lymphatic with Intraluminal Device, Open Approach
+07V90ZZ	1	Restriction of Left Internal Mammary Lymphatic, Open Approach
+07V93CZ	1	Restriction of Left Internal Mammary Lymphatic with Extraluminal Device, Percutaneous Approach
+07V93DZ	1	Restriction of Left Internal Mammary Lymphatic with Intraluminal Device, Percutaneous Approach
+07V93ZZ	1	Restriction of Left Internal Mammary Lymphatic, Percutaneous Approach
+07V94CZ	1	Restriction of Left Internal Mammary Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07V94DZ	1	Restriction of Left Internal Mammary Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07V94ZZ	1	Restriction of Left Internal Mammary Lymphatic, Percutaneous Endoscopic Approach
+07VB0CZ	1	Restriction of Mesenteric Lymphatic with Extraluminal Device, Open Approach
+07VB0DZ	1	Restriction of Mesenteric Lymphatic with Intraluminal Device, Open Approach
+07VB0ZZ	1	Restriction of Mesenteric Lymphatic, Open Approach
+07VB3CZ	1	Restriction of Mesenteric Lymphatic with Extraluminal Device, Percutaneous Approach
+07VB3DZ	1	Restriction of Mesenteric Lymphatic with Intraluminal Device, Percutaneous Approach
+07VB3ZZ	1	Restriction of Mesenteric Lymphatic, Percutaneous Approach
+07VB4CZ	1	Restriction of Mesenteric Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07VB4DZ	1	Restriction of Mesenteric Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07VB4ZZ	1	Restriction of Mesenteric Lymphatic, Percutaneous Endoscopic Approach
+07VC0CZ	1	Restriction of Pelvis Lymphatic with Extraluminal Device, Open Approach
+07VC0DZ	1	Restriction of Pelvis Lymphatic with Intraluminal Device, Open Approach
+07VC0ZZ	1	Restriction of Pelvis Lymphatic, Open Approach
+07VC3CZ	1	Restriction of Pelvis Lymphatic with Extraluminal Device, Percutaneous Approach
+07VC3DZ	1	Restriction of Pelvis Lymphatic with Intraluminal Device, Percutaneous Approach
+07VC3ZZ	1	Restriction of Pelvis Lymphatic, Percutaneous Approach
+07VC4CZ	1	Restriction of Pelvis Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07VC4DZ	1	Restriction of Pelvis Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07VC4ZZ	1	Restriction of Pelvis Lymphatic, Percutaneous Endoscopic Approach
+07VD0CZ	1	Restriction of Aortic Lymphatic with Extraluminal Device, Open Approach
+07VD0DZ	1	Restriction of Aortic Lymphatic with Intraluminal Device, Open Approach
+07VD0ZZ	1	Restriction of Aortic Lymphatic, Open Approach
+07VD3CZ	1	Restriction of Aortic Lymphatic with Extraluminal Device, Percutaneous Approach
+07VD3DZ	1	Restriction of Aortic Lymphatic with Intraluminal Device, Percutaneous Approach
+07VD3ZZ	1	Restriction of Aortic Lymphatic, Percutaneous Approach
+07VD4CZ	1	Restriction of Aortic Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07VD4DZ	1	Restriction of Aortic Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07VD4ZZ	1	Restriction of Aortic Lymphatic, Percutaneous Endoscopic Approach
+07VF0CZ	1	Restriction of Right Lower Extremity Lymphatic with Extraluminal Device, Open Approach
+07VF0DZ	1	Restriction of Right Lower Extremity Lymphatic with Intraluminal Device, Open Approach
+07VF0ZZ	1	Restriction of Right Lower Extremity Lymphatic, Open Approach
+07VF3CZ	1	Restriction of Right Lower Extremity Lymphatic with Extraluminal Device, Percutaneous Approach
+07VF3DZ	1	Restriction of Right Lower Extremity Lymphatic with Intraluminal Device, Percutaneous Approach
+07VF3ZZ	1	Restriction of Right Lower Extremity Lymphatic, Percutaneous Approach
+07VF4CZ	1	Restriction of Right Lower Extremity Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07VF4DZ	1	Restriction of Right Lower Extremity Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07VF4ZZ	1	Restriction of Right Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07VG0CZ	1	Restriction of Left Lower Extremity Lymphatic with Extraluminal Device, Open Approach
+07VG0DZ	1	Restriction of Left Lower Extremity Lymphatic with Intraluminal Device, Open Approach
+07VG0ZZ	1	Restriction of Left Lower Extremity Lymphatic, Open Approach
+07VG3CZ	1	Restriction of Left Lower Extremity Lymphatic with Extraluminal Device, Percutaneous Approach
+07VG3DZ	1	Restriction of Left Lower Extremity Lymphatic with Intraluminal Device, Percutaneous Approach
+07VG3ZZ	1	Restriction of Left Lower Extremity Lymphatic, Percutaneous Approach
+07VG4CZ	1	Restriction of Left Lower Extremity Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07VG4DZ	1	Restriction of Left Lower Extremity Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07VG4ZZ	1	Restriction of Left Lower Extremity Lymphatic, Percutaneous Endoscopic Approach
+07VH0CZ	1	Restriction of Right Inguinal Lymphatic with Extraluminal Device, Open Approach
+07VH0DZ	1	Restriction of Right Inguinal Lymphatic with Intraluminal Device, Open Approach
+07VH0ZZ	1	Restriction of Right Inguinal Lymphatic, Open Approach
+07VH3CZ	1	Restriction of Right Inguinal Lymphatic with Extraluminal Device, Percutaneous Approach
+07VH3DZ	1	Restriction of Right Inguinal Lymphatic with Intraluminal Device, Percutaneous Approach
+07VH3ZZ	1	Restriction of Right Inguinal Lymphatic, Percutaneous Approach
+07VH4CZ	1	Restriction of Right Inguinal Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07VH4DZ	1	Restriction of Right Inguinal Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07VH4ZZ	1	Restriction of Right Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07VJ0CZ	1	Restriction of Left Inguinal Lymphatic with Extraluminal Device, Open Approach
+07VJ0DZ	1	Restriction of Left Inguinal Lymphatic with Intraluminal Device, Open Approach
+07VJ0ZZ	1	Restriction of Left Inguinal Lymphatic, Open Approach
+07VJ3CZ	1	Restriction of Left Inguinal Lymphatic with Extraluminal Device, Percutaneous Approach
+07VJ3DZ	1	Restriction of Left Inguinal Lymphatic with Intraluminal Device, Percutaneous Approach
+07VJ3ZZ	1	Restriction of Left Inguinal Lymphatic, Percutaneous Approach
+07VJ4CZ	1	Restriction of Left Inguinal Lymphatic with Extraluminal Device, Percutaneous Endoscopic Approach
+07VJ4DZ	1	Restriction of Left Inguinal Lymphatic with Intraluminal Device, Percutaneous Endoscopic Approach
+07VJ4ZZ	1	Restriction of Left Inguinal Lymphatic, Percutaneous Endoscopic Approach
+07VK0CZ	1	Restriction of Thoracic Duct with Extraluminal Device, Open Approach
+07VK0DZ	1	Restriction of Thoracic Duct with Intraluminal Device, Open Approach
+07VK0ZZ	1	Restriction of Thoracic Duct, Open Approach
+07VK3CZ	1	Restriction of Thoracic Duct with Extraluminal Device, Percutaneous Approach
+07VK3DZ	1	Restriction of Thoracic Duct with Intraluminal Device, Percutaneous Approach
+07VK3ZZ	1	Restriction of Thoracic Duct, Percutaneous Approach
+07VK4CZ	1	Restriction of Thoracic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+07VK4DZ	1	Restriction of Thoracic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+07VK4ZZ	1	Restriction of Thoracic Duct, Percutaneous Endoscopic Approach
+07VL0CZ	1	Restriction of Cisterna Chyli with Extraluminal Device, Open Approach
+07VL0DZ	1	Restriction of Cisterna Chyli with Intraluminal Device, Open Approach
+07VL0ZZ	1	Restriction of Cisterna Chyli, Open Approach
+07VL3CZ	1	Restriction of Cisterna Chyli with Extraluminal Device, Percutaneous Approach
+07VL3DZ	1	Restriction of Cisterna Chyli with Intraluminal Device, Percutaneous Approach
+07VL3ZZ	1	Restriction of Cisterna Chyli, Percutaneous Approach
+07VL4CZ	1	Restriction of Cisterna Chyli with Extraluminal Device, Percutaneous Endoscopic Approach
+07VL4DZ	1	Restriction of Cisterna Chyli with Intraluminal Device, Percutaneous Endoscopic Approach
+07VL4ZZ	1	Restriction of Cisterna Chyli, Percutaneous Endoscopic Approach
+07W	0	Lymphatic and Hemic Systems, Revision
+07WK00Z	1	Revision of Drainage Device in Thoracic Duct, Open Approach
+07WK03Z	1	Revision of Infusion Device in Thoracic Duct, Open Approach
+07WK07Z	1	Revision of Autologous Tissue Substitute in Thoracic Duct, Open Approach
+07WK0CZ	1	Revision of Extraluminal Device in Thoracic Duct, Open Approach
+07WK0DZ	1	Revision of Intraluminal Device in Thoracic Duct, Open Approach
+07WK0JZ	1	Revision of Synthetic Substitute in Thoracic Duct, Open Approach
+07WK0KZ	1	Revision of Nonautologous Tissue Substitute in Thoracic Duct, Open Approach
+07WK0YZ	1	Revision of Other Device in Thoracic Duct, Open Approach
+07WK30Z	1	Revision of Drainage Device in Thoracic Duct, Percutaneous Approach
+07WK33Z	1	Revision of Infusion Device in Thoracic Duct, Percutaneous Approach
+07WK37Z	1	Revision of Autologous Tissue Substitute in Thoracic Duct, Percutaneous Approach
+07WK3CZ	1	Revision of Extraluminal Device in Thoracic Duct, Percutaneous Approach
+07WK3DZ	1	Revision of Intraluminal Device in Thoracic Duct, Percutaneous Approach
+07WK3JZ	1	Revision of Synthetic Substitute in Thoracic Duct, Percutaneous Approach
+07WK3KZ	1	Revision of Nonautologous Tissue Substitute in Thoracic Duct, Percutaneous Approach
+07WK3YZ	1	Revision of Other Device in Thoracic Duct, Percutaneous Approach
+07WK40Z	1	Revision of Drainage Device in Thoracic Duct, Percutaneous Endoscopic Approach
+07WK43Z	1	Revision of Infusion Device in Thoracic Duct, Percutaneous Endoscopic Approach
+07WK47Z	1	Revision of Autologous Tissue Substitute in Thoracic Duct, Percutaneous Endoscopic Approach
+07WK4CZ	1	Revision of Extraluminal Device in Thoracic Duct, Percutaneous Endoscopic Approach
+07WK4DZ	1	Revision of Intraluminal Device in Thoracic Duct, Percutaneous Endoscopic Approach
+07WK4JZ	1	Revision of Synthetic Substitute in Thoracic Duct, Percutaneous Endoscopic Approach
+07WK4KZ	1	Revision of Nonautologous Tissue Substitute in Thoracic Duct, Percutaneous Endoscopic Approach
+07WK4YZ	1	Revision of Other Device in Thoracic Duct, Percutaneous Endoscopic Approach
+07WKX0Z	1	Revision of Drainage Device in Thoracic Duct, External Approach
+07WKX3Z	1	Revision of Infusion Device in Thoracic Duct, External Approach
+07WKX7Z	1	Revision of Autologous Tissue Substitute in Thoracic Duct, External Approach
+07WKXCZ	1	Revision of Extraluminal Device in Thoracic Duct, External Approach
+07WKXDZ	1	Revision of Intraluminal Device in Thoracic Duct, External Approach
+07WKXJZ	1	Revision of Synthetic Substitute in Thoracic Duct, External Approach
+07WKXKZ	1	Revision of Nonautologous Tissue Substitute in Thoracic Duct, External Approach
+07WL00Z	1	Revision of Drainage Device in Cisterna Chyli, Open Approach
+07WL03Z	1	Revision of Infusion Device in Cisterna Chyli, Open Approach
+07WL07Z	1	Revision of Autologous Tissue Substitute in Cisterna Chyli, Open Approach
+07WL0CZ	1	Revision of Extraluminal Device in Cisterna Chyli, Open Approach
+07WL0DZ	1	Revision of Intraluminal Device in Cisterna Chyli, Open Approach
+07WL0JZ	1	Revision of Synthetic Substitute in Cisterna Chyli, Open Approach
+07WL0KZ	1	Revision of Nonautologous Tissue Substitute in Cisterna Chyli, Open Approach
+07WL0YZ	1	Revision of Other Device in Cisterna Chyli, Open Approach
+07WL30Z	1	Revision of Drainage Device in Cisterna Chyli, Percutaneous Approach
+07WL33Z	1	Revision of Infusion Device in Cisterna Chyli, Percutaneous Approach
+07WL37Z	1	Revision of Autologous Tissue Substitute in Cisterna Chyli, Percutaneous Approach
+07WL3CZ	1	Revision of Extraluminal Device in Cisterna Chyli, Percutaneous Approach
+07WL3DZ	1	Revision of Intraluminal Device in Cisterna Chyli, Percutaneous Approach
+07WL3JZ	1	Revision of Synthetic Substitute in Cisterna Chyli, Percutaneous Approach
+07WL3KZ	1	Revision of Nonautologous Tissue Substitute in Cisterna Chyli, Percutaneous Approach
+07WL3YZ	1	Revision of Other Device in Cisterna Chyli, Percutaneous Approach
+07WL40Z	1	Revision of Drainage Device in Cisterna Chyli, Percutaneous Endoscopic Approach
+07WL43Z	1	Revision of Infusion Device in Cisterna Chyli, Percutaneous Endoscopic Approach
+07WL47Z	1	Revision of Autologous Tissue Substitute in Cisterna Chyli, Percutaneous Endoscopic Approach
+07WL4CZ	1	Revision of Extraluminal Device in Cisterna Chyli, Percutaneous Endoscopic Approach
+07WL4DZ	1	Revision of Intraluminal Device in Cisterna Chyli, Percutaneous Endoscopic Approach
+07WL4JZ	1	Revision of Synthetic Substitute in Cisterna Chyli, Percutaneous Endoscopic Approach
+07WL4KZ	1	Revision of Nonautologous Tissue Substitute in Cisterna Chyli, Percutaneous Endoscopic Approach
+07WL4YZ	1	Revision of Other Device in Cisterna Chyli, Percutaneous Endoscopic Approach
+07WLX0Z	1	Revision of Drainage Device in Cisterna Chyli, External Approach
+07WLX3Z	1	Revision of Infusion Device in Cisterna Chyli, External Approach
+07WLX7Z	1	Revision of Autologous Tissue Substitute in Cisterna Chyli, External Approach
+07WLXCZ	1	Revision of Extraluminal Device in Cisterna Chyli, External Approach
+07WLXDZ	1	Revision of Intraluminal Device in Cisterna Chyli, External Approach
+07WLXJZ	1	Revision of Synthetic Substitute in Cisterna Chyli, External Approach
+07WLXKZ	1	Revision of Nonautologous Tissue Substitute in Cisterna Chyli, External Approach
+07WM00Z	1	Revision of Drainage Device in Thymus, Open Approach
+07WM03Z	1	Revision of Infusion Device in Thymus, Open Approach
+07WM0YZ	1	Revision of Other Device in Thymus, Open Approach
+07WM30Z	1	Revision of Drainage Device in Thymus, Percutaneous Approach
+07WM33Z	1	Revision of Infusion Device in Thymus, Percutaneous Approach
+07WM3YZ	1	Revision of Other Device in Thymus, Percutaneous Approach
+07WM40Z	1	Revision of Drainage Device in Thymus, Percutaneous Endoscopic Approach
+07WM43Z	1	Revision of Infusion Device in Thymus, Percutaneous Endoscopic Approach
+07WM4YZ	1	Revision of Other Device in Thymus, Percutaneous Endoscopic Approach
+07WMX0Z	1	Revision of Drainage Device in Thymus, External Approach
+07WMX3Z	1	Revision of Infusion Device in Thymus, External Approach
+07WN00Z	1	Revision of Drainage Device in Lymphatic, Open Approach
+07WN03Z	1	Revision of Infusion Device in Lymphatic, Open Approach
+07WN07Z	1	Revision of Autologous Tissue Substitute in Lymphatic, Open Approach
+07WN0CZ	1	Revision of Extraluminal Device in Lymphatic, Open Approach
+07WN0DZ	1	Revision of Intraluminal Device in Lymphatic, Open Approach
+07WN0JZ	1	Revision of Synthetic Substitute in Lymphatic, Open Approach
+07WN0KZ	1	Revision of Nonautologous Tissue Substitute in Lymphatic, Open Approach
+07WN0YZ	1	Revision of Other Device in Lymphatic, Open Approach
+07WN30Z	1	Revision of Drainage Device in Lymphatic, Percutaneous Approach
+07WN33Z	1	Revision of Infusion Device in Lymphatic, Percutaneous Approach
+07WN37Z	1	Revision of Autologous Tissue Substitute in Lymphatic, Percutaneous Approach
+07WN3CZ	1	Revision of Extraluminal Device in Lymphatic, Percutaneous Approach
+07WN3DZ	1	Revision of Intraluminal Device in Lymphatic, Percutaneous Approach
+07WN3JZ	1	Revision of Synthetic Substitute in Lymphatic, Percutaneous Approach
+07WN3KZ	1	Revision of Nonautologous Tissue Substitute in Lymphatic, Percutaneous Approach
+07WN3YZ	1	Revision of Other Device in Lymphatic, Percutaneous Approach
+07WN40Z	1	Revision of Drainage Device in Lymphatic, Percutaneous Endoscopic Approach
+07WN43Z	1	Revision of Infusion Device in Lymphatic, Percutaneous Endoscopic Approach
+07WN47Z	1	Revision of Autologous Tissue Substitute in Lymphatic, Percutaneous Endoscopic Approach
+07WN4CZ	1	Revision of Extraluminal Device in Lymphatic, Percutaneous Endoscopic Approach
+07WN4DZ	1	Revision of Intraluminal Device in Lymphatic, Percutaneous Endoscopic Approach
+07WN4JZ	1	Revision of Synthetic Substitute in Lymphatic, Percutaneous Endoscopic Approach
+07WN4KZ	1	Revision of Nonautologous Tissue Substitute in Lymphatic, Percutaneous Endoscopic Approach
+07WN4YZ	1	Revision of Other Device in Lymphatic, Percutaneous Endoscopic Approach
+07WNX0Z	1	Revision of Drainage Device in Lymphatic, External Approach
+07WNX3Z	1	Revision of Infusion Device in Lymphatic, External Approach
+07WNX7Z	1	Revision of Autologous Tissue Substitute in Lymphatic, External Approach
+07WNXCZ	1	Revision of Extraluminal Device in Lymphatic, External Approach
+07WNXDZ	1	Revision of Intraluminal Device in Lymphatic, External Approach
+07WNXJZ	1	Revision of Synthetic Substitute in Lymphatic, External Approach
+07WNXKZ	1	Revision of Nonautologous Tissue Substitute in Lymphatic, External Approach
+07WP00Z	1	Revision of Drainage Device in Spleen, Open Approach
+07WP03Z	1	Revision of Infusion Device in Spleen, Open Approach
+07WP0YZ	1	Revision of Other Device in Spleen, Open Approach
+07WP30Z	1	Revision of Drainage Device in Spleen, Percutaneous Approach
+07WP33Z	1	Revision of Infusion Device in Spleen, Percutaneous Approach
+07WP3YZ	1	Revision of Other Device in Spleen, Percutaneous Approach
+07WP40Z	1	Revision of Drainage Device in Spleen, Percutaneous Endoscopic Approach
+07WP43Z	1	Revision of Infusion Device in Spleen, Percutaneous Endoscopic Approach
+07WP4YZ	1	Revision of Other Device in Spleen, Percutaneous Endoscopic Approach
+07WPX0Z	1	Revision of Drainage Device in Spleen, External Approach
+07WPX3Z	1	Revision of Infusion Device in Spleen, External Approach
+07WT00Z	1	Revision of Drainage Device in Bone Marrow, Open Approach
+07WT30Z	1	Revision of Drainage Device in Bone Marrow, Percutaneous Approach
+07WT40Z	1	Revision of Drainage Device in Bone Marrow, Percutaneous Endoscopic Approach
+07WTX0Z	1	Revision of Drainage Device in Bone Marrow, External Approach
+07Y	0	Lymphatic and Hemic Systems, Transplantation
+07YM0Z0	1	Transplantation of Thymus, Allogeneic, Open Approach
+07YM0Z1	1	Transplantation of Thymus, Syngeneic, Open Approach
+07YM0Z2	1	Transplantation of Thymus, Zooplastic, Open Approach
+07YP0Z0	1	Transplantation of Spleen, Allogeneic, Open Approach
+07YP0Z1	1	Transplantation of Spleen, Syngeneic, Open Approach
+07YP0Z2	1	Transplantation of Spleen, Zooplastic, Open Approach

@@ -1,0 +1,317 @@
+102	0	Obstetrics, Pregnancy, Change
+102073Z	1	Change Monitoring Electrode in Products of Conception, Via Natural or Artificial Opening
+10207YZ	1	Change Other Device in Products of Conception, Via Natural or Artificial Opening
+109	0	Obstetrics, Pregnancy, Drainage
+10900Z9	1	Drainage of Fetal Blood from Products of Conception, Open Approach
+10900ZA	1	Drainage of Fetal Cerebrospinal Fluid from Products of Conception, Open Approach
+10900ZB	1	Drainage of Other Fetal Fluid from Products of Conception, Open Approach
+10900ZC	1	Drainage of Amniotic Fluid, Therapeutic from Products of Conception, Open Approach
+10900ZD	1	Drainage of Other Fluid from Products of Conception, Open Approach
+10900ZU	1	Drainage of Amniotic Fluid, Diagnostic from Products of Conception, Open Approach
+10903Z9	1	Drainage of Fetal Blood from Products of Conception, Percutaneous Approach
+10903ZA	1	Drainage of Fetal Cerebrospinal Fluid from Products of Conception, Percutaneous Approach
+10903ZB	1	Drainage of Other Fetal Fluid from Products of Conception, Percutaneous Approach
+10903ZC	1	Drainage of Amniotic Fluid, Therapeutic from Products of Conception, Percutaneous Approach
+10903ZD	1	Drainage of Other Fluid from Products of Conception, Percutaneous Approach
+10903ZU	1	Drainage of Amniotic Fluid, Diagnostic from Products of Conception, Percutaneous Approach
+10904Z9	1	Drainage of Fetal Blood from Products of Conception, Percutaneous Endoscopic Approach
+10904ZA	1	Drainage of Fetal Cerebrospinal Fluid from Products of Conception, Percutaneous Endoscopic Approach
+10904ZB	1	Drainage of Other Fetal Fluid from Products of Conception, Percutaneous Endoscopic Approach
+10904ZC	1	Drainage of Amniotic Fluid, Therapeutic from Products of Conception, Percutaneous Endoscopic Approach
+10904ZD	1	Drainage of Other Fluid from Products of Conception, Percutaneous Endoscopic Approach
+10904ZU	1	Drainage of Amniotic Fluid, Diagnostic from Products of Conception, Percutaneous Endoscopic Approach
+10907Z9	1	Drainage of Fetal Blood from Products of Conception, Via Natural or Artificial Opening
+10907ZA	1	Drainage of Fetal Cerebrospinal Fluid from Products of Conception, Via Natural or Artificial Opening
+10907ZB	1	Drainage of Other Fetal Fluid from Products of Conception, Via Natural or Artificial Opening
+10907ZC	1	Drainage of Amniotic Fluid, Therapeutic from Products of Conception, Via Natural or Artificial Opening
+10907ZD	1	Drainage of Other Fluid from Products of Conception, Via Natural or Artificial Opening
+10907ZU	1	Drainage of Amniotic Fluid, Diagnostic from Products of Conception, Via Natural or Artificial Opening
+10908Z9	1	Drainage of Fetal Blood from Products of Conception, Via Natural or Artificial Opening Endoscopic
+10908ZA	1	Drainage of Fetal Cerebrospinal Fluid from Products of Conception, Via Natural or Artificial Opening Endoscopic
+10908ZB	1	Drainage of Other Fetal Fluid from Products of Conception, Via Natural or Artificial Opening Endoscopic
+10908ZC	1	Drainage of Amniotic Fluid, Therapeutic from Products of Conception, Via Natural or Artificial Opening Endoscopic
+10908ZD	1	Drainage of Other Fluid from Products of Conception, Via Natural or Artificial Opening Endoscopic
+10908ZU	1	Drainage of Amniotic Fluid, Diagnostic from Products of Conception, Via Natural or Artificial Opening Endoscopic
+10A	0	Obstetrics, Pregnancy, Abortion
+10A00ZZ	1	Abortion of Products of Conception, Open Approach
+10A03ZZ	1	Abortion of Products of Conception, Percutaneous Approach
+10A04ZZ	1	Abortion of Products of Conception, Percutaneous Endoscopic Approach
+10A07Z6	1	Abortion of Products of Conception, Vacuum, Via Natural or Artificial Opening
+10A07ZW	1	Abortion of Products of Conception, Laminaria, Via Natural or Artificial Opening
+10A07ZX	1	Abortion of Products of Conception, Abortifacient, Via Natural or Artificial Opening
+10A07ZZ	1	Abortion of Products of Conception, Via Natural or Artificial Opening
+10A08ZZ	1	Abortion of Products of Conception, Via Natural or Artificial Opening Endoscopic
+10D	0	Obstetrics, Pregnancy, Extraction
+10D00Z0	1	Extraction of Products of Conception, High, Open Approach
+10D00Z1	1	Extraction of Products of Conception, Low, Open Approach
+10D00Z2	1	Extraction of Products of Conception, Extraperitoneal, Open Approach
+10D07Z3	1	Extraction of Products of Conception, Low Forceps, Via Natural or Artificial Opening
+10D07Z4	1	Extraction of Products of Conception, Mid Forceps, Via Natural or Artificial Opening
+10D07Z5	1	Extraction of Products of Conception, High Forceps, Via Natural or Artificial Opening
+10D07Z6	1	Extraction of Products of Conception, Vacuum, Via Natural or Artificial Opening
+10D07Z7	1	Extraction of Products of Conception, Internal Version, Via Natural or Artificial Opening
+10D07Z8	1	Extraction of Products of Conception, Other, Via Natural or Artificial Opening
+10D10ZZ	1	Extraction of Products of Conception, Retained, Open Approach
+10D17Z9	1	Manual Extraction of Products of Conception, Retained, Via Natural or Artificial Opening
+10D17ZZ	1	Extraction of Products of Conception, Retained, Via Natural or Artificial Opening
+10D18Z9	1	Manual Extraction of Products of Conception, Retained, Via Natural or Artificial Opening Endoscopic
+10D18ZZ	1	Extraction of Products of Conception, Retained, Via Natural or Artificial Opening Endoscopic
+10D20ZZ	1	Extraction of Products of Conception, Ectopic, Open Approach
+10D24ZZ	1	Extraction of Products of Conception, Ectopic, Percutaneous Endoscopic Approach
+10D27ZZ	1	Extraction of Products of Conception, Ectopic, Via Natural or Artificial Opening
+10D28ZZ	1	Extraction of Products of Conception, Ectopic, Via Natural or Artificial Opening Endoscopic
+10E	0	Obstetrics, Pregnancy, Delivery
+10E0XZZ	1	Delivery of Products of Conception, External Approach
+10H	0	Obstetrics, Pregnancy, Insertion
+10H003Z	1	Insertion of Monitoring Electrode into Products of Conception, Open Approach
+10H00YZ	1	Insertion of Other Device into Products of Conception, Open Approach
+10H073Z	1	Insertion of Monitoring Electrode into Products of Conception, Via Natural or Artificial Opening
+10H07YZ	1	Insertion of Other Device into Products of Conception, Via Natural or Artificial Opening
+10J	0	Obstetrics, Pregnancy, Inspection
+10J00ZZ	1	Inspection of Products of Conception, Open Approach
+10J03ZZ	1	Inspection of Products of Conception, Percutaneous Approach
+10J04ZZ	1	Inspection of Products of Conception, Percutaneous Endoscopic Approach
+10J07ZZ	1	Inspection of Products of Conception, Via Natural or Artificial Opening
+10J08ZZ	1	Inspection of Products of Conception, Via Natural or Artificial Opening Endoscopic
+10J0XZZ	1	Inspection of Products of Conception, External Approach
+10J10ZZ	1	Inspection of Products of Conception, Retained, Open Approach
+10J13ZZ	1	Inspection of Products of Conception, Retained, Percutaneous Approach
+10J14ZZ	1	Inspection of Products of Conception, Retained, Percutaneous Endoscopic Approach
+10J17ZZ	1	Inspection of Products of Conception, Retained, Via Natural or Artificial Opening
+10J18ZZ	1	Inspection of Products of Conception, Retained, Via Natural or Artificial Opening Endoscopic
+10J1XZZ	1	Inspection of Products of Conception, Retained, External Approach
+10J20ZZ	1	Inspection of Products of Conception, Ectopic, Open Approach
+10J23ZZ	1	Inspection of Products of Conception, Ectopic, Percutaneous Approach
+10J24ZZ	1	Inspection of Products of Conception, Ectopic, Percutaneous Endoscopic Approach
+10J27ZZ	1	Inspection of Products of Conception, Ectopic, Via Natural or Artificial Opening
+10J28ZZ	1	Inspection of Products of Conception, Ectopic, Via Natural or Artificial Opening Endoscopic
+10J2XZZ	1	Inspection of Products of Conception, Ectopic, External Approach
+10P	0	Obstetrics, Pregnancy, Removal
+10P003Z	1	Removal of Monitoring Electrode from Products of Conception, Open Approach
+10P00YZ	1	Removal of Other Device from Products of Conception, Open Approach
+10P073Z	1	Removal of Monitoring Electrode from Products of Conception, Via Natural or Artificial Opening
+10P07YZ	1	Removal of Other Device from Products of Conception, Via Natural or Artificial Opening
+10Q	0	Obstetrics, Pregnancy, Repair
+10Q00YE	1	Repair Nervous System in Products of Conception with Other Device, Open Approach
+10Q00YF	1	Repair Cardiovascular System in Products of Conception with Other Device, Open Approach
+10Q00YG	1	Repair Lymphatics and Hemic in Products of Conception with Other Device, Open Approach
+10Q00YH	1	Repair Eye in Products of Conception with Other Device, Open Approach
+10Q00YJ	1	Repair Ear, Nose and Sinus in Products of Conception with Other Device, Open Approach
+10Q00YK	1	Repair Respiratory System in Products of Conception with Other Device, Open Approach
+10Q00YL	1	Repair Mouth and Throat in Products of Conception with Other Device, Open Approach
+10Q00YM	1	Repair Gastrointestinal System in Products of Conception with Other Device, Open Approach
+10Q00YN	1	Repair Hepatobiliary and Pancreas in Products of Conception with Other Device, Open Approach
+10Q00YP	1	Repair Endocrine System in Products of Conception with Other Device, Open Approach
+10Q00YQ	1	Repair Skin in Products of Conception with Other Device, Open Approach
+10Q00YR	1	Repair Musculoskeletal System in Products of Conception with Other Device, Open Approach
+10Q00YS	1	Repair Urinary System in Products of Conception with Other Device, Open Approach
+10Q00YT	1	Repair Female Reproductive System in Products of Conception with Other Device, Open Approach
+10Q00YV	1	Repair Male Reproductive System in Products of Conception with Other Device, Open Approach
+10Q00YY	1	Repair Other Body System in Products of Conception with Other Device, Open Approach
+10Q00ZE	1	Repair Nervous System in Products of Conception, Open Approach
+10Q00ZF	1	Repair Cardiovascular System in Products of Conception, Open Approach
+10Q00ZG	1	Repair Lymphatics and Hemic in Products of Conception, Open Approach
+10Q00ZH	1	Repair Eye in Products of Conception, Open Approach
+10Q00ZJ	1	Repair Ear, Nose and Sinus in Products of Conception, Open Approach
+10Q00ZK	1	Repair Respiratory System in Products of Conception, Open Approach
+10Q00ZL	1	Repair Mouth and Throat in Products of Conception, Open Approach
+10Q00ZM	1	Repair Gastrointestinal System in Products of Conception, Open Approach
+10Q00ZN	1	Repair Hepatobiliary and Pancreas in Products of Conception, Open Approach
+10Q00ZP	1	Repair Endocrine System in Products of Conception, Open Approach
+10Q00ZQ	1	Repair Skin in Products of Conception, Open Approach
+10Q00ZR	1	Repair Musculoskeletal System in Products of Conception, Open Approach
+10Q00ZS	1	Repair Urinary System in Products of Conception, Open Approach
+10Q00ZT	1	Repair Female Reproductive System in Products of Conception, Open Approach
+10Q00ZV	1	Repair Male Reproductive System in Products of Conception, Open Approach
+10Q00ZY	1	Repair Other Body System in Products of Conception, Open Approach
+10Q03YE	1	Repair Nervous System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YF	1	Repair Cardiovascular System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YG	1	Repair Lymphatics and Hemic in Products of Conception with Other Device, Percutaneous Approach
+10Q03YH	1	Repair Eye in Products of Conception with Other Device, Percutaneous Approach
+10Q03YJ	1	Repair Ear, Nose and Sinus in Products of Conception with Other Device, Percutaneous Approach
+10Q03YK	1	Repair Respiratory System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YL	1	Repair Mouth and Throat in Products of Conception with Other Device, Percutaneous Approach
+10Q03YM	1	Repair Gastrointestinal System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YN	1	Repair Hepatobiliary and Pancreas in Products of Conception with Other Device, Percutaneous Approach
+10Q03YP	1	Repair Endocrine System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YQ	1	Repair Skin in Products of Conception with Other Device, Percutaneous Approach
+10Q03YR	1	Repair Musculoskeletal System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YS	1	Repair Urinary System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YT	1	Repair Female Reproductive System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YV	1	Repair Male Reproductive System in Products of Conception with Other Device, Percutaneous Approach
+10Q03YY	1	Repair Other Body System in Products of Conception with Other Device, Percutaneous Approach
+10Q03ZE	1	Repair Nervous System in Products of Conception, Percutaneous Approach
+10Q03ZF	1	Repair Cardiovascular System in Products of Conception, Percutaneous Approach
+10Q03ZG	1	Repair Lymphatics and Hemic in Products of Conception, Percutaneous Approach
+10Q03ZH	1	Repair Eye in Products of Conception, Percutaneous Approach
+10Q03ZJ	1	Repair Ear, Nose and Sinus in Products of Conception, Percutaneous Approach
+10Q03ZK	1	Repair Respiratory System in Products of Conception, Percutaneous Approach
+10Q03ZL	1	Repair Mouth and Throat in Products of Conception, Percutaneous Approach
+10Q03ZM	1	Repair Gastrointestinal System in Products of Conception, Percutaneous Approach
+10Q03ZN	1	Repair Hepatobiliary and Pancreas in Products of Conception, Percutaneous Approach
+10Q03ZP	1	Repair Endocrine System in Products of Conception, Percutaneous Approach
+10Q03ZQ	1	Repair Skin in Products of Conception, Percutaneous Approach
+10Q03ZR	1	Repair Musculoskeletal System in Products of Conception, Percutaneous Approach
+10Q03ZS	1	Repair Urinary System in Products of Conception, Percutaneous Approach
+10Q03ZT	1	Repair Female Reproductive System in Products of Conception, Percutaneous Approach
+10Q03ZV	1	Repair Male Reproductive System in Products of Conception, Percutaneous Approach
+10Q03ZY	1	Repair Other Body System in Products of Conception, Percutaneous Approach
+10Q04YE	1	Repair Nervous System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YF	1	Repair Cardiovascular System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YG	1	Repair Lymphatics and Hemic in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YH	1	Repair Eye in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YJ	1	Repair Ear, Nose and Sinus in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YK	1	Repair Respiratory System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YL	1	Repair Mouth and Throat in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YM	1	Repair Gastrointestinal System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YN	1	Repair Hepatobiliary and Pancreas in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YP	1	Repair Endocrine System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YQ	1	Repair Skin in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YR	1	Repair Musculoskeletal System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YS	1	Repair Urinary System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YT	1	Repair Female Reproductive System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YV	1	Repair Male Reproductive System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04YY	1	Repair Other Body System in Products of Conception with Other Device, Percutaneous Endoscopic Approach
+10Q04ZE	1	Repair Nervous System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZF	1	Repair Cardiovascular System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZG	1	Repair Lymphatics and Hemic in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZH	1	Repair Eye in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZJ	1	Repair Ear, Nose and Sinus in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZK	1	Repair Respiratory System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZL	1	Repair Mouth and Throat in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZM	1	Repair Gastrointestinal System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZN	1	Repair Hepatobiliary and Pancreas in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZP	1	Repair Endocrine System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZQ	1	Repair Skin in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZR	1	Repair Musculoskeletal System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZS	1	Repair Urinary System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZT	1	Repair Female Reproductive System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZV	1	Repair Male Reproductive System in Products of Conception, Percutaneous Endoscopic Approach
+10Q04ZY	1	Repair Other Body System in Products of Conception, Percutaneous Endoscopic Approach
+10Q07YE	1	Repair Nervous System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YF	1	Repair Cardiovascular System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YG	1	Repair Lymphatics and Hemic in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YH	1	Repair Eye in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YJ	1	Repair Ear, Nose and Sinus in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YK	1	Repair Respiratory System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YL	1	Repair Mouth and Throat in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YM	1	Repair Gastrointestinal System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YN	1	Repair Hepatobiliary and Pancreas in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YP	1	Repair Endocrine System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YQ	1	Repair Skin in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YR	1	Repair Musculoskeletal System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YS	1	Repair Urinary System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YT	1	Repair Female Reproductive System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YV	1	Repair Male Reproductive System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07YY	1	Repair Other Body System in Products of Conception with Other Device, Via Natural or Artificial Opening
+10Q07ZE	1	Repair Nervous System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZF	1	Repair Cardiovascular System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZG	1	Repair Lymphatics and Hemic in Products of Conception, Via Natural or Artificial Opening
+10Q07ZH	1	Repair Eye in Products of Conception, Via Natural or Artificial Opening
+10Q07ZJ	1	Repair Ear, Nose and Sinus in Products of Conception, Via Natural or Artificial Opening
+10Q07ZK	1	Repair Respiratory System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZL	1	Repair Mouth and Throat in Products of Conception, Via Natural or Artificial Opening
+10Q07ZM	1	Repair Gastrointestinal System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZN	1	Repair Hepatobiliary and Pancreas in Products of Conception, Via Natural or Artificial Opening
+10Q07ZP	1	Repair Endocrine System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZQ	1	Repair Skin in Products of Conception, Via Natural or Artificial Opening
+10Q07ZR	1	Repair Musculoskeletal System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZS	1	Repair Urinary System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZT	1	Repair Female Reproductive System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZV	1	Repair Male Reproductive System in Products of Conception, Via Natural or Artificial Opening
+10Q07ZY	1	Repair Other Body System in Products of Conception, Via Natural or Artificial Opening
+10Q08YE	1	Repair Nervous System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YF	1	Repair Cardiovascular System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YG	1	Repair Lymphatics and Hemic in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YH	1	Repair Eye in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YJ	1	Repair Ear, Nose and Sinus in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YK	1	Repair Respiratory System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YL	1	Repair Mouth and Throat in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YM	1	Repair Gastrointestinal System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YN	1	Repair Hepatobiliary and Pancreas in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YP	1	Repair Endocrine System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YQ	1	Repair Skin in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YR	1	Repair Musculoskeletal System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YS	1	Repair Urinary System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YT	1	Repair Female Reproductive System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YV	1	Repair Male Reproductive System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08YY	1	Repair Other Body System in Products of Conception with Other Device, Via Natural or Artificial Opening Endoscopic
+10Q08ZE	1	Repair Nervous System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZF	1	Repair Cardiovascular System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZG	1	Repair Lymphatics and Hemic in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZH	1	Repair Eye in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZJ	1	Repair Ear, Nose and Sinus in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZK	1	Repair Respiratory System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZL	1	Repair Mouth and Throat in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZM	1	Repair Gastrointestinal System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZN	1	Repair Hepatobiliary and Pancreas in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZP	1	Repair Endocrine System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZQ	1	Repair Skin in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZR	1	Repair Musculoskeletal System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZS	1	Repair Urinary System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZT	1	Repair Female Reproductive System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZV	1	Repair Male Reproductive System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10Q08ZY	1	Repair Other Body System in Products of Conception, Via Natural or Artificial Opening Endoscopic
+10S	0	Obstetrics, Pregnancy, Reposition
+10S07ZZ	1	Reposition Products of Conception, Via Natural or Artificial Opening
+10S0XZZ	1	Reposition Products of Conception, External Approach
+10S20ZZ	1	Reposition Products of Conception, Ectopic, Open Approach
+10S23ZZ	1	Reposition Products of Conception, Ectopic, Percutaneous Approach
+10S24ZZ	1	Reposition Products of Conception, Ectopic, Percutaneous Endoscopic Approach
+10S27ZZ	1	Reposition Products of Conception, Ectopic, Via Natural or Artificial Opening
+10S28ZZ	1	Reposition Products of Conception, Ectopic, Via Natural or Artificial Opening Endoscopic
+10T	0	Obstetrics, Pregnancy, Resection
+10T20ZZ	1	Resection of Products of Conception, Ectopic, Open Approach
+10T23ZZ	1	Resection of Products of Conception, Ectopic, Percutaneous Approach
+10T24ZZ	1	Resection of Products of Conception, Ectopic, Percutaneous Endoscopic Approach
+10T27ZZ	1	Resection of Products of Conception, Ectopic, Via Natural or Artificial Opening
+10T28ZZ	1	Resection of Products of Conception, Ectopic, Via Natural or Artificial Opening Endoscopic
+10Y	0	Obstetrics, Pregnancy, Transplantation
+10Y03ZE	1	Transplantation of Nervous System into Products of Conception, Percutaneous Approach
+10Y03ZF	1	Transplantation of Cardiovascular System into Products of Conception, Percutaneous Approach
+10Y03ZG	1	Transplantation of Lymphatics and Hemic into Products of Conception, Percutaneous Approach
+10Y03ZH	1	Transplantation of Eye into Products of Conception, Percutaneous Approach
+10Y03ZJ	1	Transplantation of Ear, Nose and Sinus into Products of Conception, Percutaneous Approach
+10Y03ZK	1	Transplantation of Respiratory System into Products of Conception, Percutaneous Approach
+10Y03ZL	1	Transplantation of Mouth and Throat into Products of Conception, Percutaneous Approach
+10Y03ZM	1	Transplantation of Gastrointestinal System into Products of Conception, Percutaneous Approach
+10Y03ZN	1	Transplantation of Hepatobiliary and Pancreas into Products of Conception, Percutaneous Approach
+10Y03ZP	1	Transplantation of Endocrine System into Products of Conception, Percutaneous Approach
+10Y03ZQ	1	Transplantation of Skin into Products of Conception, Percutaneous Approach
+10Y03ZR	1	Transplantation of Musculoskeletal System into Products of Conception, Percutaneous Approach
+10Y03ZS	1	Transplantation of Urinary System into Products of Conception, Percutaneous Approach
+10Y03ZT	1	Transplantation of Female Reproductive System into Products of Conception, Percutaneous Approach
+10Y03ZV	1	Transplantation of Male Reproductive System into Products of Conception, Percutaneous Approach
+10Y03ZY	1	Transplantation of Other Body System into Products of Conception, Percutaneous Approach
+10Y04ZE	1	Transplantation of Nervous System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZF	1	Transplantation of Cardiovascular System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZG	1	Transplantation of Lymphatics and Hemic into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZH	1	Transplantation of Eye into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZJ	1	Transplantation of Ear, Nose and Sinus into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZK	1	Transplantation of Respiratory System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZL	1	Transplantation of Mouth and Throat into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZM	1	Transplantation of Gastrointestinal System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZN	1	Transplantation of Hepatobiliary and Pancreas into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZP	1	Transplantation of Endocrine System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZQ	1	Transplantation of Skin into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZR	1	Transplantation of Musculoskeletal System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZS	1	Transplantation of Urinary System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZT	1	Transplantation of Female Reproductive System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZV	1	Transplantation of Male Reproductive System into Products of Conception, Percutaneous Endoscopic Approach
+10Y04ZY	1	Transplantation of Other Body System into Products of Conception, Percutaneous Endoscopic Approach
+10Y07ZE	1	Transplantation of Nervous System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZF	1	Transplantation of Cardiovascular System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZG	1	Transplantation of Lymphatics and Hemic into Products of Conception, Via Natural or Artificial Opening
+10Y07ZH	1	Transplantation of Eye into Products of Conception, Via Natural or Artificial Opening
+10Y07ZJ	1	Transplantation of Ear, Nose and Sinus into Products of Conception, Via Natural or Artificial Opening
+10Y07ZK	1	Transplantation of Respiratory System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZL	1	Transplantation of Mouth and Throat into Products of Conception, Via Natural or Artificial Opening
+10Y07ZM	1	Transplantation of Gastrointestinal System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZN	1	Transplantation of Hepatobiliary and Pancreas into Products of Conception, Via Natural or Artificial Opening
+10Y07ZP	1	Transplantation of Endocrine System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZQ	1	Transplantation of Skin into Products of Conception, Via Natural or Artificial Opening
+10Y07ZR	1	Transplantation of Musculoskeletal System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZS	1	Transplantation of Urinary System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZT	1	Transplantation of Female Reproductive System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZV	1	Transplantation of Male Reproductive System into Products of Conception, Via Natural or Artificial Opening
+10Y07ZY	1	Transplantation of Other Body System into Products of Conception, Via Natural or Artificial Opening

@@ -1,0 +1,1651 @@
+0N2	0	Head and Facial Bones, Change
+0N20X0Z	1	Change Drainage Device in Skull, External Approach
+0N20XYZ	1	Change Other Device in Skull, External Approach
+0N2BX0Z	1	Change Drainage Device in Nasal Bone, External Approach
+0N2BXYZ	1	Change Other Device in Nasal Bone, External Approach
+0N2WX0Z	1	Change Drainage Device in Facial Bone, External Approach
+0N2WXYZ	1	Change Other Device in Facial Bone, External Approach
+0N5	0	Head and Facial Bones, Destruction
+0N500ZZ	1	Destruction of Skull, Open Approach
+0N503ZZ	1	Destruction of Skull, Percutaneous Approach
+0N504ZZ	1	Destruction of Skull, Percutaneous Endoscopic Approach
+0N510ZZ	1	Destruction of Frontal Bone, Open Approach
+0N513ZZ	1	Destruction of Frontal Bone, Percutaneous Approach
+0N514ZZ	1	Destruction of Frontal Bone, Percutaneous Endoscopic Approach
+0N530ZZ	1	Destruction of Right Parietal Bone, Open Approach
+0N533ZZ	1	Destruction of Right Parietal Bone, Percutaneous Approach
+0N534ZZ	1	Destruction of Right Parietal Bone, Percutaneous Endoscopic Approach
+0N540ZZ	1	Destruction of Left Parietal Bone, Open Approach
+0N543ZZ	1	Destruction of Left Parietal Bone, Percutaneous Approach
+0N544ZZ	1	Destruction of Left Parietal Bone, Percutaneous Endoscopic Approach
+0N550ZZ	1	Destruction of Right Temporal Bone, Open Approach
+0N553ZZ	1	Destruction of Right Temporal Bone, Percutaneous Approach
+0N554ZZ	1	Destruction of Right Temporal Bone, Percutaneous Endoscopic Approach
+0N560ZZ	1	Destruction of Left Temporal Bone, Open Approach
+0N563ZZ	1	Destruction of Left Temporal Bone, Percutaneous Approach
+0N564ZZ	1	Destruction of Left Temporal Bone, Percutaneous Endoscopic Approach
+0N570ZZ	1	Destruction of Occipital Bone, Open Approach
+0N573ZZ	1	Destruction of Occipital Bone, Percutaneous Approach
+0N574ZZ	1	Destruction of Occipital Bone, Percutaneous Endoscopic Approach
+0N5B0ZZ	1	Destruction of Nasal Bone, Open Approach
+0N5B3ZZ	1	Destruction of Nasal Bone, Percutaneous Approach
+0N5B4ZZ	1	Destruction of Nasal Bone, Percutaneous Endoscopic Approach
+0N5C0ZZ	1	Destruction of Sphenoid Bone, Open Approach
+0N5C3ZZ	1	Destruction of Sphenoid Bone, Percutaneous Approach
+0N5C4ZZ	1	Destruction of Sphenoid Bone, Percutaneous Endoscopic Approach
+0N5F0ZZ	1	Destruction of Right Ethmoid Bone, Open Approach
+0N5F3ZZ	1	Destruction of Right Ethmoid Bone, Percutaneous Approach
+0N5F4ZZ	1	Destruction of Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0N5G0ZZ	1	Destruction of Left Ethmoid Bone, Open Approach
+0N5G3ZZ	1	Destruction of Left Ethmoid Bone, Percutaneous Approach
+0N5G4ZZ	1	Destruction of Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0N5H0ZZ	1	Destruction of Right Lacrimal Bone, Open Approach
+0N5H3ZZ	1	Destruction of Right Lacrimal Bone, Percutaneous Approach
+0N5H4ZZ	1	Destruction of Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0N5J0ZZ	1	Destruction of Left Lacrimal Bone, Open Approach
+0N5J3ZZ	1	Destruction of Left Lacrimal Bone, Percutaneous Approach
+0N5J4ZZ	1	Destruction of Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0N5K0ZZ	1	Destruction of Right Palatine Bone, Open Approach
+0N5K3ZZ	1	Destruction of Right Palatine Bone, Percutaneous Approach
+0N5K4ZZ	1	Destruction of Right Palatine Bone, Percutaneous Endoscopic Approach
+0N5L0ZZ	1	Destruction of Left Palatine Bone, Open Approach
+0N5L3ZZ	1	Destruction of Left Palatine Bone, Percutaneous Approach
+0N5L4ZZ	1	Destruction of Left Palatine Bone, Percutaneous Endoscopic Approach
+0N5M0ZZ	1	Destruction of Right Zygomatic Bone, Open Approach
+0N5M3ZZ	1	Destruction of Right Zygomatic Bone, Percutaneous Approach
+0N5M4ZZ	1	Destruction of Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0N5N0ZZ	1	Destruction of Left Zygomatic Bone, Open Approach
+0N5N3ZZ	1	Destruction of Left Zygomatic Bone, Percutaneous Approach
+0N5N4ZZ	1	Destruction of Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0N5P0ZZ	1	Destruction of Right Orbit, Open Approach
+0N5P3ZZ	1	Destruction of Right Orbit, Percutaneous Approach
+0N5P4ZZ	1	Destruction of Right Orbit, Percutaneous Endoscopic Approach
+0N5Q0ZZ	1	Destruction of Left Orbit, Open Approach
+0N5Q3ZZ	1	Destruction of Left Orbit, Percutaneous Approach
+0N5Q4ZZ	1	Destruction of Left Orbit, Percutaneous Endoscopic Approach
+0N5R0ZZ	1	Destruction of Maxilla, Open Approach
+0N5R3ZZ	1	Destruction of Maxilla, Percutaneous Approach
+0N5R4ZZ	1	Destruction of Maxilla, Percutaneous Endoscopic Approach
+0N5T0ZZ	1	Destruction of Right Mandible, Open Approach
+0N5T3ZZ	1	Destruction of Right Mandible, Percutaneous Approach
+0N5T4ZZ	1	Destruction of Right Mandible, Percutaneous Endoscopic Approach
+0N5V0ZZ	1	Destruction of Left Mandible, Open Approach
+0N5V3ZZ	1	Destruction of Left Mandible, Percutaneous Approach
+0N5V4ZZ	1	Destruction of Left Mandible, Percutaneous Endoscopic Approach
+0N5X0ZZ	1	Destruction of Hyoid Bone, Open Approach
+0N5X3ZZ	1	Destruction of Hyoid Bone, Percutaneous Approach
+0N5X4ZZ	1	Destruction of Hyoid Bone, Percutaneous Endoscopic Approach
+0N8	0	Head and Facial Bones, Division
+0N800ZZ	1	Division of Skull, Open Approach
+0N803ZZ	1	Division of Skull, Percutaneous Approach
+0N804ZZ	1	Division of Skull, Percutaneous Endoscopic Approach
+0N810ZZ	1	Division of Frontal Bone, Open Approach
+0N813ZZ	1	Division of Frontal Bone, Percutaneous Approach
+0N814ZZ	1	Division of Frontal Bone, Percutaneous Endoscopic Approach
+0N830ZZ	1	Division of Right Parietal Bone, Open Approach
+0N833ZZ	1	Division of Right Parietal Bone, Percutaneous Approach
+0N834ZZ	1	Division of Right Parietal Bone, Percutaneous Endoscopic Approach
+0N840ZZ	1	Division of Left Parietal Bone, Open Approach
+0N843ZZ	1	Division of Left Parietal Bone, Percutaneous Approach
+0N844ZZ	1	Division of Left Parietal Bone, Percutaneous Endoscopic Approach
+0N850ZZ	1	Division of Right Temporal Bone, Open Approach
+0N853ZZ	1	Division of Right Temporal Bone, Percutaneous Approach
+0N854ZZ	1	Division of Right Temporal Bone, Percutaneous Endoscopic Approach
+0N860ZZ	1	Division of Left Temporal Bone, Open Approach
+0N863ZZ	1	Division of Left Temporal Bone, Percutaneous Approach
+0N864ZZ	1	Division of Left Temporal Bone, Percutaneous Endoscopic Approach
+0N870ZZ	1	Division of Occipital Bone, Open Approach
+0N873ZZ	1	Division of Occipital Bone, Percutaneous Approach
+0N874ZZ	1	Division of Occipital Bone, Percutaneous Endoscopic Approach
+0N8B0ZZ	1	Division of Nasal Bone, Open Approach
+0N8B3ZZ	1	Division of Nasal Bone, Percutaneous Approach
+0N8B4ZZ	1	Division of Nasal Bone, Percutaneous Endoscopic Approach
+0N8C0ZZ	1	Division of Sphenoid Bone, Open Approach
+0N8C3ZZ	1	Division of Sphenoid Bone, Percutaneous Approach
+0N8C4ZZ	1	Division of Sphenoid Bone, Percutaneous Endoscopic Approach
+0N8F0ZZ	1	Division of Right Ethmoid Bone, Open Approach
+0N8F3ZZ	1	Division of Right Ethmoid Bone, Percutaneous Approach
+0N8F4ZZ	1	Division of Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0N8G0ZZ	1	Division of Left Ethmoid Bone, Open Approach
+0N8G3ZZ	1	Division of Left Ethmoid Bone, Percutaneous Approach
+0N8G4ZZ	1	Division of Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0N8H0ZZ	1	Division of Right Lacrimal Bone, Open Approach
+0N8H3ZZ	1	Division of Right Lacrimal Bone, Percutaneous Approach
+0N8H4ZZ	1	Division of Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0N8J0ZZ	1	Division of Left Lacrimal Bone, Open Approach
+0N8J3ZZ	1	Division of Left Lacrimal Bone, Percutaneous Approach
+0N8J4ZZ	1	Division of Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0N8K0ZZ	1	Division of Right Palatine Bone, Open Approach
+0N8K3ZZ	1	Division of Right Palatine Bone, Percutaneous Approach
+0N8K4ZZ	1	Division of Right Palatine Bone, Percutaneous Endoscopic Approach
+0N8L0ZZ	1	Division of Left Palatine Bone, Open Approach
+0N8L3ZZ	1	Division of Left Palatine Bone, Percutaneous Approach
+0N8L4ZZ	1	Division of Left Palatine Bone, Percutaneous Endoscopic Approach
+0N8M0ZZ	1	Division of Right Zygomatic Bone, Open Approach
+0N8M3ZZ	1	Division of Right Zygomatic Bone, Percutaneous Approach
+0N8M4ZZ	1	Division of Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0N8N0ZZ	1	Division of Left Zygomatic Bone, Open Approach
+0N8N3ZZ	1	Division of Left Zygomatic Bone, Percutaneous Approach
+0N8N4ZZ	1	Division of Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0N8P0ZZ	1	Division of Right Orbit, Open Approach
+0N8P3ZZ	1	Division of Right Orbit, Percutaneous Approach
+0N8P4ZZ	1	Division of Right Orbit, Percutaneous Endoscopic Approach
+0N8Q0ZZ	1	Division of Left Orbit, Open Approach
+0N8Q3ZZ	1	Division of Left Orbit, Percutaneous Approach
+0N8Q4ZZ	1	Division of Left Orbit, Percutaneous Endoscopic Approach
+0N8R0ZZ	1	Division of Maxilla, Open Approach
+0N8R3ZZ	1	Division of Maxilla, Percutaneous Approach
+0N8R4ZZ	1	Division of Maxilla, Percutaneous Endoscopic Approach
+0N8T0ZZ	1	Division of Right Mandible, Open Approach
+0N8T3ZZ	1	Division of Right Mandible, Percutaneous Approach
+0N8T4ZZ	1	Division of Right Mandible, Percutaneous Endoscopic Approach
+0N8V0ZZ	1	Division of Left Mandible, Open Approach
+0N8V3ZZ	1	Division of Left Mandible, Percutaneous Approach
+0N8V4ZZ	1	Division of Left Mandible, Percutaneous Endoscopic Approach
+0N8X0ZZ	1	Division of Hyoid Bone, Open Approach
+0N8X3ZZ	1	Division of Hyoid Bone, Percutaneous Approach
+0N8X4ZZ	1	Division of Hyoid Bone, Percutaneous Endoscopic Approach
+0N9	0	Head and Facial Bones, Drainage
+0N9000Z	1	Drainage of Skull with Drainage Device, Open Approach
+0N900ZX	1	Drainage of Skull, Open Approach, Diagnostic
+0N900ZZ	1	Drainage of Skull, Open Approach
+0N9030Z	1	Drainage of Skull with Drainage Device, Percutaneous Approach
+0N903ZX	1	Drainage of Skull, Percutaneous Approach, Diagnostic
+0N903ZZ	1	Drainage of Skull, Percutaneous Approach
+0N9040Z	1	Drainage of Skull with Drainage Device, Percutaneous Endoscopic Approach
+0N904ZX	1	Drainage of Skull, Percutaneous Endoscopic Approach, Diagnostic
+0N904ZZ	1	Drainage of Skull, Percutaneous Endoscopic Approach
+0N9100Z	1	Drainage of Frontal Bone with Drainage Device, Open Approach
+0N910ZX	1	Drainage of Frontal Bone, Open Approach, Diagnostic
+0N910ZZ	1	Drainage of Frontal Bone, Open Approach
+0N9130Z	1	Drainage of Frontal Bone with Drainage Device, Percutaneous Approach
+0N913ZX	1	Drainage of Frontal Bone, Percutaneous Approach, Diagnostic
+0N913ZZ	1	Drainage of Frontal Bone, Percutaneous Approach
+0N9140Z	1	Drainage of Frontal Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N914ZX	1	Drainage of Frontal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N914ZZ	1	Drainage of Frontal Bone, Percutaneous Endoscopic Approach
+0N9300Z	1	Drainage of Right Parietal Bone with Drainage Device, Open Approach
+0N930ZX	1	Drainage of Right Parietal Bone, Open Approach, Diagnostic
+0N930ZZ	1	Drainage of Right Parietal Bone, Open Approach
+0N9330Z	1	Drainage of Right Parietal Bone with Drainage Device, Percutaneous Approach
+0N933ZX	1	Drainage of Right Parietal Bone, Percutaneous Approach, Diagnostic
+0N933ZZ	1	Drainage of Right Parietal Bone, Percutaneous Approach
+0N9340Z	1	Drainage of Right Parietal Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N934ZX	1	Drainage of Right Parietal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N934ZZ	1	Drainage of Right Parietal Bone, Percutaneous Endoscopic Approach
+0N9400Z	1	Drainage of Left Parietal Bone with Drainage Device, Open Approach
+0N940ZX	1	Drainage of Left Parietal Bone, Open Approach, Diagnostic
+0N940ZZ	1	Drainage of Left Parietal Bone, Open Approach
+0N9430Z	1	Drainage of Left Parietal Bone with Drainage Device, Percutaneous Approach
+0N943ZX	1	Drainage of Left Parietal Bone, Percutaneous Approach, Diagnostic
+0N943ZZ	1	Drainage of Left Parietal Bone, Percutaneous Approach
+0N9440Z	1	Drainage of Left Parietal Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N944ZX	1	Drainage of Left Parietal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N944ZZ	1	Drainage of Left Parietal Bone, Percutaneous Endoscopic Approach
+0N9500Z	1	Drainage of Right Temporal Bone with Drainage Device, Open Approach
+0N950ZX	1	Drainage of Right Temporal Bone, Open Approach, Diagnostic
+0N950ZZ	1	Drainage of Right Temporal Bone, Open Approach
+0N9530Z	1	Drainage of Right Temporal Bone with Drainage Device, Percutaneous Approach
+0N953ZX	1	Drainage of Right Temporal Bone, Percutaneous Approach, Diagnostic
+0N953ZZ	1	Drainage of Right Temporal Bone, Percutaneous Approach
+0N9540Z	1	Drainage of Right Temporal Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N954ZX	1	Drainage of Right Temporal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N954ZZ	1	Drainage of Right Temporal Bone, Percutaneous Endoscopic Approach
+0N9600Z	1	Drainage of Left Temporal Bone with Drainage Device, Open Approach
+0N960ZX	1	Drainage of Left Temporal Bone, Open Approach, Diagnostic
+0N960ZZ	1	Drainage of Left Temporal Bone, Open Approach
+0N9630Z	1	Drainage of Left Temporal Bone with Drainage Device, Percutaneous Approach
+0N963ZX	1	Drainage of Left Temporal Bone, Percutaneous Approach, Diagnostic
+0N963ZZ	1	Drainage of Left Temporal Bone, Percutaneous Approach
+0N9640Z	1	Drainage of Left Temporal Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N964ZX	1	Drainage of Left Temporal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N964ZZ	1	Drainage of Left Temporal Bone, Percutaneous Endoscopic Approach
+0N9700Z	1	Drainage of Occipital Bone with Drainage Device, Open Approach
+0N970ZX	1	Drainage of Occipital Bone, Open Approach, Diagnostic
+0N970ZZ	1	Drainage of Occipital Bone, Open Approach
+0N9730Z	1	Drainage of Occipital Bone with Drainage Device, Percutaneous Approach
+0N973ZX	1	Drainage of Occipital Bone, Percutaneous Approach, Diagnostic
+0N973ZZ	1	Drainage of Occipital Bone, Percutaneous Approach
+0N9740Z	1	Drainage of Occipital Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N974ZX	1	Drainage of Occipital Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N974ZZ	1	Drainage of Occipital Bone, Percutaneous Endoscopic Approach
+0N9B00Z	1	Drainage of Nasal Bone with Drainage Device, Open Approach
+0N9B0ZX	1	Drainage of Nasal Bone, Open Approach, Diagnostic
+0N9B0ZZ	1	Drainage of Nasal Bone, Open Approach
+0N9B30Z	1	Drainage of Nasal Bone with Drainage Device, Percutaneous Approach
+0N9B3ZX	1	Drainage of Nasal Bone, Percutaneous Approach, Diagnostic
+0N9B3ZZ	1	Drainage of Nasal Bone, Percutaneous Approach
+0N9B40Z	1	Drainage of Nasal Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9B4ZX	1	Drainage of Nasal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9B4ZZ	1	Drainage of Nasal Bone, Percutaneous Endoscopic Approach
+0N9C00Z	1	Drainage of Sphenoid Bone with Drainage Device, Open Approach
+0N9C0ZX	1	Drainage of Sphenoid Bone, Open Approach, Diagnostic
+0N9C0ZZ	1	Drainage of Sphenoid Bone, Open Approach
+0N9C30Z	1	Drainage of Sphenoid Bone with Drainage Device, Percutaneous Approach
+0N9C3ZX	1	Drainage of Sphenoid Bone, Percutaneous Approach, Diagnostic
+0N9C3ZZ	1	Drainage of Sphenoid Bone, Percutaneous Approach
+0N9C40Z	1	Drainage of Sphenoid Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9C4ZX	1	Drainage of Sphenoid Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9C4ZZ	1	Drainage of Sphenoid Bone, Percutaneous Endoscopic Approach
+0N9F00Z	1	Drainage of Right Ethmoid Bone with Drainage Device, Open Approach
+0N9F0ZX	1	Drainage of Right Ethmoid Bone, Open Approach, Diagnostic
+0N9F0ZZ	1	Drainage of Right Ethmoid Bone, Open Approach
+0N9F30Z	1	Drainage of Right Ethmoid Bone with Drainage Device, Percutaneous Approach
+0N9F3ZX	1	Drainage of Right Ethmoid Bone, Percutaneous Approach, Diagnostic
+0N9F3ZZ	1	Drainage of Right Ethmoid Bone, Percutaneous Approach
+0N9F40Z	1	Drainage of Right Ethmoid Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9F4ZX	1	Drainage of Right Ethmoid Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9F4ZZ	1	Drainage of Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0N9G00Z	1	Drainage of Left Ethmoid Bone with Drainage Device, Open Approach
+0N9G0ZX	1	Drainage of Left Ethmoid Bone, Open Approach, Diagnostic
+0N9G0ZZ	1	Drainage of Left Ethmoid Bone, Open Approach
+0N9G30Z	1	Drainage of Left Ethmoid Bone with Drainage Device, Percutaneous Approach
+0N9G3ZX	1	Drainage of Left Ethmoid Bone, Percutaneous Approach, Diagnostic
+0N9G3ZZ	1	Drainage of Left Ethmoid Bone, Percutaneous Approach
+0N9G40Z	1	Drainage of Left Ethmoid Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9G4ZX	1	Drainage of Left Ethmoid Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9G4ZZ	1	Drainage of Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0N9H00Z	1	Drainage of Right Lacrimal Bone with Drainage Device, Open Approach
+0N9H0ZX	1	Drainage of Right Lacrimal Bone, Open Approach, Diagnostic
+0N9H0ZZ	1	Drainage of Right Lacrimal Bone, Open Approach
+0N9H30Z	1	Drainage of Right Lacrimal Bone with Drainage Device, Percutaneous Approach
+0N9H3ZX	1	Drainage of Right Lacrimal Bone, Percutaneous Approach, Diagnostic
+0N9H3ZZ	1	Drainage of Right Lacrimal Bone, Percutaneous Approach
+0N9H40Z	1	Drainage of Right Lacrimal Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9H4ZX	1	Drainage of Right Lacrimal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9H4ZZ	1	Drainage of Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0N9J00Z	1	Drainage of Left Lacrimal Bone with Drainage Device, Open Approach
+0N9J0ZX	1	Drainage of Left Lacrimal Bone, Open Approach, Diagnostic
+0N9J0ZZ	1	Drainage of Left Lacrimal Bone, Open Approach
+0N9J30Z	1	Drainage of Left Lacrimal Bone with Drainage Device, Percutaneous Approach
+0N9J3ZX	1	Drainage of Left Lacrimal Bone, Percutaneous Approach, Diagnostic
+0N9J3ZZ	1	Drainage of Left Lacrimal Bone, Percutaneous Approach
+0N9J40Z	1	Drainage of Left Lacrimal Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9J4ZX	1	Drainage of Left Lacrimal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9J4ZZ	1	Drainage of Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0N9K00Z	1	Drainage of Right Palatine Bone with Drainage Device, Open Approach
+0N9K0ZX	1	Drainage of Right Palatine Bone, Open Approach, Diagnostic
+0N9K0ZZ	1	Drainage of Right Palatine Bone, Open Approach
+0N9K30Z	1	Drainage of Right Palatine Bone with Drainage Device, Percutaneous Approach
+0N9K3ZX	1	Drainage of Right Palatine Bone, Percutaneous Approach, Diagnostic
+0N9K3ZZ	1	Drainage of Right Palatine Bone, Percutaneous Approach
+0N9K40Z	1	Drainage of Right Palatine Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9K4ZX	1	Drainage of Right Palatine Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9K4ZZ	1	Drainage of Right Palatine Bone, Percutaneous Endoscopic Approach
+0N9L00Z	1	Drainage of Left Palatine Bone with Drainage Device, Open Approach
+0N9L0ZX	1	Drainage of Left Palatine Bone, Open Approach, Diagnostic
+0N9L0ZZ	1	Drainage of Left Palatine Bone, Open Approach
+0N9L30Z	1	Drainage of Left Palatine Bone with Drainage Device, Percutaneous Approach
+0N9L3ZX	1	Drainage of Left Palatine Bone, Percutaneous Approach, Diagnostic
+0N9L3ZZ	1	Drainage of Left Palatine Bone, Percutaneous Approach
+0N9L40Z	1	Drainage of Left Palatine Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9L4ZX	1	Drainage of Left Palatine Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9L4ZZ	1	Drainage of Left Palatine Bone, Percutaneous Endoscopic Approach
+0N9M00Z	1	Drainage of Right Zygomatic Bone with Drainage Device, Open Approach
+0N9M0ZX	1	Drainage of Right Zygomatic Bone, Open Approach, Diagnostic
+0N9M0ZZ	1	Drainage of Right Zygomatic Bone, Open Approach
+0N9M30Z	1	Drainage of Right Zygomatic Bone with Drainage Device, Percutaneous Approach
+0N9M3ZX	1	Drainage of Right Zygomatic Bone, Percutaneous Approach, Diagnostic
+0N9M3ZZ	1	Drainage of Right Zygomatic Bone, Percutaneous Approach
+0N9M40Z	1	Drainage of Right Zygomatic Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9M4ZX	1	Drainage of Right Zygomatic Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9M4ZZ	1	Drainage of Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0N9N00Z	1	Drainage of Left Zygomatic Bone with Drainage Device, Open Approach
+0N9N0ZX	1	Drainage of Left Zygomatic Bone, Open Approach, Diagnostic
+0N9N0ZZ	1	Drainage of Left Zygomatic Bone, Open Approach
+0N9N30Z	1	Drainage of Left Zygomatic Bone with Drainage Device, Percutaneous Approach
+0N9N3ZX	1	Drainage of Left Zygomatic Bone, Percutaneous Approach, Diagnostic
+0N9N3ZZ	1	Drainage of Left Zygomatic Bone, Percutaneous Approach
+0N9N40Z	1	Drainage of Left Zygomatic Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9N4ZX	1	Drainage of Left Zygomatic Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9N4ZZ	1	Drainage of Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0N9P00Z	1	Drainage of Right Orbit with Drainage Device, Open Approach
+0N9P0ZX	1	Drainage of Right Orbit, Open Approach, Diagnostic
+0N9P0ZZ	1	Drainage of Right Orbit, Open Approach
+0N9P30Z	1	Drainage of Right Orbit with Drainage Device, Percutaneous Approach
+0N9P3ZX	1	Drainage of Right Orbit, Percutaneous Approach, Diagnostic
+0N9P3ZZ	1	Drainage of Right Orbit, Percutaneous Approach
+0N9P40Z	1	Drainage of Right Orbit with Drainage Device, Percutaneous Endoscopic Approach
+0N9P4ZX	1	Drainage of Right Orbit, Percutaneous Endoscopic Approach, Diagnostic
+0N9P4ZZ	1	Drainage of Right Orbit, Percutaneous Endoscopic Approach
+0N9Q00Z	1	Drainage of Left Orbit with Drainage Device, Open Approach
+0N9Q0ZX	1	Drainage of Left Orbit, Open Approach, Diagnostic
+0N9Q0ZZ	1	Drainage of Left Orbit, Open Approach
+0N9Q30Z	1	Drainage of Left Orbit with Drainage Device, Percutaneous Approach
+0N9Q3ZX	1	Drainage of Left Orbit, Percutaneous Approach, Diagnostic
+0N9Q3ZZ	1	Drainage of Left Orbit, Percutaneous Approach
+0N9Q40Z	1	Drainage of Left Orbit with Drainage Device, Percutaneous Endoscopic Approach
+0N9Q4ZX	1	Drainage of Left Orbit, Percutaneous Endoscopic Approach, Diagnostic
+0N9Q4ZZ	1	Drainage of Left Orbit, Percutaneous Endoscopic Approach
+0N9R00Z	1	Drainage of Maxilla with Drainage Device, Open Approach
+0N9R0ZX	1	Drainage of Maxilla, Open Approach, Diagnostic
+0N9R0ZZ	1	Drainage of Maxilla, Open Approach
+0N9R30Z	1	Drainage of Maxilla with Drainage Device, Percutaneous Approach
+0N9R3ZX	1	Drainage of Maxilla, Percutaneous Approach, Diagnostic
+0N9R3ZZ	1	Drainage of Maxilla, Percutaneous Approach
+0N9R40Z	1	Drainage of Maxilla with Drainage Device, Percutaneous Endoscopic Approach
+0N9R4ZX	1	Drainage of Maxilla, Percutaneous Endoscopic Approach, Diagnostic
+0N9R4ZZ	1	Drainage of Maxilla, Percutaneous Endoscopic Approach
+0N9T00Z	1	Drainage of Right Mandible with Drainage Device, Open Approach
+0N9T0ZX	1	Drainage of Right Mandible, Open Approach, Diagnostic
+0N9T0ZZ	1	Drainage of Right Mandible, Open Approach
+0N9T30Z	1	Drainage of Right Mandible with Drainage Device, Percutaneous Approach
+0N9T3ZX	1	Drainage of Right Mandible, Percutaneous Approach, Diagnostic
+0N9T3ZZ	1	Drainage of Right Mandible, Percutaneous Approach
+0N9T40Z	1	Drainage of Right Mandible with Drainage Device, Percutaneous Endoscopic Approach
+0N9T4ZX	1	Drainage of Right Mandible, Percutaneous Endoscopic Approach, Diagnostic
+0N9T4ZZ	1	Drainage of Right Mandible, Percutaneous Endoscopic Approach
+0N9V00Z	1	Drainage of Left Mandible with Drainage Device, Open Approach
+0N9V0ZX	1	Drainage of Left Mandible, Open Approach, Diagnostic
+0N9V0ZZ	1	Drainage of Left Mandible, Open Approach
+0N9V30Z	1	Drainage of Left Mandible with Drainage Device, Percutaneous Approach
+0N9V3ZX	1	Drainage of Left Mandible, Percutaneous Approach, Diagnostic
+0N9V3ZZ	1	Drainage of Left Mandible, Percutaneous Approach
+0N9V40Z	1	Drainage of Left Mandible with Drainage Device, Percutaneous Endoscopic Approach
+0N9V4ZX	1	Drainage of Left Mandible, Percutaneous Endoscopic Approach, Diagnostic
+0N9V4ZZ	1	Drainage of Left Mandible, Percutaneous Endoscopic Approach
+0N9X00Z	1	Drainage of Hyoid Bone with Drainage Device, Open Approach
+0N9X0ZX	1	Drainage of Hyoid Bone, Open Approach, Diagnostic
+0N9X0ZZ	1	Drainage of Hyoid Bone, Open Approach
+0N9X30Z	1	Drainage of Hyoid Bone with Drainage Device, Percutaneous Approach
+0N9X3ZX	1	Drainage of Hyoid Bone, Percutaneous Approach, Diagnostic
+0N9X3ZZ	1	Drainage of Hyoid Bone, Percutaneous Approach
+0N9X40Z	1	Drainage of Hyoid Bone with Drainage Device, Percutaneous Endoscopic Approach
+0N9X4ZX	1	Drainage of Hyoid Bone, Percutaneous Endoscopic Approach, Diagnostic
+0N9X4ZZ	1	Drainage of Hyoid Bone, Percutaneous Endoscopic Approach
+0NB	0	Head and Facial Bones, Excision
+0NB00ZX	1	Excision of Skull, Open Approach, Diagnostic
+0NB00ZZ	1	Excision of Skull, Open Approach
+0NB03ZX	1	Excision of Skull, Percutaneous Approach, Diagnostic
+0NB03ZZ	1	Excision of Skull, Percutaneous Approach
+0NB04ZX	1	Excision of Skull, Percutaneous Endoscopic Approach, Diagnostic
+0NB04ZZ	1	Excision of Skull, Percutaneous Endoscopic Approach
+0NB10ZX	1	Excision of Frontal Bone, Open Approach, Diagnostic
+0NB10ZZ	1	Excision of Frontal Bone, Open Approach
+0NB13ZX	1	Excision of Frontal Bone, Percutaneous Approach, Diagnostic
+0NB13ZZ	1	Excision of Frontal Bone, Percutaneous Approach
+0NB14ZX	1	Excision of Frontal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NB14ZZ	1	Excision of Frontal Bone, Percutaneous Endoscopic Approach
+0NB30ZX	1	Excision of Right Parietal Bone, Open Approach, Diagnostic
+0NB30ZZ	1	Excision of Right Parietal Bone, Open Approach
+0NB33ZX	1	Excision of Right Parietal Bone, Percutaneous Approach, Diagnostic
+0NB33ZZ	1	Excision of Right Parietal Bone, Percutaneous Approach
+0NB34ZX	1	Excision of Right Parietal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NB34ZZ	1	Excision of Right Parietal Bone, Percutaneous Endoscopic Approach
+0NB40ZX	1	Excision of Left Parietal Bone, Open Approach, Diagnostic
+0NB40ZZ	1	Excision of Left Parietal Bone, Open Approach
+0NB43ZX	1	Excision of Left Parietal Bone, Percutaneous Approach, Diagnostic
+0NB43ZZ	1	Excision of Left Parietal Bone, Percutaneous Approach
+0NB44ZX	1	Excision of Left Parietal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NB44ZZ	1	Excision of Left Parietal Bone, Percutaneous Endoscopic Approach
+0NB50ZX	1	Excision of Right Temporal Bone, Open Approach, Diagnostic
+0NB50ZZ	1	Excision of Right Temporal Bone, Open Approach
+0NB53ZX	1	Excision of Right Temporal Bone, Percutaneous Approach, Diagnostic
+0NB53ZZ	1	Excision of Right Temporal Bone, Percutaneous Approach
+0NB54ZX	1	Excision of Right Temporal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NB54ZZ	1	Excision of Right Temporal Bone, Percutaneous Endoscopic Approach
+0NB60ZX	1	Excision of Left Temporal Bone, Open Approach, Diagnostic
+0NB60ZZ	1	Excision of Left Temporal Bone, Open Approach
+0NB63ZX	1	Excision of Left Temporal Bone, Percutaneous Approach, Diagnostic
+0NB63ZZ	1	Excision of Left Temporal Bone, Percutaneous Approach
+0NB64ZX	1	Excision of Left Temporal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NB64ZZ	1	Excision of Left Temporal Bone, Percutaneous Endoscopic Approach
+0NB70ZX	1	Excision of Occipital Bone, Open Approach, Diagnostic
+0NB70ZZ	1	Excision of Occipital Bone, Open Approach
+0NB73ZX	1	Excision of Occipital Bone, Percutaneous Approach, Diagnostic
+0NB73ZZ	1	Excision of Occipital Bone, Percutaneous Approach
+0NB74ZX	1	Excision of Occipital Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NB74ZZ	1	Excision of Occipital Bone, Percutaneous Endoscopic Approach
+0NBB0ZX	1	Excision of Nasal Bone, Open Approach, Diagnostic
+0NBB0ZZ	1	Excision of Nasal Bone, Open Approach
+0NBB3ZX	1	Excision of Nasal Bone, Percutaneous Approach, Diagnostic
+0NBB3ZZ	1	Excision of Nasal Bone, Percutaneous Approach
+0NBB4ZX	1	Excision of Nasal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBB4ZZ	1	Excision of Nasal Bone, Percutaneous Endoscopic Approach
+0NBC0ZX	1	Excision of Sphenoid Bone, Open Approach, Diagnostic
+0NBC0ZZ	1	Excision of Sphenoid Bone, Open Approach
+0NBC3ZX	1	Excision of Sphenoid Bone, Percutaneous Approach, Diagnostic
+0NBC3ZZ	1	Excision of Sphenoid Bone, Percutaneous Approach
+0NBC4ZX	1	Excision of Sphenoid Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBC4ZZ	1	Excision of Sphenoid Bone, Percutaneous Endoscopic Approach
+0NBF0ZX	1	Excision of Right Ethmoid Bone, Open Approach, Diagnostic
+0NBF0ZZ	1	Excision of Right Ethmoid Bone, Open Approach
+0NBF3ZX	1	Excision of Right Ethmoid Bone, Percutaneous Approach, Diagnostic
+0NBF3ZZ	1	Excision of Right Ethmoid Bone, Percutaneous Approach
+0NBF4ZX	1	Excision of Right Ethmoid Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBF4ZZ	1	Excision of Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0NBG0ZX	1	Excision of Left Ethmoid Bone, Open Approach, Diagnostic
+0NBG0ZZ	1	Excision of Left Ethmoid Bone, Open Approach
+0NBG3ZX	1	Excision of Left Ethmoid Bone, Percutaneous Approach, Diagnostic
+0NBG3ZZ	1	Excision of Left Ethmoid Bone, Percutaneous Approach
+0NBG4ZX	1	Excision of Left Ethmoid Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBG4ZZ	1	Excision of Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0NBH0ZX	1	Excision of Right Lacrimal Bone, Open Approach, Diagnostic
+0NBH0ZZ	1	Excision of Right Lacrimal Bone, Open Approach
+0NBH3ZX	1	Excision of Right Lacrimal Bone, Percutaneous Approach, Diagnostic
+0NBH3ZZ	1	Excision of Right Lacrimal Bone, Percutaneous Approach
+0NBH4ZX	1	Excision of Right Lacrimal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBH4ZZ	1	Excision of Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0NBJ0ZX	1	Excision of Left Lacrimal Bone, Open Approach, Diagnostic
+0NBJ0ZZ	1	Excision of Left Lacrimal Bone, Open Approach
+0NBJ3ZX	1	Excision of Left Lacrimal Bone, Percutaneous Approach, Diagnostic
+0NBJ3ZZ	1	Excision of Left Lacrimal Bone, Percutaneous Approach
+0NBJ4ZX	1	Excision of Left Lacrimal Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBJ4ZZ	1	Excision of Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0NBK0ZX	1	Excision of Right Palatine Bone, Open Approach, Diagnostic
+0NBK0ZZ	1	Excision of Right Palatine Bone, Open Approach
+0NBK3ZX	1	Excision of Right Palatine Bone, Percutaneous Approach, Diagnostic
+0NBK3ZZ	1	Excision of Right Palatine Bone, Percutaneous Approach
+0NBK4ZX	1	Excision of Right Palatine Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBK4ZZ	1	Excision of Right Palatine Bone, Percutaneous Endoscopic Approach
+0NBL0ZX	1	Excision of Left Palatine Bone, Open Approach, Diagnostic
+0NBL0ZZ	1	Excision of Left Palatine Bone, Open Approach
+0NBL3ZX	1	Excision of Left Palatine Bone, Percutaneous Approach, Diagnostic
+0NBL3ZZ	1	Excision of Left Palatine Bone, Percutaneous Approach
+0NBL4ZX	1	Excision of Left Palatine Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBL4ZZ	1	Excision of Left Palatine Bone, Percutaneous Endoscopic Approach
+0NBM0ZX	1	Excision of Right Zygomatic Bone, Open Approach, Diagnostic
+0NBM0ZZ	1	Excision of Right Zygomatic Bone, Open Approach
+0NBM3ZX	1	Excision of Right Zygomatic Bone, Percutaneous Approach, Diagnostic
+0NBM3ZZ	1	Excision of Right Zygomatic Bone, Percutaneous Approach
+0NBM4ZX	1	Excision of Right Zygomatic Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBM4ZZ	1	Excision of Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0NBN0ZX	1	Excision of Left Zygomatic Bone, Open Approach, Diagnostic
+0NBN0ZZ	1	Excision of Left Zygomatic Bone, Open Approach
+0NBN3ZX	1	Excision of Left Zygomatic Bone, Percutaneous Approach, Diagnostic
+0NBN3ZZ	1	Excision of Left Zygomatic Bone, Percutaneous Approach
+0NBN4ZX	1	Excision of Left Zygomatic Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBN4ZZ	1	Excision of Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0NBP0ZX	1	Excision of Right Orbit, Open Approach, Diagnostic
+0NBP0ZZ	1	Excision of Right Orbit, Open Approach
+0NBP3ZX	1	Excision of Right Orbit, Percutaneous Approach, Diagnostic
+0NBP3ZZ	1	Excision of Right Orbit, Percutaneous Approach
+0NBP4ZX	1	Excision of Right Orbit, Percutaneous Endoscopic Approach, Diagnostic
+0NBP4ZZ	1	Excision of Right Orbit, Percutaneous Endoscopic Approach
+0NBQ0ZX	1	Excision of Left Orbit, Open Approach, Diagnostic
+0NBQ0ZZ	1	Excision of Left Orbit, Open Approach
+0NBQ3ZX	1	Excision of Left Orbit, Percutaneous Approach, Diagnostic
+0NBQ3ZZ	1	Excision of Left Orbit, Percutaneous Approach
+0NBQ4ZX	1	Excision of Left Orbit, Percutaneous Endoscopic Approach, Diagnostic
+0NBQ4ZZ	1	Excision of Left Orbit, Percutaneous Endoscopic Approach
+0NBR0ZX	1	Excision of Maxilla, Open Approach, Diagnostic
+0NBR0ZZ	1	Excision of Maxilla, Open Approach
+0NBR3ZX	1	Excision of Maxilla, Percutaneous Approach, Diagnostic
+0NBR3ZZ	1	Excision of Maxilla, Percutaneous Approach
+0NBR4ZX	1	Excision of Maxilla, Percutaneous Endoscopic Approach, Diagnostic
+0NBR4ZZ	1	Excision of Maxilla, Percutaneous Endoscopic Approach
+0NBT0ZX	1	Excision of Right Mandible, Open Approach, Diagnostic
+0NBT0ZZ	1	Excision of Right Mandible, Open Approach
+0NBT3ZX	1	Excision of Right Mandible, Percutaneous Approach, Diagnostic
+0NBT3ZZ	1	Excision of Right Mandible, Percutaneous Approach
+0NBT4ZX	1	Excision of Right Mandible, Percutaneous Endoscopic Approach, Diagnostic
+0NBT4ZZ	1	Excision of Right Mandible, Percutaneous Endoscopic Approach
+0NBV0ZX	1	Excision of Left Mandible, Open Approach, Diagnostic
+0NBV0ZZ	1	Excision of Left Mandible, Open Approach
+0NBV3ZX	1	Excision of Left Mandible, Percutaneous Approach, Diagnostic
+0NBV3ZZ	1	Excision of Left Mandible, Percutaneous Approach
+0NBV4ZX	1	Excision of Left Mandible, Percutaneous Endoscopic Approach, Diagnostic
+0NBV4ZZ	1	Excision of Left Mandible, Percutaneous Endoscopic Approach
+0NBX0ZX	1	Excision of Hyoid Bone, Open Approach, Diagnostic
+0NBX0ZZ	1	Excision of Hyoid Bone, Open Approach
+0NBX3ZX	1	Excision of Hyoid Bone, Percutaneous Approach, Diagnostic
+0NBX3ZZ	1	Excision of Hyoid Bone, Percutaneous Approach
+0NBX4ZX	1	Excision of Hyoid Bone, Percutaneous Endoscopic Approach, Diagnostic
+0NBX4ZZ	1	Excision of Hyoid Bone, Percutaneous Endoscopic Approach
+0NC	0	Head and Facial Bones, Extirpation
+0NC10ZZ	1	Extirpation of Matter from Frontal Bone, Open Approach
+0NC13ZZ	1	Extirpation of Matter from Frontal Bone, Percutaneous Approach
+0NC14ZZ	1	Extirpation of Matter from Frontal Bone, Percutaneous Endoscopic Approach
+0NC30ZZ	1	Extirpation of Matter from Right Parietal Bone, Open Approach
+0NC33ZZ	1	Extirpation of Matter from Right Parietal Bone, Percutaneous Approach
+0NC34ZZ	1	Extirpation of Matter from Right Parietal Bone, Percutaneous Endoscopic Approach
+0NC40ZZ	1	Extirpation of Matter from Left Parietal Bone, Open Approach
+0NC43ZZ	1	Extirpation of Matter from Left Parietal Bone, Percutaneous Approach
+0NC44ZZ	1	Extirpation of Matter from Left Parietal Bone, Percutaneous Endoscopic Approach
+0NC50ZZ	1	Extirpation of Matter from Right Temporal Bone, Open Approach
+0NC53ZZ	1	Extirpation of Matter from Right Temporal Bone, Percutaneous Approach
+0NC54ZZ	1	Extirpation of Matter from Right Temporal Bone, Percutaneous Endoscopic Approach
+0NC60ZZ	1	Extirpation of Matter from Left Temporal Bone, Open Approach
+0NC63ZZ	1	Extirpation of Matter from Left Temporal Bone, Percutaneous Approach
+0NC64ZZ	1	Extirpation of Matter from Left Temporal Bone, Percutaneous Endoscopic Approach
+0NC70ZZ	1	Extirpation of Matter from Occipital Bone, Open Approach
+0NC73ZZ	1	Extirpation of Matter from Occipital Bone, Percutaneous Approach
+0NC74ZZ	1	Extirpation of Matter from Occipital Bone, Percutaneous Endoscopic Approach
+0NCB0ZZ	1	Extirpation of Matter from Nasal Bone, Open Approach
+0NCB3ZZ	1	Extirpation of Matter from Nasal Bone, Percutaneous Approach
+0NCB4ZZ	1	Extirpation of Matter from Nasal Bone, Percutaneous Endoscopic Approach
+0NCC0ZZ	1	Extirpation of Matter from Sphenoid Bone, Open Approach
+0NCC3ZZ	1	Extirpation of Matter from Sphenoid Bone, Percutaneous Approach
+0NCC4ZZ	1	Extirpation of Matter from Sphenoid Bone, Percutaneous Endoscopic Approach
+0NCF0ZZ	1	Extirpation of Matter from Right Ethmoid Bone, Open Approach
+0NCF3ZZ	1	Extirpation of Matter from Right Ethmoid Bone, Percutaneous Approach
+0NCF4ZZ	1	Extirpation of Matter from Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0NCG0ZZ	1	Extirpation of Matter from Left Ethmoid Bone, Open Approach
+0NCG3ZZ	1	Extirpation of Matter from Left Ethmoid Bone, Percutaneous Approach
+0NCG4ZZ	1	Extirpation of Matter from Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0NCH0ZZ	1	Extirpation of Matter from Right Lacrimal Bone, Open Approach
+0NCH3ZZ	1	Extirpation of Matter from Right Lacrimal Bone, Percutaneous Approach
+0NCH4ZZ	1	Extirpation of Matter from Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0NCJ0ZZ	1	Extirpation of Matter from Left Lacrimal Bone, Open Approach
+0NCJ3ZZ	1	Extirpation of Matter from Left Lacrimal Bone, Percutaneous Approach
+0NCJ4ZZ	1	Extirpation of Matter from Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0NCK0ZZ	1	Extirpation of Matter from Right Palatine Bone, Open Approach
+0NCK3ZZ	1	Extirpation of Matter from Right Palatine Bone, Percutaneous Approach
+0NCK4ZZ	1	Extirpation of Matter from Right Palatine Bone, Percutaneous Endoscopic Approach
+0NCL0ZZ	1	Extirpation of Matter from Left Palatine Bone, Open Approach
+0NCL3ZZ	1	Extirpation of Matter from Left Palatine Bone, Percutaneous Approach
+0NCL4ZZ	1	Extirpation of Matter from Left Palatine Bone, Percutaneous Endoscopic Approach
+0NCM0ZZ	1	Extirpation of Matter from Right Zygomatic Bone, Open Approach
+0NCM3ZZ	1	Extirpation of Matter from Right Zygomatic Bone, Percutaneous Approach
+0NCM4ZZ	1	Extirpation of Matter from Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0NCN0ZZ	1	Extirpation of Matter from Left Zygomatic Bone, Open Approach
+0NCN3ZZ	1	Extirpation of Matter from Left Zygomatic Bone, Percutaneous Approach
+0NCN4ZZ	1	Extirpation of Matter from Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0NCP0ZZ	1	Extirpation of Matter from Right Orbit, Open Approach
+0NCP3ZZ	1	Extirpation of Matter from Right Orbit, Percutaneous Approach
+0NCP4ZZ	1	Extirpation of Matter from Right Orbit, Percutaneous Endoscopic Approach
+0NCQ0ZZ	1	Extirpation of Matter from Left Orbit, Open Approach
+0NCQ3ZZ	1	Extirpation of Matter from Left Orbit, Percutaneous Approach
+0NCQ4ZZ	1	Extirpation of Matter from Left Orbit, Percutaneous Endoscopic Approach
+0NCR0ZZ	1	Extirpation of Matter from Maxilla, Open Approach
+0NCR3ZZ	1	Extirpation of Matter from Maxilla, Percutaneous Approach
+0NCR4ZZ	1	Extirpation of Matter from Maxilla, Percutaneous Endoscopic Approach
+0NCT0ZZ	1	Extirpation of Matter from Right Mandible, Open Approach
+0NCT3ZZ	1	Extirpation of Matter from Right Mandible, Percutaneous Approach
+0NCT4ZZ	1	Extirpation of Matter from Right Mandible, Percutaneous Endoscopic Approach
+0NCV0ZZ	1	Extirpation of Matter from Left Mandible, Open Approach
+0NCV3ZZ	1	Extirpation of Matter from Left Mandible, Percutaneous Approach
+0NCV4ZZ	1	Extirpation of Matter from Left Mandible, Percutaneous Endoscopic Approach
+0NCX0ZZ	1	Extirpation of Matter from Hyoid Bone, Open Approach
+0NCX3ZZ	1	Extirpation of Matter from Hyoid Bone, Percutaneous Approach
+0NCX4ZZ	1	Extirpation of Matter from Hyoid Bone, Percutaneous Endoscopic Approach
+0ND	0	Head and Facial Bones, Extraction
+0ND00ZZ	1	Extraction of Skull, Open Approach
+0ND10ZZ	1	Extraction of Frontal Bone, Open Approach
+0ND30ZZ	1	Extraction of Right Parietal Bone, Open Approach
+0ND40ZZ	1	Extraction of Left Parietal Bone, Open Approach
+0ND50ZZ	1	Extraction of Right Temporal Bone, Open Approach
+0ND60ZZ	1	Extraction of Left Temporal Bone, Open Approach
+0ND70ZZ	1	Extraction of Occipital Bone, Open Approach
+0NDB0ZZ	1	Extraction of Nasal Bone, Open Approach
+0NDC0ZZ	1	Extraction of Sphenoid Bone, Open Approach
+0NDF0ZZ	1	Extraction of Right Ethmoid Bone, Open Approach
+0NDG0ZZ	1	Extraction of Left Ethmoid Bone, Open Approach
+0NDH0ZZ	1	Extraction of Right Lacrimal Bone, Open Approach
+0NDJ0ZZ	1	Extraction of Left Lacrimal Bone, Open Approach
+0NDK0ZZ	1	Extraction of Right Palatine Bone, Open Approach
+0NDL0ZZ	1	Extraction of Left Palatine Bone, Open Approach
+0NDM0ZZ	1	Extraction of Right Zygomatic Bone, Open Approach
+0NDN0ZZ	1	Extraction of Left Zygomatic Bone, Open Approach
+0NDP0ZZ	1	Extraction of Right Orbit, Open Approach
+0NDQ0ZZ	1	Extraction of Left Orbit, Open Approach
+0NDR0ZZ	1	Extraction of Maxilla, Open Approach
+0NDT0ZZ	1	Extraction of Right Mandible, Open Approach
+0NDV0ZZ	1	Extraction of Left Mandible, Open Approach
+0NDX0ZZ	1	Extraction of Hyoid Bone, Open Approach
+0NH	0	Head and Facial Bones, Insertion
+0NH003Z	1	Insertion of Infusion Device into Skull, Open Approach
+0NH004Z	1	Insertion of Internal Fixation Device into Skull, Open Approach
+0NH005Z	1	Insertion of External Fixation Device into Skull, Open Approach
+0NH00MZ	1	Insertion of Bone Growth Stimulator into Skull, Open Approach
+0NH00NZ	1	Insertion of Neurostimulator Generator into Skull, Open Approach
+0NH033Z	1	Insertion of Infusion Device into Skull, Percutaneous Approach
+0NH034Z	1	Insertion of Internal Fixation Device into Skull, Percutaneous Approach
+0NH035Z	1	Insertion of External Fixation Device into Skull, Percutaneous Approach
+0NH03MZ	1	Insertion of Bone Growth Stimulator into Skull, Percutaneous Approach
+0NH043Z	1	Insertion of Infusion Device into Skull, Percutaneous Endoscopic Approach
+0NH044Z	1	Insertion of Internal Fixation Device into Skull, Percutaneous Endoscopic Approach
+0NH045Z	1	Insertion of External Fixation Device into Skull, Percutaneous Endoscopic Approach
+0NH04MZ	1	Insertion of Bone Growth Stimulator into Skull, Percutaneous Endoscopic Approach
+0NH104Z	1	Insertion of Internal Fixation Device into Frontal Bone, Open Approach
+0NH134Z	1	Insertion of Internal Fixation Device into Frontal Bone, Percutaneous Approach
+0NH144Z	1	Insertion of Internal Fixation Device into Frontal Bone, Percutaneous Endoscopic Approach
+0NH304Z	1	Insertion of Internal Fixation Device into Right Parietal Bone, Open Approach
+0NH334Z	1	Insertion of Internal Fixation Device into Right Parietal Bone, Percutaneous Approach
+0NH344Z	1	Insertion of Internal Fixation Device into Right Parietal Bone, Percutaneous Endoscopic Approach
+0NH404Z	1	Insertion of Internal Fixation Device into Left Parietal Bone, Open Approach
+0NH434Z	1	Insertion of Internal Fixation Device into Left Parietal Bone, Percutaneous Approach
+0NH444Z	1	Insertion of Internal Fixation Device into Left Parietal Bone, Percutaneous Endoscopic Approach
+0NH504Z	1	Insertion of Internal Fixation Device into Right Temporal Bone, Open Approach
+0NH50SZ	1	Insertion of Hearing Device into Right Temporal Bone, Open Approach
+0NH534Z	1	Insertion of Internal Fixation Device into Right Temporal Bone, Percutaneous Approach
+0NH53SZ	1	Insertion of Hearing Device into Right Temporal Bone, Percutaneous Approach
+0NH544Z	1	Insertion of Internal Fixation Device into Right Temporal Bone, Percutaneous Endoscopic Approach
+0NH54SZ	1	Insertion of Hearing Device into Right Temporal Bone, Percutaneous Endoscopic Approach
+0NH604Z	1	Insertion of Internal Fixation Device into Left Temporal Bone, Open Approach
+0NH60SZ	1	Insertion of Hearing Device into Left Temporal Bone, Open Approach
+0NH634Z	1	Insertion of Internal Fixation Device into Left Temporal Bone, Percutaneous Approach
+0NH63SZ	1	Insertion of Hearing Device into Left Temporal Bone, Percutaneous Approach
+0NH644Z	1	Insertion of Internal Fixation Device into Left Temporal Bone, Percutaneous Endoscopic Approach
+0NH64SZ	1	Insertion of Hearing Device into Left Temporal Bone, Percutaneous Endoscopic Approach
+0NH704Z	1	Insertion of Internal Fixation Device into Occipital Bone, Open Approach
+0NH734Z	1	Insertion of Internal Fixation Device into Occipital Bone, Percutaneous Approach
+0NH744Z	1	Insertion of Internal Fixation Device into Occipital Bone, Percutaneous Endoscopic Approach
+0NHB04Z	1	Insertion of Internal Fixation Device into Nasal Bone, Open Approach
+0NHB0MZ	1	Insertion of Bone Growth Stimulator into Nasal Bone, Open Approach
+0NHB34Z	1	Insertion of Internal Fixation Device into Nasal Bone, Percutaneous Approach
+0NHB3MZ	1	Insertion of Bone Growth Stimulator into Nasal Bone, Percutaneous Approach
+0NHB44Z	1	Insertion of Internal Fixation Device into Nasal Bone, Percutaneous Endoscopic Approach
+0NHB4MZ	1	Insertion of Bone Growth Stimulator into Nasal Bone, Percutaneous Endoscopic Approach
+0NHC04Z	1	Insertion of Internal Fixation Device into Sphenoid Bone, Open Approach
+0NHC34Z	1	Insertion of Internal Fixation Device into Sphenoid Bone, Percutaneous Approach
+0NHC44Z	1	Insertion of Internal Fixation Device into Sphenoid Bone, Percutaneous Endoscopic Approach
+0NHF04Z	1	Insertion of Internal Fixation Device into Right Ethmoid Bone, Open Approach
+0NHF34Z	1	Insertion of Internal Fixation Device into Right Ethmoid Bone, Percutaneous Approach
+0NHF44Z	1	Insertion of Internal Fixation Device into Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0NHG04Z	1	Insertion of Internal Fixation Device into Left Ethmoid Bone, Open Approach
+0NHG34Z	1	Insertion of Internal Fixation Device into Left Ethmoid Bone, Percutaneous Approach
+0NHG44Z	1	Insertion of Internal Fixation Device into Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0NHH04Z	1	Insertion of Internal Fixation Device into Right Lacrimal Bone, Open Approach
+0NHH34Z	1	Insertion of Internal Fixation Device into Right Lacrimal Bone, Percutaneous Approach
+0NHH44Z	1	Insertion of Internal Fixation Device into Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0NHJ04Z	1	Insertion of Internal Fixation Device into Left Lacrimal Bone, Open Approach
+0NHJ34Z	1	Insertion of Internal Fixation Device into Left Lacrimal Bone, Percutaneous Approach
+0NHJ44Z	1	Insertion of Internal Fixation Device into Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0NHK04Z	1	Insertion of Internal Fixation Device into Right Palatine Bone, Open Approach
+0NHK34Z	1	Insertion of Internal Fixation Device into Right Palatine Bone, Percutaneous Approach
+0NHK44Z	1	Insertion of Internal Fixation Device into Right Palatine Bone, Percutaneous Endoscopic Approach
+0NHL04Z	1	Insertion of Internal Fixation Device into Left Palatine Bone, Open Approach
+0NHL34Z	1	Insertion of Internal Fixation Device into Left Palatine Bone, Percutaneous Approach
+0NHL44Z	1	Insertion of Internal Fixation Device into Left Palatine Bone, Percutaneous Endoscopic Approach
+0NHM04Z	1	Insertion of Internal Fixation Device into Right Zygomatic Bone, Open Approach
+0NHM34Z	1	Insertion of Internal Fixation Device into Right Zygomatic Bone, Percutaneous Approach
+0NHM44Z	1	Insertion of Internal Fixation Device into Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0NHN04Z	1	Insertion of Internal Fixation Device into Left Zygomatic Bone, Open Approach
+0NHN34Z	1	Insertion of Internal Fixation Device into Left Zygomatic Bone, Percutaneous Approach
+0NHN44Z	1	Insertion of Internal Fixation Device into Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0NHP04Z	1	Insertion of Internal Fixation Device into Right Orbit, Open Approach
+0NHP34Z	1	Insertion of Internal Fixation Device into Right Orbit, Percutaneous Approach
+0NHP44Z	1	Insertion of Internal Fixation Device into Right Orbit, Percutaneous Endoscopic Approach
+0NHQ04Z	1	Insertion of Internal Fixation Device into Left Orbit, Open Approach
+0NHQ34Z	1	Insertion of Internal Fixation Device into Left Orbit, Percutaneous Approach
+0NHQ44Z	1	Insertion of Internal Fixation Device into Left Orbit, Percutaneous Endoscopic Approach
+0NHR04Z	1	Insertion of Internal Fixation Device into Maxilla, Open Approach
+0NHR05Z	1	Insertion of External Fixation Device into Maxilla, Open Approach
+0NHR34Z	1	Insertion of Internal Fixation Device into Maxilla, Percutaneous Approach
+0NHR35Z	1	Insertion of External Fixation Device into Maxilla, Percutaneous Approach
+0NHR44Z	1	Insertion of Internal Fixation Device into Maxilla, Percutaneous Endoscopic Approach
+0NHR45Z	1	Insertion of External Fixation Device into Maxilla, Percutaneous Endoscopic Approach
+0NHT04Z	1	Insertion of Internal Fixation Device into Right Mandible, Open Approach
+0NHT05Z	1	Insertion of External Fixation Device into Right Mandible, Open Approach
+0NHT34Z	1	Insertion of Internal Fixation Device into Right Mandible, Percutaneous Approach
+0NHT35Z	1	Insertion of External Fixation Device into Right Mandible, Percutaneous Approach
+0NHT44Z	1	Insertion of Internal Fixation Device into Right Mandible, Percutaneous Endoscopic Approach
+0NHT45Z	1	Insertion of External Fixation Device into Right Mandible, Percutaneous Endoscopic Approach
+0NHV04Z	1	Insertion of Internal Fixation Device into Left Mandible, Open Approach
+0NHV05Z	1	Insertion of External Fixation Device into Left Mandible, Open Approach
+0NHV34Z	1	Insertion of Internal Fixation Device into Left Mandible, Percutaneous Approach
+0NHV35Z	1	Insertion of External Fixation Device into Left Mandible, Percutaneous Approach
+0NHV44Z	1	Insertion of Internal Fixation Device into Left Mandible, Percutaneous Endoscopic Approach
+0NHV45Z	1	Insertion of External Fixation Device into Left Mandible, Percutaneous Endoscopic Approach
+0NHW0MZ	1	Insertion of Bone Growth Stimulator into Facial Bone, Open Approach
+0NHW3MZ	1	Insertion of Bone Growth Stimulator into Facial Bone, Percutaneous Approach
+0NHW4MZ	1	Insertion of Bone Growth Stimulator into Facial Bone, Percutaneous Endoscopic Approach
+0NHX04Z	1	Insertion of Internal Fixation Device into Hyoid Bone, Open Approach
+0NHX34Z	1	Insertion of Internal Fixation Device into Hyoid Bone, Percutaneous Approach
+0NHX44Z	1	Insertion of Internal Fixation Device into Hyoid Bone, Percutaneous Endoscopic Approach
+0NJ	0	Head and Facial Bones, Inspection
+0NJ00ZZ	1	Inspection of Skull, Open Approach
+0NJ03ZZ	1	Inspection of Skull, Percutaneous Approach
+0NJ04ZZ	1	Inspection of Skull, Percutaneous Endoscopic Approach
+0NJ0XZZ	1	Inspection of Skull, External Approach
+0NJB0ZZ	1	Inspection of Nasal Bone, Open Approach
+0NJB3ZZ	1	Inspection of Nasal Bone, Percutaneous Approach
+0NJB4ZZ	1	Inspection of Nasal Bone, Percutaneous Endoscopic Approach
+0NJBXZZ	1	Inspection of Nasal Bone, External Approach
+0NJW0ZZ	1	Inspection of Facial Bone, Open Approach
+0NJW3ZZ	1	Inspection of Facial Bone, Percutaneous Approach
+0NJW4ZZ	1	Inspection of Facial Bone, Percutaneous Endoscopic Approach
+0NJWXZZ	1	Inspection of Facial Bone, External Approach
+0NN	0	Head and Facial Bones, Release
+0NN10ZZ	1	Release Frontal Bone, Open Approach
+0NN13ZZ	1	Release Frontal Bone, Percutaneous Approach
+0NN14ZZ	1	Release Frontal Bone, Percutaneous Endoscopic Approach
+0NN30ZZ	1	Release Right Parietal Bone, Open Approach
+0NN33ZZ	1	Release Right Parietal Bone, Percutaneous Approach
+0NN34ZZ	1	Release Right Parietal Bone, Percutaneous Endoscopic Approach
+0NN40ZZ	1	Release Left Parietal Bone, Open Approach
+0NN43ZZ	1	Release Left Parietal Bone, Percutaneous Approach
+0NN44ZZ	1	Release Left Parietal Bone, Percutaneous Endoscopic Approach
+0NN50ZZ	1	Release Right Temporal Bone, Open Approach
+0NN53ZZ	1	Release Right Temporal Bone, Percutaneous Approach
+0NN54ZZ	1	Release Right Temporal Bone, Percutaneous Endoscopic Approach
+0NN60ZZ	1	Release Left Temporal Bone, Open Approach
+0NN63ZZ	1	Release Left Temporal Bone, Percutaneous Approach
+0NN64ZZ	1	Release Left Temporal Bone, Percutaneous Endoscopic Approach
+0NN70ZZ	1	Release Occipital Bone, Open Approach
+0NN73ZZ	1	Release Occipital Bone, Percutaneous Approach
+0NN74ZZ	1	Release Occipital Bone, Percutaneous Endoscopic Approach
+0NNB0ZZ	1	Release Nasal Bone, Open Approach
+0NNB3ZZ	1	Release Nasal Bone, Percutaneous Approach
+0NNB4ZZ	1	Release Nasal Bone, Percutaneous Endoscopic Approach
+0NNC0ZZ	1	Release Sphenoid Bone, Open Approach
+0NNC3ZZ	1	Release Sphenoid Bone, Percutaneous Approach
+0NNC4ZZ	1	Release Sphenoid Bone, Percutaneous Endoscopic Approach
+0NNF0ZZ	1	Release Right Ethmoid Bone, Open Approach
+0NNF3ZZ	1	Release Right Ethmoid Bone, Percutaneous Approach
+0NNF4ZZ	1	Release Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0NNG0ZZ	1	Release Left Ethmoid Bone, Open Approach
+0NNG3ZZ	1	Release Left Ethmoid Bone, Percutaneous Approach
+0NNG4ZZ	1	Release Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0NNH0ZZ	1	Release Right Lacrimal Bone, Open Approach
+0NNH3ZZ	1	Release Right Lacrimal Bone, Percutaneous Approach
+0NNH4ZZ	1	Release Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0NNJ0ZZ	1	Release Left Lacrimal Bone, Open Approach
+0NNJ3ZZ	1	Release Left Lacrimal Bone, Percutaneous Approach
+0NNJ4ZZ	1	Release Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0NNK0ZZ	1	Release Right Palatine Bone, Open Approach
+0NNK3ZZ	1	Release Right Palatine Bone, Percutaneous Approach
+0NNK4ZZ	1	Release Right Palatine Bone, Percutaneous Endoscopic Approach
+0NNL0ZZ	1	Release Left Palatine Bone, Open Approach
+0NNL3ZZ	1	Release Left Palatine Bone, Percutaneous Approach
+0NNL4ZZ	1	Release Left Palatine Bone, Percutaneous Endoscopic Approach
+0NNM0ZZ	1	Release Right Zygomatic Bone, Open Approach
+0NNM3ZZ	1	Release Right Zygomatic Bone, Percutaneous Approach
+0NNM4ZZ	1	Release Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0NNN0ZZ	1	Release Left Zygomatic Bone, Open Approach
+0NNN3ZZ	1	Release Left Zygomatic Bone, Percutaneous Approach
+0NNN4ZZ	1	Release Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0NNP0ZZ	1	Release Right Orbit, Open Approach
+0NNP3ZZ	1	Release Right Orbit, Percutaneous Approach
+0NNP4ZZ	1	Release Right Orbit, Percutaneous Endoscopic Approach
+0NNQ0ZZ	1	Release Left Orbit, Open Approach
+0NNQ3ZZ	1	Release Left Orbit, Percutaneous Approach
+0NNQ4ZZ	1	Release Left Orbit, Percutaneous Endoscopic Approach
+0NNR0ZZ	1	Release Maxilla, Open Approach
+0NNR3ZZ	1	Release Maxilla, Percutaneous Approach
+0NNR4ZZ	1	Release Maxilla, Percutaneous Endoscopic Approach
+0NNT0ZZ	1	Release Right Mandible, Open Approach
+0NNT3ZZ	1	Release Right Mandible, Percutaneous Approach
+0NNT4ZZ	1	Release Right Mandible, Percutaneous Endoscopic Approach
+0NNV0ZZ	1	Release Left Mandible, Open Approach
+0NNV3ZZ	1	Release Left Mandible, Percutaneous Approach
+0NNV4ZZ	1	Release Left Mandible, Percutaneous Endoscopic Approach
+0NNX0ZZ	1	Release Hyoid Bone, Open Approach
+0NNX3ZZ	1	Release Hyoid Bone, Percutaneous Approach
+0NNX4ZZ	1	Release Hyoid Bone, Percutaneous Endoscopic Approach
+0NP	0	Head and Facial Bones, Removal
+0NP000Z	1	Removal of Drainage Device from Skull, Open Approach
+0NP003Z	1	Removal of Infusion Device from Skull, Open Approach
+0NP004Z	1	Removal of Internal Fixation Device from Skull, Open Approach
+0NP005Z	1	Removal of External Fixation Device from Skull, Open Approach
+0NP007Z	1	Removal of Autologous Tissue Substitute from Skull, Open Approach
+0NP00JZ	1	Removal of Synthetic Substitute from Skull, Open Approach
+0NP00KZ	1	Removal of Nonautologous Tissue Substitute from Skull, Open Approach
+0NP00MZ	1	Removal of Bone Growth Stimulator from Skull, Open Approach
+0NP00NZ	1	Removal of Neurostimulator Generator from Skull, Open Approach
+0NP00SZ	1	Removal of Hearing Device from Skull, Open Approach
+0NP030Z	1	Removal of Drainage Device from Skull, Percutaneous Approach
+0NP033Z	1	Removal of Infusion Device from Skull, Percutaneous Approach
+0NP034Z	1	Removal of Internal Fixation Device from Skull, Percutaneous Approach
+0NP035Z	1	Removal of External Fixation Device from Skull, Percutaneous Approach
+0NP037Z	1	Removal of Autologous Tissue Substitute from Skull, Percutaneous Approach
+0NP03JZ	1	Removal of Synthetic Substitute from Skull, Percutaneous Approach
+0NP03KZ	1	Removal of Nonautologous Tissue Substitute from Skull, Percutaneous Approach
+0NP03MZ	1	Removal of Bone Growth Stimulator from Skull, Percutaneous Approach
+0NP03SZ	1	Removal of Hearing Device from Skull, Percutaneous Approach
+0NP040Z	1	Removal of Drainage Device from Skull, Percutaneous Endoscopic Approach
+0NP043Z	1	Removal of Infusion Device from Skull, Percutaneous Endoscopic Approach
+0NP044Z	1	Removal of Internal Fixation Device from Skull, Percutaneous Endoscopic Approach
+0NP045Z	1	Removal of External Fixation Device from Skull, Percutaneous Endoscopic Approach
+0NP047Z	1	Removal of Autologous Tissue Substitute from Skull, Percutaneous Endoscopic Approach
+0NP04JZ	1	Removal of Synthetic Substitute from Skull, Percutaneous Endoscopic Approach
+0NP04KZ	1	Removal of Nonautologous Tissue Substitute from Skull, Percutaneous Endoscopic Approach
+0NP04MZ	1	Removal of Bone Growth Stimulator from Skull, Percutaneous Endoscopic Approach
+0NP04SZ	1	Removal of Hearing Device from Skull, Percutaneous Endoscopic Approach
+0NP0X0Z	1	Removal of Drainage Device from Skull, External Approach
+0NP0X3Z	1	Removal of Infusion Device from Skull, External Approach
+0NP0X4Z	1	Removal of Internal Fixation Device from Skull, External Approach
+0NP0X5Z	1	Removal of External Fixation Device from Skull, External Approach
+0NP0XMZ	1	Removal of Bone Growth Stimulator from Skull, External Approach
+0NP0XSZ	1	Removal of Hearing Device from Skull, External Approach
+0NPB00Z	1	Removal of Drainage Device from Nasal Bone, Open Approach
+0NPB04Z	1	Removal of Internal Fixation Device from Nasal Bone, Open Approach
+0NPB05Z	1	Removal of External Fixation Device from Nasal Bone, Open Approach
+0NPB07Z	1	Removal of Autologous Tissue Substitute from Nasal Bone, Open Approach
+0NPB0JZ	1	Removal of Synthetic Substitute from Nasal Bone, Open Approach
+0NPB0KZ	1	Removal of Nonautologous Tissue Substitute from Nasal Bone, Open Approach
+0NPB0MZ	1	Removal of Bone Growth Stimulator from Nasal Bone, Open Approach
+0NPB30Z	1	Removal of Drainage Device from Nasal Bone, Percutaneous Approach
+0NPB34Z	1	Removal of Internal Fixation Device from Nasal Bone, Percutaneous Approach
+0NPB35Z	1	Removal of External Fixation Device from Nasal Bone, Percutaneous Approach
+0NPB37Z	1	Removal of Autologous Tissue Substitute from Nasal Bone, Percutaneous Approach
+0NPB3JZ	1	Removal of Synthetic Substitute from Nasal Bone, Percutaneous Approach
+0NPB3KZ	1	Removal of Nonautologous Tissue Substitute from Nasal Bone, Percutaneous Approach
+0NPB3MZ	1	Removal of Bone Growth Stimulator from Nasal Bone, Percutaneous Approach
+0NPB40Z	1	Removal of Drainage Device from Nasal Bone, Percutaneous Endoscopic Approach
+0NPB44Z	1	Removal of Internal Fixation Device from Nasal Bone, Percutaneous Endoscopic Approach
+0NPB45Z	1	Removal of External Fixation Device from Nasal Bone, Percutaneous Endoscopic Approach
+0NPB47Z	1	Removal of Autologous Tissue Substitute from Nasal Bone, Percutaneous Endoscopic Approach
+0NPB4JZ	1	Removal of Synthetic Substitute from Nasal Bone, Percutaneous Endoscopic Approach
+0NPB4KZ	1	Removal of Nonautologous Tissue Substitute from Nasal Bone, Percutaneous Endoscopic Approach
+0NPB4MZ	1	Removal of Bone Growth Stimulator from Nasal Bone, Percutaneous Endoscopic Approach
+0NPBX0Z	1	Removal of Drainage Device from Nasal Bone, External Approach
+0NPBX4Z	1	Removal of Internal Fixation Device from Nasal Bone, External Approach
+0NPBX5Z	1	Removal of External Fixation Device from Nasal Bone, External Approach
+0NPBXMZ	1	Removal of Bone Growth Stimulator from Nasal Bone, External Approach
+0NPW00Z	1	Removal of Drainage Device from Facial Bone, Open Approach
+0NPW04Z	1	Removal of Internal Fixation Device from Facial Bone, Open Approach
+0NPW05Z	1	Removal of External Fixation Device from Facial Bone, Open Approach
+0NPW07Z	1	Removal of Autologous Tissue Substitute from Facial Bone, Open Approach
+0NPW0JZ	1	Removal of Synthetic Substitute from Facial Bone, Open Approach
+0NPW0KZ	1	Removal of Nonautologous Tissue Substitute from Facial Bone, Open Approach
+0NPW0MZ	1	Removal of Bone Growth Stimulator from Facial Bone, Open Approach
+0NPW30Z	1	Removal of Drainage Device from Facial Bone, Percutaneous Approach
+0NPW34Z	1	Removal of Internal Fixation Device from Facial Bone, Percutaneous Approach
+0NPW35Z	1	Removal of External Fixation Device from Facial Bone, Percutaneous Approach
+0NPW37Z	1	Removal of Autologous Tissue Substitute from Facial Bone, Percutaneous Approach
+0NPW3JZ	1	Removal of Synthetic Substitute from Facial Bone, Percutaneous Approach
+0NPW3KZ	1	Removal of Nonautologous Tissue Substitute from Facial Bone, Percutaneous Approach
+0NPW3MZ	1	Removal of Bone Growth Stimulator from Facial Bone, Percutaneous Approach
+0NPW40Z	1	Removal of Drainage Device from Facial Bone, Percutaneous Endoscopic Approach
+0NPW44Z	1	Removal of Internal Fixation Device from Facial Bone, Percutaneous Endoscopic Approach
+0NPW45Z	1	Removal of External Fixation Device from Facial Bone, Percutaneous Endoscopic Approach
+0NPW47Z	1	Removal of Autologous Tissue Substitute from Facial Bone, Percutaneous Endoscopic Approach
+0NPW4JZ	1	Removal of Synthetic Substitute from Facial Bone, Percutaneous Endoscopic Approach
+0NPW4KZ	1	Removal of Nonautologous Tissue Substitute from Facial Bone, Percutaneous Endoscopic Approach
+0NPW4MZ	1	Removal of Bone Growth Stimulator from Facial Bone, Percutaneous Endoscopic Approach
+0NPWX0Z	1	Removal of Drainage Device from Facial Bone, External Approach
+0NPWX4Z	1	Removal of Internal Fixation Device from Facial Bone, External Approach
+0NPWX5Z	1	Removal of External Fixation Device from Facial Bone, External Approach
+0NPWXMZ	1	Removal of Bone Growth Stimulator from Facial Bone, External Approach
+0NQ	0	Head and Facial Bones, Repair
+0NQ00ZZ	1	Repair Skull, Open Approach
+0NQ03ZZ	1	Repair Skull, Percutaneous Approach
+0NQ04ZZ	1	Repair Skull, Percutaneous Endoscopic Approach
+0NQ0XZZ	1	Repair Skull, External Approach
+0NQ10ZZ	1	Repair Frontal Bone, Open Approach
+0NQ13ZZ	1	Repair Frontal Bone, Percutaneous Approach
+0NQ14ZZ	1	Repair Frontal Bone, Percutaneous Endoscopic Approach
+0NQ1XZZ	1	Repair Frontal Bone, External Approach
+0NQ30ZZ	1	Repair Right Parietal Bone, Open Approach
+0NQ33ZZ	1	Repair Right Parietal Bone, Percutaneous Approach
+0NQ34ZZ	1	Repair Right Parietal Bone, Percutaneous Endoscopic Approach
+0NQ3XZZ	1	Repair Right Parietal Bone, External Approach
+0NQ40ZZ	1	Repair Left Parietal Bone, Open Approach
+0NQ43ZZ	1	Repair Left Parietal Bone, Percutaneous Approach
+0NQ44ZZ	1	Repair Left Parietal Bone, Percutaneous Endoscopic Approach
+0NQ4XZZ	1	Repair Left Parietal Bone, External Approach
+0NQ50ZZ	1	Repair Right Temporal Bone, Open Approach
+0NQ53ZZ	1	Repair Right Temporal Bone, Percutaneous Approach
+0NQ54ZZ	1	Repair Right Temporal Bone, Percutaneous Endoscopic Approach
+0NQ5XZZ	1	Repair Right Temporal Bone, External Approach
+0NQ60ZZ	1	Repair Left Temporal Bone, Open Approach
+0NQ63ZZ	1	Repair Left Temporal Bone, Percutaneous Approach
+0NQ64ZZ	1	Repair Left Temporal Bone, Percutaneous Endoscopic Approach
+0NQ6XZZ	1	Repair Left Temporal Bone, External Approach
+0NQ70ZZ	1	Repair Occipital Bone, Open Approach
+0NQ73ZZ	1	Repair Occipital Bone, Percutaneous Approach
+0NQ74ZZ	1	Repair Occipital Bone, Percutaneous Endoscopic Approach
+0NQ7XZZ	1	Repair Occipital Bone, External Approach
+0NQB0ZZ	1	Repair Nasal Bone, Open Approach
+0NQB3ZZ	1	Repair Nasal Bone, Percutaneous Approach
+0NQB4ZZ	1	Repair Nasal Bone, Percutaneous Endoscopic Approach
+0NQBXZZ	1	Repair Nasal Bone, External Approach
+0NQC0ZZ	1	Repair Sphenoid Bone, Open Approach
+0NQC3ZZ	1	Repair Sphenoid Bone, Percutaneous Approach
+0NQC4ZZ	1	Repair Sphenoid Bone, Percutaneous Endoscopic Approach
+0NQCXZZ	1	Repair Sphenoid Bone, External Approach
+0NQF0ZZ	1	Repair Right Ethmoid Bone, Open Approach
+0NQF3ZZ	1	Repair Right Ethmoid Bone, Percutaneous Approach
+0NQF4ZZ	1	Repair Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0NQFXZZ	1	Repair Right Ethmoid Bone, External Approach
+0NQG0ZZ	1	Repair Left Ethmoid Bone, Open Approach
+0NQG3ZZ	1	Repair Left Ethmoid Bone, Percutaneous Approach
+0NQG4ZZ	1	Repair Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0NQGXZZ	1	Repair Left Ethmoid Bone, External Approach
+0NQH0ZZ	1	Repair Right Lacrimal Bone, Open Approach
+0NQH3ZZ	1	Repair Right Lacrimal Bone, Percutaneous Approach
+0NQH4ZZ	1	Repair Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0NQHXZZ	1	Repair Right Lacrimal Bone, External Approach
+0NQJ0ZZ	1	Repair Left Lacrimal Bone, Open Approach
+0NQJ3ZZ	1	Repair Left Lacrimal Bone, Percutaneous Approach
+0NQJ4ZZ	1	Repair Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0NQJXZZ	1	Repair Left Lacrimal Bone, External Approach
+0NQK0ZZ	1	Repair Right Palatine Bone, Open Approach
+0NQK3ZZ	1	Repair Right Palatine Bone, Percutaneous Approach
+0NQK4ZZ	1	Repair Right Palatine Bone, Percutaneous Endoscopic Approach
+0NQKXZZ	1	Repair Right Palatine Bone, External Approach
+0NQL0ZZ	1	Repair Left Palatine Bone, Open Approach
+0NQL3ZZ	1	Repair Left Palatine Bone, Percutaneous Approach
+0NQL4ZZ	1	Repair Left Palatine Bone, Percutaneous Endoscopic Approach
+0NQLXZZ	1	Repair Left Palatine Bone, External Approach
+0NQM0ZZ	1	Repair Right Zygomatic Bone, Open Approach
+0NQM3ZZ	1	Repair Right Zygomatic Bone, Percutaneous Approach
+0NQM4ZZ	1	Repair Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0NQMXZZ	1	Repair Right Zygomatic Bone, External Approach
+0NQN0ZZ	1	Repair Left Zygomatic Bone, Open Approach
+0NQN3ZZ	1	Repair Left Zygomatic Bone, Percutaneous Approach
+0NQN4ZZ	1	Repair Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0NQNXZZ	1	Repair Left Zygomatic Bone, External Approach
+0NQP0ZZ	1	Repair Right Orbit, Open Approach
+0NQP3ZZ	1	Repair Right Orbit, Percutaneous Approach
+0NQP4ZZ	1	Repair Right Orbit, Percutaneous Endoscopic Approach
+0NQPXZZ	1	Repair Right Orbit, External Approach
+0NQQ0ZZ	1	Repair Left Orbit, Open Approach
+0NQQ3ZZ	1	Repair Left Orbit, Percutaneous Approach
+0NQQ4ZZ	1	Repair Left Orbit, Percutaneous Endoscopic Approach
+0NQQXZZ	1	Repair Left Orbit, External Approach
+0NQR0ZZ	1	Repair Maxilla, Open Approach
+0NQR3ZZ	1	Repair Maxilla, Percutaneous Approach
+0NQR4ZZ	1	Repair Maxilla, Percutaneous Endoscopic Approach
+0NQRXZZ	1	Repair Maxilla, External Approach
+0NQT0ZZ	1	Repair Right Mandible, Open Approach
+0NQT3ZZ	1	Repair Right Mandible, Percutaneous Approach
+0NQT4ZZ	1	Repair Right Mandible, Percutaneous Endoscopic Approach
+0NQTXZZ	1	Repair Right Mandible, External Approach
+0NQV0ZZ	1	Repair Left Mandible, Open Approach
+0NQV3ZZ	1	Repair Left Mandible, Percutaneous Approach
+0NQV4ZZ	1	Repair Left Mandible, Percutaneous Endoscopic Approach
+0NQVXZZ	1	Repair Left Mandible, External Approach
+0NQX0ZZ	1	Repair Hyoid Bone, Open Approach
+0NQX3ZZ	1	Repair Hyoid Bone, Percutaneous Approach
+0NQX4ZZ	1	Repair Hyoid Bone, Percutaneous Endoscopic Approach
+0NQXXZZ	1	Repair Hyoid Bone, External Approach
+0NR	0	Head and Facial Bones, Replacement
+0NR007Z	1	Replacement of Skull with Autologous Tissue Substitute, Open Approach
+0NR00JZ	1	Replacement of Skull with Synthetic Substitute, Open Approach
+0NR00KZ	1	Replacement of Skull with Nonautologous Tissue Substitute, Open Approach
+0NR037Z	1	Replacement of Skull with Autologous Tissue Substitute, Percutaneous Approach
+0NR03JZ	1	Replacement of Skull with Synthetic Substitute, Percutaneous Approach
+0NR03KZ	1	Replacement of Skull with Nonautologous Tissue Substitute, Percutaneous Approach
+0NR047Z	1	Replacement of Skull with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR04JZ	1	Replacement of Skull with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NR04KZ	1	Replacement of Skull with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR107Z	1	Replacement of Frontal Bone with Autologous Tissue Substitute, Open Approach
+0NR10JZ	1	Replacement of Frontal Bone with Synthetic Substitute, Open Approach
+0NR10KZ	1	Replacement of Frontal Bone with Nonautologous Tissue Substitute, Open Approach
+0NR137Z	1	Replacement of Frontal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NR13JZ	1	Replacement of Frontal Bone with Synthetic Substitute, Percutaneous Approach
+0NR13KZ	1	Replacement of Frontal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NR147Z	1	Replacement of Frontal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR14JZ	1	Replacement of Frontal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NR14KZ	1	Replacement of Frontal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR307Z	1	Replacement of Right Parietal Bone with Autologous Tissue Substitute, Open Approach
+0NR30JZ	1	Replacement of Right Parietal Bone with Synthetic Substitute, Open Approach
+0NR30KZ	1	Replacement of Right Parietal Bone with Nonautologous Tissue Substitute, Open Approach
+0NR337Z	1	Replacement of Right Parietal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NR33JZ	1	Replacement of Right Parietal Bone with Synthetic Substitute, Percutaneous Approach
+0NR33KZ	1	Replacement of Right Parietal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NR347Z	1	Replacement of Right Parietal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR34JZ	1	Replacement of Right Parietal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NR34KZ	1	Replacement of Right Parietal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR407Z	1	Replacement of Left Parietal Bone with Autologous Tissue Substitute, Open Approach
+0NR40JZ	1	Replacement of Left Parietal Bone with Synthetic Substitute, Open Approach
+0NR40KZ	1	Replacement of Left Parietal Bone with Nonautologous Tissue Substitute, Open Approach
+0NR437Z	1	Replacement of Left Parietal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NR43JZ	1	Replacement of Left Parietal Bone with Synthetic Substitute, Percutaneous Approach
+0NR43KZ	1	Replacement of Left Parietal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NR447Z	1	Replacement of Left Parietal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR44JZ	1	Replacement of Left Parietal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NR44KZ	1	Replacement of Left Parietal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR507Z	1	Replacement of Right Temporal Bone with Autologous Tissue Substitute, Open Approach
+0NR50JZ	1	Replacement of Right Temporal Bone with Synthetic Substitute, Open Approach
+0NR50KZ	1	Replacement of Right Temporal Bone with Nonautologous Tissue Substitute, Open Approach
+0NR537Z	1	Replacement of Right Temporal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NR53JZ	1	Replacement of Right Temporal Bone with Synthetic Substitute, Percutaneous Approach
+0NR53KZ	1	Replacement of Right Temporal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NR547Z	1	Replacement of Right Temporal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR54JZ	1	Replacement of Right Temporal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NR54KZ	1	Replacement of Right Temporal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR607Z	1	Replacement of Left Temporal Bone with Autologous Tissue Substitute, Open Approach
+0NR60JZ	1	Replacement of Left Temporal Bone with Synthetic Substitute, Open Approach
+0NR60KZ	1	Replacement of Left Temporal Bone with Nonautologous Tissue Substitute, Open Approach
+0NR637Z	1	Replacement of Left Temporal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NR63JZ	1	Replacement of Left Temporal Bone with Synthetic Substitute, Percutaneous Approach
+0NR63KZ	1	Replacement of Left Temporal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NR647Z	1	Replacement of Left Temporal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR64JZ	1	Replacement of Left Temporal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NR64KZ	1	Replacement of Left Temporal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR707Z	1	Replacement of Occipital Bone with Autologous Tissue Substitute, Open Approach
+0NR70JZ	1	Replacement of Occipital Bone with Synthetic Substitute, Open Approach
+0NR70KZ	1	Replacement of Occipital Bone with Nonautologous Tissue Substitute, Open Approach
+0NR737Z	1	Replacement of Occipital Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NR73JZ	1	Replacement of Occipital Bone with Synthetic Substitute, Percutaneous Approach
+0NR73KZ	1	Replacement of Occipital Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NR747Z	1	Replacement of Occipital Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NR74JZ	1	Replacement of Occipital Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NR74KZ	1	Replacement of Occipital Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRB07Z	1	Replacement of Nasal Bone with Autologous Tissue Substitute, Open Approach
+0NRB0JZ	1	Replacement of Nasal Bone with Synthetic Substitute, Open Approach
+0NRB0KZ	1	Replacement of Nasal Bone with Nonautologous Tissue Substitute, Open Approach
+0NRB37Z	1	Replacement of Nasal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRB3JZ	1	Replacement of Nasal Bone with Synthetic Substitute, Percutaneous Approach
+0NRB3KZ	1	Replacement of Nasal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRB47Z	1	Replacement of Nasal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRB4JZ	1	Replacement of Nasal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRB4KZ	1	Replacement of Nasal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRC07Z	1	Replacement of Sphenoid Bone with Autologous Tissue Substitute, Open Approach
+0NRC0JZ	1	Replacement of Sphenoid Bone with Synthetic Substitute, Open Approach
+0NRC0KZ	1	Replacement of Sphenoid Bone with Nonautologous Tissue Substitute, Open Approach
+0NRC37Z	1	Replacement of Sphenoid Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRC3JZ	1	Replacement of Sphenoid Bone with Synthetic Substitute, Percutaneous Approach
+0NRC3KZ	1	Replacement of Sphenoid Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRC47Z	1	Replacement of Sphenoid Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRC4JZ	1	Replacement of Sphenoid Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRC4KZ	1	Replacement of Sphenoid Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRF07Z	1	Replacement of Right Ethmoid Bone with Autologous Tissue Substitute, Open Approach
+0NRF0JZ	1	Replacement of Right Ethmoid Bone with Synthetic Substitute, Open Approach
+0NRF0KZ	1	Replacement of Right Ethmoid Bone with Nonautologous Tissue Substitute, Open Approach
+0NRF37Z	1	Replacement of Right Ethmoid Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRF3JZ	1	Replacement of Right Ethmoid Bone with Synthetic Substitute, Percutaneous Approach
+0NRF3KZ	1	Replacement of Right Ethmoid Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRF47Z	1	Replacement of Right Ethmoid Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRF4JZ	1	Replacement of Right Ethmoid Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRF4KZ	1	Replacement of Right Ethmoid Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRG07Z	1	Replacement of Left Ethmoid Bone with Autologous Tissue Substitute, Open Approach
+0NRG0JZ	1	Replacement of Left Ethmoid Bone with Synthetic Substitute, Open Approach
+0NRG0KZ	1	Replacement of Left Ethmoid Bone with Nonautologous Tissue Substitute, Open Approach
+0NRG37Z	1	Replacement of Left Ethmoid Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRG3JZ	1	Replacement of Left Ethmoid Bone with Synthetic Substitute, Percutaneous Approach
+0NRG3KZ	1	Replacement of Left Ethmoid Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRG47Z	1	Replacement of Left Ethmoid Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRG4JZ	1	Replacement of Left Ethmoid Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRG4KZ	1	Replacement of Left Ethmoid Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRH07Z	1	Replacement of Right Lacrimal Bone with Autologous Tissue Substitute, Open Approach
+0NRH0JZ	1	Replacement of Right Lacrimal Bone with Synthetic Substitute, Open Approach
+0NRH0KZ	1	Replacement of Right Lacrimal Bone with Nonautologous Tissue Substitute, Open Approach
+0NRH37Z	1	Replacement of Right Lacrimal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRH3JZ	1	Replacement of Right Lacrimal Bone with Synthetic Substitute, Percutaneous Approach
+0NRH3KZ	1	Replacement of Right Lacrimal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRH47Z	1	Replacement of Right Lacrimal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRH4JZ	1	Replacement of Right Lacrimal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRH4KZ	1	Replacement of Right Lacrimal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRJ07Z	1	Replacement of Left Lacrimal Bone with Autologous Tissue Substitute, Open Approach
+0NRJ0JZ	1	Replacement of Left Lacrimal Bone with Synthetic Substitute, Open Approach
+0NRJ0KZ	1	Replacement of Left Lacrimal Bone with Nonautologous Tissue Substitute, Open Approach
+0NRJ37Z	1	Replacement of Left Lacrimal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRJ3JZ	1	Replacement of Left Lacrimal Bone with Synthetic Substitute, Percutaneous Approach
+0NRJ3KZ	1	Replacement of Left Lacrimal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRJ47Z	1	Replacement of Left Lacrimal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRJ4JZ	1	Replacement of Left Lacrimal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRJ4KZ	1	Replacement of Left Lacrimal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRK07Z	1	Replacement of Right Palatine Bone with Autologous Tissue Substitute, Open Approach
+0NRK0JZ	1	Replacement of Right Palatine Bone with Synthetic Substitute, Open Approach
+0NRK0KZ	1	Replacement of Right Palatine Bone with Nonautologous Tissue Substitute, Open Approach
+0NRK37Z	1	Replacement of Right Palatine Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRK3JZ	1	Replacement of Right Palatine Bone with Synthetic Substitute, Percutaneous Approach
+0NRK3KZ	1	Replacement of Right Palatine Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRK47Z	1	Replacement of Right Palatine Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRK4JZ	1	Replacement of Right Palatine Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRK4KZ	1	Replacement of Right Palatine Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRL07Z	1	Replacement of Left Palatine Bone with Autologous Tissue Substitute, Open Approach
+0NRL0JZ	1	Replacement of Left Palatine Bone with Synthetic Substitute, Open Approach
+0NRL0KZ	1	Replacement of Left Palatine Bone with Nonautologous Tissue Substitute, Open Approach
+0NRL37Z	1	Replacement of Left Palatine Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRL3JZ	1	Replacement of Left Palatine Bone with Synthetic Substitute, Percutaneous Approach
+0NRL3KZ	1	Replacement of Left Palatine Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRL47Z	1	Replacement of Left Palatine Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRL4JZ	1	Replacement of Left Palatine Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRL4KZ	1	Replacement of Left Palatine Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRM07Z	1	Replacement of Right Zygomatic Bone with Autologous Tissue Substitute, Open Approach
+0NRM0JZ	1	Replacement of Right Zygomatic Bone with Synthetic Substitute, Open Approach
+0NRM0KZ	1	Replacement of Right Zygomatic Bone with Nonautologous Tissue Substitute, Open Approach
+0NRM37Z	1	Replacement of Right Zygomatic Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRM3JZ	1	Replacement of Right Zygomatic Bone with Synthetic Substitute, Percutaneous Approach
+0NRM3KZ	1	Replacement of Right Zygomatic Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRM47Z	1	Replacement of Right Zygomatic Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRM4JZ	1	Replacement of Right Zygomatic Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRM4KZ	1	Replacement of Right Zygomatic Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRN07Z	1	Replacement of Left Zygomatic Bone with Autologous Tissue Substitute, Open Approach
+0NRN0JZ	1	Replacement of Left Zygomatic Bone with Synthetic Substitute, Open Approach
+0NRN0KZ	1	Replacement of Left Zygomatic Bone with Nonautologous Tissue Substitute, Open Approach
+0NRN37Z	1	Replacement of Left Zygomatic Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRN3JZ	1	Replacement of Left Zygomatic Bone with Synthetic Substitute, Percutaneous Approach
+0NRN3KZ	1	Replacement of Left Zygomatic Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRN47Z	1	Replacement of Left Zygomatic Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRN4JZ	1	Replacement of Left Zygomatic Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRN4KZ	1	Replacement of Left Zygomatic Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRP07Z	1	Replacement of Right Orbit with Autologous Tissue Substitute, Open Approach
+0NRP0JZ	1	Replacement of Right Orbit with Synthetic Substitute, Open Approach
+0NRP0KZ	1	Replacement of Right Orbit with Nonautologous Tissue Substitute, Open Approach
+0NRP37Z	1	Replacement of Right Orbit with Autologous Tissue Substitute, Percutaneous Approach
+0NRP3JZ	1	Replacement of Right Orbit with Synthetic Substitute, Percutaneous Approach
+0NRP3KZ	1	Replacement of Right Orbit with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRP47Z	1	Replacement of Right Orbit with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRP4JZ	1	Replacement of Right Orbit with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRP4KZ	1	Replacement of Right Orbit with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRQ07Z	1	Replacement of Left Orbit with Autologous Tissue Substitute, Open Approach
+0NRQ0JZ	1	Replacement of Left Orbit with Synthetic Substitute, Open Approach
+0NRQ0KZ	1	Replacement of Left Orbit with Nonautologous Tissue Substitute, Open Approach
+0NRQ37Z	1	Replacement of Left Orbit with Autologous Tissue Substitute, Percutaneous Approach
+0NRQ3JZ	1	Replacement of Left Orbit with Synthetic Substitute, Percutaneous Approach
+0NRQ3KZ	1	Replacement of Left Orbit with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRQ47Z	1	Replacement of Left Orbit with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRQ4JZ	1	Replacement of Left Orbit with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRQ4KZ	1	Replacement of Left Orbit with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRR07Z	1	Replacement of Maxilla with Autologous Tissue Substitute, Open Approach
+0NRR0JZ	1	Replacement of Maxilla with Synthetic Substitute, Open Approach
+0NRR0KZ	1	Replacement of Maxilla with Nonautologous Tissue Substitute, Open Approach
+0NRR37Z	1	Replacement of Maxilla with Autologous Tissue Substitute, Percutaneous Approach
+0NRR3JZ	1	Replacement of Maxilla with Synthetic Substitute, Percutaneous Approach
+0NRR3KZ	1	Replacement of Maxilla with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRR47Z	1	Replacement of Maxilla with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRR4JZ	1	Replacement of Maxilla with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRR4KZ	1	Replacement of Maxilla with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRT07Z	1	Replacement of Right Mandible with Autologous Tissue Substitute, Open Approach
+0NRT0JZ	1	Replacement of Right Mandible with Synthetic Substitute, Open Approach
+0NRT0KZ	1	Replacement of Right Mandible with Nonautologous Tissue Substitute, Open Approach
+0NRT37Z	1	Replacement of Right Mandible with Autologous Tissue Substitute, Percutaneous Approach
+0NRT3JZ	1	Replacement of Right Mandible with Synthetic Substitute, Percutaneous Approach
+0NRT3KZ	1	Replacement of Right Mandible with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRT47Z	1	Replacement of Right Mandible with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRT4JZ	1	Replacement of Right Mandible with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRT4KZ	1	Replacement of Right Mandible with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRV07Z	1	Replacement of Left Mandible with Autologous Tissue Substitute, Open Approach
+0NRV0JZ	1	Replacement of Left Mandible with Synthetic Substitute, Open Approach
+0NRV0KZ	1	Replacement of Left Mandible with Nonautologous Tissue Substitute, Open Approach
+0NRV37Z	1	Replacement of Left Mandible with Autologous Tissue Substitute, Percutaneous Approach
+0NRV3JZ	1	Replacement of Left Mandible with Synthetic Substitute, Percutaneous Approach
+0NRV3KZ	1	Replacement of Left Mandible with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRV47Z	1	Replacement of Left Mandible with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRV4JZ	1	Replacement of Left Mandible with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRV4KZ	1	Replacement of Left Mandible with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRX07Z	1	Replacement of Hyoid Bone with Autologous Tissue Substitute, Open Approach
+0NRX0JZ	1	Replacement of Hyoid Bone with Synthetic Substitute, Open Approach
+0NRX0KZ	1	Replacement of Hyoid Bone with Nonautologous Tissue Substitute, Open Approach
+0NRX37Z	1	Replacement of Hyoid Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NRX3JZ	1	Replacement of Hyoid Bone with Synthetic Substitute, Percutaneous Approach
+0NRX3KZ	1	Replacement of Hyoid Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NRX47Z	1	Replacement of Hyoid Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NRX4JZ	1	Replacement of Hyoid Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NRX4KZ	1	Replacement of Hyoid Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NS	0	Head and Facial Bones, Reposition
+0NS004Z	1	Reposition Skull with Internal Fixation Device, Open Approach
+0NS005Z	1	Reposition Skull with External Fixation Device, Open Approach
+0NS00ZZ	1	Reposition Skull, Open Approach
+0NS034Z	1	Reposition Skull with Internal Fixation Device, Percutaneous Approach
+0NS035Z	1	Reposition Skull with External Fixation Device, Percutaneous Approach
+0NS03ZZ	1	Reposition Skull, Percutaneous Approach
+0NS044Z	1	Reposition Skull with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NS045Z	1	Reposition Skull with External Fixation Device, Percutaneous Endoscopic Approach
+0NS04ZZ	1	Reposition Skull, Percutaneous Endoscopic Approach
+0NS0XZZ	1	Reposition Skull, External Approach
+0NS104Z	1	Reposition Frontal Bone with Internal Fixation Device, Open Approach
+0NS10ZZ	1	Reposition Frontal Bone, Open Approach
+0NS134Z	1	Reposition Frontal Bone with Internal Fixation Device, Percutaneous Approach
+0NS13ZZ	1	Reposition Frontal Bone, Percutaneous Approach
+0NS144Z	1	Reposition Frontal Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NS14ZZ	1	Reposition Frontal Bone, Percutaneous Endoscopic Approach
+0NS1XZZ	1	Reposition Frontal Bone, External Approach
+0NS304Z	1	Reposition Right Parietal Bone with Internal Fixation Device, Open Approach
+0NS30ZZ	1	Reposition Right Parietal Bone, Open Approach
+0NS334Z	1	Reposition Right Parietal Bone with Internal Fixation Device, Percutaneous Approach
+0NS33ZZ	1	Reposition Right Parietal Bone, Percutaneous Approach
+0NS344Z	1	Reposition Right Parietal Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NS34ZZ	1	Reposition Right Parietal Bone, Percutaneous Endoscopic Approach
+0NS3XZZ	1	Reposition Right Parietal Bone, External Approach
+0NS404Z	1	Reposition Left Parietal Bone with Internal Fixation Device, Open Approach
+0NS40ZZ	1	Reposition Left Parietal Bone, Open Approach
+0NS434Z	1	Reposition Left Parietal Bone with Internal Fixation Device, Percutaneous Approach
+0NS43ZZ	1	Reposition Left Parietal Bone, Percutaneous Approach
+0NS444Z	1	Reposition Left Parietal Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NS44ZZ	1	Reposition Left Parietal Bone, Percutaneous Endoscopic Approach
+0NS4XZZ	1	Reposition Left Parietal Bone, External Approach
+0NS504Z	1	Reposition Right Temporal Bone with Internal Fixation Device, Open Approach
+0NS50ZZ	1	Reposition Right Temporal Bone, Open Approach
+0NS534Z	1	Reposition Right Temporal Bone with Internal Fixation Device, Percutaneous Approach
+0NS53ZZ	1	Reposition Right Temporal Bone, Percutaneous Approach
+0NS544Z	1	Reposition Right Temporal Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NS54ZZ	1	Reposition Right Temporal Bone, Percutaneous Endoscopic Approach
+0NS5XZZ	1	Reposition Right Temporal Bone, External Approach
+0NS604Z	1	Reposition Left Temporal Bone with Internal Fixation Device, Open Approach
+0NS60ZZ	1	Reposition Left Temporal Bone, Open Approach
+0NS634Z	1	Reposition Left Temporal Bone with Internal Fixation Device, Percutaneous Approach
+0NS63ZZ	1	Reposition Left Temporal Bone, Percutaneous Approach
+0NS644Z	1	Reposition Left Temporal Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NS64ZZ	1	Reposition Left Temporal Bone, Percutaneous Endoscopic Approach
+0NS6XZZ	1	Reposition Left Temporal Bone, External Approach
+0NS704Z	1	Reposition Occipital Bone with Internal Fixation Device, Open Approach
+0NS70ZZ	1	Reposition Occipital Bone, Open Approach
+0NS734Z	1	Reposition Occipital Bone with Internal Fixation Device, Percutaneous Approach
+0NS73ZZ	1	Reposition Occipital Bone, Percutaneous Approach
+0NS744Z	1	Reposition Occipital Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NS74ZZ	1	Reposition Occipital Bone, Percutaneous Endoscopic Approach
+0NS7XZZ	1	Reposition Occipital Bone, External Approach
+0NSB04Z	1	Reposition Nasal Bone with Internal Fixation Device, Open Approach
+0NSB0ZZ	1	Reposition Nasal Bone, Open Approach
+0NSB34Z	1	Reposition Nasal Bone with Internal Fixation Device, Percutaneous Approach
+0NSB3ZZ	1	Reposition Nasal Bone, Percutaneous Approach
+0NSB44Z	1	Reposition Nasal Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSB4ZZ	1	Reposition Nasal Bone, Percutaneous Endoscopic Approach
+0NSBXZZ	1	Reposition Nasal Bone, External Approach
+0NSC04Z	1	Reposition Sphenoid Bone with Internal Fixation Device, Open Approach
+0NSC0ZZ	1	Reposition Sphenoid Bone, Open Approach
+0NSC34Z	1	Reposition Sphenoid Bone with Internal Fixation Device, Percutaneous Approach
+0NSC3ZZ	1	Reposition Sphenoid Bone, Percutaneous Approach
+0NSC44Z	1	Reposition Sphenoid Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSC4ZZ	1	Reposition Sphenoid Bone, Percutaneous Endoscopic Approach
+0NSCXZZ	1	Reposition Sphenoid Bone, External Approach
+0NSF04Z	1	Reposition Right Ethmoid Bone with Internal Fixation Device, Open Approach
+0NSF0ZZ	1	Reposition Right Ethmoid Bone, Open Approach
+0NSF34Z	1	Reposition Right Ethmoid Bone with Internal Fixation Device, Percutaneous Approach
+0NSF3ZZ	1	Reposition Right Ethmoid Bone, Percutaneous Approach
+0NSF44Z	1	Reposition Right Ethmoid Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSF4ZZ	1	Reposition Right Ethmoid Bone, Percutaneous Endoscopic Approach
+0NSFXZZ	1	Reposition Right Ethmoid Bone, External Approach
+0NSG04Z	1	Reposition Left Ethmoid Bone with Internal Fixation Device, Open Approach
+0NSG0ZZ	1	Reposition Left Ethmoid Bone, Open Approach
+0NSG34Z	1	Reposition Left Ethmoid Bone with Internal Fixation Device, Percutaneous Approach
+0NSG3ZZ	1	Reposition Left Ethmoid Bone, Percutaneous Approach
+0NSG44Z	1	Reposition Left Ethmoid Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSG4ZZ	1	Reposition Left Ethmoid Bone, Percutaneous Endoscopic Approach
+0NSGXZZ	1	Reposition Left Ethmoid Bone, External Approach
+0NSH04Z	1	Reposition Right Lacrimal Bone with Internal Fixation Device, Open Approach
+0NSH0ZZ	1	Reposition Right Lacrimal Bone, Open Approach
+0NSH34Z	1	Reposition Right Lacrimal Bone with Internal Fixation Device, Percutaneous Approach
+0NSH3ZZ	1	Reposition Right Lacrimal Bone, Percutaneous Approach
+0NSH44Z	1	Reposition Right Lacrimal Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSH4ZZ	1	Reposition Right Lacrimal Bone, Percutaneous Endoscopic Approach
+0NSHXZZ	1	Reposition Right Lacrimal Bone, External Approach
+0NSJ04Z	1	Reposition Left Lacrimal Bone with Internal Fixation Device, Open Approach
+0NSJ0ZZ	1	Reposition Left Lacrimal Bone, Open Approach
+0NSJ34Z	1	Reposition Left Lacrimal Bone with Internal Fixation Device, Percutaneous Approach
+0NSJ3ZZ	1	Reposition Left Lacrimal Bone, Percutaneous Approach
+0NSJ44Z	1	Reposition Left Lacrimal Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSJ4ZZ	1	Reposition Left Lacrimal Bone, Percutaneous Endoscopic Approach
+0NSJXZZ	1	Reposition Left Lacrimal Bone, External Approach
+0NSK04Z	1	Reposition Right Palatine Bone with Internal Fixation Device, Open Approach
+0NSK0ZZ	1	Reposition Right Palatine Bone, Open Approach
+0NSK34Z	1	Reposition Right Palatine Bone with Internal Fixation Device, Percutaneous Approach
+0NSK3ZZ	1	Reposition Right Palatine Bone, Percutaneous Approach
+0NSK44Z	1	Reposition Right Palatine Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSK4ZZ	1	Reposition Right Palatine Bone, Percutaneous Endoscopic Approach
+0NSKXZZ	1	Reposition Right Palatine Bone, External Approach
+0NSL04Z	1	Reposition Left Palatine Bone with Internal Fixation Device, Open Approach
+0NSL0ZZ	1	Reposition Left Palatine Bone, Open Approach
+0NSL34Z	1	Reposition Left Palatine Bone with Internal Fixation Device, Percutaneous Approach
+0NSL3ZZ	1	Reposition Left Palatine Bone, Percutaneous Approach
+0NSL44Z	1	Reposition Left Palatine Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSL4ZZ	1	Reposition Left Palatine Bone, Percutaneous Endoscopic Approach
+0NSLXZZ	1	Reposition Left Palatine Bone, External Approach
+0NSM04Z	1	Reposition Right Zygomatic Bone with Internal Fixation Device, Open Approach
+0NSM0ZZ	1	Reposition Right Zygomatic Bone, Open Approach
+0NSM34Z	1	Reposition Right Zygomatic Bone with Internal Fixation Device, Percutaneous Approach
+0NSM3ZZ	1	Reposition Right Zygomatic Bone, Percutaneous Approach
+0NSM44Z	1	Reposition Right Zygomatic Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSM4ZZ	1	Reposition Right Zygomatic Bone, Percutaneous Endoscopic Approach
+0NSMXZZ	1	Reposition Right Zygomatic Bone, External Approach
+0NSN04Z	1	Reposition Left Zygomatic Bone with Internal Fixation Device, Open Approach
+0NSN0ZZ	1	Reposition Left Zygomatic Bone, Open Approach
+0NSN34Z	1	Reposition Left Zygomatic Bone with Internal Fixation Device, Percutaneous Approach
+0NSN3ZZ	1	Reposition Left Zygomatic Bone, Percutaneous Approach
+0NSN44Z	1	Reposition Left Zygomatic Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSN4ZZ	1	Reposition Left Zygomatic Bone, Percutaneous Endoscopic Approach
+0NSNXZZ	1	Reposition Left Zygomatic Bone, External Approach
+0NSP04Z	1	Reposition Right Orbit with Internal Fixation Device, Open Approach
+0NSP0ZZ	1	Reposition Right Orbit, Open Approach
+0NSP34Z	1	Reposition Right Orbit with Internal Fixation Device, Percutaneous Approach
+0NSP3ZZ	1	Reposition Right Orbit, Percutaneous Approach
+0NSP44Z	1	Reposition Right Orbit with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSP4ZZ	1	Reposition Right Orbit, Percutaneous Endoscopic Approach
+0NSPXZZ	1	Reposition Right Orbit, External Approach
+0NSQ04Z	1	Reposition Left Orbit with Internal Fixation Device, Open Approach
+0NSQ0ZZ	1	Reposition Left Orbit, Open Approach
+0NSQ34Z	1	Reposition Left Orbit with Internal Fixation Device, Percutaneous Approach
+0NSQ3ZZ	1	Reposition Left Orbit, Percutaneous Approach
+0NSQ44Z	1	Reposition Left Orbit with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSQ4ZZ	1	Reposition Left Orbit, Percutaneous Endoscopic Approach
+0NSQXZZ	1	Reposition Left Orbit, External Approach
+0NSR04Z	1	Reposition Maxilla with Internal Fixation Device, Open Approach
+0NSR05Z	1	Reposition Maxilla with External Fixation Device, Open Approach
+0NSR0ZZ	1	Reposition Maxilla, Open Approach
+0NSR34Z	1	Reposition Maxilla with Internal Fixation Device, Percutaneous Approach
+0NSR35Z	1	Reposition Maxilla with External Fixation Device, Percutaneous Approach
+0NSR3ZZ	1	Reposition Maxilla, Percutaneous Approach
+0NSR44Z	1	Reposition Maxilla with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSR45Z	1	Reposition Maxilla with External Fixation Device, Percutaneous Endoscopic Approach
+0NSR4ZZ	1	Reposition Maxilla, Percutaneous Endoscopic Approach
+0NSRXZZ	1	Reposition Maxilla, External Approach
+0NST04Z	1	Reposition Right Mandible with Internal Fixation Device, Open Approach
+0NST05Z	1	Reposition Right Mandible with External Fixation Device, Open Approach
+0NST0ZZ	1	Reposition Right Mandible, Open Approach
+0NST34Z	1	Reposition Right Mandible with Internal Fixation Device, Percutaneous Approach
+0NST35Z	1	Reposition Right Mandible with External Fixation Device, Percutaneous Approach
+0NST3ZZ	1	Reposition Right Mandible, Percutaneous Approach
+0NST44Z	1	Reposition Right Mandible with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NST45Z	1	Reposition Right Mandible with External Fixation Device, Percutaneous Endoscopic Approach
+0NST4ZZ	1	Reposition Right Mandible, Percutaneous Endoscopic Approach
+0NSTXZZ	1	Reposition Right Mandible, External Approach
+0NSV04Z	1	Reposition Left Mandible with Internal Fixation Device, Open Approach
+0NSV05Z	1	Reposition Left Mandible with External Fixation Device, Open Approach
+0NSV0ZZ	1	Reposition Left Mandible, Open Approach
+0NSV34Z	1	Reposition Left Mandible with Internal Fixation Device, Percutaneous Approach
+0NSV35Z	1	Reposition Left Mandible with External Fixation Device, Percutaneous Approach
+0NSV3ZZ	1	Reposition Left Mandible, Percutaneous Approach
+0NSV44Z	1	Reposition Left Mandible with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSV45Z	1	Reposition Left Mandible with External Fixation Device, Percutaneous Endoscopic Approach
+0NSV4ZZ	1	Reposition Left Mandible, Percutaneous Endoscopic Approach
+0NSVXZZ	1	Reposition Left Mandible, External Approach
+0NSX04Z	1	Reposition Hyoid Bone with Internal Fixation Device, Open Approach
+0NSX0ZZ	1	Reposition Hyoid Bone, Open Approach
+0NSX34Z	1	Reposition Hyoid Bone with Internal Fixation Device, Percutaneous Approach
+0NSX3ZZ	1	Reposition Hyoid Bone, Percutaneous Approach
+0NSX44Z	1	Reposition Hyoid Bone with Internal Fixation Device, Percutaneous Endoscopic Approach
+0NSX4ZZ	1	Reposition Hyoid Bone, Percutaneous Endoscopic Approach
+0NSXXZZ	1	Reposition Hyoid Bone, External Approach
+0NT	0	Head and Facial Bones, Resection
+0NT10ZZ	1	Resection of Frontal Bone, Open Approach
+0NT30ZZ	1	Resection of Right Parietal Bone, Open Approach
+0NT40ZZ	1	Resection of Left Parietal Bone, Open Approach
+0NT50ZZ	1	Resection of Right Temporal Bone, Open Approach
+0NT60ZZ	1	Resection of Left Temporal Bone, Open Approach
+0NT70ZZ	1	Resection of Occipital Bone, Open Approach
+0NTB0ZZ	1	Resection of Nasal Bone, Open Approach
+0NTC0ZZ	1	Resection of Sphenoid Bone, Open Approach
+0NTF0ZZ	1	Resection of Right Ethmoid Bone, Open Approach
+0NTG0ZZ	1	Resection of Left Ethmoid Bone, Open Approach
+0NTH0ZZ	1	Resection of Right Lacrimal Bone, Open Approach
+0NTJ0ZZ	1	Resection of Left Lacrimal Bone, Open Approach
+0NTK0ZZ	1	Resection of Right Palatine Bone, Open Approach
+0NTL0ZZ	1	Resection of Left Palatine Bone, Open Approach
+0NTM0ZZ	1	Resection of Right Zygomatic Bone, Open Approach
+0NTN0ZZ	1	Resection of Left Zygomatic Bone, Open Approach
+0NTP0ZZ	1	Resection of Right Orbit, Open Approach
+0NTQ0ZZ	1	Resection of Left Orbit, Open Approach
+0NTR0ZZ	1	Resection of Maxilla, Open Approach
+0NTT0ZZ	1	Resection of Right Mandible, Open Approach
+0NTV0ZZ	1	Resection of Left Mandible, Open Approach
+0NTX0ZZ	1	Resection of Hyoid Bone, Open Approach
+0NU	0	Head and Facial Bones, Supplement
+0NU007Z	1	Supplement Skull with Autologous Tissue Substitute, Open Approach
+0NU00JZ	1	Supplement Skull with Synthetic Substitute, Open Approach
+0NU00KZ	1	Supplement Skull with Nonautologous Tissue Substitute, Open Approach
+0NU037Z	1	Supplement Skull with Autologous Tissue Substitute, Percutaneous Approach
+0NU03JZ	1	Supplement Skull with Synthetic Substitute, Percutaneous Approach
+0NU03KZ	1	Supplement Skull with Nonautologous Tissue Substitute, Percutaneous Approach
+0NU047Z	1	Supplement Skull with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU04JZ	1	Supplement Skull with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NU04KZ	1	Supplement Skull with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU107Z	1	Supplement Frontal Bone with Autologous Tissue Substitute, Open Approach
+0NU10JZ	1	Supplement Frontal Bone with Synthetic Substitute, Open Approach
+0NU10KZ	1	Supplement Frontal Bone with Nonautologous Tissue Substitute, Open Approach
+0NU137Z	1	Supplement Frontal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NU13JZ	1	Supplement Frontal Bone with Synthetic Substitute, Percutaneous Approach
+0NU13KZ	1	Supplement Frontal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NU147Z	1	Supplement Frontal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU14JZ	1	Supplement Frontal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NU14KZ	1	Supplement Frontal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU307Z	1	Supplement Right Parietal Bone with Autologous Tissue Substitute, Open Approach
+0NU30JZ	1	Supplement Right Parietal Bone with Synthetic Substitute, Open Approach
+0NU30KZ	1	Supplement Right Parietal Bone with Nonautologous Tissue Substitute, Open Approach
+0NU337Z	1	Supplement Right Parietal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NU33JZ	1	Supplement Right Parietal Bone with Synthetic Substitute, Percutaneous Approach
+0NU33KZ	1	Supplement Right Parietal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NU347Z	1	Supplement Right Parietal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU34JZ	1	Supplement Right Parietal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NU34KZ	1	Supplement Right Parietal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU407Z	1	Supplement Left Parietal Bone with Autologous Tissue Substitute, Open Approach
+0NU40JZ	1	Supplement Left Parietal Bone with Synthetic Substitute, Open Approach
+0NU40KZ	1	Supplement Left Parietal Bone with Nonautologous Tissue Substitute, Open Approach
+0NU437Z	1	Supplement Left Parietal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NU43JZ	1	Supplement Left Parietal Bone with Synthetic Substitute, Percutaneous Approach
+0NU43KZ	1	Supplement Left Parietal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NU447Z	1	Supplement Left Parietal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU44JZ	1	Supplement Left Parietal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NU44KZ	1	Supplement Left Parietal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU507Z	1	Supplement Right Temporal Bone with Autologous Tissue Substitute, Open Approach
+0NU50JZ	1	Supplement Right Temporal Bone with Synthetic Substitute, Open Approach
+0NU50KZ	1	Supplement Right Temporal Bone with Nonautologous Tissue Substitute, Open Approach
+0NU537Z	1	Supplement Right Temporal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NU53JZ	1	Supplement Right Temporal Bone with Synthetic Substitute, Percutaneous Approach
+0NU53KZ	1	Supplement Right Temporal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NU547Z	1	Supplement Right Temporal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU54JZ	1	Supplement Right Temporal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NU54KZ	1	Supplement Right Temporal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU607Z	1	Supplement Left Temporal Bone with Autologous Tissue Substitute, Open Approach
+0NU60JZ	1	Supplement Left Temporal Bone with Synthetic Substitute, Open Approach
+0NU60KZ	1	Supplement Left Temporal Bone with Nonautologous Tissue Substitute, Open Approach
+0NU637Z	1	Supplement Left Temporal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NU63JZ	1	Supplement Left Temporal Bone with Synthetic Substitute, Percutaneous Approach
+0NU63KZ	1	Supplement Left Temporal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NU647Z	1	Supplement Left Temporal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU64JZ	1	Supplement Left Temporal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NU64KZ	1	Supplement Left Temporal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU707Z	1	Supplement Occipital Bone with Autologous Tissue Substitute, Open Approach
+0NU70JZ	1	Supplement Occipital Bone with Synthetic Substitute, Open Approach
+0NU70KZ	1	Supplement Occipital Bone with Nonautologous Tissue Substitute, Open Approach
+0NU737Z	1	Supplement Occipital Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NU73JZ	1	Supplement Occipital Bone with Synthetic Substitute, Percutaneous Approach
+0NU73KZ	1	Supplement Occipital Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NU747Z	1	Supplement Occipital Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NU74JZ	1	Supplement Occipital Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NU74KZ	1	Supplement Occipital Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUB07Z	1	Supplement Nasal Bone with Autologous Tissue Substitute, Open Approach
+0NUB0JZ	1	Supplement Nasal Bone with Synthetic Substitute, Open Approach
+0NUB0KZ	1	Supplement Nasal Bone with Nonautologous Tissue Substitute, Open Approach
+0NUB37Z	1	Supplement Nasal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUB3JZ	1	Supplement Nasal Bone with Synthetic Substitute, Percutaneous Approach
+0NUB3KZ	1	Supplement Nasal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUB47Z	1	Supplement Nasal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUB4JZ	1	Supplement Nasal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUB4KZ	1	Supplement Nasal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUC07Z	1	Supplement Sphenoid Bone with Autologous Tissue Substitute, Open Approach
+0NUC0JZ	1	Supplement Sphenoid Bone with Synthetic Substitute, Open Approach
+0NUC0KZ	1	Supplement Sphenoid Bone with Nonautologous Tissue Substitute, Open Approach
+0NUC37Z	1	Supplement Sphenoid Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUC3JZ	1	Supplement Sphenoid Bone with Synthetic Substitute, Percutaneous Approach
+0NUC3KZ	1	Supplement Sphenoid Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUC47Z	1	Supplement Sphenoid Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUC4JZ	1	Supplement Sphenoid Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUC4KZ	1	Supplement Sphenoid Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUF07Z	1	Supplement Right Ethmoid Bone with Autologous Tissue Substitute, Open Approach
+0NUF0JZ	1	Supplement Right Ethmoid Bone with Synthetic Substitute, Open Approach
+0NUF0KZ	1	Supplement Right Ethmoid Bone with Nonautologous Tissue Substitute, Open Approach
+0NUF37Z	1	Supplement Right Ethmoid Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUF3JZ	1	Supplement Right Ethmoid Bone with Synthetic Substitute, Percutaneous Approach
+0NUF3KZ	1	Supplement Right Ethmoid Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUF47Z	1	Supplement Right Ethmoid Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUF4JZ	1	Supplement Right Ethmoid Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUF4KZ	1	Supplement Right Ethmoid Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUG07Z	1	Supplement Left Ethmoid Bone with Autologous Tissue Substitute, Open Approach
+0NUG0JZ	1	Supplement Left Ethmoid Bone with Synthetic Substitute, Open Approach
+0NUG0KZ	1	Supplement Left Ethmoid Bone with Nonautologous Tissue Substitute, Open Approach
+0NUG37Z	1	Supplement Left Ethmoid Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUG3JZ	1	Supplement Left Ethmoid Bone with Synthetic Substitute, Percutaneous Approach
+0NUG3KZ	1	Supplement Left Ethmoid Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUG47Z	1	Supplement Left Ethmoid Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUG4JZ	1	Supplement Left Ethmoid Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUG4KZ	1	Supplement Left Ethmoid Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUH07Z	1	Supplement Right Lacrimal Bone with Autologous Tissue Substitute, Open Approach
+0NUH0JZ	1	Supplement Right Lacrimal Bone with Synthetic Substitute, Open Approach
+0NUH0KZ	1	Supplement Right Lacrimal Bone with Nonautologous Tissue Substitute, Open Approach
+0NUH37Z	1	Supplement Right Lacrimal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUH3JZ	1	Supplement Right Lacrimal Bone with Synthetic Substitute, Percutaneous Approach
+0NUH3KZ	1	Supplement Right Lacrimal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUH47Z	1	Supplement Right Lacrimal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUH4JZ	1	Supplement Right Lacrimal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUH4KZ	1	Supplement Right Lacrimal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUJ07Z	1	Supplement Left Lacrimal Bone with Autologous Tissue Substitute, Open Approach
+0NUJ0JZ	1	Supplement Left Lacrimal Bone with Synthetic Substitute, Open Approach
+0NUJ0KZ	1	Supplement Left Lacrimal Bone with Nonautologous Tissue Substitute, Open Approach
+0NUJ37Z	1	Supplement Left Lacrimal Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUJ3JZ	1	Supplement Left Lacrimal Bone with Synthetic Substitute, Percutaneous Approach
+0NUJ3KZ	1	Supplement Left Lacrimal Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUJ47Z	1	Supplement Left Lacrimal Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUJ4JZ	1	Supplement Left Lacrimal Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUJ4KZ	1	Supplement Left Lacrimal Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUK07Z	1	Supplement Right Palatine Bone with Autologous Tissue Substitute, Open Approach
+0NUK0JZ	1	Supplement Right Palatine Bone with Synthetic Substitute, Open Approach
+0NUK0KZ	1	Supplement Right Palatine Bone with Nonautologous Tissue Substitute, Open Approach
+0NUK37Z	1	Supplement Right Palatine Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUK3JZ	1	Supplement Right Palatine Bone with Synthetic Substitute, Percutaneous Approach
+0NUK3KZ	1	Supplement Right Palatine Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUK47Z	1	Supplement Right Palatine Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUK4JZ	1	Supplement Right Palatine Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUK4KZ	1	Supplement Right Palatine Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUL07Z	1	Supplement Left Palatine Bone with Autologous Tissue Substitute, Open Approach
+0NUL0JZ	1	Supplement Left Palatine Bone with Synthetic Substitute, Open Approach
+0NUL0KZ	1	Supplement Left Palatine Bone with Nonautologous Tissue Substitute, Open Approach
+0NUL37Z	1	Supplement Left Palatine Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUL3JZ	1	Supplement Left Palatine Bone with Synthetic Substitute, Percutaneous Approach
+0NUL3KZ	1	Supplement Left Palatine Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUL47Z	1	Supplement Left Palatine Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUL4JZ	1	Supplement Left Palatine Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUL4KZ	1	Supplement Left Palatine Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUM07Z	1	Supplement Right Zygomatic Bone with Autologous Tissue Substitute, Open Approach
+0NUM0JZ	1	Supplement Right Zygomatic Bone with Synthetic Substitute, Open Approach
+0NUM0KZ	1	Supplement Right Zygomatic Bone with Nonautologous Tissue Substitute, Open Approach
+0NUM37Z	1	Supplement Right Zygomatic Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUM3JZ	1	Supplement Right Zygomatic Bone with Synthetic Substitute, Percutaneous Approach
+0NUM3KZ	1	Supplement Right Zygomatic Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUM47Z	1	Supplement Right Zygomatic Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUM4JZ	1	Supplement Right Zygomatic Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUM4KZ	1	Supplement Right Zygomatic Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUN07Z	1	Supplement Left Zygomatic Bone with Autologous Tissue Substitute, Open Approach
+0NUN0JZ	1	Supplement Left Zygomatic Bone with Synthetic Substitute, Open Approach
+0NUN0KZ	1	Supplement Left Zygomatic Bone with Nonautologous Tissue Substitute, Open Approach
+0NUN37Z	1	Supplement Left Zygomatic Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUN3JZ	1	Supplement Left Zygomatic Bone with Synthetic Substitute, Percutaneous Approach
+0NUN3KZ	1	Supplement Left Zygomatic Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUN47Z	1	Supplement Left Zygomatic Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUN4JZ	1	Supplement Left Zygomatic Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUN4KZ	1	Supplement Left Zygomatic Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUP07Z	1	Supplement Right Orbit with Autologous Tissue Substitute, Open Approach
+0NUP0JZ	1	Supplement Right Orbit with Synthetic Substitute, Open Approach
+0NUP0KZ	1	Supplement Right Orbit with Nonautologous Tissue Substitute, Open Approach
+0NUP37Z	1	Supplement Right Orbit with Autologous Tissue Substitute, Percutaneous Approach
+0NUP3JZ	1	Supplement Right Orbit with Synthetic Substitute, Percutaneous Approach
+0NUP3KZ	1	Supplement Right Orbit with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUP47Z	1	Supplement Right Orbit with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUP4JZ	1	Supplement Right Orbit with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUP4KZ	1	Supplement Right Orbit with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUQ07Z	1	Supplement Left Orbit with Autologous Tissue Substitute, Open Approach
+0NUQ0JZ	1	Supplement Left Orbit with Synthetic Substitute, Open Approach
+0NUQ0KZ	1	Supplement Left Orbit with Nonautologous Tissue Substitute, Open Approach
+0NUQ37Z	1	Supplement Left Orbit with Autologous Tissue Substitute, Percutaneous Approach
+0NUQ3JZ	1	Supplement Left Orbit with Synthetic Substitute, Percutaneous Approach
+0NUQ3KZ	1	Supplement Left Orbit with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUQ47Z	1	Supplement Left Orbit with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUQ4JZ	1	Supplement Left Orbit with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUQ4KZ	1	Supplement Left Orbit with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUR07Z	1	Supplement Maxilla with Autologous Tissue Substitute, Open Approach
+0NUR0JZ	1	Supplement Maxilla with Synthetic Substitute, Open Approach
+0NUR0KZ	1	Supplement Maxilla with Nonautologous Tissue Substitute, Open Approach
+0NUR37Z	1	Supplement Maxilla with Autologous Tissue Substitute, Percutaneous Approach
+0NUR3JZ	1	Supplement Maxilla with Synthetic Substitute, Percutaneous Approach
+0NUR3KZ	1	Supplement Maxilla with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUR47Z	1	Supplement Maxilla with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUR4JZ	1	Supplement Maxilla with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUR4KZ	1	Supplement Maxilla with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUT07Z	1	Supplement Right Mandible with Autologous Tissue Substitute, Open Approach
+0NUT0JZ	1	Supplement Right Mandible with Synthetic Substitute, Open Approach
+0NUT0KZ	1	Supplement Right Mandible with Nonautologous Tissue Substitute, Open Approach
+0NUT37Z	1	Supplement Right Mandible with Autologous Tissue Substitute, Percutaneous Approach
+0NUT3JZ	1	Supplement Right Mandible with Synthetic Substitute, Percutaneous Approach
+0NUT3KZ	1	Supplement Right Mandible with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUT47Z	1	Supplement Right Mandible with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUT4JZ	1	Supplement Right Mandible with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUT4KZ	1	Supplement Right Mandible with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUV07Z	1	Supplement Left Mandible with Autologous Tissue Substitute, Open Approach
+0NUV0JZ	1	Supplement Left Mandible with Synthetic Substitute, Open Approach
+0NUV0KZ	1	Supplement Left Mandible with Nonautologous Tissue Substitute, Open Approach
+0NUV37Z	1	Supplement Left Mandible with Autologous Tissue Substitute, Percutaneous Approach
+0NUV3JZ	1	Supplement Left Mandible with Synthetic Substitute, Percutaneous Approach
+0NUV3KZ	1	Supplement Left Mandible with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUV47Z	1	Supplement Left Mandible with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUV4JZ	1	Supplement Left Mandible with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUV4KZ	1	Supplement Left Mandible with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUX07Z	1	Supplement Hyoid Bone with Autologous Tissue Substitute, Open Approach
+0NUX0JZ	1	Supplement Hyoid Bone with Synthetic Substitute, Open Approach
+0NUX0KZ	1	Supplement Hyoid Bone with Nonautologous Tissue Substitute, Open Approach
+0NUX37Z	1	Supplement Hyoid Bone with Autologous Tissue Substitute, Percutaneous Approach
+0NUX3JZ	1	Supplement Hyoid Bone with Synthetic Substitute, Percutaneous Approach
+0NUX3KZ	1	Supplement Hyoid Bone with Nonautologous Tissue Substitute, Percutaneous Approach
+0NUX47Z	1	Supplement Hyoid Bone with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NUX4JZ	1	Supplement Hyoid Bone with Synthetic Substitute, Percutaneous Endoscopic Approach
+0NUX4KZ	1	Supplement Hyoid Bone with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0NW	0	Head and Facial Bones, Revision
+0NW000Z	1	Revision of Drainage Device in Skull, Open Approach
+0NW003Z	1	Revision of Infusion Device in Skull, Open Approach
+0NW004Z	1	Revision of Internal Fixation Device in Skull, Open Approach
+0NW005Z	1	Revision of External Fixation Device in Skull, Open Approach
+0NW007Z	1	Revision of Autologous Tissue Substitute in Skull, Open Approach
+0NW00JZ	1	Revision of Synthetic Substitute in Skull, Open Approach
+0NW00KZ	1	Revision of Nonautologous Tissue Substitute in Skull, Open Approach
+0NW00MZ	1	Revision of Bone Growth Stimulator in Skull, Open Approach
+0NW00NZ	1	Revision of Neurostimulator Generator in Skull, Open Approach
+0NW00SZ	1	Revision of Hearing Device in Skull, Open Approach
+0NW030Z	1	Revision of Drainage Device in Skull, Percutaneous Approach
+0NW033Z	1	Revision of Infusion Device in Skull, Percutaneous Approach
+0NW034Z	1	Revision of Internal Fixation Device in Skull, Percutaneous Approach
+0NW035Z	1	Revision of External Fixation Device in Skull, Percutaneous Approach
+0NW037Z	1	Revision of Autologous Tissue Substitute in Skull, Percutaneous Approach
+0NW03JZ	1	Revision of Synthetic Substitute in Skull, Percutaneous Approach
+0NW03KZ	1	Revision of Nonautologous Tissue Substitute in Skull, Percutaneous Approach
+0NW03MZ	1	Revision of Bone Growth Stimulator in Skull, Percutaneous Approach
+0NW03SZ	1	Revision of Hearing Device in Skull, Percutaneous Approach
+0NW040Z	1	Revision of Drainage Device in Skull, Percutaneous Endoscopic Approach
+0NW043Z	1	Revision of Infusion Device in Skull, Percutaneous Endoscopic Approach
+0NW044Z	1	Revision of Internal Fixation Device in Skull, Percutaneous Endoscopic Approach
+0NW045Z	1	Revision of External Fixation Device in Skull, Percutaneous Endoscopic Approach
+0NW047Z	1	Revision of Autologous Tissue Substitute in Skull, Percutaneous Endoscopic Approach
+0NW04JZ	1	Revision of Synthetic Substitute in Skull, Percutaneous Endoscopic Approach
+0NW04KZ	1	Revision of Nonautologous Tissue Substitute in Skull, Percutaneous Endoscopic Approach
+0NW04MZ	1	Revision of Bone Growth Stimulator in Skull, Percutaneous Endoscopic Approach
+0NW04SZ	1	Revision of Hearing Device in Skull, Percutaneous Endoscopic Approach
+0NW0X0Z	1	Revision of Drainage Device in Skull, External Approach
+0NW0X3Z	1	Revision of Infusion Device in Skull, External Approach
+0NW0X4Z	1	Revision of Internal Fixation Device in Skull, External Approach
+0NW0X5Z	1	Revision of External Fixation Device in Skull, External Approach
+0NW0X7Z	1	Revision of Autologous Tissue Substitute in Skull, External Approach
+0NW0XJZ	1	Revision of Synthetic Substitute in Skull, External Approach
+0NW0XKZ	1	Revision of Nonautologous Tissue Substitute in Skull, External Approach
+0NW0XMZ	1	Revision of Bone Growth Stimulator in Skull, External Approach
+0NW0XSZ	1	Revision of Hearing Device in Skull, External Approach
+0NWB00Z	1	Revision of Drainage Device in Nasal Bone, Open Approach
+0NWB04Z	1	Revision of Internal Fixation Device in Nasal Bone, Open Approach
+0NWB05Z	1	Revision of External Fixation Device in Nasal Bone, Open Approach
+0NWB07Z	1	Revision of Autologous Tissue Substitute in Nasal Bone, Open Approach
+0NWB0JZ	1	Revision of Synthetic Substitute in Nasal Bone, Open Approach
+0NWB0KZ	1	Revision of Nonautologous Tissue Substitute in Nasal Bone, Open Approach
+0NWB0MZ	1	Revision of Bone Growth Stimulator in Nasal Bone, Open Approach
+0NWB30Z	1	Revision of Drainage Device in Nasal Bone, Percutaneous Approach
+0NWB34Z	1	Revision of Internal Fixation Device in Nasal Bone, Percutaneous Approach
+0NWB35Z	1	Revision of External Fixation Device in Nasal Bone, Percutaneous Approach
+0NWB37Z	1	Revision of Autologous Tissue Substitute in Nasal Bone, Percutaneous Approach
+0NWB3JZ	1	Revision of Synthetic Substitute in Nasal Bone, Percutaneous Approach
+0NWB3KZ	1	Revision of Nonautologous Tissue Substitute in Nasal Bone, Percutaneous Approach
+0NWB3MZ	1	Revision of Bone Growth Stimulator in Nasal Bone, Percutaneous Approach
+0NWB40Z	1	Revision of Drainage Device in Nasal Bone, Percutaneous Endoscopic Approach
+0NWB44Z	1	Revision of Internal Fixation Device in Nasal Bone, Percutaneous Endoscopic Approach
+0NWB45Z	1	Revision of External Fixation Device in Nasal Bone, Percutaneous Endoscopic Approach
+0NWB47Z	1	Revision of Autologous Tissue Substitute in Nasal Bone, Percutaneous Endoscopic Approach
+0NWB4JZ	1	Revision of Synthetic Substitute in Nasal Bone, Percutaneous Endoscopic Approach
+0NWB4KZ	1	Revision of Nonautologous Tissue Substitute in Nasal Bone, Percutaneous Endoscopic Approach
+0NWB4MZ	1	Revision of Bone Growth Stimulator in Nasal Bone, Percutaneous Endoscopic Approach
+0NWBX0Z	1	Revision of Drainage Device in Nasal Bone, External Approach
+0NWBX4Z	1	Revision of Internal Fixation Device in Nasal Bone, External Approach
+0NWBX5Z	1	Revision of External Fixation Device in Nasal Bone, External Approach
+0NWBX7Z	1	Revision of Autologous Tissue Substitute in Nasal Bone, External Approach
+0NWBXJZ	1	Revision of Synthetic Substitute in Nasal Bone, External Approach
+0NWBXKZ	1	Revision of Nonautologous Tissue Substitute in Nasal Bone, External Approach
+0NWBXMZ	1	Revision of Bone Growth Stimulator in Nasal Bone, External Approach
+0NWW00Z	1	Revision of Drainage Device in Facial Bone, Open Approach
+0NWW04Z	1	Revision of Internal Fixation Device in Facial Bone, Open Approach
+0NWW05Z	1	Revision of External Fixation Device in Facial Bone, Open Approach
+0NWW07Z	1	Revision of Autologous Tissue Substitute in Facial Bone, Open Approach
+0NWW0JZ	1	Revision of Synthetic Substitute in Facial Bone, Open Approach
+0NWW0KZ	1	Revision of Nonautologous Tissue Substitute in Facial Bone, Open Approach
+0NWW0MZ	1	Revision of Bone Growth Stimulator in Facial Bone, Open Approach
+0NWW30Z	1	Revision of Drainage Device in Facial Bone, Percutaneous Approach
+0NWW34Z	1	Revision of Internal Fixation Device in Facial Bone, Percutaneous Approach
+0NWW35Z	1	Revision of External Fixation Device in Facial Bone, Percutaneous Approach
+0NWW37Z	1	Revision of Autologous Tissue Substitute in Facial Bone, Percutaneous Approach
+0NWW3JZ	1	Revision of Synthetic Substitute in Facial Bone, Percutaneous Approach
+0NWW3KZ	1	Revision of Nonautologous Tissue Substitute in Facial Bone, Percutaneous Approach
+0NWW3MZ	1	Revision of Bone Growth Stimulator in Facial Bone, Percutaneous Approach
+0NWW40Z	1	Revision of Drainage Device in Facial Bone, Percutaneous Endoscopic Approach
+0NWW44Z	1	Revision of Internal Fixation Device in Facial Bone, Percutaneous Endoscopic Approach
+0NWW45Z	1	Revision of External Fixation Device in Facial Bone, Percutaneous Endoscopic Approach
+0NWW47Z	1	Revision of Autologous Tissue Substitute in Facial Bone, Percutaneous Endoscopic Approach
+0NWW4JZ	1	Revision of Synthetic Substitute in Facial Bone, Percutaneous Endoscopic Approach
+0NWW4KZ	1	Revision of Nonautologous Tissue Substitute in Facial Bone, Percutaneous Endoscopic Approach
+0NWW4MZ	1	Revision of Bone Growth Stimulator in Facial Bone, Percutaneous Endoscopic Approach
+0NWWX0Z	1	Revision of Drainage Device in Facial Bone, External Approach
+0NWWX4Z	1	Revision of Internal Fixation Device in Facial Bone, External Approach
+0NWWX5Z	1	Revision of External Fixation Device in Facial Bone, External Approach
+0NWWX7Z	1	Revision of Autologous Tissue Substitute in Facial Bone, External Approach
+0NWWXJZ	1	Revision of Synthetic Substitute in Facial Bone, External Approach
+0NWWXKZ	1	Revision of Nonautologous Tissue Substitute in Facial Bone, External Approach
+0NWWXMZ	1	Revision of Bone Growth Stimulator in Facial Bone, External Approach

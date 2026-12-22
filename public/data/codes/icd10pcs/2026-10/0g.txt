@@ -1,0 +1,882 @@
+0G2	0	Endocrine System, Change
+0G20X0Z	1	Change Drainage Device in Pituitary Gland, External Approach
+0G20XYZ	1	Change Other Device in Pituitary Gland, External Approach
+0G21X0Z	1	Change Drainage Device in Pineal Body, External Approach
+0G21XYZ	1	Change Other Device in Pineal Body, External Approach
+0G25X0Z	1	Change Drainage Device in Adrenal Gland, External Approach
+0G25XYZ	1	Change Other Device in Adrenal Gland, External Approach
+0G2KX0Z	1	Change Drainage Device in Thyroid Gland, External Approach
+0G2KXYZ	1	Change Other Device in Thyroid Gland, External Approach
+0G2RX0Z	1	Change Drainage Device in Parathyroid Gland, External Approach
+0G2RXYZ	1	Change Other Device in Parathyroid Gland, External Approach
+0G2SX0Z	1	Change Drainage Device in Endocrine Gland, External Approach
+0G2SXYZ	1	Change Other Device in Endocrine Gland, External Approach
+0G5	0	Endocrine System, Destruction
+0G500Z3	1	Destruction of Pituitary Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G500ZZ	1	Destruction of Pituitary Gland, Open Approach
+0G503Z3	1	Destruction of Pituitary Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G503ZZ	1	Destruction of Pituitary Gland, Percutaneous Approach
+0G504Z3	1	Destruction of Pituitary Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G504ZZ	1	Destruction of Pituitary Gland, Percutaneous Endoscopic Approach
+0G510Z3	1	Destruction of Pineal Body using Laser Interstitial Thermal Therapy, Open Approach
+0G510ZZ	1	Destruction of Pineal Body, Open Approach
+0G513Z3	1	Destruction of Pineal Body using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G513ZZ	1	Destruction of Pineal Body, Percutaneous Approach
+0G514Z3	1	Destruction of Pineal Body using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G514ZZ	1	Destruction of Pineal Body, Percutaneous Endoscopic Approach
+0G520Z3	1	Destruction of Left Adrenal Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G520ZZ	1	Destruction of Left Adrenal Gland, Open Approach
+0G523Z3	1	Destruction of Left Adrenal Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G523ZZ	1	Destruction of Left Adrenal Gland, Percutaneous Approach
+0G524Z3	1	Destruction of Left Adrenal Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G524ZZ	1	Destruction of Left Adrenal Gland, Percutaneous Endoscopic Approach
+0G530Z3	1	Destruction of Right Adrenal Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G530ZZ	1	Destruction of Right Adrenal Gland, Open Approach
+0G533Z3	1	Destruction of Right Adrenal Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G533ZZ	1	Destruction of Right Adrenal Gland, Percutaneous Approach
+0G534Z3	1	Destruction of Right Adrenal Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G534ZZ	1	Destruction of Right Adrenal Gland, Percutaneous Endoscopic Approach
+0G540Z3	1	Destruction of Bilateral Adrenal Glands using Laser Interstitial Thermal Therapy, Open Approach
+0G540ZZ	1	Destruction of Bilateral Adrenal Glands, Open Approach
+0G543Z3	1	Destruction of Bilateral Adrenal Glands using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G543ZZ	1	Destruction of Bilateral Adrenal Glands, Percutaneous Approach
+0G544Z3	1	Destruction of Bilateral Adrenal Glands using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G544ZZ	1	Destruction of Bilateral Adrenal Glands, Percutaneous Endoscopic Approach
+0G560Z3	1	Destruction of Left Carotid Body using Laser Interstitial Thermal Therapy, Open Approach
+0G560ZZ	1	Destruction of Left Carotid Body, Open Approach
+0G563Z3	1	Destruction of Left Carotid Body using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G563ZZ	1	Destruction of Left Carotid Body, Percutaneous Approach
+0G564Z3	1	Destruction of Left Carotid Body using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G564ZZ	1	Destruction of Left Carotid Body, Percutaneous Endoscopic Approach
+0G570Z3	1	Destruction of Right Carotid Body using Laser Interstitial Thermal Therapy, Open Approach
+0G570ZZ	1	Destruction of Right Carotid Body, Open Approach
+0G573Z3	1	Destruction of Right Carotid Body using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G573ZZ	1	Destruction of Right Carotid Body, Percutaneous Approach
+0G574Z3	1	Destruction of Right Carotid Body using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G574ZZ	1	Destruction of Right Carotid Body, Percutaneous Endoscopic Approach
+0G580Z3	1	Destruction of Bilateral Carotid Bodies using Laser Interstitial Thermal Therapy, Open Approach
+0G580ZZ	1	Destruction of Bilateral Carotid Bodies, Open Approach
+0G583Z3	1	Destruction of Bilateral Carotid Bodies using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G583ZZ	1	Destruction of Bilateral Carotid Bodies, Percutaneous Approach
+0G584Z3	1	Destruction of Bilateral Carotid Bodies using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G584ZZ	1	Destruction of Bilateral Carotid Bodies, Percutaneous Endoscopic Approach
+0G590Z3	1	Destruction of Para-aortic Body using Laser Interstitial Thermal Therapy, Open Approach
+0G590ZZ	1	Destruction of Para-aortic Body, Open Approach
+0G593Z3	1	Destruction of Para-aortic Body using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G593ZZ	1	Destruction of Para-aortic Body, Percutaneous Approach
+0G594Z3	1	Destruction of Para-aortic Body using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G594ZZ	1	Destruction of Para-aortic Body, Percutaneous Endoscopic Approach
+0G5B0Z3	1	Destruction of Coccygeal Glomus using Laser Interstitial Thermal Therapy, Open Approach
+0G5B0ZZ	1	Destruction of Coccygeal Glomus, Open Approach
+0G5B3Z3	1	Destruction of Coccygeal Glomus using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5B3ZZ	1	Destruction of Coccygeal Glomus, Percutaneous Approach
+0G5B4Z3	1	Destruction of Coccygeal Glomus using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5B4ZZ	1	Destruction of Coccygeal Glomus, Percutaneous Endoscopic Approach
+0G5C0Z3	1	Destruction of Glomus Jugulare using Laser Interstitial Thermal Therapy, Open Approach
+0G5C0ZZ	1	Destruction of Glomus Jugulare, Open Approach
+0G5C3Z3	1	Destruction of Glomus Jugulare using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5C3ZZ	1	Destruction of Glomus Jugulare, Percutaneous Approach
+0G5C4Z3	1	Destruction of Glomus Jugulare using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5C4ZZ	1	Destruction of Glomus Jugulare, Percutaneous Endoscopic Approach
+0G5D0Z3	1	Destruction of Aortic Body using Laser Interstitial Thermal Therapy, Open Approach
+0G5D0ZZ	1	Destruction of Aortic Body, Open Approach
+0G5D3Z3	1	Destruction of Aortic Body using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5D3ZZ	1	Destruction of Aortic Body, Percutaneous Approach
+0G5D4Z3	1	Destruction of Aortic Body using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5D4ZZ	1	Destruction of Aortic Body, Percutaneous Endoscopic Approach
+0G5F0Z3	1	Destruction of Paraganglion Extremity using Laser Interstitial Thermal Therapy, Open Approach
+0G5F0ZZ	1	Destruction of Paraganglion Extremity, Open Approach
+0G5F3Z3	1	Destruction of Paraganglion Extremity using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5F3ZZ	1	Destruction of Paraganglion Extremity, Percutaneous Approach
+0G5F4Z3	1	Destruction of Paraganglion Extremity using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5F4ZZ	1	Destruction of Paraganglion Extremity, Percutaneous Endoscopic Approach
+0G5G0Z3	1	Destruction of Left Thyroid Gland Lobe using Laser Interstitial Thermal Therapy, Open Approach
+0G5G0ZZ	1	Destruction of Left Thyroid Gland Lobe, Open Approach
+0G5G3Z3	1	Destruction of Left Thyroid Gland Lobe using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5G3ZZ	1	Destruction of Left Thyroid Gland Lobe, Percutaneous Approach
+0G5G4Z3	1	Destruction of Left Thyroid Gland Lobe using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5G4ZZ	1	Destruction of Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0G5H0Z3	1	Destruction of Right Thyroid Gland Lobe using Laser Interstitial Thermal Therapy, Open Approach
+0G5H0ZZ	1	Destruction of Right Thyroid Gland Lobe, Open Approach
+0G5H3Z3	1	Destruction of Right Thyroid Gland Lobe using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5H3ZZ	1	Destruction of Right Thyroid Gland Lobe, Percutaneous Approach
+0G5H4Z3	1	Destruction of Right Thyroid Gland Lobe using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5H4ZZ	1	Destruction of Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0G5K0Z3	1	Destruction of Thyroid Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G5K0ZZ	1	Destruction of Thyroid Gland, Open Approach
+0G5K3Z3	1	Destruction of Thyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5K3ZZ	1	Destruction of Thyroid Gland, Percutaneous Approach
+0G5K4Z3	1	Destruction of Thyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5K4ZZ	1	Destruction of Thyroid Gland, Percutaneous Endoscopic Approach
+0G5L0Z3	1	Destruction of Right Superior Parathyroid Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G5L0ZZ	1	Destruction of Right Superior Parathyroid Gland, Open Approach
+0G5L3Z3	1	Destruction of Right Superior Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5L3ZZ	1	Destruction of Right Superior Parathyroid Gland, Percutaneous Approach
+0G5L4Z3	1	Destruction of Right Superior Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5L4ZZ	1	Destruction of Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0G5M0Z3	1	Destruction of Left Superior Parathyroid Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G5M0ZZ	1	Destruction of Left Superior Parathyroid Gland, Open Approach
+0G5M3Z3	1	Destruction of Left Superior Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5M3ZZ	1	Destruction of Left Superior Parathyroid Gland, Percutaneous Approach
+0G5M4Z3	1	Destruction of Left Superior Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5M4ZZ	1	Destruction of Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0G5N0Z3	1	Destruction of Right Inferior Parathyroid Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G5N0ZZ	1	Destruction of Right Inferior Parathyroid Gland, Open Approach
+0G5N3Z3	1	Destruction of Right Inferior Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5N3ZZ	1	Destruction of Right Inferior Parathyroid Gland, Percutaneous Approach
+0G5N4Z3	1	Destruction of Right Inferior Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5N4ZZ	1	Destruction of Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0G5P0Z3	1	Destruction of Left Inferior Parathyroid Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G5P0ZZ	1	Destruction of Left Inferior Parathyroid Gland, Open Approach
+0G5P3Z3	1	Destruction of Left Inferior Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5P3ZZ	1	Destruction of Left Inferior Parathyroid Gland, Percutaneous Approach
+0G5P4Z3	1	Destruction of Left Inferior Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5P4ZZ	1	Destruction of Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0G5Q0Z3	1	Destruction of Multiple Parathyroid Glands using Laser Interstitial Thermal Therapy, Open Approach
+0G5Q0ZZ	1	Destruction of Multiple Parathyroid Glands, Open Approach
+0G5Q3Z3	1	Destruction of Multiple Parathyroid Glands using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5Q3ZZ	1	Destruction of Multiple Parathyroid Glands, Percutaneous Approach
+0G5Q4Z3	1	Destruction of Multiple Parathyroid Glands using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5Q4ZZ	1	Destruction of Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0G5R0Z3	1	Destruction of Parathyroid Gland using Laser Interstitial Thermal Therapy, Open Approach
+0G5R0ZZ	1	Destruction of Parathyroid Gland, Open Approach
+0G5R3Z3	1	Destruction of Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0G5R3ZZ	1	Destruction of Parathyroid Gland, Percutaneous Approach
+0G5R4Z3	1	Destruction of Parathyroid Gland using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0G5R4ZZ	1	Destruction of Parathyroid Gland, Percutaneous Endoscopic Approach
+0G8	0	Endocrine System, Division
+0G800ZZ	1	Division of Pituitary Gland, Open Approach
+0G803ZZ	1	Division of Pituitary Gland, Percutaneous Approach
+0G804ZZ	1	Division of Pituitary Gland, Percutaneous Endoscopic Approach
+0G8J0ZZ	1	Division of Thyroid Gland Isthmus, Open Approach
+0G8J3ZZ	1	Division of Thyroid Gland Isthmus, Percutaneous Approach
+0G8J4ZZ	1	Division of Thyroid Gland Isthmus, Percutaneous Endoscopic Approach
+0G9	0	Endocrine System, Drainage
+0G9000Z	1	Drainage of Pituitary Gland with Drainage Device, Open Approach
+0G900ZX	1	Drainage of Pituitary Gland, Open Approach, Diagnostic
+0G900ZZ	1	Drainage of Pituitary Gland, Open Approach
+0G9030Z	1	Drainage of Pituitary Gland with Drainage Device, Percutaneous Approach
+0G903ZX	1	Drainage of Pituitary Gland, Percutaneous Approach, Diagnostic
+0G903ZZ	1	Drainage of Pituitary Gland, Percutaneous Approach
+0G9040Z	1	Drainage of Pituitary Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G904ZX	1	Drainage of Pituitary Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G904ZZ	1	Drainage of Pituitary Gland, Percutaneous Endoscopic Approach
+0G9100Z	1	Drainage of Pineal Body with Drainage Device, Open Approach
+0G910ZX	1	Drainage of Pineal Body, Open Approach, Diagnostic
+0G910ZZ	1	Drainage of Pineal Body, Open Approach
+0G9130Z	1	Drainage of Pineal Body with Drainage Device, Percutaneous Approach
+0G913ZX	1	Drainage of Pineal Body, Percutaneous Approach, Diagnostic
+0G913ZZ	1	Drainage of Pineal Body, Percutaneous Approach
+0G9140Z	1	Drainage of Pineal Body with Drainage Device, Percutaneous Endoscopic Approach
+0G914ZX	1	Drainage of Pineal Body, Percutaneous Endoscopic Approach, Diagnostic
+0G914ZZ	1	Drainage of Pineal Body, Percutaneous Endoscopic Approach
+0G9200Z	1	Drainage of Left Adrenal Gland with Drainage Device, Open Approach
+0G920ZX	1	Drainage of Left Adrenal Gland, Open Approach, Diagnostic
+0G920ZZ	1	Drainage of Left Adrenal Gland, Open Approach
+0G9230Z	1	Drainage of Left Adrenal Gland with Drainage Device, Percutaneous Approach
+0G923ZX	1	Drainage of Left Adrenal Gland, Percutaneous Approach, Diagnostic
+0G923ZZ	1	Drainage of Left Adrenal Gland, Percutaneous Approach
+0G9240Z	1	Drainage of Left Adrenal Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G924ZX	1	Drainage of Left Adrenal Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G924ZZ	1	Drainage of Left Adrenal Gland, Percutaneous Endoscopic Approach
+0G9300Z	1	Drainage of Right Adrenal Gland with Drainage Device, Open Approach
+0G930ZX	1	Drainage of Right Adrenal Gland, Open Approach, Diagnostic
+0G930ZZ	1	Drainage of Right Adrenal Gland, Open Approach
+0G9330Z	1	Drainage of Right Adrenal Gland with Drainage Device, Percutaneous Approach
+0G933ZX	1	Drainage of Right Adrenal Gland, Percutaneous Approach, Diagnostic
+0G933ZZ	1	Drainage of Right Adrenal Gland, Percutaneous Approach
+0G9340Z	1	Drainage of Right Adrenal Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G934ZX	1	Drainage of Right Adrenal Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G934ZZ	1	Drainage of Right Adrenal Gland, Percutaneous Endoscopic Approach
+0G9400Z	1	Drainage of Bilateral Adrenal Glands with Drainage Device, Open Approach
+0G940ZX	1	Drainage of Bilateral Adrenal Glands, Open Approach, Diagnostic
+0G940ZZ	1	Drainage of Bilateral Adrenal Glands, Open Approach
+0G9430Z	1	Drainage of Bilateral Adrenal Glands with Drainage Device, Percutaneous Approach
+0G943ZX	1	Drainage of Bilateral Adrenal Glands, Percutaneous Approach, Diagnostic
+0G943ZZ	1	Drainage of Bilateral Adrenal Glands, Percutaneous Approach
+0G9440Z	1	Drainage of Bilateral Adrenal Glands with Drainage Device, Percutaneous Endoscopic Approach
+0G944ZX	1	Drainage of Bilateral Adrenal Glands, Percutaneous Endoscopic Approach, Diagnostic
+0G944ZZ	1	Drainage of Bilateral Adrenal Glands, Percutaneous Endoscopic Approach
+0G9600Z	1	Drainage of Left Carotid Body with Drainage Device, Open Approach
+0G960ZX	1	Drainage of Left Carotid Body, Open Approach, Diagnostic
+0G960ZZ	1	Drainage of Left Carotid Body, Open Approach
+0G9630Z	1	Drainage of Left Carotid Body with Drainage Device, Percutaneous Approach
+0G963ZX	1	Drainage of Left Carotid Body, Percutaneous Approach, Diagnostic
+0G963ZZ	1	Drainage of Left Carotid Body, Percutaneous Approach
+0G9640Z	1	Drainage of Left Carotid Body with Drainage Device, Percutaneous Endoscopic Approach
+0G964ZX	1	Drainage of Left Carotid Body, Percutaneous Endoscopic Approach, Diagnostic
+0G964ZZ	1	Drainage of Left Carotid Body, Percutaneous Endoscopic Approach
+0G9700Z	1	Drainage of Right Carotid Body with Drainage Device, Open Approach
+0G970ZX	1	Drainage of Right Carotid Body, Open Approach, Diagnostic
+0G970ZZ	1	Drainage of Right Carotid Body, Open Approach
+0G9730Z	1	Drainage of Right Carotid Body with Drainage Device, Percutaneous Approach
+0G973ZX	1	Drainage of Right Carotid Body, Percutaneous Approach, Diagnostic
+0G973ZZ	1	Drainage of Right Carotid Body, Percutaneous Approach
+0G9740Z	1	Drainage of Right Carotid Body with Drainage Device, Percutaneous Endoscopic Approach
+0G974ZX	1	Drainage of Right Carotid Body, Percutaneous Endoscopic Approach, Diagnostic
+0G974ZZ	1	Drainage of Right Carotid Body, Percutaneous Endoscopic Approach
+0G9800Z	1	Drainage of Bilateral Carotid Bodies with Drainage Device, Open Approach
+0G980ZX	1	Drainage of Bilateral Carotid Bodies, Open Approach, Diagnostic
+0G980ZZ	1	Drainage of Bilateral Carotid Bodies, Open Approach
+0G9830Z	1	Drainage of Bilateral Carotid Bodies with Drainage Device, Percutaneous Approach
+0G983ZX	1	Drainage of Bilateral Carotid Bodies, Percutaneous Approach, Diagnostic
+0G983ZZ	1	Drainage of Bilateral Carotid Bodies, Percutaneous Approach
+0G9840Z	1	Drainage of Bilateral Carotid Bodies with Drainage Device, Percutaneous Endoscopic Approach
+0G984ZX	1	Drainage of Bilateral Carotid Bodies, Percutaneous Endoscopic Approach, Diagnostic
+0G984ZZ	1	Drainage of Bilateral Carotid Bodies, Percutaneous Endoscopic Approach
+0G9900Z	1	Drainage of Para-aortic Body with Drainage Device, Open Approach
+0G990ZX	1	Drainage of Para-aortic Body, Open Approach, Diagnostic
+0G990ZZ	1	Drainage of Para-aortic Body, Open Approach
+0G9930Z	1	Drainage of Para-aortic Body with Drainage Device, Percutaneous Approach
+0G993ZX	1	Drainage of Para-aortic Body, Percutaneous Approach, Diagnostic
+0G993ZZ	1	Drainage of Para-aortic Body, Percutaneous Approach
+0G9940Z	1	Drainage of Para-aortic Body with Drainage Device, Percutaneous Endoscopic Approach
+0G994ZX	1	Drainage of Para-aortic Body, Percutaneous Endoscopic Approach, Diagnostic
+0G994ZZ	1	Drainage of Para-aortic Body, Percutaneous Endoscopic Approach
+0G9B00Z	1	Drainage of Coccygeal Glomus with Drainage Device, Open Approach
+0G9B0ZX	1	Drainage of Coccygeal Glomus, Open Approach, Diagnostic
+0G9B0ZZ	1	Drainage of Coccygeal Glomus, Open Approach
+0G9B30Z	1	Drainage of Coccygeal Glomus with Drainage Device, Percutaneous Approach
+0G9B3ZX	1	Drainage of Coccygeal Glomus, Percutaneous Approach, Diagnostic
+0G9B3ZZ	1	Drainage of Coccygeal Glomus, Percutaneous Approach
+0G9B40Z	1	Drainage of Coccygeal Glomus with Drainage Device, Percutaneous Endoscopic Approach
+0G9B4ZX	1	Drainage of Coccygeal Glomus, Percutaneous Endoscopic Approach, Diagnostic
+0G9B4ZZ	1	Drainage of Coccygeal Glomus, Percutaneous Endoscopic Approach
+0G9C00Z	1	Drainage of Glomus Jugulare with Drainage Device, Open Approach
+0G9C0ZX	1	Drainage of Glomus Jugulare, Open Approach, Diagnostic
+0G9C0ZZ	1	Drainage of Glomus Jugulare, Open Approach
+0G9C30Z	1	Drainage of Glomus Jugulare with Drainage Device, Percutaneous Approach
+0G9C3ZX	1	Drainage of Glomus Jugulare, Percutaneous Approach, Diagnostic
+0G9C3ZZ	1	Drainage of Glomus Jugulare, Percutaneous Approach
+0G9C40Z	1	Drainage of Glomus Jugulare with Drainage Device, Percutaneous Endoscopic Approach
+0G9C4ZX	1	Drainage of Glomus Jugulare, Percutaneous Endoscopic Approach, Diagnostic
+0G9C4ZZ	1	Drainage of Glomus Jugulare, Percutaneous Endoscopic Approach
+0G9D00Z	1	Drainage of Aortic Body with Drainage Device, Open Approach
+0G9D0ZX	1	Drainage of Aortic Body, Open Approach, Diagnostic
+0G9D0ZZ	1	Drainage of Aortic Body, Open Approach
+0G9D30Z	1	Drainage of Aortic Body with Drainage Device, Percutaneous Approach
+0G9D3ZX	1	Drainage of Aortic Body, Percutaneous Approach, Diagnostic
+0G9D3ZZ	1	Drainage of Aortic Body, Percutaneous Approach
+0G9D40Z	1	Drainage of Aortic Body with Drainage Device, Percutaneous Endoscopic Approach
+0G9D4ZX	1	Drainage of Aortic Body, Percutaneous Endoscopic Approach, Diagnostic
+0G9D4ZZ	1	Drainage of Aortic Body, Percutaneous Endoscopic Approach
+0G9F00Z	1	Drainage of Paraganglion Extremity with Drainage Device, Open Approach
+0G9F0ZX	1	Drainage of Paraganglion Extremity, Open Approach, Diagnostic
+0G9F0ZZ	1	Drainage of Paraganglion Extremity, Open Approach
+0G9F30Z	1	Drainage of Paraganglion Extremity with Drainage Device, Percutaneous Approach
+0G9F3ZX	1	Drainage of Paraganglion Extremity, Percutaneous Approach, Diagnostic
+0G9F3ZZ	1	Drainage of Paraganglion Extremity, Percutaneous Approach
+0G9F40Z	1	Drainage of Paraganglion Extremity with Drainage Device, Percutaneous Endoscopic Approach
+0G9F4ZX	1	Drainage of Paraganglion Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0G9F4ZZ	1	Drainage of Paraganglion Extremity, Percutaneous Endoscopic Approach
+0G9G00Z	1	Drainage of Left Thyroid Gland Lobe with Drainage Device, Open Approach
+0G9G0ZX	1	Drainage of Left Thyroid Gland Lobe, Open Approach, Diagnostic
+0G9G0ZZ	1	Drainage of Left Thyroid Gland Lobe, Open Approach
+0G9G30Z	1	Drainage of Left Thyroid Gland Lobe with Drainage Device, Percutaneous Approach
+0G9G3ZX	1	Drainage of Left Thyroid Gland Lobe, Percutaneous Approach, Diagnostic
+0G9G3ZZ	1	Drainage of Left Thyroid Gland Lobe, Percutaneous Approach
+0G9G40Z	1	Drainage of Left Thyroid Gland Lobe with Drainage Device, Percutaneous Endoscopic Approach
+0G9G4ZX	1	Drainage of Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0G9G4ZZ	1	Drainage of Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0G9H00Z	1	Drainage of Right Thyroid Gland Lobe with Drainage Device, Open Approach
+0G9H0ZX	1	Drainage of Right Thyroid Gland Lobe, Open Approach, Diagnostic
+0G9H0ZZ	1	Drainage of Right Thyroid Gland Lobe, Open Approach
+0G9H30Z	1	Drainage of Right Thyroid Gland Lobe with Drainage Device, Percutaneous Approach
+0G9H3ZX	1	Drainage of Right Thyroid Gland Lobe, Percutaneous Approach, Diagnostic
+0G9H3ZZ	1	Drainage of Right Thyroid Gland Lobe, Percutaneous Approach
+0G9H40Z	1	Drainage of Right Thyroid Gland Lobe with Drainage Device, Percutaneous Endoscopic Approach
+0G9H4ZX	1	Drainage of Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0G9H4ZZ	1	Drainage of Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0G9K00Z	1	Drainage of Thyroid Gland with Drainage Device, Open Approach
+0G9K0ZX	1	Drainage of Thyroid Gland, Open Approach, Diagnostic
+0G9K0ZZ	1	Drainage of Thyroid Gland, Open Approach
+0G9K30Z	1	Drainage of Thyroid Gland with Drainage Device, Percutaneous Approach
+0G9K3ZX	1	Drainage of Thyroid Gland, Percutaneous Approach, Diagnostic
+0G9K3ZZ	1	Drainage of Thyroid Gland, Percutaneous Approach
+0G9K40Z	1	Drainage of Thyroid Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G9K4ZX	1	Drainage of Thyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G9K4ZZ	1	Drainage of Thyroid Gland, Percutaneous Endoscopic Approach
+0G9L00Z	1	Drainage of Right Superior Parathyroid Gland with Drainage Device, Open Approach
+0G9L0ZX	1	Drainage of Right Superior Parathyroid Gland, Open Approach, Diagnostic
+0G9L0ZZ	1	Drainage of Right Superior Parathyroid Gland, Open Approach
+0G9L30Z	1	Drainage of Right Superior Parathyroid Gland with Drainage Device, Percutaneous Approach
+0G9L3ZX	1	Drainage of Right Superior Parathyroid Gland, Percutaneous Approach, Diagnostic
+0G9L3ZZ	1	Drainage of Right Superior Parathyroid Gland, Percutaneous Approach
+0G9L40Z	1	Drainage of Right Superior Parathyroid Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G9L4ZX	1	Drainage of Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G9L4ZZ	1	Drainage of Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0G9M00Z	1	Drainage of Left Superior Parathyroid Gland with Drainage Device, Open Approach
+0G9M0ZX	1	Drainage of Left Superior Parathyroid Gland, Open Approach, Diagnostic
+0G9M0ZZ	1	Drainage of Left Superior Parathyroid Gland, Open Approach
+0G9M30Z	1	Drainage of Left Superior Parathyroid Gland with Drainage Device, Percutaneous Approach
+0G9M3ZX	1	Drainage of Left Superior Parathyroid Gland, Percutaneous Approach, Diagnostic
+0G9M3ZZ	1	Drainage of Left Superior Parathyroid Gland, Percutaneous Approach
+0G9M40Z	1	Drainage of Left Superior Parathyroid Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G9M4ZX	1	Drainage of Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G9M4ZZ	1	Drainage of Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0G9N00Z	1	Drainage of Right Inferior Parathyroid Gland with Drainage Device, Open Approach
+0G9N0ZX	1	Drainage of Right Inferior Parathyroid Gland, Open Approach, Diagnostic
+0G9N0ZZ	1	Drainage of Right Inferior Parathyroid Gland, Open Approach
+0G9N30Z	1	Drainage of Right Inferior Parathyroid Gland with Drainage Device, Percutaneous Approach
+0G9N3ZX	1	Drainage of Right Inferior Parathyroid Gland, Percutaneous Approach, Diagnostic
+0G9N3ZZ	1	Drainage of Right Inferior Parathyroid Gland, Percutaneous Approach
+0G9N40Z	1	Drainage of Right Inferior Parathyroid Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G9N4ZX	1	Drainage of Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G9N4ZZ	1	Drainage of Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0G9P00Z	1	Drainage of Left Inferior Parathyroid Gland with Drainage Device, Open Approach
+0G9P0ZX	1	Drainage of Left Inferior Parathyroid Gland, Open Approach, Diagnostic
+0G9P0ZZ	1	Drainage of Left Inferior Parathyroid Gland, Open Approach
+0G9P30Z	1	Drainage of Left Inferior Parathyroid Gland with Drainage Device, Percutaneous Approach
+0G9P3ZX	1	Drainage of Left Inferior Parathyroid Gland, Percutaneous Approach, Diagnostic
+0G9P3ZZ	1	Drainage of Left Inferior Parathyroid Gland, Percutaneous Approach
+0G9P40Z	1	Drainage of Left Inferior Parathyroid Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G9P4ZX	1	Drainage of Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G9P4ZZ	1	Drainage of Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0G9Q00Z	1	Drainage of Multiple Parathyroid Glands with Drainage Device, Open Approach
+0G9Q0ZX	1	Drainage of Multiple Parathyroid Glands, Open Approach, Diagnostic
+0G9Q0ZZ	1	Drainage of Multiple Parathyroid Glands, Open Approach
+0G9Q30Z	1	Drainage of Multiple Parathyroid Glands with Drainage Device, Percutaneous Approach
+0G9Q3ZX	1	Drainage of Multiple Parathyroid Glands, Percutaneous Approach, Diagnostic
+0G9Q3ZZ	1	Drainage of Multiple Parathyroid Glands, Percutaneous Approach
+0G9Q40Z	1	Drainage of Multiple Parathyroid Glands with Drainage Device, Percutaneous Endoscopic Approach
+0G9Q4ZX	1	Drainage of Multiple Parathyroid Glands, Percutaneous Endoscopic Approach, Diagnostic
+0G9Q4ZZ	1	Drainage of Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0G9R00Z	1	Drainage of Parathyroid Gland with Drainage Device, Open Approach
+0G9R0ZX	1	Drainage of Parathyroid Gland, Open Approach, Diagnostic
+0G9R0ZZ	1	Drainage of Parathyroid Gland, Open Approach
+0G9R30Z	1	Drainage of Parathyroid Gland with Drainage Device, Percutaneous Approach
+0G9R3ZX	1	Drainage of Parathyroid Gland, Percutaneous Approach, Diagnostic
+0G9R3ZZ	1	Drainage of Parathyroid Gland, Percutaneous Approach
+0G9R40Z	1	Drainage of Parathyroid Gland with Drainage Device, Percutaneous Endoscopic Approach
+0G9R4ZX	1	Drainage of Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0G9R4ZZ	1	Drainage of Parathyroid Gland, Percutaneous Endoscopic Approach
+0GB	0	Endocrine System, Excision
+0GB00ZX	1	Excision of Pituitary Gland, Open Approach, Diagnostic
+0GB00ZZ	1	Excision of Pituitary Gland, Open Approach
+0GB03ZX	1	Excision of Pituitary Gland, Percutaneous Approach, Diagnostic
+0GB03ZZ	1	Excision of Pituitary Gland, Percutaneous Approach
+0GB04ZX	1	Excision of Pituitary Gland, Percutaneous Endoscopic Approach, Diagnostic
+0GB04ZZ	1	Excision of Pituitary Gland, Percutaneous Endoscopic Approach
+0GB10ZX	1	Excision of Pineal Body, Open Approach, Diagnostic
+0GB10ZZ	1	Excision of Pineal Body, Open Approach
+0GB13ZX	1	Excision of Pineal Body, Percutaneous Approach, Diagnostic
+0GB13ZZ	1	Excision of Pineal Body, Percutaneous Approach
+0GB14ZX	1	Excision of Pineal Body, Percutaneous Endoscopic Approach, Diagnostic
+0GB14ZZ	1	Excision of Pineal Body, Percutaneous Endoscopic Approach
+0GB20ZX	1	Excision of Left Adrenal Gland, Open Approach, Diagnostic
+0GB20ZZ	1	Excision of Left Adrenal Gland, Open Approach
+0GB23ZX	1	Excision of Left Adrenal Gland, Percutaneous Approach, Diagnostic
+0GB23ZZ	1	Excision of Left Adrenal Gland, Percutaneous Approach
+0GB24ZX	1	Excision of Left Adrenal Gland, Percutaneous Endoscopic Approach, Diagnostic
+0GB24ZZ	1	Excision of Left Adrenal Gland, Percutaneous Endoscopic Approach
+0GB30ZX	1	Excision of Right Adrenal Gland, Open Approach, Diagnostic
+0GB30ZZ	1	Excision of Right Adrenal Gland, Open Approach
+0GB33ZX	1	Excision of Right Adrenal Gland, Percutaneous Approach, Diagnostic
+0GB33ZZ	1	Excision of Right Adrenal Gland, Percutaneous Approach
+0GB34ZX	1	Excision of Right Adrenal Gland, Percutaneous Endoscopic Approach, Diagnostic
+0GB34ZZ	1	Excision of Right Adrenal Gland, Percutaneous Endoscopic Approach
+0GB40ZX	1	Excision of Bilateral Adrenal Glands, Open Approach, Diagnostic
+0GB40ZZ	1	Excision of Bilateral Adrenal Glands, Open Approach
+0GB43ZX	1	Excision of Bilateral Adrenal Glands, Percutaneous Approach, Diagnostic
+0GB43ZZ	1	Excision of Bilateral Adrenal Glands, Percutaneous Approach
+0GB44ZX	1	Excision of Bilateral Adrenal Glands, Percutaneous Endoscopic Approach, Diagnostic
+0GB44ZZ	1	Excision of Bilateral Adrenal Glands, Percutaneous Endoscopic Approach
+0GB60ZX	1	Excision of Left Carotid Body, Open Approach, Diagnostic
+0GB60ZZ	1	Excision of Left Carotid Body, Open Approach
+0GB63ZX	1	Excision of Left Carotid Body, Percutaneous Approach, Diagnostic
+0GB63ZZ	1	Excision of Left Carotid Body, Percutaneous Approach
+0GB64ZX	1	Excision of Left Carotid Body, Percutaneous Endoscopic Approach, Diagnostic
+0GB64ZZ	1	Excision of Left Carotid Body, Percutaneous Endoscopic Approach
+0GB70ZX	1	Excision of Right Carotid Body, Open Approach, Diagnostic
+0GB70ZZ	1	Excision of Right Carotid Body, Open Approach
+0GB73ZX	1	Excision of Right Carotid Body, Percutaneous Approach, Diagnostic
+0GB73ZZ	1	Excision of Right Carotid Body, Percutaneous Approach
+0GB74ZX	1	Excision of Right Carotid Body, Percutaneous Endoscopic Approach, Diagnostic
+0GB74ZZ	1	Excision of Right Carotid Body, Percutaneous Endoscopic Approach
+0GB80ZX	1	Excision of Bilateral Carotid Bodies, Open Approach, Diagnostic
+0GB80ZZ	1	Excision of Bilateral Carotid Bodies, Open Approach
+0GB83ZX	1	Excision of Bilateral Carotid Bodies, Percutaneous Approach, Diagnostic
+0GB83ZZ	1	Excision of Bilateral Carotid Bodies, Percutaneous Approach
+0GB84ZX	1	Excision of Bilateral Carotid Bodies, Percutaneous Endoscopic Approach, Diagnostic
+0GB84ZZ	1	Excision of Bilateral Carotid Bodies, Percutaneous Endoscopic Approach
+0GB90ZX	1	Excision of Para-aortic Body, Open Approach, Diagnostic
+0GB90ZZ	1	Excision of Para-aortic Body, Open Approach
+0GB93ZX	1	Excision of Para-aortic Body, Percutaneous Approach, Diagnostic
+0GB93ZZ	1	Excision of Para-aortic Body, Percutaneous Approach
+0GB94ZX	1	Excision of Para-aortic Body, Percutaneous Endoscopic Approach, Diagnostic
+0GB94ZZ	1	Excision of Para-aortic Body, Percutaneous Endoscopic Approach
+0GBB0ZX	1	Excision of Coccygeal Glomus, Open Approach, Diagnostic
+0GBB0ZZ	1	Excision of Coccygeal Glomus, Open Approach
+0GBB3ZX	1	Excision of Coccygeal Glomus, Percutaneous Approach, Diagnostic
+0GBB3ZZ	1	Excision of Coccygeal Glomus, Percutaneous Approach
+0GBB4ZX	1	Excision of Coccygeal Glomus, Percutaneous Endoscopic Approach, Diagnostic
+0GBB4ZZ	1	Excision of Coccygeal Glomus, Percutaneous Endoscopic Approach
+0GBC0ZX	1	Excision of Glomus Jugulare, Open Approach, Diagnostic
+0GBC0ZZ	1	Excision of Glomus Jugulare, Open Approach
+0GBC3ZX	1	Excision of Glomus Jugulare, Percutaneous Approach, Diagnostic
+0GBC3ZZ	1	Excision of Glomus Jugulare, Percutaneous Approach
+0GBC4ZX	1	Excision of Glomus Jugulare, Percutaneous Endoscopic Approach, Diagnostic
+0GBC4ZZ	1	Excision of Glomus Jugulare, Percutaneous Endoscopic Approach
+0GBD0ZX	1	Excision of Aortic Body, Open Approach, Diagnostic
+0GBD0ZZ	1	Excision of Aortic Body, Open Approach
+0GBD3ZX	1	Excision of Aortic Body, Percutaneous Approach, Diagnostic
+0GBD3ZZ	1	Excision of Aortic Body, Percutaneous Approach
+0GBD4ZX	1	Excision of Aortic Body, Percutaneous Endoscopic Approach, Diagnostic
+0GBD4ZZ	1	Excision of Aortic Body, Percutaneous Endoscopic Approach
+0GBF0ZX	1	Excision of Paraganglion Extremity, Open Approach, Diagnostic
+0GBF0ZZ	1	Excision of Paraganglion Extremity, Open Approach
+0GBF3ZX	1	Excision of Paraganglion Extremity, Percutaneous Approach, Diagnostic
+0GBF3ZZ	1	Excision of Paraganglion Extremity, Percutaneous Approach
+0GBF4ZX	1	Excision of Paraganglion Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0GBF4ZZ	1	Excision of Paraganglion Extremity, Percutaneous Endoscopic Approach
+0GBG0ZX	1	Excision of Left Thyroid Gland Lobe, Open Approach, Diagnostic
+0GBG0ZZ	1	Excision of Left Thyroid Gland Lobe, Open Approach
+0GBG3ZX	1	Excision of Left Thyroid Gland Lobe, Percutaneous Approach, Diagnostic
+0GBG3ZZ	1	Excision of Left Thyroid Gland Lobe, Percutaneous Approach
+0GBG4ZX	1	Excision of Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0GBG4ZZ	1	Excision of Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GBH0ZX	1	Excision of Right Thyroid Gland Lobe, Open Approach, Diagnostic
+0GBH0ZZ	1	Excision of Right Thyroid Gland Lobe, Open Approach
+0GBH3ZX	1	Excision of Right Thyroid Gland Lobe, Percutaneous Approach, Diagnostic
+0GBH3ZZ	1	Excision of Right Thyroid Gland Lobe, Percutaneous Approach
+0GBH4ZX	1	Excision of Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0GBH4ZZ	1	Excision of Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GBJ0ZX	1	Excision of Thyroid Gland Isthmus, Open Approach, Diagnostic
+0GBJ0ZZ	1	Excision of Thyroid Gland Isthmus, Open Approach
+0GBJ3ZX	1	Excision of Thyroid Gland Isthmus, Percutaneous Approach, Diagnostic
+0GBJ3ZZ	1	Excision of Thyroid Gland Isthmus, Percutaneous Approach
+0GBJ4ZX	1	Excision of Thyroid Gland Isthmus, Percutaneous Endoscopic Approach, Diagnostic
+0GBJ4ZZ	1	Excision of Thyroid Gland Isthmus, Percutaneous Endoscopic Approach
+0GBL0ZX	1	Excision of Right Superior Parathyroid Gland, Open Approach, Diagnostic
+0GBL0ZZ	1	Excision of Right Superior Parathyroid Gland, Open Approach
+0GBL3ZX	1	Excision of Right Superior Parathyroid Gland, Percutaneous Approach, Diagnostic
+0GBL3ZZ	1	Excision of Right Superior Parathyroid Gland, Percutaneous Approach
+0GBL4ZX	1	Excision of Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0GBL4ZZ	1	Excision of Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GBM0ZX	1	Excision of Left Superior Parathyroid Gland, Open Approach, Diagnostic
+0GBM0ZZ	1	Excision of Left Superior Parathyroid Gland, Open Approach
+0GBM3ZX	1	Excision of Left Superior Parathyroid Gland, Percutaneous Approach, Diagnostic
+0GBM3ZZ	1	Excision of Left Superior Parathyroid Gland, Percutaneous Approach
+0GBM4ZX	1	Excision of Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0GBM4ZZ	1	Excision of Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GBN0ZX	1	Excision of Right Inferior Parathyroid Gland, Open Approach, Diagnostic
+0GBN0ZZ	1	Excision of Right Inferior Parathyroid Gland, Open Approach
+0GBN3ZX	1	Excision of Right Inferior Parathyroid Gland, Percutaneous Approach, Diagnostic
+0GBN3ZZ	1	Excision of Right Inferior Parathyroid Gland, Percutaneous Approach
+0GBN4ZX	1	Excision of Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0GBN4ZZ	1	Excision of Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GBP0ZX	1	Excision of Left Inferior Parathyroid Gland, Open Approach, Diagnostic
+0GBP0ZZ	1	Excision of Left Inferior Parathyroid Gland, Open Approach
+0GBP3ZX	1	Excision of Left Inferior Parathyroid Gland, Percutaneous Approach, Diagnostic
+0GBP3ZZ	1	Excision of Left Inferior Parathyroid Gland, Percutaneous Approach
+0GBP4ZX	1	Excision of Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0GBP4ZZ	1	Excision of Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GBQ0ZX	1	Excision of Multiple Parathyroid Glands, Open Approach, Diagnostic
+0GBQ0ZZ	1	Excision of Multiple Parathyroid Glands, Open Approach
+0GBQ3ZX	1	Excision of Multiple Parathyroid Glands, Percutaneous Approach, Diagnostic
+0GBQ3ZZ	1	Excision of Multiple Parathyroid Glands, Percutaneous Approach
+0GBQ4ZX	1	Excision of Multiple Parathyroid Glands, Percutaneous Endoscopic Approach, Diagnostic
+0GBQ4ZZ	1	Excision of Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0GBR0ZX	1	Excision of Parathyroid Gland, Open Approach, Diagnostic
+0GBR0ZZ	1	Excision of Parathyroid Gland, Open Approach
+0GBR3ZX	1	Excision of Parathyroid Gland, Percutaneous Approach, Diagnostic
+0GBR3ZZ	1	Excision of Parathyroid Gland, Percutaneous Approach
+0GBR4ZX	1	Excision of Parathyroid Gland, Percutaneous Endoscopic Approach, Diagnostic
+0GBR4ZZ	1	Excision of Parathyroid Gland, Percutaneous Endoscopic Approach
+0GC	0	Endocrine System, Extirpation
+0GC00ZZ	1	Extirpation of Matter from Pituitary Gland, Open Approach
+0GC03ZZ	1	Extirpation of Matter from Pituitary Gland, Percutaneous Approach
+0GC04ZZ	1	Extirpation of Matter from Pituitary Gland, Percutaneous Endoscopic Approach
+0GC10ZZ	1	Extirpation of Matter from Pineal Body, Open Approach
+0GC13ZZ	1	Extirpation of Matter from Pineal Body, Percutaneous Approach
+0GC14ZZ	1	Extirpation of Matter from Pineal Body, Percutaneous Endoscopic Approach
+0GC20ZZ	1	Extirpation of Matter from Left Adrenal Gland, Open Approach
+0GC23ZZ	1	Extirpation of Matter from Left Adrenal Gland, Percutaneous Approach
+0GC24ZZ	1	Extirpation of Matter from Left Adrenal Gland, Percutaneous Endoscopic Approach
+0GC30ZZ	1	Extirpation of Matter from Right Adrenal Gland, Open Approach
+0GC33ZZ	1	Extirpation of Matter from Right Adrenal Gland, Percutaneous Approach
+0GC34ZZ	1	Extirpation of Matter from Right Adrenal Gland, Percutaneous Endoscopic Approach
+0GC40ZZ	1	Extirpation of Matter from Bilateral Adrenal Glands, Open Approach
+0GC43ZZ	1	Extirpation of Matter from Bilateral Adrenal Glands, Percutaneous Approach
+0GC44ZZ	1	Extirpation of Matter from Bilateral Adrenal Glands, Percutaneous Endoscopic Approach
+0GC60ZZ	1	Extirpation of Matter from Left Carotid Body, Open Approach
+0GC63ZZ	1	Extirpation of Matter from Left Carotid Body, Percutaneous Approach
+0GC64ZZ	1	Extirpation of Matter from Left Carotid Body, Percutaneous Endoscopic Approach
+0GC70ZZ	1	Extirpation of Matter from Right Carotid Body, Open Approach
+0GC73ZZ	1	Extirpation of Matter from Right Carotid Body, Percutaneous Approach
+0GC74ZZ	1	Extirpation of Matter from Right Carotid Body, Percutaneous Endoscopic Approach
+0GC80ZZ	1	Extirpation of Matter from Bilateral Carotid Bodies, Open Approach
+0GC83ZZ	1	Extirpation of Matter from Bilateral Carotid Bodies, Percutaneous Approach
+0GC84ZZ	1	Extirpation of Matter from Bilateral Carotid Bodies, Percutaneous Endoscopic Approach
+0GC90ZZ	1	Extirpation of Matter from Para-aortic Body, Open Approach
+0GC93ZZ	1	Extirpation of Matter from Para-aortic Body, Percutaneous Approach
+0GC94ZZ	1	Extirpation of Matter from Para-aortic Body, Percutaneous Endoscopic Approach
+0GCB0ZZ	1	Extirpation of Matter from Coccygeal Glomus, Open Approach
+0GCB3ZZ	1	Extirpation of Matter from Coccygeal Glomus, Percutaneous Approach
+0GCB4ZZ	1	Extirpation of Matter from Coccygeal Glomus, Percutaneous Endoscopic Approach
+0GCC0ZZ	1	Extirpation of Matter from Glomus Jugulare, Open Approach
+0GCC3ZZ	1	Extirpation of Matter from Glomus Jugulare, Percutaneous Approach
+0GCC4ZZ	1	Extirpation of Matter from Glomus Jugulare, Percutaneous Endoscopic Approach
+0GCD0ZZ	1	Extirpation of Matter from Aortic Body, Open Approach
+0GCD3ZZ	1	Extirpation of Matter from Aortic Body, Percutaneous Approach
+0GCD4ZZ	1	Extirpation of Matter from Aortic Body, Percutaneous Endoscopic Approach
+0GCF0ZZ	1	Extirpation of Matter from Paraganglion Extremity, Open Approach
+0GCF3ZZ	1	Extirpation of Matter from Paraganglion Extremity, Percutaneous Approach
+0GCF4ZZ	1	Extirpation of Matter from Paraganglion Extremity, Percutaneous Endoscopic Approach
+0GCG0ZZ	1	Extirpation of Matter from Left Thyroid Gland Lobe, Open Approach
+0GCG3ZZ	1	Extirpation of Matter from Left Thyroid Gland Lobe, Percutaneous Approach
+0GCG4ZZ	1	Extirpation of Matter from Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GCH0ZZ	1	Extirpation of Matter from Right Thyroid Gland Lobe, Open Approach
+0GCH3ZZ	1	Extirpation of Matter from Right Thyroid Gland Lobe, Percutaneous Approach
+0GCH4ZZ	1	Extirpation of Matter from Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GCK0ZZ	1	Extirpation of Matter from Thyroid Gland, Open Approach
+0GCK3ZZ	1	Extirpation of Matter from Thyroid Gland, Percutaneous Approach
+0GCK4ZZ	1	Extirpation of Matter from Thyroid Gland, Percutaneous Endoscopic Approach
+0GCL0ZZ	1	Extirpation of Matter from Right Superior Parathyroid Gland, Open Approach
+0GCL3ZZ	1	Extirpation of Matter from Right Superior Parathyroid Gland, Percutaneous Approach
+0GCL4ZZ	1	Extirpation of Matter from Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GCM0ZZ	1	Extirpation of Matter from Left Superior Parathyroid Gland, Open Approach
+0GCM3ZZ	1	Extirpation of Matter from Left Superior Parathyroid Gland, Percutaneous Approach
+0GCM4ZZ	1	Extirpation of Matter from Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GCN0ZZ	1	Extirpation of Matter from Right Inferior Parathyroid Gland, Open Approach
+0GCN3ZZ	1	Extirpation of Matter from Right Inferior Parathyroid Gland, Percutaneous Approach
+0GCN4ZZ	1	Extirpation of Matter from Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GCP0ZZ	1	Extirpation of Matter from Left Inferior Parathyroid Gland, Open Approach
+0GCP3ZZ	1	Extirpation of Matter from Left Inferior Parathyroid Gland, Percutaneous Approach
+0GCP4ZZ	1	Extirpation of Matter from Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GCQ0ZZ	1	Extirpation of Matter from Multiple Parathyroid Glands, Open Approach
+0GCQ3ZZ	1	Extirpation of Matter from Multiple Parathyroid Glands, Percutaneous Approach
+0GCQ4ZZ	1	Extirpation of Matter from Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0GCR0ZZ	1	Extirpation of Matter from Parathyroid Gland, Open Approach
+0GCR3ZZ	1	Extirpation of Matter from Parathyroid Gland, Percutaneous Approach
+0GCR4ZZ	1	Extirpation of Matter from Parathyroid Gland, Percutaneous Endoscopic Approach
+0GH	0	Endocrine System, Insertion
+0GHS01Z	1	Insertion of Radioactive Element into Endocrine Gland, Open Approach
+0GHS02Z	1	Insertion of Monitoring Device into Endocrine Gland, Open Approach
+0GHS03Z	1	Insertion of Infusion Device into Endocrine Gland, Open Approach
+0GHS0YZ	1	Insertion of Other Device into Endocrine Gland, Open Approach
+0GHS31Z	1	Insertion of Radioactive Element into Endocrine Gland, Percutaneous Approach
+0GHS32Z	1	Insertion of Monitoring Device into Endocrine Gland, Percutaneous Approach
+0GHS33Z	1	Insertion of Infusion Device into Endocrine Gland, Percutaneous Approach
+0GHS3YZ	1	Insertion of Other Device into Endocrine Gland, Percutaneous Approach
+0GHS41Z	1	Insertion of Radioactive Element into Endocrine Gland, Percutaneous Endoscopic Approach
+0GHS42Z	1	Insertion of Monitoring Device into Endocrine Gland, Percutaneous Endoscopic Approach
+0GHS43Z	1	Insertion of Infusion Device into Endocrine Gland, Percutaneous Endoscopic Approach
+0GHS4YZ	1	Insertion of Other Device into Endocrine Gland, Percutaneous Endoscopic Approach
+0GJ	0	Endocrine System, Inspection
+0GJ00ZZ	1	Inspection of Pituitary Gland, Open Approach
+0GJ03ZZ	1	Inspection of Pituitary Gland, Percutaneous Approach
+0GJ04ZZ	1	Inspection of Pituitary Gland, Percutaneous Endoscopic Approach
+0GJ10ZZ	1	Inspection of Pineal Body, Open Approach
+0GJ13ZZ	1	Inspection of Pineal Body, Percutaneous Approach
+0GJ14ZZ	1	Inspection of Pineal Body, Percutaneous Endoscopic Approach
+0GJ50ZZ	1	Inspection of Adrenal Gland, Open Approach
+0GJ53ZZ	1	Inspection of Adrenal Gland, Percutaneous Approach
+0GJ54ZZ	1	Inspection of Adrenal Gland, Percutaneous Endoscopic Approach
+0GJK0ZZ	1	Inspection of Thyroid Gland, Open Approach
+0GJK3ZZ	1	Inspection of Thyroid Gland, Percutaneous Approach
+0GJK4ZZ	1	Inspection of Thyroid Gland, Percutaneous Endoscopic Approach
+0GJR0ZZ	1	Inspection of Parathyroid Gland, Open Approach
+0GJR3ZZ	1	Inspection of Parathyroid Gland, Percutaneous Approach
+0GJR4ZZ	1	Inspection of Parathyroid Gland, Percutaneous Endoscopic Approach
+0GJS0ZZ	1	Inspection of Endocrine Gland, Open Approach
+0GJS3ZZ	1	Inspection of Endocrine Gland, Percutaneous Approach
+0GJS4ZZ	1	Inspection of Endocrine Gland, Percutaneous Endoscopic Approach
+0GM	0	Endocrine System, Reattachment
+0GM20ZZ	1	Reattachment of Left Adrenal Gland, Open Approach
+0GM24ZZ	1	Reattachment of Left Adrenal Gland, Percutaneous Endoscopic Approach
+0GM30ZZ	1	Reattachment of Right Adrenal Gland, Open Approach
+0GM34ZZ	1	Reattachment of Right Adrenal Gland, Percutaneous Endoscopic Approach
+0GMG0ZZ	1	Reattachment of Left Thyroid Gland Lobe, Open Approach
+0GMG4ZZ	1	Reattachment of Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GMH0ZZ	1	Reattachment of Right Thyroid Gland Lobe, Open Approach
+0GMH4ZZ	1	Reattachment of Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GML0ZZ	1	Reattachment of Right Superior Parathyroid Gland, Open Approach
+0GML4ZZ	1	Reattachment of Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GMM0ZZ	1	Reattachment of Left Superior Parathyroid Gland, Open Approach
+0GMM4ZZ	1	Reattachment of Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GMN0ZZ	1	Reattachment of Right Inferior Parathyroid Gland, Open Approach
+0GMN4ZZ	1	Reattachment of Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GMP0ZZ	1	Reattachment of Left Inferior Parathyroid Gland, Open Approach
+0GMP4ZZ	1	Reattachment of Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GMQ0ZZ	1	Reattachment of Multiple Parathyroid Glands, Open Approach
+0GMQ4ZZ	1	Reattachment of Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0GMR0ZZ	1	Reattachment of Parathyroid Gland, Open Approach
+0GMR4ZZ	1	Reattachment of Parathyroid Gland, Percutaneous Endoscopic Approach
+0GN	0	Endocrine System, Release
+0GN00ZZ	1	Release Pituitary Gland, Open Approach
+0GN03ZZ	1	Release Pituitary Gland, Percutaneous Approach
+0GN04ZZ	1	Release Pituitary Gland, Percutaneous Endoscopic Approach
+0GN10ZZ	1	Release Pineal Body, Open Approach
+0GN13ZZ	1	Release Pineal Body, Percutaneous Approach
+0GN14ZZ	1	Release Pineal Body, Percutaneous Endoscopic Approach
+0GN20ZZ	1	Release Left Adrenal Gland, Open Approach
+0GN23ZZ	1	Release Left Adrenal Gland, Percutaneous Approach
+0GN24ZZ	1	Release Left Adrenal Gland, Percutaneous Endoscopic Approach
+0GN30ZZ	1	Release Right Adrenal Gland, Open Approach
+0GN33ZZ	1	Release Right Adrenal Gland, Percutaneous Approach
+0GN34ZZ	1	Release Right Adrenal Gland, Percutaneous Endoscopic Approach
+0GN40ZZ	1	Release Bilateral Adrenal Glands, Open Approach
+0GN43ZZ	1	Release Bilateral Adrenal Glands, Percutaneous Approach
+0GN44ZZ	1	Release Bilateral Adrenal Glands, Percutaneous Endoscopic Approach
+0GN60ZZ	1	Release Left Carotid Body, Open Approach
+0GN63ZZ	1	Release Left Carotid Body, Percutaneous Approach
+0GN64ZZ	1	Release Left Carotid Body, Percutaneous Endoscopic Approach
+0GN70ZZ	1	Release Right Carotid Body, Open Approach
+0GN73ZZ	1	Release Right Carotid Body, Percutaneous Approach
+0GN74ZZ	1	Release Right Carotid Body, Percutaneous Endoscopic Approach
+0GN80ZZ	1	Release Bilateral Carotid Bodies, Open Approach
+0GN83ZZ	1	Release Bilateral Carotid Bodies, Percutaneous Approach
+0GN84ZZ	1	Release Bilateral Carotid Bodies, Percutaneous Endoscopic Approach
+0GN90ZZ	1	Release Para-aortic Body, Open Approach
+0GN93ZZ	1	Release Para-aortic Body, Percutaneous Approach
+0GN94ZZ	1	Release Para-aortic Body, Percutaneous Endoscopic Approach
+0GNB0ZZ	1	Release Coccygeal Glomus, Open Approach
+0GNB3ZZ	1	Release Coccygeal Glomus, Percutaneous Approach
+0GNB4ZZ	1	Release Coccygeal Glomus, Percutaneous Endoscopic Approach
+0GNC0ZZ	1	Release Glomus Jugulare, Open Approach
+0GNC3ZZ	1	Release Glomus Jugulare, Percutaneous Approach
+0GNC4ZZ	1	Release Glomus Jugulare, Percutaneous Endoscopic Approach
+0GND0ZZ	1	Release Aortic Body, Open Approach
+0GND3ZZ	1	Release Aortic Body, Percutaneous Approach
+0GND4ZZ	1	Release Aortic Body, Percutaneous Endoscopic Approach
+0GNF0ZZ	1	Release Paraganglion Extremity, Open Approach
+0GNF3ZZ	1	Release Paraganglion Extremity, Percutaneous Approach
+0GNF4ZZ	1	Release Paraganglion Extremity, Percutaneous Endoscopic Approach
+0GNG0ZZ	1	Release Left Thyroid Gland Lobe, Open Approach
+0GNG3ZZ	1	Release Left Thyroid Gland Lobe, Percutaneous Approach
+0GNG4ZZ	1	Release Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GNH0ZZ	1	Release Right Thyroid Gland Lobe, Open Approach
+0GNH3ZZ	1	Release Right Thyroid Gland Lobe, Percutaneous Approach
+0GNH4ZZ	1	Release Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GNK0ZZ	1	Release Thyroid Gland, Open Approach
+0GNK3ZZ	1	Release Thyroid Gland, Percutaneous Approach
+0GNK4ZZ	1	Release Thyroid Gland, Percutaneous Endoscopic Approach
+0GNL0ZZ	1	Release Right Superior Parathyroid Gland, Open Approach
+0GNL3ZZ	1	Release Right Superior Parathyroid Gland, Percutaneous Approach
+0GNL4ZZ	1	Release Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GNM0ZZ	1	Release Left Superior Parathyroid Gland, Open Approach
+0GNM3ZZ	1	Release Left Superior Parathyroid Gland, Percutaneous Approach
+0GNM4ZZ	1	Release Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GNN0ZZ	1	Release Right Inferior Parathyroid Gland, Open Approach
+0GNN3ZZ	1	Release Right Inferior Parathyroid Gland, Percutaneous Approach
+0GNN4ZZ	1	Release Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GNP0ZZ	1	Release Left Inferior Parathyroid Gland, Open Approach
+0GNP3ZZ	1	Release Left Inferior Parathyroid Gland, Percutaneous Approach
+0GNP4ZZ	1	Release Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GNQ0ZZ	1	Release Multiple Parathyroid Glands, Open Approach
+0GNQ3ZZ	1	Release Multiple Parathyroid Glands, Percutaneous Approach
+0GNQ4ZZ	1	Release Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0GNR0ZZ	1	Release Parathyroid Gland, Open Approach
+0GNR3ZZ	1	Release Parathyroid Gland, Percutaneous Approach
+0GNR4ZZ	1	Release Parathyroid Gland, Percutaneous Endoscopic Approach
+0GP	0	Endocrine System, Removal
+0GP000Z	1	Removal of Drainage Device from Pituitary Gland, Open Approach
+0GP030Z	1	Removal of Drainage Device from Pituitary Gland, Percutaneous Approach
+0GP040Z	1	Removal of Drainage Device from Pituitary Gland, Percutaneous Endoscopic Approach
+0GP0X0Z	1	Removal of Drainage Device from Pituitary Gland, External Approach
+0GP100Z	1	Removal of Drainage Device from Pineal Body, Open Approach
+0GP130Z	1	Removal of Drainage Device from Pineal Body, Percutaneous Approach
+0GP140Z	1	Removal of Drainage Device from Pineal Body, Percutaneous Endoscopic Approach
+0GP1X0Z	1	Removal of Drainage Device from Pineal Body, External Approach
+0GP500Z	1	Removal of Drainage Device from Adrenal Gland, Open Approach
+0GP530Z	1	Removal of Drainage Device from Adrenal Gland, Percutaneous Approach
+0GP540Z	1	Removal of Drainage Device from Adrenal Gland, Percutaneous Endoscopic Approach
+0GP5X0Z	1	Removal of Drainage Device from Adrenal Gland, External Approach
+0GPK00Z	1	Removal of Drainage Device from Thyroid Gland, Open Approach
+0GPK30Z	1	Removal of Drainage Device from Thyroid Gland, Percutaneous Approach
+0GPK40Z	1	Removal of Drainage Device from Thyroid Gland, Percutaneous Endoscopic Approach
+0GPKX0Z	1	Removal of Drainage Device from Thyroid Gland, External Approach
+0GPR00Z	1	Removal of Drainage Device from Parathyroid Gland, Open Approach
+0GPR30Z	1	Removal of Drainage Device from Parathyroid Gland, Percutaneous Approach
+0GPR40Z	1	Removal of Drainage Device from Parathyroid Gland, Percutaneous Endoscopic Approach
+0GPRX0Z	1	Removal of Drainage Device from Parathyroid Gland, External Approach
+0GPS00Z	1	Removal of Drainage Device from Endocrine Gland, Open Approach
+0GPS02Z	1	Removal of Monitoring Device from Endocrine Gland, Open Approach
+0GPS03Z	1	Removal of Infusion Device from Endocrine Gland, Open Approach
+0GPS0YZ	1	Removal of Other Device from Endocrine Gland, Open Approach
+0GPS30Z	1	Removal of Drainage Device from Endocrine Gland, Percutaneous Approach
+0GPS32Z	1	Removal of Monitoring Device from Endocrine Gland, Percutaneous Approach
+0GPS33Z	1	Removal of Infusion Device from Endocrine Gland, Percutaneous Approach
+0GPS3YZ	1	Removal of Other Device from Endocrine Gland, Percutaneous Approach
+0GPS40Z	1	Removal of Drainage Device from Endocrine Gland, Percutaneous Endoscopic Approach
+0GPS42Z	1	Removal of Monitoring Device from Endocrine Gland, Percutaneous Endoscopic Approach
+0GPS43Z	1	Removal of Infusion Device from Endocrine Gland, Percutaneous Endoscopic Approach
+0GPS4YZ	1	Removal of Other Device from Endocrine Gland, Percutaneous Endoscopic Approach
+0GPSX0Z	1	Removal of Drainage Device from Endocrine Gland, External Approach
+0GPSX2Z	1	Removal of Monitoring Device from Endocrine Gland, External Approach
+0GPSX3Z	1	Removal of Infusion Device from Endocrine Gland, External Approach
+0GQ	0	Endocrine System, Repair
+0GQ00ZZ	1	Repair Pituitary Gland, Open Approach
+0GQ03ZZ	1	Repair Pituitary Gland, Percutaneous Approach
+0GQ04ZZ	1	Repair Pituitary Gland, Percutaneous Endoscopic Approach
+0GQ10ZZ	1	Repair Pineal Body, Open Approach
+0GQ13ZZ	1	Repair Pineal Body, Percutaneous Approach
+0GQ14ZZ	1	Repair Pineal Body, Percutaneous Endoscopic Approach
+0GQ20ZZ	1	Repair Left Adrenal Gland, Open Approach
+0GQ23ZZ	1	Repair Left Adrenal Gland, Percutaneous Approach
+0GQ24ZZ	1	Repair Left Adrenal Gland, Percutaneous Endoscopic Approach
+0GQ30ZZ	1	Repair Right Adrenal Gland, Open Approach
+0GQ33ZZ	1	Repair Right Adrenal Gland, Percutaneous Approach
+0GQ34ZZ	1	Repair Right Adrenal Gland, Percutaneous Endoscopic Approach
+0GQ40ZZ	1	Repair Bilateral Adrenal Glands, Open Approach
+0GQ43ZZ	1	Repair Bilateral Adrenal Glands, Percutaneous Approach
+0GQ44ZZ	1	Repair Bilateral Adrenal Glands, Percutaneous Endoscopic Approach
+0GQ60ZZ	1	Repair Left Carotid Body, Open Approach
+0GQ63ZZ	1	Repair Left Carotid Body, Percutaneous Approach
+0GQ64ZZ	1	Repair Left Carotid Body, Percutaneous Endoscopic Approach
+0GQ70ZZ	1	Repair Right Carotid Body, Open Approach
+0GQ73ZZ	1	Repair Right Carotid Body, Percutaneous Approach
+0GQ74ZZ	1	Repair Right Carotid Body, Percutaneous Endoscopic Approach
+0GQ80ZZ	1	Repair Bilateral Carotid Bodies, Open Approach
+0GQ83ZZ	1	Repair Bilateral Carotid Bodies, Percutaneous Approach
+0GQ84ZZ	1	Repair Bilateral Carotid Bodies, Percutaneous Endoscopic Approach
+0GQ90ZZ	1	Repair Para-aortic Body, Open Approach
+0GQ93ZZ	1	Repair Para-aortic Body, Percutaneous Approach
+0GQ94ZZ	1	Repair Para-aortic Body, Percutaneous Endoscopic Approach
+0GQB0ZZ	1	Repair Coccygeal Glomus, Open Approach
+0GQB3ZZ	1	Repair Coccygeal Glomus, Percutaneous Approach
+0GQB4ZZ	1	Repair Coccygeal Glomus, Percutaneous Endoscopic Approach
+0GQC0ZZ	1	Repair Glomus Jugulare, Open Approach
+0GQC3ZZ	1	Repair Glomus Jugulare, Percutaneous Approach
+0GQC4ZZ	1	Repair Glomus Jugulare, Percutaneous Endoscopic Approach
+0GQD0ZZ	1	Repair Aortic Body, Open Approach
+0GQD3ZZ	1	Repair Aortic Body, Percutaneous Approach
+0GQD4ZZ	1	Repair Aortic Body, Percutaneous Endoscopic Approach
+0GQF0ZZ	1	Repair Paraganglion Extremity, Open Approach
+0GQF3ZZ	1	Repair Paraganglion Extremity, Percutaneous Approach
+0GQF4ZZ	1	Repair Paraganglion Extremity, Percutaneous Endoscopic Approach
+0GQG0ZZ	1	Repair Left Thyroid Gland Lobe, Open Approach
+0GQG3ZZ	1	Repair Left Thyroid Gland Lobe, Percutaneous Approach
+0GQG4ZZ	1	Repair Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GQH0ZZ	1	Repair Right Thyroid Gland Lobe, Open Approach
+0GQH3ZZ	1	Repair Right Thyroid Gland Lobe, Percutaneous Approach
+0GQH4ZZ	1	Repair Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GQJ0ZZ	1	Repair Thyroid Gland Isthmus, Open Approach
+0GQJ3ZZ	1	Repair Thyroid Gland Isthmus, Percutaneous Approach
+0GQJ4ZZ	1	Repair Thyroid Gland Isthmus, Percutaneous Endoscopic Approach
+0GQK0ZZ	1	Repair Thyroid Gland, Open Approach
+0GQK3ZZ	1	Repair Thyroid Gland, Percutaneous Approach
+0GQK4ZZ	1	Repair Thyroid Gland, Percutaneous Endoscopic Approach
+0GQL0ZZ	1	Repair Right Superior Parathyroid Gland, Open Approach
+0GQL3ZZ	1	Repair Right Superior Parathyroid Gland, Percutaneous Approach
+0GQL4ZZ	1	Repair Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GQM0ZZ	1	Repair Left Superior Parathyroid Gland, Open Approach
+0GQM3ZZ	1	Repair Left Superior Parathyroid Gland, Percutaneous Approach
+0GQM4ZZ	1	Repair Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GQN0ZZ	1	Repair Right Inferior Parathyroid Gland, Open Approach
+0GQN3ZZ	1	Repair Right Inferior Parathyroid Gland, Percutaneous Approach
+0GQN4ZZ	1	Repair Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GQP0ZZ	1	Repair Left Inferior Parathyroid Gland, Open Approach
+0GQP3ZZ	1	Repair Left Inferior Parathyroid Gland, Percutaneous Approach
+0GQP4ZZ	1	Repair Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GQQ0ZZ	1	Repair Multiple Parathyroid Glands, Open Approach
+0GQQ3ZZ	1	Repair Multiple Parathyroid Glands, Percutaneous Approach
+0GQQ4ZZ	1	Repair Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0GQR0ZZ	1	Repair Parathyroid Gland, Open Approach
+0GQR3ZZ	1	Repair Parathyroid Gland, Percutaneous Approach
+0GQR4ZZ	1	Repair Parathyroid Gland, Percutaneous Endoscopic Approach
+0GS	0	Endocrine System, Reposition
+0GS20ZZ	1	Reposition Left Adrenal Gland, Open Approach
+0GS24ZZ	1	Reposition Left Adrenal Gland, Percutaneous Endoscopic Approach
+0GS30ZZ	1	Reposition Right Adrenal Gland, Open Approach
+0GS34ZZ	1	Reposition Right Adrenal Gland, Percutaneous Endoscopic Approach
+0GSG0ZZ	1	Reposition Left Thyroid Gland Lobe, Open Approach
+0GSG4ZZ	1	Reposition Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GSH0ZZ	1	Reposition Right Thyroid Gland Lobe, Open Approach
+0GSH4ZZ	1	Reposition Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GSL0ZZ	1	Reposition Right Superior Parathyroid Gland, Open Approach
+0GSL4ZZ	1	Reposition Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GSM0ZZ	1	Reposition Left Superior Parathyroid Gland, Open Approach
+0GSM4ZZ	1	Reposition Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GSN0ZZ	1	Reposition Right Inferior Parathyroid Gland, Open Approach
+0GSN4ZZ	1	Reposition Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GSP0ZZ	1	Reposition Left Inferior Parathyroid Gland, Open Approach
+0GSP4ZZ	1	Reposition Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GSQ0ZZ	1	Reposition Multiple Parathyroid Glands, Open Approach
+0GSQ4ZZ	1	Reposition Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0GSR0ZZ	1	Reposition Parathyroid Gland, Open Approach
+0GSR4ZZ	1	Reposition Parathyroid Gland, Percutaneous Endoscopic Approach
+0GT	0	Endocrine System, Resection
+0GT00ZZ	1	Resection of Pituitary Gland, Open Approach
+0GT04ZZ	1	Resection of Pituitary Gland, Percutaneous Endoscopic Approach
+0GT10ZZ	1	Resection of Pineal Body, Open Approach
+0GT14ZZ	1	Resection of Pineal Body, Percutaneous Endoscopic Approach
+0GT20ZZ	1	Resection of Left Adrenal Gland, Open Approach
+0GT24ZZ	1	Resection of Left Adrenal Gland, Percutaneous Endoscopic Approach
+0GT30ZZ	1	Resection of Right Adrenal Gland, Open Approach
+0GT34ZZ	1	Resection of Right Adrenal Gland, Percutaneous Endoscopic Approach
+0GT40ZZ	1	Resection of Bilateral Adrenal Glands, Open Approach
+0GT44ZZ	1	Resection of Bilateral Adrenal Glands, Percutaneous Endoscopic Approach
+0GT60ZZ	1	Resection of Left Carotid Body, Open Approach
+0GT64ZZ	1	Resection of Left Carotid Body, Percutaneous Endoscopic Approach
+0GT70ZZ	1	Resection of Right Carotid Body, Open Approach
+0GT74ZZ	1	Resection of Right Carotid Body, Percutaneous Endoscopic Approach
+0GT80ZZ	1	Resection of Bilateral Carotid Bodies, Open Approach
+0GT84ZZ	1	Resection of Bilateral Carotid Bodies, Percutaneous Endoscopic Approach
+0GT90ZZ	1	Resection of Para-aortic Body, Open Approach
+0GT94ZZ	1	Resection of Para-aortic Body, Percutaneous Endoscopic Approach
+0GTB0ZZ	1	Resection of Coccygeal Glomus, Open Approach
+0GTB4ZZ	1	Resection of Coccygeal Glomus, Percutaneous Endoscopic Approach
+0GTC0ZZ	1	Resection of Glomus Jugulare, Open Approach
+0GTC4ZZ	1	Resection of Glomus Jugulare, Percutaneous Endoscopic Approach
+0GTD0ZZ	1	Resection of Aortic Body, Open Approach
+0GTD4ZZ	1	Resection of Aortic Body, Percutaneous Endoscopic Approach
+0GTF0ZZ	1	Resection of Paraganglion Extremity, Open Approach
+0GTF4ZZ	1	Resection of Paraganglion Extremity, Percutaneous Endoscopic Approach
+0GTG0ZZ	1	Resection of Left Thyroid Gland Lobe, Open Approach
+0GTG4ZZ	1	Resection of Left Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GTH0ZZ	1	Resection of Right Thyroid Gland Lobe, Open Approach
+0GTH4ZZ	1	Resection of Right Thyroid Gland Lobe, Percutaneous Endoscopic Approach
+0GTJ0ZZ	1	Resection of Thyroid Gland Isthmus, Open Approach
+0GTJ4ZZ	1	Resection of Thyroid Gland Isthmus, Percutaneous Endoscopic Approach
+0GTK0ZZ	1	Resection of Thyroid Gland, Open Approach
+0GTK4ZZ	1	Resection of Thyroid Gland, Percutaneous Endoscopic Approach
+0GTL0ZZ	1	Resection of Right Superior Parathyroid Gland, Open Approach
+0GTL4ZZ	1	Resection of Right Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GTM0ZZ	1	Resection of Left Superior Parathyroid Gland, Open Approach
+0GTM4ZZ	1	Resection of Left Superior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GTN0ZZ	1	Resection of Right Inferior Parathyroid Gland, Open Approach
+0GTN4ZZ	1	Resection of Right Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GTP0ZZ	1	Resection of Left Inferior Parathyroid Gland, Open Approach
+0GTP4ZZ	1	Resection of Left Inferior Parathyroid Gland, Percutaneous Endoscopic Approach
+0GTQ0ZZ	1	Resection of Multiple Parathyroid Glands, Open Approach
+0GTQ4ZZ	1	Resection of Multiple Parathyroid Glands, Percutaneous Endoscopic Approach
+0GTR0ZZ	1	Resection of Parathyroid Gland, Open Approach
+0GTR4ZZ	1	Resection of Parathyroid Gland, Percutaneous Endoscopic Approach
+0GW	0	Endocrine System, Revision
+0GW000Z	1	Revision of Drainage Device in Pituitary Gland, Open Approach
+0GW030Z	1	Revision of Drainage Device in Pituitary Gland, Percutaneous Approach
+0GW040Z	1	Revision of Drainage Device in Pituitary Gland, Percutaneous Endoscopic Approach
+0GW0X0Z	1	Revision of Drainage Device in Pituitary Gland, External Approach
+0GW100Z	1	Revision of Drainage Device in Pineal Body, Open Approach
+0GW130Z	1	Revision of Drainage Device in Pineal Body, Percutaneous Approach
+0GW140Z	1	Revision of Drainage Device in Pineal Body, Percutaneous Endoscopic Approach
+0GW1X0Z	1	Revision of Drainage Device in Pineal Body, External Approach
+0GW500Z	1	Revision of Drainage Device in Adrenal Gland, Open Approach
+0GW530Z	1	Revision of Drainage Device in Adrenal Gland, Percutaneous Approach
+0GW540Z	1	Revision of Drainage Device in Adrenal Gland, Percutaneous Endoscopic Approach
+0GW5X0Z	1	Revision of Drainage Device in Adrenal Gland, External Approach
+0GWK00Z	1	Revision of Drainage Device in Thyroid Gland, Open Approach
+0GWK30Z	1	Revision of Drainage Device in Thyroid Gland, Percutaneous Approach
+0GWK40Z	1	Revision of Drainage Device in Thyroid Gland, Percutaneous Endoscopic Approach
+0GWKX0Z	1	Revision of Drainage Device in Thyroid Gland, External Approach
+0GWR00Z	1	Revision of Drainage Device in Parathyroid Gland, Open Approach
+0GWR30Z	1	Revision of Drainage Device in Parathyroid Gland, Percutaneous Approach
+0GWR40Z	1	Revision of Drainage Device in Parathyroid Gland, Percutaneous Endoscopic Approach
+0GWRX0Z	1	Revision of Drainage Device in Parathyroid Gland, External Approach
+0GWS00Z	1	Revision of Drainage Device in Endocrine Gland, Open Approach
+0GWS02Z	1	Revision of Monitoring Device in Endocrine Gland, Open Approach
+0GWS03Z	1	Revision of Infusion Device in Endocrine Gland, Open Approach
+0GWS0YZ	1	Revision of Other Device in Endocrine Gland, Open Approach
+0GWS30Z	1	Revision of Drainage Device in Endocrine Gland, Percutaneous Approach
+0GWS32Z	1	Revision of Monitoring Device in Endocrine Gland, Percutaneous Approach
+0GWS33Z	1	Revision of Infusion Device in Endocrine Gland, Percutaneous Approach
+0GWS3YZ	1	Revision of Other Device in Endocrine Gland, Percutaneous Approach
+0GWS40Z	1	Revision of Drainage Device in Endocrine Gland, Percutaneous Endoscopic Approach
+0GWS42Z	1	Revision of Monitoring Device in Endocrine Gland, Percutaneous Endoscopic Approach
+0GWS43Z	1	Revision of Infusion Device in Endocrine Gland, Percutaneous Endoscopic Approach
+0GWS4YZ	1	Revision of Other Device in Endocrine Gland, Percutaneous Endoscopic Approach
+0GWSX0Z	1	Revision of Drainage Device in Endocrine Gland, External Approach
+0GWSX2Z	1	Revision of Monitoring Device in Endocrine Gland, External Approach
+0GWSX3Z	1	Revision of Infusion Device in Endocrine Gland, External Approach

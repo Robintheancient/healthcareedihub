@@ -1,0 +1,426 @@
+4A0	0	Measurement and Monitoring, Physiological Systems, Measurement
+4A0002Z	1	Measurement of Central Nervous Conductivity, Open Approach
+4A0004Z	1	Measurement of Central Nervous Electrical Activity, Open Approach
+4A000BZ	1	Measurement of Central Nervous Pressure, Open Approach
+4A0034Z	1	Measurement of Central Nervous Electrical Activity, Percutaneous Approach
+4A003BD	1	Measurement of Intracranial Pressure, Percutaneous Approach
+4A003KD	1	Measurement of Intracranial Temperature, Percutaneous Approach
+4A003RD	1	Measurement of Intracranial Saturation, Percutaneous Approach
+4A0074Z	1	Measurement of Central Nervous Electrical Activity, Via Natural or Artificial Opening
+4A007BD	1	Measurement of Intracranial Pressure, Via Natural or Artificial Opening
+4A007KD	1	Measurement of Intracranial Temperature, Via Natural or Artificial Opening
+4A007RD	1	Measurement of Intracranial Saturation, Via Natural or Artificial Opening
+4A0084Z	1	Measurement of Central Nervous Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A008BD	1	Measurement of Intracranial Pressure, Via Natural or Artificial Opening Endoscopic
+4A008KD	1	Measurement of Intracranial Temperature, Via Natural or Artificial Opening Endoscopic
+4A008RD	1	Measurement of Intracranial Saturation, Via Natural or Artificial Opening Endoscopic
+4A00X2Z	1	Measurement of Central Nervous Conductivity, External Approach
+4A00X4Z	1	Measurement of Central Nervous Electrical Activity, External Approach
+4A01029	1	Measurement of Peripheral Nervous Conductivity, Sensory, Open Approach
+4A0102B	1	Measurement of Peripheral Nervous Conductivity, Motor, Open Approach
+4A0104Z	1	Measurement of Peripheral Nervous Electrical Activity, Open Approach
+4A01329	1	Measurement of Peripheral Nervous Conductivity, Sensory, Percutaneous Approach
+4A0132B	1	Measurement of Peripheral Nervous Conductivity, Motor, Percutaneous Approach
+4A0134Z	1	Measurement of Peripheral Nervous Electrical Activity, Percutaneous Approach
+4A01729	1	Measurement of Peripheral Nervous Conductivity, Sensory, Via Natural or Artificial Opening
+4A0172B	1	Measurement of Peripheral Nervous Conductivity, Motor, Via Natural or Artificial Opening
+4A0174Z	1	Measurement of Peripheral Nervous Electrical Activity, Via Natural or Artificial Opening
+4A01829	1	Measurement of Peripheral Nervous Conductivity, Sensory, Via Natural or Artificial Opening Endoscopic
+4A0182B	1	Measurement of Peripheral Nervous Conductivity, Motor, Via Natural or Artificial Opening Endoscopic
+4A0184Z	1	Measurement of Peripheral Nervous Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A01X29	1	Measurement of Peripheral Nervous Conductivity, Sensory, External Approach
+4A01X2B	1	Measurement of Peripheral Nervous Conductivity, Motor, External Approach
+4A01X4Z	1	Measurement of Peripheral Nervous Electrical Activity, External Approach
+4A0204Z	1	Measurement of Cardiac Electrical Activity, Open Approach
+4A0209Z	1	Measurement of Cardiac Output, Open Approach
+4A020CZ	1	Measurement of Cardiac Rate, Open Approach
+4A020FZ	1	Measurement of Cardiac Rhythm, Open Approach
+4A020HZ	1	Measurement of Cardiac Sound, Open Approach
+4A020N6	1	Measurement of Cardiac Sampling and Pressure, Right Heart, Open Approach
+4A020N7	1	Measurement of Cardiac Sampling and Pressure, Left Heart, Open Approach
+4A020N8	1	Measurement of Cardiac Sampling and Pressure, Bilateral, Open Approach
+4A020PZ	1	Measurement of Cardiac Action Currents, Open Approach
+4A0234Z	1	Measurement of Cardiac Electrical Activity, Percutaneous Approach
+4A0239Z	1	Measurement of Cardiac Output, Percutaneous Approach
+4A023CZ	1	Measurement of Cardiac Rate, Percutaneous Approach
+4A023FZ	1	Measurement of Cardiac Rhythm, Percutaneous Approach
+4A023HZ	1	Measurement of Cardiac Sound, Percutaneous Approach
+4A023N6	1	Measurement of Cardiac Sampling and Pressure, Right Heart, Percutaneous Approach
+4A023N7	1	Measurement of Cardiac Sampling and Pressure, Left Heart, Percutaneous Approach
+4A023N8	1	Measurement of Cardiac Sampling and Pressure, Bilateral, Percutaneous Approach
+4A023PZ	1	Measurement of Cardiac Action Currents, Percutaneous Approach
+4A0274Z	1	Measurement of Cardiac Electrical Activity, Via Natural or Artificial Opening
+4A0279Z	1	Measurement of Cardiac Output, Via Natural or Artificial Opening
+4A027CZ	1	Measurement of Cardiac Rate, Via Natural or Artificial Opening
+4A027FZ	1	Measurement of Cardiac Rhythm, Via Natural or Artificial Opening
+4A027HZ	1	Measurement of Cardiac Sound, Via Natural or Artificial Opening
+4A027N6	1	Measurement of Cardiac Sampling and Pressure, Right Heart, Via Natural or Artificial Opening
+4A027N7	1	Measurement of Cardiac Sampling and Pressure, Left Heart, Via Natural or Artificial Opening
+4A027N8	1	Measurement of Cardiac Sampling and Pressure, Bilateral, Via Natural or Artificial Opening
+4A027PZ	1	Measurement of Cardiac Action Currents, Via Natural or Artificial Opening
+4A0284Z	1	Measurement of Cardiac Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A0289Z	1	Measurement of Cardiac Output, Via Natural or Artificial Opening Endoscopic
+4A028CZ	1	Measurement of Cardiac Rate, Via Natural or Artificial Opening Endoscopic
+4A028FZ	1	Measurement of Cardiac Rhythm, Via Natural or Artificial Opening Endoscopic
+4A028HZ	1	Measurement of Cardiac Sound, Via Natural or Artificial Opening Endoscopic
+4A028N6	1	Measurement of Cardiac Sampling and Pressure, Right Heart, Via Natural or Artificial Opening Endoscopic
+4A028N7	1	Measurement of Cardiac Sampling and Pressure, Left Heart, Via Natural or Artificial Opening Endoscopic
+4A028N8	1	Measurement of Cardiac Sampling and Pressure, Bilateral, Via Natural or Artificial Opening Endoscopic
+4A028PZ	1	Measurement of Cardiac Action Currents, Via Natural or Artificial Opening Endoscopic
+4A02X4A	1	Measurement of Cardiac Electrical Activity, Guidance, External Approach
+4A02X4Z	1	Measurement of Cardiac Electrical Activity, External Approach
+4A02X9Z	1	Measurement of Cardiac Output, External Approach
+4A02XCZ	1	Measurement of Cardiac Rate, External Approach
+4A02XFZ	1	Measurement of Cardiac Rhythm, External Approach
+4A02XHZ	1	Measurement of Cardiac Sound, External Approach
+4A02XM4	1	Measurement of Cardiac Total Activity, External Approach
+4A02XPZ	1	Measurement of Cardiac Action Currents, External Approach
+4A03051	1	Measurement of Arterial Flow, Peripheral, Open Approach
+4A03053	1	Measurement of Arterial Flow, Pulmonary, Open Approach
+4A0305C	1	Measurement of Arterial Flow, Coronary, Open Approach
+4A030B1	1	Measurement of Arterial Pressure, Peripheral, Open Approach
+4A030B3	1	Measurement of Arterial Pressure, Pulmonary, Open Approach
+4A030BC	1	Measurement of Arterial Pressure, Coronary, Open Approach
+4A030BF	1	Measurement of Arterial Pressure, Other Thoracic, Open Approach
+4A030H1	1	Measurement of Arterial Sound, Peripheral, Open Approach
+4A030J1	1	Measurement of Arterial Pulse, Peripheral, Open Approach
+4A030J3	1	Measurement of Arterial Pulse, Pulmonary, Open Approach
+4A030JC	1	Measurement of Arterial Pulse, Coronary, Open Approach
+4A030R1	1	Measurement of Arterial Saturation, Peripheral, Open Approach
+4A03351	1	Measurement of Arterial Flow, Peripheral, Percutaneous Approach
+4A03353	1	Measurement of Arterial Flow, Pulmonary, Percutaneous Approach
+4A0335C	1	Measurement of Arterial Flow, Coronary, Percutaneous Approach
+4A033B1	1	Measurement of Arterial Pressure, Peripheral, Percutaneous Approach
+4A033B3	1	Measurement of Arterial Pressure, Pulmonary, Percutaneous Approach
+4A033BC	1	Measurement of Arterial Pressure, Coronary, Percutaneous Approach
+4A033BF	1	Measurement of Arterial Pressure, Other Thoracic, Percutaneous Approach
+4A033H1	1	Measurement of Arterial Sound, Peripheral, Percutaneous Approach
+4A033J1	1	Measurement of Arterial Pulse, Peripheral, Percutaneous Approach
+4A033J3	1	Measurement of Arterial Pulse, Pulmonary, Percutaneous Approach
+4A033JC	1	Measurement of Arterial Pulse, Coronary, Percutaneous Approach
+4A033R1	1	Measurement of Arterial Saturation, Peripheral, Percutaneous Approach
+4A03X51	1	Measurement of Arterial Flow, Peripheral, External Approach
+4A03X5D	1	Measurement of Arterial Flow, Intracranial, External Approach
+4A03XB1	1	Measurement of Arterial Pressure, Peripheral, External Approach
+4A03XH1	1	Measurement of Arterial Sound, Peripheral, External Approach
+4A03XJ1	1	Measurement of Arterial Pulse, Peripheral, External Approach
+4A03XR1	1	Measurement of Arterial Saturation, Peripheral, External Approach
+4A04050	1	Measurement of Venous Flow, Central, Open Approach
+4A04051	1	Measurement of Venous Flow, Peripheral, Open Approach
+4A04052	1	Measurement of Venous Flow, Portal, Open Approach
+4A04053	1	Measurement of Venous Flow, Pulmonary, Open Approach
+4A040B0	1	Measurement of Venous Pressure, Central, Open Approach
+4A040B1	1	Measurement of Venous Pressure, Peripheral, Open Approach
+4A040B2	1	Measurement of Venous Pressure, Portal, Open Approach
+4A040B3	1	Measurement of Venous Pressure, Pulmonary, Open Approach
+4A040J0	1	Measurement of Venous Pulse, Central, Open Approach
+4A040J1	1	Measurement of Venous Pulse, Peripheral, Open Approach
+4A040J2	1	Measurement of Venous Pulse, Portal, Open Approach
+4A040J3	1	Measurement of Venous Pulse, Pulmonary, Open Approach
+4A040R1	1	Measurement of Venous Saturation, Peripheral, Open Approach
+4A04350	1	Measurement of Venous Flow, Central, Percutaneous Approach
+4A04351	1	Measurement of Venous Flow, Peripheral, Percutaneous Approach
+4A04352	1	Measurement of Venous Flow, Portal, Percutaneous Approach
+4A04353	1	Measurement of Venous Flow, Pulmonary, Percutaneous Approach
+4A043B0	1	Measurement of Venous Pressure, Central, Percutaneous Approach
+4A043B1	1	Measurement of Venous Pressure, Peripheral, Percutaneous Approach
+4A043B2	1	Measurement of Venous Pressure, Portal, Percutaneous Approach
+4A043B3	1	Measurement of Venous Pressure, Pulmonary, Percutaneous Approach
+4A043J0	1	Measurement of Venous Pulse, Central, Percutaneous Approach
+4A043J1	1	Measurement of Venous Pulse, Peripheral, Percutaneous Approach
+4A043J2	1	Measurement of Venous Pulse, Portal, Percutaneous Approach
+4A043J3	1	Measurement of Venous Pulse, Pulmonary, Percutaneous Approach
+4A043R1	1	Measurement of Venous Saturation, Peripheral, Percutaneous Approach
+4A044B2	1	Measurement of Venous Pressure, Portal, Percutaneous Endoscopic Approach
+4A04X51	1	Measurement of Venous Flow, Peripheral, External Approach
+4A04XB1	1	Measurement of Venous Pressure, Peripheral, External Approach
+4A04XJ1	1	Measurement of Venous Pulse, Peripheral, External Approach
+4A04XR1	1	Measurement of Venous Saturation, Peripheral, External Approach
+4A05XLZ	1	Measurement of Circulatory Volume, External Approach
+4A0605Z	1	Measurement of Lymphatic Flow, Open Approach
+4A060BZ	1	Measurement of Lymphatic Pressure, Open Approach
+4A0635Z	1	Measurement of Lymphatic Flow, Percutaneous Approach
+4A063BZ	1	Measurement of Lymphatic Pressure, Percutaneous Approach
+4A0675Z	1	Measurement of Lymphatic Flow, Via Natural or Artificial Opening
+4A067BZ	1	Measurement of Lymphatic Pressure, Via Natural or Artificial Opening
+4A0685Z	1	Measurement of Lymphatic Flow, Via Natural or Artificial Opening Endoscopic
+4A068BZ	1	Measurement of Lymphatic Pressure, Via Natural or Artificial Opening Endoscopic
+4A07X0Z	1	Measurement of Visual Acuity, External Approach
+4A07X7Z	1	Measurement of Visual Mobility, External Approach
+4A07XBZ	1	Measurement of Visual Pressure, External Approach
+4A08X0Z	1	Measurement of Olfactory Acuity, External Approach
+4A0971Z	1	Measurement of Respiratory Capacity, Via Natural or Artificial Opening
+4A0975Z	1	Measurement of Respiratory Flow, Via Natural or Artificial Opening
+4A097CZ	1	Measurement of Respiratory Rate, Via Natural or Artificial Opening
+4A097DZ	1	Measurement of Respiratory Resistance, Via Natural or Artificial Opening
+4A097LZ	1	Measurement of Respiratory Volume, Via Natural or Artificial Opening
+4A097MZ	1	Measurement of Respiratory Total Activity, Via Natural or Artificial Opening
+4A0981Z	1	Measurement of Respiratory Capacity, Via Natural or Artificial Opening Endoscopic
+4A0985Z	1	Measurement of Respiratory Flow, Via Natural or Artificial Opening Endoscopic
+4A098CZ	1	Measurement of Respiratory Rate, Via Natural or Artificial Opening Endoscopic
+4A098DZ	1	Measurement of Respiratory Resistance, Via Natural or Artificial Opening Endoscopic
+4A098LZ	1	Measurement of Respiratory Volume, Via Natural or Artificial Opening Endoscopic
+4A098MZ	1	Measurement of Respiratory Total Activity, Via Natural or Artificial Opening Endoscopic
+4A09X1Z	1	Measurement of Respiratory Capacity, External Approach
+4A09X5Z	1	Measurement of Respiratory Flow, External Approach
+4A09XCZ	1	Measurement of Respiratory Rate, External Approach
+4A09XDZ	1	Measurement of Respiratory Resistance, External Approach
+4A09XLZ	1	Measurement of Respiratory Volume, External Approach
+4A09XMZ	1	Measurement of Respiratory Total Activity, External Approach
+4A0B78Z	1	Measurement of Gastrointestinal Motility, Via Natural or Artificial Opening
+4A0B7BZ	1	Measurement of Gastrointestinal Pressure, Via Natural or Artificial Opening
+4A0B7GZ	1	Measurement of Gastrointestinal Secretion, Via Natural or Artificial Opening
+4A0B88Z	1	Measurement of Gastrointestinal Motility, Via Natural or Artificial Opening Endoscopic
+4A0B8BZ	1	Measurement of Gastrointestinal Pressure, Via Natural or Artificial Opening Endoscopic
+4A0B8GZ	1	Measurement of Gastrointestinal Secretion, Via Natural or Artificial Opening Endoscopic
+4A0C35Z	1	Measurement of Biliary Flow, Percutaneous Approach
+4A0C3BZ	1	Measurement of Biliary Pressure, Percutaneous Approach
+4A0C45Z	1	Measurement of Biliary Flow, Percutaneous Endoscopic Approach
+4A0C4BZ	1	Measurement of Biliary Pressure, Percutaneous Endoscopic Approach
+4A0C75Z	1	Measurement of Biliary Flow, Via Natural or Artificial Opening
+4A0C7BZ	1	Measurement of Biliary Pressure, Via Natural or Artificial Opening
+4A0C85Z	1	Measurement of Biliary Flow, Via Natural or Artificial Opening Endoscopic
+4A0C8BZ	1	Measurement of Biliary Pressure, Via Natural or Artificial Opening Endoscopic
+4A0D73Z	1	Measurement of Urinary Contractility, Via Natural or Artificial Opening
+4A0D75Z	1	Measurement of Urinary Flow, Via Natural or Artificial Opening
+4A0D7BZ	1	Measurement of Urinary Pressure, Via Natural or Artificial Opening
+4A0D7DZ	1	Measurement of Urinary Resistance, Via Natural or Artificial Opening
+4A0D7LZ	1	Measurement of Urinary Volume, Via Natural or Artificial Opening
+4A0D83Z	1	Measurement of Urinary Contractility, Via Natural or Artificial Opening Endoscopic
+4A0D85Z	1	Measurement of Urinary Flow, Via Natural or Artificial Opening Endoscopic
+4A0D8BZ	1	Measurement of Urinary Pressure, Via Natural or Artificial Opening Endoscopic
+4A0D8DZ	1	Measurement of Urinary Resistance, Via Natural or Artificial Opening Endoscopic
+4A0D8LZ	1	Measurement of Urinary Volume, Via Natural or Artificial Opening Endoscopic
+4A0F33Z	1	Measurement of Musculoskeletal Contractility, Percutaneous Approach
+4A0F3BE	1	Measurement of Musculoskeletal Pressure, Compartment, Percutaneous Approach
+4A0FX3Z	1	Measurement of Musculoskeletal Contractility, External Approach
+4A0FXEJ	1	Measurement of Musculoskeletal Body Composition using Air Displacement Plethysmography, External Approach
+4A0H74Z	1	Measurement of Products of Conception, Cardiac Electrical Activity, Via Natural or Artificial Opening
+4A0H7CZ	1	Measurement of Products of Conception, Cardiac Rate, Via Natural or Artificial Opening
+4A0H7FZ	1	Measurement of Products of Conception, Cardiac Rhythm, Via Natural or Artificial Opening
+4A0H7HZ	1	Measurement of Products of Conception, Cardiac Sound, Via Natural or Artificial Opening
+4A0H84Z	1	Measurement of Products of Conception, Cardiac Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A0H8CZ	1	Measurement of Products of Conception, Cardiac Rate, Via Natural or Artificial Opening Endoscopic
+4A0H8FZ	1	Measurement of Products of Conception, Cardiac Rhythm, Via Natural or Artificial Opening Endoscopic
+4A0H8HZ	1	Measurement of Products of Conception, Cardiac Sound, Via Natural or Artificial Opening Endoscopic
+4A0HX4Z	1	Measurement of Products of Conception, Cardiac Electrical Activity, External Approach
+4A0HXCZ	1	Measurement of Products of Conception, Cardiac Rate, External Approach
+4A0HXFZ	1	Measurement of Products of Conception, Cardiac Rhythm, External Approach
+4A0HXHZ	1	Measurement of Products of Conception, Cardiac Sound, External Approach
+4A0J72Z	1	Measurement of Products of Conception, Nervous Conductivity, Via Natural or Artificial Opening
+4A0J74Z	1	Measurement of Products of Conception, Nervous Electrical Activity, Via Natural or Artificial Opening
+4A0J7BZ	1	Measurement of Products of Conception, Nervous Pressure, Via Natural or Artificial Opening
+4A0J82Z	1	Measurement of Products of Conception, Nervous Conductivity, Via Natural or Artificial Opening Endoscopic
+4A0J84Z	1	Measurement of Products of Conception, Nervous Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A0J8BZ	1	Measurement of Products of Conception, Nervous Pressure, Via Natural or Artificial Opening Endoscopic
+4A0JX2Z	1	Measurement of Products of Conception, Nervous Conductivity, External Approach
+4A0JX4Z	1	Measurement of Products of Conception, Nervous Electrical Activity, External Approach
+4A0JXBZ	1	Measurement of Products of Conception, Nervous Pressure, External Approach
+4A0Z76Z	1	Measurement of Metabolism, Via Natural or Artificial Opening
+4A0Z7KZ	1	Measurement of Temperature, Via Natural or Artificial Opening
+4A0ZX6Z	1	Measurement of Metabolism, External Approach
+4A0ZXKZ	1	Measurement of Temperature, External Approach
+4A0ZXQZ	1	Measurement of Sleep, External Approach
+4A1	0	Measurement and Monitoring, Physiological Systems, Monitoring
+4A1002Z	1	Monitoring of Central Nervous Conductivity, Open Approach
+4A1004G	1	Monitoring of Central Nervous Electrical Activity, Intraoperative, Open Approach
+4A1004Z	1	Monitoring of Central Nervous Electrical Activity, Open Approach
+4A100BZ	1	Monitoring of Central Nervous Pressure, Open Approach
+4A1034G	1	Monitoring of Central Nervous Electrical Activity, Intraoperative, Percutaneous Approach
+4A1034Z	1	Monitoring of Central Nervous Electrical Activity, Percutaneous Approach
+4A103BD	1	Monitoring of Intracranial Pressure, Percutaneous Approach
+4A103KD	1	Monitoring of Intracranial Temperature, Percutaneous Approach
+4A103RD	1	Monitoring of Intracranial Saturation, Percutaneous Approach
+4A1074G	1	Monitoring of Central Nervous Electrical Activity, Intraoperative, Via Natural or Artificial Opening
+4A1074Z	1	Monitoring of Central Nervous Electrical Activity, Via Natural or Artificial Opening
+4A107BD	1	Monitoring of Intracranial Pressure, Via Natural or Artificial Opening
+4A107KD	1	Monitoring of Intracranial Temperature, Via Natural or Artificial Opening
+4A107RD	1	Monitoring of Intracranial Saturation, Via Natural or Artificial Opening
+4A1084G	1	Monitoring of Central Nervous Electrical Activity, Intraoperative, Via Natural or Artificial Opening Endoscopic
+4A1084Z	1	Monitoring of Central Nervous Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A108BD	1	Monitoring of Intracranial Pressure, Via Natural or Artificial Opening Endoscopic
+4A108KD	1	Monitoring of Intracranial Temperature, Via Natural or Artificial Opening Endoscopic
+4A108RD	1	Monitoring of Intracranial Saturation, Via Natural or Artificial Opening Endoscopic
+4A10X2Z	1	Monitoring of Central Nervous Conductivity, External Approach
+4A10X4G	1	Monitoring of Central Nervous Electrical Activity, Intraoperative, External Approach
+4A10X4Z	1	Monitoring of Central Nervous Electrical Activity, External Approach
+4A11029	1	Monitoring of Peripheral Nervous Conductivity, Sensory, Open Approach
+4A1102B	1	Monitoring of Peripheral Nervous Conductivity, Motor, Open Approach
+4A1104G	1	Monitoring of Peripheral Nervous Electrical Activity, Intraoperative, Open Approach
+4A1104Z	1	Monitoring of Peripheral Nervous Electrical Activity, Open Approach
+4A11329	1	Monitoring of Peripheral Nervous Conductivity, Sensory, Percutaneous Approach
+4A1132B	1	Monitoring of Peripheral Nervous Conductivity, Motor, Percutaneous Approach
+4A1134G	1	Monitoring of Peripheral Nervous Electrical Activity, Intraoperative, Percutaneous Approach
+4A1134Z	1	Monitoring of Peripheral Nervous Electrical Activity, Percutaneous Approach
+4A11729	1	Monitoring of Peripheral Nervous Conductivity, Sensory, Via Natural or Artificial Opening
+4A1172B	1	Monitoring of Peripheral Nervous Conductivity, Motor, Via Natural or Artificial Opening
+4A1174G	1	Monitoring of Peripheral Nervous Electrical Activity, Intraoperative, Via Natural or Artificial Opening
+4A1174Z	1	Monitoring of Peripheral Nervous Electrical Activity, Via Natural or Artificial Opening
+4A11829	1	Monitoring of Peripheral Nervous Conductivity, Sensory, Via Natural or Artificial Opening Endoscopic
+4A1182B	1	Monitoring of Peripheral Nervous Conductivity, Motor, Via Natural or Artificial Opening Endoscopic
+4A1184G	1	Monitoring of Peripheral Nervous Electrical Activity, Intraoperative, Via Natural or Artificial Opening Endoscopic
+4A1184Z	1	Monitoring of Peripheral Nervous Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A11X29	1	Monitoring of Peripheral Nervous Conductivity, Sensory, External Approach
+4A11X2B	1	Monitoring of Peripheral Nervous Conductivity, Motor, External Approach
+4A11X4G	1	Monitoring of Peripheral Nervous Electrical Activity, Intraoperative, External Approach
+4A11X4Z	1	Monitoring of Peripheral Nervous Electrical Activity, External Approach
+4A1204Z	1	Monitoring of Cardiac Electrical Activity, Open Approach
+4A1209Z	1	Monitoring of Cardiac Output, Open Approach
+4A120CZ	1	Monitoring of Cardiac Rate, Open Approach
+4A120FZ	1	Monitoring of Cardiac Rhythm, Open Approach
+4A120HZ	1	Monitoring of Cardiac Sound, Open Approach
+4A1234Z	1	Monitoring of Cardiac Electrical Activity, Percutaneous Approach
+4A1239Z	1	Monitoring of Cardiac Output, Percutaneous Approach
+4A123CZ	1	Monitoring of Cardiac Rate, Percutaneous Approach
+4A123FZ	1	Monitoring of Cardiac Rhythm, Percutaneous Approach
+4A123HZ	1	Monitoring of Cardiac Sound, Percutaneous Approach
+4A1274Z	1	Monitoring of Cardiac Electrical Activity, Via Natural or Artificial Opening
+4A1279Z	1	Monitoring of Cardiac Output, Via Natural or Artificial Opening
+4A127CZ	1	Monitoring of Cardiac Rate, Via Natural or Artificial Opening
+4A127FZ	1	Monitoring of Cardiac Rhythm, Via Natural or Artificial Opening
+4A127HZ	1	Monitoring of Cardiac Sound, Via Natural or Artificial Opening
+4A1284Z	1	Monitoring of Cardiac Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A1289Z	1	Monitoring of Cardiac Output, Via Natural or Artificial Opening Endoscopic
+4A128CZ	1	Monitoring of Cardiac Rate, Via Natural or Artificial Opening Endoscopic
+4A128FZ	1	Monitoring of Cardiac Rhythm, Via Natural or Artificial Opening Endoscopic
+4A128HZ	1	Monitoring of Cardiac Sound, Via Natural or Artificial Opening Endoscopic
+4A12X45	1	Monitoring of Cardiac Electrical Activity, Ambulatory, External Approach
+4A12X4Z	1	Monitoring of Cardiac Electrical Activity, External Approach
+4A12X9Z	1	Monitoring of Cardiac Output, External Approach
+4A12XCZ	1	Monitoring of Cardiac Rate, External Approach
+4A12XFZ	1	Monitoring of Cardiac Rhythm, External Approach
+4A12XHZ	1	Monitoring of Cardiac Sound, External Approach
+4A12XM4	1	Monitoring of Cardiac Stress, External Approach
+4A12XSH	1	Monitoring of Cardiac Vascular Perfusion using Indocyanine Green Dye, External Approach
+4A13051	1	Monitoring of Arterial Flow, Peripheral, Open Approach
+4A13053	1	Monitoring of Arterial Flow, Pulmonary, Open Approach
+4A1305C	1	Monitoring of Arterial Flow, Coronary, Open Approach
+4A130B1	1	Monitoring of Arterial Pressure, Peripheral, Open Approach
+4A130B3	1	Monitoring of Arterial Pressure, Pulmonary, Open Approach
+4A130BC	1	Monitoring of Arterial Pressure, Coronary, Open Approach
+4A130H1	1	Monitoring of Arterial Sound, Peripheral, Open Approach
+4A130J1	1	Monitoring of Arterial Pulse, Peripheral, Open Approach
+4A130J3	1	Monitoring of Arterial Pulse, Pulmonary, Open Approach
+4A130JC	1	Monitoring of Arterial Pulse, Coronary, Open Approach
+4A130R1	1	Monitoring of Arterial Saturation, Peripheral, Open Approach
+4A13351	1	Monitoring of Arterial Flow, Peripheral, Percutaneous Approach
+4A13353	1	Monitoring of Arterial Flow, Pulmonary, Percutaneous Approach
+4A1335C	1	Monitoring of Arterial Flow, Coronary, Percutaneous Approach
+4A133B1	1	Monitoring of Arterial Pressure, Peripheral, Percutaneous Approach
+4A133B3	1	Monitoring of Arterial Pressure, Pulmonary, Percutaneous Approach
+4A133BC	1	Monitoring of Arterial Pressure, Coronary, Percutaneous Approach
+4A133H1	1	Monitoring of Arterial Sound, Peripheral, Percutaneous Approach
+4A133J1	1	Monitoring of Arterial Pulse, Peripheral, Percutaneous Approach
+4A133J3	1	Monitoring of Arterial Pulse, Pulmonary, Percutaneous Approach
+4A133JC	1	Monitoring of Arterial Pulse, Coronary, Percutaneous Approach
+4A133R1	1	Monitoring of Arterial Saturation, Peripheral, Percutaneous Approach
+4A13X51	1	Monitoring of Arterial Flow, Peripheral, External Approach
+4A13XB1	1	Monitoring of Arterial Pressure, Peripheral, External Approach
+4A13XH1	1	Monitoring of Arterial Sound, Peripheral, External Approach
+4A13XJ1	1	Monitoring of Arterial Pulse, Peripheral, External Approach
+4A13XR1	1	Monitoring of Arterial Saturation, Peripheral, External Approach
+4A14050	1	Monitoring of Venous Flow, Central, Open Approach
+4A14051	1	Monitoring of Venous Flow, Peripheral, Open Approach
+4A14052	1	Monitoring of Venous Flow, Portal, Open Approach
+4A14053	1	Monitoring of Venous Flow, Pulmonary, Open Approach
+4A140B0	1	Monitoring of Venous Pressure, Central, Open Approach
+4A140B1	1	Monitoring of Venous Pressure, Peripheral, Open Approach
+4A140B2	1	Monitoring of Venous Pressure, Portal, Open Approach
+4A140B3	1	Monitoring of Venous Pressure, Pulmonary, Open Approach
+4A140J0	1	Monitoring of Venous Pulse, Central, Open Approach
+4A140J1	1	Monitoring of Venous Pulse, Peripheral, Open Approach
+4A140J2	1	Monitoring of Venous Pulse, Portal, Open Approach
+4A140J3	1	Monitoring of Venous Pulse, Pulmonary, Open Approach
+4A140R0	1	Monitoring of Venous Saturation, Central, Open Approach
+4A140R2	1	Monitoring of Venous Saturation, Portal, Open Approach
+4A140R3	1	Monitoring of Venous Saturation, Pulmonary, Open Approach
+4A14350	1	Monitoring of Venous Flow, Central, Percutaneous Approach
+4A14351	1	Monitoring of Venous Flow, Peripheral, Percutaneous Approach
+4A14352	1	Monitoring of Venous Flow, Portal, Percutaneous Approach
+4A14353	1	Monitoring of Venous Flow, Pulmonary, Percutaneous Approach
+4A143B0	1	Monitoring of Venous Pressure, Central, Percutaneous Approach
+4A143B1	1	Monitoring of Venous Pressure, Peripheral, Percutaneous Approach
+4A143B2	1	Monitoring of Venous Pressure, Portal, Percutaneous Approach
+4A143B3	1	Monitoring of Venous Pressure, Pulmonary, Percutaneous Approach
+4A143J0	1	Monitoring of Venous Pulse, Central, Percutaneous Approach
+4A143J1	1	Monitoring of Venous Pulse, Peripheral, Percutaneous Approach
+4A143J2	1	Monitoring of Venous Pulse, Portal, Percutaneous Approach
+4A143J3	1	Monitoring of Venous Pulse, Pulmonary, Percutaneous Approach
+4A143R0	1	Monitoring of Venous Saturation, Central, Percutaneous Approach
+4A143R2	1	Monitoring of Venous Saturation, Portal, Percutaneous Approach
+4A143R3	1	Monitoring of Venous Saturation, Pulmonary, Percutaneous Approach
+4A14X51	1	Monitoring of Venous Flow, Peripheral, External Approach
+4A14XB1	1	Monitoring of Venous Pressure, Peripheral, External Approach
+4A14XJ1	1	Monitoring of Venous Pulse, Peripheral, External Approach
+4A1605H	1	Monitoring of Lymphatic Flow using Indocyanine Green Dye, Open Approach
+4A1605Z	1	Monitoring of Lymphatic Flow, Open Approach
+4A160BZ	1	Monitoring of Lymphatic Pressure, Open Approach
+4A1635H	1	Monitoring of Lymphatic Flow using Indocyanine Green Dye, Percutaneous Approach
+4A1635Z	1	Monitoring of Lymphatic Flow, Percutaneous Approach
+4A163BZ	1	Monitoring of Lymphatic Pressure, Percutaneous Approach
+4A1675H	1	Monitoring of Lymphatic Flow using Indocyanine Green Dye, Via Natural or Artificial Opening
+4A1675Z	1	Monitoring of Lymphatic Flow, Via Natural or Artificial Opening
+4A167BZ	1	Monitoring of Lymphatic Pressure, Via Natural or Artificial Opening
+4A1685H	1	Monitoring of Lymphatic Flow using Indocyanine Green Dye, Via Natural or Artificial Opening Endoscopic
+4A1685Z	1	Monitoring of Lymphatic Flow, Via Natural or Artificial Opening Endoscopic
+4A168BZ	1	Monitoring of Lymphatic Pressure, Via Natural or Artificial Opening Endoscopic
+4A1971Z	1	Monitoring of Respiratory Capacity, Via Natural or Artificial Opening
+4A1975Z	1	Monitoring of Respiratory Flow, Via Natural or Artificial Opening
+4A197CZ	1	Monitoring of Respiratory Rate, Via Natural or Artificial Opening
+4A197DZ	1	Monitoring of Respiratory Resistance, Via Natural or Artificial Opening
+4A197LZ	1	Monitoring of Respiratory Volume, Via Natural or Artificial Opening
+4A19X1Z	1	Monitoring of Respiratory Capacity, External Approach
+4A19X5Z	1	Monitoring of Respiratory Flow, External Approach
+4A19XCZ	1	Monitoring of Respiratory Rate, External Approach
+4A19XDZ	1	Monitoring of Respiratory Resistance, External Approach
+4A19XLZ	1	Monitoring of Respiratory Volume, External Approach
+4A1B78Z	1	Monitoring of Gastrointestinal Motility, Via Natural or Artificial Opening
+4A1B7BZ	1	Monitoring of Gastrointestinal Pressure, Via Natural or Artificial Opening
+4A1B7GZ	1	Monitoring of Gastrointestinal Secretion, Via Natural or Artificial Opening
+4A1B88Z	1	Monitoring of Gastrointestinal Motility, Via Natural or Artificial Opening Endoscopic
+4A1B8BZ	1	Monitoring of Gastrointestinal Pressure, Via Natural or Artificial Opening Endoscopic
+4A1B8GZ	1	Monitoring of Gastrointestinal Secretion, Via Natural or Artificial Opening Endoscopic
+4A1BXSH	1	Monitoring of Gastrointestinal Vascular Perfusion using Indocyanine Green Dye, External Approach
+4A1D73Z	1	Monitoring of Urinary Contractility, Via Natural or Artificial Opening
+4A1D75Z	1	Monitoring of Urinary Flow, Via Natural or Artificial Opening
+4A1D7BZ	1	Monitoring of Urinary Pressure, Via Natural or Artificial Opening
+4A1D7DZ	1	Monitoring of Urinary Resistance, Via Natural or Artificial Opening
+4A1D7LZ	1	Monitoring of Urinary Volume, Via Natural or Artificial Opening
+4A1D83Z	1	Monitoring of Urinary Contractility, Via Natural or Artificial Opening Endoscopic
+4A1D85Z	1	Monitoring of Urinary Flow, Via Natural or Artificial Opening Endoscopic
+4A1D8BZ	1	Monitoring of Urinary Pressure, Via Natural or Artificial Opening Endoscopic
+4A1D8DZ	1	Monitoring of Urinary Resistance, Via Natural or Artificial Opening Endoscopic
+4A1D8LZ	1	Monitoring of Urinary Volume, Via Natural or Artificial Opening Endoscopic
+4A1GXSH	1	Monitoring of Skin and Breast Vascular Perfusion using Indocyanine Green Dye, External Approach
+4A1H74Z	1	Monitoring of Products of Conception, Cardiac Electrical Activity, Via Natural or Artificial Opening
+4A1H7CZ	1	Monitoring of Products of Conception, Cardiac Rate, Via Natural or Artificial Opening
+4A1H7FZ	1	Monitoring of Products of Conception, Cardiac Rhythm, Via Natural or Artificial Opening
+4A1H7HZ	1	Monitoring of Products of Conception, Cardiac Sound, Via Natural or Artificial Opening
+4A1H84Z	1	Monitoring of Products of Conception, Cardiac Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A1H8CZ	1	Monitoring of Products of Conception, Cardiac Rate, Via Natural or Artificial Opening Endoscopic
+4A1H8FZ	1	Monitoring of Products of Conception, Cardiac Rhythm, Via Natural or Artificial Opening Endoscopic
+4A1H8HZ	1	Monitoring of Products of Conception, Cardiac Sound, Via Natural or Artificial Opening Endoscopic
+4A1HX4Z	1	Monitoring of Products of Conception, Cardiac Electrical Activity, External Approach
+4A1HXCZ	1	Monitoring of Products of Conception, Cardiac Rate, External Approach
+4A1HXFZ	1	Monitoring of Products of Conception, Cardiac Rhythm, External Approach
+4A1HXHZ	1	Monitoring of Products of Conception, Cardiac Sound, External Approach
+4A1J72Z	1	Monitoring of Products of Conception, Nervous Conductivity, Via Natural or Artificial Opening
+4A1J74Z	1	Monitoring of Products of Conception, Nervous Electrical Activity, Via Natural or Artificial Opening
+4A1J7BZ	1	Monitoring of Products of Conception, Nervous Pressure, Via Natural or Artificial Opening
+4A1J82Z	1	Monitoring of Products of Conception, Nervous Conductivity, Via Natural or Artificial Opening Endoscopic
+4A1J84Z	1	Monitoring of Products of Conception, Nervous Electrical Activity, Via Natural or Artificial Opening Endoscopic
+4A1J8BZ	1	Monitoring of Products of Conception, Nervous Pressure, Via Natural or Artificial Opening Endoscopic
+4A1JX2Z	1	Monitoring of Products of Conception, Nervous Conductivity, External Approach
+4A1JX4Z	1	Monitoring of Products of Conception, Nervous Electrical Activity, External Approach
+4A1JXBZ	1	Monitoring of Products of Conception, Nervous Pressure, External Approach
+4A1Z7KZ	1	Monitoring of Temperature, Via Natural or Artificial Opening
+4A1ZXKZ	1	Monitoring of Temperature, External Approach
+4A1ZXQZ	1	Monitoring of Sleep, External Approach
+4B0	0	Measurement and Monitoring, Physiological Devices, Measurement
+4B00XVZ	1	Measurement of Central Nervous Stimulator, External Approach
+4B00XW0	1	Measurement of Central Nervous Cerebrospinal Fluid Shunt using Wireless Sensor, External Approach
+4B01XVZ	1	Measurement of Peripheral Nervous Stimulator, External Approach
+4B02XSZ	1	Measurement of Cardiac Pacemaker, External Approach
+4B02XTZ	1	Measurement of Cardiac Defibrillator, External Approach
+4B09XSZ	1	Measurement of Respiratory Pacemaker, External Approach
+4B0FXVZ	1	Measurement of Musculoskeletal Stimulator, External Approach

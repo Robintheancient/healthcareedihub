@@ -1,0 +1,2351 @@
+0B1	0	Respiratory System, Bypass
+0B110D6	1	Bypass Trachea to Esophagus with Intraluminal Device, Open Approach
+0B110F4	1	Bypass Trachea to Cutaneous with Tracheostomy Device, Open Approach
+0B110Z4	1	Bypass Trachea to Cutaneous, Open Approach
+0B113F4	1	Bypass Trachea to Cutaneous with Tracheostomy Device, Percutaneous Approach
+0B113Z4	1	Bypass Trachea to Cutaneous, Percutaneous Approach
+0B114F4	1	Bypass Trachea to Cutaneous with Tracheostomy Device, Percutaneous Endoscopic Approach
+0B114Z4	1	Bypass Trachea to Cutaneous, Percutaneous Endoscopic Approach
+0B118D6	1	Bypass Trachea to Esophagus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B2	0	Respiratory System, Change
+0B20X0Z	1	Change Drainage Device in Tracheobronchial Tree, External Approach
+0B20XYZ	1	Change Other Device in Tracheobronchial Tree, External Approach
+0B21X0Z	1	Change Drainage Device in Trachea, External Approach
+0B21XEZ	1	Change Endotracheal Airway in Trachea, External Approach
+0B21XFZ	1	Change Tracheostomy Device in Trachea, External Approach
+0B21XYZ	1	Change Other Device in Trachea, External Approach
+0B2KX0Z	1	Change Drainage Device in Right Lung, External Approach
+0B2KXYZ	1	Change Other Device in Right Lung, External Approach
+0B2LX0Z	1	Change Drainage Device in Left Lung, External Approach
+0B2LXYZ	1	Change Other Device in Left Lung, External Approach
+0B2QX0Z	1	Change Drainage Device in Pleura, External Approach
+0B2QXYZ	1	Change Other Device in Pleura, External Approach
+0B2TX0Z	1	Change Drainage Device in Diaphragm, External Approach
+0B2TXYZ	1	Change Other Device in Diaphragm, External Approach
+0B5	0	Respiratory System, Destruction
+0B510ZZ	1	Destruction of Trachea, Open Approach
+0B513ZZ	1	Destruction of Trachea, Percutaneous Approach
+0B514ZZ	1	Destruction of Trachea, Percutaneous Endoscopic Approach
+0B517ZZ	1	Destruction of Trachea, Via Natural or Artificial Opening
+0B518ZZ	1	Destruction of Trachea, Via Natural or Artificial Opening Endoscopic
+0B520ZZ	1	Destruction of Carina, Open Approach
+0B523ZZ	1	Destruction of Carina, Percutaneous Approach
+0B524ZZ	1	Destruction of Carina, Percutaneous Endoscopic Approach
+0B527ZZ	1	Destruction of Carina, Via Natural or Artificial Opening
+0B528ZZ	1	Destruction of Carina, Via Natural or Artificial Opening Endoscopic
+0B530ZZ	1	Destruction of Right Main Bronchus, Open Approach
+0B533ZZ	1	Destruction of Right Main Bronchus, Percutaneous Approach
+0B534ZZ	1	Destruction of Right Main Bronchus, Percutaneous Endoscopic Approach
+0B537ZZ	1	Destruction of Right Main Bronchus, Via Natural or Artificial Opening
+0B538ZZ	1	Destruction of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0B540ZZ	1	Destruction of Right Upper Lobe Bronchus, Open Approach
+0B543ZZ	1	Destruction of Right Upper Lobe Bronchus, Percutaneous Approach
+0B544ZZ	1	Destruction of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0B547ZZ	1	Destruction of Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0B548ZZ	1	Destruction of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B550ZZ	1	Destruction of Right Middle Lobe Bronchus, Open Approach
+0B553ZZ	1	Destruction of Right Middle Lobe Bronchus, Percutaneous Approach
+0B554ZZ	1	Destruction of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0B557ZZ	1	Destruction of Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0B558ZZ	1	Destruction of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B560ZZ	1	Destruction of Right Lower Lobe Bronchus, Open Approach
+0B563ZZ	1	Destruction of Right Lower Lobe Bronchus, Percutaneous Approach
+0B564ZZ	1	Destruction of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0B567ZZ	1	Destruction of Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0B568ZZ	1	Destruction of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B570ZZ	1	Destruction of Left Main Bronchus, Open Approach
+0B573ZZ	1	Destruction of Left Main Bronchus, Percutaneous Approach
+0B574ZZ	1	Destruction of Left Main Bronchus, Percutaneous Endoscopic Approach
+0B577ZZ	1	Destruction of Left Main Bronchus, Via Natural or Artificial Opening
+0B578ZZ	1	Destruction of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0B580ZZ	1	Destruction of Left Upper Lobe Bronchus, Open Approach
+0B583ZZ	1	Destruction of Left Upper Lobe Bronchus, Percutaneous Approach
+0B584ZZ	1	Destruction of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0B587ZZ	1	Destruction of Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0B588ZZ	1	Destruction of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B590ZZ	1	Destruction of Lingula Bronchus, Open Approach
+0B593ZZ	1	Destruction of Lingula Bronchus, Percutaneous Approach
+0B594ZZ	1	Destruction of Lingula Bronchus, Percutaneous Endoscopic Approach
+0B597ZZ	1	Destruction of Lingula Bronchus, Via Natural or Artificial Opening
+0B598ZZ	1	Destruction of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0B5B0ZZ	1	Destruction of Left Lower Lobe Bronchus, Open Approach
+0B5B3ZZ	1	Destruction of Left Lower Lobe Bronchus, Percutaneous Approach
+0B5B4ZZ	1	Destruction of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0B5B7ZZ	1	Destruction of Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0B5B8ZZ	1	Destruction of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B5C0Z3	1	Destruction of Right Upper Lung Lobe using Laser Interstitial Thermal Therapy, Open Approach
+0B5C0ZZ	1	Destruction of Right Upper Lung Lobe, Open Approach
+0B5C3Z3	1	Destruction of Right Upper Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5C3ZZ	1	Destruction of Right Upper Lung Lobe, Percutaneous Approach
+0B5C4Z3	1	Destruction of Right Upper Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5C4ZZ	1	Destruction of Right Upper Lung Lobe, Percutaneous Endoscopic Approach
+0B5C7ZZ	1	Destruction of Right Upper Lung Lobe, Via Natural or Artificial Opening
+0B5C8ZZ	1	Destruction of Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B5D0Z3	1	Destruction of Right Middle Lung Lobe using Laser Interstitial Thermal Therapy, Open Approach
+0B5D0ZZ	1	Destruction of Right Middle Lung Lobe, Open Approach
+0B5D3Z3	1	Destruction of Right Middle Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5D3ZZ	1	Destruction of Right Middle Lung Lobe, Percutaneous Approach
+0B5D4Z3	1	Destruction of Right Middle Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5D4ZZ	1	Destruction of Right Middle Lung Lobe, Percutaneous Endoscopic Approach
+0B5D7ZZ	1	Destruction of Right Middle Lung Lobe, Via Natural or Artificial Opening
+0B5D8ZZ	1	Destruction of Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B5F0Z3	1	Destruction of Right Lower Lung Lobe using Laser Interstitial Thermal Therapy, Open Approach
+0B5F0ZZ	1	Destruction of Right Lower Lung Lobe, Open Approach
+0B5F3Z3	1	Destruction of Right Lower Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5F3ZZ	1	Destruction of Right Lower Lung Lobe, Percutaneous Approach
+0B5F4Z3	1	Destruction of Right Lower Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5F4ZZ	1	Destruction of Right Lower Lung Lobe, Percutaneous Endoscopic Approach
+0B5F7ZZ	1	Destruction of Right Lower Lung Lobe, Via Natural or Artificial Opening
+0B5F8ZZ	1	Destruction of Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B5G0Z3	1	Destruction of Left Upper Lung Lobe using Laser Interstitial Thermal Therapy, Open Approach
+0B5G0ZZ	1	Destruction of Left Upper Lung Lobe, Open Approach
+0B5G3Z3	1	Destruction of Left Upper Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5G3ZZ	1	Destruction of Left Upper Lung Lobe, Percutaneous Approach
+0B5G4Z3	1	Destruction of Left Upper Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5G4ZZ	1	Destruction of Left Upper Lung Lobe, Percutaneous Endoscopic Approach
+0B5G7ZZ	1	Destruction of Left Upper Lung Lobe, Via Natural or Artificial Opening
+0B5G8ZZ	1	Destruction of Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B5H0Z3	1	Destruction of Lung Lingula using Laser Interstitial Thermal Therapy, Open Approach
+0B5H0ZZ	1	Destruction of Lung Lingula, Open Approach
+0B5H3Z3	1	Destruction of Lung Lingula using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5H3ZZ	1	Destruction of Lung Lingula, Percutaneous Approach
+0B5H4Z3	1	Destruction of Lung Lingula using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5H4ZZ	1	Destruction of Lung Lingula, Percutaneous Endoscopic Approach
+0B5H7ZZ	1	Destruction of Lung Lingula, Via Natural or Artificial Opening
+0B5H8ZZ	1	Destruction of Lung Lingula, Via Natural or Artificial Opening Endoscopic
+0B5J0Z3	1	Destruction of Left Lower Lung Lobe using Laser Interstitial Thermal Therapy, Open Approach
+0B5J0ZZ	1	Destruction of Left Lower Lung Lobe, Open Approach
+0B5J3Z3	1	Destruction of Left Lower Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5J3ZZ	1	Destruction of Left Lower Lung Lobe, Percutaneous Approach
+0B5J4Z3	1	Destruction of Left Lower Lung Lobe using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5J4ZZ	1	Destruction of Left Lower Lung Lobe, Percutaneous Endoscopic Approach
+0B5J7ZZ	1	Destruction of Left Lower Lung Lobe, Via Natural or Artificial Opening
+0B5J8ZZ	1	Destruction of Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B5K0Z3	1	Destruction of Right Lung using Laser Interstitial Thermal Therapy, Open Approach
+0B5K0ZZ	1	Destruction of Right Lung, Open Approach
+0B5K3Z3	1	Destruction of Right Lung using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5K3ZZ	1	Destruction of Right Lung, Percutaneous Approach
+0B5K4Z3	1	Destruction of Right Lung using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5K4ZZ	1	Destruction of Right Lung, Percutaneous Endoscopic Approach
+0B5K7ZZ	1	Destruction of Right Lung, Via Natural or Artificial Opening
+0B5K8ZZ	1	Destruction of Right Lung, Via Natural or Artificial Opening Endoscopic
+0B5L0Z3	1	Destruction of Left Lung using Laser Interstitial Thermal Therapy, Open Approach
+0B5L0ZZ	1	Destruction of Left Lung, Open Approach
+0B5L3Z3	1	Destruction of Left Lung using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5L3ZZ	1	Destruction of Left Lung, Percutaneous Approach
+0B5L4Z3	1	Destruction of Left Lung using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5L4ZZ	1	Destruction of Left Lung, Percutaneous Endoscopic Approach
+0B5L7ZZ	1	Destruction of Left Lung, Via Natural or Artificial Opening
+0B5L8ZZ	1	Destruction of Left Lung, Via Natural or Artificial Opening Endoscopic
+0B5M0Z3	1	Destruction of Bilateral Lungs using Laser Interstitial Thermal Therapy, Open Approach
+0B5M0ZZ	1	Destruction of Bilateral Lungs, Open Approach
+0B5M3Z3	1	Destruction of Bilateral Lungs using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0B5M3ZZ	1	Destruction of Bilateral Lungs, Percutaneous Approach
+0B5M4Z3	1	Destruction of Bilateral Lungs using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0B5M4ZZ	1	Destruction of Bilateral Lungs, Percutaneous Endoscopic Approach
+0B5M7ZZ	1	Destruction of Bilateral Lungs, Via Natural or Artificial Opening
+0B5M8ZZ	1	Destruction of Bilateral Lungs, Via Natural or Artificial Opening Endoscopic
+0B5N0ZZ	1	Destruction of Right Pleura, Open Approach
+0B5N3ZZ	1	Destruction of Right Pleura, Percutaneous Approach
+0B5N4ZZ	1	Destruction of Right Pleura, Percutaneous Endoscopic Approach
+0B5P0ZZ	1	Destruction of Left Pleura, Open Approach
+0B5P3ZZ	1	Destruction of Left Pleura, Percutaneous Approach
+0B5P4ZZ	1	Destruction of Left Pleura, Percutaneous Endoscopic Approach
+0B5T0ZZ	1	Destruction of Diaphragm, Open Approach
+0B5T3ZZ	1	Destruction of Diaphragm, Percutaneous Approach
+0B5T4ZZ	1	Destruction of Diaphragm, Percutaneous Endoscopic Approach
+0B7	0	Respiratory System, Dilation
+0B710DZ	1	Dilation of Trachea with Intraluminal Device, Open Approach
+0B710ZZ	1	Dilation of Trachea, Open Approach
+0B713DZ	1	Dilation of Trachea with Intraluminal Device, Percutaneous Approach
+0B713ZZ	1	Dilation of Trachea, Percutaneous Approach
+0B714DZ	1	Dilation of Trachea with Intraluminal Device, Percutaneous Endoscopic Approach
+0B714ZZ	1	Dilation of Trachea, Percutaneous Endoscopic Approach
+0B717DZ	1	Dilation of Trachea with Intraluminal Device, Via Natural or Artificial Opening
+0B717ZZ	1	Dilation of Trachea, Via Natural or Artificial Opening
+0B718DZ	1	Dilation of Trachea with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B718ZZ	1	Dilation of Trachea, Via Natural or Artificial Opening Endoscopic
+0B720DZ	1	Dilation of Carina with Intraluminal Device, Open Approach
+0B720ZZ	1	Dilation of Carina, Open Approach
+0B723DZ	1	Dilation of Carina with Intraluminal Device, Percutaneous Approach
+0B723ZZ	1	Dilation of Carina, Percutaneous Approach
+0B724DZ	1	Dilation of Carina with Intraluminal Device, Percutaneous Endoscopic Approach
+0B724ZZ	1	Dilation of Carina, Percutaneous Endoscopic Approach
+0B727DZ	1	Dilation of Carina with Intraluminal Device, Via Natural or Artificial Opening
+0B727ZZ	1	Dilation of Carina, Via Natural or Artificial Opening
+0B728DZ	1	Dilation of Carina with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B728ZZ	1	Dilation of Carina, Via Natural or Artificial Opening Endoscopic
+0B730DZ	1	Dilation of Right Main Bronchus with Intraluminal Device, Open Approach
+0B730ZZ	1	Dilation of Right Main Bronchus, Open Approach
+0B733DZ	1	Dilation of Right Main Bronchus with Intraluminal Device, Percutaneous Approach
+0B733ZZ	1	Dilation of Right Main Bronchus, Percutaneous Approach
+0B734DZ	1	Dilation of Right Main Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0B734ZZ	1	Dilation of Right Main Bronchus, Percutaneous Endoscopic Approach
+0B737DZ	1	Dilation of Right Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0B737ZZ	1	Dilation of Right Main Bronchus, Via Natural or Artificial Opening
+0B738DZ	1	Dilation of Right Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B738ZZ	1	Dilation of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0B740DZ	1	Dilation of Right Upper Lobe Bronchus with Intraluminal Device, Open Approach
+0B740ZZ	1	Dilation of Right Upper Lobe Bronchus, Open Approach
+0B743DZ	1	Dilation of Right Upper Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0B743ZZ	1	Dilation of Right Upper Lobe Bronchus, Percutaneous Approach
+0B744DZ	1	Dilation of Right Upper Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0B744ZZ	1	Dilation of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0B747DZ	1	Dilation of Right Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0B747ZZ	1	Dilation of Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0B748DZ	1	Dilation of Right Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B748ZZ	1	Dilation of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B750DZ	1	Dilation of Right Middle Lobe Bronchus with Intraluminal Device, Open Approach
+0B750ZZ	1	Dilation of Right Middle Lobe Bronchus, Open Approach
+0B753DZ	1	Dilation of Right Middle Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0B753ZZ	1	Dilation of Right Middle Lobe Bronchus, Percutaneous Approach
+0B754DZ	1	Dilation of Right Middle Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0B754ZZ	1	Dilation of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0B757DZ	1	Dilation of Right Middle Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0B757ZZ	1	Dilation of Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0B758DZ	1	Dilation of Right Middle Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B758ZZ	1	Dilation of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B760DZ	1	Dilation of Right Lower Lobe Bronchus with Intraluminal Device, Open Approach
+0B760ZZ	1	Dilation of Right Lower Lobe Bronchus, Open Approach
+0B763DZ	1	Dilation of Right Lower Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0B763ZZ	1	Dilation of Right Lower Lobe Bronchus, Percutaneous Approach
+0B764DZ	1	Dilation of Right Lower Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0B764ZZ	1	Dilation of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0B767DZ	1	Dilation of Right Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0B767ZZ	1	Dilation of Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0B768DZ	1	Dilation of Right Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B768ZZ	1	Dilation of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B770DZ	1	Dilation of Left Main Bronchus with Intraluminal Device, Open Approach
+0B770ZZ	1	Dilation of Left Main Bronchus, Open Approach
+0B773DZ	1	Dilation of Left Main Bronchus with Intraluminal Device, Percutaneous Approach
+0B773ZZ	1	Dilation of Left Main Bronchus, Percutaneous Approach
+0B774DZ	1	Dilation of Left Main Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0B774ZZ	1	Dilation of Left Main Bronchus, Percutaneous Endoscopic Approach
+0B777DZ	1	Dilation of Left Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0B777ZZ	1	Dilation of Left Main Bronchus, Via Natural or Artificial Opening
+0B778DZ	1	Dilation of Left Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B778ZZ	1	Dilation of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0B780DZ	1	Dilation of Left Upper Lobe Bronchus with Intraluminal Device, Open Approach
+0B780ZZ	1	Dilation of Left Upper Lobe Bronchus, Open Approach
+0B783DZ	1	Dilation of Left Upper Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0B783ZZ	1	Dilation of Left Upper Lobe Bronchus, Percutaneous Approach
+0B784DZ	1	Dilation of Left Upper Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0B784ZZ	1	Dilation of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0B787DZ	1	Dilation of Left Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0B787ZZ	1	Dilation of Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0B788DZ	1	Dilation of Left Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B788ZZ	1	Dilation of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B790DZ	1	Dilation of Lingula Bronchus with Intraluminal Device, Open Approach
+0B790ZZ	1	Dilation of Lingula Bronchus, Open Approach
+0B793DZ	1	Dilation of Lingula Bronchus with Intraluminal Device, Percutaneous Approach
+0B793ZZ	1	Dilation of Lingula Bronchus, Percutaneous Approach
+0B794DZ	1	Dilation of Lingula Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0B794ZZ	1	Dilation of Lingula Bronchus, Percutaneous Endoscopic Approach
+0B797DZ	1	Dilation of Lingula Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0B797ZZ	1	Dilation of Lingula Bronchus, Via Natural or Artificial Opening
+0B798DZ	1	Dilation of Lingula Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B798ZZ	1	Dilation of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0B7B0DZ	1	Dilation of Left Lower Lobe Bronchus with Intraluminal Device, Open Approach
+0B7B0ZZ	1	Dilation of Left Lower Lobe Bronchus, Open Approach
+0B7B3DZ	1	Dilation of Left Lower Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0B7B3ZZ	1	Dilation of Left Lower Lobe Bronchus, Percutaneous Approach
+0B7B4DZ	1	Dilation of Left Lower Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0B7B4ZZ	1	Dilation of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0B7B7DZ	1	Dilation of Left Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0B7B7ZZ	1	Dilation of Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0B7B8DZ	1	Dilation of Left Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0B7B8ZZ	1	Dilation of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9	0	Respiratory System, Drainage
+0B9100Z	1	Drainage of Trachea with Drainage Device, Open Approach
+0B910ZX	1	Drainage of Trachea, Open Approach, Diagnostic
+0B910ZZ	1	Drainage of Trachea, Open Approach
+0B9130Z	1	Drainage of Trachea with Drainage Device, Percutaneous Approach
+0B913ZX	1	Drainage of Trachea, Percutaneous Approach, Diagnostic
+0B913ZZ	1	Drainage of Trachea, Percutaneous Approach
+0B9140Z	1	Drainage of Trachea with Drainage Device, Percutaneous Endoscopic Approach
+0B914ZX	1	Drainage of Trachea, Percutaneous Endoscopic Approach, Diagnostic
+0B914ZZ	1	Drainage of Trachea, Percutaneous Endoscopic Approach
+0B9170Z	1	Drainage of Trachea with Drainage Device, Via Natural or Artificial Opening
+0B917ZX	1	Drainage of Trachea, Via Natural or Artificial Opening, Diagnostic
+0B917ZZ	1	Drainage of Trachea, Via Natural or Artificial Opening
+0B9180Z	1	Drainage of Trachea with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B918ZX	1	Drainage of Trachea, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B918ZZ	1	Drainage of Trachea, Via Natural or Artificial Opening Endoscopic
+0B9200Z	1	Drainage of Carina with Drainage Device, Open Approach
+0B920ZX	1	Drainage of Carina, Open Approach, Diagnostic
+0B920ZZ	1	Drainage of Carina, Open Approach
+0B9230Z	1	Drainage of Carina with Drainage Device, Percutaneous Approach
+0B923ZX	1	Drainage of Carina, Percutaneous Approach, Diagnostic
+0B923ZZ	1	Drainage of Carina, Percutaneous Approach
+0B9240Z	1	Drainage of Carina with Drainage Device, Percutaneous Endoscopic Approach
+0B924ZX	1	Drainage of Carina, Percutaneous Endoscopic Approach, Diagnostic
+0B924ZZ	1	Drainage of Carina, Percutaneous Endoscopic Approach
+0B9270Z	1	Drainage of Carina with Drainage Device, Via Natural or Artificial Opening
+0B927ZX	1	Drainage of Carina, Via Natural or Artificial Opening, Diagnostic
+0B927ZZ	1	Drainage of Carina, Via Natural or Artificial Opening
+0B9280Z	1	Drainage of Carina with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B928ZX	1	Drainage of Carina, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B928ZZ	1	Drainage of Carina, Via Natural or Artificial Opening Endoscopic
+0B9300Z	1	Drainage of Right Main Bronchus with Drainage Device, Open Approach
+0B930ZX	1	Drainage of Right Main Bronchus, Open Approach, Diagnostic
+0B930ZZ	1	Drainage of Right Main Bronchus, Open Approach
+0B9330Z	1	Drainage of Right Main Bronchus with Drainage Device, Percutaneous Approach
+0B933ZX	1	Drainage of Right Main Bronchus, Percutaneous Approach, Diagnostic
+0B933ZZ	1	Drainage of Right Main Bronchus, Percutaneous Approach
+0B9340Z	1	Drainage of Right Main Bronchus with Drainage Device, Percutaneous Endoscopic Approach
+0B934ZX	1	Drainage of Right Main Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0B934ZZ	1	Drainage of Right Main Bronchus, Percutaneous Endoscopic Approach
+0B9370Z	1	Drainage of Right Main Bronchus with Drainage Device, Via Natural or Artificial Opening
+0B937ZX	1	Drainage of Right Main Bronchus, Via Natural or Artificial Opening, Diagnostic
+0B937ZZ	1	Drainage of Right Main Bronchus, Via Natural or Artificial Opening
+0B9380Z	1	Drainage of Right Main Bronchus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B938ZX	1	Drainage of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B938ZZ	1	Drainage of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9400Z	1	Drainage of Right Upper Lobe Bronchus with Drainage Device, Open Approach
+0B940ZX	1	Drainage of Right Upper Lobe Bronchus, Open Approach, Diagnostic
+0B940ZZ	1	Drainage of Right Upper Lobe Bronchus, Open Approach
+0B9430Z	1	Drainage of Right Upper Lobe Bronchus with Drainage Device, Percutaneous Approach
+0B943ZX	1	Drainage of Right Upper Lobe Bronchus, Percutaneous Approach, Diagnostic
+0B943ZZ	1	Drainage of Right Upper Lobe Bronchus, Percutaneous Approach
+0B9440Z	1	Drainage of Right Upper Lobe Bronchus with Drainage Device, Percutaneous Endoscopic Approach
+0B944ZX	1	Drainage of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0B944ZZ	1	Drainage of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0B9470Z	1	Drainage of Right Upper Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening
+0B947ZX	1	Drainage of Right Upper Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0B947ZZ	1	Drainage of Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0B9480Z	1	Drainage of Right Upper Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B948ZX	1	Drainage of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B948ZZ	1	Drainage of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9500Z	1	Drainage of Right Middle Lobe Bronchus with Drainage Device, Open Approach
+0B950ZX	1	Drainage of Right Middle Lobe Bronchus, Open Approach, Diagnostic
+0B950ZZ	1	Drainage of Right Middle Lobe Bronchus, Open Approach
+0B9530Z	1	Drainage of Right Middle Lobe Bronchus with Drainage Device, Percutaneous Approach
+0B953ZX	1	Drainage of Right Middle Lobe Bronchus, Percutaneous Approach, Diagnostic
+0B953ZZ	1	Drainage of Right Middle Lobe Bronchus, Percutaneous Approach
+0B9540Z	1	Drainage of Right Middle Lobe Bronchus with Drainage Device, Percutaneous Endoscopic Approach
+0B954ZX	1	Drainage of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0B954ZZ	1	Drainage of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0B9570Z	1	Drainage of Right Middle Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening
+0B957ZX	1	Drainage of Right Middle Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0B957ZZ	1	Drainage of Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0B9580Z	1	Drainage of Right Middle Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B958ZX	1	Drainage of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B958ZZ	1	Drainage of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9600Z	1	Drainage of Right Lower Lobe Bronchus with Drainage Device, Open Approach
+0B960ZX	1	Drainage of Right Lower Lobe Bronchus, Open Approach, Diagnostic
+0B960ZZ	1	Drainage of Right Lower Lobe Bronchus, Open Approach
+0B9630Z	1	Drainage of Right Lower Lobe Bronchus with Drainage Device, Percutaneous Approach
+0B963ZX	1	Drainage of Right Lower Lobe Bronchus, Percutaneous Approach, Diagnostic
+0B963ZZ	1	Drainage of Right Lower Lobe Bronchus, Percutaneous Approach
+0B9640Z	1	Drainage of Right Lower Lobe Bronchus with Drainage Device, Percutaneous Endoscopic Approach
+0B964ZX	1	Drainage of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0B964ZZ	1	Drainage of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0B9670Z	1	Drainage of Right Lower Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening
+0B967ZX	1	Drainage of Right Lower Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0B967ZZ	1	Drainage of Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0B9680Z	1	Drainage of Right Lower Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B968ZX	1	Drainage of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B968ZZ	1	Drainage of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9700Z	1	Drainage of Left Main Bronchus with Drainage Device, Open Approach
+0B970ZX	1	Drainage of Left Main Bronchus, Open Approach, Diagnostic
+0B970ZZ	1	Drainage of Left Main Bronchus, Open Approach
+0B9730Z	1	Drainage of Left Main Bronchus with Drainage Device, Percutaneous Approach
+0B973ZX	1	Drainage of Left Main Bronchus, Percutaneous Approach, Diagnostic
+0B973ZZ	1	Drainage of Left Main Bronchus, Percutaneous Approach
+0B9740Z	1	Drainage of Left Main Bronchus with Drainage Device, Percutaneous Endoscopic Approach
+0B974ZX	1	Drainage of Left Main Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0B974ZZ	1	Drainage of Left Main Bronchus, Percutaneous Endoscopic Approach
+0B9770Z	1	Drainage of Left Main Bronchus with Drainage Device, Via Natural or Artificial Opening
+0B977ZX	1	Drainage of Left Main Bronchus, Via Natural or Artificial Opening, Diagnostic
+0B977ZZ	1	Drainage of Left Main Bronchus, Via Natural or Artificial Opening
+0B9780Z	1	Drainage of Left Main Bronchus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B978ZX	1	Drainage of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B978ZZ	1	Drainage of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9800Z	1	Drainage of Left Upper Lobe Bronchus with Drainage Device, Open Approach
+0B980ZX	1	Drainage of Left Upper Lobe Bronchus, Open Approach, Diagnostic
+0B980ZZ	1	Drainage of Left Upper Lobe Bronchus, Open Approach
+0B9830Z	1	Drainage of Left Upper Lobe Bronchus with Drainage Device, Percutaneous Approach
+0B983ZX	1	Drainage of Left Upper Lobe Bronchus, Percutaneous Approach, Diagnostic
+0B983ZZ	1	Drainage of Left Upper Lobe Bronchus, Percutaneous Approach
+0B9840Z	1	Drainage of Left Upper Lobe Bronchus with Drainage Device, Percutaneous Endoscopic Approach
+0B984ZX	1	Drainage of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0B984ZZ	1	Drainage of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0B9870Z	1	Drainage of Left Upper Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening
+0B987ZX	1	Drainage of Left Upper Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0B987ZZ	1	Drainage of Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0B9880Z	1	Drainage of Left Upper Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B988ZX	1	Drainage of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B988ZZ	1	Drainage of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9900Z	1	Drainage of Lingula Bronchus with Drainage Device, Open Approach
+0B990ZX	1	Drainage of Lingula Bronchus, Open Approach, Diagnostic
+0B990ZZ	1	Drainage of Lingula Bronchus, Open Approach
+0B9930Z	1	Drainage of Lingula Bronchus with Drainage Device, Percutaneous Approach
+0B993ZX	1	Drainage of Lingula Bronchus, Percutaneous Approach, Diagnostic
+0B993ZZ	1	Drainage of Lingula Bronchus, Percutaneous Approach
+0B9940Z	1	Drainage of Lingula Bronchus with Drainage Device, Percutaneous Endoscopic Approach
+0B994ZX	1	Drainage of Lingula Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0B994ZZ	1	Drainage of Lingula Bronchus, Percutaneous Endoscopic Approach
+0B9970Z	1	Drainage of Lingula Bronchus with Drainage Device, Via Natural or Artificial Opening
+0B997ZX	1	Drainage of Lingula Bronchus, Via Natural or Artificial Opening, Diagnostic
+0B997ZZ	1	Drainage of Lingula Bronchus, Via Natural or Artificial Opening
+0B9980Z	1	Drainage of Lingula Bronchus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B998ZX	1	Drainage of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B998ZZ	1	Drainage of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9B00Z	1	Drainage of Left Lower Lobe Bronchus with Drainage Device, Open Approach
+0B9B0ZX	1	Drainage of Left Lower Lobe Bronchus, Open Approach, Diagnostic
+0B9B0ZZ	1	Drainage of Left Lower Lobe Bronchus, Open Approach
+0B9B30Z	1	Drainage of Left Lower Lobe Bronchus with Drainage Device, Percutaneous Approach
+0B9B3ZX	1	Drainage of Left Lower Lobe Bronchus, Percutaneous Approach, Diagnostic
+0B9B3ZZ	1	Drainage of Left Lower Lobe Bronchus, Percutaneous Approach
+0B9B40Z	1	Drainage of Left Lower Lobe Bronchus with Drainage Device, Percutaneous Endoscopic Approach
+0B9B4ZX	1	Drainage of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0B9B4ZZ	1	Drainage of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0B9B70Z	1	Drainage of Left Lower Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening
+0B9B7ZX	1	Drainage of Left Lower Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0B9B7ZZ	1	Drainage of Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0B9B80Z	1	Drainage of Left Lower Lobe Bronchus with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9B8ZX	1	Drainage of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9B8ZZ	1	Drainage of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0B9C00Z	1	Drainage of Right Upper Lung Lobe with Drainage Device, Open Approach
+0B9C0ZX	1	Drainage of Right Upper Lung Lobe, Open Approach, Diagnostic
+0B9C0ZZ	1	Drainage of Right Upper Lung Lobe, Open Approach
+0B9C30Z	1	Drainage of Right Upper Lung Lobe with Drainage Device, Percutaneous Approach
+0B9C3ZX	1	Drainage of Right Upper Lung Lobe, Percutaneous Approach, Diagnostic
+0B9C3ZZ	1	Drainage of Right Upper Lung Lobe, Percutaneous Approach
+0B9C40Z	1	Drainage of Right Upper Lung Lobe with Drainage Device, Percutaneous Endoscopic Approach
+0B9C4ZX	1	Drainage of Right Upper Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0B9C4ZZ	1	Drainage of Right Upper Lung Lobe, Percutaneous Endoscopic Approach
+0B9C70Z	1	Drainage of Right Upper Lung Lobe with Drainage Device, Via Natural or Artificial Opening
+0B9C7ZX	1	Drainage of Right Upper Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0B9C7ZZ	1	Drainage of Right Upper Lung Lobe, Via Natural or Artificial Opening
+0B9C80Z	1	Drainage of Right Upper Lung Lobe with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9C8ZX	1	Drainage of Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9C8ZZ	1	Drainage of Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B9D00Z	1	Drainage of Right Middle Lung Lobe with Drainage Device, Open Approach
+0B9D0ZX	1	Drainage of Right Middle Lung Lobe, Open Approach, Diagnostic
+0B9D0ZZ	1	Drainage of Right Middle Lung Lobe, Open Approach
+0B9D30Z	1	Drainage of Right Middle Lung Lobe with Drainage Device, Percutaneous Approach
+0B9D3ZX	1	Drainage of Right Middle Lung Lobe, Percutaneous Approach, Diagnostic
+0B9D3ZZ	1	Drainage of Right Middle Lung Lobe, Percutaneous Approach
+0B9D40Z	1	Drainage of Right Middle Lung Lobe with Drainage Device, Percutaneous Endoscopic Approach
+0B9D4ZX	1	Drainage of Right Middle Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0B9D4ZZ	1	Drainage of Right Middle Lung Lobe, Percutaneous Endoscopic Approach
+0B9D70Z	1	Drainage of Right Middle Lung Lobe with Drainage Device, Via Natural or Artificial Opening
+0B9D7ZX	1	Drainage of Right Middle Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0B9D7ZZ	1	Drainage of Right Middle Lung Lobe, Via Natural or Artificial Opening
+0B9D80Z	1	Drainage of Right Middle Lung Lobe with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9D8ZX	1	Drainage of Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9D8ZZ	1	Drainage of Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B9F00Z	1	Drainage of Right Lower Lung Lobe with Drainage Device, Open Approach
+0B9F0ZX	1	Drainage of Right Lower Lung Lobe, Open Approach, Diagnostic
+0B9F0ZZ	1	Drainage of Right Lower Lung Lobe, Open Approach
+0B9F30Z	1	Drainage of Right Lower Lung Lobe with Drainage Device, Percutaneous Approach
+0B9F3ZX	1	Drainage of Right Lower Lung Lobe, Percutaneous Approach, Diagnostic
+0B9F3ZZ	1	Drainage of Right Lower Lung Lobe, Percutaneous Approach
+0B9F40Z	1	Drainage of Right Lower Lung Lobe with Drainage Device, Percutaneous Endoscopic Approach
+0B9F4ZX	1	Drainage of Right Lower Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0B9F4ZZ	1	Drainage of Right Lower Lung Lobe, Percutaneous Endoscopic Approach
+0B9F70Z	1	Drainage of Right Lower Lung Lobe with Drainage Device, Via Natural or Artificial Opening
+0B9F7ZX	1	Drainage of Right Lower Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0B9F7ZZ	1	Drainage of Right Lower Lung Lobe, Via Natural or Artificial Opening
+0B9F80Z	1	Drainage of Right Lower Lung Lobe with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9F8ZX	1	Drainage of Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9F8ZZ	1	Drainage of Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B9G00Z	1	Drainage of Left Upper Lung Lobe with Drainage Device, Open Approach
+0B9G0ZX	1	Drainage of Left Upper Lung Lobe, Open Approach, Diagnostic
+0B9G0ZZ	1	Drainage of Left Upper Lung Lobe, Open Approach
+0B9G30Z	1	Drainage of Left Upper Lung Lobe with Drainage Device, Percutaneous Approach
+0B9G3ZX	1	Drainage of Left Upper Lung Lobe, Percutaneous Approach, Diagnostic
+0B9G3ZZ	1	Drainage of Left Upper Lung Lobe, Percutaneous Approach
+0B9G40Z	1	Drainage of Left Upper Lung Lobe with Drainage Device, Percutaneous Endoscopic Approach
+0B9G4ZX	1	Drainage of Left Upper Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0B9G4ZZ	1	Drainage of Left Upper Lung Lobe, Percutaneous Endoscopic Approach
+0B9G70Z	1	Drainage of Left Upper Lung Lobe with Drainage Device, Via Natural or Artificial Opening
+0B9G7ZX	1	Drainage of Left Upper Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0B9G7ZZ	1	Drainage of Left Upper Lung Lobe, Via Natural or Artificial Opening
+0B9G80Z	1	Drainage of Left Upper Lung Lobe with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9G8ZX	1	Drainage of Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9G8ZZ	1	Drainage of Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B9H00Z	1	Drainage of Lung Lingula with Drainage Device, Open Approach
+0B9H0ZX	1	Drainage of Lung Lingula, Open Approach, Diagnostic
+0B9H0ZZ	1	Drainage of Lung Lingula, Open Approach
+0B9H30Z	1	Drainage of Lung Lingula with Drainage Device, Percutaneous Approach
+0B9H3ZX	1	Drainage of Lung Lingula, Percutaneous Approach, Diagnostic
+0B9H3ZZ	1	Drainage of Lung Lingula, Percutaneous Approach
+0B9H40Z	1	Drainage of Lung Lingula with Drainage Device, Percutaneous Endoscopic Approach
+0B9H4ZX	1	Drainage of Lung Lingula, Percutaneous Endoscopic Approach, Diagnostic
+0B9H4ZZ	1	Drainage of Lung Lingula, Percutaneous Endoscopic Approach
+0B9H70Z	1	Drainage of Lung Lingula with Drainage Device, Via Natural or Artificial Opening
+0B9H7ZX	1	Drainage of Lung Lingula, Via Natural or Artificial Opening, Diagnostic
+0B9H7ZZ	1	Drainage of Lung Lingula, Via Natural or Artificial Opening
+0B9H80Z	1	Drainage of Lung Lingula with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9H8ZX	1	Drainage of Lung Lingula, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9H8ZZ	1	Drainage of Lung Lingula, Via Natural or Artificial Opening Endoscopic
+0B9J00Z	1	Drainage of Left Lower Lung Lobe with Drainage Device, Open Approach
+0B9J0ZX	1	Drainage of Left Lower Lung Lobe, Open Approach, Diagnostic
+0B9J0ZZ	1	Drainage of Left Lower Lung Lobe, Open Approach
+0B9J30Z	1	Drainage of Left Lower Lung Lobe with Drainage Device, Percutaneous Approach
+0B9J3ZX	1	Drainage of Left Lower Lung Lobe, Percutaneous Approach, Diagnostic
+0B9J3ZZ	1	Drainage of Left Lower Lung Lobe, Percutaneous Approach
+0B9J40Z	1	Drainage of Left Lower Lung Lobe with Drainage Device, Percutaneous Endoscopic Approach
+0B9J4ZX	1	Drainage of Left Lower Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0B9J4ZZ	1	Drainage of Left Lower Lung Lobe, Percutaneous Endoscopic Approach
+0B9J70Z	1	Drainage of Left Lower Lung Lobe with Drainage Device, Via Natural or Artificial Opening
+0B9J7ZX	1	Drainage of Left Lower Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0B9J7ZZ	1	Drainage of Left Lower Lung Lobe, Via Natural or Artificial Opening
+0B9J80Z	1	Drainage of Left Lower Lung Lobe with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9J8ZX	1	Drainage of Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9J8ZZ	1	Drainage of Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0B9K00Z	1	Drainage of Right Lung with Drainage Device, Open Approach
+0B9K0ZX	1	Drainage of Right Lung, Open Approach, Diagnostic
+0B9K0ZZ	1	Drainage of Right Lung, Open Approach
+0B9K30Z	1	Drainage of Right Lung with Drainage Device, Percutaneous Approach
+0B9K3ZX	1	Drainage of Right Lung, Percutaneous Approach, Diagnostic
+0B9K3ZZ	1	Drainage of Right Lung, Percutaneous Approach
+0B9K40Z	1	Drainage of Right Lung with Drainage Device, Percutaneous Endoscopic Approach
+0B9K4ZX	1	Drainage of Right Lung, Percutaneous Endoscopic Approach, Diagnostic
+0B9K4ZZ	1	Drainage of Right Lung, Percutaneous Endoscopic Approach
+0B9K70Z	1	Drainage of Right Lung with Drainage Device, Via Natural or Artificial Opening
+0B9K7ZX	1	Drainage of Right Lung, Via Natural or Artificial Opening, Diagnostic
+0B9K7ZZ	1	Drainage of Right Lung, Via Natural or Artificial Opening
+0B9K80Z	1	Drainage of Right Lung with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9K8ZX	1	Drainage of Right Lung, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9K8ZZ	1	Drainage of Right Lung, Via Natural or Artificial Opening Endoscopic
+0B9L00Z	1	Drainage of Left Lung with Drainage Device, Open Approach
+0B9L0ZX	1	Drainage of Left Lung, Open Approach, Diagnostic
+0B9L0ZZ	1	Drainage of Left Lung, Open Approach
+0B9L30Z	1	Drainage of Left Lung with Drainage Device, Percutaneous Approach
+0B9L3ZX	1	Drainage of Left Lung, Percutaneous Approach, Diagnostic
+0B9L3ZZ	1	Drainage of Left Lung, Percutaneous Approach
+0B9L40Z	1	Drainage of Left Lung with Drainage Device, Percutaneous Endoscopic Approach
+0B9L4ZX	1	Drainage of Left Lung, Percutaneous Endoscopic Approach, Diagnostic
+0B9L4ZZ	1	Drainage of Left Lung, Percutaneous Endoscopic Approach
+0B9L70Z	1	Drainage of Left Lung with Drainage Device, Via Natural or Artificial Opening
+0B9L7ZX	1	Drainage of Left Lung, Via Natural or Artificial Opening, Diagnostic
+0B9L7ZZ	1	Drainage of Left Lung, Via Natural or Artificial Opening
+0B9L80Z	1	Drainage of Left Lung with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9L8ZX	1	Drainage of Left Lung, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9L8ZZ	1	Drainage of Left Lung, Via Natural or Artificial Opening Endoscopic
+0B9M00Z	1	Drainage of Bilateral Lungs with Drainage Device, Open Approach
+0B9M0ZX	1	Drainage of Bilateral Lungs, Open Approach, Diagnostic
+0B9M0ZZ	1	Drainage of Bilateral Lungs, Open Approach
+0B9M30Z	1	Drainage of Bilateral Lungs with Drainage Device, Percutaneous Approach
+0B9M3ZX	1	Drainage of Bilateral Lungs, Percutaneous Approach, Diagnostic
+0B9M3ZZ	1	Drainage of Bilateral Lungs, Percutaneous Approach
+0B9M40Z	1	Drainage of Bilateral Lungs with Drainage Device, Percutaneous Endoscopic Approach
+0B9M4ZX	1	Drainage of Bilateral Lungs, Percutaneous Endoscopic Approach, Diagnostic
+0B9M4ZZ	1	Drainage of Bilateral Lungs, Percutaneous Endoscopic Approach
+0B9M70Z	1	Drainage of Bilateral Lungs with Drainage Device, Via Natural or Artificial Opening
+0B9M7ZX	1	Drainage of Bilateral Lungs, Via Natural or Artificial Opening, Diagnostic
+0B9M7ZZ	1	Drainage of Bilateral Lungs, Via Natural or Artificial Opening
+0B9M80Z	1	Drainage of Bilateral Lungs with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9M8ZX	1	Drainage of Bilateral Lungs, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9M8ZZ	1	Drainage of Bilateral Lungs, Via Natural or Artificial Opening Endoscopic
+0B9N00Z	1	Drainage of Right Pleura with Drainage Device, Open Approach
+0B9N0ZX	1	Drainage of Right Pleura, Open Approach, Diagnostic
+0B9N0ZZ	1	Drainage of Right Pleura, Open Approach
+0B9N30Z	1	Drainage of Right Pleura with Drainage Device, Percutaneous Approach
+0B9N3ZX	1	Drainage of Right Pleura, Percutaneous Approach, Diagnostic
+0B9N3ZZ	1	Drainage of Right Pleura, Percutaneous Approach
+0B9N40Z	1	Drainage of Right Pleura with Drainage Device, Percutaneous Endoscopic Approach
+0B9N4ZX	1	Drainage of Right Pleura, Percutaneous Endoscopic Approach, Diagnostic
+0B9N4ZZ	1	Drainage of Right Pleura, Percutaneous Endoscopic Approach
+0B9N80Z	1	Drainage of Right Pleura with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9N8ZX	1	Drainage of Right Pleura, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9N8ZZ	1	Drainage of Right Pleura, Via Natural or Artificial Opening Endoscopic
+0B9P00Z	1	Drainage of Left Pleura with Drainage Device, Open Approach
+0B9P0ZX	1	Drainage of Left Pleura, Open Approach, Diagnostic
+0B9P0ZZ	1	Drainage of Left Pleura, Open Approach
+0B9P30Z	1	Drainage of Left Pleura with Drainage Device, Percutaneous Approach
+0B9P3ZX	1	Drainage of Left Pleura, Percutaneous Approach, Diagnostic
+0B9P3ZZ	1	Drainage of Left Pleura, Percutaneous Approach
+0B9P40Z	1	Drainage of Left Pleura with Drainage Device, Percutaneous Endoscopic Approach
+0B9P4ZX	1	Drainage of Left Pleura, Percutaneous Endoscopic Approach, Diagnostic
+0B9P4ZZ	1	Drainage of Left Pleura, Percutaneous Endoscopic Approach
+0B9P80Z	1	Drainage of Left Pleura with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0B9P8ZX	1	Drainage of Left Pleura, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0B9P8ZZ	1	Drainage of Left Pleura, Via Natural or Artificial Opening Endoscopic
+0B9T00Z	1	Drainage of Diaphragm with Drainage Device, Open Approach
+0B9T0ZX	1	Drainage of Diaphragm, Open Approach, Diagnostic
+0B9T0ZZ	1	Drainage of Diaphragm, Open Approach
+0B9T30Z	1	Drainage of Diaphragm with Drainage Device, Percutaneous Approach
+0B9T3ZX	1	Drainage of Diaphragm, Percutaneous Approach, Diagnostic
+0B9T3ZZ	1	Drainage of Diaphragm, Percutaneous Approach
+0B9T40Z	1	Drainage of Diaphragm with Drainage Device, Percutaneous Endoscopic Approach
+0B9T4ZX	1	Drainage of Diaphragm, Percutaneous Endoscopic Approach, Diagnostic
+0B9T4ZZ	1	Drainage of Diaphragm, Percutaneous Endoscopic Approach
+0BB	0	Respiratory System, Excision
+0BB10ZX	1	Excision of Trachea, Open Approach, Diagnostic
+0BB10ZZ	1	Excision of Trachea, Open Approach
+0BB13ZX	1	Excision of Trachea, Percutaneous Approach, Diagnostic
+0BB13ZZ	1	Excision of Trachea, Percutaneous Approach
+0BB14ZX	1	Excision of Trachea, Percutaneous Endoscopic Approach, Diagnostic
+0BB14ZZ	1	Excision of Trachea, Percutaneous Endoscopic Approach
+0BB17ZX	1	Excision of Trachea, Via Natural or Artificial Opening, Diagnostic
+0BB17ZZ	1	Excision of Trachea, Via Natural or Artificial Opening
+0BB18ZX	1	Excision of Trachea, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB18ZZ	1	Excision of Trachea, Via Natural or Artificial Opening Endoscopic
+0BB20ZX	1	Excision of Carina, Open Approach, Diagnostic
+0BB20ZZ	1	Excision of Carina, Open Approach
+0BB23ZX	1	Excision of Carina, Percutaneous Approach, Diagnostic
+0BB23ZZ	1	Excision of Carina, Percutaneous Approach
+0BB24ZX	1	Excision of Carina, Percutaneous Endoscopic Approach, Diagnostic
+0BB24ZZ	1	Excision of Carina, Percutaneous Endoscopic Approach
+0BB27ZX	1	Excision of Carina, Via Natural or Artificial Opening, Diagnostic
+0BB27ZZ	1	Excision of Carina, Via Natural or Artificial Opening
+0BB28ZX	1	Excision of Carina, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB28ZZ	1	Excision of Carina, Via Natural or Artificial Opening Endoscopic
+0BB30ZX	1	Excision of Right Main Bronchus, Open Approach, Diagnostic
+0BB30ZZ	1	Excision of Right Main Bronchus, Open Approach
+0BB33ZX	1	Excision of Right Main Bronchus, Percutaneous Approach, Diagnostic
+0BB33ZZ	1	Excision of Right Main Bronchus, Percutaneous Approach
+0BB34ZX	1	Excision of Right Main Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BB34ZZ	1	Excision of Right Main Bronchus, Percutaneous Endoscopic Approach
+0BB37ZX	1	Excision of Right Main Bronchus, Via Natural or Artificial Opening, Diagnostic
+0BB37ZZ	1	Excision of Right Main Bronchus, Via Natural or Artificial Opening
+0BB38ZX	1	Excision of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB38ZZ	1	Excision of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BB40ZX	1	Excision of Right Upper Lobe Bronchus, Open Approach, Diagnostic
+0BB40ZZ	1	Excision of Right Upper Lobe Bronchus, Open Approach
+0BB43ZX	1	Excision of Right Upper Lobe Bronchus, Percutaneous Approach, Diagnostic
+0BB43ZZ	1	Excision of Right Upper Lobe Bronchus, Percutaneous Approach
+0BB44ZX	1	Excision of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BB44ZZ	1	Excision of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BB47ZX	1	Excision of Right Upper Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0BB47ZZ	1	Excision of Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BB48ZX	1	Excision of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB48ZZ	1	Excision of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BB50ZX	1	Excision of Right Middle Lobe Bronchus, Open Approach, Diagnostic
+0BB50ZZ	1	Excision of Right Middle Lobe Bronchus, Open Approach
+0BB53ZX	1	Excision of Right Middle Lobe Bronchus, Percutaneous Approach, Diagnostic
+0BB53ZZ	1	Excision of Right Middle Lobe Bronchus, Percutaneous Approach
+0BB54ZX	1	Excision of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BB54ZZ	1	Excision of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BB57ZX	1	Excision of Right Middle Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0BB57ZZ	1	Excision of Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0BB58ZX	1	Excision of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB58ZZ	1	Excision of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BB60ZX	1	Excision of Right Lower Lobe Bronchus, Open Approach, Diagnostic
+0BB60ZZ	1	Excision of Right Lower Lobe Bronchus, Open Approach
+0BB63ZX	1	Excision of Right Lower Lobe Bronchus, Percutaneous Approach, Diagnostic
+0BB63ZZ	1	Excision of Right Lower Lobe Bronchus, Percutaneous Approach
+0BB64ZX	1	Excision of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BB64ZZ	1	Excision of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BB67ZX	1	Excision of Right Lower Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0BB67ZZ	1	Excision of Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BB68ZX	1	Excision of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB68ZZ	1	Excision of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BB70ZX	1	Excision of Left Main Bronchus, Open Approach, Diagnostic
+0BB70ZZ	1	Excision of Left Main Bronchus, Open Approach
+0BB73ZX	1	Excision of Left Main Bronchus, Percutaneous Approach, Diagnostic
+0BB73ZZ	1	Excision of Left Main Bronchus, Percutaneous Approach
+0BB74ZX	1	Excision of Left Main Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BB74ZZ	1	Excision of Left Main Bronchus, Percutaneous Endoscopic Approach
+0BB77ZX	1	Excision of Left Main Bronchus, Via Natural or Artificial Opening, Diagnostic
+0BB77ZZ	1	Excision of Left Main Bronchus, Via Natural or Artificial Opening
+0BB78ZX	1	Excision of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB78ZZ	1	Excision of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BB80ZX	1	Excision of Left Upper Lobe Bronchus, Open Approach, Diagnostic
+0BB80ZZ	1	Excision of Left Upper Lobe Bronchus, Open Approach
+0BB83ZX	1	Excision of Left Upper Lobe Bronchus, Percutaneous Approach, Diagnostic
+0BB83ZZ	1	Excision of Left Upper Lobe Bronchus, Percutaneous Approach
+0BB84ZX	1	Excision of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BB84ZZ	1	Excision of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BB87ZX	1	Excision of Left Upper Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0BB87ZZ	1	Excision of Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BB88ZX	1	Excision of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB88ZZ	1	Excision of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BB90ZX	1	Excision of Lingula Bronchus, Open Approach, Diagnostic
+0BB90ZZ	1	Excision of Lingula Bronchus, Open Approach
+0BB93ZX	1	Excision of Lingula Bronchus, Percutaneous Approach, Diagnostic
+0BB93ZZ	1	Excision of Lingula Bronchus, Percutaneous Approach
+0BB94ZX	1	Excision of Lingula Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BB94ZZ	1	Excision of Lingula Bronchus, Percutaneous Endoscopic Approach
+0BB97ZX	1	Excision of Lingula Bronchus, Via Natural or Artificial Opening, Diagnostic
+0BB97ZZ	1	Excision of Lingula Bronchus, Via Natural or Artificial Opening
+0BB98ZX	1	Excision of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BB98ZZ	1	Excision of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0BBB0ZX	1	Excision of Left Lower Lobe Bronchus, Open Approach, Diagnostic
+0BBB0ZZ	1	Excision of Left Lower Lobe Bronchus, Open Approach
+0BBB3ZX	1	Excision of Left Lower Lobe Bronchus, Percutaneous Approach, Diagnostic
+0BBB3ZZ	1	Excision of Left Lower Lobe Bronchus, Percutaneous Approach
+0BBB4ZX	1	Excision of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BBB4ZZ	1	Excision of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BBB7ZX	1	Excision of Left Lower Lobe Bronchus, Via Natural or Artificial Opening, Diagnostic
+0BBB7ZZ	1	Excision of Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BBB8ZX	1	Excision of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBB8ZZ	1	Excision of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BBC0ZX	1	Excision of Right Upper Lung Lobe, Open Approach, Diagnostic
+0BBC0ZZ	1	Excision of Right Upper Lung Lobe, Open Approach
+0BBC3ZX	1	Excision of Right Upper Lung Lobe, Percutaneous Approach, Diagnostic
+0BBC3ZZ	1	Excision of Right Upper Lung Lobe, Percutaneous Approach
+0BBC4ZX	1	Excision of Right Upper Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BBC4ZZ	1	Excision of Right Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BBC7ZX	1	Excision of Right Upper Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0BBC7ZZ	1	Excision of Right Upper Lung Lobe, Via Natural or Artificial Opening
+0BBC8ZX	1	Excision of Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBC8ZZ	1	Excision of Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BBD0ZX	1	Excision of Right Middle Lung Lobe, Open Approach, Diagnostic
+0BBD0ZZ	1	Excision of Right Middle Lung Lobe, Open Approach
+0BBD3ZX	1	Excision of Right Middle Lung Lobe, Percutaneous Approach, Diagnostic
+0BBD3ZZ	1	Excision of Right Middle Lung Lobe, Percutaneous Approach
+0BBD4ZX	1	Excision of Right Middle Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BBD4ZZ	1	Excision of Right Middle Lung Lobe, Percutaneous Endoscopic Approach
+0BBD7ZX	1	Excision of Right Middle Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0BBD7ZZ	1	Excision of Right Middle Lung Lobe, Via Natural or Artificial Opening
+0BBD8ZX	1	Excision of Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBD8ZZ	1	Excision of Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BBF0ZX	1	Excision of Right Lower Lung Lobe, Open Approach, Diagnostic
+0BBF0ZZ	1	Excision of Right Lower Lung Lobe, Open Approach
+0BBF3ZX	1	Excision of Right Lower Lung Lobe, Percutaneous Approach, Diagnostic
+0BBF3ZZ	1	Excision of Right Lower Lung Lobe, Percutaneous Approach
+0BBF4ZX	1	Excision of Right Lower Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BBF4ZZ	1	Excision of Right Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BBF7ZX	1	Excision of Right Lower Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0BBF7ZZ	1	Excision of Right Lower Lung Lobe, Via Natural or Artificial Opening
+0BBF8ZX	1	Excision of Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBF8ZZ	1	Excision of Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BBG0ZX	1	Excision of Left Upper Lung Lobe, Open Approach, Diagnostic
+0BBG0ZZ	1	Excision of Left Upper Lung Lobe, Open Approach
+0BBG3ZX	1	Excision of Left Upper Lung Lobe, Percutaneous Approach, Diagnostic
+0BBG3ZZ	1	Excision of Left Upper Lung Lobe, Percutaneous Approach
+0BBG4ZX	1	Excision of Left Upper Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BBG4ZZ	1	Excision of Left Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BBG7ZX	1	Excision of Left Upper Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0BBG7ZZ	1	Excision of Left Upper Lung Lobe, Via Natural or Artificial Opening
+0BBG8ZX	1	Excision of Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBG8ZZ	1	Excision of Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BBH0ZX	1	Excision of Lung Lingula, Open Approach, Diagnostic
+0BBH0ZZ	1	Excision of Lung Lingula, Open Approach
+0BBH3ZX	1	Excision of Lung Lingula, Percutaneous Approach, Diagnostic
+0BBH3ZZ	1	Excision of Lung Lingula, Percutaneous Approach
+0BBH4ZX	1	Excision of Lung Lingula, Percutaneous Endoscopic Approach, Diagnostic
+0BBH4ZZ	1	Excision of Lung Lingula, Percutaneous Endoscopic Approach
+0BBH7ZX	1	Excision of Lung Lingula, Via Natural or Artificial Opening, Diagnostic
+0BBH7ZZ	1	Excision of Lung Lingula, Via Natural or Artificial Opening
+0BBH8ZX	1	Excision of Lung Lingula, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBH8ZZ	1	Excision of Lung Lingula, Via Natural or Artificial Opening Endoscopic
+0BBJ0ZX	1	Excision of Left Lower Lung Lobe, Open Approach, Diagnostic
+0BBJ0ZZ	1	Excision of Left Lower Lung Lobe, Open Approach
+0BBJ3ZX	1	Excision of Left Lower Lung Lobe, Percutaneous Approach, Diagnostic
+0BBJ3ZZ	1	Excision of Left Lower Lung Lobe, Percutaneous Approach
+0BBJ4ZX	1	Excision of Left Lower Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BBJ4ZZ	1	Excision of Left Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BBJ7ZX	1	Excision of Left Lower Lung Lobe, Via Natural or Artificial Opening, Diagnostic
+0BBJ7ZZ	1	Excision of Left Lower Lung Lobe, Via Natural or Artificial Opening
+0BBJ8ZX	1	Excision of Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBJ8ZZ	1	Excision of Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BBK0ZX	1	Excision of Right Lung, Open Approach, Diagnostic
+0BBK0ZZ	1	Excision of Right Lung, Open Approach
+0BBK3ZX	1	Excision of Right Lung, Percutaneous Approach, Diagnostic
+0BBK3ZZ	1	Excision of Right Lung, Percutaneous Approach
+0BBK4ZX	1	Excision of Right Lung, Percutaneous Endoscopic Approach, Diagnostic
+0BBK4ZZ	1	Excision of Right Lung, Percutaneous Endoscopic Approach
+0BBK7ZX	1	Excision of Right Lung, Via Natural or Artificial Opening, Diagnostic
+0BBK7ZZ	1	Excision of Right Lung, Via Natural or Artificial Opening
+0BBK8ZX	1	Excision of Right Lung, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBK8ZZ	1	Excision of Right Lung, Via Natural or Artificial Opening Endoscopic
+0BBL0ZX	1	Excision of Left Lung, Open Approach, Diagnostic
+0BBL0ZZ	1	Excision of Left Lung, Open Approach
+0BBL3ZX	1	Excision of Left Lung, Percutaneous Approach, Diagnostic
+0BBL3ZZ	1	Excision of Left Lung, Percutaneous Approach
+0BBL4ZX	1	Excision of Left Lung, Percutaneous Endoscopic Approach, Diagnostic
+0BBL4ZZ	1	Excision of Left Lung, Percutaneous Endoscopic Approach
+0BBL7ZX	1	Excision of Left Lung, Via Natural or Artificial Opening, Diagnostic
+0BBL7ZZ	1	Excision of Left Lung, Via Natural or Artificial Opening
+0BBL8ZX	1	Excision of Left Lung, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBL8ZZ	1	Excision of Left Lung, Via Natural or Artificial Opening Endoscopic
+0BBM0ZX	1	Excision of Bilateral Lungs, Open Approach, Diagnostic
+0BBM0ZZ	1	Excision of Bilateral Lungs, Open Approach
+0BBM3ZX	1	Excision of Bilateral Lungs, Percutaneous Approach, Diagnostic
+0BBM3ZZ	1	Excision of Bilateral Lungs, Percutaneous Approach
+0BBM4ZX	1	Excision of Bilateral Lungs, Percutaneous Endoscopic Approach, Diagnostic
+0BBM4ZZ	1	Excision of Bilateral Lungs, Percutaneous Endoscopic Approach
+0BBM7ZX	1	Excision of Bilateral Lungs, Via Natural or Artificial Opening, Diagnostic
+0BBM7ZZ	1	Excision of Bilateral Lungs, Via Natural or Artificial Opening
+0BBM8ZX	1	Excision of Bilateral Lungs, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBM8ZZ	1	Excision of Bilateral Lungs, Via Natural or Artificial Opening Endoscopic
+0BBN0ZX	1	Excision of Right Pleura, Open Approach, Diagnostic
+0BBN0ZZ	1	Excision of Right Pleura, Open Approach
+0BBN3ZX	1	Excision of Right Pleura, Percutaneous Approach, Diagnostic
+0BBN3ZZ	1	Excision of Right Pleura, Percutaneous Approach
+0BBN4ZX	1	Excision of Right Pleura, Percutaneous Endoscopic Approach, Diagnostic
+0BBN4ZZ	1	Excision of Right Pleura, Percutaneous Endoscopic Approach
+0BBN8ZX	1	Excision of Right Pleura, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBN8ZZ	1	Excision of Right Pleura, Via Natural or Artificial Opening Endoscopic
+0BBP0ZX	1	Excision of Left Pleura, Open Approach, Diagnostic
+0BBP0ZZ	1	Excision of Left Pleura, Open Approach
+0BBP3ZX	1	Excision of Left Pleura, Percutaneous Approach, Diagnostic
+0BBP3ZZ	1	Excision of Left Pleura, Percutaneous Approach
+0BBP4ZX	1	Excision of Left Pleura, Percutaneous Endoscopic Approach, Diagnostic
+0BBP4ZZ	1	Excision of Left Pleura, Percutaneous Endoscopic Approach
+0BBP8ZX	1	Excision of Left Pleura, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BBP8ZZ	1	Excision of Left Pleura, Via Natural or Artificial Opening Endoscopic
+0BBT0ZX	1	Excision of Diaphragm, Open Approach, Diagnostic
+0BBT0ZZ	1	Excision of Diaphragm, Open Approach
+0BBT3ZX	1	Excision of Diaphragm, Percutaneous Approach, Diagnostic
+0BBT3ZZ	1	Excision of Diaphragm, Percutaneous Approach
+0BBT4ZX	1	Excision of Diaphragm, Percutaneous Endoscopic Approach, Diagnostic
+0BBT4ZZ	1	Excision of Diaphragm, Percutaneous Endoscopic Approach
+0BC	0	Respiratory System, Extirpation
+0BC10ZZ	1	Extirpation of Matter from Trachea, Open Approach
+0BC13ZZ	1	Extirpation of Matter from Trachea, Percutaneous Approach
+0BC14ZZ	1	Extirpation of Matter from Trachea, Percutaneous Endoscopic Approach
+0BC17ZZ	1	Extirpation of Matter from Trachea, Via Natural or Artificial Opening
+0BC18ZZ	1	Extirpation of Matter from Trachea, Via Natural or Artificial Opening Endoscopic
+0BC20ZZ	1	Extirpation of Matter from Carina, Open Approach
+0BC23ZZ	1	Extirpation of Matter from Carina, Percutaneous Approach
+0BC24ZZ	1	Extirpation of Matter from Carina, Percutaneous Endoscopic Approach
+0BC27ZZ	1	Extirpation of Matter from Carina, Via Natural or Artificial Opening
+0BC28ZZ	1	Extirpation of Matter from Carina, Via Natural or Artificial Opening Endoscopic
+0BC30ZZ	1	Extirpation of Matter from Right Main Bronchus, Open Approach
+0BC33ZZ	1	Extirpation of Matter from Right Main Bronchus, Percutaneous Approach
+0BC34ZZ	1	Extirpation of Matter from Right Main Bronchus, Percutaneous Endoscopic Approach
+0BC37ZZ	1	Extirpation of Matter from Right Main Bronchus, Via Natural or Artificial Opening
+0BC38ZZ	1	Extirpation of Matter from Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BC40ZZ	1	Extirpation of Matter from Right Upper Lobe Bronchus, Open Approach
+0BC43ZZ	1	Extirpation of Matter from Right Upper Lobe Bronchus, Percutaneous Approach
+0BC44ZZ	1	Extirpation of Matter from Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BC47ZZ	1	Extirpation of Matter from Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BC48ZZ	1	Extirpation of Matter from Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BC50ZZ	1	Extirpation of Matter from Right Middle Lobe Bronchus, Open Approach
+0BC53ZZ	1	Extirpation of Matter from Right Middle Lobe Bronchus, Percutaneous Approach
+0BC54ZZ	1	Extirpation of Matter from Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BC57ZZ	1	Extirpation of Matter from Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0BC58ZZ	1	Extirpation of Matter from Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BC60ZZ	1	Extirpation of Matter from Right Lower Lobe Bronchus, Open Approach
+0BC63ZZ	1	Extirpation of Matter from Right Lower Lobe Bronchus, Percutaneous Approach
+0BC64ZZ	1	Extirpation of Matter from Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BC67ZZ	1	Extirpation of Matter from Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BC68ZZ	1	Extirpation of Matter from Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BC70ZZ	1	Extirpation of Matter from Left Main Bronchus, Open Approach
+0BC73ZZ	1	Extirpation of Matter from Left Main Bronchus, Percutaneous Approach
+0BC74ZZ	1	Extirpation of Matter from Left Main Bronchus, Percutaneous Endoscopic Approach
+0BC77ZZ	1	Extirpation of Matter from Left Main Bronchus, Via Natural or Artificial Opening
+0BC78ZZ	1	Extirpation of Matter from Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BC80ZZ	1	Extirpation of Matter from Left Upper Lobe Bronchus, Open Approach
+0BC83ZZ	1	Extirpation of Matter from Left Upper Lobe Bronchus, Percutaneous Approach
+0BC84ZZ	1	Extirpation of Matter from Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BC87ZZ	1	Extirpation of Matter from Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BC88ZZ	1	Extirpation of Matter from Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BC90ZZ	1	Extirpation of Matter from Lingula Bronchus, Open Approach
+0BC93ZZ	1	Extirpation of Matter from Lingula Bronchus, Percutaneous Approach
+0BC94ZZ	1	Extirpation of Matter from Lingula Bronchus, Percutaneous Endoscopic Approach
+0BC97ZZ	1	Extirpation of Matter from Lingula Bronchus, Via Natural or Artificial Opening
+0BC98ZZ	1	Extirpation of Matter from Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0BCB0ZZ	1	Extirpation of Matter from Left Lower Lobe Bronchus, Open Approach
+0BCB3ZZ	1	Extirpation of Matter from Left Lower Lobe Bronchus, Percutaneous Approach
+0BCB4ZZ	1	Extirpation of Matter from Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BCB7ZZ	1	Extirpation of Matter from Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BCB8ZZ	1	Extirpation of Matter from Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BCC0ZZ	1	Extirpation of Matter from Right Upper Lung Lobe, Open Approach
+0BCC3ZZ	1	Extirpation of Matter from Right Upper Lung Lobe, Percutaneous Approach
+0BCC4ZZ	1	Extirpation of Matter from Right Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BCC7ZZ	1	Extirpation of Matter from Right Upper Lung Lobe, Via Natural or Artificial Opening
+0BCC8ZZ	1	Extirpation of Matter from Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BCD0ZZ	1	Extirpation of Matter from Right Middle Lung Lobe, Open Approach
+0BCD3ZZ	1	Extirpation of Matter from Right Middle Lung Lobe, Percutaneous Approach
+0BCD4ZZ	1	Extirpation of Matter from Right Middle Lung Lobe, Percutaneous Endoscopic Approach
+0BCD7ZZ	1	Extirpation of Matter from Right Middle Lung Lobe, Via Natural or Artificial Opening
+0BCD8ZZ	1	Extirpation of Matter from Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BCF0ZZ	1	Extirpation of Matter from Right Lower Lung Lobe, Open Approach
+0BCF3ZZ	1	Extirpation of Matter from Right Lower Lung Lobe, Percutaneous Approach
+0BCF4ZZ	1	Extirpation of Matter from Right Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BCF7ZZ	1	Extirpation of Matter from Right Lower Lung Lobe, Via Natural or Artificial Opening
+0BCF8ZZ	1	Extirpation of Matter from Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BCG0ZZ	1	Extirpation of Matter from Left Upper Lung Lobe, Open Approach
+0BCG3ZZ	1	Extirpation of Matter from Left Upper Lung Lobe, Percutaneous Approach
+0BCG4ZZ	1	Extirpation of Matter from Left Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BCG7ZZ	1	Extirpation of Matter from Left Upper Lung Lobe, Via Natural or Artificial Opening
+0BCG8ZZ	1	Extirpation of Matter from Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BCH0ZZ	1	Extirpation of Matter from Lung Lingula, Open Approach
+0BCH3ZZ	1	Extirpation of Matter from Lung Lingula, Percutaneous Approach
+0BCH4ZZ	1	Extirpation of Matter from Lung Lingula, Percutaneous Endoscopic Approach
+0BCH7ZZ	1	Extirpation of Matter from Lung Lingula, Via Natural or Artificial Opening
+0BCH8ZZ	1	Extirpation of Matter from Lung Lingula, Via Natural or Artificial Opening Endoscopic
+0BCJ0ZZ	1	Extirpation of Matter from Left Lower Lung Lobe, Open Approach
+0BCJ3ZZ	1	Extirpation of Matter from Left Lower Lung Lobe, Percutaneous Approach
+0BCJ4ZZ	1	Extirpation of Matter from Left Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BCJ7ZZ	1	Extirpation of Matter from Left Lower Lung Lobe, Via Natural or Artificial Opening
+0BCJ8ZZ	1	Extirpation of Matter from Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BCK0ZZ	1	Extirpation of Matter from Right Lung, Open Approach
+0BCK3ZZ	1	Extirpation of Matter from Right Lung, Percutaneous Approach
+0BCK4ZZ	1	Extirpation of Matter from Right Lung, Percutaneous Endoscopic Approach
+0BCK7ZZ	1	Extirpation of Matter from Right Lung, Via Natural or Artificial Opening
+0BCK8ZZ	1	Extirpation of Matter from Right Lung, Via Natural or Artificial Opening Endoscopic
+0BCL0ZZ	1	Extirpation of Matter from Left Lung, Open Approach
+0BCL3ZZ	1	Extirpation of Matter from Left Lung, Percutaneous Approach
+0BCL4ZZ	1	Extirpation of Matter from Left Lung, Percutaneous Endoscopic Approach
+0BCL7ZZ	1	Extirpation of Matter from Left Lung, Via Natural or Artificial Opening
+0BCL8ZZ	1	Extirpation of Matter from Left Lung, Via Natural or Artificial Opening Endoscopic
+0BCM0ZZ	1	Extirpation of Matter from Bilateral Lungs, Open Approach
+0BCM3ZZ	1	Extirpation of Matter from Bilateral Lungs, Percutaneous Approach
+0BCM4ZZ	1	Extirpation of Matter from Bilateral Lungs, Percutaneous Endoscopic Approach
+0BCM7ZZ	1	Extirpation of Matter from Bilateral Lungs, Via Natural or Artificial Opening
+0BCM8ZZ	1	Extirpation of Matter from Bilateral Lungs, Via Natural or Artificial Opening Endoscopic
+0BCN0ZZ	1	Extirpation of Matter from Right Pleura, Open Approach
+0BCN3ZZ	1	Extirpation of Matter from Right Pleura, Percutaneous Approach
+0BCN4ZZ	1	Extirpation of Matter from Right Pleura, Percutaneous Endoscopic Approach
+0BCP0ZZ	1	Extirpation of Matter from Left Pleura, Open Approach
+0BCP3ZZ	1	Extirpation of Matter from Left Pleura, Percutaneous Approach
+0BCP4ZZ	1	Extirpation of Matter from Left Pleura, Percutaneous Endoscopic Approach
+0BCT0ZZ	1	Extirpation of Matter from Diaphragm, Open Approach
+0BCT3ZZ	1	Extirpation of Matter from Diaphragm, Percutaneous Approach
+0BCT4ZZ	1	Extirpation of Matter from Diaphragm, Percutaneous Endoscopic Approach
+0BD	0	Respiratory System, Extraction
+0BD14ZX	1	Extraction of Trachea, Percutaneous Endoscopic Approach, Diagnostic
+0BD18ZX	1	Extraction of Trachea, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BD24ZX	1	Extraction of Carina, Percutaneous Endoscopic Approach, Diagnostic
+0BD28ZX	1	Extraction of Carina, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BD34ZX	1	Extraction of Right Main Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BD38ZX	1	Extraction of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BD44ZX	1	Extraction of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BD48ZX	1	Extraction of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BD54ZX	1	Extraction of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BD58ZX	1	Extraction of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BD64ZX	1	Extraction of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BD68ZX	1	Extraction of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BD74ZX	1	Extraction of Left Main Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BD78ZX	1	Extraction of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BD84ZX	1	Extraction of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BD88ZX	1	Extraction of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BD94ZX	1	Extraction of Lingula Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BD98ZX	1	Extraction of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDB4ZX	1	Extraction of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach, Diagnostic
+0BDB8ZX	1	Extraction of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDC4ZX	1	Extraction of Right Upper Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BDC8ZX	1	Extraction of Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDD4ZX	1	Extraction of Right Middle Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BDD8ZX	1	Extraction of Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDF4ZX	1	Extraction of Right Lower Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BDF8ZX	1	Extraction of Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDG4ZX	1	Extraction of Left Upper Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BDG8ZX	1	Extraction of Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDH4ZX	1	Extraction of Lung Lingula, Percutaneous Endoscopic Approach, Diagnostic
+0BDH8ZX	1	Extraction of Lung Lingula, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDJ4ZX	1	Extraction of Left Lower Lung Lobe, Percutaneous Endoscopic Approach, Diagnostic
+0BDJ8ZX	1	Extraction of Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDK4ZX	1	Extraction of Right Lung, Percutaneous Endoscopic Approach, Diagnostic
+0BDK8ZX	1	Extraction of Right Lung, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDL4ZX	1	Extraction of Left Lung, Percutaneous Endoscopic Approach, Diagnostic
+0BDL8ZX	1	Extraction of Left Lung, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDM4ZX	1	Extraction of Bilateral Lungs, Percutaneous Endoscopic Approach, Diagnostic
+0BDM8ZX	1	Extraction of Bilateral Lungs, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0BDN0ZX	1	Extraction of Right Pleura, Open Approach, Diagnostic
+0BDN0ZZ	1	Extraction of Right Pleura, Open Approach
+0BDN3ZX	1	Extraction of Right Pleura, Percutaneous Approach, Diagnostic
+0BDN3ZZ	1	Extraction of Right Pleura, Percutaneous Approach
+0BDN4ZX	1	Extraction of Right Pleura, Percutaneous Endoscopic Approach, Diagnostic
+0BDN4ZZ	1	Extraction of Right Pleura, Percutaneous Endoscopic Approach
+0BDP0ZX	1	Extraction of Left Pleura, Open Approach, Diagnostic
+0BDP0ZZ	1	Extraction of Left Pleura, Open Approach
+0BDP3ZX	1	Extraction of Left Pleura, Percutaneous Approach, Diagnostic
+0BDP3ZZ	1	Extraction of Left Pleura, Percutaneous Approach
+0BDP4ZX	1	Extraction of Left Pleura, Percutaneous Endoscopic Approach, Diagnostic
+0BDP4ZZ	1	Extraction of Left Pleura, Percutaneous Endoscopic Approach
+0BF	0	Respiratory System, Fragmentation
+0BF10ZZ	1	Fragmentation in Trachea, Open Approach
+0BF13ZZ	1	Fragmentation in Trachea, Percutaneous Approach
+0BF14ZZ	1	Fragmentation in Trachea, Percutaneous Endoscopic Approach
+0BF17ZZ	1	Fragmentation in Trachea, Via Natural or Artificial Opening
+0BF18ZZ	1	Fragmentation in Trachea, Via Natural or Artificial Opening Endoscopic
+0BF1XZZ	1	Fragmentation in Trachea, External Approach
+0BF20ZZ	1	Fragmentation in Carina, Open Approach
+0BF23ZZ	1	Fragmentation in Carina, Percutaneous Approach
+0BF24ZZ	1	Fragmentation in Carina, Percutaneous Endoscopic Approach
+0BF27ZZ	1	Fragmentation in Carina, Via Natural or Artificial Opening
+0BF28ZZ	1	Fragmentation in Carina, Via Natural or Artificial Opening Endoscopic
+0BF2XZZ	1	Fragmentation in Carina, External Approach
+0BF30ZZ	1	Fragmentation in Right Main Bronchus, Open Approach
+0BF33ZZ	1	Fragmentation in Right Main Bronchus, Percutaneous Approach
+0BF34ZZ	1	Fragmentation in Right Main Bronchus, Percutaneous Endoscopic Approach
+0BF37ZZ	1	Fragmentation in Right Main Bronchus, Via Natural or Artificial Opening
+0BF38ZZ	1	Fragmentation in Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BF3XZZ	1	Fragmentation in Right Main Bronchus, External Approach
+0BF40ZZ	1	Fragmentation in Right Upper Lobe Bronchus, Open Approach
+0BF43ZZ	1	Fragmentation in Right Upper Lobe Bronchus, Percutaneous Approach
+0BF44ZZ	1	Fragmentation in Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BF47ZZ	1	Fragmentation in Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BF48ZZ	1	Fragmentation in Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BF4XZZ	1	Fragmentation in Right Upper Lobe Bronchus, External Approach
+0BF50ZZ	1	Fragmentation in Right Middle Lobe Bronchus, Open Approach
+0BF53ZZ	1	Fragmentation in Right Middle Lobe Bronchus, Percutaneous Approach
+0BF54ZZ	1	Fragmentation in Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BF57ZZ	1	Fragmentation in Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0BF58ZZ	1	Fragmentation in Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BF5XZZ	1	Fragmentation in Right Middle Lobe Bronchus, External Approach
+0BF60ZZ	1	Fragmentation in Right Lower Lobe Bronchus, Open Approach
+0BF63ZZ	1	Fragmentation in Right Lower Lobe Bronchus, Percutaneous Approach
+0BF64ZZ	1	Fragmentation in Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BF67ZZ	1	Fragmentation in Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BF68ZZ	1	Fragmentation in Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BF6XZZ	1	Fragmentation in Right Lower Lobe Bronchus, External Approach
+0BF70ZZ	1	Fragmentation in Left Main Bronchus, Open Approach
+0BF73ZZ	1	Fragmentation in Left Main Bronchus, Percutaneous Approach
+0BF74ZZ	1	Fragmentation in Left Main Bronchus, Percutaneous Endoscopic Approach
+0BF77ZZ	1	Fragmentation in Left Main Bronchus, Via Natural or Artificial Opening
+0BF78ZZ	1	Fragmentation in Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BF7XZZ	1	Fragmentation in Left Main Bronchus, External Approach
+0BF80ZZ	1	Fragmentation in Left Upper Lobe Bronchus, Open Approach
+0BF83ZZ	1	Fragmentation in Left Upper Lobe Bronchus, Percutaneous Approach
+0BF84ZZ	1	Fragmentation in Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BF87ZZ	1	Fragmentation in Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BF88ZZ	1	Fragmentation in Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BF8XZZ	1	Fragmentation in Left Upper Lobe Bronchus, External Approach
+0BF90ZZ	1	Fragmentation in Lingula Bronchus, Open Approach
+0BF93ZZ	1	Fragmentation in Lingula Bronchus, Percutaneous Approach
+0BF94ZZ	1	Fragmentation in Lingula Bronchus, Percutaneous Endoscopic Approach
+0BF97ZZ	1	Fragmentation in Lingula Bronchus, Via Natural or Artificial Opening
+0BF98ZZ	1	Fragmentation in Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0BF9XZZ	1	Fragmentation in Lingula Bronchus, External Approach
+0BFB0ZZ	1	Fragmentation in Left Lower Lobe Bronchus, Open Approach
+0BFB3ZZ	1	Fragmentation in Left Lower Lobe Bronchus, Percutaneous Approach
+0BFB4ZZ	1	Fragmentation in Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BFB7ZZ	1	Fragmentation in Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BFB8ZZ	1	Fragmentation in Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BFBXZZ	1	Fragmentation in Left Lower Lobe Bronchus, External Approach
+0BH	0	Respiratory System, Insertion
+0BH001Z	1	Insertion of Radioactive Element into Tracheobronchial Tree, Open Approach
+0BH002Z	1	Insertion of Monitoring Device into Tracheobronchial Tree, Open Approach
+0BH003Z	1	Insertion of Infusion Device into Tracheobronchial Tree, Open Approach
+0BH00DZ	1	Insertion of Intraluminal Device into Tracheobronchial Tree, Open Approach
+0BH00YZ	1	Insertion of Other Device into Tracheobronchial Tree, Open Approach
+0BH031Z	1	Insertion of Radioactive Element into Tracheobronchial Tree, Percutaneous Approach
+0BH032Z	1	Insertion of Monitoring Device into Tracheobronchial Tree, Percutaneous Approach
+0BH033Z	1	Insertion of Infusion Device into Tracheobronchial Tree, Percutaneous Approach
+0BH03DZ	1	Insertion of Intraluminal Device into Tracheobronchial Tree, Percutaneous Approach
+0BH03YZ	1	Insertion of Other Device into Tracheobronchial Tree, Percutaneous Approach
+0BH041Z	1	Insertion of Radioactive Element into Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BH042Z	1	Insertion of Monitoring Device into Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BH043Z	1	Insertion of Infusion Device into Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BH04DZ	1	Insertion of Intraluminal Device into Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BH04YZ	1	Insertion of Other Device into Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BH071Z	1	Insertion of Radioactive Element into Tracheobronchial Tree, Via Natural or Artificial Opening
+0BH072Z	1	Insertion of Monitoring Device into Tracheobronchial Tree, Via Natural or Artificial Opening
+0BH073Z	1	Insertion of Infusion Device into Tracheobronchial Tree, Via Natural or Artificial Opening
+0BH07DZ	1	Insertion of Intraluminal Device into Tracheobronchial Tree, Via Natural or Artificial Opening
+0BH07YZ	1	Insertion of Other Device into Tracheobronchial Tree, Via Natural or Artificial Opening
+0BH081Z	1	Insertion of Radioactive Element into Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BH082Z	1	Insertion of Monitoring Device into Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BH083Z	1	Insertion of Infusion Device into Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BH08DZ	1	Insertion of Intraluminal Device into Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BH08YZ	1	Insertion of Other Device into Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BH102Z	1	Insertion of Monitoring Device into Trachea, Open Approach
+0BH10DZ	1	Insertion of Intraluminal Device into Trachea, Open Approach
+0BH10YZ	1	Insertion of Other Device into Trachea, Open Approach
+0BH13DZ	1	Insertion of Intraluminal Device into Trachea, Percutaneous Approach
+0BH13EZ	1	Insertion of Endotracheal Airway into Trachea, Percutaneous Approach
+0BH13YZ	1	Insertion of Other Device into Trachea, Percutaneous Approach
+0BH14DZ	1	Insertion of Intraluminal Device into Trachea, Percutaneous Endoscopic Approach
+0BH14YZ	1	Insertion of Other Device into Trachea, Percutaneous Endoscopic Approach
+0BH172Z	1	Insertion of Monitoring Device into Trachea, Via Natural or Artificial Opening
+0BH17DZ	1	Insertion of Intraluminal Device into Trachea, Via Natural or Artificial Opening
+0BH17EZ	1	Insertion of Endotracheal Airway into Trachea, Via Natural or Artificial Opening
+0BH17YZ	1	Insertion of Other Device into Trachea, Via Natural or Artificial Opening
+0BH182Z	1	Insertion of Monitoring Device into Trachea, Via Natural or Artificial Opening Endoscopic
+0BH18DZ	1	Insertion of Intraluminal Device into Trachea, Via Natural or Artificial Opening Endoscopic
+0BH18EZ	1	Insertion of Endotracheal Airway into Trachea, Via Natural or Artificial Opening Endoscopic
+0BH18YZ	1	Insertion of Other Device into Trachea, Via Natural or Artificial Opening Endoscopic
+0BH30GZ	1	Insertion of Endobronchial Valve into Right Main Bronchus, Open Approach
+0BH33GZ	1	Insertion of Endobronchial Valve into Right Main Bronchus, Percutaneous Approach
+0BH34GZ	1	Insertion of Endobronchial Valve into Right Main Bronchus, Percutaneous Endoscopic Approach
+0BH37GZ	1	Insertion of Endobronchial Valve into Right Main Bronchus, Via Natural or Artificial Opening
+0BH38GZ	1	Insertion of Endobronchial Valve into Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BH40GZ	1	Insertion of Endobronchial Valve into Right Upper Lobe Bronchus, Open Approach
+0BH43GZ	1	Insertion of Endobronchial Valve into Right Upper Lobe Bronchus, Percutaneous Approach
+0BH44GZ	1	Insertion of Endobronchial Valve into Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BH47GZ	1	Insertion of Endobronchial Valve into Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BH48GZ	1	Insertion of Endobronchial Valve into Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BH50GZ	1	Insertion of Endobronchial Valve into Right Middle Lobe Bronchus, Open Approach
+0BH53GZ	1	Insertion of Endobronchial Valve into Right Middle Lobe Bronchus, Percutaneous Approach
+0BH54GZ	1	Insertion of Endobronchial Valve into Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BH57GZ	1	Insertion of Endobronchial Valve into Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0BH58GZ	1	Insertion of Endobronchial Valve into Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BH60GZ	1	Insertion of Endobronchial Valve into Right Lower Lobe Bronchus, Open Approach
+0BH63GZ	1	Insertion of Endobronchial Valve into Right Lower Lobe Bronchus, Percutaneous Approach
+0BH64GZ	1	Insertion of Endobronchial Valve into Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BH67GZ	1	Insertion of Endobronchial Valve into Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BH68GZ	1	Insertion of Endobronchial Valve into Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BH70GZ	1	Insertion of Endobronchial Valve into Left Main Bronchus, Open Approach
+0BH73GZ	1	Insertion of Endobronchial Valve into Left Main Bronchus, Percutaneous Approach
+0BH74GZ	1	Insertion of Endobronchial Valve into Left Main Bronchus, Percutaneous Endoscopic Approach
+0BH77GZ	1	Insertion of Endobronchial Valve into Left Main Bronchus, Via Natural or Artificial Opening
+0BH78GZ	1	Insertion of Endobronchial Valve into Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BH80GZ	1	Insertion of Endobronchial Valve into Left Upper Lobe Bronchus, Open Approach
+0BH83GZ	1	Insertion of Endobronchial Valve into Left Upper Lobe Bronchus, Percutaneous Approach
+0BH84GZ	1	Insertion of Endobronchial Valve into Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BH87GZ	1	Insertion of Endobronchial Valve into Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BH88GZ	1	Insertion of Endobronchial Valve into Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BH90GZ	1	Insertion of Endobronchial Valve into Lingula Bronchus, Open Approach
+0BH93GZ	1	Insertion of Endobronchial Valve into Lingula Bronchus, Percutaneous Approach
+0BH94GZ	1	Insertion of Endobronchial Valve into Lingula Bronchus, Percutaneous Endoscopic Approach
+0BH97GZ	1	Insertion of Endobronchial Valve into Lingula Bronchus, Via Natural or Artificial Opening
+0BH98GZ	1	Insertion of Endobronchial Valve into Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0BHB0GZ	1	Insertion of Endobronchial Valve into Left Lower Lobe Bronchus, Open Approach
+0BHB3GZ	1	Insertion of Endobronchial Valve into Left Lower Lobe Bronchus, Percutaneous Approach
+0BHB4GZ	1	Insertion of Endobronchial Valve into Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BHB7GZ	1	Insertion of Endobronchial Valve into Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BHB8GZ	1	Insertion of Endobronchial Valve into Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BHK01Z	1	Insertion of Radioactive Element into Right Lung, Open Approach
+0BHK02Z	1	Insertion of Monitoring Device into Right Lung, Open Approach
+0BHK03Z	1	Insertion of Infusion Device into Right Lung, Open Approach
+0BHK0YZ	1	Insertion of Other Device into Right Lung, Open Approach
+0BHK31Z	1	Insertion of Radioactive Element into Right Lung, Percutaneous Approach
+0BHK32Z	1	Insertion of Monitoring Device into Right Lung, Percutaneous Approach
+0BHK33Z	1	Insertion of Infusion Device into Right Lung, Percutaneous Approach
+0BHK3YZ	1	Insertion of Other Device into Right Lung, Percutaneous Approach
+0BHK41Z	1	Insertion of Radioactive Element into Right Lung, Percutaneous Endoscopic Approach
+0BHK42Z	1	Insertion of Monitoring Device into Right Lung, Percutaneous Endoscopic Approach
+0BHK43Z	1	Insertion of Infusion Device into Right Lung, Percutaneous Endoscopic Approach
+0BHK4YZ	1	Insertion of Other Device into Right Lung, Percutaneous Endoscopic Approach
+0BHK71Z	1	Insertion of Radioactive Element into Right Lung, Via Natural or Artificial Opening
+0BHK72Z	1	Insertion of Monitoring Device into Right Lung, Via Natural or Artificial Opening
+0BHK73Z	1	Insertion of Infusion Device into Right Lung, Via Natural or Artificial Opening
+0BHK7YZ	1	Insertion of Other Device into Right Lung, Via Natural or Artificial Opening
+0BHK81Z	1	Insertion of Radioactive Element into Right Lung, Via Natural or Artificial Opening Endoscopic
+0BHK82Z	1	Insertion of Monitoring Device into Right Lung, Via Natural or Artificial Opening Endoscopic
+0BHK83Z	1	Insertion of Infusion Device into Right Lung, Via Natural or Artificial Opening Endoscopic
+0BHK8YZ	1	Insertion of Other Device into Right Lung, Via Natural or Artificial Opening Endoscopic
+0BHL01Z	1	Insertion of Radioactive Element into Left Lung, Open Approach
+0BHL02Z	1	Insertion of Monitoring Device into Left Lung, Open Approach
+0BHL03Z	1	Insertion of Infusion Device into Left Lung, Open Approach
+0BHL0YZ	1	Insertion of Other Device into Left Lung, Open Approach
+0BHL31Z	1	Insertion of Radioactive Element into Left Lung, Percutaneous Approach
+0BHL32Z	1	Insertion of Monitoring Device into Left Lung, Percutaneous Approach
+0BHL33Z	1	Insertion of Infusion Device into Left Lung, Percutaneous Approach
+0BHL3YZ	1	Insertion of Other Device into Left Lung, Percutaneous Approach
+0BHL41Z	1	Insertion of Radioactive Element into Left Lung, Percutaneous Endoscopic Approach
+0BHL42Z	1	Insertion of Monitoring Device into Left Lung, Percutaneous Endoscopic Approach
+0BHL43Z	1	Insertion of Infusion Device into Left Lung, Percutaneous Endoscopic Approach
+0BHL4YZ	1	Insertion of Other Device into Left Lung, Percutaneous Endoscopic Approach
+0BHL71Z	1	Insertion of Radioactive Element into Left Lung, Via Natural or Artificial Opening
+0BHL72Z	1	Insertion of Monitoring Device into Left Lung, Via Natural or Artificial Opening
+0BHL73Z	1	Insertion of Infusion Device into Left Lung, Via Natural or Artificial Opening
+0BHL7YZ	1	Insertion of Other Device into Left Lung, Via Natural or Artificial Opening
+0BHL81Z	1	Insertion of Radioactive Element into Left Lung, Via Natural or Artificial Opening Endoscopic
+0BHL82Z	1	Insertion of Monitoring Device into Left Lung, Via Natural or Artificial Opening Endoscopic
+0BHL83Z	1	Insertion of Infusion Device into Left Lung, Via Natural or Artificial Opening Endoscopic
+0BHL8YZ	1	Insertion of Other Device into Left Lung, Via Natural or Artificial Opening Endoscopic
+0BHQ0YZ	1	Insertion of Other Device into Pleura, Open Approach
+0BHQ3YZ	1	Insertion of Other Device into Pleura, Percutaneous Approach
+0BHQ4YZ	1	Insertion of Other Device into Pleura, Percutaneous Endoscopic Approach
+0BHQ7YZ	1	Insertion of Other Device into Pleura, Via Natural or Artificial Opening
+0BHQ8YZ	1	Insertion of Other Device into Pleura, Via Natural or Artificial Opening Endoscopic
+0BHT02Z	1	Insertion of Monitoring Device into Diaphragm, Open Approach
+0BHT0MZ	1	Insertion of Diaphragmatic Pacemaker Lead into Diaphragm, Open Approach
+0BHT0YZ	1	Insertion of Other Device into Diaphragm, Open Approach
+0BHT32Z	1	Insertion of Monitoring Device into Diaphragm, Percutaneous Approach
+0BHT3MZ	1	Insertion of Diaphragmatic Pacemaker Lead into Diaphragm, Percutaneous Approach
+0BHT3YZ	1	Insertion of Other Device into Diaphragm, Percutaneous Approach
+0BHT42Z	1	Insertion of Monitoring Device into Diaphragm, Percutaneous Endoscopic Approach
+0BHT4MZ	1	Insertion of Diaphragmatic Pacemaker Lead into Diaphragm, Percutaneous Endoscopic Approach
+0BHT4YZ	1	Insertion of Other Device into Diaphragm, Percutaneous Endoscopic Approach
+0BHT7YZ	1	Insertion of Other Device into Diaphragm, Via Natural or Artificial Opening
+0BHT8YZ	1	Insertion of Other Device into Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BJ	0	Respiratory System, Inspection
+0BJ00ZZ	1	Inspection of Tracheobronchial Tree, Open Approach
+0BJ03ZZ	1	Inspection of Tracheobronchial Tree, Percutaneous Approach
+0BJ04ZZ	1	Inspection of Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BJ07ZZ	1	Inspection of Tracheobronchial Tree, Via Natural or Artificial Opening
+0BJ08ZZ	1	Inspection of Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BJ0XZZ	1	Inspection of Tracheobronchial Tree, External Approach
+0BJ10ZZ	1	Inspection of Trachea, Open Approach
+0BJ13ZZ	1	Inspection of Trachea, Percutaneous Approach
+0BJ14ZZ	1	Inspection of Trachea, Percutaneous Endoscopic Approach
+0BJ17ZZ	1	Inspection of Trachea, Via Natural or Artificial Opening
+0BJ18ZZ	1	Inspection of Trachea, Via Natural or Artificial Opening Endoscopic
+0BJ1XZZ	1	Inspection of Trachea, External Approach
+0BJK0ZZ	1	Inspection of Right Lung, Open Approach
+0BJK3ZZ	1	Inspection of Right Lung, Percutaneous Approach
+0BJK4ZZ	1	Inspection of Right Lung, Percutaneous Endoscopic Approach
+0BJK7ZZ	1	Inspection of Right Lung, Via Natural or Artificial Opening
+0BJK8ZZ	1	Inspection of Right Lung, Via Natural or Artificial Opening Endoscopic
+0BJKXZZ	1	Inspection of Right Lung, External Approach
+0BJL0ZZ	1	Inspection of Left Lung, Open Approach
+0BJL3ZZ	1	Inspection of Left Lung, Percutaneous Approach
+0BJL4ZZ	1	Inspection of Left Lung, Percutaneous Endoscopic Approach
+0BJL7ZZ	1	Inspection of Left Lung, Via Natural or Artificial Opening
+0BJL8ZZ	1	Inspection of Left Lung, Via Natural or Artificial Opening Endoscopic
+0BJLXZZ	1	Inspection of Left Lung, External Approach
+0BJQ0ZZ	1	Inspection of Pleura, Open Approach
+0BJQ3ZZ	1	Inspection of Pleura, Percutaneous Approach
+0BJQ4ZZ	1	Inspection of Pleura, Percutaneous Endoscopic Approach
+0BJQ7ZZ	1	Inspection of Pleura, Via Natural or Artificial Opening
+0BJQ8ZZ	1	Inspection of Pleura, Via Natural or Artificial Opening Endoscopic
+0BJQXZZ	1	Inspection of Pleura, External Approach
+0BJT0ZZ	1	Inspection of Diaphragm, Open Approach
+0BJT3ZZ	1	Inspection of Diaphragm, Percutaneous Approach
+0BJT4ZZ	1	Inspection of Diaphragm, Percutaneous Endoscopic Approach
+0BJT7ZZ	1	Inspection of Diaphragm, Via Natural or Artificial Opening
+0BJT8ZZ	1	Inspection of Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BJTXZZ	1	Inspection of Diaphragm, External Approach
+0BL	0	Respiratory System, Occlusion
+0BL10CZ	1	Occlusion of Trachea with Extraluminal Device, Open Approach
+0BL10DZ	1	Occlusion of Trachea with Intraluminal Device, Open Approach
+0BL10ZZ	1	Occlusion of Trachea, Open Approach
+0BL13CZ	1	Occlusion of Trachea with Extraluminal Device, Percutaneous Approach
+0BL13DZ	1	Occlusion of Trachea with Intraluminal Device, Percutaneous Approach
+0BL13ZZ	1	Occlusion of Trachea, Percutaneous Approach
+0BL14CZ	1	Occlusion of Trachea with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL14DZ	1	Occlusion of Trachea with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL14ZZ	1	Occlusion of Trachea, Percutaneous Endoscopic Approach
+0BL17DZ	1	Occlusion of Trachea with Intraluminal Device, Via Natural or Artificial Opening
+0BL17ZZ	1	Occlusion of Trachea, Via Natural or Artificial Opening
+0BL18DZ	1	Occlusion of Trachea with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL18ZZ	1	Occlusion of Trachea, Via Natural or Artificial Opening Endoscopic
+0BL20CZ	1	Occlusion of Carina with Extraluminal Device, Open Approach
+0BL20DZ	1	Occlusion of Carina with Intraluminal Device, Open Approach
+0BL20ZZ	1	Occlusion of Carina, Open Approach
+0BL23CZ	1	Occlusion of Carina with Extraluminal Device, Percutaneous Approach
+0BL23DZ	1	Occlusion of Carina with Intraluminal Device, Percutaneous Approach
+0BL23ZZ	1	Occlusion of Carina, Percutaneous Approach
+0BL24CZ	1	Occlusion of Carina with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL24DZ	1	Occlusion of Carina with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL24ZZ	1	Occlusion of Carina, Percutaneous Endoscopic Approach
+0BL27DZ	1	Occlusion of Carina with Intraluminal Device, Via Natural or Artificial Opening
+0BL27ZZ	1	Occlusion of Carina, Via Natural or Artificial Opening
+0BL28DZ	1	Occlusion of Carina with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL28ZZ	1	Occlusion of Carina, Via Natural or Artificial Opening Endoscopic
+0BL30CZ	1	Occlusion of Right Main Bronchus with Extraluminal Device, Open Approach
+0BL30DZ	1	Occlusion of Right Main Bronchus with Intraluminal Device, Open Approach
+0BL30ZZ	1	Occlusion of Right Main Bronchus, Open Approach
+0BL33CZ	1	Occlusion of Right Main Bronchus with Extraluminal Device, Percutaneous Approach
+0BL33DZ	1	Occlusion of Right Main Bronchus with Intraluminal Device, Percutaneous Approach
+0BL33ZZ	1	Occlusion of Right Main Bronchus, Percutaneous Approach
+0BL34CZ	1	Occlusion of Right Main Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL34DZ	1	Occlusion of Right Main Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL34ZZ	1	Occlusion of Right Main Bronchus, Percutaneous Endoscopic Approach
+0BL37DZ	1	Occlusion of Right Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BL37ZZ	1	Occlusion of Right Main Bronchus, Via Natural or Artificial Opening
+0BL38DZ	1	Occlusion of Right Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL38ZZ	1	Occlusion of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BL40CZ	1	Occlusion of Right Upper Lobe Bronchus with Extraluminal Device, Open Approach
+0BL40DZ	1	Occlusion of Right Upper Lobe Bronchus with Intraluminal Device, Open Approach
+0BL40ZZ	1	Occlusion of Right Upper Lobe Bronchus, Open Approach
+0BL43CZ	1	Occlusion of Right Upper Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BL43DZ	1	Occlusion of Right Upper Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BL43ZZ	1	Occlusion of Right Upper Lobe Bronchus, Percutaneous Approach
+0BL44CZ	1	Occlusion of Right Upper Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL44DZ	1	Occlusion of Right Upper Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL44ZZ	1	Occlusion of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BL47DZ	1	Occlusion of Right Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BL47ZZ	1	Occlusion of Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BL48DZ	1	Occlusion of Right Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL48ZZ	1	Occlusion of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BL50CZ	1	Occlusion of Right Middle Lobe Bronchus with Extraluminal Device, Open Approach
+0BL50DZ	1	Occlusion of Right Middle Lobe Bronchus with Intraluminal Device, Open Approach
+0BL50ZZ	1	Occlusion of Right Middle Lobe Bronchus, Open Approach
+0BL53CZ	1	Occlusion of Right Middle Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BL53DZ	1	Occlusion of Right Middle Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BL53ZZ	1	Occlusion of Right Middle Lobe Bronchus, Percutaneous Approach
+0BL54CZ	1	Occlusion of Right Middle Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL54DZ	1	Occlusion of Right Middle Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL54ZZ	1	Occlusion of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BL57DZ	1	Occlusion of Right Middle Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BL57ZZ	1	Occlusion of Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0BL58DZ	1	Occlusion of Right Middle Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL58ZZ	1	Occlusion of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BL60CZ	1	Occlusion of Right Lower Lobe Bronchus with Extraluminal Device, Open Approach
+0BL60DZ	1	Occlusion of Right Lower Lobe Bronchus with Intraluminal Device, Open Approach
+0BL60ZZ	1	Occlusion of Right Lower Lobe Bronchus, Open Approach
+0BL63CZ	1	Occlusion of Right Lower Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BL63DZ	1	Occlusion of Right Lower Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BL63ZZ	1	Occlusion of Right Lower Lobe Bronchus, Percutaneous Approach
+0BL64CZ	1	Occlusion of Right Lower Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL64DZ	1	Occlusion of Right Lower Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL64ZZ	1	Occlusion of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BL67DZ	1	Occlusion of Right Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BL67ZZ	1	Occlusion of Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BL68DZ	1	Occlusion of Right Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL68ZZ	1	Occlusion of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BL70CZ	1	Occlusion of Left Main Bronchus with Extraluminal Device, Open Approach
+0BL70DZ	1	Occlusion of Left Main Bronchus with Intraluminal Device, Open Approach
+0BL70ZZ	1	Occlusion of Left Main Bronchus, Open Approach
+0BL73CZ	1	Occlusion of Left Main Bronchus with Extraluminal Device, Percutaneous Approach
+0BL73DZ	1	Occlusion of Left Main Bronchus with Intraluminal Device, Percutaneous Approach
+0BL73ZZ	1	Occlusion of Left Main Bronchus, Percutaneous Approach
+0BL74CZ	1	Occlusion of Left Main Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL74DZ	1	Occlusion of Left Main Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL74ZZ	1	Occlusion of Left Main Bronchus, Percutaneous Endoscopic Approach
+0BL77DZ	1	Occlusion of Left Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BL77ZZ	1	Occlusion of Left Main Bronchus, Via Natural or Artificial Opening
+0BL78DZ	1	Occlusion of Left Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL78ZZ	1	Occlusion of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BL80CZ	1	Occlusion of Left Upper Lobe Bronchus with Extraluminal Device, Open Approach
+0BL80DZ	1	Occlusion of Left Upper Lobe Bronchus with Intraluminal Device, Open Approach
+0BL80ZZ	1	Occlusion of Left Upper Lobe Bronchus, Open Approach
+0BL83CZ	1	Occlusion of Left Upper Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BL83DZ	1	Occlusion of Left Upper Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BL83ZZ	1	Occlusion of Left Upper Lobe Bronchus, Percutaneous Approach
+0BL84CZ	1	Occlusion of Left Upper Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL84DZ	1	Occlusion of Left Upper Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL84ZZ	1	Occlusion of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BL87DZ	1	Occlusion of Left Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BL87ZZ	1	Occlusion of Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BL88DZ	1	Occlusion of Left Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL88ZZ	1	Occlusion of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BL90CZ	1	Occlusion of Lingula Bronchus with Extraluminal Device, Open Approach
+0BL90DZ	1	Occlusion of Lingula Bronchus with Intraluminal Device, Open Approach
+0BL90ZZ	1	Occlusion of Lingula Bronchus, Open Approach
+0BL93CZ	1	Occlusion of Lingula Bronchus with Extraluminal Device, Percutaneous Approach
+0BL93DZ	1	Occlusion of Lingula Bronchus with Intraluminal Device, Percutaneous Approach
+0BL93ZZ	1	Occlusion of Lingula Bronchus, Percutaneous Approach
+0BL94CZ	1	Occlusion of Lingula Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BL94DZ	1	Occlusion of Lingula Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BL94ZZ	1	Occlusion of Lingula Bronchus, Percutaneous Endoscopic Approach
+0BL97DZ	1	Occlusion of Lingula Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BL97ZZ	1	Occlusion of Lingula Bronchus, Via Natural or Artificial Opening
+0BL98DZ	1	Occlusion of Lingula Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BL98ZZ	1	Occlusion of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0BLB0CZ	1	Occlusion of Left Lower Lobe Bronchus with Extraluminal Device, Open Approach
+0BLB0DZ	1	Occlusion of Left Lower Lobe Bronchus with Intraluminal Device, Open Approach
+0BLB0ZZ	1	Occlusion of Left Lower Lobe Bronchus, Open Approach
+0BLB3CZ	1	Occlusion of Left Lower Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BLB3DZ	1	Occlusion of Left Lower Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BLB3ZZ	1	Occlusion of Left Lower Lobe Bronchus, Percutaneous Approach
+0BLB4CZ	1	Occlusion of Left Lower Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BLB4DZ	1	Occlusion of Left Lower Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BLB4ZZ	1	Occlusion of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BLB7DZ	1	Occlusion of Left Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BLB7ZZ	1	Occlusion of Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BLB8DZ	1	Occlusion of Left Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BLB8ZZ	1	Occlusion of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BM	0	Respiratory System, Reattachment
+0BM10ZZ	1	Reattachment of Trachea, Open Approach
+0BM20ZZ	1	Reattachment of Carina, Open Approach
+0BM30ZZ	1	Reattachment of Right Main Bronchus, Open Approach
+0BM40ZZ	1	Reattachment of Right Upper Lobe Bronchus, Open Approach
+0BM50ZZ	1	Reattachment of Right Middle Lobe Bronchus, Open Approach
+0BM60ZZ	1	Reattachment of Right Lower Lobe Bronchus, Open Approach
+0BM70ZZ	1	Reattachment of Left Main Bronchus, Open Approach
+0BM80ZZ	1	Reattachment of Left Upper Lobe Bronchus, Open Approach
+0BM90ZZ	1	Reattachment of Lingula Bronchus, Open Approach
+0BMB0ZZ	1	Reattachment of Left Lower Lobe Bronchus, Open Approach
+0BMC0ZZ	1	Reattachment of Right Upper Lung Lobe, Open Approach
+0BMD0ZZ	1	Reattachment of Right Middle Lung Lobe, Open Approach
+0BMF0ZZ	1	Reattachment of Right Lower Lung Lobe, Open Approach
+0BMG0ZZ	1	Reattachment of Left Upper Lung Lobe, Open Approach
+0BMH0ZZ	1	Reattachment of Lung Lingula, Open Approach
+0BMJ0ZZ	1	Reattachment of Left Lower Lung Lobe, Open Approach
+0BMK0ZZ	1	Reattachment of Right Lung, Open Approach
+0BML0ZZ	1	Reattachment of Left Lung, Open Approach
+0BMT0ZZ	1	Reattachment of Diaphragm, Open Approach
+0BN	0	Respiratory System, Release
+0BN10ZZ	1	Release Trachea, Open Approach
+0BN13ZZ	1	Release Trachea, Percutaneous Approach
+0BN14ZZ	1	Release Trachea, Percutaneous Endoscopic Approach
+0BN17ZZ	1	Release Trachea, Via Natural or Artificial Opening
+0BN18ZZ	1	Release Trachea, Via Natural or Artificial Opening Endoscopic
+0BN20ZZ	1	Release Carina, Open Approach
+0BN23ZZ	1	Release Carina, Percutaneous Approach
+0BN24ZZ	1	Release Carina, Percutaneous Endoscopic Approach
+0BN27ZZ	1	Release Carina, Via Natural or Artificial Opening
+0BN28ZZ	1	Release Carina, Via Natural or Artificial Opening Endoscopic
+0BN30ZZ	1	Release Right Main Bronchus, Open Approach
+0BN33ZZ	1	Release Right Main Bronchus, Percutaneous Approach
+0BN34ZZ	1	Release Right Main Bronchus, Percutaneous Endoscopic Approach
+0BN37ZZ	1	Release Right Main Bronchus, Via Natural or Artificial Opening
+0BN38ZZ	1	Release Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BN40ZZ	1	Release Right Upper Lobe Bronchus, Open Approach
+0BN43ZZ	1	Release Right Upper Lobe Bronchus, Percutaneous Approach
+0BN44ZZ	1	Release Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BN47ZZ	1	Release Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BN48ZZ	1	Release Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BN50ZZ	1	Release Right Middle Lobe Bronchus, Open Approach
+0BN53ZZ	1	Release Right Middle Lobe Bronchus, Percutaneous Approach
+0BN54ZZ	1	Release Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BN57ZZ	1	Release Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0BN58ZZ	1	Release Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BN60ZZ	1	Release Right Lower Lobe Bronchus, Open Approach
+0BN63ZZ	1	Release Right Lower Lobe Bronchus, Percutaneous Approach
+0BN64ZZ	1	Release Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BN67ZZ	1	Release Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BN68ZZ	1	Release Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BN70ZZ	1	Release Left Main Bronchus, Open Approach
+0BN73ZZ	1	Release Left Main Bronchus, Percutaneous Approach
+0BN74ZZ	1	Release Left Main Bronchus, Percutaneous Endoscopic Approach
+0BN77ZZ	1	Release Left Main Bronchus, Via Natural or Artificial Opening
+0BN78ZZ	1	Release Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BN80ZZ	1	Release Left Upper Lobe Bronchus, Open Approach
+0BN83ZZ	1	Release Left Upper Lobe Bronchus, Percutaneous Approach
+0BN84ZZ	1	Release Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BN87ZZ	1	Release Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BN88ZZ	1	Release Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BN90ZZ	1	Release Lingula Bronchus, Open Approach
+0BN93ZZ	1	Release Lingula Bronchus, Percutaneous Approach
+0BN94ZZ	1	Release Lingula Bronchus, Percutaneous Endoscopic Approach
+0BN97ZZ	1	Release Lingula Bronchus, Via Natural or Artificial Opening
+0BN98ZZ	1	Release Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0BNB0ZZ	1	Release Left Lower Lobe Bronchus, Open Approach
+0BNB3ZZ	1	Release Left Lower Lobe Bronchus, Percutaneous Approach
+0BNB4ZZ	1	Release Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BNB7ZZ	1	Release Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BNB8ZZ	1	Release Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BNC0ZZ	1	Release Right Upper Lung Lobe, Open Approach
+0BNC3ZZ	1	Release Right Upper Lung Lobe, Percutaneous Approach
+0BNC4ZZ	1	Release Right Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BNC7ZZ	1	Release Right Upper Lung Lobe, Via Natural or Artificial Opening
+0BNC8ZZ	1	Release Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BND0ZZ	1	Release Right Middle Lung Lobe, Open Approach
+0BND3ZZ	1	Release Right Middle Lung Lobe, Percutaneous Approach
+0BND4ZZ	1	Release Right Middle Lung Lobe, Percutaneous Endoscopic Approach
+0BND7ZZ	1	Release Right Middle Lung Lobe, Via Natural or Artificial Opening
+0BND8ZZ	1	Release Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BNF0ZZ	1	Release Right Lower Lung Lobe, Open Approach
+0BNF3ZZ	1	Release Right Lower Lung Lobe, Percutaneous Approach
+0BNF4ZZ	1	Release Right Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BNF7ZZ	1	Release Right Lower Lung Lobe, Via Natural or Artificial Opening
+0BNF8ZZ	1	Release Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BNG0ZZ	1	Release Left Upper Lung Lobe, Open Approach
+0BNG3ZZ	1	Release Left Upper Lung Lobe, Percutaneous Approach
+0BNG4ZZ	1	Release Left Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BNG7ZZ	1	Release Left Upper Lung Lobe, Via Natural or Artificial Opening
+0BNG8ZZ	1	Release Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BNH0ZZ	1	Release Lung Lingula, Open Approach
+0BNH3ZZ	1	Release Lung Lingula, Percutaneous Approach
+0BNH4ZZ	1	Release Lung Lingula, Percutaneous Endoscopic Approach
+0BNH7ZZ	1	Release Lung Lingula, Via Natural or Artificial Opening
+0BNH8ZZ	1	Release Lung Lingula, Via Natural or Artificial Opening Endoscopic
+0BNJ0ZZ	1	Release Left Lower Lung Lobe, Open Approach
+0BNJ3ZZ	1	Release Left Lower Lung Lobe, Percutaneous Approach
+0BNJ4ZZ	1	Release Left Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BNJ7ZZ	1	Release Left Lower Lung Lobe, Via Natural or Artificial Opening
+0BNJ8ZZ	1	Release Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BNK0ZZ	1	Release Right Lung, Open Approach
+0BNK3ZZ	1	Release Right Lung, Percutaneous Approach
+0BNK4ZZ	1	Release Right Lung, Percutaneous Endoscopic Approach
+0BNK7ZZ	1	Release Right Lung, Via Natural or Artificial Opening
+0BNK8ZZ	1	Release Right Lung, Via Natural or Artificial Opening Endoscopic
+0BNL0ZZ	1	Release Left Lung, Open Approach
+0BNL3ZZ	1	Release Left Lung, Percutaneous Approach
+0BNL4ZZ	1	Release Left Lung, Percutaneous Endoscopic Approach
+0BNL7ZZ	1	Release Left Lung, Via Natural or Artificial Opening
+0BNL8ZZ	1	Release Left Lung, Via Natural or Artificial Opening Endoscopic
+0BNM0ZZ	1	Release Bilateral Lungs, Open Approach
+0BNM3ZZ	1	Release Bilateral Lungs, Percutaneous Approach
+0BNM4ZZ	1	Release Bilateral Lungs, Percutaneous Endoscopic Approach
+0BNM7ZZ	1	Release Bilateral Lungs, Via Natural or Artificial Opening
+0BNM8ZZ	1	Release Bilateral Lungs, Via Natural or Artificial Opening Endoscopic
+0BNN0ZZ	1	Release Right Pleura, Open Approach
+0BNN3ZZ	1	Release Right Pleura, Percutaneous Approach
+0BNN4ZZ	1	Release Right Pleura, Percutaneous Endoscopic Approach
+0BNP0ZZ	1	Release Left Pleura, Open Approach
+0BNP3ZZ	1	Release Left Pleura, Percutaneous Approach
+0BNP4ZZ	1	Release Left Pleura, Percutaneous Endoscopic Approach
+0BNT0ZZ	1	Release Diaphragm, Open Approach
+0BNT3ZZ	1	Release Diaphragm, Percutaneous Approach
+0BNT4ZZ	1	Release Diaphragm, Percutaneous Endoscopic Approach
+0BP	0	Respiratory System, Removal
+0BP000Z	1	Removal of Drainage Device from Tracheobronchial Tree, Open Approach
+0BP001Z	1	Removal of Radioactive Element from Tracheobronchial Tree, Open Approach
+0BP002Z	1	Removal of Monitoring Device from Tracheobronchial Tree, Open Approach
+0BP003Z	1	Removal of Infusion Device from Tracheobronchial Tree, Open Approach
+0BP007Z	1	Removal of Autologous Tissue Substitute from Tracheobronchial Tree, Open Approach
+0BP00CZ	1	Removal of Extraluminal Device from Tracheobronchial Tree, Open Approach
+0BP00DZ	1	Removal of Intraluminal Device from Tracheobronchial Tree, Open Approach
+0BP00JZ	1	Removal of Synthetic Substitute from Tracheobronchial Tree, Open Approach
+0BP00KZ	1	Removal of Nonautologous Tissue Substitute from Tracheobronchial Tree, Open Approach
+0BP00YZ	1	Removal of Other Device from Tracheobronchial Tree, Open Approach
+0BP030Z	1	Removal of Drainage Device from Tracheobronchial Tree, Percutaneous Approach
+0BP031Z	1	Removal of Radioactive Element from Tracheobronchial Tree, Percutaneous Approach
+0BP032Z	1	Removal of Monitoring Device from Tracheobronchial Tree, Percutaneous Approach
+0BP033Z	1	Removal of Infusion Device from Tracheobronchial Tree, Percutaneous Approach
+0BP037Z	1	Removal of Autologous Tissue Substitute from Tracheobronchial Tree, Percutaneous Approach
+0BP03CZ	1	Removal of Extraluminal Device from Tracheobronchial Tree, Percutaneous Approach
+0BP03DZ	1	Removal of Intraluminal Device from Tracheobronchial Tree, Percutaneous Approach
+0BP03JZ	1	Removal of Synthetic Substitute from Tracheobronchial Tree, Percutaneous Approach
+0BP03KZ	1	Removal of Nonautologous Tissue Substitute from Tracheobronchial Tree, Percutaneous Approach
+0BP03YZ	1	Removal of Other Device from Tracheobronchial Tree, Percutaneous Approach
+0BP040Z	1	Removal of Drainage Device from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP041Z	1	Removal of Radioactive Element from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP042Z	1	Removal of Monitoring Device from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP043Z	1	Removal of Infusion Device from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP047Z	1	Removal of Autologous Tissue Substitute from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP04CZ	1	Removal of Extraluminal Device from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP04DZ	1	Removal of Intraluminal Device from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP04JZ	1	Removal of Synthetic Substitute from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP04KZ	1	Removal of Nonautologous Tissue Substitute from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP04YZ	1	Removal of Other Device from Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BP070Z	1	Removal of Drainage Device from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP071Z	1	Removal of Radioactive Element from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP072Z	1	Removal of Monitoring Device from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP073Z	1	Removal of Infusion Device from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP077Z	1	Removal of Autologous Tissue Substitute from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP07CZ	1	Removal of Extraluminal Device from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP07DZ	1	Removal of Intraluminal Device from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP07JZ	1	Removal of Synthetic Substitute from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP07KZ	1	Removal of Nonautologous Tissue Substitute from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP07YZ	1	Removal of Other Device from Tracheobronchial Tree, Via Natural or Artificial Opening
+0BP080Z	1	Removal of Drainage Device from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP081Z	1	Removal of Radioactive Element from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP082Z	1	Removal of Monitoring Device from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP083Z	1	Removal of Infusion Device from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP087Z	1	Removal of Autologous Tissue Substitute from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP08CZ	1	Removal of Extraluminal Device from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP08DZ	1	Removal of Intraluminal Device from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP08JZ	1	Removal of Synthetic Substitute from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP08KZ	1	Removal of Nonautologous Tissue Substitute from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP08YZ	1	Removal of Other Device from Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BP0X0Z	1	Removal of Drainage Device from Tracheobronchial Tree, External Approach
+0BP0X1Z	1	Removal of Radioactive Element from Tracheobronchial Tree, External Approach
+0BP0X2Z	1	Removal of Monitoring Device from Tracheobronchial Tree, External Approach
+0BP0X3Z	1	Removal of Infusion Device from Tracheobronchial Tree, External Approach
+0BP0XDZ	1	Removal of Intraluminal Device from Tracheobronchial Tree, External Approach
+0BP100Z	1	Removal of Drainage Device from Trachea, Open Approach
+0BP102Z	1	Removal of Monitoring Device from Trachea, Open Approach
+0BP107Z	1	Removal of Autologous Tissue Substitute from Trachea, Open Approach
+0BP10CZ	1	Removal of Extraluminal Device from Trachea, Open Approach
+0BP10DZ	1	Removal of Intraluminal Device from Trachea, Open Approach
+0BP10FZ	1	Removal of Tracheostomy Device from Trachea, Open Approach
+0BP10JZ	1	Removal of Synthetic Substitute from Trachea, Open Approach
+0BP10KZ	1	Removal of Nonautologous Tissue Substitute from Trachea, Open Approach
+0BP130Z	1	Removal of Drainage Device from Trachea, Percutaneous Approach
+0BP132Z	1	Removal of Monitoring Device from Trachea, Percutaneous Approach
+0BP137Z	1	Removal of Autologous Tissue Substitute from Trachea, Percutaneous Approach
+0BP13CZ	1	Removal of Extraluminal Device from Trachea, Percutaneous Approach
+0BP13DZ	1	Removal of Intraluminal Device from Trachea, Percutaneous Approach
+0BP13FZ	1	Removal of Tracheostomy Device from Trachea, Percutaneous Approach
+0BP13JZ	1	Removal of Synthetic Substitute from Trachea, Percutaneous Approach
+0BP13KZ	1	Removal of Nonautologous Tissue Substitute from Trachea, Percutaneous Approach
+0BP140Z	1	Removal of Drainage Device from Trachea, Percutaneous Endoscopic Approach
+0BP142Z	1	Removal of Monitoring Device from Trachea, Percutaneous Endoscopic Approach
+0BP147Z	1	Removal of Autologous Tissue Substitute from Trachea, Percutaneous Endoscopic Approach
+0BP14CZ	1	Removal of Extraluminal Device from Trachea, Percutaneous Endoscopic Approach
+0BP14DZ	1	Removal of Intraluminal Device from Trachea, Percutaneous Endoscopic Approach
+0BP14FZ	1	Removal of Tracheostomy Device from Trachea, Percutaneous Endoscopic Approach
+0BP14JZ	1	Removal of Synthetic Substitute from Trachea, Percutaneous Endoscopic Approach
+0BP14KZ	1	Removal of Nonautologous Tissue Substitute from Trachea, Percutaneous Endoscopic Approach
+0BP170Z	1	Removal of Drainage Device from Trachea, Via Natural or Artificial Opening
+0BP172Z	1	Removal of Monitoring Device from Trachea, Via Natural or Artificial Opening
+0BP177Z	1	Removal of Autologous Tissue Substitute from Trachea, Via Natural or Artificial Opening
+0BP17CZ	1	Removal of Extraluminal Device from Trachea, Via Natural or Artificial Opening
+0BP17DZ	1	Removal of Intraluminal Device from Trachea, Via Natural or Artificial Opening
+0BP17FZ	1	Removal of Tracheostomy Device from Trachea, Via Natural or Artificial Opening
+0BP17JZ	1	Removal of Synthetic Substitute from Trachea, Via Natural or Artificial Opening
+0BP17KZ	1	Removal of Nonautologous Tissue Substitute from Trachea, Via Natural or Artificial Opening
+0BP180Z	1	Removal of Drainage Device from Trachea, Via Natural or Artificial Opening Endoscopic
+0BP182Z	1	Removal of Monitoring Device from Trachea, Via Natural or Artificial Opening Endoscopic
+0BP187Z	1	Removal of Autologous Tissue Substitute from Trachea, Via Natural or Artificial Opening Endoscopic
+0BP18CZ	1	Removal of Extraluminal Device from Trachea, Via Natural or Artificial Opening Endoscopic
+0BP18DZ	1	Removal of Intraluminal Device from Trachea, Via Natural or Artificial Opening Endoscopic
+0BP18FZ	1	Removal of Tracheostomy Device from Trachea, Via Natural or Artificial Opening Endoscopic
+0BP18JZ	1	Removal of Synthetic Substitute from Trachea, Via Natural or Artificial Opening Endoscopic
+0BP18KZ	1	Removal of Nonautologous Tissue Substitute from Trachea, Via Natural or Artificial Opening Endoscopic
+0BP1X0Z	1	Removal of Drainage Device from Trachea, External Approach
+0BP1X2Z	1	Removal of Monitoring Device from Trachea, External Approach
+0BP1XDZ	1	Removal of Intraluminal Device from Trachea, External Approach
+0BP1XFZ	1	Removal of Tracheostomy Device from Trachea, External Approach
+0BPK00Z	1	Removal of Drainage Device from Right Lung, Open Approach
+0BPK01Z	1	Removal of Radioactive Element from Right Lung, Open Approach
+0BPK02Z	1	Removal of Monitoring Device from Right Lung, Open Approach
+0BPK03Z	1	Removal of Infusion Device from Right Lung, Open Approach
+0BPK0YZ	1	Removal of Other Device from Right Lung, Open Approach
+0BPK30Z	1	Removal of Drainage Device from Right Lung, Percutaneous Approach
+0BPK31Z	1	Removal of Radioactive Element from Right Lung, Percutaneous Approach
+0BPK32Z	1	Removal of Monitoring Device from Right Lung, Percutaneous Approach
+0BPK33Z	1	Removal of Infusion Device from Right Lung, Percutaneous Approach
+0BPK3YZ	1	Removal of Other Device from Right Lung, Percutaneous Approach
+0BPK40Z	1	Removal of Drainage Device from Right Lung, Percutaneous Endoscopic Approach
+0BPK41Z	1	Removal of Radioactive Element from Right Lung, Percutaneous Endoscopic Approach
+0BPK42Z	1	Removal of Monitoring Device from Right Lung, Percutaneous Endoscopic Approach
+0BPK43Z	1	Removal of Infusion Device from Right Lung, Percutaneous Endoscopic Approach
+0BPK4YZ	1	Removal of Other Device from Right Lung, Percutaneous Endoscopic Approach
+0BPK70Z	1	Removal of Drainage Device from Right Lung, Via Natural or Artificial Opening
+0BPK71Z	1	Removal of Radioactive Element from Right Lung, Via Natural or Artificial Opening
+0BPK72Z	1	Removal of Monitoring Device from Right Lung, Via Natural or Artificial Opening
+0BPK73Z	1	Removal of Infusion Device from Right Lung, Via Natural or Artificial Opening
+0BPK7YZ	1	Removal of Other Device from Right Lung, Via Natural or Artificial Opening
+0BPK80Z	1	Removal of Drainage Device from Right Lung, Via Natural or Artificial Opening Endoscopic
+0BPK81Z	1	Removal of Radioactive Element from Right Lung, Via Natural or Artificial Opening Endoscopic
+0BPK82Z	1	Removal of Monitoring Device from Right Lung, Via Natural or Artificial Opening Endoscopic
+0BPK83Z	1	Removal of Infusion Device from Right Lung, Via Natural or Artificial Opening Endoscopic
+0BPK8YZ	1	Removal of Other Device from Right Lung, Via Natural or Artificial Opening Endoscopic
+0BPKX0Z	1	Removal of Drainage Device from Right Lung, External Approach
+0BPKX1Z	1	Removal of Radioactive Element from Right Lung, External Approach
+0BPKX2Z	1	Removal of Monitoring Device from Right Lung, External Approach
+0BPKX3Z	1	Removal of Infusion Device from Right Lung, External Approach
+0BPL00Z	1	Removal of Drainage Device from Left Lung, Open Approach
+0BPL01Z	1	Removal of Radioactive Element from Left Lung, Open Approach
+0BPL02Z	1	Removal of Monitoring Device from Left Lung, Open Approach
+0BPL03Z	1	Removal of Infusion Device from Left Lung, Open Approach
+0BPL0YZ	1	Removal of Other Device from Left Lung, Open Approach
+0BPL30Z	1	Removal of Drainage Device from Left Lung, Percutaneous Approach
+0BPL31Z	1	Removal of Radioactive Element from Left Lung, Percutaneous Approach
+0BPL32Z	1	Removal of Monitoring Device from Left Lung, Percutaneous Approach
+0BPL33Z	1	Removal of Infusion Device from Left Lung, Percutaneous Approach
+0BPL3YZ	1	Removal of Other Device from Left Lung, Percutaneous Approach
+0BPL40Z	1	Removal of Drainage Device from Left Lung, Percutaneous Endoscopic Approach
+0BPL41Z	1	Removal of Radioactive Element from Left Lung, Percutaneous Endoscopic Approach
+0BPL42Z	1	Removal of Monitoring Device from Left Lung, Percutaneous Endoscopic Approach
+0BPL43Z	1	Removal of Infusion Device from Left Lung, Percutaneous Endoscopic Approach
+0BPL4YZ	1	Removal of Other Device from Left Lung, Percutaneous Endoscopic Approach
+0BPL70Z	1	Removal of Drainage Device from Left Lung, Via Natural or Artificial Opening
+0BPL71Z	1	Removal of Radioactive Element from Left Lung, Via Natural or Artificial Opening
+0BPL72Z	1	Removal of Monitoring Device from Left Lung, Via Natural or Artificial Opening
+0BPL73Z	1	Removal of Infusion Device from Left Lung, Via Natural or Artificial Opening
+0BPL7YZ	1	Removal of Other Device from Left Lung, Via Natural or Artificial Opening
+0BPL80Z	1	Removal of Drainage Device from Left Lung, Via Natural or Artificial Opening Endoscopic
+0BPL81Z	1	Removal of Radioactive Element from Left Lung, Via Natural or Artificial Opening Endoscopic
+0BPL82Z	1	Removal of Monitoring Device from Left Lung, Via Natural or Artificial Opening Endoscopic
+0BPL83Z	1	Removal of Infusion Device from Left Lung, Via Natural or Artificial Opening Endoscopic
+0BPL8YZ	1	Removal of Other Device from Left Lung, Via Natural or Artificial Opening Endoscopic
+0BPLX0Z	1	Removal of Drainage Device from Left Lung, External Approach
+0BPLX1Z	1	Removal of Radioactive Element from Left Lung, External Approach
+0BPLX2Z	1	Removal of Monitoring Device from Left Lung, External Approach
+0BPLX3Z	1	Removal of Infusion Device from Left Lung, External Approach
+0BPQ00Z	1	Removal of Drainage Device from Pleura, Open Approach
+0BPQ01Z	1	Removal of Radioactive Element from Pleura, Open Approach
+0BPQ02Z	1	Removal of Monitoring Device from Pleura, Open Approach
+0BPQ0YZ	1	Removal of Other Device from Pleura, Open Approach
+0BPQ30Z	1	Removal of Drainage Device from Pleura, Percutaneous Approach
+0BPQ31Z	1	Removal of Radioactive Element from Pleura, Percutaneous Approach
+0BPQ32Z	1	Removal of Monitoring Device from Pleura, Percutaneous Approach
+0BPQ3YZ	1	Removal of Other Device from Pleura, Percutaneous Approach
+0BPQ40Z	1	Removal of Drainage Device from Pleura, Percutaneous Endoscopic Approach
+0BPQ41Z	1	Removal of Radioactive Element from Pleura, Percutaneous Endoscopic Approach
+0BPQ42Z	1	Removal of Monitoring Device from Pleura, Percutaneous Endoscopic Approach
+0BPQ4YZ	1	Removal of Other Device from Pleura, Percutaneous Endoscopic Approach
+0BPQ70Z	1	Removal of Drainage Device from Pleura, Via Natural or Artificial Opening
+0BPQ71Z	1	Removal of Radioactive Element from Pleura, Via Natural or Artificial Opening
+0BPQ72Z	1	Removal of Monitoring Device from Pleura, Via Natural or Artificial Opening
+0BPQ7YZ	1	Removal of Other Device from Pleura, Via Natural or Artificial Opening
+0BPQ80Z	1	Removal of Drainage Device from Pleura, Via Natural or Artificial Opening Endoscopic
+0BPQ81Z	1	Removal of Radioactive Element from Pleura, Via Natural or Artificial Opening Endoscopic
+0BPQ82Z	1	Removal of Monitoring Device from Pleura, Via Natural or Artificial Opening Endoscopic
+0BPQ8YZ	1	Removal of Other Device from Pleura, Via Natural or Artificial Opening Endoscopic
+0BPQX0Z	1	Removal of Drainage Device from Pleura, External Approach
+0BPQX1Z	1	Removal of Radioactive Element from Pleura, External Approach
+0BPQX2Z	1	Removal of Monitoring Device from Pleura, External Approach
+0BPT00Z	1	Removal of Drainage Device from Diaphragm, Open Approach
+0BPT02Z	1	Removal of Monitoring Device from Diaphragm, Open Approach
+0BPT07Z	1	Removal of Autologous Tissue Substitute from Diaphragm, Open Approach
+0BPT0JZ	1	Removal of Synthetic Substitute from Diaphragm, Open Approach
+0BPT0KZ	1	Removal of Nonautologous Tissue Substitute from Diaphragm, Open Approach
+0BPT0MZ	1	Removal of Diaphragmatic Pacemaker Lead from Diaphragm, Open Approach
+0BPT0YZ	1	Removal of Other Device from Diaphragm, Open Approach
+0BPT30Z	1	Removal of Drainage Device from Diaphragm, Percutaneous Approach
+0BPT32Z	1	Removal of Monitoring Device from Diaphragm, Percutaneous Approach
+0BPT37Z	1	Removal of Autologous Tissue Substitute from Diaphragm, Percutaneous Approach
+0BPT3JZ	1	Removal of Synthetic Substitute from Diaphragm, Percutaneous Approach
+0BPT3KZ	1	Removal of Nonautologous Tissue Substitute from Diaphragm, Percutaneous Approach
+0BPT3MZ	1	Removal of Diaphragmatic Pacemaker Lead from Diaphragm, Percutaneous Approach
+0BPT3YZ	1	Removal of Other Device from Diaphragm, Percutaneous Approach
+0BPT40Z	1	Removal of Drainage Device from Diaphragm, Percutaneous Endoscopic Approach
+0BPT42Z	1	Removal of Monitoring Device from Diaphragm, Percutaneous Endoscopic Approach
+0BPT47Z	1	Removal of Autologous Tissue Substitute from Diaphragm, Percutaneous Endoscopic Approach
+0BPT4JZ	1	Removal of Synthetic Substitute from Diaphragm, Percutaneous Endoscopic Approach
+0BPT4KZ	1	Removal of Nonautologous Tissue Substitute from Diaphragm, Percutaneous Endoscopic Approach
+0BPT4MZ	1	Removal of Diaphragmatic Pacemaker Lead from Diaphragm, Percutaneous Endoscopic Approach
+0BPT4YZ	1	Removal of Other Device from Diaphragm, Percutaneous Endoscopic Approach
+0BPT70Z	1	Removal of Drainage Device from Diaphragm, Via Natural or Artificial Opening
+0BPT72Z	1	Removal of Monitoring Device from Diaphragm, Via Natural or Artificial Opening
+0BPT77Z	1	Removal of Autologous Tissue Substitute from Diaphragm, Via Natural or Artificial Opening
+0BPT7JZ	1	Removal of Synthetic Substitute from Diaphragm, Via Natural or Artificial Opening
+0BPT7KZ	1	Removal of Nonautologous Tissue Substitute from Diaphragm, Via Natural or Artificial Opening
+0BPT7MZ	1	Removal of Diaphragmatic Pacemaker Lead from Diaphragm, Via Natural or Artificial Opening
+0BPT7YZ	1	Removal of Other Device from Diaphragm, Via Natural or Artificial Opening
+0BPT80Z	1	Removal of Drainage Device from Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BPT82Z	1	Removal of Monitoring Device from Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BPT87Z	1	Removal of Autologous Tissue Substitute from Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BPT8JZ	1	Removal of Synthetic Substitute from Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BPT8KZ	1	Removal of Nonautologous Tissue Substitute from Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BPT8MZ	1	Removal of Diaphragmatic Pacemaker Lead from Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BPT8YZ	1	Removal of Other Device from Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BPTX0Z	1	Removal of Drainage Device from Diaphragm, External Approach
+0BPTX2Z	1	Removal of Monitoring Device from Diaphragm, External Approach
+0BPTXMZ	1	Removal of Diaphragmatic Pacemaker Lead from Diaphragm, External Approach
+0BQ	0	Respiratory System, Repair
+0BQ10ZZ	1	Repair Trachea, Open Approach
+0BQ13ZZ	1	Repair Trachea, Percutaneous Approach
+0BQ14ZZ	1	Repair Trachea, Percutaneous Endoscopic Approach
+0BQ17ZZ	1	Repair Trachea, Via Natural or Artificial Opening
+0BQ18ZZ	1	Repair Trachea, Via Natural or Artificial Opening Endoscopic
+0BQ20ZZ	1	Repair Carina, Open Approach
+0BQ23ZZ	1	Repair Carina, Percutaneous Approach
+0BQ24ZZ	1	Repair Carina, Percutaneous Endoscopic Approach
+0BQ27ZZ	1	Repair Carina, Via Natural or Artificial Opening
+0BQ28ZZ	1	Repair Carina, Via Natural or Artificial Opening Endoscopic
+0BQ30ZZ	1	Repair Right Main Bronchus, Open Approach
+0BQ33ZZ	1	Repair Right Main Bronchus, Percutaneous Approach
+0BQ34ZZ	1	Repair Right Main Bronchus, Percutaneous Endoscopic Approach
+0BQ37ZZ	1	Repair Right Main Bronchus, Via Natural or Artificial Opening
+0BQ38ZZ	1	Repair Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BQ40ZZ	1	Repair Right Upper Lobe Bronchus, Open Approach
+0BQ43ZZ	1	Repair Right Upper Lobe Bronchus, Percutaneous Approach
+0BQ44ZZ	1	Repair Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BQ47ZZ	1	Repair Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BQ48ZZ	1	Repair Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BQ50ZZ	1	Repair Right Middle Lobe Bronchus, Open Approach
+0BQ53ZZ	1	Repair Right Middle Lobe Bronchus, Percutaneous Approach
+0BQ54ZZ	1	Repair Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BQ57ZZ	1	Repair Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0BQ58ZZ	1	Repair Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BQ60ZZ	1	Repair Right Lower Lobe Bronchus, Open Approach
+0BQ63ZZ	1	Repair Right Lower Lobe Bronchus, Percutaneous Approach
+0BQ64ZZ	1	Repair Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BQ67ZZ	1	Repair Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BQ68ZZ	1	Repair Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BQ70ZZ	1	Repair Left Main Bronchus, Open Approach
+0BQ73ZZ	1	Repair Left Main Bronchus, Percutaneous Approach
+0BQ74ZZ	1	Repair Left Main Bronchus, Percutaneous Endoscopic Approach
+0BQ77ZZ	1	Repair Left Main Bronchus, Via Natural or Artificial Opening
+0BQ78ZZ	1	Repair Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BQ80ZZ	1	Repair Left Upper Lobe Bronchus, Open Approach
+0BQ83ZZ	1	Repair Left Upper Lobe Bronchus, Percutaneous Approach
+0BQ84ZZ	1	Repair Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BQ87ZZ	1	Repair Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BQ88ZZ	1	Repair Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BQ90ZZ	1	Repair Lingula Bronchus, Open Approach
+0BQ93ZZ	1	Repair Lingula Bronchus, Percutaneous Approach
+0BQ94ZZ	1	Repair Lingula Bronchus, Percutaneous Endoscopic Approach
+0BQ97ZZ	1	Repair Lingula Bronchus, Via Natural or Artificial Opening
+0BQ98ZZ	1	Repair Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0BQB0ZZ	1	Repair Left Lower Lobe Bronchus, Open Approach
+0BQB3ZZ	1	Repair Left Lower Lobe Bronchus, Percutaneous Approach
+0BQB4ZZ	1	Repair Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BQB7ZZ	1	Repair Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BQB8ZZ	1	Repair Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BQC0ZZ	1	Repair Right Upper Lung Lobe, Open Approach
+0BQC3ZZ	1	Repair Right Upper Lung Lobe, Percutaneous Approach
+0BQC4ZZ	1	Repair Right Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BQC7ZZ	1	Repair Right Upper Lung Lobe, Via Natural or Artificial Opening
+0BQC8ZZ	1	Repair Right Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BQD0ZZ	1	Repair Right Middle Lung Lobe, Open Approach
+0BQD3ZZ	1	Repair Right Middle Lung Lobe, Percutaneous Approach
+0BQD4ZZ	1	Repair Right Middle Lung Lobe, Percutaneous Endoscopic Approach
+0BQD7ZZ	1	Repair Right Middle Lung Lobe, Via Natural or Artificial Opening
+0BQD8ZZ	1	Repair Right Middle Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BQF0ZZ	1	Repair Right Lower Lung Lobe, Open Approach
+0BQF3ZZ	1	Repair Right Lower Lung Lobe, Percutaneous Approach
+0BQF4ZZ	1	Repair Right Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BQF7ZZ	1	Repair Right Lower Lung Lobe, Via Natural or Artificial Opening
+0BQF8ZZ	1	Repair Right Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BQG0ZZ	1	Repair Left Upper Lung Lobe, Open Approach
+0BQG3ZZ	1	Repair Left Upper Lung Lobe, Percutaneous Approach
+0BQG4ZZ	1	Repair Left Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BQG7ZZ	1	Repair Left Upper Lung Lobe, Via Natural or Artificial Opening
+0BQG8ZZ	1	Repair Left Upper Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BQH0ZZ	1	Repair Lung Lingula, Open Approach
+0BQH3ZZ	1	Repair Lung Lingula, Percutaneous Approach
+0BQH4ZZ	1	Repair Lung Lingula, Percutaneous Endoscopic Approach
+0BQH7ZZ	1	Repair Lung Lingula, Via Natural or Artificial Opening
+0BQH8ZZ	1	Repair Lung Lingula, Via Natural or Artificial Opening Endoscopic
+0BQJ0ZZ	1	Repair Left Lower Lung Lobe, Open Approach
+0BQJ3ZZ	1	Repair Left Lower Lung Lobe, Percutaneous Approach
+0BQJ4ZZ	1	Repair Left Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BQJ7ZZ	1	Repair Left Lower Lung Lobe, Via Natural or Artificial Opening
+0BQJ8ZZ	1	Repair Left Lower Lung Lobe, Via Natural or Artificial Opening Endoscopic
+0BQK0ZZ	1	Repair Right Lung, Open Approach
+0BQK3ZZ	1	Repair Right Lung, Percutaneous Approach
+0BQK4ZZ	1	Repair Right Lung, Percutaneous Endoscopic Approach
+0BQK7ZZ	1	Repair Right Lung, Via Natural or Artificial Opening
+0BQK8ZZ	1	Repair Right Lung, Via Natural or Artificial Opening Endoscopic
+0BQL0ZZ	1	Repair Left Lung, Open Approach
+0BQL3ZZ	1	Repair Left Lung, Percutaneous Approach
+0BQL4ZZ	1	Repair Left Lung, Percutaneous Endoscopic Approach
+0BQL7ZZ	1	Repair Left Lung, Via Natural or Artificial Opening
+0BQL8ZZ	1	Repair Left Lung, Via Natural or Artificial Opening Endoscopic
+0BQM0ZZ	1	Repair Bilateral Lungs, Open Approach
+0BQM3ZZ	1	Repair Bilateral Lungs, Percutaneous Approach
+0BQM4ZZ	1	Repair Bilateral Lungs, Percutaneous Endoscopic Approach
+0BQM7ZZ	1	Repair Bilateral Lungs, Via Natural or Artificial Opening
+0BQM8ZZ	1	Repair Bilateral Lungs, Via Natural or Artificial Opening Endoscopic
+0BQN0ZZ	1	Repair Right Pleura, Open Approach
+0BQN3ZZ	1	Repair Right Pleura, Percutaneous Approach
+0BQN4ZZ	1	Repair Right Pleura, Percutaneous Endoscopic Approach
+0BQP0ZZ	1	Repair Left Pleura, Open Approach
+0BQP3ZZ	1	Repair Left Pleura, Percutaneous Approach
+0BQP4ZZ	1	Repair Left Pleura, Percutaneous Endoscopic Approach
+0BQT0ZZ	1	Repair Diaphragm, Open Approach
+0BQT3ZZ	1	Repair Diaphragm, Percutaneous Approach
+0BQT4ZZ	1	Repair Diaphragm, Percutaneous Endoscopic Approach
+0BR	0	Respiratory System, Replacement
+0BR107Z	1	Replacement of Trachea with Autologous Tissue Substitute, Open Approach
+0BR10JZ	1	Replacement of Trachea with Synthetic Substitute, Open Approach
+0BR10KZ	1	Replacement of Trachea with Nonautologous Tissue Substitute, Open Approach
+0BR147Z	1	Replacement of Trachea with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR14JZ	1	Replacement of Trachea with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR14KZ	1	Replacement of Trachea with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR207Z	1	Replacement of Carina with Autologous Tissue Substitute, Open Approach
+0BR20JZ	1	Replacement of Carina with Synthetic Substitute, Open Approach
+0BR20KZ	1	Replacement of Carina with Nonautologous Tissue Substitute, Open Approach
+0BR247Z	1	Replacement of Carina with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR24JZ	1	Replacement of Carina with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR24KZ	1	Replacement of Carina with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR307Z	1	Replacement of Right Main Bronchus with Autologous Tissue Substitute, Open Approach
+0BR30JZ	1	Replacement of Right Main Bronchus with Synthetic Substitute, Open Approach
+0BR30KZ	1	Replacement of Right Main Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BR347Z	1	Replacement of Right Main Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR34JZ	1	Replacement of Right Main Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR34KZ	1	Replacement of Right Main Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR407Z	1	Replacement of Right Upper Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BR40JZ	1	Replacement of Right Upper Lobe Bronchus with Synthetic Substitute, Open Approach
+0BR40KZ	1	Replacement of Right Upper Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BR447Z	1	Replacement of Right Upper Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR44JZ	1	Replacement of Right Upper Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR44KZ	1	Replacement of Right Upper Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR507Z	1	Replacement of Right Middle Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BR50JZ	1	Replacement of Right Middle Lobe Bronchus with Synthetic Substitute, Open Approach
+0BR50KZ	1	Replacement of Right Middle Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BR547Z	1	Replacement of Right Middle Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR54JZ	1	Replacement of Right Middle Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR54KZ	1	Replacement of Right Middle Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR607Z	1	Replacement of Right Lower Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BR60JZ	1	Replacement of Right Lower Lobe Bronchus with Synthetic Substitute, Open Approach
+0BR60KZ	1	Replacement of Right Lower Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BR647Z	1	Replacement of Right Lower Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR64JZ	1	Replacement of Right Lower Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR64KZ	1	Replacement of Right Lower Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR707Z	1	Replacement of Left Main Bronchus with Autologous Tissue Substitute, Open Approach
+0BR70JZ	1	Replacement of Left Main Bronchus with Synthetic Substitute, Open Approach
+0BR70KZ	1	Replacement of Left Main Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BR747Z	1	Replacement of Left Main Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR74JZ	1	Replacement of Left Main Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR74KZ	1	Replacement of Left Main Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR807Z	1	Replacement of Left Upper Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BR80JZ	1	Replacement of Left Upper Lobe Bronchus with Synthetic Substitute, Open Approach
+0BR80KZ	1	Replacement of Left Upper Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BR847Z	1	Replacement of Left Upper Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR84JZ	1	Replacement of Left Upper Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR84KZ	1	Replacement of Left Upper Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR907Z	1	Replacement of Lingula Bronchus with Autologous Tissue Substitute, Open Approach
+0BR90JZ	1	Replacement of Lingula Bronchus with Synthetic Substitute, Open Approach
+0BR90KZ	1	Replacement of Lingula Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BR947Z	1	Replacement of Lingula Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BR94JZ	1	Replacement of Lingula Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BR94KZ	1	Replacement of Lingula Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BRB07Z	1	Replacement of Left Lower Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BRB0JZ	1	Replacement of Left Lower Lobe Bronchus with Synthetic Substitute, Open Approach
+0BRB0KZ	1	Replacement of Left Lower Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BRB47Z	1	Replacement of Left Lower Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BRB4JZ	1	Replacement of Left Lower Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BRB4KZ	1	Replacement of Left Lower Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BRT07Z	1	Replacement of Diaphragm with Autologous Tissue Substitute, Open Approach
+0BRT0JZ	1	Replacement of Diaphragm with Synthetic Substitute, Open Approach
+0BRT0KZ	1	Replacement of Diaphragm with Nonautologous Tissue Substitute, Open Approach
+0BRT47Z	1	Replacement of Diaphragm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BRT4JZ	1	Replacement of Diaphragm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BRT4KZ	1	Replacement of Diaphragm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BS	0	Respiratory System, Reposition
+0BS10ZZ	1	Reposition Trachea, Open Approach
+0BS20ZZ	1	Reposition Carina, Open Approach
+0BS30ZZ	1	Reposition Right Main Bronchus, Open Approach
+0BS40ZZ	1	Reposition Right Upper Lobe Bronchus, Open Approach
+0BS50ZZ	1	Reposition Right Middle Lobe Bronchus, Open Approach
+0BS60ZZ	1	Reposition Right Lower Lobe Bronchus, Open Approach
+0BS70ZZ	1	Reposition Left Main Bronchus, Open Approach
+0BS80ZZ	1	Reposition Left Upper Lobe Bronchus, Open Approach
+0BS90ZZ	1	Reposition Lingula Bronchus, Open Approach
+0BSB0ZZ	1	Reposition Left Lower Lobe Bronchus, Open Approach
+0BSC0ZZ	1	Reposition Right Upper Lung Lobe, Open Approach
+0BSD0ZZ	1	Reposition Right Middle Lung Lobe, Open Approach
+0BSF0ZZ	1	Reposition Right Lower Lung Lobe, Open Approach
+0BSG0ZZ	1	Reposition Left Upper Lung Lobe, Open Approach
+0BSH0ZZ	1	Reposition Lung Lingula, Open Approach
+0BSJ0ZZ	1	Reposition Left Lower Lung Lobe, Open Approach
+0BSK0ZZ	1	Reposition Right Lung, Open Approach
+0BSL0ZZ	1	Reposition Left Lung, Open Approach
+0BST0ZZ	1	Reposition Diaphragm, Open Approach
+0BT	0	Respiratory System, Resection
+0BT10ZZ	1	Resection of Trachea, Open Approach
+0BT14ZZ	1	Resection of Trachea, Percutaneous Endoscopic Approach
+0BT20ZZ	1	Resection of Carina, Open Approach
+0BT24ZZ	1	Resection of Carina, Percutaneous Endoscopic Approach
+0BT30ZZ	1	Resection of Right Main Bronchus, Open Approach
+0BT34ZZ	1	Resection of Right Main Bronchus, Percutaneous Endoscopic Approach
+0BT40ZZ	1	Resection of Right Upper Lobe Bronchus, Open Approach
+0BT44ZZ	1	Resection of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BT50ZZ	1	Resection of Right Middle Lobe Bronchus, Open Approach
+0BT54ZZ	1	Resection of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BT60ZZ	1	Resection of Right Lower Lobe Bronchus, Open Approach
+0BT64ZZ	1	Resection of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BT70ZZ	1	Resection of Left Main Bronchus, Open Approach
+0BT74ZZ	1	Resection of Left Main Bronchus, Percutaneous Endoscopic Approach
+0BT80ZZ	1	Resection of Left Upper Lobe Bronchus, Open Approach
+0BT84ZZ	1	Resection of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BT90ZZ	1	Resection of Lingula Bronchus, Open Approach
+0BT94ZZ	1	Resection of Lingula Bronchus, Percutaneous Endoscopic Approach
+0BTB0ZZ	1	Resection of Left Lower Lobe Bronchus, Open Approach
+0BTB4ZZ	1	Resection of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BTC0ZZ	1	Resection of Right Upper Lung Lobe, Open Approach
+0BTC4ZZ	1	Resection of Right Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BTD0ZZ	1	Resection of Right Middle Lung Lobe, Open Approach
+0BTD4ZZ	1	Resection of Right Middle Lung Lobe, Percutaneous Endoscopic Approach
+0BTF0ZZ	1	Resection of Right Lower Lung Lobe, Open Approach
+0BTF4ZZ	1	Resection of Right Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BTG0ZZ	1	Resection of Left Upper Lung Lobe, Open Approach
+0BTG4ZZ	1	Resection of Left Upper Lung Lobe, Percutaneous Endoscopic Approach
+0BTH0ZZ	1	Resection of Lung Lingula, Open Approach
+0BTH4ZZ	1	Resection of Lung Lingula, Percutaneous Endoscopic Approach
+0BTJ0ZZ	1	Resection of Left Lower Lung Lobe, Open Approach
+0BTJ4ZZ	1	Resection of Left Lower Lung Lobe, Percutaneous Endoscopic Approach
+0BTK0ZZ	1	Resection of Right Lung, Open Approach
+0BTK4ZZ	1	Resection of Right Lung, Percutaneous Endoscopic Approach
+0BTL0ZZ	1	Resection of Left Lung, Open Approach
+0BTL4ZZ	1	Resection of Left Lung, Percutaneous Endoscopic Approach
+0BTM0ZZ	1	Resection of Bilateral Lungs, Open Approach
+0BTM4ZZ	1	Resection of Bilateral Lungs, Percutaneous Endoscopic Approach
+0BTT0ZZ	1	Resection of Diaphragm, Open Approach
+0BTT4ZZ	1	Resection of Diaphragm, Percutaneous Endoscopic Approach
+0BU	0	Respiratory System, Supplement
+0BU107Z	1	Supplement Trachea with Autologous Tissue Substitute, Open Approach
+0BU10JZ	1	Supplement Trachea with Synthetic Substitute, Open Approach
+0BU10KZ	1	Supplement Trachea with Nonautologous Tissue Substitute, Open Approach
+0BU147Z	1	Supplement Trachea with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU14JZ	1	Supplement Trachea with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU14KZ	1	Supplement Trachea with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU187Z	1	Supplement Trachea with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU18JZ	1	Supplement Trachea with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU18KZ	1	Supplement Trachea with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU207Z	1	Supplement Carina with Autologous Tissue Substitute, Open Approach
+0BU20JZ	1	Supplement Carina with Synthetic Substitute, Open Approach
+0BU20KZ	1	Supplement Carina with Nonautologous Tissue Substitute, Open Approach
+0BU247Z	1	Supplement Carina with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU24JZ	1	Supplement Carina with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU24KZ	1	Supplement Carina with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU287Z	1	Supplement Carina with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU28JZ	1	Supplement Carina with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU28KZ	1	Supplement Carina with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU307Z	1	Supplement Right Main Bronchus with Autologous Tissue Substitute, Open Approach
+0BU30JZ	1	Supplement Right Main Bronchus with Synthetic Substitute, Open Approach
+0BU30KZ	1	Supplement Right Main Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BU347Z	1	Supplement Right Main Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU34JZ	1	Supplement Right Main Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU34KZ	1	Supplement Right Main Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU387Z	1	Supplement Right Main Bronchus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU38JZ	1	Supplement Right Main Bronchus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU38KZ	1	Supplement Right Main Bronchus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU407Z	1	Supplement Right Upper Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BU40JZ	1	Supplement Right Upper Lobe Bronchus with Synthetic Substitute, Open Approach
+0BU40KZ	1	Supplement Right Upper Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BU447Z	1	Supplement Right Upper Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU44JZ	1	Supplement Right Upper Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU44KZ	1	Supplement Right Upper Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU487Z	1	Supplement Right Upper Lobe Bronchus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU48JZ	1	Supplement Right Upper Lobe Bronchus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU48KZ	1	Supplement Right Upper Lobe Bronchus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU507Z	1	Supplement Right Middle Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BU50JZ	1	Supplement Right Middle Lobe Bronchus with Synthetic Substitute, Open Approach
+0BU50KZ	1	Supplement Right Middle Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BU547Z	1	Supplement Right Middle Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU54JZ	1	Supplement Right Middle Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU54KZ	1	Supplement Right Middle Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU587Z	1	Supplement Right Middle Lobe Bronchus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU58JZ	1	Supplement Right Middle Lobe Bronchus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU58KZ	1	Supplement Right Middle Lobe Bronchus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU607Z	1	Supplement Right Lower Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BU60JZ	1	Supplement Right Lower Lobe Bronchus with Synthetic Substitute, Open Approach
+0BU60KZ	1	Supplement Right Lower Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BU647Z	1	Supplement Right Lower Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU64JZ	1	Supplement Right Lower Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU64KZ	1	Supplement Right Lower Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU687Z	1	Supplement Right Lower Lobe Bronchus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU68JZ	1	Supplement Right Lower Lobe Bronchus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU68KZ	1	Supplement Right Lower Lobe Bronchus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU707Z	1	Supplement Left Main Bronchus with Autologous Tissue Substitute, Open Approach
+0BU70JZ	1	Supplement Left Main Bronchus with Synthetic Substitute, Open Approach
+0BU70KZ	1	Supplement Left Main Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BU747Z	1	Supplement Left Main Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU74JZ	1	Supplement Left Main Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU74KZ	1	Supplement Left Main Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU787Z	1	Supplement Left Main Bronchus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU78JZ	1	Supplement Left Main Bronchus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU78KZ	1	Supplement Left Main Bronchus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU807Z	1	Supplement Left Upper Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BU80JZ	1	Supplement Left Upper Lobe Bronchus with Synthetic Substitute, Open Approach
+0BU80KZ	1	Supplement Left Upper Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BU847Z	1	Supplement Left Upper Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU84JZ	1	Supplement Left Upper Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU84KZ	1	Supplement Left Upper Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU887Z	1	Supplement Left Upper Lobe Bronchus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU88JZ	1	Supplement Left Upper Lobe Bronchus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU88KZ	1	Supplement Left Upper Lobe Bronchus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU907Z	1	Supplement Lingula Bronchus with Autologous Tissue Substitute, Open Approach
+0BU90JZ	1	Supplement Lingula Bronchus with Synthetic Substitute, Open Approach
+0BU90KZ	1	Supplement Lingula Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BU947Z	1	Supplement Lingula Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU94JZ	1	Supplement Lingula Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BU94KZ	1	Supplement Lingula Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BU987Z	1	Supplement Lingula Bronchus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BU98JZ	1	Supplement Lingula Bronchus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BU98KZ	1	Supplement Lingula Bronchus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BUB07Z	1	Supplement Left Lower Lobe Bronchus with Autologous Tissue Substitute, Open Approach
+0BUB0JZ	1	Supplement Left Lower Lobe Bronchus with Synthetic Substitute, Open Approach
+0BUB0KZ	1	Supplement Left Lower Lobe Bronchus with Nonautologous Tissue Substitute, Open Approach
+0BUB47Z	1	Supplement Left Lower Lobe Bronchus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BUB4JZ	1	Supplement Left Lower Lobe Bronchus with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BUB4KZ	1	Supplement Left Lower Lobe Bronchus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BUB87Z	1	Supplement Left Lower Lobe Bronchus with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BUB8JZ	1	Supplement Left Lower Lobe Bronchus with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0BUB8KZ	1	Supplement Left Lower Lobe Bronchus with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0BUT07Z	1	Supplement Diaphragm with Autologous Tissue Substitute, Open Approach
+0BUT0JZ	1	Supplement Diaphragm with Synthetic Substitute, Open Approach
+0BUT0KZ	1	Supplement Diaphragm with Nonautologous Tissue Substitute, Open Approach
+0BUT47Z	1	Supplement Diaphragm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BUT4JZ	1	Supplement Diaphragm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0BUT4KZ	1	Supplement Diaphragm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0BV	0	Respiratory System, Restriction
+0BV10CZ	1	Restriction of Trachea with Extraluminal Device, Open Approach
+0BV10DZ	1	Restriction of Trachea with Intraluminal Device, Open Approach
+0BV10ZZ	1	Restriction of Trachea, Open Approach
+0BV13CZ	1	Restriction of Trachea with Extraluminal Device, Percutaneous Approach
+0BV13DZ	1	Restriction of Trachea with Intraluminal Device, Percutaneous Approach
+0BV13ZZ	1	Restriction of Trachea, Percutaneous Approach
+0BV14CZ	1	Restriction of Trachea with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV14DZ	1	Restriction of Trachea with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV14ZZ	1	Restriction of Trachea, Percutaneous Endoscopic Approach
+0BV17DZ	1	Restriction of Trachea with Intraluminal Device, Via Natural or Artificial Opening
+0BV17ZZ	1	Restriction of Trachea, Via Natural or Artificial Opening
+0BV18DZ	1	Restriction of Trachea with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV18ZZ	1	Restriction of Trachea, Via Natural or Artificial Opening Endoscopic
+0BV20CZ	1	Restriction of Carina with Extraluminal Device, Open Approach
+0BV20DZ	1	Restriction of Carina with Intraluminal Device, Open Approach
+0BV20ZZ	1	Restriction of Carina, Open Approach
+0BV23CZ	1	Restriction of Carina with Extraluminal Device, Percutaneous Approach
+0BV23DZ	1	Restriction of Carina with Intraluminal Device, Percutaneous Approach
+0BV23ZZ	1	Restriction of Carina, Percutaneous Approach
+0BV24CZ	1	Restriction of Carina with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV24DZ	1	Restriction of Carina with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV24ZZ	1	Restriction of Carina, Percutaneous Endoscopic Approach
+0BV27DZ	1	Restriction of Carina with Intraluminal Device, Via Natural or Artificial Opening
+0BV27ZZ	1	Restriction of Carina, Via Natural or Artificial Opening
+0BV28DZ	1	Restriction of Carina with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV28ZZ	1	Restriction of Carina, Via Natural or Artificial Opening Endoscopic
+0BV30CZ	1	Restriction of Right Main Bronchus with Extraluminal Device, Open Approach
+0BV30DZ	1	Restriction of Right Main Bronchus with Intraluminal Device, Open Approach
+0BV30ZZ	1	Restriction of Right Main Bronchus, Open Approach
+0BV33CZ	1	Restriction of Right Main Bronchus with Extraluminal Device, Percutaneous Approach
+0BV33DZ	1	Restriction of Right Main Bronchus with Intraluminal Device, Percutaneous Approach
+0BV33ZZ	1	Restriction of Right Main Bronchus, Percutaneous Approach
+0BV34CZ	1	Restriction of Right Main Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV34DZ	1	Restriction of Right Main Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV34ZZ	1	Restriction of Right Main Bronchus, Percutaneous Endoscopic Approach
+0BV37DZ	1	Restriction of Right Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BV37ZZ	1	Restriction of Right Main Bronchus, Via Natural or Artificial Opening
+0BV38DZ	1	Restriction of Right Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV38ZZ	1	Restriction of Right Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BV40CZ	1	Restriction of Right Upper Lobe Bronchus with Extraluminal Device, Open Approach
+0BV40DZ	1	Restriction of Right Upper Lobe Bronchus with Intraluminal Device, Open Approach
+0BV40ZZ	1	Restriction of Right Upper Lobe Bronchus, Open Approach
+0BV43CZ	1	Restriction of Right Upper Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BV43DZ	1	Restriction of Right Upper Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BV43ZZ	1	Restriction of Right Upper Lobe Bronchus, Percutaneous Approach
+0BV44CZ	1	Restriction of Right Upper Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV44DZ	1	Restriction of Right Upper Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV44ZZ	1	Restriction of Right Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BV47DZ	1	Restriction of Right Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BV47ZZ	1	Restriction of Right Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BV48DZ	1	Restriction of Right Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV48ZZ	1	Restriction of Right Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BV50CZ	1	Restriction of Right Middle Lobe Bronchus with Extraluminal Device, Open Approach
+0BV50DZ	1	Restriction of Right Middle Lobe Bronchus with Intraluminal Device, Open Approach
+0BV50ZZ	1	Restriction of Right Middle Lobe Bronchus, Open Approach
+0BV53CZ	1	Restriction of Right Middle Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BV53DZ	1	Restriction of Right Middle Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BV53ZZ	1	Restriction of Right Middle Lobe Bronchus, Percutaneous Approach
+0BV54CZ	1	Restriction of Right Middle Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV54DZ	1	Restriction of Right Middle Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV54ZZ	1	Restriction of Right Middle Lobe Bronchus, Percutaneous Endoscopic Approach
+0BV57DZ	1	Restriction of Right Middle Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BV57ZZ	1	Restriction of Right Middle Lobe Bronchus, Via Natural or Artificial Opening
+0BV58DZ	1	Restriction of Right Middle Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV58ZZ	1	Restriction of Right Middle Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BV60CZ	1	Restriction of Right Lower Lobe Bronchus with Extraluminal Device, Open Approach
+0BV60DZ	1	Restriction of Right Lower Lobe Bronchus with Intraluminal Device, Open Approach
+0BV60ZZ	1	Restriction of Right Lower Lobe Bronchus, Open Approach
+0BV63CZ	1	Restriction of Right Lower Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BV63DZ	1	Restriction of Right Lower Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BV63ZZ	1	Restriction of Right Lower Lobe Bronchus, Percutaneous Approach
+0BV64CZ	1	Restriction of Right Lower Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV64DZ	1	Restriction of Right Lower Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV64ZZ	1	Restriction of Right Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BV67DZ	1	Restriction of Right Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BV67ZZ	1	Restriction of Right Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BV68DZ	1	Restriction of Right Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV68ZZ	1	Restriction of Right Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BV70CZ	1	Restriction of Left Main Bronchus with Extraluminal Device, Open Approach
+0BV70DZ	1	Restriction of Left Main Bronchus with Intraluminal Device, Open Approach
+0BV70ZZ	1	Restriction of Left Main Bronchus, Open Approach
+0BV73CZ	1	Restriction of Left Main Bronchus with Extraluminal Device, Percutaneous Approach
+0BV73DZ	1	Restriction of Left Main Bronchus with Intraluminal Device, Percutaneous Approach
+0BV73ZZ	1	Restriction of Left Main Bronchus, Percutaneous Approach
+0BV74CZ	1	Restriction of Left Main Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV74DZ	1	Restriction of Left Main Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV74ZZ	1	Restriction of Left Main Bronchus, Percutaneous Endoscopic Approach
+0BV77DZ	1	Restriction of Left Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BV77ZZ	1	Restriction of Left Main Bronchus, Via Natural or Artificial Opening
+0BV78DZ	1	Restriction of Left Main Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV78ZZ	1	Restriction of Left Main Bronchus, Via Natural or Artificial Opening Endoscopic
+0BV80CZ	1	Restriction of Left Upper Lobe Bronchus with Extraluminal Device, Open Approach
+0BV80DZ	1	Restriction of Left Upper Lobe Bronchus with Intraluminal Device, Open Approach
+0BV80ZZ	1	Restriction of Left Upper Lobe Bronchus, Open Approach
+0BV83CZ	1	Restriction of Left Upper Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BV83DZ	1	Restriction of Left Upper Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BV83ZZ	1	Restriction of Left Upper Lobe Bronchus, Percutaneous Approach
+0BV84CZ	1	Restriction of Left Upper Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV84DZ	1	Restriction of Left Upper Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV84ZZ	1	Restriction of Left Upper Lobe Bronchus, Percutaneous Endoscopic Approach
+0BV87DZ	1	Restriction of Left Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BV87ZZ	1	Restriction of Left Upper Lobe Bronchus, Via Natural or Artificial Opening
+0BV88DZ	1	Restriction of Left Upper Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV88ZZ	1	Restriction of Left Upper Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BV90CZ	1	Restriction of Lingula Bronchus with Extraluminal Device, Open Approach
+0BV90DZ	1	Restriction of Lingula Bronchus with Intraluminal Device, Open Approach
+0BV90ZZ	1	Restriction of Lingula Bronchus, Open Approach
+0BV93CZ	1	Restriction of Lingula Bronchus with Extraluminal Device, Percutaneous Approach
+0BV93DZ	1	Restriction of Lingula Bronchus with Intraluminal Device, Percutaneous Approach
+0BV93ZZ	1	Restriction of Lingula Bronchus, Percutaneous Approach
+0BV94CZ	1	Restriction of Lingula Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BV94DZ	1	Restriction of Lingula Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BV94ZZ	1	Restriction of Lingula Bronchus, Percutaneous Endoscopic Approach
+0BV97DZ	1	Restriction of Lingula Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BV97ZZ	1	Restriction of Lingula Bronchus, Via Natural or Artificial Opening
+0BV98DZ	1	Restriction of Lingula Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BV98ZZ	1	Restriction of Lingula Bronchus, Via Natural or Artificial Opening Endoscopic
+0BVB0CZ	1	Restriction of Left Lower Lobe Bronchus with Extraluminal Device, Open Approach
+0BVB0DZ	1	Restriction of Left Lower Lobe Bronchus with Intraluminal Device, Open Approach
+0BVB0ZZ	1	Restriction of Left Lower Lobe Bronchus, Open Approach
+0BVB3CZ	1	Restriction of Left Lower Lobe Bronchus with Extraluminal Device, Percutaneous Approach
+0BVB3DZ	1	Restriction of Left Lower Lobe Bronchus with Intraluminal Device, Percutaneous Approach
+0BVB3ZZ	1	Restriction of Left Lower Lobe Bronchus, Percutaneous Approach
+0BVB4CZ	1	Restriction of Left Lower Lobe Bronchus with Extraluminal Device, Percutaneous Endoscopic Approach
+0BVB4DZ	1	Restriction of Left Lower Lobe Bronchus with Intraluminal Device, Percutaneous Endoscopic Approach
+0BVB4ZZ	1	Restriction of Left Lower Lobe Bronchus, Percutaneous Endoscopic Approach
+0BVB7DZ	1	Restriction of Left Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening
+0BVB7ZZ	1	Restriction of Left Lower Lobe Bronchus, Via Natural or Artificial Opening
+0BVB8DZ	1	Restriction of Left Lower Lobe Bronchus with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0BVB8ZZ	1	Restriction of Left Lower Lobe Bronchus, Via Natural or Artificial Opening Endoscopic
+0BW	0	Respiratory System, Revision
+0BW000Z	1	Revision of Drainage Device in Tracheobronchial Tree, Open Approach
+0BW002Z	1	Revision of Monitoring Device in Tracheobronchial Tree, Open Approach
+0BW003Z	1	Revision of Infusion Device in Tracheobronchial Tree, Open Approach
+0BW007Z	1	Revision of Autologous Tissue Substitute in Tracheobronchial Tree, Open Approach
+0BW00CZ	1	Revision of Extraluminal Device in Tracheobronchial Tree, Open Approach
+0BW00DZ	1	Revision of Intraluminal Device in Tracheobronchial Tree, Open Approach
+0BW00JZ	1	Revision of Synthetic Substitute in Tracheobronchial Tree, Open Approach
+0BW00KZ	1	Revision of Nonautologous Tissue Substitute in Tracheobronchial Tree, Open Approach
+0BW00YZ	1	Revision of Other Device in Tracheobronchial Tree, Open Approach
+0BW030Z	1	Revision of Drainage Device in Tracheobronchial Tree, Percutaneous Approach
+0BW032Z	1	Revision of Monitoring Device in Tracheobronchial Tree, Percutaneous Approach
+0BW033Z	1	Revision of Infusion Device in Tracheobronchial Tree, Percutaneous Approach
+0BW037Z	1	Revision of Autologous Tissue Substitute in Tracheobronchial Tree, Percutaneous Approach
+0BW03CZ	1	Revision of Extraluminal Device in Tracheobronchial Tree, Percutaneous Approach
+0BW03DZ	1	Revision of Intraluminal Device in Tracheobronchial Tree, Percutaneous Approach
+0BW03JZ	1	Revision of Synthetic Substitute in Tracheobronchial Tree, Percutaneous Approach
+0BW03KZ	1	Revision of Nonautologous Tissue Substitute in Tracheobronchial Tree, Percutaneous Approach
+0BW03YZ	1	Revision of Other Device in Tracheobronchial Tree, Percutaneous Approach
+0BW040Z	1	Revision of Drainage Device in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW042Z	1	Revision of Monitoring Device in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW043Z	1	Revision of Infusion Device in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW047Z	1	Revision of Autologous Tissue Substitute in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW04CZ	1	Revision of Extraluminal Device in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW04DZ	1	Revision of Intraluminal Device in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW04JZ	1	Revision of Synthetic Substitute in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW04KZ	1	Revision of Nonautologous Tissue Substitute in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW04YZ	1	Revision of Other Device in Tracheobronchial Tree, Percutaneous Endoscopic Approach
+0BW070Z	1	Revision of Drainage Device in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW072Z	1	Revision of Monitoring Device in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW073Z	1	Revision of Infusion Device in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW077Z	1	Revision of Autologous Tissue Substitute in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW07CZ	1	Revision of Extraluminal Device in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW07DZ	1	Revision of Intraluminal Device in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW07JZ	1	Revision of Synthetic Substitute in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW07KZ	1	Revision of Nonautologous Tissue Substitute in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW07YZ	1	Revision of Other Device in Tracheobronchial Tree, Via Natural or Artificial Opening
+0BW080Z	1	Revision of Drainage Device in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW082Z	1	Revision of Monitoring Device in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW083Z	1	Revision of Infusion Device in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW087Z	1	Revision of Autologous Tissue Substitute in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW08CZ	1	Revision of Extraluminal Device in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW08DZ	1	Revision of Intraluminal Device in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW08JZ	1	Revision of Synthetic Substitute in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW08KZ	1	Revision of Nonautologous Tissue Substitute in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW08YZ	1	Revision of Other Device in Tracheobronchial Tree, Via Natural or Artificial Opening Endoscopic
+0BW0X0Z	1	Revision of Drainage Device in Tracheobronchial Tree, External Approach
+0BW0X2Z	1	Revision of Monitoring Device in Tracheobronchial Tree, External Approach
+0BW0X3Z	1	Revision of Infusion Device in Tracheobronchial Tree, External Approach
+0BW0X7Z	1	Revision of Autologous Tissue Substitute in Tracheobronchial Tree, External Approach
+0BW0XCZ	1	Revision of Extraluminal Device in Tracheobronchial Tree, External Approach
+0BW0XDZ	1	Revision of Intraluminal Device in Tracheobronchial Tree, External Approach
+0BW0XJZ	1	Revision of Synthetic Substitute in Tracheobronchial Tree, External Approach
+0BW0XKZ	1	Revision of Nonautologous Tissue Substitute in Tracheobronchial Tree, External Approach
+0BW100Z	1	Revision of Drainage Device in Trachea, Open Approach
+0BW102Z	1	Revision of Monitoring Device in Trachea, Open Approach
+0BW107Z	1	Revision of Autologous Tissue Substitute in Trachea, Open Approach
+0BW10CZ	1	Revision of Extraluminal Device in Trachea, Open Approach
+0BW10DZ	1	Revision of Intraluminal Device in Trachea, Open Approach
+0BW10FZ	1	Revision of Tracheostomy Device in Trachea, Open Approach
+0BW10JZ	1	Revision of Synthetic Substitute in Trachea, Open Approach
+0BW10KZ	1	Revision of Nonautologous Tissue Substitute in Trachea, Open Approach
+0BW130Z	1	Revision of Drainage Device in Trachea, Percutaneous Approach
+0BW132Z	1	Revision of Monitoring Device in Trachea, Percutaneous Approach
+0BW137Z	1	Revision of Autologous Tissue Substitute in Trachea, Percutaneous Approach
+0BW13CZ	1	Revision of Extraluminal Device in Trachea, Percutaneous Approach
+0BW13DZ	1	Revision of Intraluminal Device in Trachea, Percutaneous Approach
+0BW13FZ	1	Revision of Tracheostomy Device in Trachea, Percutaneous Approach
+0BW13JZ	1	Revision of Synthetic Substitute in Trachea, Percutaneous Approach
+0BW13KZ	1	Revision of Nonautologous Tissue Substitute in Trachea, Percutaneous Approach
+0BW140Z	1	Revision of Drainage Device in Trachea, Percutaneous Endoscopic Approach
+0BW142Z	1	Revision of Monitoring Device in Trachea, Percutaneous Endoscopic Approach
+0BW147Z	1	Revision of Autologous Tissue Substitute in Trachea, Percutaneous Endoscopic Approach
+0BW14CZ	1	Revision of Extraluminal Device in Trachea, Percutaneous Endoscopic Approach
+0BW14DZ	1	Revision of Intraluminal Device in Trachea, Percutaneous Endoscopic Approach
+0BW14FZ	1	Revision of Tracheostomy Device in Trachea, Percutaneous Endoscopic Approach
+0BW14JZ	1	Revision of Synthetic Substitute in Trachea, Percutaneous Endoscopic Approach
+0BW14KZ	1	Revision of Nonautologous Tissue Substitute in Trachea, Percutaneous Endoscopic Approach
+0BW170Z	1	Revision of Drainage Device in Trachea, Via Natural or Artificial Opening
+0BW172Z	1	Revision of Monitoring Device in Trachea, Via Natural or Artificial Opening
+0BW177Z	1	Revision of Autologous Tissue Substitute in Trachea, Via Natural or Artificial Opening
+0BW17CZ	1	Revision of Extraluminal Device in Trachea, Via Natural or Artificial Opening
+0BW17DZ	1	Revision of Intraluminal Device in Trachea, Via Natural or Artificial Opening
+0BW17FZ	1	Revision of Tracheostomy Device in Trachea, Via Natural or Artificial Opening
+0BW17JZ	1	Revision of Synthetic Substitute in Trachea, Via Natural or Artificial Opening
+0BW17KZ	1	Revision of Nonautologous Tissue Substitute in Trachea, Via Natural or Artificial Opening
+0BW180Z	1	Revision of Drainage Device in Trachea, Via Natural or Artificial Opening Endoscopic
+0BW182Z	1	Revision of Monitoring Device in Trachea, Via Natural or Artificial Opening Endoscopic
+0BW187Z	1	Revision of Autologous Tissue Substitute in Trachea, Via Natural or Artificial Opening Endoscopic
+0BW18CZ	1	Revision of Extraluminal Device in Trachea, Via Natural or Artificial Opening Endoscopic
+0BW18DZ	1	Revision of Intraluminal Device in Trachea, Via Natural or Artificial Opening Endoscopic
+0BW18FZ	1	Revision of Tracheostomy Device in Trachea, Via Natural or Artificial Opening Endoscopic
+0BW18JZ	1	Revision of Synthetic Substitute in Trachea, Via Natural or Artificial Opening Endoscopic
+0BW18KZ	1	Revision of Nonautologous Tissue Substitute in Trachea, Via Natural or Artificial Opening Endoscopic
+0BW1X0Z	1	Revision of Drainage Device in Trachea, External Approach
+0BW1X2Z	1	Revision of Monitoring Device in Trachea, External Approach
+0BW1X7Z	1	Revision of Autologous Tissue Substitute in Trachea, External Approach
+0BW1XCZ	1	Revision of Extraluminal Device in Trachea, External Approach
+0BW1XDZ	1	Revision of Intraluminal Device in Trachea, External Approach
+0BW1XFZ	1	Revision of Tracheostomy Device in Trachea, External Approach
+0BW1XJZ	1	Revision of Synthetic Substitute in Trachea, External Approach
+0BW1XKZ	1	Revision of Nonautologous Tissue Substitute in Trachea, External Approach
+0BWK00Z	1	Revision of Drainage Device in Right Lung, Open Approach
+0BWK02Z	1	Revision of Monitoring Device in Right Lung, Open Approach
+0BWK03Z	1	Revision of Infusion Device in Right Lung, Open Approach
+0BWK0YZ	1	Revision of Other Device in Right Lung, Open Approach
+0BWK30Z	1	Revision of Drainage Device in Right Lung, Percutaneous Approach
+0BWK32Z	1	Revision of Monitoring Device in Right Lung, Percutaneous Approach
+0BWK33Z	1	Revision of Infusion Device in Right Lung, Percutaneous Approach
+0BWK3YZ	1	Revision of Other Device in Right Lung, Percutaneous Approach
+0BWK40Z	1	Revision of Drainage Device in Right Lung, Percutaneous Endoscopic Approach
+0BWK42Z	1	Revision of Monitoring Device in Right Lung, Percutaneous Endoscopic Approach
+0BWK43Z	1	Revision of Infusion Device in Right Lung, Percutaneous Endoscopic Approach
+0BWK4YZ	1	Revision of Other Device in Right Lung, Percutaneous Endoscopic Approach
+0BWK70Z	1	Revision of Drainage Device in Right Lung, Via Natural or Artificial Opening
+0BWK72Z	1	Revision of Monitoring Device in Right Lung, Via Natural or Artificial Opening
+0BWK73Z	1	Revision of Infusion Device in Right Lung, Via Natural or Artificial Opening
+0BWK7YZ	1	Revision of Other Device in Right Lung, Via Natural or Artificial Opening
+0BWK80Z	1	Revision of Drainage Device in Right Lung, Via Natural or Artificial Opening Endoscopic
+0BWK82Z	1	Revision of Monitoring Device in Right Lung, Via Natural or Artificial Opening Endoscopic
+0BWK83Z	1	Revision of Infusion Device in Right Lung, Via Natural or Artificial Opening Endoscopic
+0BWK8YZ	1	Revision of Other Device in Right Lung, Via Natural or Artificial Opening Endoscopic
+0BWKX0Z	1	Revision of Drainage Device in Right Lung, External Approach
+0BWKX2Z	1	Revision of Monitoring Device in Right Lung, External Approach
+0BWKX3Z	1	Revision of Infusion Device in Right Lung, External Approach
+0BWL00Z	1	Revision of Drainage Device in Left Lung, Open Approach
+0BWL02Z	1	Revision of Monitoring Device in Left Lung, Open Approach
+0BWL03Z	1	Revision of Infusion Device in Left Lung, Open Approach
+0BWL0YZ	1	Revision of Other Device in Left Lung, Open Approach
+0BWL30Z	1	Revision of Drainage Device in Left Lung, Percutaneous Approach
+0BWL32Z	1	Revision of Monitoring Device in Left Lung, Percutaneous Approach
+0BWL33Z	1	Revision of Infusion Device in Left Lung, Percutaneous Approach
+0BWL3YZ	1	Revision of Other Device in Left Lung, Percutaneous Approach
+0BWL40Z	1	Revision of Drainage Device in Left Lung, Percutaneous Endoscopic Approach
+0BWL42Z	1	Revision of Monitoring Device in Left Lung, Percutaneous Endoscopic Approach
+0BWL43Z	1	Revision of Infusion Device in Left Lung, Percutaneous Endoscopic Approach
+0BWL4YZ	1	Revision of Other Device in Left Lung, Percutaneous Endoscopic Approach
+0BWL70Z	1	Revision of Drainage Device in Left Lung, Via Natural or Artificial Opening
+0BWL72Z	1	Revision of Monitoring Device in Left Lung, Via Natural or Artificial Opening
+0BWL73Z	1	Revision of Infusion Device in Left Lung, Via Natural or Artificial Opening
+0BWL7YZ	1	Revision of Other Device in Left Lung, Via Natural or Artificial Opening
+0BWL80Z	1	Revision of Drainage Device in Left Lung, Via Natural or Artificial Opening Endoscopic
+0BWL82Z	1	Revision of Monitoring Device in Left Lung, Via Natural or Artificial Opening Endoscopic
+0BWL83Z	1	Revision of Infusion Device in Left Lung, Via Natural or Artificial Opening Endoscopic
+0BWL8YZ	1	Revision of Other Device in Left Lung, Via Natural or Artificial Opening Endoscopic
+0BWLX0Z	1	Revision of Drainage Device in Left Lung, External Approach
+0BWLX2Z	1	Revision of Monitoring Device in Left Lung, External Approach
+0BWLX3Z	1	Revision of Infusion Device in Left Lung, External Approach
+0BWQ00Z	1	Revision of Drainage Device in Pleura, Open Approach
+0BWQ02Z	1	Revision of Monitoring Device in Pleura, Open Approach
+0BWQ0YZ	1	Revision of Other Device in Pleura, Open Approach
+0BWQ30Z	1	Revision of Drainage Device in Pleura, Percutaneous Approach
+0BWQ32Z	1	Revision of Monitoring Device in Pleura, Percutaneous Approach
+0BWQ3YZ	1	Revision of Other Device in Pleura, Percutaneous Approach
+0BWQ40Z	1	Revision of Drainage Device in Pleura, Percutaneous Endoscopic Approach
+0BWQ42Z	1	Revision of Monitoring Device in Pleura, Percutaneous Endoscopic Approach
+0BWQ4YZ	1	Revision of Other Device in Pleura, Percutaneous Endoscopic Approach
+0BWQ70Z	1	Revision of Drainage Device in Pleura, Via Natural or Artificial Opening
+0BWQ72Z	1	Revision of Monitoring Device in Pleura, Via Natural or Artificial Opening
+0BWQ7YZ	1	Revision of Other Device in Pleura, Via Natural or Artificial Opening
+0BWQ80Z	1	Revision of Drainage Device in Pleura, Via Natural or Artificial Opening Endoscopic
+0BWQ82Z	1	Revision of Monitoring Device in Pleura, Via Natural or Artificial Opening Endoscopic
+0BWQ8YZ	1	Revision of Other Device in Pleura, Via Natural or Artificial Opening Endoscopic
+0BWQX0Z	1	Revision of Drainage Device in Pleura, External Approach
+0BWQX2Z	1	Revision of Monitoring Device in Pleura, External Approach
+0BWT00Z	1	Revision of Drainage Device in Diaphragm, Open Approach
+0BWT02Z	1	Revision of Monitoring Device in Diaphragm, Open Approach
+0BWT07Z	1	Revision of Autologous Tissue Substitute in Diaphragm, Open Approach
+0BWT0JZ	1	Revision of Synthetic Substitute in Diaphragm, Open Approach
+0BWT0KZ	1	Revision of Nonautologous Tissue Substitute in Diaphragm, Open Approach
+0BWT0MZ	1	Revision of Diaphragmatic Pacemaker Lead in Diaphragm, Open Approach
+0BWT0YZ	1	Revision of Other Device in Diaphragm, Open Approach
+0BWT30Z	1	Revision of Drainage Device in Diaphragm, Percutaneous Approach
+0BWT32Z	1	Revision of Monitoring Device in Diaphragm, Percutaneous Approach
+0BWT37Z	1	Revision of Autologous Tissue Substitute in Diaphragm, Percutaneous Approach
+0BWT3JZ	1	Revision of Synthetic Substitute in Diaphragm, Percutaneous Approach
+0BWT3KZ	1	Revision of Nonautologous Tissue Substitute in Diaphragm, Percutaneous Approach
+0BWT3MZ	1	Revision of Diaphragmatic Pacemaker Lead in Diaphragm, Percutaneous Approach
+0BWT3YZ	1	Revision of Other Device in Diaphragm, Percutaneous Approach
+0BWT40Z	1	Revision of Drainage Device in Diaphragm, Percutaneous Endoscopic Approach
+0BWT42Z	1	Revision of Monitoring Device in Diaphragm, Percutaneous Endoscopic Approach
+0BWT47Z	1	Revision of Autologous Tissue Substitute in Diaphragm, Percutaneous Endoscopic Approach
+0BWT4JZ	1	Revision of Synthetic Substitute in Diaphragm, Percutaneous Endoscopic Approach
+0BWT4KZ	1	Revision of Nonautologous Tissue Substitute in Diaphragm, Percutaneous Endoscopic Approach
+0BWT4MZ	1	Revision of Diaphragmatic Pacemaker Lead in Diaphragm, Percutaneous Endoscopic Approach
+0BWT4YZ	1	Revision of Other Device in Diaphragm, Percutaneous Endoscopic Approach
+0BWT70Z	1	Revision of Drainage Device in Diaphragm, Via Natural or Artificial Opening
+0BWT72Z	1	Revision of Monitoring Device in Diaphragm, Via Natural or Artificial Opening
+0BWT77Z	1	Revision of Autologous Tissue Substitute in Diaphragm, Via Natural or Artificial Opening
+0BWT7JZ	1	Revision of Synthetic Substitute in Diaphragm, Via Natural or Artificial Opening
+0BWT7KZ	1	Revision of Nonautologous Tissue Substitute in Diaphragm, Via Natural or Artificial Opening
+0BWT7MZ	1	Revision of Diaphragmatic Pacemaker Lead in Diaphragm, Via Natural or Artificial Opening
+0BWT7YZ	1	Revision of Other Device in Diaphragm, Via Natural or Artificial Opening
+0BWT80Z	1	Revision of Drainage Device in Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BWT82Z	1	Revision of Monitoring Device in Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BWT87Z	1	Revision of Autologous Tissue Substitute in Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BWT8JZ	1	Revision of Synthetic Substitute in Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BWT8KZ	1	Revision of Nonautologous Tissue Substitute in Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BWT8MZ	1	Revision of Diaphragmatic Pacemaker Lead in Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BWT8YZ	1	Revision of Other Device in Diaphragm, Via Natural or Artificial Opening Endoscopic
+0BWTX0Z	1	Revision of Drainage Device in Diaphragm, External Approach
+0BWTX2Z	1	Revision of Monitoring Device in Diaphragm, External Approach
+0BWTX7Z	1	Revision of Autologous Tissue Substitute in Diaphragm, External Approach
+0BWTXJZ	1	Revision of Synthetic Substitute in Diaphragm, External Approach
+0BWTXKZ	1	Revision of Nonautologous Tissue Substitute in Diaphragm, External Approach
+0BWTXMZ	1	Revision of Diaphragmatic Pacemaker Lead in Diaphragm, External Approach
+0BY	0	Respiratory System, Transplantation
+0BYC0Z0	1	Transplantation of Right Upper Lung Lobe, Allogeneic, Open Approach
+0BYC0Z1	1	Transplantation of Right Upper Lung Lobe, Syngeneic, Open Approach
+0BYC0Z2	1	Transplantation of Right Upper Lung Lobe, Zooplastic, Open Approach
+0BYD0Z0	1	Transplantation of Right Middle Lung Lobe, Allogeneic, Open Approach
+0BYD0Z1	1	Transplantation of Right Middle Lung Lobe, Syngeneic, Open Approach
+0BYD0Z2	1	Transplantation of Right Middle Lung Lobe, Zooplastic, Open Approach
+0BYF0Z0	1	Transplantation of Right Lower Lung Lobe, Allogeneic, Open Approach
+0BYF0Z1	1	Transplantation of Right Lower Lung Lobe, Syngeneic, Open Approach
+0BYF0Z2	1	Transplantation of Right Lower Lung Lobe, Zooplastic, Open Approach
+0BYG0Z0	1	Transplantation of Left Upper Lung Lobe, Allogeneic, Open Approach
+0BYG0Z1	1	Transplantation of Left Upper Lung Lobe, Syngeneic, Open Approach
+0BYG0Z2	1	Transplantation of Left Upper Lung Lobe, Zooplastic, Open Approach
+0BYH0Z0	1	Transplantation of Lung Lingula, Allogeneic, Open Approach
+0BYH0Z1	1	Transplantation of Lung Lingula, Syngeneic, Open Approach
+0BYH0Z2	1	Transplantation of Lung Lingula, Zooplastic, Open Approach
+0BYJ0Z0	1	Transplantation of Left Lower Lung Lobe, Allogeneic, Open Approach
+0BYJ0Z1	1	Transplantation of Left Lower Lung Lobe, Syngeneic, Open Approach
+0BYJ0Z2	1	Transplantation of Left Lower Lung Lobe, Zooplastic, Open Approach
+0BYK0Z0	1	Transplantation of Right Lung, Allogeneic, Open Approach
+0BYK0Z1	1	Transplantation of Right Lung, Syngeneic, Open Approach
+0BYK0Z2	1	Transplantation of Right Lung, Zooplastic, Open Approach
+0BYL0Z0	1	Transplantation of Left Lung, Allogeneic, Open Approach
+0BYL0Z1	1	Transplantation of Left Lung, Syngeneic, Open Approach
+0BYL0Z2	1	Transplantation of Left Lung, Zooplastic, Open Approach
+0BYM0Z0	1	Transplantation of Bilateral Lungs, Allogeneic, Open Approach
+0BYM0Z1	1	Transplantation of Bilateral Lungs, Syngeneic, Open Approach
+0BYM0Z2	1	Transplantation of Bilateral Lungs, Zooplastic, Open Approach

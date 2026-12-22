@@ -1,0 +1,1563 @@
+0L2	0	Tendons, Change
+0L2XX0Z	1	Change Drainage Device in Upper Tendon, External Approach
+0L2XXYZ	1	Change Other Device in Upper Tendon, External Approach
+0L2YX0Z	1	Change Drainage Device in Lower Tendon, External Approach
+0L2YXYZ	1	Change Other Device in Lower Tendon, External Approach
+0L5	0	Tendons, Destruction
+0L500ZZ	1	Destruction of Head and Neck Tendon, Open Approach
+0L503ZZ	1	Destruction of Head and Neck Tendon, Percutaneous Approach
+0L504ZZ	1	Destruction of Head and Neck Tendon, Percutaneous Endoscopic Approach
+0L510ZZ	1	Destruction of Right Shoulder Tendon, Open Approach
+0L513ZZ	1	Destruction of Right Shoulder Tendon, Percutaneous Approach
+0L514ZZ	1	Destruction of Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0L520ZZ	1	Destruction of Left Shoulder Tendon, Open Approach
+0L523ZZ	1	Destruction of Left Shoulder Tendon, Percutaneous Approach
+0L524ZZ	1	Destruction of Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0L530ZZ	1	Destruction of Right Upper Arm Tendon, Open Approach
+0L533ZZ	1	Destruction of Right Upper Arm Tendon, Percutaneous Approach
+0L534ZZ	1	Destruction of Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0L540ZZ	1	Destruction of Left Upper Arm Tendon, Open Approach
+0L543ZZ	1	Destruction of Left Upper Arm Tendon, Percutaneous Approach
+0L544ZZ	1	Destruction of Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0L550ZZ	1	Destruction of Right Lower Arm and Wrist Tendon, Open Approach
+0L553ZZ	1	Destruction of Right Lower Arm and Wrist Tendon, Percutaneous Approach
+0L554ZZ	1	Destruction of Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0L560ZZ	1	Destruction of Left Lower Arm and Wrist Tendon, Open Approach
+0L563ZZ	1	Destruction of Left Lower Arm and Wrist Tendon, Percutaneous Approach
+0L564ZZ	1	Destruction of Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0L570ZZ	1	Destruction of Right Hand Tendon, Open Approach
+0L573ZZ	1	Destruction of Right Hand Tendon, Percutaneous Approach
+0L574ZZ	1	Destruction of Right Hand Tendon, Percutaneous Endoscopic Approach
+0L580ZZ	1	Destruction of Left Hand Tendon, Open Approach
+0L583ZZ	1	Destruction of Left Hand Tendon, Percutaneous Approach
+0L584ZZ	1	Destruction of Left Hand Tendon, Percutaneous Endoscopic Approach
+0L590ZZ	1	Destruction of Right Trunk Tendon, Open Approach
+0L593ZZ	1	Destruction of Right Trunk Tendon, Percutaneous Approach
+0L594ZZ	1	Destruction of Right Trunk Tendon, Percutaneous Endoscopic Approach
+0L5B0ZZ	1	Destruction of Left Trunk Tendon, Open Approach
+0L5B3ZZ	1	Destruction of Left Trunk Tendon, Percutaneous Approach
+0L5B4ZZ	1	Destruction of Left Trunk Tendon, Percutaneous Endoscopic Approach
+0L5C0ZZ	1	Destruction of Right Thorax Tendon, Open Approach
+0L5C3ZZ	1	Destruction of Right Thorax Tendon, Percutaneous Approach
+0L5C4ZZ	1	Destruction of Right Thorax Tendon, Percutaneous Endoscopic Approach
+0L5D0ZZ	1	Destruction of Left Thorax Tendon, Open Approach
+0L5D3ZZ	1	Destruction of Left Thorax Tendon, Percutaneous Approach
+0L5D4ZZ	1	Destruction of Left Thorax Tendon, Percutaneous Endoscopic Approach
+0L5F0ZZ	1	Destruction of Right Abdomen Tendon, Open Approach
+0L5F3ZZ	1	Destruction of Right Abdomen Tendon, Percutaneous Approach
+0L5F4ZZ	1	Destruction of Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0L5G0ZZ	1	Destruction of Left Abdomen Tendon, Open Approach
+0L5G3ZZ	1	Destruction of Left Abdomen Tendon, Percutaneous Approach
+0L5G4ZZ	1	Destruction of Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0L5H0ZZ	1	Destruction of Perineum Tendon, Open Approach
+0L5H3ZZ	1	Destruction of Perineum Tendon, Percutaneous Approach
+0L5H4ZZ	1	Destruction of Perineum Tendon, Percutaneous Endoscopic Approach
+0L5J0ZZ	1	Destruction of Right Hip Tendon, Open Approach
+0L5J3ZZ	1	Destruction of Right Hip Tendon, Percutaneous Approach
+0L5J4ZZ	1	Destruction of Right Hip Tendon, Percutaneous Endoscopic Approach
+0L5K0ZZ	1	Destruction of Left Hip Tendon, Open Approach
+0L5K3ZZ	1	Destruction of Left Hip Tendon, Percutaneous Approach
+0L5K4ZZ	1	Destruction of Left Hip Tendon, Percutaneous Endoscopic Approach
+0L5L0ZZ	1	Destruction of Right Upper Leg Tendon, Open Approach
+0L5L3ZZ	1	Destruction of Right Upper Leg Tendon, Percutaneous Approach
+0L5L4ZZ	1	Destruction of Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0L5M0ZZ	1	Destruction of Left Upper Leg Tendon, Open Approach
+0L5M3ZZ	1	Destruction of Left Upper Leg Tendon, Percutaneous Approach
+0L5M4ZZ	1	Destruction of Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0L5N0ZZ	1	Destruction of Right Lower Leg Tendon, Open Approach
+0L5N3ZZ	1	Destruction of Right Lower Leg Tendon, Percutaneous Approach
+0L5N4ZZ	1	Destruction of Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0L5P0ZZ	1	Destruction of Left Lower Leg Tendon, Open Approach
+0L5P3ZZ	1	Destruction of Left Lower Leg Tendon, Percutaneous Approach
+0L5P4ZZ	1	Destruction of Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0L5Q0ZZ	1	Destruction of Right Knee Tendon, Open Approach
+0L5Q3ZZ	1	Destruction of Right Knee Tendon, Percutaneous Approach
+0L5Q4ZZ	1	Destruction of Right Knee Tendon, Percutaneous Endoscopic Approach
+0L5R0ZZ	1	Destruction of Left Knee Tendon, Open Approach
+0L5R3ZZ	1	Destruction of Left Knee Tendon, Percutaneous Approach
+0L5R4ZZ	1	Destruction of Left Knee Tendon, Percutaneous Endoscopic Approach
+0L5S0ZZ	1	Destruction of Right Ankle Tendon, Open Approach
+0L5S3ZZ	1	Destruction of Right Ankle Tendon, Percutaneous Approach
+0L5S4ZZ	1	Destruction of Right Ankle Tendon, Percutaneous Endoscopic Approach
+0L5T0ZZ	1	Destruction of Left Ankle Tendon, Open Approach
+0L5T3ZZ	1	Destruction of Left Ankle Tendon, Percutaneous Approach
+0L5T4ZZ	1	Destruction of Left Ankle Tendon, Percutaneous Endoscopic Approach
+0L5V0ZZ	1	Destruction of Right Foot Tendon, Open Approach
+0L5V3ZZ	1	Destruction of Right Foot Tendon, Percutaneous Approach
+0L5V4ZZ	1	Destruction of Right Foot Tendon, Percutaneous Endoscopic Approach
+0L5W0ZZ	1	Destruction of Left Foot Tendon, Open Approach
+0L5W3ZZ	1	Destruction of Left Foot Tendon, Percutaneous Approach
+0L5W4ZZ	1	Destruction of Left Foot Tendon, Percutaneous Endoscopic Approach
+0L8	0	Tendons, Division
+0L800ZZ	1	Division of Head and Neck Tendon, Open Approach
+0L803ZZ	1	Division of Head and Neck Tendon, Percutaneous Approach
+0L804ZZ	1	Division of Head and Neck Tendon, Percutaneous Endoscopic Approach
+0L810ZZ	1	Division of Right Shoulder Tendon, Open Approach
+0L813ZZ	1	Division of Right Shoulder Tendon, Percutaneous Approach
+0L814ZZ	1	Division of Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0L820ZZ	1	Division of Left Shoulder Tendon, Open Approach
+0L823ZZ	1	Division of Left Shoulder Tendon, Percutaneous Approach
+0L824ZZ	1	Division of Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0L830ZZ	1	Division of Right Upper Arm Tendon, Open Approach
+0L833ZZ	1	Division of Right Upper Arm Tendon, Percutaneous Approach
+0L834ZZ	1	Division of Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0L840ZZ	1	Division of Left Upper Arm Tendon, Open Approach
+0L843ZZ	1	Division of Left Upper Arm Tendon, Percutaneous Approach
+0L844ZZ	1	Division of Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0L850ZZ	1	Division of Right Lower Arm and Wrist Tendon, Open Approach
+0L853ZZ	1	Division of Right Lower Arm and Wrist Tendon, Percutaneous Approach
+0L854ZZ	1	Division of Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0L860ZZ	1	Division of Left Lower Arm and Wrist Tendon, Open Approach
+0L863ZZ	1	Division of Left Lower Arm and Wrist Tendon, Percutaneous Approach
+0L864ZZ	1	Division of Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0L870ZZ	1	Division of Right Hand Tendon, Open Approach
+0L873ZZ	1	Division of Right Hand Tendon, Percutaneous Approach
+0L874ZZ	1	Division of Right Hand Tendon, Percutaneous Endoscopic Approach
+0L880ZZ	1	Division of Left Hand Tendon, Open Approach
+0L883ZZ	1	Division of Left Hand Tendon, Percutaneous Approach
+0L884ZZ	1	Division of Left Hand Tendon, Percutaneous Endoscopic Approach
+0L890ZZ	1	Division of Right Trunk Tendon, Open Approach
+0L893ZZ	1	Division of Right Trunk Tendon, Percutaneous Approach
+0L894ZZ	1	Division of Right Trunk Tendon, Percutaneous Endoscopic Approach
+0L8B0ZZ	1	Division of Left Trunk Tendon, Open Approach
+0L8B3ZZ	1	Division of Left Trunk Tendon, Percutaneous Approach
+0L8B4ZZ	1	Division of Left Trunk Tendon, Percutaneous Endoscopic Approach
+0L8C0ZZ	1	Division of Right Thorax Tendon, Open Approach
+0L8C3ZZ	1	Division of Right Thorax Tendon, Percutaneous Approach
+0L8C4ZZ	1	Division of Right Thorax Tendon, Percutaneous Endoscopic Approach
+0L8D0ZZ	1	Division of Left Thorax Tendon, Open Approach
+0L8D3ZZ	1	Division of Left Thorax Tendon, Percutaneous Approach
+0L8D4ZZ	1	Division of Left Thorax Tendon, Percutaneous Endoscopic Approach
+0L8F0ZZ	1	Division of Right Abdomen Tendon, Open Approach
+0L8F3ZZ	1	Division of Right Abdomen Tendon, Percutaneous Approach
+0L8F4ZZ	1	Division of Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0L8G0ZZ	1	Division of Left Abdomen Tendon, Open Approach
+0L8G3ZZ	1	Division of Left Abdomen Tendon, Percutaneous Approach
+0L8G4ZZ	1	Division of Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0L8H0ZZ	1	Division of Perineum Tendon, Open Approach
+0L8H3ZZ	1	Division of Perineum Tendon, Percutaneous Approach
+0L8H4ZZ	1	Division of Perineum Tendon, Percutaneous Endoscopic Approach
+0L8J0ZZ	1	Division of Right Hip Tendon, Open Approach
+0L8J3ZZ	1	Division of Right Hip Tendon, Percutaneous Approach
+0L8J4ZZ	1	Division of Right Hip Tendon, Percutaneous Endoscopic Approach
+0L8K0ZZ	1	Division of Left Hip Tendon, Open Approach
+0L8K3ZZ	1	Division of Left Hip Tendon, Percutaneous Approach
+0L8K4ZZ	1	Division of Left Hip Tendon, Percutaneous Endoscopic Approach
+0L8L0ZZ	1	Division of Right Upper Leg Tendon, Open Approach
+0L8L3ZZ	1	Division of Right Upper Leg Tendon, Percutaneous Approach
+0L8L4ZZ	1	Division of Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0L8M0ZZ	1	Division of Left Upper Leg Tendon, Open Approach
+0L8M3ZZ	1	Division of Left Upper Leg Tendon, Percutaneous Approach
+0L8M4ZZ	1	Division of Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0L8N0ZZ	1	Division of Right Lower Leg Tendon, Open Approach
+0L8N3ZZ	1	Division of Right Lower Leg Tendon, Percutaneous Approach
+0L8N4ZZ	1	Division of Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0L8P0ZZ	1	Division of Left Lower Leg Tendon, Open Approach
+0L8P3ZZ	1	Division of Left Lower Leg Tendon, Percutaneous Approach
+0L8P4ZZ	1	Division of Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0L8Q0ZZ	1	Division of Right Knee Tendon, Open Approach
+0L8Q3ZZ	1	Division of Right Knee Tendon, Percutaneous Approach
+0L8Q4ZZ	1	Division of Right Knee Tendon, Percutaneous Endoscopic Approach
+0L8R0ZZ	1	Division of Left Knee Tendon, Open Approach
+0L8R3ZZ	1	Division of Left Knee Tendon, Percutaneous Approach
+0L8R4ZZ	1	Division of Left Knee Tendon, Percutaneous Endoscopic Approach
+0L8S0ZZ	1	Division of Right Ankle Tendon, Open Approach
+0L8S3ZZ	1	Division of Right Ankle Tendon, Percutaneous Approach
+0L8S4ZZ	1	Division of Right Ankle Tendon, Percutaneous Endoscopic Approach
+0L8T0ZZ	1	Division of Left Ankle Tendon, Open Approach
+0L8T3ZZ	1	Division of Left Ankle Tendon, Percutaneous Approach
+0L8T4ZZ	1	Division of Left Ankle Tendon, Percutaneous Endoscopic Approach
+0L8V0ZZ	1	Division of Right Foot Tendon, Open Approach
+0L8V3ZZ	1	Division of Right Foot Tendon, Percutaneous Approach
+0L8V4ZZ	1	Division of Right Foot Tendon, Percutaneous Endoscopic Approach
+0L8W0ZZ	1	Division of Left Foot Tendon, Open Approach
+0L8W3ZZ	1	Division of Left Foot Tendon, Percutaneous Approach
+0L8W4ZZ	1	Division of Left Foot Tendon, Percutaneous Endoscopic Approach
+0L9	0	Tendons, Drainage
+0L9000Z	1	Drainage of Head and Neck Tendon with Drainage Device, Open Approach
+0L900ZX	1	Drainage of Head and Neck Tendon, Open Approach, Diagnostic
+0L900ZZ	1	Drainage of Head and Neck Tendon, Open Approach
+0L9030Z	1	Drainage of Head and Neck Tendon with Drainage Device, Percutaneous Approach
+0L903ZX	1	Drainage of Head and Neck Tendon, Percutaneous Approach, Diagnostic
+0L903ZZ	1	Drainage of Head and Neck Tendon, Percutaneous Approach
+0L9040Z	1	Drainage of Head and Neck Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L904ZX	1	Drainage of Head and Neck Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L904ZZ	1	Drainage of Head and Neck Tendon, Percutaneous Endoscopic Approach
+0L9100Z	1	Drainage of Right Shoulder Tendon with Drainage Device, Open Approach
+0L910ZX	1	Drainage of Right Shoulder Tendon, Open Approach, Diagnostic
+0L910ZZ	1	Drainage of Right Shoulder Tendon, Open Approach
+0L9130Z	1	Drainage of Right Shoulder Tendon with Drainage Device, Percutaneous Approach
+0L913ZX	1	Drainage of Right Shoulder Tendon, Percutaneous Approach, Diagnostic
+0L913ZZ	1	Drainage of Right Shoulder Tendon, Percutaneous Approach
+0L9140Z	1	Drainage of Right Shoulder Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L914ZX	1	Drainage of Right Shoulder Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L914ZZ	1	Drainage of Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0L9200Z	1	Drainage of Left Shoulder Tendon with Drainage Device, Open Approach
+0L920ZX	1	Drainage of Left Shoulder Tendon, Open Approach, Diagnostic
+0L920ZZ	1	Drainage of Left Shoulder Tendon, Open Approach
+0L9230Z	1	Drainage of Left Shoulder Tendon with Drainage Device, Percutaneous Approach
+0L923ZX	1	Drainage of Left Shoulder Tendon, Percutaneous Approach, Diagnostic
+0L923ZZ	1	Drainage of Left Shoulder Tendon, Percutaneous Approach
+0L9240Z	1	Drainage of Left Shoulder Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L924ZX	1	Drainage of Left Shoulder Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L924ZZ	1	Drainage of Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0L9300Z	1	Drainage of Right Upper Arm Tendon with Drainage Device, Open Approach
+0L930ZX	1	Drainage of Right Upper Arm Tendon, Open Approach, Diagnostic
+0L930ZZ	1	Drainage of Right Upper Arm Tendon, Open Approach
+0L9330Z	1	Drainage of Right Upper Arm Tendon with Drainage Device, Percutaneous Approach
+0L933ZX	1	Drainage of Right Upper Arm Tendon, Percutaneous Approach, Diagnostic
+0L933ZZ	1	Drainage of Right Upper Arm Tendon, Percutaneous Approach
+0L9340Z	1	Drainage of Right Upper Arm Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L934ZX	1	Drainage of Right Upper Arm Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L934ZZ	1	Drainage of Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0L9400Z	1	Drainage of Left Upper Arm Tendon with Drainage Device, Open Approach
+0L940ZX	1	Drainage of Left Upper Arm Tendon, Open Approach, Diagnostic
+0L940ZZ	1	Drainage of Left Upper Arm Tendon, Open Approach
+0L9430Z	1	Drainage of Left Upper Arm Tendon with Drainage Device, Percutaneous Approach
+0L943ZX	1	Drainage of Left Upper Arm Tendon, Percutaneous Approach, Diagnostic
+0L943ZZ	1	Drainage of Left Upper Arm Tendon, Percutaneous Approach
+0L9440Z	1	Drainage of Left Upper Arm Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L944ZX	1	Drainage of Left Upper Arm Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L944ZZ	1	Drainage of Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0L9500Z	1	Drainage of Right Lower Arm and Wrist Tendon with Drainage Device, Open Approach
+0L950ZX	1	Drainage of Right Lower Arm and Wrist Tendon, Open Approach, Diagnostic
+0L950ZZ	1	Drainage of Right Lower Arm and Wrist Tendon, Open Approach
+0L9530Z	1	Drainage of Right Lower Arm and Wrist Tendon with Drainage Device, Percutaneous Approach
+0L953ZX	1	Drainage of Right Lower Arm and Wrist Tendon, Percutaneous Approach, Diagnostic
+0L953ZZ	1	Drainage of Right Lower Arm and Wrist Tendon, Percutaneous Approach
+0L9540Z	1	Drainage of Right Lower Arm and Wrist Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L954ZX	1	Drainage of Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L954ZZ	1	Drainage of Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0L9600Z	1	Drainage of Left Lower Arm and Wrist Tendon with Drainage Device, Open Approach
+0L960ZX	1	Drainage of Left Lower Arm and Wrist Tendon, Open Approach, Diagnostic
+0L960ZZ	1	Drainage of Left Lower Arm and Wrist Tendon, Open Approach
+0L9630Z	1	Drainage of Left Lower Arm and Wrist Tendon with Drainage Device, Percutaneous Approach
+0L963ZX	1	Drainage of Left Lower Arm and Wrist Tendon, Percutaneous Approach, Diagnostic
+0L963ZZ	1	Drainage of Left Lower Arm and Wrist Tendon, Percutaneous Approach
+0L9640Z	1	Drainage of Left Lower Arm and Wrist Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L964ZX	1	Drainage of Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L964ZZ	1	Drainage of Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0L9700Z	1	Drainage of Right Hand Tendon with Drainage Device, Open Approach
+0L970ZX	1	Drainage of Right Hand Tendon, Open Approach, Diagnostic
+0L970ZZ	1	Drainage of Right Hand Tendon, Open Approach
+0L9730Z	1	Drainage of Right Hand Tendon with Drainage Device, Percutaneous Approach
+0L973ZX	1	Drainage of Right Hand Tendon, Percutaneous Approach, Diagnostic
+0L973ZZ	1	Drainage of Right Hand Tendon, Percutaneous Approach
+0L9740Z	1	Drainage of Right Hand Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L974ZX	1	Drainage of Right Hand Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L974ZZ	1	Drainage of Right Hand Tendon, Percutaneous Endoscopic Approach
+0L9800Z	1	Drainage of Left Hand Tendon with Drainage Device, Open Approach
+0L980ZX	1	Drainage of Left Hand Tendon, Open Approach, Diagnostic
+0L980ZZ	1	Drainage of Left Hand Tendon, Open Approach
+0L9830Z	1	Drainage of Left Hand Tendon with Drainage Device, Percutaneous Approach
+0L983ZX	1	Drainage of Left Hand Tendon, Percutaneous Approach, Diagnostic
+0L983ZZ	1	Drainage of Left Hand Tendon, Percutaneous Approach
+0L9840Z	1	Drainage of Left Hand Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L984ZX	1	Drainage of Left Hand Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L984ZZ	1	Drainage of Left Hand Tendon, Percutaneous Endoscopic Approach
+0L9900Z	1	Drainage of Right Trunk Tendon with Drainage Device, Open Approach
+0L990ZX	1	Drainage of Right Trunk Tendon, Open Approach, Diagnostic
+0L990ZZ	1	Drainage of Right Trunk Tendon, Open Approach
+0L9930Z	1	Drainage of Right Trunk Tendon with Drainage Device, Percutaneous Approach
+0L993ZX	1	Drainage of Right Trunk Tendon, Percutaneous Approach, Diagnostic
+0L993ZZ	1	Drainage of Right Trunk Tendon, Percutaneous Approach
+0L9940Z	1	Drainage of Right Trunk Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L994ZX	1	Drainage of Right Trunk Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L994ZZ	1	Drainage of Right Trunk Tendon, Percutaneous Endoscopic Approach
+0L9B00Z	1	Drainage of Left Trunk Tendon with Drainage Device, Open Approach
+0L9B0ZX	1	Drainage of Left Trunk Tendon, Open Approach, Diagnostic
+0L9B0ZZ	1	Drainage of Left Trunk Tendon, Open Approach
+0L9B30Z	1	Drainage of Left Trunk Tendon with Drainage Device, Percutaneous Approach
+0L9B3ZX	1	Drainage of Left Trunk Tendon, Percutaneous Approach, Diagnostic
+0L9B3ZZ	1	Drainage of Left Trunk Tendon, Percutaneous Approach
+0L9B40Z	1	Drainage of Left Trunk Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9B4ZX	1	Drainage of Left Trunk Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9B4ZZ	1	Drainage of Left Trunk Tendon, Percutaneous Endoscopic Approach
+0L9C00Z	1	Drainage of Right Thorax Tendon with Drainage Device, Open Approach
+0L9C0ZX	1	Drainage of Right Thorax Tendon, Open Approach, Diagnostic
+0L9C0ZZ	1	Drainage of Right Thorax Tendon, Open Approach
+0L9C30Z	1	Drainage of Right Thorax Tendon with Drainage Device, Percutaneous Approach
+0L9C3ZX	1	Drainage of Right Thorax Tendon, Percutaneous Approach, Diagnostic
+0L9C3ZZ	1	Drainage of Right Thorax Tendon, Percutaneous Approach
+0L9C40Z	1	Drainage of Right Thorax Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9C4ZX	1	Drainage of Right Thorax Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9C4ZZ	1	Drainage of Right Thorax Tendon, Percutaneous Endoscopic Approach
+0L9D00Z	1	Drainage of Left Thorax Tendon with Drainage Device, Open Approach
+0L9D0ZX	1	Drainage of Left Thorax Tendon, Open Approach, Diagnostic
+0L9D0ZZ	1	Drainage of Left Thorax Tendon, Open Approach
+0L9D30Z	1	Drainage of Left Thorax Tendon with Drainage Device, Percutaneous Approach
+0L9D3ZX	1	Drainage of Left Thorax Tendon, Percutaneous Approach, Diagnostic
+0L9D3ZZ	1	Drainage of Left Thorax Tendon, Percutaneous Approach
+0L9D40Z	1	Drainage of Left Thorax Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9D4ZX	1	Drainage of Left Thorax Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9D4ZZ	1	Drainage of Left Thorax Tendon, Percutaneous Endoscopic Approach
+0L9F00Z	1	Drainage of Right Abdomen Tendon with Drainage Device, Open Approach
+0L9F0ZX	1	Drainage of Right Abdomen Tendon, Open Approach, Diagnostic
+0L9F0ZZ	1	Drainage of Right Abdomen Tendon, Open Approach
+0L9F30Z	1	Drainage of Right Abdomen Tendon with Drainage Device, Percutaneous Approach
+0L9F3ZX	1	Drainage of Right Abdomen Tendon, Percutaneous Approach, Diagnostic
+0L9F3ZZ	1	Drainage of Right Abdomen Tendon, Percutaneous Approach
+0L9F40Z	1	Drainage of Right Abdomen Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9F4ZX	1	Drainage of Right Abdomen Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9F4ZZ	1	Drainage of Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0L9G00Z	1	Drainage of Left Abdomen Tendon with Drainage Device, Open Approach
+0L9G0ZX	1	Drainage of Left Abdomen Tendon, Open Approach, Diagnostic
+0L9G0ZZ	1	Drainage of Left Abdomen Tendon, Open Approach
+0L9G30Z	1	Drainage of Left Abdomen Tendon with Drainage Device, Percutaneous Approach
+0L9G3ZX	1	Drainage of Left Abdomen Tendon, Percutaneous Approach, Diagnostic
+0L9G3ZZ	1	Drainage of Left Abdomen Tendon, Percutaneous Approach
+0L9G40Z	1	Drainage of Left Abdomen Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9G4ZX	1	Drainage of Left Abdomen Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9G4ZZ	1	Drainage of Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0L9H00Z	1	Drainage of Perineum Tendon with Drainage Device, Open Approach
+0L9H0ZX	1	Drainage of Perineum Tendon, Open Approach, Diagnostic
+0L9H0ZZ	1	Drainage of Perineum Tendon, Open Approach
+0L9H30Z	1	Drainage of Perineum Tendon with Drainage Device, Percutaneous Approach
+0L9H3ZX	1	Drainage of Perineum Tendon, Percutaneous Approach, Diagnostic
+0L9H3ZZ	1	Drainage of Perineum Tendon, Percutaneous Approach
+0L9H40Z	1	Drainage of Perineum Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9H4ZX	1	Drainage of Perineum Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9H4ZZ	1	Drainage of Perineum Tendon, Percutaneous Endoscopic Approach
+0L9J00Z	1	Drainage of Right Hip Tendon with Drainage Device, Open Approach
+0L9J0ZX	1	Drainage of Right Hip Tendon, Open Approach, Diagnostic
+0L9J0ZZ	1	Drainage of Right Hip Tendon, Open Approach
+0L9J30Z	1	Drainage of Right Hip Tendon with Drainage Device, Percutaneous Approach
+0L9J3ZX	1	Drainage of Right Hip Tendon, Percutaneous Approach, Diagnostic
+0L9J3ZZ	1	Drainage of Right Hip Tendon, Percutaneous Approach
+0L9J40Z	1	Drainage of Right Hip Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9J4ZX	1	Drainage of Right Hip Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9J4ZZ	1	Drainage of Right Hip Tendon, Percutaneous Endoscopic Approach
+0L9K00Z	1	Drainage of Left Hip Tendon with Drainage Device, Open Approach
+0L9K0ZX	1	Drainage of Left Hip Tendon, Open Approach, Diagnostic
+0L9K0ZZ	1	Drainage of Left Hip Tendon, Open Approach
+0L9K30Z	1	Drainage of Left Hip Tendon with Drainage Device, Percutaneous Approach
+0L9K3ZX	1	Drainage of Left Hip Tendon, Percutaneous Approach, Diagnostic
+0L9K3ZZ	1	Drainage of Left Hip Tendon, Percutaneous Approach
+0L9K40Z	1	Drainage of Left Hip Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9K4ZX	1	Drainage of Left Hip Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9K4ZZ	1	Drainage of Left Hip Tendon, Percutaneous Endoscopic Approach
+0L9L00Z	1	Drainage of Right Upper Leg Tendon with Drainage Device, Open Approach
+0L9L0ZX	1	Drainage of Right Upper Leg Tendon, Open Approach, Diagnostic
+0L9L0ZZ	1	Drainage of Right Upper Leg Tendon, Open Approach
+0L9L30Z	1	Drainage of Right Upper Leg Tendon with Drainage Device, Percutaneous Approach
+0L9L3ZX	1	Drainage of Right Upper Leg Tendon, Percutaneous Approach, Diagnostic
+0L9L3ZZ	1	Drainage of Right Upper Leg Tendon, Percutaneous Approach
+0L9L40Z	1	Drainage of Right Upper Leg Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9L4ZX	1	Drainage of Right Upper Leg Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9L4ZZ	1	Drainage of Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0L9M00Z	1	Drainage of Left Upper Leg Tendon with Drainage Device, Open Approach
+0L9M0ZX	1	Drainage of Left Upper Leg Tendon, Open Approach, Diagnostic
+0L9M0ZZ	1	Drainage of Left Upper Leg Tendon, Open Approach
+0L9M30Z	1	Drainage of Left Upper Leg Tendon with Drainage Device, Percutaneous Approach
+0L9M3ZX	1	Drainage of Left Upper Leg Tendon, Percutaneous Approach, Diagnostic
+0L9M3ZZ	1	Drainage of Left Upper Leg Tendon, Percutaneous Approach
+0L9M40Z	1	Drainage of Left Upper Leg Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9M4ZX	1	Drainage of Left Upper Leg Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9M4ZZ	1	Drainage of Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0L9N00Z	1	Drainage of Right Lower Leg Tendon with Drainage Device, Open Approach
+0L9N0ZX	1	Drainage of Right Lower Leg Tendon, Open Approach, Diagnostic
+0L9N0ZZ	1	Drainage of Right Lower Leg Tendon, Open Approach
+0L9N30Z	1	Drainage of Right Lower Leg Tendon with Drainage Device, Percutaneous Approach
+0L9N3ZX	1	Drainage of Right Lower Leg Tendon, Percutaneous Approach, Diagnostic
+0L9N3ZZ	1	Drainage of Right Lower Leg Tendon, Percutaneous Approach
+0L9N40Z	1	Drainage of Right Lower Leg Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9N4ZX	1	Drainage of Right Lower Leg Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9N4ZZ	1	Drainage of Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0L9P00Z	1	Drainage of Left Lower Leg Tendon with Drainage Device, Open Approach
+0L9P0ZX	1	Drainage of Left Lower Leg Tendon, Open Approach, Diagnostic
+0L9P0ZZ	1	Drainage of Left Lower Leg Tendon, Open Approach
+0L9P30Z	1	Drainage of Left Lower Leg Tendon with Drainage Device, Percutaneous Approach
+0L9P3ZX	1	Drainage of Left Lower Leg Tendon, Percutaneous Approach, Diagnostic
+0L9P3ZZ	1	Drainage of Left Lower Leg Tendon, Percutaneous Approach
+0L9P40Z	1	Drainage of Left Lower Leg Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9P4ZX	1	Drainage of Left Lower Leg Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9P4ZZ	1	Drainage of Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0L9Q00Z	1	Drainage of Right Knee Tendon with Drainage Device, Open Approach
+0L9Q0ZX	1	Drainage of Right Knee Tendon, Open Approach, Diagnostic
+0L9Q0ZZ	1	Drainage of Right Knee Tendon, Open Approach
+0L9Q30Z	1	Drainage of Right Knee Tendon with Drainage Device, Percutaneous Approach
+0L9Q3ZX	1	Drainage of Right Knee Tendon, Percutaneous Approach, Diagnostic
+0L9Q3ZZ	1	Drainage of Right Knee Tendon, Percutaneous Approach
+0L9Q40Z	1	Drainage of Right Knee Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9Q4ZX	1	Drainage of Right Knee Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9Q4ZZ	1	Drainage of Right Knee Tendon, Percutaneous Endoscopic Approach
+0L9R00Z	1	Drainage of Left Knee Tendon with Drainage Device, Open Approach
+0L9R0ZX	1	Drainage of Left Knee Tendon, Open Approach, Diagnostic
+0L9R0ZZ	1	Drainage of Left Knee Tendon, Open Approach
+0L9R30Z	1	Drainage of Left Knee Tendon with Drainage Device, Percutaneous Approach
+0L9R3ZX	1	Drainage of Left Knee Tendon, Percutaneous Approach, Diagnostic
+0L9R3ZZ	1	Drainage of Left Knee Tendon, Percutaneous Approach
+0L9R40Z	1	Drainage of Left Knee Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9R4ZX	1	Drainage of Left Knee Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9R4ZZ	1	Drainage of Left Knee Tendon, Percutaneous Endoscopic Approach
+0L9S00Z	1	Drainage of Right Ankle Tendon with Drainage Device, Open Approach
+0L9S0ZX	1	Drainage of Right Ankle Tendon, Open Approach, Diagnostic
+0L9S0ZZ	1	Drainage of Right Ankle Tendon, Open Approach
+0L9S30Z	1	Drainage of Right Ankle Tendon with Drainage Device, Percutaneous Approach
+0L9S3ZX	1	Drainage of Right Ankle Tendon, Percutaneous Approach, Diagnostic
+0L9S3ZZ	1	Drainage of Right Ankle Tendon, Percutaneous Approach
+0L9S40Z	1	Drainage of Right Ankle Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9S4ZX	1	Drainage of Right Ankle Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9S4ZZ	1	Drainage of Right Ankle Tendon, Percutaneous Endoscopic Approach
+0L9T00Z	1	Drainage of Left Ankle Tendon with Drainage Device, Open Approach
+0L9T0ZX	1	Drainage of Left Ankle Tendon, Open Approach, Diagnostic
+0L9T0ZZ	1	Drainage of Left Ankle Tendon, Open Approach
+0L9T30Z	1	Drainage of Left Ankle Tendon with Drainage Device, Percutaneous Approach
+0L9T3ZX	1	Drainage of Left Ankle Tendon, Percutaneous Approach, Diagnostic
+0L9T3ZZ	1	Drainage of Left Ankle Tendon, Percutaneous Approach
+0L9T40Z	1	Drainage of Left Ankle Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9T4ZX	1	Drainage of Left Ankle Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9T4ZZ	1	Drainage of Left Ankle Tendon, Percutaneous Endoscopic Approach
+0L9V00Z	1	Drainage of Right Foot Tendon with Drainage Device, Open Approach
+0L9V0ZX	1	Drainage of Right Foot Tendon, Open Approach, Diagnostic
+0L9V0ZZ	1	Drainage of Right Foot Tendon, Open Approach
+0L9V30Z	1	Drainage of Right Foot Tendon with Drainage Device, Percutaneous Approach
+0L9V3ZX	1	Drainage of Right Foot Tendon, Percutaneous Approach, Diagnostic
+0L9V3ZZ	1	Drainage of Right Foot Tendon, Percutaneous Approach
+0L9V40Z	1	Drainage of Right Foot Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9V4ZX	1	Drainage of Right Foot Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9V4ZZ	1	Drainage of Right Foot Tendon, Percutaneous Endoscopic Approach
+0L9W00Z	1	Drainage of Left Foot Tendon with Drainage Device, Open Approach
+0L9W0ZX	1	Drainage of Left Foot Tendon, Open Approach, Diagnostic
+0L9W0ZZ	1	Drainage of Left Foot Tendon, Open Approach
+0L9W30Z	1	Drainage of Left Foot Tendon with Drainage Device, Percutaneous Approach
+0L9W3ZX	1	Drainage of Left Foot Tendon, Percutaneous Approach, Diagnostic
+0L9W3ZZ	1	Drainage of Left Foot Tendon, Percutaneous Approach
+0L9W40Z	1	Drainage of Left Foot Tendon with Drainage Device, Percutaneous Endoscopic Approach
+0L9W4ZX	1	Drainage of Left Foot Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0L9W4ZZ	1	Drainage of Left Foot Tendon, Percutaneous Endoscopic Approach
+0LB	0	Tendons, Excision
+0LB00ZX	1	Excision of Head and Neck Tendon, Open Approach, Diagnostic
+0LB00ZZ	1	Excision of Head and Neck Tendon, Open Approach
+0LB03ZX	1	Excision of Head and Neck Tendon, Percutaneous Approach, Diagnostic
+0LB03ZZ	1	Excision of Head and Neck Tendon, Percutaneous Approach
+0LB04ZX	1	Excision of Head and Neck Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB04ZZ	1	Excision of Head and Neck Tendon, Percutaneous Endoscopic Approach
+0LB10ZX	1	Excision of Right Shoulder Tendon, Open Approach, Diagnostic
+0LB10ZZ	1	Excision of Right Shoulder Tendon, Open Approach
+0LB13ZX	1	Excision of Right Shoulder Tendon, Percutaneous Approach, Diagnostic
+0LB13ZZ	1	Excision of Right Shoulder Tendon, Percutaneous Approach
+0LB14ZX	1	Excision of Right Shoulder Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB14ZZ	1	Excision of Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0LB20ZX	1	Excision of Left Shoulder Tendon, Open Approach, Diagnostic
+0LB20ZZ	1	Excision of Left Shoulder Tendon, Open Approach
+0LB23ZX	1	Excision of Left Shoulder Tendon, Percutaneous Approach, Diagnostic
+0LB23ZZ	1	Excision of Left Shoulder Tendon, Percutaneous Approach
+0LB24ZX	1	Excision of Left Shoulder Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB24ZZ	1	Excision of Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0LB30ZX	1	Excision of Right Upper Arm Tendon, Open Approach, Diagnostic
+0LB30ZZ	1	Excision of Right Upper Arm Tendon, Open Approach
+0LB33ZX	1	Excision of Right Upper Arm Tendon, Percutaneous Approach, Diagnostic
+0LB33ZZ	1	Excision of Right Upper Arm Tendon, Percutaneous Approach
+0LB34ZX	1	Excision of Right Upper Arm Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB34ZZ	1	Excision of Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LB40ZX	1	Excision of Left Upper Arm Tendon, Open Approach, Diagnostic
+0LB40ZZ	1	Excision of Left Upper Arm Tendon, Open Approach
+0LB43ZX	1	Excision of Left Upper Arm Tendon, Percutaneous Approach, Diagnostic
+0LB43ZZ	1	Excision of Left Upper Arm Tendon, Percutaneous Approach
+0LB44ZX	1	Excision of Left Upper Arm Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB44ZZ	1	Excision of Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LB50ZX	1	Excision of Right Lower Arm and Wrist Tendon, Open Approach, Diagnostic
+0LB50ZZ	1	Excision of Right Lower Arm and Wrist Tendon, Open Approach
+0LB53ZX	1	Excision of Right Lower Arm and Wrist Tendon, Percutaneous Approach, Diagnostic
+0LB53ZZ	1	Excision of Right Lower Arm and Wrist Tendon, Percutaneous Approach
+0LB54ZX	1	Excision of Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB54ZZ	1	Excision of Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LB60ZX	1	Excision of Left Lower Arm and Wrist Tendon, Open Approach, Diagnostic
+0LB60ZZ	1	Excision of Left Lower Arm and Wrist Tendon, Open Approach
+0LB63ZX	1	Excision of Left Lower Arm and Wrist Tendon, Percutaneous Approach, Diagnostic
+0LB63ZZ	1	Excision of Left Lower Arm and Wrist Tendon, Percutaneous Approach
+0LB64ZX	1	Excision of Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB64ZZ	1	Excision of Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LB70ZX	1	Excision of Right Hand Tendon, Open Approach, Diagnostic
+0LB70ZZ	1	Excision of Right Hand Tendon, Open Approach
+0LB73ZX	1	Excision of Right Hand Tendon, Percutaneous Approach, Diagnostic
+0LB73ZZ	1	Excision of Right Hand Tendon, Percutaneous Approach
+0LB74ZX	1	Excision of Right Hand Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB74ZZ	1	Excision of Right Hand Tendon, Percutaneous Endoscopic Approach
+0LB80ZX	1	Excision of Left Hand Tendon, Open Approach, Diagnostic
+0LB80ZZ	1	Excision of Left Hand Tendon, Open Approach
+0LB83ZX	1	Excision of Left Hand Tendon, Percutaneous Approach, Diagnostic
+0LB83ZZ	1	Excision of Left Hand Tendon, Percutaneous Approach
+0LB84ZX	1	Excision of Left Hand Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB84ZZ	1	Excision of Left Hand Tendon, Percutaneous Endoscopic Approach
+0LB90ZX	1	Excision of Right Trunk Tendon, Open Approach, Diagnostic
+0LB90ZZ	1	Excision of Right Trunk Tendon, Open Approach
+0LB93ZX	1	Excision of Right Trunk Tendon, Percutaneous Approach, Diagnostic
+0LB93ZZ	1	Excision of Right Trunk Tendon, Percutaneous Approach
+0LB94ZX	1	Excision of Right Trunk Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LB94ZZ	1	Excision of Right Trunk Tendon, Percutaneous Endoscopic Approach
+0LBB0ZX	1	Excision of Left Trunk Tendon, Open Approach, Diagnostic
+0LBB0ZZ	1	Excision of Left Trunk Tendon, Open Approach
+0LBB3ZX	1	Excision of Left Trunk Tendon, Percutaneous Approach, Diagnostic
+0LBB3ZZ	1	Excision of Left Trunk Tendon, Percutaneous Approach
+0LBB4ZX	1	Excision of Left Trunk Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBB4ZZ	1	Excision of Left Trunk Tendon, Percutaneous Endoscopic Approach
+0LBC0ZX	1	Excision of Right Thorax Tendon, Open Approach, Diagnostic
+0LBC0ZZ	1	Excision of Right Thorax Tendon, Open Approach
+0LBC3ZX	1	Excision of Right Thorax Tendon, Percutaneous Approach, Diagnostic
+0LBC3ZZ	1	Excision of Right Thorax Tendon, Percutaneous Approach
+0LBC4ZX	1	Excision of Right Thorax Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBC4ZZ	1	Excision of Right Thorax Tendon, Percutaneous Endoscopic Approach
+0LBD0ZX	1	Excision of Left Thorax Tendon, Open Approach, Diagnostic
+0LBD0ZZ	1	Excision of Left Thorax Tendon, Open Approach
+0LBD3ZX	1	Excision of Left Thorax Tendon, Percutaneous Approach, Diagnostic
+0LBD3ZZ	1	Excision of Left Thorax Tendon, Percutaneous Approach
+0LBD4ZX	1	Excision of Left Thorax Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBD4ZZ	1	Excision of Left Thorax Tendon, Percutaneous Endoscopic Approach
+0LBF0ZX	1	Excision of Right Abdomen Tendon, Open Approach, Diagnostic
+0LBF0ZZ	1	Excision of Right Abdomen Tendon, Open Approach
+0LBF3ZX	1	Excision of Right Abdomen Tendon, Percutaneous Approach, Diagnostic
+0LBF3ZZ	1	Excision of Right Abdomen Tendon, Percutaneous Approach
+0LBF4ZX	1	Excision of Right Abdomen Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBF4ZZ	1	Excision of Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0LBG0ZX	1	Excision of Left Abdomen Tendon, Open Approach, Diagnostic
+0LBG0ZZ	1	Excision of Left Abdomen Tendon, Open Approach
+0LBG3ZX	1	Excision of Left Abdomen Tendon, Percutaneous Approach, Diagnostic
+0LBG3ZZ	1	Excision of Left Abdomen Tendon, Percutaneous Approach
+0LBG4ZX	1	Excision of Left Abdomen Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBG4ZZ	1	Excision of Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0LBH0ZX	1	Excision of Perineum Tendon, Open Approach, Diagnostic
+0LBH0ZZ	1	Excision of Perineum Tendon, Open Approach
+0LBH3ZX	1	Excision of Perineum Tendon, Percutaneous Approach, Diagnostic
+0LBH3ZZ	1	Excision of Perineum Tendon, Percutaneous Approach
+0LBH4ZX	1	Excision of Perineum Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBH4ZZ	1	Excision of Perineum Tendon, Percutaneous Endoscopic Approach
+0LBJ0ZX	1	Excision of Right Hip Tendon, Open Approach, Diagnostic
+0LBJ0ZZ	1	Excision of Right Hip Tendon, Open Approach
+0LBJ3ZX	1	Excision of Right Hip Tendon, Percutaneous Approach, Diagnostic
+0LBJ3ZZ	1	Excision of Right Hip Tendon, Percutaneous Approach
+0LBJ4ZX	1	Excision of Right Hip Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBJ4ZZ	1	Excision of Right Hip Tendon, Percutaneous Endoscopic Approach
+0LBK0ZX	1	Excision of Left Hip Tendon, Open Approach, Diagnostic
+0LBK0ZZ	1	Excision of Left Hip Tendon, Open Approach
+0LBK3ZX	1	Excision of Left Hip Tendon, Percutaneous Approach, Diagnostic
+0LBK3ZZ	1	Excision of Left Hip Tendon, Percutaneous Approach
+0LBK4ZX	1	Excision of Left Hip Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBK4ZZ	1	Excision of Left Hip Tendon, Percutaneous Endoscopic Approach
+0LBL0ZX	1	Excision of Right Upper Leg Tendon, Open Approach, Diagnostic
+0LBL0ZZ	1	Excision of Right Upper Leg Tendon, Open Approach
+0LBL3ZX	1	Excision of Right Upper Leg Tendon, Percutaneous Approach, Diagnostic
+0LBL3ZZ	1	Excision of Right Upper Leg Tendon, Percutaneous Approach
+0LBL4ZX	1	Excision of Right Upper Leg Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBL4ZZ	1	Excision of Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LBM0ZX	1	Excision of Left Upper Leg Tendon, Open Approach, Diagnostic
+0LBM0ZZ	1	Excision of Left Upper Leg Tendon, Open Approach
+0LBM3ZX	1	Excision of Left Upper Leg Tendon, Percutaneous Approach, Diagnostic
+0LBM3ZZ	1	Excision of Left Upper Leg Tendon, Percutaneous Approach
+0LBM4ZX	1	Excision of Left Upper Leg Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBM4ZZ	1	Excision of Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LBN0ZX	1	Excision of Right Lower Leg Tendon, Open Approach, Diagnostic
+0LBN0ZZ	1	Excision of Right Lower Leg Tendon, Open Approach
+0LBN3ZX	1	Excision of Right Lower Leg Tendon, Percutaneous Approach, Diagnostic
+0LBN3ZZ	1	Excision of Right Lower Leg Tendon, Percutaneous Approach
+0LBN4ZX	1	Excision of Right Lower Leg Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBN4ZZ	1	Excision of Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LBP0ZX	1	Excision of Left Lower Leg Tendon, Open Approach, Diagnostic
+0LBP0ZZ	1	Excision of Left Lower Leg Tendon, Open Approach
+0LBP3ZX	1	Excision of Left Lower Leg Tendon, Percutaneous Approach, Diagnostic
+0LBP3ZZ	1	Excision of Left Lower Leg Tendon, Percutaneous Approach
+0LBP4ZX	1	Excision of Left Lower Leg Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBP4ZZ	1	Excision of Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LBQ0ZX	1	Excision of Right Knee Tendon, Open Approach, Diagnostic
+0LBQ0ZZ	1	Excision of Right Knee Tendon, Open Approach
+0LBQ3ZX	1	Excision of Right Knee Tendon, Percutaneous Approach, Diagnostic
+0LBQ3ZZ	1	Excision of Right Knee Tendon, Percutaneous Approach
+0LBQ4ZX	1	Excision of Right Knee Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBQ4ZZ	1	Excision of Right Knee Tendon, Percutaneous Endoscopic Approach
+0LBR0ZX	1	Excision of Left Knee Tendon, Open Approach, Diagnostic
+0LBR0ZZ	1	Excision of Left Knee Tendon, Open Approach
+0LBR3ZX	1	Excision of Left Knee Tendon, Percutaneous Approach, Diagnostic
+0LBR3ZZ	1	Excision of Left Knee Tendon, Percutaneous Approach
+0LBR4ZX	1	Excision of Left Knee Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBR4ZZ	1	Excision of Left Knee Tendon, Percutaneous Endoscopic Approach
+0LBS0ZX	1	Excision of Right Ankle Tendon, Open Approach, Diagnostic
+0LBS0ZZ	1	Excision of Right Ankle Tendon, Open Approach
+0LBS3ZX	1	Excision of Right Ankle Tendon, Percutaneous Approach, Diagnostic
+0LBS3ZZ	1	Excision of Right Ankle Tendon, Percutaneous Approach
+0LBS4ZX	1	Excision of Right Ankle Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBS4ZZ	1	Excision of Right Ankle Tendon, Percutaneous Endoscopic Approach
+0LBT0ZX	1	Excision of Left Ankle Tendon, Open Approach, Diagnostic
+0LBT0ZZ	1	Excision of Left Ankle Tendon, Open Approach
+0LBT3ZX	1	Excision of Left Ankle Tendon, Percutaneous Approach, Diagnostic
+0LBT3ZZ	1	Excision of Left Ankle Tendon, Percutaneous Approach
+0LBT4ZX	1	Excision of Left Ankle Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBT4ZZ	1	Excision of Left Ankle Tendon, Percutaneous Endoscopic Approach
+0LBV0ZX	1	Excision of Right Foot Tendon, Open Approach, Diagnostic
+0LBV0ZZ	1	Excision of Right Foot Tendon, Open Approach
+0LBV3ZX	1	Excision of Right Foot Tendon, Percutaneous Approach, Diagnostic
+0LBV3ZZ	1	Excision of Right Foot Tendon, Percutaneous Approach
+0LBV4ZX	1	Excision of Right Foot Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBV4ZZ	1	Excision of Right Foot Tendon, Percutaneous Endoscopic Approach
+0LBW0ZX	1	Excision of Left Foot Tendon, Open Approach, Diagnostic
+0LBW0ZZ	1	Excision of Left Foot Tendon, Open Approach
+0LBW3ZX	1	Excision of Left Foot Tendon, Percutaneous Approach, Diagnostic
+0LBW3ZZ	1	Excision of Left Foot Tendon, Percutaneous Approach
+0LBW4ZX	1	Excision of Left Foot Tendon, Percutaneous Endoscopic Approach, Diagnostic
+0LBW4ZZ	1	Excision of Left Foot Tendon, Percutaneous Endoscopic Approach
+0LC	0	Tendons, Extirpation
+0LC00ZZ	1	Extirpation of Matter from Head and Neck Tendon, Open Approach
+0LC03ZZ	1	Extirpation of Matter from Head and Neck Tendon, Percutaneous Approach
+0LC04ZZ	1	Extirpation of Matter from Head and Neck Tendon, Percutaneous Endoscopic Approach
+0LC10ZZ	1	Extirpation of Matter from Right Shoulder Tendon, Open Approach
+0LC13ZZ	1	Extirpation of Matter from Right Shoulder Tendon, Percutaneous Approach
+0LC14ZZ	1	Extirpation of Matter from Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0LC20ZZ	1	Extirpation of Matter from Left Shoulder Tendon, Open Approach
+0LC23ZZ	1	Extirpation of Matter from Left Shoulder Tendon, Percutaneous Approach
+0LC24ZZ	1	Extirpation of Matter from Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0LC30ZZ	1	Extirpation of Matter from Right Upper Arm Tendon, Open Approach
+0LC33ZZ	1	Extirpation of Matter from Right Upper Arm Tendon, Percutaneous Approach
+0LC34ZZ	1	Extirpation of Matter from Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LC40ZZ	1	Extirpation of Matter from Left Upper Arm Tendon, Open Approach
+0LC43ZZ	1	Extirpation of Matter from Left Upper Arm Tendon, Percutaneous Approach
+0LC44ZZ	1	Extirpation of Matter from Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LC50ZZ	1	Extirpation of Matter from Right Lower Arm and Wrist Tendon, Open Approach
+0LC53ZZ	1	Extirpation of Matter from Right Lower Arm and Wrist Tendon, Percutaneous Approach
+0LC54ZZ	1	Extirpation of Matter from Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LC60ZZ	1	Extirpation of Matter from Left Lower Arm and Wrist Tendon, Open Approach
+0LC63ZZ	1	Extirpation of Matter from Left Lower Arm and Wrist Tendon, Percutaneous Approach
+0LC64ZZ	1	Extirpation of Matter from Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LC70ZZ	1	Extirpation of Matter from Right Hand Tendon, Open Approach
+0LC73ZZ	1	Extirpation of Matter from Right Hand Tendon, Percutaneous Approach
+0LC74ZZ	1	Extirpation of Matter from Right Hand Tendon, Percutaneous Endoscopic Approach
+0LC80ZZ	1	Extirpation of Matter from Left Hand Tendon, Open Approach
+0LC83ZZ	1	Extirpation of Matter from Left Hand Tendon, Percutaneous Approach
+0LC84ZZ	1	Extirpation of Matter from Left Hand Tendon, Percutaneous Endoscopic Approach
+0LC90ZZ	1	Extirpation of Matter from Right Trunk Tendon, Open Approach
+0LC93ZZ	1	Extirpation of Matter from Right Trunk Tendon, Percutaneous Approach
+0LC94ZZ	1	Extirpation of Matter from Right Trunk Tendon, Percutaneous Endoscopic Approach
+0LCB0ZZ	1	Extirpation of Matter from Left Trunk Tendon, Open Approach
+0LCB3ZZ	1	Extirpation of Matter from Left Trunk Tendon, Percutaneous Approach
+0LCB4ZZ	1	Extirpation of Matter from Left Trunk Tendon, Percutaneous Endoscopic Approach
+0LCC0ZZ	1	Extirpation of Matter from Right Thorax Tendon, Open Approach
+0LCC3ZZ	1	Extirpation of Matter from Right Thorax Tendon, Percutaneous Approach
+0LCC4ZZ	1	Extirpation of Matter from Right Thorax Tendon, Percutaneous Endoscopic Approach
+0LCD0ZZ	1	Extirpation of Matter from Left Thorax Tendon, Open Approach
+0LCD3ZZ	1	Extirpation of Matter from Left Thorax Tendon, Percutaneous Approach
+0LCD4ZZ	1	Extirpation of Matter from Left Thorax Tendon, Percutaneous Endoscopic Approach
+0LCF0ZZ	1	Extirpation of Matter from Right Abdomen Tendon, Open Approach
+0LCF3ZZ	1	Extirpation of Matter from Right Abdomen Tendon, Percutaneous Approach
+0LCF4ZZ	1	Extirpation of Matter from Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0LCG0ZZ	1	Extirpation of Matter from Left Abdomen Tendon, Open Approach
+0LCG3ZZ	1	Extirpation of Matter from Left Abdomen Tendon, Percutaneous Approach
+0LCG4ZZ	1	Extirpation of Matter from Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0LCH0ZZ	1	Extirpation of Matter from Perineum Tendon, Open Approach
+0LCH3ZZ	1	Extirpation of Matter from Perineum Tendon, Percutaneous Approach
+0LCH4ZZ	1	Extirpation of Matter from Perineum Tendon, Percutaneous Endoscopic Approach
+0LCJ0ZZ	1	Extirpation of Matter from Right Hip Tendon, Open Approach
+0LCJ3ZZ	1	Extirpation of Matter from Right Hip Tendon, Percutaneous Approach
+0LCJ4ZZ	1	Extirpation of Matter from Right Hip Tendon, Percutaneous Endoscopic Approach
+0LCK0ZZ	1	Extirpation of Matter from Left Hip Tendon, Open Approach
+0LCK3ZZ	1	Extirpation of Matter from Left Hip Tendon, Percutaneous Approach
+0LCK4ZZ	1	Extirpation of Matter from Left Hip Tendon, Percutaneous Endoscopic Approach
+0LCL0ZZ	1	Extirpation of Matter from Right Upper Leg Tendon, Open Approach
+0LCL3ZZ	1	Extirpation of Matter from Right Upper Leg Tendon, Percutaneous Approach
+0LCL4ZZ	1	Extirpation of Matter from Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LCM0ZZ	1	Extirpation of Matter from Left Upper Leg Tendon, Open Approach
+0LCM3ZZ	1	Extirpation of Matter from Left Upper Leg Tendon, Percutaneous Approach
+0LCM4ZZ	1	Extirpation of Matter from Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LCN0ZZ	1	Extirpation of Matter from Right Lower Leg Tendon, Open Approach
+0LCN3ZZ	1	Extirpation of Matter from Right Lower Leg Tendon, Percutaneous Approach
+0LCN4ZZ	1	Extirpation of Matter from Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LCP0ZZ	1	Extirpation of Matter from Left Lower Leg Tendon, Open Approach
+0LCP3ZZ	1	Extirpation of Matter from Left Lower Leg Tendon, Percutaneous Approach
+0LCP4ZZ	1	Extirpation of Matter from Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LCQ0ZZ	1	Extirpation of Matter from Right Knee Tendon, Open Approach
+0LCQ3ZZ	1	Extirpation of Matter from Right Knee Tendon, Percutaneous Approach
+0LCQ4ZZ	1	Extirpation of Matter from Right Knee Tendon, Percutaneous Endoscopic Approach
+0LCR0ZZ	1	Extirpation of Matter from Left Knee Tendon, Open Approach
+0LCR3ZZ	1	Extirpation of Matter from Left Knee Tendon, Percutaneous Approach
+0LCR4ZZ	1	Extirpation of Matter from Left Knee Tendon, Percutaneous Endoscopic Approach
+0LCS0ZZ	1	Extirpation of Matter from Right Ankle Tendon, Open Approach
+0LCS3ZZ	1	Extirpation of Matter from Right Ankle Tendon, Percutaneous Approach
+0LCS4ZZ	1	Extirpation of Matter from Right Ankle Tendon, Percutaneous Endoscopic Approach
+0LCT0ZZ	1	Extirpation of Matter from Left Ankle Tendon, Open Approach
+0LCT3ZZ	1	Extirpation of Matter from Left Ankle Tendon, Percutaneous Approach
+0LCT4ZZ	1	Extirpation of Matter from Left Ankle Tendon, Percutaneous Endoscopic Approach
+0LCV0ZZ	1	Extirpation of Matter from Right Foot Tendon, Open Approach
+0LCV3ZZ	1	Extirpation of Matter from Right Foot Tendon, Percutaneous Approach
+0LCV4ZZ	1	Extirpation of Matter from Right Foot Tendon, Percutaneous Endoscopic Approach
+0LCW0ZZ	1	Extirpation of Matter from Left Foot Tendon, Open Approach
+0LCW3ZZ	1	Extirpation of Matter from Left Foot Tendon, Percutaneous Approach
+0LCW4ZZ	1	Extirpation of Matter from Left Foot Tendon, Percutaneous Endoscopic Approach
+0LD	0	Tendons, Extraction
+0LD00ZZ	1	Extraction of Head and Neck Tendon, Open Approach
+0LD10ZZ	1	Extraction of Right Shoulder Tendon, Open Approach
+0LD20ZZ	1	Extraction of Left Shoulder Tendon, Open Approach
+0LD30ZZ	1	Extraction of Right Upper Arm Tendon, Open Approach
+0LD40ZZ	1	Extraction of Left Upper Arm Tendon, Open Approach
+0LD50ZZ	1	Extraction of Right Lower Arm and Wrist Tendon, Open Approach
+0LD60ZZ	1	Extraction of Left Lower Arm and Wrist Tendon, Open Approach
+0LD70ZZ	1	Extraction of Right Hand Tendon, Open Approach
+0LD80ZZ	1	Extraction of Left Hand Tendon, Open Approach
+0LD90ZZ	1	Extraction of Right Trunk Tendon, Open Approach
+0LDB0ZZ	1	Extraction of Left Trunk Tendon, Open Approach
+0LDC0ZZ	1	Extraction of Right Thorax Tendon, Open Approach
+0LDD0ZZ	1	Extraction of Left Thorax Tendon, Open Approach
+0LDF0ZZ	1	Extraction of Right Abdomen Tendon, Open Approach
+0LDG0ZZ	1	Extraction of Left Abdomen Tendon, Open Approach
+0LDH0ZZ	1	Extraction of Perineum Tendon, Open Approach
+0LDJ0ZZ	1	Extraction of Right Hip Tendon, Open Approach
+0LDK0ZZ	1	Extraction of Left Hip Tendon, Open Approach
+0LDL0ZZ	1	Extraction of Right Upper Leg Tendon, Open Approach
+0LDM0ZZ	1	Extraction of Left Upper Leg Tendon, Open Approach
+0LDN0ZZ	1	Extraction of Right Lower Leg Tendon, Open Approach
+0LDP0ZZ	1	Extraction of Left Lower Leg Tendon, Open Approach
+0LDQ0ZZ	1	Extraction of Right Knee Tendon, Open Approach
+0LDR0ZZ	1	Extraction of Left Knee Tendon, Open Approach
+0LDS0ZZ	1	Extraction of Right Ankle Tendon, Open Approach
+0LDT0ZZ	1	Extraction of Left Ankle Tendon, Open Approach
+0LDV0ZZ	1	Extraction of Right Foot Tendon, Open Approach
+0LDW0ZZ	1	Extraction of Left Foot Tendon, Open Approach
+0LH	0	Tendons, Insertion
+0LHX0YZ	1	Insertion of Other Device into Upper Tendon, Open Approach
+0LHX3YZ	1	Insertion of Other Device into Upper Tendon, Percutaneous Approach
+0LHX4YZ	1	Insertion of Other Device into Upper Tendon, Percutaneous Endoscopic Approach
+0LHY0YZ	1	Insertion of Other Device into Lower Tendon, Open Approach
+0LHY3YZ	1	Insertion of Other Device into Lower Tendon, Percutaneous Approach
+0LHY4YZ	1	Insertion of Other Device into Lower Tendon, Percutaneous Endoscopic Approach
+0LJ	0	Tendons, Inspection
+0LJX0ZZ	1	Inspection of Upper Tendon, Open Approach
+0LJX3ZZ	1	Inspection of Upper Tendon, Percutaneous Approach
+0LJX4ZZ	1	Inspection of Upper Tendon, Percutaneous Endoscopic Approach
+0LJXXZZ	1	Inspection of Upper Tendon, External Approach
+0LJY0ZZ	1	Inspection of Lower Tendon, Open Approach
+0LJY3ZZ	1	Inspection of Lower Tendon, Percutaneous Approach
+0LJY4ZZ	1	Inspection of Lower Tendon, Percutaneous Endoscopic Approach
+0LJYXZZ	1	Inspection of Lower Tendon, External Approach
+0LM	0	Tendons, Reattachment
+0LM00ZZ	1	Reattachment of Head and Neck Tendon, Open Approach
+0LM04ZZ	1	Reattachment of Head and Neck Tendon, Percutaneous Endoscopic Approach
+0LM10ZZ	1	Reattachment of Right Shoulder Tendon, Open Approach
+0LM14ZZ	1	Reattachment of Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0LM20ZZ	1	Reattachment of Left Shoulder Tendon, Open Approach
+0LM24ZZ	1	Reattachment of Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0LM30ZZ	1	Reattachment of Right Upper Arm Tendon, Open Approach
+0LM34ZZ	1	Reattachment of Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LM40ZZ	1	Reattachment of Left Upper Arm Tendon, Open Approach
+0LM44ZZ	1	Reattachment of Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LM50ZZ	1	Reattachment of Right Lower Arm and Wrist Tendon, Open Approach
+0LM54ZZ	1	Reattachment of Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LM60ZZ	1	Reattachment of Left Lower Arm and Wrist Tendon, Open Approach
+0LM64ZZ	1	Reattachment of Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LM70ZZ	1	Reattachment of Right Hand Tendon, Open Approach
+0LM74ZZ	1	Reattachment of Right Hand Tendon, Percutaneous Endoscopic Approach
+0LM80ZZ	1	Reattachment of Left Hand Tendon, Open Approach
+0LM84ZZ	1	Reattachment of Left Hand Tendon, Percutaneous Endoscopic Approach
+0LM90ZZ	1	Reattachment of Right Trunk Tendon, Open Approach
+0LM94ZZ	1	Reattachment of Right Trunk Tendon, Percutaneous Endoscopic Approach
+0LMB0ZZ	1	Reattachment of Left Trunk Tendon, Open Approach
+0LMB4ZZ	1	Reattachment of Left Trunk Tendon, Percutaneous Endoscopic Approach
+0LMC0ZZ	1	Reattachment of Right Thorax Tendon, Open Approach
+0LMC4ZZ	1	Reattachment of Right Thorax Tendon, Percutaneous Endoscopic Approach
+0LMD0ZZ	1	Reattachment of Left Thorax Tendon, Open Approach
+0LMD4ZZ	1	Reattachment of Left Thorax Tendon, Percutaneous Endoscopic Approach
+0LMF0ZZ	1	Reattachment of Right Abdomen Tendon, Open Approach
+0LMF4ZZ	1	Reattachment of Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0LMG0ZZ	1	Reattachment of Left Abdomen Tendon, Open Approach
+0LMG4ZZ	1	Reattachment of Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0LMH0ZZ	1	Reattachment of Perineum Tendon, Open Approach
+0LMH4ZZ	1	Reattachment of Perineum Tendon, Percutaneous Endoscopic Approach
+0LMJ0ZZ	1	Reattachment of Right Hip Tendon, Open Approach
+0LMJ4ZZ	1	Reattachment of Right Hip Tendon, Percutaneous Endoscopic Approach
+0LMK0ZZ	1	Reattachment of Left Hip Tendon, Open Approach
+0LMK4ZZ	1	Reattachment of Left Hip Tendon, Percutaneous Endoscopic Approach
+0LML0ZZ	1	Reattachment of Right Upper Leg Tendon, Open Approach
+0LML4ZZ	1	Reattachment of Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LMM0ZZ	1	Reattachment of Left Upper Leg Tendon, Open Approach
+0LMM4ZZ	1	Reattachment of Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LMN0ZZ	1	Reattachment of Right Lower Leg Tendon, Open Approach
+0LMN4ZZ	1	Reattachment of Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LMP0ZZ	1	Reattachment of Left Lower Leg Tendon, Open Approach
+0LMP4ZZ	1	Reattachment of Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LMQ0ZZ	1	Reattachment of Right Knee Tendon, Open Approach
+0LMQ4ZZ	1	Reattachment of Right Knee Tendon, Percutaneous Endoscopic Approach
+0LMR0ZZ	1	Reattachment of Left Knee Tendon, Open Approach
+0LMR4ZZ	1	Reattachment of Left Knee Tendon, Percutaneous Endoscopic Approach
+0LMS0ZZ	1	Reattachment of Right Ankle Tendon, Open Approach
+0LMS4ZZ	1	Reattachment of Right Ankle Tendon, Percutaneous Endoscopic Approach
+0LMT0ZZ	1	Reattachment of Left Ankle Tendon, Open Approach
+0LMT4ZZ	1	Reattachment of Left Ankle Tendon, Percutaneous Endoscopic Approach
+0LMV0ZZ	1	Reattachment of Right Foot Tendon, Open Approach
+0LMV4ZZ	1	Reattachment of Right Foot Tendon, Percutaneous Endoscopic Approach
+0LMW0ZZ	1	Reattachment of Left Foot Tendon, Open Approach
+0LMW4ZZ	1	Reattachment of Left Foot Tendon, Percutaneous Endoscopic Approach
+0LN	0	Tendons, Release
+0LN00ZZ	1	Release Head and Neck Tendon, Open Approach
+0LN03ZZ	1	Release Head and Neck Tendon, Percutaneous Approach
+0LN04ZZ	1	Release Head and Neck Tendon, Percutaneous Endoscopic Approach
+0LN0XZZ	1	Release Head and Neck Tendon, External Approach
+0LN10ZZ	1	Release Right Shoulder Tendon, Open Approach
+0LN13ZZ	1	Release Right Shoulder Tendon, Percutaneous Approach
+0LN14ZZ	1	Release Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0LN1XZZ	1	Release Right Shoulder Tendon, External Approach
+0LN20ZZ	1	Release Left Shoulder Tendon, Open Approach
+0LN23ZZ	1	Release Left Shoulder Tendon, Percutaneous Approach
+0LN24ZZ	1	Release Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0LN2XZZ	1	Release Left Shoulder Tendon, External Approach
+0LN30ZZ	1	Release Right Upper Arm Tendon, Open Approach
+0LN33ZZ	1	Release Right Upper Arm Tendon, Percutaneous Approach
+0LN34ZZ	1	Release Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LN3XZZ	1	Release Right Upper Arm Tendon, External Approach
+0LN40ZZ	1	Release Left Upper Arm Tendon, Open Approach
+0LN43ZZ	1	Release Left Upper Arm Tendon, Percutaneous Approach
+0LN44ZZ	1	Release Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LN4XZZ	1	Release Left Upper Arm Tendon, External Approach
+0LN50ZZ	1	Release Right Lower Arm and Wrist Tendon, Open Approach
+0LN53ZZ	1	Release Right Lower Arm and Wrist Tendon, Percutaneous Approach
+0LN54ZZ	1	Release Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LN5XZZ	1	Release Right Lower Arm and Wrist Tendon, External Approach
+0LN60ZZ	1	Release Left Lower Arm and Wrist Tendon, Open Approach
+0LN63ZZ	1	Release Left Lower Arm and Wrist Tendon, Percutaneous Approach
+0LN64ZZ	1	Release Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LN6XZZ	1	Release Left Lower Arm and Wrist Tendon, External Approach
+0LN70ZZ	1	Release Right Hand Tendon, Open Approach
+0LN73ZZ	1	Release Right Hand Tendon, Percutaneous Approach
+0LN74ZZ	1	Release Right Hand Tendon, Percutaneous Endoscopic Approach
+0LN7XZZ	1	Release Right Hand Tendon, External Approach
+0LN80ZZ	1	Release Left Hand Tendon, Open Approach
+0LN83ZZ	1	Release Left Hand Tendon, Percutaneous Approach
+0LN84ZZ	1	Release Left Hand Tendon, Percutaneous Endoscopic Approach
+0LN8XZZ	1	Release Left Hand Tendon, External Approach
+0LN90ZZ	1	Release Right Trunk Tendon, Open Approach
+0LN93ZZ	1	Release Right Trunk Tendon, Percutaneous Approach
+0LN94ZZ	1	Release Right Trunk Tendon, Percutaneous Endoscopic Approach
+0LN9XZZ	1	Release Right Trunk Tendon, External Approach
+0LNB0ZZ	1	Release Left Trunk Tendon, Open Approach
+0LNB3ZZ	1	Release Left Trunk Tendon, Percutaneous Approach
+0LNB4ZZ	1	Release Left Trunk Tendon, Percutaneous Endoscopic Approach
+0LNBXZZ	1	Release Left Trunk Tendon, External Approach
+0LNC0ZZ	1	Release Right Thorax Tendon, Open Approach
+0LNC3ZZ	1	Release Right Thorax Tendon, Percutaneous Approach
+0LNC4ZZ	1	Release Right Thorax Tendon, Percutaneous Endoscopic Approach
+0LNCXZZ	1	Release Right Thorax Tendon, External Approach
+0LND0ZZ	1	Release Left Thorax Tendon, Open Approach
+0LND3ZZ	1	Release Left Thorax Tendon, Percutaneous Approach
+0LND4ZZ	1	Release Left Thorax Tendon, Percutaneous Endoscopic Approach
+0LNDXZZ	1	Release Left Thorax Tendon, External Approach
+0LNF0ZZ	1	Release Right Abdomen Tendon, Open Approach
+0LNF3ZZ	1	Release Right Abdomen Tendon, Percutaneous Approach
+0LNF4ZZ	1	Release Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0LNFXZZ	1	Release Right Abdomen Tendon, External Approach
+0LNG0ZZ	1	Release Left Abdomen Tendon, Open Approach
+0LNG3ZZ	1	Release Left Abdomen Tendon, Percutaneous Approach
+0LNG4ZZ	1	Release Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0LNGXZZ	1	Release Left Abdomen Tendon, External Approach
+0LNH0ZZ	1	Release Perineum Tendon, Open Approach
+0LNH3ZZ	1	Release Perineum Tendon, Percutaneous Approach
+0LNH4ZZ	1	Release Perineum Tendon, Percutaneous Endoscopic Approach
+0LNHXZZ	1	Release Perineum Tendon, External Approach
+0LNJ0ZZ	1	Release Right Hip Tendon, Open Approach
+0LNJ3ZZ	1	Release Right Hip Tendon, Percutaneous Approach
+0LNJ4ZZ	1	Release Right Hip Tendon, Percutaneous Endoscopic Approach
+0LNJXZZ	1	Release Right Hip Tendon, External Approach
+0LNK0ZZ	1	Release Left Hip Tendon, Open Approach
+0LNK3ZZ	1	Release Left Hip Tendon, Percutaneous Approach
+0LNK4ZZ	1	Release Left Hip Tendon, Percutaneous Endoscopic Approach
+0LNKXZZ	1	Release Left Hip Tendon, External Approach
+0LNL0ZZ	1	Release Right Upper Leg Tendon, Open Approach
+0LNL3ZZ	1	Release Right Upper Leg Tendon, Percutaneous Approach
+0LNL4ZZ	1	Release Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LNLXZZ	1	Release Right Upper Leg Tendon, External Approach
+0LNM0ZZ	1	Release Left Upper Leg Tendon, Open Approach
+0LNM3ZZ	1	Release Left Upper Leg Tendon, Percutaneous Approach
+0LNM4ZZ	1	Release Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LNMXZZ	1	Release Left Upper Leg Tendon, External Approach
+0LNN0ZZ	1	Release Right Lower Leg Tendon, Open Approach
+0LNN3ZZ	1	Release Right Lower Leg Tendon, Percutaneous Approach
+0LNN4ZZ	1	Release Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LNNXZZ	1	Release Right Lower Leg Tendon, External Approach
+0LNP0ZZ	1	Release Left Lower Leg Tendon, Open Approach
+0LNP3ZZ	1	Release Left Lower Leg Tendon, Percutaneous Approach
+0LNP4ZZ	1	Release Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LNPXZZ	1	Release Left Lower Leg Tendon, External Approach
+0LNQ0ZZ	1	Release Right Knee Tendon, Open Approach
+0LNQ3ZZ	1	Release Right Knee Tendon, Percutaneous Approach
+0LNQ4ZZ	1	Release Right Knee Tendon, Percutaneous Endoscopic Approach
+0LNQXZZ	1	Release Right Knee Tendon, External Approach
+0LNR0ZZ	1	Release Left Knee Tendon, Open Approach
+0LNR3ZZ	1	Release Left Knee Tendon, Percutaneous Approach
+0LNR4ZZ	1	Release Left Knee Tendon, Percutaneous Endoscopic Approach
+0LNRXZZ	1	Release Left Knee Tendon, External Approach
+0LNS0ZZ	1	Release Right Ankle Tendon, Open Approach
+0LNS3ZZ	1	Release Right Ankle Tendon, Percutaneous Approach
+0LNS4ZZ	1	Release Right Ankle Tendon, Percutaneous Endoscopic Approach
+0LNSXZZ	1	Release Right Ankle Tendon, External Approach
+0LNT0ZZ	1	Release Left Ankle Tendon, Open Approach
+0LNT3ZZ	1	Release Left Ankle Tendon, Percutaneous Approach
+0LNT4ZZ	1	Release Left Ankle Tendon, Percutaneous Endoscopic Approach
+0LNTXZZ	1	Release Left Ankle Tendon, External Approach
+0LNV0ZZ	1	Release Right Foot Tendon, Open Approach
+0LNV3ZZ	1	Release Right Foot Tendon, Percutaneous Approach
+0LNV4ZZ	1	Release Right Foot Tendon, Percutaneous Endoscopic Approach
+0LNVXZZ	1	Release Right Foot Tendon, External Approach
+0LNW0ZZ	1	Release Left Foot Tendon, Open Approach
+0LNW3ZZ	1	Release Left Foot Tendon, Percutaneous Approach
+0LNW4ZZ	1	Release Left Foot Tendon, Percutaneous Endoscopic Approach
+0LNWXZZ	1	Release Left Foot Tendon, External Approach
+0LP	0	Tendons, Removal
+0LPX00Z	1	Removal of Drainage Device from Upper Tendon, Open Approach
+0LPX07Z	1	Removal of Autologous Tissue Substitute from Upper Tendon, Open Approach
+0LPX0JZ	1	Removal of Synthetic Substitute from Upper Tendon, Open Approach
+0LPX0KZ	1	Removal of Nonautologous Tissue Substitute from Upper Tendon, Open Approach
+0LPX0YZ	1	Removal of Other Device from Upper Tendon, Open Approach
+0LPX30Z	1	Removal of Drainage Device from Upper Tendon, Percutaneous Approach
+0LPX37Z	1	Removal of Autologous Tissue Substitute from Upper Tendon, Percutaneous Approach
+0LPX3JZ	1	Removal of Synthetic Substitute from Upper Tendon, Percutaneous Approach
+0LPX3KZ	1	Removal of Nonautologous Tissue Substitute from Upper Tendon, Percutaneous Approach
+0LPX3YZ	1	Removal of Other Device from Upper Tendon, Percutaneous Approach
+0LPX40Z	1	Removal of Drainage Device from Upper Tendon, Percutaneous Endoscopic Approach
+0LPX47Z	1	Removal of Autologous Tissue Substitute from Upper Tendon, Percutaneous Endoscopic Approach
+0LPX4JZ	1	Removal of Synthetic Substitute from Upper Tendon, Percutaneous Endoscopic Approach
+0LPX4KZ	1	Removal of Nonautologous Tissue Substitute from Upper Tendon, Percutaneous Endoscopic Approach
+0LPX4YZ	1	Removal of Other Device from Upper Tendon, Percutaneous Endoscopic Approach
+0LPXX0Z	1	Removal of Drainage Device from Upper Tendon, External Approach
+0LPY00Z	1	Removal of Drainage Device from Lower Tendon, Open Approach
+0LPY07Z	1	Removal of Autologous Tissue Substitute from Lower Tendon, Open Approach
+0LPY0JZ	1	Removal of Synthetic Substitute from Lower Tendon, Open Approach
+0LPY0KZ	1	Removal of Nonautologous Tissue Substitute from Lower Tendon, Open Approach
+0LPY0YZ	1	Removal of Other Device from Lower Tendon, Open Approach
+0LPY30Z	1	Removal of Drainage Device from Lower Tendon, Percutaneous Approach
+0LPY37Z	1	Removal of Autologous Tissue Substitute from Lower Tendon, Percutaneous Approach
+0LPY3JZ	1	Removal of Synthetic Substitute from Lower Tendon, Percutaneous Approach
+0LPY3KZ	1	Removal of Nonautologous Tissue Substitute from Lower Tendon, Percutaneous Approach
+0LPY3YZ	1	Removal of Other Device from Lower Tendon, Percutaneous Approach
+0LPY40Z	1	Removal of Drainage Device from Lower Tendon, Percutaneous Endoscopic Approach
+0LPY47Z	1	Removal of Autologous Tissue Substitute from Lower Tendon, Percutaneous Endoscopic Approach
+0LPY4JZ	1	Removal of Synthetic Substitute from Lower Tendon, Percutaneous Endoscopic Approach
+0LPY4KZ	1	Removal of Nonautologous Tissue Substitute from Lower Tendon, Percutaneous Endoscopic Approach
+0LPY4YZ	1	Removal of Other Device from Lower Tendon, Percutaneous Endoscopic Approach
+0LPYX0Z	1	Removal of Drainage Device from Lower Tendon, External Approach
+0LQ	0	Tendons, Repair
+0LQ00ZZ	1	Repair Head and Neck Tendon, Open Approach
+0LQ03ZZ	1	Repair Head and Neck Tendon, Percutaneous Approach
+0LQ04ZZ	1	Repair Head and Neck Tendon, Percutaneous Endoscopic Approach
+0LQ10ZZ	1	Repair Right Shoulder Tendon, Open Approach
+0LQ13ZZ	1	Repair Right Shoulder Tendon, Percutaneous Approach
+0LQ14ZZ	1	Repair Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0LQ20ZZ	1	Repair Left Shoulder Tendon, Open Approach
+0LQ23ZZ	1	Repair Left Shoulder Tendon, Percutaneous Approach
+0LQ24ZZ	1	Repair Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0LQ30ZZ	1	Repair Right Upper Arm Tendon, Open Approach
+0LQ33ZZ	1	Repair Right Upper Arm Tendon, Percutaneous Approach
+0LQ34ZZ	1	Repair Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LQ40ZZ	1	Repair Left Upper Arm Tendon, Open Approach
+0LQ43ZZ	1	Repair Left Upper Arm Tendon, Percutaneous Approach
+0LQ44ZZ	1	Repair Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LQ50ZZ	1	Repair Right Lower Arm and Wrist Tendon, Open Approach
+0LQ53ZZ	1	Repair Right Lower Arm and Wrist Tendon, Percutaneous Approach
+0LQ54ZZ	1	Repair Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LQ60ZZ	1	Repair Left Lower Arm and Wrist Tendon, Open Approach
+0LQ63ZZ	1	Repair Left Lower Arm and Wrist Tendon, Percutaneous Approach
+0LQ64ZZ	1	Repair Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LQ70ZZ	1	Repair Right Hand Tendon, Open Approach
+0LQ73ZZ	1	Repair Right Hand Tendon, Percutaneous Approach
+0LQ74ZZ	1	Repair Right Hand Tendon, Percutaneous Endoscopic Approach
+0LQ80ZZ	1	Repair Left Hand Tendon, Open Approach
+0LQ83ZZ	1	Repair Left Hand Tendon, Percutaneous Approach
+0LQ84ZZ	1	Repair Left Hand Tendon, Percutaneous Endoscopic Approach
+0LQ90ZZ	1	Repair Right Trunk Tendon, Open Approach
+0LQ93ZZ	1	Repair Right Trunk Tendon, Percutaneous Approach
+0LQ94ZZ	1	Repair Right Trunk Tendon, Percutaneous Endoscopic Approach
+0LQB0ZZ	1	Repair Left Trunk Tendon, Open Approach
+0LQB3ZZ	1	Repair Left Trunk Tendon, Percutaneous Approach
+0LQB4ZZ	1	Repair Left Trunk Tendon, Percutaneous Endoscopic Approach
+0LQC0ZZ	1	Repair Right Thorax Tendon, Open Approach
+0LQC3ZZ	1	Repair Right Thorax Tendon, Percutaneous Approach
+0LQC4ZZ	1	Repair Right Thorax Tendon, Percutaneous Endoscopic Approach
+0LQD0ZZ	1	Repair Left Thorax Tendon, Open Approach
+0LQD3ZZ	1	Repair Left Thorax Tendon, Percutaneous Approach
+0LQD4ZZ	1	Repair Left Thorax Tendon, Percutaneous Endoscopic Approach
+0LQF0ZZ	1	Repair Right Abdomen Tendon, Open Approach
+0LQF3ZZ	1	Repair Right Abdomen Tendon, Percutaneous Approach
+0LQF4ZZ	1	Repair Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0LQG0ZZ	1	Repair Left Abdomen Tendon, Open Approach
+0LQG3ZZ	1	Repair Left Abdomen Tendon, Percutaneous Approach
+0LQG4ZZ	1	Repair Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0LQH0ZZ	1	Repair Perineum Tendon, Open Approach
+0LQH3ZZ	1	Repair Perineum Tendon, Percutaneous Approach
+0LQH4ZZ	1	Repair Perineum Tendon, Percutaneous Endoscopic Approach
+0LQJ0ZZ	1	Repair Right Hip Tendon, Open Approach
+0LQJ3ZZ	1	Repair Right Hip Tendon, Percutaneous Approach
+0LQJ4ZZ	1	Repair Right Hip Tendon, Percutaneous Endoscopic Approach
+0LQK0ZZ	1	Repair Left Hip Tendon, Open Approach
+0LQK3ZZ	1	Repair Left Hip Tendon, Percutaneous Approach
+0LQK4ZZ	1	Repair Left Hip Tendon, Percutaneous Endoscopic Approach
+0LQL0ZZ	1	Repair Right Upper Leg Tendon, Open Approach
+0LQL3ZZ	1	Repair Right Upper Leg Tendon, Percutaneous Approach
+0LQL4ZZ	1	Repair Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LQM0ZZ	1	Repair Left Upper Leg Tendon, Open Approach
+0LQM3ZZ	1	Repair Left Upper Leg Tendon, Percutaneous Approach
+0LQM4ZZ	1	Repair Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LQN0ZZ	1	Repair Right Lower Leg Tendon, Open Approach
+0LQN3ZZ	1	Repair Right Lower Leg Tendon, Percutaneous Approach
+0LQN4ZZ	1	Repair Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LQP0ZZ	1	Repair Left Lower Leg Tendon, Open Approach
+0LQP3ZZ	1	Repair Left Lower Leg Tendon, Percutaneous Approach
+0LQP4ZZ	1	Repair Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LQQ0ZZ	1	Repair Right Knee Tendon, Open Approach
+0LQQ3ZZ	1	Repair Right Knee Tendon, Percutaneous Approach
+0LQQ4ZZ	1	Repair Right Knee Tendon, Percutaneous Endoscopic Approach
+0LQR0ZZ	1	Repair Left Knee Tendon, Open Approach
+0LQR3ZZ	1	Repair Left Knee Tendon, Percutaneous Approach
+0LQR4ZZ	1	Repair Left Knee Tendon, Percutaneous Endoscopic Approach
+0LQS0ZZ	1	Repair Right Ankle Tendon, Open Approach
+0LQS3ZZ	1	Repair Right Ankle Tendon, Percutaneous Approach
+0LQS4ZZ	1	Repair Right Ankle Tendon, Percutaneous Endoscopic Approach
+0LQT0ZZ	1	Repair Left Ankle Tendon, Open Approach
+0LQT3ZZ	1	Repair Left Ankle Tendon, Percutaneous Approach
+0LQT4ZZ	1	Repair Left Ankle Tendon, Percutaneous Endoscopic Approach
+0LQV0ZZ	1	Repair Right Foot Tendon, Open Approach
+0LQV3ZZ	1	Repair Right Foot Tendon, Percutaneous Approach
+0LQV4ZZ	1	Repair Right Foot Tendon, Percutaneous Endoscopic Approach
+0LQW0ZZ	1	Repair Left Foot Tendon, Open Approach
+0LQW3ZZ	1	Repair Left Foot Tendon, Percutaneous Approach
+0LQW4ZZ	1	Repair Left Foot Tendon, Percutaneous Endoscopic Approach
+0LR	0	Tendons, Replacement
+0LR007Z	1	Replacement of Head and Neck Tendon with Autologous Tissue Substitute, Open Approach
+0LR00JZ	1	Replacement of Head and Neck Tendon with Synthetic Substitute, Open Approach
+0LR00KZ	1	Replacement of Head and Neck Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR047Z	1	Replacement of Head and Neck Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR04JZ	1	Replacement of Head and Neck Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR04KZ	1	Replacement of Head and Neck Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR107Z	1	Replacement of Right Shoulder Tendon with Autologous Tissue Substitute, Open Approach
+0LR10JZ	1	Replacement of Right Shoulder Tendon with Synthetic Substitute, Open Approach
+0LR10KZ	1	Replacement of Right Shoulder Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR147Z	1	Replacement of Right Shoulder Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR14JZ	1	Replacement of Right Shoulder Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR14KZ	1	Replacement of Right Shoulder Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR207Z	1	Replacement of Left Shoulder Tendon with Autologous Tissue Substitute, Open Approach
+0LR20JZ	1	Replacement of Left Shoulder Tendon with Synthetic Substitute, Open Approach
+0LR20KZ	1	Replacement of Left Shoulder Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR247Z	1	Replacement of Left Shoulder Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR24JZ	1	Replacement of Left Shoulder Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR24KZ	1	Replacement of Left Shoulder Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR307Z	1	Replacement of Right Upper Arm Tendon with Autologous Tissue Substitute, Open Approach
+0LR30JZ	1	Replacement of Right Upper Arm Tendon with Synthetic Substitute, Open Approach
+0LR30KZ	1	Replacement of Right Upper Arm Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR347Z	1	Replacement of Right Upper Arm Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR34JZ	1	Replacement of Right Upper Arm Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR34KZ	1	Replacement of Right Upper Arm Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR407Z	1	Replacement of Left Upper Arm Tendon with Autologous Tissue Substitute, Open Approach
+0LR40JZ	1	Replacement of Left Upper Arm Tendon with Synthetic Substitute, Open Approach
+0LR40KZ	1	Replacement of Left Upper Arm Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR447Z	1	Replacement of Left Upper Arm Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR44JZ	1	Replacement of Left Upper Arm Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR44KZ	1	Replacement of Left Upper Arm Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR507Z	1	Replacement of Right Lower Arm and Wrist Tendon with Autologous Tissue Substitute, Open Approach
+0LR50JZ	1	Replacement of Right Lower Arm and Wrist Tendon with Synthetic Substitute, Open Approach
+0LR50KZ	1	Replacement of Right Lower Arm and Wrist Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR547Z	1	Replacement of Right Lower Arm and Wrist Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR54JZ	1	Replacement of Right Lower Arm and Wrist Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR54KZ	1	Replacement of Right Lower Arm and Wrist Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR607Z	1	Replacement of Left Lower Arm and Wrist Tendon with Autologous Tissue Substitute, Open Approach
+0LR60JZ	1	Replacement of Left Lower Arm and Wrist Tendon with Synthetic Substitute, Open Approach
+0LR60KZ	1	Replacement of Left Lower Arm and Wrist Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR647Z	1	Replacement of Left Lower Arm and Wrist Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR64JZ	1	Replacement of Left Lower Arm and Wrist Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR64KZ	1	Replacement of Left Lower Arm and Wrist Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR707Z	1	Replacement of Right Hand Tendon with Autologous Tissue Substitute, Open Approach
+0LR70JZ	1	Replacement of Right Hand Tendon with Synthetic Substitute, Open Approach
+0LR70KZ	1	Replacement of Right Hand Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR747Z	1	Replacement of Right Hand Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR74JZ	1	Replacement of Right Hand Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR74KZ	1	Replacement of Right Hand Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR807Z	1	Replacement of Left Hand Tendon with Autologous Tissue Substitute, Open Approach
+0LR80JZ	1	Replacement of Left Hand Tendon with Synthetic Substitute, Open Approach
+0LR80KZ	1	Replacement of Left Hand Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR847Z	1	Replacement of Left Hand Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR84JZ	1	Replacement of Left Hand Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR84KZ	1	Replacement of Left Hand Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR907Z	1	Replacement of Right Trunk Tendon with Autologous Tissue Substitute, Open Approach
+0LR90JZ	1	Replacement of Right Trunk Tendon with Synthetic Substitute, Open Approach
+0LR90KZ	1	Replacement of Right Trunk Tendon with Nonautologous Tissue Substitute, Open Approach
+0LR947Z	1	Replacement of Right Trunk Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LR94JZ	1	Replacement of Right Trunk Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LR94KZ	1	Replacement of Right Trunk Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRB07Z	1	Replacement of Left Trunk Tendon with Autologous Tissue Substitute, Open Approach
+0LRB0JZ	1	Replacement of Left Trunk Tendon with Synthetic Substitute, Open Approach
+0LRB0KZ	1	Replacement of Left Trunk Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRB47Z	1	Replacement of Left Trunk Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRB4JZ	1	Replacement of Left Trunk Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRB4KZ	1	Replacement of Left Trunk Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRC07Z	1	Replacement of Right Thorax Tendon with Autologous Tissue Substitute, Open Approach
+0LRC0JZ	1	Replacement of Right Thorax Tendon with Synthetic Substitute, Open Approach
+0LRC0KZ	1	Replacement of Right Thorax Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRC47Z	1	Replacement of Right Thorax Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRC4JZ	1	Replacement of Right Thorax Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRC4KZ	1	Replacement of Right Thorax Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRD07Z	1	Replacement of Left Thorax Tendon with Autologous Tissue Substitute, Open Approach
+0LRD0JZ	1	Replacement of Left Thorax Tendon with Synthetic Substitute, Open Approach
+0LRD0KZ	1	Replacement of Left Thorax Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRD47Z	1	Replacement of Left Thorax Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRD4JZ	1	Replacement of Left Thorax Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRD4KZ	1	Replacement of Left Thorax Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRF07Z	1	Replacement of Right Abdomen Tendon with Autologous Tissue Substitute, Open Approach
+0LRF0JZ	1	Replacement of Right Abdomen Tendon with Synthetic Substitute, Open Approach
+0LRF0KZ	1	Replacement of Right Abdomen Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRF47Z	1	Replacement of Right Abdomen Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRF4JZ	1	Replacement of Right Abdomen Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRF4KZ	1	Replacement of Right Abdomen Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRG07Z	1	Replacement of Left Abdomen Tendon with Autologous Tissue Substitute, Open Approach
+0LRG0JZ	1	Replacement of Left Abdomen Tendon with Synthetic Substitute, Open Approach
+0LRG0KZ	1	Replacement of Left Abdomen Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRG47Z	1	Replacement of Left Abdomen Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRG4JZ	1	Replacement of Left Abdomen Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRG4KZ	1	Replacement of Left Abdomen Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRH07Z	1	Replacement of Perineum Tendon with Autologous Tissue Substitute, Open Approach
+0LRH0JZ	1	Replacement of Perineum Tendon with Synthetic Substitute, Open Approach
+0LRH0KZ	1	Replacement of Perineum Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRH47Z	1	Replacement of Perineum Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRH4JZ	1	Replacement of Perineum Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRH4KZ	1	Replacement of Perineum Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRJ07Z	1	Replacement of Right Hip Tendon with Autologous Tissue Substitute, Open Approach
+0LRJ0JZ	1	Replacement of Right Hip Tendon with Synthetic Substitute, Open Approach
+0LRJ0KZ	1	Replacement of Right Hip Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRJ47Z	1	Replacement of Right Hip Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRJ4JZ	1	Replacement of Right Hip Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRJ4KZ	1	Replacement of Right Hip Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRK07Z	1	Replacement of Left Hip Tendon with Autologous Tissue Substitute, Open Approach
+0LRK0JZ	1	Replacement of Left Hip Tendon with Synthetic Substitute, Open Approach
+0LRK0KZ	1	Replacement of Left Hip Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRK47Z	1	Replacement of Left Hip Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRK4JZ	1	Replacement of Left Hip Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRK4KZ	1	Replacement of Left Hip Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRL07Z	1	Replacement of Right Upper Leg Tendon with Autologous Tissue Substitute, Open Approach
+0LRL0JZ	1	Replacement of Right Upper Leg Tendon with Synthetic Substitute, Open Approach
+0LRL0KZ	1	Replacement of Right Upper Leg Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRL47Z	1	Replacement of Right Upper Leg Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRL4JZ	1	Replacement of Right Upper Leg Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRL4KZ	1	Replacement of Right Upper Leg Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRM07Z	1	Replacement of Left Upper Leg Tendon with Autologous Tissue Substitute, Open Approach
+0LRM0JZ	1	Replacement of Left Upper Leg Tendon with Synthetic Substitute, Open Approach
+0LRM0KZ	1	Replacement of Left Upper Leg Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRM47Z	1	Replacement of Left Upper Leg Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRM4JZ	1	Replacement of Left Upper Leg Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRM4KZ	1	Replacement of Left Upper Leg Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRN07Z	1	Replacement of Right Lower Leg Tendon with Autologous Tissue Substitute, Open Approach
+0LRN0JZ	1	Replacement of Right Lower Leg Tendon with Synthetic Substitute, Open Approach
+0LRN0KZ	1	Replacement of Right Lower Leg Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRN47Z	1	Replacement of Right Lower Leg Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRN4JZ	1	Replacement of Right Lower Leg Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRN4KZ	1	Replacement of Right Lower Leg Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRP07Z	1	Replacement of Left Lower Leg Tendon with Autologous Tissue Substitute, Open Approach
+0LRP0JZ	1	Replacement of Left Lower Leg Tendon with Synthetic Substitute, Open Approach
+0LRP0KZ	1	Replacement of Left Lower Leg Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRP47Z	1	Replacement of Left Lower Leg Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRP4JZ	1	Replacement of Left Lower Leg Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRP4KZ	1	Replacement of Left Lower Leg Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRQ07Z	1	Replacement of Right Knee Tendon with Autologous Tissue Substitute, Open Approach
+0LRQ0JZ	1	Replacement of Right Knee Tendon with Synthetic Substitute, Open Approach
+0LRQ0KZ	1	Replacement of Right Knee Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRQ47Z	1	Replacement of Right Knee Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRQ4JZ	1	Replacement of Right Knee Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRQ4KZ	1	Replacement of Right Knee Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRR07Z	1	Replacement of Left Knee Tendon with Autologous Tissue Substitute, Open Approach
+0LRR0JZ	1	Replacement of Left Knee Tendon with Synthetic Substitute, Open Approach
+0LRR0KZ	1	Replacement of Left Knee Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRR47Z	1	Replacement of Left Knee Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRR4JZ	1	Replacement of Left Knee Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRR4KZ	1	Replacement of Left Knee Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRS07Z	1	Replacement of Right Ankle Tendon with Autologous Tissue Substitute, Open Approach
+0LRS0JZ	1	Replacement of Right Ankle Tendon with Synthetic Substitute, Open Approach
+0LRS0KZ	1	Replacement of Right Ankle Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRS47Z	1	Replacement of Right Ankle Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRS4JZ	1	Replacement of Right Ankle Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRS4KZ	1	Replacement of Right Ankle Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRT07Z	1	Replacement of Left Ankle Tendon with Autologous Tissue Substitute, Open Approach
+0LRT0JZ	1	Replacement of Left Ankle Tendon with Synthetic Substitute, Open Approach
+0LRT0KZ	1	Replacement of Left Ankle Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRT47Z	1	Replacement of Left Ankle Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRT4JZ	1	Replacement of Left Ankle Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRT4KZ	1	Replacement of Left Ankle Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRV07Z	1	Replacement of Right Foot Tendon with Autologous Tissue Substitute, Open Approach
+0LRV0JZ	1	Replacement of Right Foot Tendon with Synthetic Substitute, Open Approach
+0LRV0KZ	1	Replacement of Right Foot Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRV47Z	1	Replacement of Right Foot Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRV4JZ	1	Replacement of Right Foot Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRV4KZ	1	Replacement of Right Foot Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRW07Z	1	Replacement of Left Foot Tendon with Autologous Tissue Substitute, Open Approach
+0LRW0JZ	1	Replacement of Left Foot Tendon with Synthetic Substitute, Open Approach
+0LRW0KZ	1	Replacement of Left Foot Tendon with Nonautologous Tissue Substitute, Open Approach
+0LRW47Z	1	Replacement of Left Foot Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LRW4JZ	1	Replacement of Left Foot Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LRW4KZ	1	Replacement of Left Foot Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LS	0	Tendons, Reposition
+0LS00ZZ	1	Reposition Head and Neck Tendon, Open Approach
+0LS04ZZ	1	Reposition Head and Neck Tendon, Percutaneous Endoscopic Approach
+0LS10ZZ	1	Reposition Right Shoulder Tendon, Open Approach
+0LS14ZZ	1	Reposition Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0LS20ZZ	1	Reposition Left Shoulder Tendon, Open Approach
+0LS24ZZ	1	Reposition Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0LS30ZZ	1	Reposition Right Upper Arm Tendon, Open Approach
+0LS34ZZ	1	Reposition Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LS40ZZ	1	Reposition Left Upper Arm Tendon, Open Approach
+0LS44ZZ	1	Reposition Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LS50ZZ	1	Reposition Right Lower Arm and Wrist Tendon, Open Approach
+0LS54ZZ	1	Reposition Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LS60ZZ	1	Reposition Left Lower Arm and Wrist Tendon, Open Approach
+0LS64ZZ	1	Reposition Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LS70ZZ	1	Reposition Right Hand Tendon, Open Approach
+0LS74ZZ	1	Reposition Right Hand Tendon, Percutaneous Endoscopic Approach
+0LS80ZZ	1	Reposition Left Hand Tendon, Open Approach
+0LS84ZZ	1	Reposition Left Hand Tendon, Percutaneous Endoscopic Approach
+0LS90ZZ	1	Reposition Right Trunk Tendon, Open Approach
+0LS94ZZ	1	Reposition Right Trunk Tendon, Percutaneous Endoscopic Approach
+0LSB0ZZ	1	Reposition Left Trunk Tendon, Open Approach
+0LSB4ZZ	1	Reposition Left Trunk Tendon, Percutaneous Endoscopic Approach
+0LSC0ZZ	1	Reposition Right Thorax Tendon, Open Approach
+0LSC4ZZ	1	Reposition Right Thorax Tendon, Percutaneous Endoscopic Approach
+0LSD0ZZ	1	Reposition Left Thorax Tendon, Open Approach
+0LSD4ZZ	1	Reposition Left Thorax Tendon, Percutaneous Endoscopic Approach
+0LSF0ZZ	1	Reposition Right Abdomen Tendon, Open Approach
+0LSF4ZZ	1	Reposition Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0LSG0ZZ	1	Reposition Left Abdomen Tendon, Open Approach
+0LSG4ZZ	1	Reposition Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0LSH0ZZ	1	Reposition Perineum Tendon, Open Approach
+0LSH4ZZ	1	Reposition Perineum Tendon, Percutaneous Endoscopic Approach
+0LSJ0ZZ	1	Reposition Right Hip Tendon, Open Approach
+0LSJ4ZZ	1	Reposition Right Hip Tendon, Percutaneous Endoscopic Approach
+0LSK0ZZ	1	Reposition Left Hip Tendon, Open Approach
+0LSK4ZZ	1	Reposition Left Hip Tendon, Percutaneous Endoscopic Approach
+0LSL0ZZ	1	Reposition Right Upper Leg Tendon, Open Approach
+0LSL4ZZ	1	Reposition Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LSM0ZZ	1	Reposition Left Upper Leg Tendon, Open Approach
+0LSM4ZZ	1	Reposition Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LSN0ZZ	1	Reposition Right Lower Leg Tendon, Open Approach
+0LSN4ZZ	1	Reposition Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LSP0ZZ	1	Reposition Left Lower Leg Tendon, Open Approach
+0LSP4ZZ	1	Reposition Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LSQ0ZZ	1	Reposition Right Knee Tendon, Open Approach
+0LSQ4ZZ	1	Reposition Right Knee Tendon, Percutaneous Endoscopic Approach
+0LSR0ZZ	1	Reposition Left Knee Tendon, Open Approach
+0LSR4ZZ	1	Reposition Left Knee Tendon, Percutaneous Endoscopic Approach
+0LSS0ZZ	1	Reposition Right Ankle Tendon, Open Approach
+0LSS4ZZ	1	Reposition Right Ankle Tendon, Percutaneous Endoscopic Approach
+0LST0ZZ	1	Reposition Left Ankle Tendon, Open Approach
+0LST4ZZ	1	Reposition Left Ankle Tendon, Percutaneous Endoscopic Approach
+0LSV0ZZ	1	Reposition Right Foot Tendon, Open Approach
+0LSV4ZZ	1	Reposition Right Foot Tendon, Percutaneous Endoscopic Approach
+0LSW0ZZ	1	Reposition Left Foot Tendon, Open Approach
+0LSW4ZZ	1	Reposition Left Foot Tendon, Percutaneous Endoscopic Approach
+0LT	0	Tendons, Resection
+0LT00ZZ	1	Resection of Head and Neck Tendon, Open Approach
+0LT04ZZ	1	Resection of Head and Neck Tendon, Percutaneous Endoscopic Approach
+0LT10ZZ	1	Resection of Right Shoulder Tendon, Open Approach
+0LT14ZZ	1	Resection of Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0LT20ZZ	1	Resection of Left Shoulder Tendon, Open Approach
+0LT24ZZ	1	Resection of Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0LT30ZZ	1	Resection of Right Upper Arm Tendon, Open Approach
+0LT34ZZ	1	Resection of Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LT40ZZ	1	Resection of Left Upper Arm Tendon, Open Approach
+0LT44ZZ	1	Resection of Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LT50ZZ	1	Resection of Right Lower Arm and Wrist Tendon, Open Approach
+0LT54ZZ	1	Resection of Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LT60ZZ	1	Resection of Left Lower Arm and Wrist Tendon, Open Approach
+0LT64ZZ	1	Resection of Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LT70ZZ	1	Resection of Right Hand Tendon, Open Approach
+0LT74ZZ	1	Resection of Right Hand Tendon, Percutaneous Endoscopic Approach
+0LT80ZZ	1	Resection of Left Hand Tendon, Open Approach
+0LT84ZZ	1	Resection of Left Hand Tendon, Percutaneous Endoscopic Approach
+0LT90ZZ	1	Resection of Right Trunk Tendon, Open Approach
+0LT94ZZ	1	Resection of Right Trunk Tendon, Percutaneous Endoscopic Approach
+0LTB0ZZ	1	Resection of Left Trunk Tendon, Open Approach
+0LTB4ZZ	1	Resection of Left Trunk Tendon, Percutaneous Endoscopic Approach
+0LTC0ZZ	1	Resection of Right Thorax Tendon, Open Approach
+0LTC4ZZ	1	Resection of Right Thorax Tendon, Percutaneous Endoscopic Approach
+0LTD0ZZ	1	Resection of Left Thorax Tendon, Open Approach
+0LTD4ZZ	1	Resection of Left Thorax Tendon, Percutaneous Endoscopic Approach
+0LTF0ZZ	1	Resection of Right Abdomen Tendon, Open Approach
+0LTF4ZZ	1	Resection of Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0LTG0ZZ	1	Resection of Left Abdomen Tendon, Open Approach
+0LTG4ZZ	1	Resection of Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0LTH0ZZ	1	Resection of Perineum Tendon, Open Approach
+0LTH4ZZ	1	Resection of Perineum Tendon, Percutaneous Endoscopic Approach
+0LTJ0ZZ	1	Resection of Right Hip Tendon, Open Approach
+0LTJ4ZZ	1	Resection of Right Hip Tendon, Percutaneous Endoscopic Approach
+0LTK0ZZ	1	Resection of Left Hip Tendon, Open Approach
+0LTK4ZZ	1	Resection of Left Hip Tendon, Percutaneous Endoscopic Approach
+0LTL0ZZ	1	Resection of Right Upper Leg Tendon, Open Approach
+0LTL4ZZ	1	Resection of Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LTM0ZZ	1	Resection of Left Upper Leg Tendon, Open Approach
+0LTM4ZZ	1	Resection of Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LTN0ZZ	1	Resection of Right Lower Leg Tendon, Open Approach
+0LTN4ZZ	1	Resection of Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LTP0ZZ	1	Resection of Left Lower Leg Tendon, Open Approach
+0LTP4ZZ	1	Resection of Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LTQ0ZZ	1	Resection of Right Knee Tendon, Open Approach
+0LTQ4ZZ	1	Resection of Right Knee Tendon, Percutaneous Endoscopic Approach
+0LTR0ZZ	1	Resection of Left Knee Tendon, Open Approach
+0LTR4ZZ	1	Resection of Left Knee Tendon, Percutaneous Endoscopic Approach
+0LTS0ZZ	1	Resection of Right Ankle Tendon, Open Approach
+0LTS4ZZ	1	Resection of Right Ankle Tendon, Percutaneous Endoscopic Approach
+0LTT0ZZ	1	Resection of Left Ankle Tendon, Open Approach
+0LTT4ZZ	1	Resection of Left Ankle Tendon, Percutaneous Endoscopic Approach
+0LTV0ZZ	1	Resection of Right Foot Tendon, Open Approach
+0LTV4ZZ	1	Resection of Right Foot Tendon, Percutaneous Endoscopic Approach
+0LTW0ZZ	1	Resection of Left Foot Tendon, Open Approach
+0LTW4ZZ	1	Resection of Left Foot Tendon, Percutaneous Endoscopic Approach
+0LU	0	Tendons, Supplement
+0LU007Z	1	Supplement Head and Neck Tendon with Autologous Tissue Substitute, Open Approach
+0LU00JZ	1	Supplement Head and Neck Tendon with Synthetic Substitute, Open Approach
+0LU00KZ	1	Supplement Head and Neck Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU047Z	1	Supplement Head and Neck Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU04JZ	1	Supplement Head and Neck Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU04KZ	1	Supplement Head and Neck Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU107Z	1	Supplement Right Shoulder Tendon with Autologous Tissue Substitute, Open Approach
+0LU10JZ	1	Supplement Right Shoulder Tendon with Synthetic Substitute, Open Approach
+0LU10KZ	1	Supplement Right Shoulder Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU147Z	1	Supplement Right Shoulder Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU14JZ	1	Supplement Right Shoulder Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU14KZ	1	Supplement Right Shoulder Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU207Z	1	Supplement Left Shoulder Tendon with Autologous Tissue Substitute, Open Approach
+0LU20JZ	1	Supplement Left Shoulder Tendon with Synthetic Substitute, Open Approach
+0LU20KZ	1	Supplement Left Shoulder Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU247Z	1	Supplement Left Shoulder Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU24JZ	1	Supplement Left Shoulder Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU24KZ	1	Supplement Left Shoulder Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU307Z	1	Supplement Right Upper Arm Tendon with Autologous Tissue Substitute, Open Approach
+0LU30JZ	1	Supplement Right Upper Arm Tendon with Synthetic Substitute, Open Approach
+0LU30KZ	1	Supplement Right Upper Arm Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU347Z	1	Supplement Right Upper Arm Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU34JZ	1	Supplement Right Upper Arm Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU34KZ	1	Supplement Right Upper Arm Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU407Z	1	Supplement Left Upper Arm Tendon with Autologous Tissue Substitute, Open Approach
+0LU40JZ	1	Supplement Left Upper Arm Tendon with Synthetic Substitute, Open Approach
+0LU40KZ	1	Supplement Left Upper Arm Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU447Z	1	Supplement Left Upper Arm Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU44JZ	1	Supplement Left Upper Arm Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU44KZ	1	Supplement Left Upper Arm Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU507Z	1	Supplement Right Lower Arm and Wrist Tendon with Autologous Tissue Substitute, Open Approach
+0LU50JZ	1	Supplement Right Lower Arm and Wrist Tendon with Synthetic Substitute, Open Approach
+0LU50KZ	1	Supplement Right Lower Arm and Wrist Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU547Z	1	Supplement Right Lower Arm and Wrist Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU54JZ	1	Supplement Right Lower Arm and Wrist Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU54KZ	1	Supplement Right Lower Arm and Wrist Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU607Z	1	Supplement Left Lower Arm and Wrist Tendon with Autologous Tissue Substitute, Open Approach
+0LU60JZ	1	Supplement Left Lower Arm and Wrist Tendon with Synthetic Substitute, Open Approach
+0LU60KZ	1	Supplement Left Lower Arm and Wrist Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU647Z	1	Supplement Left Lower Arm and Wrist Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU64JZ	1	Supplement Left Lower Arm and Wrist Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU64KZ	1	Supplement Left Lower Arm and Wrist Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU707Z	1	Supplement Right Hand Tendon with Autologous Tissue Substitute, Open Approach
+0LU70JZ	1	Supplement Right Hand Tendon with Synthetic Substitute, Open Approach
+0LU70KZ	1	Supplement Right Hand Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU747Z	1	Supplement Right Hand Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU74JZ	1	Supplement Right Hand Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU74KZ	1	Supplement Right Hand Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU807Z	1	Supplement Left Hand Tendon with Autologous Tissue Substitute, Open Approach
+0LU80JZ	1	Supplement Left Hand Tendon with Synthetic Substitute, Open Approach
+0LU80KZ	1	Supplement Left Hand Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU847Z	1	Supplement Left Hand Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU84JZ	1	Supplement Left Hand Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU84KZ	1	Supplement Left Hand Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU907Z	1	Supplement Right Trunk Tendon with Autologous Tissue Substitute, Open Approach
+0LU90JZ	1	Supplement Right Trunk Tendon with Synthetic Substitute, Open Approach
+0LU90KZ	1	Supplement Right Trunk Tendon with Nonautologous Tissue Substitute, Open Approach
+0LU947Z	1	Supplement Right Trunk Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LU94JZ	1	Supplement Right Trunk Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LU94KZ	1	Supplement Right Trunk Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUB07Z	1	Supplement Left Trunk Tendon with Autologous Tissue Substitute, Open Approach
+0LUB0JZ	1	Supplement Left Trunk Tendon with Synthetic Substitute, Open Approach
+0LUB0KZ	1	Supplement Left Trunk Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUB47Z	1	Supplement Left Trunk Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUB4JZ	1	Supplement Left Trunk Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUB4KZ	1	Supplement Left Trunk Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUC07Z	1	Supplement Right Thorax Tendon with Autologous Tissue Substitute, Open Approach
+0LUC0JZ	1	Supplement Right Thorax Tendon with Synthetic Substitute, Open Approach
+0LUC0KZ	1	Supplement Right Thorax Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUC47Z	1	Supplement Right Thorax Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUC4JZ	1	Supplement Right Thorax Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUC4KZ	1	Supplement Right Thorax Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUD07Z	1	Supplement Left Thorax Tendon with Autologous Tissue Substitute, Open Approach
+0LUD0JZ	1	Supplement Left Thorax Tendon with Synthetic Substitute, Open Approach
+0LUD0KZ	1	Supplement Left Thorax Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUD47Z	1	Supplement Left Thorax Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUD4JZ	1	Supplement Left Thorax Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUD4KZ	1	Supplement Left Thorax Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUF07Z	1	Supplement Right Abdomen Tendon with Autologous Tissue Substitute, Open Approach
+0LUF0JZ	1	Supplement Right Abdomen Tendon with Synthetic Substitute, Open Approach
+0LUF0KZ	1	Supplement Right Abdomen Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUF47Z	1	Supplement Right Abdomen Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUF4JZ	1	Supplement Right Abdomen Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUF4KZ	1	Supplement Right Abdomen Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUG07Z	1	Supplement Left Abdomen Tendon with Autologous Tissue Substitute, Open Approach
+0LUG0JZ	1	Supplement Left Abdomen Tendon with Synthetic Substitute, Open Approach
+0LUG0KZ	1	Supplement Left Abdomen Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUG47Z	1	Supplement Left Abdomen Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUG4JZ	1	Supplement Left Abdomen Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUG4KZ	1	Supplement Left Abdomen Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUH07Z	1	Supplement Perineum Tendon with Autologous Tissue Substitute, Open Approach
+0LUH0JZ	1	Supplement Perineum Tendon with Synthetic Substitute, Open Approach
+0LUH0KZ	1	Supplement Perineum Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUH47Z	1	Supplement Perineum Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUH4JZ	1	Supplement Perineum Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUH4KZ	1	Supplement Perineum Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUJ07Z	1	Supplement Right Hip Tendon with Autologous Tissue Substitute, Open Approach
+0LUJ0JZ	1	Supplement Right Hip Tendon with Synthetic Substitute, Open Approach
+0LUJ0KZ	1	Supplement Right Hip Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUJ47Z	1	Supplement Right Hip Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUJ4JZ	1	Supplement Right Hip Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUJ4KZ	1	Supplement Right Hip Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUK07Z	1	Supplement Left Hip Tendon with Autologous Tissue Substitute, Open Approach
+0LUK0JZ	1	Supplement Left Hip Tendon with Synthetic Substitute, Open Approach
+0LUK0KZ	1	Supplement Left Hip Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUK47Z	1	Supplement Left Hip Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUK4JZ	1	Supplement Left Hip Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUK4KZ	1	Supplement Left Hip Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUL07Z	1	Supplement Right Upper Leg Tendon with Autologous Tissue Substitute, Open Approach
+0LUL0JZ	1	Supplement Right Upper Leg Tendon with Synthetic Substitute, Open Approach
+0LUL0KZ	1	Supplement Right Upper Leg Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUL47Z	1	Supplement Right Upper Leg Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUL4JZ	1	Supplement Right Upper Leg Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUL4KZ	1	Supplement Right Upper Leg Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUM07Z	1	Supplement Left Upper Leg Tendon with Autologous Tissue Substitute, Open Approach
+0LUM0JZ	1	Supplement Left Upper Leg Tendon with Synthetic Substitute, Open Approach
+0LUM0KZ	1	Supplement Left Upper Leg Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUM47Z	1	Supplement Left Upper Leg Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUM4JZ	1	Supplement Left Upper Leg Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUM4KZ	1	Supplement Left Upper Leg Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUN07Z	1	Supplement Right Lower Leg Tendon with Autologous Tissue Substitute, Open Approach
+0LUN0JZ	1	Supplement Right Lower Leg Tendon with Synthetic Substitute, Open Approach
+0LUN0KZ	1	Supplement Right Lower Leg Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUN47Z	1	Supplement Right Lower Leg Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUN4JZ	1	Supplement Right Lower Leg Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUN4KZ	1	Supplement Right Lower Leg Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUP07Z	1	Supplement Left Lower Leg Tendon with Autologous Tissue Substitute, Open Approach
+0LUP0JZ	1	Supplement Left Lower Leg Tendon with Synthetic Substitute, Open Approach
+0LUP0KZ	1	Supplement Left Lower Leg Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUP47Z	1	Supplement Left Lower Leg Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUP4JZ	1	Supplement Left Lower Leg Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUP4KZ	1	Supplement Left Lower Leg Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUQ07Z	1	Supplement Right Knee Tendon with Autologous Tissue Substitute, Open Approach
+0LUQ0JZ	1	Supplement Right Knee Tendon with Synthetic Substitute, Open Approach
+0LUQ0KZ	1	Supplement Right Knee Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUQ47Z	1	Supplement Right Knee Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUQ4JZ	1	Supplement Right Knee Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUQ4KZ	1	Supplement Right Knee Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUR07Z	1	Supplement Left Knee Tendon with Autologous Tissue Substitute, Open Approach
+0LUR0JZ	1	Supplement Left Knee Tendon with Synthetic Substitute, Open Approach
+0LUR0KZ	1	Supplement Left Knee Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUR47Z	1	Supplement Left Knee Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUR4JZ	1	Supplement Left Knee Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUR4KZ	1	Supplement Left Knee Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUS07Z	1	Supplement Right Ankle Tendon with Autologous Tissue Substitute, Open Approach
+0LUS0JZ	1	Supplement Right Ankle Tendon with Synthetic Substitute, Open Approach
+0LUS0KZ	1	Supplement Right Ankle Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUS47Z	1	Supplement Right Ankle Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUS4JZ	1	Supplement Right Ankle Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUS4KZ	1	Supplement Right Ankle Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUT07Z	1	Supplement Left Ankle Tendon with Autologous Tissue Substitute, Open Approach
+0LUT0JZ	1	Supplement Left Ankle Tendon with Synthetic Substitute, Open Approach
+0LUT0KZ	1	Supplement Left Ankle Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUT47Z	1	Supplement Left Ankle Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUT4JZ	1	Supplement Left Ankle Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUT4KZ	1	Supplement Left Ankle Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUV07Z	1	Supplement Right Foot Tendon with Autologous Tissue Substitute, Open Approach
+0LUV0JZ	1	Supplement Right Foot Tendon with Synthetic Substitute, Open Approach
+0LUV0KZ	1	Supplement Right Foot Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUV47Z	1	Supplement Right Foot Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUV4JZ	1	Supplement Right Foot Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUV4KZ	1	Supplement Right Foot Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUW07Z	1	Supplement Left Foot Tendon with Autologous Tissue Substitute, Open Approach
+0LUW0JZ	1	Supplement Left Foot Tendon with Synthetic Substitute, Open Approach
+0LUW0KZ	1	Supplement Left Foot Tendon with Nonautologous Tissue Substitute, Open Approach
+0LUW47Z	1	Supplement Left Foot Tendon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LUW4JZ	1	Supplement Left Foot Tendon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0LUW4KZ	1	Supplement Left Foot Tendon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0LW	0	Tendons, Revision
+0LWX00Z	1	Revision of Drainage Device in Upper Tendon, Open Approach
+0LWX07Z	1	Revision of Autologous Tissue Substitute in Upper Tendon, Open Approach
+0LWX0JZ	1	Revision of Synthetic Substitute in Upper Tendon, Open Approach
+0LWX0KZ	1	Revision of Nonautologous Tissue Substitute in Upper Tendon, Open Approach
+0LWX0YZ	1	Revision of Other Device in Upper Tendon, Open Approach
+0LWX30Z	1	Revision of Drainage Device in Upper Tendon, Percutaneous Approach
+0LWX37Z	1	Revision of Autologous Tissue Substitute in Upper Tendon, Percutaneous Approach
+0LWX3JZ	1	Revision of Synthetic Substitute in Upper Tendon, Percutaneous Approach
+0LWX3KZ	1	Revision of Nonautologous Tissue Substitute in Upper Tendon, Percutaneous Approach
+0LWX3YZ	1	Revision of Other Device in Upper Tendon, Percutaneous Approach
+0LWX40Z	1	Revision of Drainage Device in Upper Tendon, Percutaneous Endoscopic Approach
+0LWX47Z	1	Revision of Autologous Tissue Substitute in Upper Tendon, Percutaneous Endoscopic Approach
+0LWX4JZ	1	Revision of Synthetic Substitute in Upper Tendon, Percutaneous Endoscopic Approach
+0LWX4KZ	1	Revision of Nonautologous Tissue Substitute in Upper Tendon, Percutaneous Endoscopic Approach
+0LWX4YZ	1	Revision of Other Device in Upper Tendon, Percutaneous Endoscopic Approach
+0LWXX0Z	1	Revision of Drainage Device in Upper Tendon, External Approach
+0LWXX7Z	1	Revision of Autologous Tissue Substitute in Upper Tendon, External Approach
+0LWXXJZ	1	Revision of Synthetic Substitute in Upper Tendon, External Approach
+0LWXXKZ	1	Revision of Nonautologous Tissue Substitute in Upper Tendon, External Approach
+0LWY00Z	1	Revision of Drainage Device in Lower Tendon, Open Approach
+0LWY07Z	1	Revision of Autologous Tissue Substitute in Lower Tendon, Open Approach
+0LWY0JZ	1	Revision of Synthetic Substitute in Lower Tendon, Open Approach
+0LWY0KZ	1	Revision of Nonautologous Tissue Substitute in Lower Tendon, Open Approach
+0LWY0YZ	1	Revision of Other Device in Lower Tendon, Open Approach
+0LWY30Z	1	Revision of Drainage Device in Lower Tendon, Percutaneous Approach
+0LWY37Z	1	Revision of Autologous Tissue Substitute in Lower Tendon, Percutaneous Approach
+0LWY3JZ	1	Revision of Synthetic Substitute in Lower Tendon, Percutaneous Approach
+0LWY3KZ	1	Revision of Nonautologous Tissue Substitute in Lower Tendon, Percutaneous Approach
+0LWY3YZ	1	Revision of Other Device in Lower Tendon, Percutaneous Approach
+0LWY40Z	1	Revision of Drainage Device in Lower Tendon, Percutaneous Endoscopic Approach
+0LWY47Z	1	Revision of Autologous Tissue Substitute in Lower Tendon, Percutaneous Endoscopic Approach
+0LWY4JZ	1	Revision of Synthetic Substitute in Lower Tendon, Percutaneous Endoscopic Approach
+0LWY4KZ	1	Revision of Nonautologous Tissue Substitute in Lower Tendon, Percutaneous Endoscopic Approach
+0LWY4YZ	1	Revision of Other Device in Lower Tendon, Percutaneous Endoscopic Approach
+0LWYX0Z	1	Revision of Drainage Device in Lower Tendon, External Approach
+0LWYX7Z	1	Revision of Autologous Tissue Substitute in Lower Tendon, External Approach
+0LWYXJZ	1	Revision of Synthetic Substitute in Lower Tendon, External Approach
+0LWYXKZ	1	Revision of Nonautologous Tissue Substitute in Lower Tendon, External Approach
+0LX	0	Tendons, Transfer
+0LX00ZZ	1	Transfer Head and Neck Tendon, Open Approach
+0LX04ZZ	1	Transfer Head and Neck Tendon, Percutaneous Endoscopic Approach
+0LX10ZZ	1	Transfer Right Shoulder Tendon, Open Approach
+0LX14ZZ	1	Transfer Right Shoulder Tendon, Percutaneous Endoscopic Approach
+0LX20ZZ	1	Transfer Left Shoulder Tendon, Open Approach
+0LX24ZZ	1	Transfer Left Shoulder Tendon, Percutaneous Endoscopic Approach
+0LX30ZZ	1	Transfer Right Upper Arm Tendon, Open Approach
+0LX34ZZ	1	Transfer Right Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LX40ZZ	1	Transfer Left Upper Arm Tendon, Open Approach
+0LX44ZZ	1	Transfer Left Upper Arm Tendon, Percutaneous Endoscopic Approach
+0LX50ZZ	1	Transfer Right Lower Arm and Wrist Tendon, Open Approach
+0LX54ZZ	1	Transfer Right Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LX60ZZ	1	Transfer Left Lower Arm and Wrist Tendon, Open Approach
+0LX64ZZ	1	Transfer Left Lower Arm and Wrist Tendon, Percutaneous Endoscopic Approach
+0LX70ZZ	1	Transfer Right Hand Tendon, Open Approach
+0LX74ZZ	1	Transfer Right Hand Tendon, Percutaneous Endoscopic Approach
+0LX80ZZ	1	Transfer Left Hand Tendon, Open Approach
+0LX84ZZ	1	Transfer Left Hand Tendon, Percutaneous Endoscopic Approach
+0LX90ZZ	1	Transfer Right Trunk Tendon, Open Approach
+0LX94ZZ	1	Transfer Right Trunk Tendon, Percutaneous Endoscopic Approach
+0LXB0ZZ	1	Transfer Left Trunk Tendon, Open Approach
+0LXB4ZZ	1	Transfer Left Trunk Tendon, Percutaneous Endoscopic Approach
+0LXC0ZZ	1	Transfer Right Thorax Tendon, Open Approach
+0LXC4ZZ	1	Transfer Right Thorax Tendon, Percutaneous Endoscopic Approach
+0LXD0ZZ	1	Transfer Left Thorax Tendon, Open Approach
+0LXD4ZZ	1	Transfer Left Thorax Tendon, Percutaneous Endoscopic Approach
+0LXF0ZZ	1	Transfer Right Abdomen Tendon, Open Approach
+0LXF4ZZ	1	Transfer Right Abdomen Tendon, Percutaneous Endoscopic Approach
+0LXG0ZZ	1	Transfer Left Abdomen Tendon, Open Approach
+0LXG4ZZ	1	Transfer Left Abdomen Tendon, Percutaneous Endoscopic Approach
+0LXH0ZZ	1	Transfer Perineum Tendon, Open Approach
+0LXH4ZZ	1	Transfer Perineum Tendon, Percutaneous Endoscopic Approach
+0LXJ0ZZ	1	Transfer Right Hip Tendon, Open Approach
+0LXJ4ZZ	1	Transfer Right Hip Tendon, Percutaneous Endoscopic Approach
+0LXK0ZZ	1	Transfer Left Hip Tendon, Open Approach
+0LXK4ZZ	1	Transfer Left Hip Tendon, Percutaneous Endoscopic Approach
+0LXL0ZZ	1	Transfer Right Upper Leg Tendon, Open Approach
+0LXL4ZZ	1	Transfer Right Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LXM0ZZ	1	Transfer Left Upper Leg Tendon, Open Approach
+0LXM4ZZ	1	Transfer Left Upper Leg Tendon, Percutaneous Endoscopic Approach
+0LXN0ZZ	1	Transfer Right Lower Leg Tendon, Open Approach
+0LXN4ZZ	1	Transfer Right Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LXP0ZZ	1	Transfer Left Lower Leg Tendon, Open Approach
+0LXP4ZZ	1	Transfer Left Lower Leg Tendon, Percutaneous Endoscopic Approach
+0LXQ0ZZ	1	Transfer Right Knee Tendon, Open Approach
+0LXQ4ZZ	1	Transfer Right Knee Tendon, Percutaneous Endoscopic Approach
+0LXR0ZZ	1	Transfer Left Knee Tendon, Open Approach
+0LXR4ZZ	1	Transfer Left Knee Tendon, Percutaneous Endoscopic Approach
+0LXS0ZZ	1	Transfer Right Ankle Tendon, Open Approach
+0LXS4ZZ	1	Transfer Right Ankle Tendon, Percutaneous Endoscopic Approach
+0LXT0ZZ	1	Transfer Left Ankle Tendon, Open Approach
+0LXT4ZZ	1	Transfer Left Ankle Tendon, Percutaneous Endoscopic Approach
+0LXV0ZZ	1	Transfer Right Foot Tendon, Open Approach
+0LXV4ZZ	1	Transfer Right Foot Tendon, Percutaneous Endoscopic Approach
+0LXW0ZZ	1	Transfer Left Foot Tendon, Open Approach
+0LXW4ZZ	1	Transfer Left Foot Tendon, Percutaneous Endoscopic Approach

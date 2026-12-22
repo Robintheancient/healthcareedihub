@@ -1,0 +1,91 @@
+9WB	0	Chiropractic, Anatomical Regions, Manipulation
+9WB0XBZ	1	Chiropractic Manipulation of Head, Non-Manual
+9WB0XCZ	1	Chiropractic Manipulation of Head, Indirect Visceral
+9WB0XDZ	1	Chiropractic Manipulation of Head, Extra-Articular
+9WB0XFZ	1	Chiropractic Manipulation of Head, Direct Visceral
+9WB0XGZ	1	Chiropractic Manipulation of Head, Long Lever Specific Contact
+9WB0XHZ	1	Chiropractic Manipulation of Head, Short Lever Specific Contact
+9WB0XJZ	1	Chiropractic Manipulation of Head, Long and Short Lever Specific Contact
+9WB0XKZ	1	Chiropractic Manipulation of Head, Mechanically Assisted
+9WB0XLZ	1	Chiropractic Manipulation of Head, Other Method
+9WB1XBZ	1	Chiropractic Manipulation of Cervical Region, Non-Manual
+9WB1XCZ	1	Chiropractic Manipulation of Cervical Region, Indirect Visceral
+9WB1XDZ	1	Chiropractic Manipulation of Cervical Region, Extra-Articular
+9WB1XFZ	1	Chiropractic Manipulation of Cervical Region, Direct Visceral
+9WB1XGZ	1	Chiropractic Manipulation of Cervical Region, Long Lever Specific Contact
+9WB1XHZ	1	Chiropractic Manipulation of Cervical Region, Short Lever Specific Contact
+9WB1XJZ	1	Chiropractic Manipulation of Cervical Region, Long and Short Lever Specific Contact
+9WB1XKZ	1	Chiropractic Manipulation of Cervical Region, Mechanically Assisted
+9WB1XLZ	1	Chiropractic Manipulation of Cervical Region, Other Method
+9WB2XBZ	1	Chiropractic Manipulation of Thoracic Region, Non-Manual
+9WB2XCZ	1	Chiropractic Manipulation of Thoracic Region, Indirect Visceral
+9WB2XDZ	1	Chiropractic Manipulation of Thoracic Region, Extra-Articular
+9WB2XFZ	1	Chiropractic Manipulation of Thoracic Region, Direct Visceral
+9WB2XGZ	1	Chiropractic Manipulation of Thoracic Region, Long Lever Specific Contact
+9WB2XHZ	1	Chiropractic Manipulation of Thoracic Region, Short Lever Specific Contact
+9WB2XJZ	1	Chiropractic Manipulation of Thoracic Region, Long and Short Lever Specific Contact
+9WB2XKZ	1	Chiropractic Manipulation of Thoracic Region, Mechanically Assisted
+9WB2XLZ	1	Chiropractic Manipulation of Thoracic Region, Other Method
+9WB3XBZ	1	Chiropractic Manipulation of Lumbar Region, Non-Manual
+9WB3XCZ	1	Chiropractic Manipulation of Lumbar Region, Indirect Visceral
+9WB3XDZ	1	Chiropractic Manipulation of Lumbar Region, Extra-Articular
+9WB3XFZ	1	Chiropractic Manipulation of Lumbar Region, Direct Visceral
+9WB3XGZ	1	Chiropractic Manipulation of Lumbar Region, Long Lever Specific Contact
+9WB3XHZ	1	Chiropractic Manipulation of Lumbar Region, Short Lever Specific Contact
+9WB3XJZ	1	Chiropractic Manipulation of Lumbar Region, Long and Short Lever Specific Contact
+9WB3XKZ	1	Chiropractic Manipulation of Lumbar Region, Mechanically Assisted
+9WB3XLZ	1	Chiropractic Manipulation of Lumbar Region, Other Method
+9WB4XBZ	1	Chiropractic Manipulation of Sacrum, Non-Manual
+9WB4XCZ	1	Chiropractic Manipulation of Sacrum, Indirect Visceral
+9WB4XDZ	1	Chiropractic Manipulation of Sacrum, Extra-Articular
+9WB4XFZ	1	Chiropractic Manipulation of Sacrum, Direct Visceral
+9WB4XGZ	1	Chiropractic Manipulation of Sacrum, Long Lever Specific Contact
+9WB4XHZ	1	Chiropractic Manipulation of Sacrum, Short Lever Specific Contact
+9WB4XJZ	1	Chiropractic Manipulation of Sacrum, Long and Short Lever Specific Contact
+9WB4XKZ	1	Chiropractic Manipulation of Sacrum, Mechanically Assisted
+9WB4XLZ	1	Chiropractic Manipulation of Sacrum, Other Method
+9WB5XBZ	1	Chiropractic Manipulation of Pelvis, Non-Manual
+9WB5XCZ	1	Chiropractic Manipulation of Pelvis, Indirect Visceral
+9WB5XDZ	1	Chiropractic Manipulation of Pelvis, Extra-Articular
+9WB5XFZ	1	Chiropractic Manipulation of Pelvis, Direct Visceral
+9WB5XGZ	1	Chiropractic Manipulation of Pelvis, Long Lever Specific Contact
+9WB5XHZ	1	Chiropractic Manipulation of Pelvis, Short Lever Specific Contact
+9WB5XJZ	1	Chiropractic Manipulation of Pelvis, Long and Short Lever Specific Contact
+9WB5XKZ	1	Chiropractic Manipulation of Pelvis, Mechanically Assisted
+9WB5XLZ	1	Chiropractic Manipulation of Pelvis, Other Method
+9WB6XBZ	1	Chiropractic Manipulation of Lower Extremities, Non-Manual
+9WB6XCZ	1	Chiropractic Manipulation of Lower Extremities, Indirect Visceral
+9WB6XDZ	1	Chiropractic Manipulation of Lower Extremities, Extra-Articular
+9WB6XFZ	1	Chiropractic Manipulation of Lower Extremities, Direct Visceral
+9WB6XGZ	1	Chiropractic Manipulation of Lower Extremities, Long Lever Specific Contact
+9WB6XHZ	1	Chiropractic Manipulation of Lower Extremities, Short Lever Specific Contact
+9WB6XJZ	1	Chiropractic Manipulation of Lower Extremities, Long and Short Lever Specific Contact
+9WB6XKZ	1	Chiropractic Manipulation of Lower Extremities, Mechanically Assisted
+9WB6XLZ	1	Chiropractic Manipulation of Lower Extremities, Other Method
+9WB7XBZ	1	Chiropractic Manipulation of Upper Extremities, Non-Manual
+9WB7XCZ	1	Chiropractic Manipulation of Upper Extremities, Indirect Visceral
+9WB7XDZ	1	Chiropractic Manipulation of Upper Extremities, Extra-Articular
+9WB7XFZ	1	Chiropractic Manipulation of Upper Extremities, Direct Visceral
+9WB7XGZ	1	Chiropractic Manipulation of Upper Extremities, Long Lever Specific Contact
+9WB7XHZ	1	Chiropractic Manipulation of Upper Extremities, Short Lever Specific Contact
+9WB7XJZ	1	Chiropractic Manipulation of Upper Extremities, Long and Short Lever Specific Contact
+9WB7XKZ	1	Chiropractic Manipulation of Upper Extremities, Mechanically Assisted
+9WB7XLZ	1	Chiropractic Manipulation of Upper Extremities, Other Method
+9WB8XBZ	1	Chiropractic Manipulation of Rib Cage, Non-Manual
+9WB8XCZ	1	Chiropractic Manipulation of Rib Cage, Indirect Visceral
+9WB8XDZ	1	Chiropractic Manipulation of Rib Cage, Extra-Articular
+9WB8XFZ	1	Chiropractic Manipulation of Rib Cage, Direct Visceral
+9WB8XGZ	1	Chiropractic Manipulation of Rib Cage, Long Lever Specific Contact
+9WB8XHZ	1	Chiropractic Manipulation of Rib Cage, Short Lever Specific Contact
+9WB8XJZ	1	Chiropractic Manipulation of Rib Cage, Long and Short Lever Specific Contact
+9WB8XKZ	1	Chiropractic Manipulation of Rib Cage, Mechanically Assisted
+9WB8XLZ	1	Chiropractic Manipulation of Rib Cage, Other Method
+9WB9XBZ	1	Chiropractic Manipulation of Abdomen, Non-Manual
+9WB9XCZ	1	Chiropractic Manipulation of Abdomen, Indirect Visceral
+9WB9XDZ	1	Chiropractic Manipulation of Abdomen, Extra-Articular
+9WB9XFZ	1	Chiropractic Manipulation of Abdomen, Direct Visceral
+9WB9XGZ	1	Chiropractic Manipulation of Abdomen, Long Lever Specific Contact
+9WB9XHZ	1	Chiropractic Manipulation of Abdomen, Short Lever Specific Contact
+9WB9XJZ	1	Chiropractic Manipulation of Abdomen, Long and Short Lever Specific Contact
+9WB9XKZ	1	Chiropractic Manipulation of Abdomen, Mechanically Assisted
+9WB9XLZ	1	Chiropractic Manipulation of Abdomen, Other Method

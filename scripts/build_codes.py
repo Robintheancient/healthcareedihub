@@ -4,18 +4,20 @@
   python3 scripts/build_codes.py            # check CMS, rebuild if there is a newer release
   python3 scripts/build_codes.py --from DIR # use zips already downloaded into DIR (same file names as on CMS)
 
-Reads the two CMS pages that list the files, keeps the release in effect today plus any
+Reads the CMS pages that list the files, keeps the release in effect today plus any
 later one already published, and writes:
   public/data/codes/<set>/<release>/*.txt   one line per code (tab separated), split so phones load less
   src/data/code-releases.json               which releases exist and the dates each one covers
 
 The page picks the release by today's date, so a new quarter takes over with no deploy.
 
-Licensing: only ICD-10-CM (US government) and HCPCS Level II (CMS) are built. CMS leaves CPT and
+Place of service codes have no download: they are read from the table on the CMS page.
+
+Licensing: only ICD-10-CM, ICD-10-PCS (US government), HCPCS Level II and place of service (CMS) are built. CMS leaves CPT and
 CDT codes out of the HCPCS file; this script also refuses them, so neither can reach this public repo.
 Standard library only. Raw downloads are never written into the repo.
 """
-import argparse, datetime as dt, io, json, pathlib, re, shutil, sys, urllib.error, urllib.request, zipfile
+import argparse, datetime as dt, hashlib, html.parser, io, json, pathlib, re, shutil, sys, urllib.error, urllib.request, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'public/data/codes'
@@ -23,11 +25,14 @@ RELEASES = ROOT / 'src/data/code-releases.json'
 CMS = 'https://www.cms.gov'
 PAGES = {
     'icd10cm': f'{CMS}/medicare/coding-billing/ICD-10-codes',
+    'icd10pcs': f'{CMS}/medicare/coding-billing/ICD-10-codes',
     'hcpcs': f'{CMS}/medicare/coding/hcpcsreleasecodesets/hcpcs-quarterly-update',
 }
+POS_PAGE = f'{CMS}/medicare/coding-billing/place-of-service-codes/code-sets'
 MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
           'september', 'october', 'november', 'december']
 ICD = re.compile(r'^[A-Z](?:[0-9][0-9A-Z]|[A-Z][0-9])[0-9A-Z]{0,4}$')   # QA0 (FY 2027) has a letter second
+PCS = re.compile(r'^[0-9A-HJ-NP-Z]{3}(?:[0-9A-HJ-NP-Z]{4})?$')   # 3 = table heading, 7 = full code; never the letters I or O
 HCPCS = re.compile(r'^[A-CE-V][0-9]{4}$')          # no D codes (CDT) and no all-digit codes (CPT)
 MODIFIER = re.compile(r'^[A-Z][A-Z0-9]$')          # all-digit modifiers belong to CPT
 MAX_ZIP = 80_000_000
@@ -51,6 +56,12 @@ def find_releases(kind, html):
         for m in re.finditer(r'/files/zip/((%s)-(\d{4})-alpha-numeric-hcpcs-file[\w-]*\.zip)' % '|'.join(MONTHS), html):
             start = dt.date(int(m[3]), MONTHS.index(m[2]) + 1, 1)
             found[start] = (f'{m[2].title()} {m[3]}', f'{CMS}/files/zip/{m[1]}')
+    elif kind == 'icd10pcs':
+        # Same dates as ICD-10-CM. CMS has written the April files as april-1-2026-... and as 2025-...-april.zip.
+        for m in re.finditer(r'/files/zip/((april-1-)?(\d{4})-icd-10-pcs-order-file-long-(?:and-)?abbreviated-titles([\w-]*)\.zip)', html):
+            year, april = int(m[3]), m[2] or 'april' in m[4]
+            start = dt.date(year, 4, 1) if april else dt.date(year - 1, 10, 1)
+            found[start] = (f'FY {year}' + (', April update' if april else ''), f'{CMS}/files/zip/{m[1]}')
     else:
         # October file: 2027-code-descriptions-tabular-order.zip = fiscal year 2027, from October 1, 2026.
         for m in re.finditer(r'/files/zip/((\d{4})-code-descriptions-tabular-order[\w-]*\.zip)', html):
@@ -85,15 +96,15 @@ def clean(s):
     return re.sub(r'\s+', ' ', s).strip()
 
 
-def parse_icd(text):
+def parse_icd(text, pattern):
     """Order file, fixed width: code 7-13, billable flag 15, short title 17-76, long title 78 on."""
     rows = []
     for line in text.splitlines():
         if not line.strip():
             continue
         code, flag, title = line[6:13].strip(), line[14:15], clean(line[77:])
-        if not ICD.match(code) or flag not in '01' or not title:
-            raise SystemExit(f'unexpected ICD-10-CM line: {line[:90]!r}')
+        if not pattern.match(code) or flag not in '01' or not title:
+            raise SystemExit(f'unexpected ICD-10 line: {line[:90]!r}')
         rows.append((code, flag, title))
     return rows
 
@@ -129,13 +140,55 @@ def parse_hcpcs(text):
     return [(c, k, clean(t), a, e) for c, k, t, a, e in (r for r in rows if r)]
 
 
+class Cells(html.parser.HTMLParser):
+    """Every table row on a page as a list of cell texts."""
+    def __init__(self):
+        super().__init__()
+        self.rows, self.cell = [], None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'tr':
+            self.rows.append([])
+        elif tag in ('td', 'th') and self.rows:
+            self.cell = []
+        elif self.cell is not None:
+            self.cell.append(' ')
+
+    def handle_endtag(self, tag):
+        if tag in ('td', 'th') and self.cell is not None:
+            self.rows[-1].append(clean(''.join(self.cell)))
+            self.cell = None
+
+    def handle_data(self, data):
+        if self.cell is not None:
+            self.cell.append(data)
+
+
+def build_pos(old, today):
+    page = Cells()
+    page.feed(fetch(POS_PAGE).decode('utf-8'))
+    rows = [(r[0], 'p', re.sub(r'\s*/\s*', ' / ', r[1]).rstrip('*'), r[2]) for r in page.rows
+            if len(r) == 3 and re.match(r'^\d{2}$', r[0]) and r[1].lower() != 'unassigned']
+    codes = [r[0] for r in rows]
+    if len(rows) < 45 or len(set(codes)) != len(codes) or not {'11', '21', '23'} <= set(codes) or not all(r[2] and r[3] for r in rows):
+        raise SystemExit(f'{POS_PAGE}: {len(rows)} place of service rows. The page may have changed.')
+    rid = hashlib.sha256(repr(rows).encode()).hexdigest()[:8]
+    if old and old[0]['id'] == rid and (OUT / 'pos' / rid).is_dir():
+        return old
+    parts = write('pos', rid, rows)
+    print(f'  pos {rid}: {len(rows)} codes')
+    return [{'id': rid, 'label': f'as posted {today:%B %Y}', 'from': today.isoformat(), 'source': POS_PAGE, 'codes': len(rows), 'parts': parts}]
+
+
 def write(kind, rid, rows):
     folder = OUT / kind / rid
     shutil.rmtree(folder, ignore_errors=True)
     folder.mkdir(parents=True)
     groups = {}
     for r in rows:
-        groups.setdefault(r[0][0].lower() if kind == 'icd10cm' else 'all', []).append(r)
+        # ICD-10-PCS section 0 (surgery) is most of that set, so it is split by the first two characters.
+        part = 'all' if kind in ('hcpcs', 'pos') else r[0][:2] if r[0][0] == '0' else r[0][0]
+        groups.setdefault(part.lower(), []).append(r)
     for name, rs in groups.items():
         (folder / f'{name}.txt').write_text('\n'.join('\t'.join(r).rstrip('\t') for r in rs) + '\n', encoding='utf-8')
     return sorted(groups)
@@ -144,9 +197,14 @@ def write(kind, rid, rows):
 def build(kind, rid, label, start, url, data):
     if kind == 'icd10cm':
         text = member(data, r'^icd10cm[-_]order[-_].*\.txt$')
-        rows = parse_icd(text) if text else []
+        rows = parse_icd(text, ICD) if text else []
         counts = {'codes': len(rows), 'billable': sum(r[1] == '1' for r in rows)}
         floor = 90_000
+    elif kind == 'icd10pcs':
+        text = member(data, r'^icd10pcs[-_]order[-_].*\.txt$')
+        rows = parse_icd(text, PCS) if text else []
+        counts = {'codes': len(rows), 'billable': sum(r[1] == '1' for r in rows)}
+        floor = 70_000
     else:
         text = member(data, r'^HCPC\d{4}.*ANWEB.*\.txt$')
         rows = parse_hcpcs(text) if text else []
@@ -187,9 +245,13 @@ def main():
                 raise
             new[kind].append(build(kind, rid, label, start, url, data))
         keep = {r['id'] for r in new[kind]}
-        for d in (OUT / kind).iterdir():
+        for d in sorted((OUT / kind).iterdir()):
             if d.name not in keep:
                 shutil.rmtree(d)
+    new['pos'] = build_pos(old.get('pos'), a.today)
+    for d in sorted((OUT / 'pos').iterdir()):
+        if d.name != new['pos'][0]['id']:
+            shutil.rmtree(d)
     if new == old:
         print('Already up to date.')
         return

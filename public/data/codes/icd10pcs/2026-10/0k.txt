@@ -1,0 +1,1775 @@
+0K2	0	Muscles, Change
+0K2XX0Z	1	Change Drainage Device in Upper Muscle, External Approach
+0K2XXYZ	1	Change Other Device in Upper Muscle, External Approach
+0K2YX0Z	1	Change Drainage Device in Lower Muscle, External Approach
+0K2YXYZ	1	Change Other Device in Lower Muscle, External Approach
+0K5	0	Muscles, Destruction
+0K500ZZ	1	Destruction of Head Muscle, Open Approach
+0K503ZZ	1	Destruction of Head Muscle, Percutaneous Approach
+0K504ZZ	1	Destruction of Head Muscle, Percutaneous Endoscopic Approach
+0K510ZZ	1	Destruction of Facial Muscle, Open Approach
+0K513ZZ	1	Destruction of Facial Muscle, Percutaneous Approach
+0K514ZZ	1	Destruction of Facial Muscle, Percutaneous Endoscopic Approach
+0K520ZZ	1	Destruction of Right Neck Muscle, Open Approach
+0K523ZZ	1	Destruction of Right Neck Muscle, Percutaneous Approach
+0K524ZZ	1	Destruction of Right Neck Muscle, Percutaneous Endoscopic Approach
+0K530ZZ	1	Destruction of Left Neck Muscle, Open Approach
+0K533ZZ	1	Destruction of Left Neck Muscle, Percutaneous Approach
+0K534ZZ	1	Destruction of Left Neck Muscle, Percutaneous Endoscopic Approach
+0K540ZZ	1	Destruction of Tongue, Palate, Pharynx Muscle, Open Approach
+0K543ZZ	1	Destruction of Tongue, Palate, Pharynx Muscle, Percutaneous Approach
+0K544ZZ	1	Destruction of Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0K550ZZ	1	Destruction of Right Shoulder Muscle, Open Approach
+0K553ZZ	1	Destruction of Right Shoulder Muscle, Percutaneous Approach
+0K554ZZ	1	Destruction of Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0K560ZZ	1	Destruction of Left Shoulder Muscle, Open Approach
+0K563ZZ	1	Destruction of Left Shoulder Muscle, Percutaneous Approach
+0K564ZZ	1	Destruction of Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0K570ZZ	1	Destruction of Right Upper Arm Muscle, Open Approach
+0K573ZZ	1	Destruction of Right Upper Arm Muscle, Percutaneous Approach
+0K574ZZ	1	Destruction of Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0K580ZZ	1	Destruction of Left Upper Arm Muscle, Open Approach
+0K583ZZ	1	Destruction of Left Upper Arm Muscle, Percutaneous Approach
+0K584ZZ	1	Destruction of Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0K590ZZ	1	Destruction of Right Lower Arm and Wrist Muscle, Open Approach
+0K593ZZ	1	Destruction of Right Lower Arm and Wrist Muscle, Percutaneous Approach
+0K594ZZ	1	Destruction of Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0K5B0ZZ	1	Destruction of Left Lower Arm and Wrist Muscle, Open Approach
+0K5B3ZZ	1	Destruction of Left Lower Arm and Wrist Muscle, Percutaneous Approach
+0K5B4ZZ	1	Destruction of Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0K5C0ZZ	1	Destruction of Right Hand Muscle, Open Approach
+0K5C3ZZ	1	Destruction of Right Hand Muscle, Percutaneous Approach
+0K5C4ZZ	1	Destruction of Right Hand Muscle, Percutaneous Endoscopic Approach
+0K5D0ZZ	1	Destruction of Left Hand Muscle, Open Approach
+0K5D3ZZ	1	Destruction of Left Hand Muscle, Percutaneous Approach
+0K5D4ZZ	1	Destruction of Left Hand Muscle, Percutaneous Endoscopic Approach
+0K5F0ZZ	1	Destruction of Right Trunk Muscle, Open Approach
+0K5F3ZZ	1	Destruction of Right Trunk Muscle, Percutaneous Approach
+0K5F4ZZ	1	Destruction of Right Trunk Muscle, Percutaneous Endoscopic Approach
+0K5G0ZZ	1	Destruction of Left Trunk Muscle, Open Approach
+0K5G3ZZ	1	Destruction of Left Trunk Muscle, Percutaneous Approach
+0K5G4ZZ	1	Destruction of Left Trunk Muscle, Percutaneous Endoscopic Approach
+0K5H0ZZ	1	Destruction of Right Thorax Muscle, Open Approach
+0K5H3ZZ	1	Destruction of Right Thorax Muscle, Percutaneous Approach
+0K5H4ZZ	1	Destruction of Right Thorax Muscle, Percutaneous Endoscopic Approach
+0K5J0ZZ	1	Destruction of Left Thorax Muscle, Open Approach
+0K5J3ZZ	1	Destruction of Left Thorax Muscle, Percutaneous Approach
+0K5J4ZZ	1	Destruction of Left Thorax Muscle, Percutaneous Endoscopic Approach
+0K5K0ZZ	1	Destruction of Right Abdomen Muscle, Open Approach
+0K5K3ZZ	1	Destruction of Right Abdomen Muscle, Percutaneous Approach
+0K5K4ZZ	1	Destruction of Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0K5L0ZZ	1	Destruction of Left Abdomen Muscle, Open Approach
+0K5L3ZZ	1	Destruction of Left Abdomen Muscle, Percutaneous Approach
+0K5L4ZZ	1	Destruction of Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0K5M0ZZ	1	Destruction of Perineum Muscle, Open Approach
+0K5M3ZZ	1	Destruction of Perineum Muscle, Percutaneous Approach
+0K5M4ZZ	1	Destruction of Perineum Muscle, Percutaneous Endoscopic Approach
+0K5N0ZZ	1	Destruction of Right Hip Muscle, Open Approach
+0K5N3ZZ	1	Destruction of Right Hip Muscle, Percutaneous Approach
+0K5N4ZZ	1	Destruction of Right Hip Muscle, Percutaneous Endoscopic Approach
+0K5P0ZZ	1	Destruction of Left Hip Muscle, Open Approach
+0K5P3ZZ	1	Destruction of Left Hip Muscle, Percutaneous Approach
+0K5P4ZZ	1	Destruction of Left Hip Muscle, Percutaneous Endoscopic Approach
+0K5Q0ZZ	1	Destruction of Right Upper Leg Muscle, Open Approach
+0K5Q3ZZ	1	Destruction of Right Upper Leg Muscle, Percutaneous Approach
+0K5Q4ZZ	1	Destruction of Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0K5R0ZZ	1	Destruction of Left Upper Leg Muscle, Open Approach
+0K5R3ZZ	1	Destruction of Left Upper Leg Muscle, Percutaneous Approach
+0K5R4ZZ	1	Destruction of Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0K5S0ZZ	1	Destruction of Right Lower Leg Muscle, Open Approach
+0K5S3ZZ	1	Destruction of Right Lower Leg Muscle, Percutaneous Approach
+0K5S4ZZ	1	Destruction of Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0K5T0ZZ	1	Destruction of Left Lower Leg Muscle, Open Approach
+0K5T3ZZ	1	Destruction of Left Lower Leg Muscle, Percutaneous Approach
+0K5T4ZZ	1	Destruction of Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0K5V0ZZ	1	Destruction of Right Foot Muscle, Open Approach
+0K5V3ZZ	1	Destruction of Right Foot Muscle, Percutaneous Approach
+0K5V4ZZ	1	Destruction of Right Foot Muscle, Percutaneous Endoscopic Approach
+0K5W0ZZ	1	Destruction of Left Foot Muscle, Open Approach
+0K5W3ZZ	1	Destruction of Left Foot Muscle, Percutaneous Approach
+0K5W4ZZ	1	Destruction of Left Foot Muscle, Percutaneous Endoscopic Approach
+0K8	0	Muscles, Division
+0K800ZZ	1	Division of Head Muscle, Open Approach
+0K803ZZ	1	Division of Head Muscle, Percutaneous Approach
+0K804ZZ	1	Division of Head Muscle, Percutaneous Endoscopic Approach
+0K810ZZ	1	Division of Facial Muscle, Open Approach
+0K813ZZ	1	Division of Facial Muscle, Percutaneous Approach
+0K814ZZ	1	Division of Facial Muscle, Percutaneous Endoscopic Approach
+0K820ZZ	1	Division of Right Neck Muscle, Open Approach
+0K823ZZ	1	Division of Right Neck Muscle, Percutaneous Approach
+0K824ZZ	1	Division of Right Neck Muscle, Percutaneous Endoscopic Approach
+0K830ZZ	1	Division of Left Neck Muscle, Open Approach
+0K833ZZ	1	Division of Left Neck Muscle, Percutaneous Approach
+0K834ZZ	1	Division of Left Neck Muscle, Percutaneous Endoscopic Approach
+0K840ZZ	1	Division of Tongue, Palate, Pharynx Muscle, Open Approach
+0K843ZZ	1	Division of Tongue, Palate, Pharynx Muscle, Percutaneous Approach
+0K844ZZ	1	Division of Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0K847ZZ	1	Division of Tongue, Palate, Pharynx Muscle, Via Natural or Artificial Opening
+0K848ZZ	1	Division of Tongue, Palate, Pharynx Muscle, Via Natural or Artificial Opening Endoscopic
+0K850ZZ	1	Division of Right Shoulder Muscle, Open Approach
+0K853ZZ	1	Division of Right Shoulder Muscle, Percutaneous Approach
+0K854ZZ	1	Division of Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0K860ZZ	1	Division of Left Shoulder Muscle, Open Approach
+0K863ZZ	1	Division of Left Shoulder Muscle, Percutaneous Approach
+0K864ZZ	1	Division of Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0K870ZZ	1	Division of Right Upper Arm Muscle, Open Approach
+0K873ZZ	1	Division of Right Upper Arm Muscle, Percutaneous Approach
+0K874ZZ	1	Division of Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0K880ZZ	1	Division of Left Upper Arm Muscle, Open Approach
+0K883ZZ	1	Division of Left Upper Arm Muscle, Percutaneous Approach
+0K884ZZ	1	Division of Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0K890ZZ	1	Division of Right Lower Arm and Wrist Muscle, Open Approach
+0K893ZZ	1	Division of Right Lower Arm and Wrist Muscle, Percutaneous Approach
+0K894ZZ	1	Division of Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0K8B0ZZ	1	Division of Left Lower Arm and Wrist Muscle, Open Approach
+0K8B3ZZ	1	Division of Left Lower Arm and Wrist Muscle, Percutaneous Approach
+0K8B4ZZ	1	Division of Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0K8C0ZZ	1	Division of Right Hand Muscle, Open Approach
+0K8C3ZZ	1	Division of Right Hand Muscle, Percutaneous Approach
+0K8C4ZZ	1	Division of Right Hand Muscle, Percutaneous Endoscopic Approach
+0K8D0ZZ	1	Division of Left Hand Muscle, Open Approach
+0K8D3ZZ	1	Division of Left Hand Muscle, Percutaneous Approach
+0K8D4ZZ	1	Division of Left Hand Muscle, Percutaneous Endoscopic Approach
+0K8F0ZZ	1	Division of Right Trunk Muscle, Open Approach
+0K8F3ZZ	1	Division of Right Trunk Muscle, Percutaneous Approach
+0K8F4ZZ	1	Division of Right Trunk Muscle, Percutaneous Endoscopic Approach
+0K8G0ZZ	1	Division of Left Trunk Muscle, Open Approach
+0K8G3ZZ	1	Division of Left Trunk Muscle, Percutaneous Approach
+0K8G4ZZ	1	Division of Left Trunk Muscle, Percutaneous Endoscopic Approach
+0K8H0ZZ	1	Division of Right Thorax Muscle, Open Approach
+0K8H3ZZ	1	Division of Right Thorax Muscle, Percutaneous Approach
+0K8H4ZZ	1	Division of Right Thorax Muscle, Percutaneous Endoscopic Approach
+0K8J0ZZ	1	Division of Left Thorax Muscle, Open Approach
+0K8J3ZZ	1	Division of Left Thorax Muscle, Percutaneous Approach
+0K8J4ZZ	1	Division of Left Thorax Muscle, Percutaneous Endoscopic Approach
+0K8K0ZZ	1	Division of Right Abdomen Muscle, Open Approach
+0K8K3ZZ	1	Division of Right Abdomen Muscle, Percutaneous Approach
+0K8K4ZZ	1	Division of Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0K8L0ZZ	1	Division of Left Abdomen Muscle, Open Approach
+0K8L3ZZ	1	Division of Left Abdomen Muscle, Percutaneous Approach
+0K8L4ZZ	1	Division of Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0K8M0ZZ	1	Division of Perineum Muscle, Open Approach
+0K8M3ZZ	1	Division of Perineum Muscle, Percutaneous Approach
+0K8M4ZZ	1	Division of Perineum Muscle, Percutaneous Endoscopic Approach
+0K8N0ZZ	1	Division of Right Hip Muscle, Open Approach
+0K8N3ZZ	1	Division of Right Hip Muscle, Percutaneous Approach
+0K8N4ZZ	1	Division of Right Hip Muscle, Percutaneous Endoscopic Approach
+0K8P0ZZ	1	Division of Left Hip Muscle, Open Approach
+0K8P3ZZ	1	Division of Left Hip Muscle, Percutaneous Approach
+0K8P4ZZ	1	Division of Left Hip Muscle, Percutaneous Endoscopic Approach
+0K8Q0ZZ	1	Division of Right Upper Leg Muscle, Open Approach
+0K8Q3ZZ	1	Division of Right Upper Leg Muscle, Percutaneous Approach
+0K8Q4ZZ	1	Division of Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0K8R0ZZ	1	Division of Left Upper Leg Muscle, Open Approach
+0K8R3ZZ	1	Division of Left Upper Leg Muscle, Percutaneous Approach
+0K8R4ZZ	1	Division of Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0K8S0ZZ	1	Division of Right Lower Leg Muscle, Open Approach
+0K8S3ZZ	1	Division of Right Lower Leg Muscle, Percutaneous Approach
+0K8S4ZZ	1	Division of Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0K8T0ZZ	1	Division of Left Lower Leg Muscle, Open Approach
+0K8T3ZZ	1	Division of Left Lower Leg Muscle, Percutaneous Approach
+0K8T4ZZ	1	Division of Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0K8V0ZZ	1	Division of Right Foot Muscle, Open Approach
+0K8V3ZZ	1	Division of Right Foot Muscle, Percutaneous Approach
+0K8V4ZZ	1	Division of Right Foot Muscle, Percutaneous Endoscopic Approach
+0K8W0ZZ	1	Division of Left Foot Muscle, Open Approach
+0K8W3ZZ	1	Division of Left Foot Muscle, Percutaneous Approach
+0K8W4ZZ	1	Division of Left Foot Muscle, Percutaneous Endoscopic Approach
+0K9	0	Muscles, Drainage
+0K9000Z	1	Drainage of Head Muscle with Drainage Device, Open Approach
+0K900ZX	1	Drainage of Head Muscle, Open Approach, Diagnostic
+0K900ZZ	1	Drainage of Head Muscle, Open Approach
+0K9030Z	1	Drainage of Head Muscle with Drainage Device, Percutaneous Approach
+0K903ZX	1	Drainage of Head Muscle, Percutaneous Approach, Diagnostic
+0K903ZZ	1	Drainage of Head Muscle, Percutaneous Approach
+0K9040Z	1	Drainage of Head Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K904ZX	1	Drainage of Head Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K904ZZ	1	Drainage of Head Muscle, Percutaneous Endoscopic Approach
+0K9100Z	1	Drainage of Facial Muscle with Drainage Device, Open Approach
+0K910ZX	1	Drainage of Facial Muscle, Open Approach, Diagnostic
+0K910ZZ	1	Drainage of Facial Muscle, Open Approach
+0K9130Z	1	Drainage of Facial Muscle with Drainage Device, Percutaneous Approach
+0K913ZX	1	Drainage of Facial Muscle, Percutaneous Approach, Diagnostic
+0K913ZZ	1	Drainage of Facial Muscle, Percutaneous Approach
+0K9140Z	1	Drainage of Facial Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K914ZX	1	Drainage of Facial Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K914ZZ	1	Drainage of Facial Muscle, Percutaneous Endoscopic Approach
+0K9200Z	1	Drainage of Right Neck Muscle with Drainage Device, Open Approach
+0K920ZX	1	Drainage of Right Neck Muscle, Open Approach, Diagnostic
+0K920ZZ	1	Drainage of Right Neck Muscle, Open Approach
+0K9230Z	1	Drainage of Right Neck Muscle with Drainage Device, Percutaneous Approach
+0K923ZX	1	Drainage of Right Neck Muscle, Percutaneous Approach, Diagnostic
+0K923ZZ	1	Drainage of Right Neck Muscle, Percutaneous Approach
+0K9240Z	1	Drainage of Right Neck Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K924ZX	1	Drainage of Right Neck Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K924ZZ	1	Drainage of Right Neck Muscle, Percutaneous Endoscopic Approach
+0K9300Z	1	Drainage of Left Neck Muscle with Drainage Device, Open Approach
+0K930ZX	1	Drainage of Left Neck Muscle, Open Approach, Diagnostic
+0K930ZZ	1	Drainage of Left Neck Muscle, Open Approach
+0K9330Z	1	Drainage of Left Neck Muscle with Drainage Device, Percutaneous Approach
+0K933ZX	1	Drainage of Left Neck Muscle, Percutaneous Approach, Diagnostic
+0K933ZZ	1	Drainage of Left Neck Muscle, Percutaneous Approach
+0K9340Z	1	Drainage of Left Neck Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K934ZX	1	Drainage of Left Neck Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K934ZZ	1	Drainage of Left Neck Muscle, Percutaneous Endoscopic Approach
+0K9400Z	1	Drainage of Tongue, Palate, Pharynx Muscle with Drainage Device, Open Approach
+0K940ZX	1	Drainage of Tongue, Palate, Pharynx Muscle, Open Approach, Diagnostic
+0K940ZZ	1	Drainage of Tongue, Palate, Pharynx Muscle, Open Approach
+0K9430Z	1	Drainage of Tongue, Palate, Pharynx Muscle with Drainage Device, Percutaneous Approach
+0K943ZX	1	Drainage of Tongue, Palate, Pharynx Muscle, Percutaneous Approach, Diagnostic
+0K943ZZ	1	Drainage of Tongue, Palate, Pharynx Muscle, Percutaneous Approach
+0K9440Z	1	Drainage of Tongue, Palate, Pharynx Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K944ZX	1	Drainage of Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K944ZZ	1	Drainage of Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0K9500Z	1	Drainage of Right Shoulder Muscle with Drainage Device, Open Approach
+0K950ZX	1	Drainage of Right Shoulder Muscle, Open Approach, Diagnostic
+0K950ZZ	1	Drainage of Right Shoulder Muscle, Open Approach
+0K9530Z	1	Drainage of Right Shoulder Muscle with Drainage Device, Percutaneous Approach
+0K953ZX	1	Drainage of Right Shoulder Muscle, Percutaneous Approach, Diagnostic
+0K953ZZ	1	Drainage of Right Shoulder Muscle, Percutaneous Approach
+0K9540Z	1	Drainage of Right Shoulder Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K954ZX	1	Drainage of Right Shoulder Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K954ZZ	1	Drainage of Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0K9600Z	1	Drainage of Left Shoulder Muscle with Drainage Device, Open Approach
+0K960ZX	1	Drainage of Left Shoulder Muscle, Open Approach, Diagnostic
+0K960ZZ	1	Drainage of Left Shoulder Muscle, Open Approach
+0K9630Z	1	Drainage of Left Shoulder Muscle with Drainage Device, Percutaneous Approach
+0K963ZX	1	Drainage of Left Shoulder Muscle, Percutaneous Approach, Diagnostic
+0K963ZZ	1	Drainage of Left Shoulder Muscle, Percutaneous Approach
+0K9640Z	1	Drainage of Left Shoulder Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K964ZX	1	Drainage of Left Shoulder Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K964ZZ	1	Drainage of Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0K9700Z	1	Drainage of Right Upper Arm Muscle with Drainage Device, Open Approach
+0K970ZX	1	Drainage of Right Upper Arm Muscle, Open Approach, Diagnostic
+0K970ZZ	1	Drainage of Right Upper Arm Muscle, Open Approach
+0K9730Z	1	Drainage of Right Upper Arm Muscle with Drainage Device, Percutaneous Approach
+0K973ZX	1	Drainage of Right Upper Arm Muscle, Percutaneous Approach, Diagnostic
+0K973ZZ	1	Drainage of Right Upper Arm Muscle, Percutaneous Approach
+0K9740Z	1	Drainage of Right Upper Arm Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K974ZX	1	Drainage of Right Upper Arm Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K974ZZ	1	Drainage of Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0K9800Z	1	Drainage of Left Upper Arm Muscle with Drainage Device, Open Approach
+0K980ZX	1	Drainage of Left Upper Arm Muscle, Open Approach, Diagnostic
+0K980ZZ	1	Drainage of Left Upper Arm Muscle, Open Approach
+0K9830Z	1	Drainage of Left Upper Arm Muscle with Drainage Device, Percutaneous Approach
+0K983ZX	1	Drainage of Left Upper Arm Muscle, Percutaneous Approach, Diagnostic
+0K983ZZ	1	Drainage of Left Upper Arm Muscle, Percutaneous Approach
+0K9840Z	1	Drainage of Left Upper Arm Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K984ZX	1	Drainage of Left Upper Arm Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K984ZZ	1	Drainage of Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0K9900Z	1	Drainage of Right Lower Arm and Wrist Muscle with Drainage Device, Open Approach
+0K990ZX	1	Drainage of Right Lower Arm and Wrist Muscle, Open Approach, Diagnostic
+0K990ZZ	1	Drainage of Right Lower Arm and Wrist Muscle, Open Approach
+0K9930Z	1	Drainage of Right Lower Arm and Wrist Muscle with Drainage Device, Percutaneous Approach
+0K993ZX	1	Drainage of Right Lower Arm and Wrist Muscle, Percutaneous Approach, Diagnostic
+0K993ZZ	1	Drainage of Right Lower Arm and Wrist Muscle, Percutaneous Approach
+0K9940Z	1	Drainage of Right Lower Arm and Wrist Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K994ZX	1	Drainage of Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K994ZZ	1	Drainage of Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0K9B00Z	1	Drainage of Left Lower Arm and Wrist Muscle with Drainage Device, Open Approach
+0K9B0ZX	1	Drainage of Left Lower Arm and Wrist Muscle, Open Approach, Diagnostic
+0K9B0ZZ	1	Drainage of Left Lower Arm and Wrist Muscle, Open Approach
+0K9B30Z	1	Drainage of Left Lower Arm and Wrist Muscle with Drainage Device, Percutaneous Approach
+0K9B3ZX	1	Drainage of Left Lower Arm and Wrist Muscle, Percutaneous Approach, Diagnostic
+0K9B3ZZ	1	Drainage of Left Lower Arm and Wrist Muscle, Percutaneous Approach
+0K9B40Z	1	Drainage of Left Lower Arm and Wrist Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9B4ZX	1	Drainage of Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9B4ZZ	1	Drainage of Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0K9C00Z	1	Drainage of Right Hand Muscle with Drainage Device, Open Approach
+0K9C0ZX	1	Drainage of Right Hand Muscle, Open Approach, Diagnostic
+0K9C0ZZ	1	Drainage of Right Hand Muscle, Open Approach
+0K9C30Z	1	Drainage of Right Hand Muscle with Drainage Device, Percutaneous Approach
+0K9C3ZX	1	Drainage of Right Hand Muscle, Percutaneous Approach, Diagnostic
+0K9C3ZZ	1	Drainage of Right Hand Muscle, Percutaneous Approach
+0K9C40Z	1	Drainage of Right Hand Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9C4ZX	1	Drainage of Right Hand Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9C4ZZ	1	Drainage of Right Hand Muscle, Percutaneous Endoscopic Approach
+0K9D00Z	1	Drainage of Left Hand Muscle with Drainage Device, Open Approach
+0K9D0ZX	1	Drainage of Left Hand Muscle, Open Approach, Diagnostic
+0K9D0ZZ	1	Drainage of Left Hand Muscle, Open Approach
+0K9D30Z	1	Drainage of Left Hand Muscle with Drainage Device, Percutaneous Approach
+0K9D3ZX	1	Drainage of Left Hand Muscle, Percutaneous Approach, Diagnostic
+0K9D3ZZ	1	Drainage of Left Hand Muscle, Percutaneous Approach
+0K9D40Z	1	Drainage of Left Hand Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9D4ZX	1	Drainage of Left Hand Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9D4ZZ	1	Drainage of Left Hand Muscle, Percutaneous Endoscopic Approach
+0K9F00Z	1	Drainage of Right Trunk Muscle with Drainage Device, Open Approach
+0K9F0ZX	1	Drainage of Right Trunk Muscle, Open Approach, Diagnostic
+0K9F0ZZ	1	Drainage of Right Trunk Muscle, Open Approach
+0K9F30Z	1	Drainage of Right Trunk Muscle with Drainage Device, Percutaneous Approach
+0K9F3ZX	1	Drainage of Right Trunk Muscle, Percutaneous Approach, Diagnostic
+0K9F3ZZ	1	Drainage of Right Trunk Muscle, Percutaneous Approach
+0K9F40Z	1	Drainage of Right Trunk Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9F4ZX	1	Drainage of Right Trunk Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9F4ZZ	1	Drainage of Right Trunk Muscle, Percutaneous Endoscopic Approach
+0K9G00Z	1	Drainage of Left Trunk Muscle with Drainage Device, Open Approach
+0K9G0ZX	1	Drainage of Left Trunk Muscle, Open Approach, Diagnostic
+0K9G0ZZ	1	Drainage of Left Trunk Muscle, Open Approach
+0K9G30Z	1	Drainage of Left Trunk Muscle with Drainage Device, Percutaneous Approach
+0K9G3ZX	1	Drainage of Left Trunk Muscle, Percutaneous Approach, Diagnostic
+0K9G3ZZ	1	Drainage of Left Trunk Muscle, Percutaneous Approach
+0K9G40Z	1	Drainage of Left Trunk Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9G4ZX	1	Drainage of Left Trunk Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9G4ZZ	1	Drainage of Left Trunk Muscle, Percutaneous Endoscopic Approach
+0K9H00Z	1	Drainage of Right Thorax Muscle with Drainage Device, Open Approach
+0K9H0ZX	1	Drainage of Right Thorax Muscle, Open Approach, Diagnostic
+0K9H0ZZ	1	Drainage of Right Thorax Muscle, Open Approach
+0K9H30Z	1	Drainage of Right Thorax Muscle with Drainage Device, Percutaneous Approach
+0K9H3ZX	1	Drainage of Right Thorax Muscle, Percutaneous Approach, Diagnostic
+0K9H3ZZ	1	Drainage of Right Thorax Muscle, Percutaneous Approach
+0K9H40Z	1	Drainage of Right Thorax Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9H4ZX	1	Drainage of Right Thorax Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9H4ZZ	1	Drainage of Right Thorax Muscle, Percutaneous Endoscopic Approach
+0K9J00Z	1	Drainage of Left Thorax Muscle with Drainage Device, Open Approach
+0K9J0ZX	1	Drainage of Left Thorax Muscle, Open Approach, Diagnostic
+0K9J0ZZ	1	Drainage of Left Thorax Muscle, Open Approach
+0K9J30Z	1	Drainage of Left Thorax Muscle with Drainage Device, Percutaneous Approach
+0K9J3ZX	1	Drainage of Left Thorax Muscle, Percutaneous Approach, Diagnostic
+0K9J3ZZ	1	Drainage of Left Thorax Muscle, Percutaneous Approach
+0K9J40Z	1	Drainage of Left Thorax Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9J4ZX	1	Drainage of Left Thorax Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9J4ZZ	1	Drainage of Left Thorax Muscle, Percutaneous Endoscopic Approach
+0K9K00Z	1	Drainage of Right Abdomen Muscle with Drainage Device, Open Approach
+0K9K0ZX	1	Drainage of Right Abdomen Muscle, Open Approach, Diagnostic
+0K9K0ZZ	1	Drainage of Right Abdomen Muscle, Open Approach
+0K9K30Z	1	Drainage of Right Abdomen Muscle with Drainage Device, Percutaneous Approach
+0K9K3ZX	1	Drainage of Right Abdomen Muscle, Percutaneous Approach, Diagnostic
+0K9K3ZZ	1	Drainage of Right Abdomen Muscle, Percutaneous Approach
+0K9K40Z	1	Drainage of Right Abdomen Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9K4ZX	1	Drainage of Right Abdomen Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9K4ZZ	1	Drainage of Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0K9L00Z	1	Drainage of Left Abdomen Muscle with Drainage Device, Open Approach
+0K9L0ZX	1	Drainage of Left Abdomen Muscle, Open Approach, Diagnostic
+0K9L0ZZ	1	Drainage of Left Abdomen Muscle, Open Approach
+0K9L30Z	1	Drainage of Left Abdomen Muscle with Drainage Device, Percutaneous Approach
+0K9L3ZX	1	Drainage of Left Abdomen Muscle, Percutaneous Approach, Diagnostic
+0K9L3ZZ	1	Drainage of Left Abdomen Muscle, Percutaneous Approach
+0K9L40Z	1	Drainage of Left Abdomen Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9L4ZX	1	Drainage of Left Abdomen Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9L4ZZ	1	Drainage of Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0K9M00Z	1	Drainage of Perineum Muscle with Drainage Device, Open Approach
+0K9M0ZX	1	Drainage of Perineum Muscle, Open Approach, Diagnostic
+0K9M0ZZ	1	Drainage of Perineum Muscle, Open Approach
+0K9M30Z	1	Drainage of Perineum Muscle with Drainage Device, Percutaneous Approach
+0K9M3ZX	1	Drainage of Perineum Muscle, Percutaneous Approach, Diagnostic
+0K9M3ZZ	1	Drainage of Perineum Muscle, Percutaneous Approach
+0K9M40Z	1	Drainage of Perineum Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9M4ZX	1	Drainage of Perineum Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9M4ZZ	1	Drainage of Perineum Muscle, Percutaneous Endoscopic Approach
+0K9N00Z	1	Drainage of Right Hip Muscle with Drainage Device, Open Approach
+0K9N0ZX	1	Drainage of Right Hip Muscle, Open Approach, Diagnostic
+0K9N0ZZ	1	Drainage of Right Hip Muscle, Open Approach
+0K9N30Z	1	Drainage of Right Hip Muscle with Drainage Device, Percutaneous Approach
+0K9N3ZX	1	Drainage of Right Hip Muscle, Percutaneous Approach, Diagnostic
+0K9N3ZZ	1	Drainage of Right Hip Muscle, Percutaneous Approach
+0K9N40Z	1	Drainage of Right Hip Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9N4ZX	1	Drainage of Right Hip Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9N4ZZ	1	Drainage of Right Hip Muscle, Percutaneous Endoscopic Approach
+0K9P00Z	1	Drainage of Left Hip Muscle with Drainage Device, Open Approach
+0K9P0ZX	1	Drainage of Left Hip Muscle, Open Approach, Diagnostic
+0K9P0ZZ	1	Drainage of Left Hip Muscle, Open Approach
+0K9P30Z	1	Drainage of Left Hip Muscle with Drainage Device, Percutaneous Approach
+0K9P3ZX	1	Drainage of Left Hip Muscle, Percutaneous Approach, Diagnostic
+0K9P3ZZ	1	Drainage of Left Hip Muscle, Percutaneous Approach
+0K9P40Z	1	Drainage of Left Hip Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9P4ZX	1	Drainage of Left Hip Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9P4ZZ	1	Drainage of Left Hip Muscle, Percutaneous Endoscopic Approach
+0K9Q00Z	1	Drainage of Right Upper Leg Muscle with Drainage Device, Open Approach
+0K9Q0ZX	1	Drainage of Right Upper Leg Muscle, Open Approach, Diagnostic
+0K9Q0ZZ	1	Drainage of Right Upper Leg Muscle, Open Approach
+0K9Q30Z	1	Drainage of Right Upper Leg Muscle with Drainage Device, Percutaneous Approach
+0K9Q3ZX	1	Drainage of Right Upper Leg Muscle, Percutaneous Approach, Diagnostic
+0K9Q3ZZ	1	Drainage of Right Upper Leg Muscle, Percutaneous Approach
+0K9Q40Z	1	Drainage of Right Upper Leg Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9Q4ZX	1	Drainage of Right Upper Leg Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9Q4ZZ	1	Drainage of Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0K9R00Z	1	Drainage of Left Upper Leg Muscle with Drainage Device, Open Approach
+0K9R0ZX	1	Drainage of Left Upper Leg Muscle, Open Approach, Diagnostic
+0K9R0ZZ	1	Drainage of Left Upper Leg Muscle, Open Approach
+0K9R30Z	1	Drainage of Left Upper Leg Muscle with Drainage Device, Percutaneous Approach
+0K9R3ZX	1	Drainage of Left Upper Leg Muscle, Percutaneous Approach, Diagnostic
+0K9R3ZZ	1	Drainage of Left Upper Leg Muscle, Percutaneous Approach
+0K9R40Z	1	Drainage of Left Upper Leg Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9R4ZX	1	Drainage of Left Upper Leg Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9R4ZZ	1	Drainage of Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0K9S00Z	1	Drainage of Right Lower Leg Muscle with Drainage Device, Open Approach
+0K9S0ZX	1	Drainage of Right Lower Leg Muscle, Open Approach, Diagnostic
+0K9S0ZZ	1	Drainage of Right Lower Leg Muscle, Open Approach
+0K9S30Z	1	Drainage of Right Lower Leg Muscle with Drainage Device, Percutaneous Approach
+0K9S3ZX	1	Drainage of Right Lower Leg Muscle, Percutaneous Approach, Diagnostic
+0K9S3ZZ	1	Drainage of Right Lower Leg Muscle, Percutaneous Approach
+0K9S40Z	1	Drainage of Right Lower Leg Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9S4ZX	1	Drainage of Right Lower Leg Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9S4ZZ	1	Drainage of Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0K9T00Z	1	Drainage of Left Lower Leg Muscle with Drainage Device, Open Approach
+0K9T0ZX	1	Drainage of Left Lower Leg Muscle, Open Approach, Diagnostic
+0K9T0ZZ	1	Drainage of Left Lower Leg Muscle, Open Approach
+0K9T30Z	1	Drainage of Left Lower Leg Muscle with Drainage Device, Percutaneous Approach
+0K9T3ZX	1	Drainage of Left Lower Leg Muscle, Percutaneous Approach, Diagnostic
+0K9T3ZZ	1	Drainage of Left Lower Leg Muscle, Percutaneous Approach
+0K9T40Z	1	Drainage of Left Lower Leg Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9T4ZX	1	Drainage of Left Lower Leg Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9T4ZZ	1	Drainage of Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0K9V00Z	1	Drainage of Right Foot Muscle with Drainage Device, Open Approach
+0K9V0ZX	1	Drainage of Right Foot Muscle, Open Approach, Diagnostic
+0K9V0ZZ	1	Drainage of Right Foot Muscle, Open Approach
+0K9V30Z	1	Drainage of Right Foot Muscle with Drainage Device, Percutaneous Approach
+0K9V3ZX	1	Drainage of Right Foot Muscle, Percutaneous Approach, Diagnostic
+0K9V3ZZ	1	Drainage of Right Foot Muscle, Percutaneous Approach
+0K9V40Z	1	Drainage of Right Foot Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9V4ZX	1	Drainage of Right Foot Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9V4ZZ	1	Drainage of Right Foot Muscle, Percutaneous Endoscopic Approach
+0K9W00Z	1	Drainage of Left Foot Muscle with Drainage Device, Open Approach
+0K9W0ZX	1	Drainage of Left Foot Muscle, Open Approach, Diagnostic
+0K9W0ZZ	1	Drainage of Left Foot Muscle, Open Approach
+0K9W30Z	1	Drainage of Left Foot Muscle with Drainage Device, Percutaneous Approach
+0K9W3ZX	1	Drainage of Left Foot Muscle, Percutaneous Approach, Diagnostic
+0K9W3ZZ	1	Drainage of Left Foot Muscle, Percutaneous Approach
+0K9W40Z	1	Drainage of Left Foot Muscle with Drainage Device, Percutaneous Endoscopic Approach
+0K9W4ZX	1	Drainage of Left Foot Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0K9W4ZZ	1	Drainage of Left Foot Muscle, Percutaneous Endoscopic Approach
+0KB	0	Muscles, Excision
+0KB00ZX	1	Excision of Head Muscle, Open Approach, Diagnostic
+0KB00ZZ	1	Excision of Head Muscle, Open Approach
+0KB03ZX	1	Excision of Head Muscle, Percutaneous Approach, Diagnostic
+0KB03ZZ	1	Excision of Head Muscle, Percutaneous Approach
+0KB04ZX	1	Excision of Head Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB04ZZ	1	Excision of Head Muscle, Percutaneous Endoscopic Approach
+0KB10ZX	1	Excision of Facial Muscle, Open Approach, Diagnostic
+0KB10ZZ	1	Excision of Facial Muscle, Open Approach
+0KB13ZX	1	Excision of Facial Muscle, Percutaneous Approach, Diagnostic
+0KB13ZZ	1	Excision of Facial Muscle, Percutaneous Approach
+0KB14ZX	1	Excision of Facial Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB14ZZ	1	Excision of Facial Muscle, Percutaneous Endoscopic Approach
+0KB20ZX	1	Excision of Right Neck Muscle, Open Approach, Diagnostic
+0KB20ZZ	1	Excision of Right Neck Muscle, Open Approach
+0KB23ZX	1	Excision of Right Neck Muscle, Percutaneous Approach, Diagnostic
+0KB23ZZ	1	Excision of Right Neck Muscle, Percutaneous Approach
+0KB24ZX	1	Excision of Right Neck Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB24ZZ	1	Excision of Right Neck Muscle, Percutaneous Endoscopic Approach
+0KB30ZX	1	Excision of Left Neck Muscle, Open Approach, Diagnostic
+0KB30ZZ	1	Excision of Left Neck Muscle, Open Approach
+0KB33ZX	1	Excision of Left Neck Muscle, Percutaneous Approach, Diagnostic
+0KB33ZZ	1	Excision of Left Neck Muscle, Percutaneous Approach
+0KB34ZX	1	Excision of Left Neck Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB34ZZ	1	Excision of Left Neck Muscle, Percutaneous Endoscopic Approach
+0KB40ZX	1	Excision of Tongue, Palate, Pharynx Muscle, Open Approach, Diagnostic
+0KB40ZZ	1	Excision of Tongue, Palate, Pharynx Muscle, Open Approach
+0KB43ZX	1	Excision of Tongue, Palate, Pharynx Muscle, Percutaneous Approach, Diagnostic
+0KB43ZZ	1	Excision of Tongue, Palate, Pharynx Muscle, Percutaneous Approach
+0KB44ZX	1	Excision of Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB44ZZ	1	Excision of Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0KB50ZX	1	Excision of Right Shoulder Muscle, Open Approach, Diagnostic
+0KB50ZZ	1	Excision of Right Shoulder Muscle, Open Approach
+0KB53ZX	1	Excision of Right Shoulder Muscle, Percutaneous Approach, Diagnostic
+0KB53ZZ	1	Excision of Right Shoulder Muscle, Percutaneous Approach
+0KB54ZX	1	Excision of Right Shoulder Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB54ZZ	1	Excision of Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0KB60ZX	1	Excision of Left Shoulder Muscle, Open Approach, Diagnostic
+0KB60ZZ	1	Excision of Left Shoulder Muscle, Open Approach
+0KB63ZX	1	Excision of Left Shoulder Muscle, Percutaneous Approach, Diagnostic
+0KB63ZZ	1	Excision of Left Shoulder Muscle, Percutaneous Approach
+0KB64ZX	1	Excision of Left Shoulder Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB64ZZ	1	Excision of Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0KB70ZX	1	Excision of Right Upper Arm Muscle, Open Approach, Diagnostic
+0KB70ZZ	1	Excision of Right Upper Arm Muscle, Open Approach
+0KB73ZX	1	Excision of Right Upper Arm Muscle, Percutaneous Approach, Diagnostic
+0KB73ZZ	1	Excision of Right Upper Arm Muscle, Percutaneous Approach
+0KB74ZX	1	Excision of Right Upper Arm Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB74ZZ	1	Excision of Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KB80ZX	1	Excision of Left Upper Arm Muscle, Open Approach, Diagnostic
+0KB80ZZ	1	Excision of Left Upper Arm Muscle, Open Approach
+0KB83ZX	1	Excision of Left Upper Arm Muscle, Percutaneous Approach, Diagnostic
+0KB83ZZ	1	Excision of Left Upper Arm Muscle, Percutaneous Approach
+0KB84ZX	1	Excision of Left Upper Arm Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB84ZZ	1	Excision of Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KB90ZX	1	Excision of Right Lower Arm and Wrist Muscle, Open Approach, Diagnostic
+0KB90ZZ	1	Excision of Right Lower Arm and Wrist Muscle, Open Approach
+0KB93ZX	1	Excision of Right Lower Arm and Wrist Muscle, Percutaneous Approach, Diagnostic
+0KB93ZZ	1	Excision of Right Lower Arm and Wrist Muscle, Percutaneous Approach
+0KB94ZX	1	Excision of Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KB94ZZ	1	Excision of Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KBB0ZX	1	Excision of Left Lower Arm and Wrist Muscle, Open Approach, Diagnostic
+0KBB0ZZ	1	Excision of Left Lower Arm and Wrist Muscle, Open Approach
+0KBB3ZX	1	Excision of Left Lower Arm and Wrist Muscle, Percutaneous Approach, Diagnostic
+0KBB3ZZ	1	Excision of Left Lower Arm and Wrist Muscle, Percutaneous Approach
+0KBB4ZX	1	Excision of Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBB4ZZ	1	Excision of Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KBC0ZX	1	Excision of Right Hand Muscle, Open Approach, Diagnostic
+0KBC0ZZ	1	Excision of Right Hand Muscle, Open Approach
+0KBC3ZX	1	Excision of Right Hand Muscle, Percutaneous Approach, Diagnostic
+0KBC3ZZ	1	Excision of Right Hand Muscle, Percutaneous Approach
+0KBC4ZX	1	Excision of Right Hand Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBC4ZZ	1	Excision of Right Hand Muscle, Percutaneous Endoscopic Approach
+0KBD0ZX	1	Excision of Left Hand Muscle, Open Approach, Diagnostic
+0KBD0ZZ	1	Excision of Left Hand Muscle, Open Approach
+0KBD3ZX	1	Excision of Left Hand Muscle, Percutaneous Approach, Diagnostic
+0KBD3ZZ	1	Excision of Left Hand Muscle, Percutaneous Approach
+0KBD4ZX	1	Excision of Left Hand Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBD4ZZ	1	Excision of Left Hand Muscle, Percutaneous Endoscopic Approach
+0KBF0ZX	1	Excision of Right Trunk Muscle, Open Approach, Diagnostic
+0KBF0ZZ	1	Excision of Right Trunk Muscle, Open Approach
+0KBF3ZX	1	Excision of Right Trunk Muscle, Percutaneous Approach, Diagnostic
+0KBF3ZZ	1	Excision of Right Trunk Muscle, Percutaneous Approach
+0KBF4ZX	1	Excision of Right Trunk Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBF4ZZ	1	Excision of Right Trunk Muscle, Percutaneous Endoscopic Approach
+0KBG0ZX	1	Excision of Left Trunk Muscle, Open Approach, Diagnostic
+0KBG0ZZ	1	Excision of Left Trunk Muscle, Open Approach
+0KBG3ZX	1	Excision of Left Trunk Muscle, Percutaneous Approach, Diagnostic
+0KBG3ZZ	1	Excision of Left Trunk Muscle, Percutaneous Approach
+0KBG4ZX	1	Excision of Left Trunk Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBG4ZZ	1	Excision of Left Trunk Muscle, Percutaneous Endoscopic Approach
+0KBH0ZX	1	Excision of Right Thorax Muscle, Open Approach, Diagnostic
+0KBH0ZZ	1	Excision of Right Thorax Muscle, Open Approach
+0KBH3ZX	1	Excision of Right Thorax Muscle, Percutaneous Approach, Diagnostic
+0KBH3ZZ	1	Excision of Right Thorax Muscle, Percutaneous Approach
+0KBH4ZX	1	Excision of Right Thorax Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBH4ZZ	1	Excision of Right Thorax Muscle, Percutaneous Endoscopic Approach
+0KBJ0ZX	1	Excision of Left Thorax Muscle, Open Approach, Diagnostic
+0KBJ0ZZ	1	Excision of Left Thorax Muscle, Open Approach
+0KBJ3ZX	1	Excision of Left Thorax Muscle, Percutaneous Approach, Diagnostic
+0KBJ3ZZ	1	Excision of Left Thorax Muscle, Percutaneous Approach
+0KBJ4ZX	1	Excision of Left Thorax Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBJ4ZZ	1	Excision of Left Thorax Muscle, Percutaneous Endoscopic Approach
+0KBK0ZX	1	Excision of Right Abdomen Muscle, Open Approach, Diagnostic
+0KBK0ZZ	1	Excision of Right Abdomen Muscle, Open Approach
+0KBK3ZX	1	Excision of Right Abdomen Muscle, Percutaneous Approach, Diagnostic
+0KBK3ZZ	1	Excision of Right Abdomen Muscle, Percutaneous Approach
+0KBK4ZX	1	Excision of Right Abdomen Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBK4ZZ	1	Excision of Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0KBL0ZX	1	Excision of Left Abdomen Muscle, Open Approach, Diagnostic
+0KBL0ZZ	1	Excision of Left Abdomen Muscle, Open Approach
+0KBL3ZX	1	Excision of Left Abdomen Muscle, Percutaneous Approach, Diagnostic
+0KBL3ZZ	1	Excision of Left Abdomen Muscle, Percutaneous Approach
+0KBL4ZX	1	Excision of Left Abdomen Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBL4ZZ	1	Excision of Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0KBM0ZX	1	Excision of Perineum Muscle, Open Approach, Diagnostic
+0KBM0ZZ	1	Excision of Perineum Muscle, Open Approach
+0KBM3ZX	1	Excision of Perineum Muscle, Percutaneous Approach, Diagnostic
+0KBM3ZZ	1	Excision of Perineum Muscle, Percutaneous Approach
+0KBM4ZX	1	Excision of Perineum Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBM4ZZ	1	Excision of Perineum Muscle, Percutaneous Endoscopic Approach
+0KBN0ZX	1	Excision of Right Hip Muscle, Open Approach, Diagnostic
+0KBN0ZZ	1	Excision of Right Hip Muscle, Open Approach
+0KBN3ZX	1	Excision of Right Hip Muscle, Percutaneous Approach, Diagnostic
+0KBN3ZZ	1	Excision of Right Hip Muscle, Percutaneous Approach
+0KBN4ZX	1	Excision of Right Hip Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBN4ZZ	1	Excision of Right Hip Muscle, Percutaneous Endoscopic Approach
+0KBP0ZX	1	Excision of Left Hip Muscle, Open Approach, Diagnostic
+0KBP0ZZ	1	Excision of Left Hip Muscle, Open Approach
+0KBP3ZX	1	Excision of Left Hip Muscle, Percutaneous Approach, Diagnostic
+0KBP3ZZ	1	Excision of Left Hip Muscle, Percutaneous Approach
+0KBP4ZX	1	Excision of Left Hip Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBP4ZZ	1	Excision of Left Hip Muscle, Percutaneous Endoscopic Approach
+0KBQ0ZX	1	Excision of Right Upper Leg Muscle, Open Approach, Diagnostic
+0KBQ0ZZ	1	Excision of Right Upper Leg Muscle, Open Approach
+0KBQ3ZX	1	Excision of Right Upper Leg Muscle, Percutaneous Approach, Diagnostic
+0KBQ3ZZ	1	Excision of Right Upper Leg Muscle, Percutaneous Approach
+0KBQ4ZX	1	Excision of Right Upper Leg Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBQ4ZZ	1	Excision of Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KBR0ZX	1	Excision of Left Upper Leg Muscle, Open Approach, Diagnostic
+0KBR0ZZ	1	Excision of Left Upper Leg Muscle, Open Approach
+0KBR3ZX	1	Excision of Left Upper Leg Muscle, Percutaneous Approach, Diagnostic
+0KBR3ZZ	1	Excision of Left Upper Leg Muscle, Percutaneous Approach
+0KBR4ZX	1	Excision of Left Upper Leg Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBR4ZZ	1	Excision of Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KBS0ZX	1	Excision of Right Lower Leg Muscle, Open Approach, Diagnostic
+0KBS0ZZ	1	Excision of Right Lower Leg Muscle, Open Approach
+0KBS3ZX	1	Excision of Right Lower Leg Muscle, Percutaneous Approach, Diagnostic
+0KBS3ZZ	1	Excision of Right Lower Leg Muscle, Percutaneous Approach
+0KBS4ZX	1	Excision of Right Lower Leg Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBS4ZZ	1	Excision of Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KBT0ZX	1	Excision of Left Lower Leg Muscle, Open Approach, Diagnostic
+0KBT0ZZ	1	Excision of Left Lower Leg Muscle, Open Approach
+0KBT3ZX	1	Excision of Left Lower Leg Muscle, Percutaneous Approach, Diagnostic
+0KBT3ZZ	1	Excision of Left Lower Leg Muscle, Percutaneous Approach
+0KBT4ZX	1	Excision of Left Lower Leg Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBT4ZZ	1	Excision of Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KBV0ZX	1	Excision of Right Foot Muscle, Open Approach, Diagnostic
+0KBV0ZZ	1	Excision of Right Foot Muscle, Open Approach
+0KBV3ZX	1	Excision of Right Foot Muscle, Percutaneous Approach, Diagnostic
+0KBV3ZZ	1	Excision of Right Foot Muscle, Percutaneous Approach
+0KBV4ZX	1	Excision of Right Foot Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBV4ZZ	1	Excision of Right Foot Muscle, Percutaneous Endoscopic Approach
+0KBW0ZX	1	Excision of Left Foot Muscle, Open Approach, Diagnostic
+0KBW0ZZ	1	Excision of Left Foot Muscle, Open Approach
+0KBW3ZX	1	Excision of Left Foot Muscle, Percutaneous Approach, Diagnostic
+0KBW3ZZ	1	Excision of Left Foot Muscle, Percutaneous Approach
+0KBW4ZX	1	Excision of Left Foot Muscle, Percutaneous Endoscopic Approach, Diagnostic
+0KBW4ZZ	1	Excision of Left Foot Muscle, Percutaneous Endoscopic Approach
+0KC	0	Muscles, Extirpation
+0KC00ZZ	1	Extirpation of Matter from Head Muscle, Open Approach
+0KC03ZZ	1	Extirpation of Matter from Head Muscle, Percutaneous Approach
+0KC04ZZ	1	Extirpation of Matter from Head Muscle, Percutaneous Endoscopic Approach
+0KC10ZZ	1	Extirpation of Matter from Facial Muscle, Open Approach
+0KC13ZZ	1	Extirpation of Matter from Facial Muscle, Percutaneous Approach
+0KC14ZZ	1	Extirpation of Matter from Facial Muscle, Percutaneous Endoscopic Approach
+0KC20ZZ	1	Extirpation of Matter from Right Neck Muscle, Open Approach
+0KC23ZZ	1	Extirpation of Matter from Right Neck Muscle, Percutaneous Approach
+0KC24ZZ	1	Extirpation of Matter from Right Neck Muscle, Percutaneous Endoscopic Approach
+0KC30ZZ	1	Extirpation of Matter from Left Neck Muscle, Open Approach
+0KC33ZZ	1	Extirpation of Matter from Left Neck Muscle, Percutaneous Approach
+0KC34ZZ	1	Extirpation of Matter from Left Neck Muscle, Percutaneous Endoscopic Approach
+0KC40ZZ	1	Extirpation of Matter from Tongue, Palate, Pharynx Muscle, Open Approach
+0KC43ZZ	1	Extirpation of Matter from Tongue, Palate, Pharynx Muscle, Percutaneous Approach
+0KC44ZZ	1	Extirpation of Matter from Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0KC50ZZ	1	Extirpation of Matter from Right Shoulder Muscle, Open Approach
+0KC53ZZ	1	Extirpation of Matter from Right Shoulder Muscle, Percutaneous Approach
+0KC54ZZ	1	Extirpation of Matter from Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0KC60ZZ	1	Extirpation of Matter from Left Shoulder Muscle, Open Approach
+0KC63ZZ	1	Extirpation of Matter from Left Shoulder Muscle, Percutaneous Approach
+0KC64ZZ	1	Extirpation of Matter from Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0KC70ZZ	1	Extirpation of Matter from Right Upper Arm Muscle, Open Approach
+0KC73ZZ	1	Extirpation of Matter from Right Upper Arm Muscle, Percutaneous Approach
+0KC74ZZ	1	Extirpation of Matter from Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KC80ZZ	1	Extirpation of Matter from Left Upper Arm Muscle, Open Approach
+0KC83ZZ	1	Extirpation of Matter from Left Upper Arm Muscle, Percutaneous Approach
+0KC84ZZ	1	Extirpation of Matter from Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KC90ZZ	1	Extirpation of Matter from Right Lower Arm and Wrist Muscle, Open Approach
+0KC93ZZ	1	Extirpation of Matter from Right Lower Arm and Wrist Muscle, Percutaneous Approach
+0KC94ZZ	1	Extirpation of Matter from Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KCB0ZZ	1	Extirpation of Matter from Left Lower Arm and Wrist Muscle, Open Approach
+0KCB3ZZ	1	Extirpation of Matter from Left Lower Arm and Wrist Muscle, Percutaneous Approach
+0KCB4ZZ	1	Extirpation of Matter from Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KCC0ZZ	1	Extirpation of Matter from Right Hand Muscle, Open Approach
+0KCC3ZZ	1	Extirpation of Matter from Right Hand Muscle, Percutaneous Approach
+0KCC4ZZ	1	Extirpation of Matter from Right Hand Muscle, Percutaneous Endoscopic Approach
+0KCD0ZZ	1	Extirpation of Matter from Left Hand Muscle, Open Approach
+0KCD3ZZ	1	Extirpation of Matter from Left Hand Muscle, Percutaneous Approach
+0KCD4ZZ	1	Extirpation of Matter from Left Hand Muscle, Percutaneous Endoscopic Approach
+0KCF0ZZ	1	Extirpation of Matter from Right Trunk Muscle, Open Approach
+0KCF3ZZ	1	Extirpation of Matter from Right Trunk Muscle, Percutaneous Approach
+0KCF4ZZ	1	Extirpation of Matter from Right Trunk Muscle, Percutaneous Endoscopic Approach
+0KCG0ZZ	1	Extirpation of Matter from Left Trunk Muscle, Open Approach
+0KCG3ZZ	1	Extirpation of Matter from Left Trunk Muscle, Percutaneous Approach
+0KCG4ZZ	1	Extirpation of Matter from Left Trunk Muscle, Percutaneous Endoscopic Approach
+0KCH0ZZ	1	Extirpation of Matter from Right Thorax Muscle, Open Approach
+0KCH3ZZ	1	Extirpation of Matter from Right Thorax Muscle, Percutaneous Approach
+0KCH4ZZ	1	Extirpation of Matter from Right Thorax Muscle, Percutaneous Endoscopic Approach
+0KCJ0ZZ	1	Extirpation of Matter from Left Thorax Muscle, Open Approach
+0KCJ3ZZ	1	Extirpation of Matter from Left Thorax Muscle, Percutaneous Approach
+0KCJ4ZZ	1	Extirpation of Matter from Left Thorax Muscle, Percutaneous Endoscopic Approach
+0KCK0ZZ	1	Extirpation of Matter from Right Abdomen Muscle, Open Approach
+0KCK3ZZ	1	Extirpation of Matter from Right Abdomen Muscle, Percutaneous Approach
+0KCK4ZZ	1	Extirpation of Matter from Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0KCL0ZZ	1	Extirpation of Matter from Left Abdomen Muscle, Open Approach
+0KCL3ZZ	1	Extirpation of Matter from Left Abdomen Muscle, Percutaneous Approach
+0KCL4ZZ	1	Extirpation of Matter from Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0KCM0ZZ	1	Extirpation of Matter from Perineum Muscle, Open Approach
+0KCM3ZZ	1	Extirpation of Matter from Perineum Muscle, Percutaneous Approach
+0KCM4ZZ	1	Extirpation of Matter from Perineum Muscle, Percutaneous Endoscopic Approach
+0KCN0ZZ	1	Extirpation of Matter from Right Hip Muscle, Open Approach
+0KCN3ZZ	1	Extirpation of Matter from Right Hip Muscle, Percutaneous Approach
+0KCN4ZZ	1	Extirpation of Matter from Right Hip Muscle, Percutaneous Endoscopic Approach
+0KCP0ZZ	1	Extirpation of Matter from Left Hip Muscle, Open Approach
+0KCP3ZZ	1	Extirpation of Matter from Left Hip Muscle, Percutaneous Approach
+0KCP4ZZ	1	Extirpation of Matter from Left Hip Muscle, Percutaneous Endoscopic Approach
+0KCQ0ZZ	1	Extirpation of Matter from Right Upper Leg Muscle, Open Approach
+0KCQ3ZZ	1	Extirpation of Matter from Right Upper Leg Muscle, Percutaneous Approach
+0KCQ4ZZ	1	Extirpation of Matter from Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KCR0ZZ	1	Extirpation of Matter from Left Upper Leg Muscle, Open Approach
+0KCR3ZZ	1	Extirpation of Matter from Left Upper Leg Muscle, Percutaneous Approach
+0KCR4ZZ	1	Extirpation of Matter from Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KCS0ZZ	1	Extirpation of Matter from Right Lower Leg Muscle, Open Approach
+0KCS3ZZ	1	Extirpation of Matter from Right Lower Leg Muscle, Percutaneous Approach
+0KCS4ZZ	1	Extirpation of Matter from Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KCT0ZZ	1	Extirpation of Matter from Left Lower Leg Muscle, Open Approach
+0KCT3ZZ	1	Extirpation of Matter from Left Lower Leg Muscle, Percutaneous Approach
+0KCT4ZZ	1	Extirpation of Matter from Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KCV0ZZ	1	Extirpation of Matter from Right Foot Muscle, Open Approach
+0KCV3ZZ	1	Extirpation of Matter from Right Foot Muscle, Percutaneous Approach
+0KCV4ZZ	1	Extirpation of Matter from Right Foot Muscle, Percutaneous Endoscopic Approach
+0KCW0ZZ	1	Extirpation of Matter from Left Foot Muscle, Open Approach
+0KCW3ZZ	1	Extirpation of Matter from Left Foot Muscle, Percutaneous Approach
+0KCW4ZZ	1	Extirpation of Matter from Left Foot Muscle, Percutaneous Endoscopic Approach
+0KD	0	Muscles, Extraction
+0KD00ZZ	1	Extraction of Head Muscle, Open Approach
+0KD10ZZ	1	Extraction of Facial Muscle, Open Approach
+0KD20ZZ	1	Extraction of Right Neck Muscle, Open Approach
+0KD30ZZ	1	Extraction of Left Neck Muscle, Open Approach
+0KD40ZZ	1	Extraction of Tongue, Palate, Pharynx Muscle, Open Approach
+0KD50ZZ	1	Extraction of Right Shoulder Muscle, Open Approach
+0KD60ZZ	1	Extraction of Left Shoulder Muscle, Open Approach
+0KD70ZZ	1	Extraction of Right Upper Arm Muscle, Open Approach
+0KD80ZZ	1	Extraction of Left Upper Arm Muscle, Open Approach
+0KD90ZZ	1	Extraction of Right Lower Arm and Wrist Muscle, Open Approach
+0KDB0ZZ	1	Extraction of Left Lower Arm and Wrist Muscle, Open Approach
+0KDC0ZZ	1	Extraction of Right Hand Muscle, Open Approach
+0KDD0ZZ	1	Extraction of Left Hand Muscle, Open Approach
+0KDF0ZZ	1	Extraction of Right Trunk Muscle, Open Approach
+0KDG0ZZ	1	Extraction of Left Trunk Muscle, Open Approach
+0KDH0ZZ	1	Extraction of Right Thorax Muscle, Open Approach
+0KDJ0ZZ	1	Extraction of Left Thorax Muscle, Open Approach
+0KDK0ZZ	1	Extraction of Right Abdomen Muscle, Open Approach
+0KDL0ZZ	1	Extraction of Left Abdomen Muscle, Open Approach
+0KDM0ZZ	1	Extraction of Perineum Muscle, Open Approach
+0KDN0ZZ	1	Extraction of Right Hip Muscle, Open Approach
+0KDP0ZZ	1	Extraction of Left Hip Muscle, Open Approach
+0KDQ0ZZ	1	Extraction of Right Upper Leg Muscle, Open Approach
+0KDR0ZZ	1	Extraction of Left Upper Leg Muscle, Open Approach
+0KDS0ZZ	1	Extraction of Right Lower Leg Muscle, Open Approach
+0KDT0ZZ	1	Extraction of Left Lower Leg Muscle, Open Approach
+0KDV0ZZ	1	Extraction of Right Foot Muscle, Open Approach
+0KDW0ZZ	1	Extraction of Left Foot Muscle, Open Approach
+0KH	0	Muscles, Insertion
+0KHX0MZ	1	Insertion of Stimulator Lead into Upper Muscle, Open Approach
+0KHX0YZ	1	Insertion of Other Device into Upper Muscle, Open Approach
+0KHX3MZ	1	Insertion of Stimulator Lead into Upper Muscle, Percutaneous Approach
+0KHX3YZ	1	Insertion of Other Device into Upper Muscle, Percutaneous Approach
+0KHX4MZ	1	Insertion of Stimulator Lead into Upper Muscle, Percutaneous Endoscopic Approach
+0KHX4YZ	1	Insertion of Other Device into Upper Muscle, Percutaneous Endoscopic Approach
+0KHY0MZ	1	Insertion of Stimulator Lead into Lower Muscle, Open Approach
+0KHY0YZ	1	Insertion of Other Device into Lower Muscle, Open Approach
+0KHY3MZ	1	Insertion of Stimulator Lead into Lower Muscle, Percutaneous Approach
+0KHY3YZ	1	Insertion of Other Device into Lower Muscle, Percutaneous Approach
+0KHY4MZ	1	Insertion of Stimulator Lead into Lower Muscle, Percutaneous Endoscopic Approach
+0KHY4YZ	1	Insertion of Other Device into Lower Muscle, Percutaneous Endoscopic Approach
+0KJ	0	Muscles, Inspection
+0KJX0ZZ	1	Inspection of Upper Muscle, Open Approach
+0KJX3ZZ	1	Inspection of Upper Muscle, Percutaneous Approach
+0KJX4ZZ	1	Inspection of Upper Muscle, Percutaneous Endoscopic Approach
+0KJXXZZ	1	Inspection of Upper Muscle, External Approach
+0KJY0ZZ	1	Inspection of Lower Muscle, Open Approach
+0KJY3ZZ	1	Inspection of Lower Muscle, Percutaneous Approach
+0KJY4ZZ	1	Inspection of Lower Muscle, Percutaneous Endoscopic Approach
+0KJYXZZ	1	Inspection of Lower Muscle, External Approach
+0KM	0	Muscles, Reattachment
+0KM00ZZ	1	Reattachment of Head Muscle, Open Approach
+0KM04ZZ	1	Reattachment of Head Muscle, Percutaneous Endoscopic Approach
+0KM10ZZ	1	Reattachment of Facial Muscle, Open Approach
+0KM14ZZ	1	Reattachment of Facial Muscle, Percutaneous Endoscopic Approach
+0KM20ZZ	1	Reattachment of Right Neck Muscle, Open Approach
+0KM24ZZ	1	Reattachment of Right Neck Muscle, Percutaneous Endoscopic Approach
+0KM30ZZ	1	Reattachment of Left Neck Muscle, Open Approach
+0KM34ZZ	1	Reattachment of Left Neck Muscle, Percutaneous Endoscopic Approach
+0KM40ZZ	1	Reattachment of Tongue, Palate, Pharynx Muscle, Open Approach
+0KM44ZZ	1	Reattachment of Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0KM50ZZ	1	Reattachment of Right Shoulder Muscle, Open Approach
+0KM54ZZ	1	Reattachment of Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0KM60ZZ	1	Reattachment of Left Shoulder Muscle, Open Approach
+0KM64ZZ	1	Reattachment of Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0KM70ZZ	1	Reattachment of Right Upper Arm Muscle, Open Approach
+0KM74ZZ	1	Reattachment of Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KM80ZZ	1	Reattachment of Left Upper Arm Muscle, Open Approach
+0KM84ZZ	1	Reattachment of Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KM90ZZ	1	Reattachment of Right Lower Arm and Wrist Muscle, Open Approach
+0KM94ZZ	1	Reattachment of Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KMB0ZZ	1	Reattachment of Left Lower Arm and Wrist Muscle, Open Approach
+0KMB4ZZ	1	Reattachment of Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KMC0ZZ	1	Reattachment of Right Hand Muscle, Open Approach
+0KMC4ZZ	1	Reattachment of Right Hand Muscle, Percutaneous Endoscopic Approach
+0KMD0ZZ	1	Reattachment of Left Hand Muscle, Open Approach
+0KMD4ZZ	1	Reattachment of Left Hand Muscle, Percutaneous Endoscopic Approach
+0KMF0ZZ	1	Reattachment of Right Trunk Muscle, Open Approach
+0KMF4ZZ	1	Reattachment of Right Trunk Muscle, Percutaneous Endoscopic Approach
+0KMG0ZZ	1	Reattachment of Left Trunk Muscle, Open Approach
+0KMG4ZZ	1	Reattachment of Left Trunk Muscle, Percutaneous Endoscopic Approach
+0KMH0ZZ	1	Reattachment of Right Thorax Muscle, Open Approach
+0KMH4ZZ	1	Reattachment of Right Thorax Muscle, Percutaneous Endoscopic Approach
+0KMJ0ZZ	1	Reattachment of Left Thorax Muscle, Open Approach
+0KMJ4ZZ	1	Reattachment of Left Thorax Muscle, Percutaneous Endoscopic Approach
+0KMK0ZZ	1	Reattachment of Right Abdomen Muscle, Open Approach
+0KMK4ZZ	1	Reattachment of Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0KML0ZZ	1	Reattachment of Left Abdomen Muscle, Open Approach
+0KML4ZZ	1	Reattachment of Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0KMM0ZZ	1	Reattachment of Perineum Muscle, Open Approach
+0KMM4ZZ	1	Reattachment of Perineum Muscle, Percutaneous Endoscopic Approach
+0KMN0ZZ	1	Reattachment of Right Hip Muscle, Open Approach
+0KMN4ZZ	1	Reattachment of Right Hip Muscle, Percutaneous Endoscopic Approach
+0KMP0ZZ	1	Reattachment of Left Hip Muscle, Open Approach
+0KMP4ZZ	1	Reattachment of Left Hip Muscle, Percutaneous Endoscopic Approach
+0KMQ0ZZ	1	Reattachment of Right Upper Leg Muscle, Open Approach
+0KMQ4ZZ	1	Reattachment of Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KMR0ZZ	1	Reattachment of Left Upper Leg Muscle, Open Approach
+0KMR4ZZ	1	Reattachment of Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KMS0ZZ	1	Reattachment of Right Lower Leg Muscle, Open Approach
+0KMS4ZZ	1	Reattachment of Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KMT0ZZ	1	Reattachment of Left Lower Leg Muscle, Open Approach
+0KMT4ZZ	1	Reattachment of Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KMV0ZZ	1	Reattachment of Right Foot Muscle, Open Approach
+0KMV4ZZ	1	Reattachment of Right Foot Muscle, Percutaneous Endoscopic Approach
+0KMW0ZZ	1	Reattachment of Left Foot Muscle, Open Approach
+0KMW4ZZ	1	Reattachment of Left Foot Muscle, Percutaneous Endoscopic Approach
+0KN	0	Muscles, Release
+0KN00ZZ	1	Release Head Muscle, Open Approach
+0KN03ZZ	1	Release Head Muscle, Percutaneous Approach
+0KN04ZZ	1	Release Head Muscle, Percutaneous Endoscopic Approach
+0KN0XZZ	1	Release Head Muscle, External Approach
+0KN10ZZ	1	Release Facial Muscle, Open Approach
+0KN13ZZ	1	Release Facial Muscle, Percutaneous Approach
+0KN14ZZ	1	Release Facial Muscle, Percutaneous Endoscopic Approach
+0KN1XZZ	1	Release Facial Muscle, External Approach
+0KN20ZZ	1	Release Right Neck Muscle, Open Approach
+0KN23ZZ	1	Release Right Neck Muscle, Percutaneous Approach
+0KN24ZZ	1	Release Right Neck Muscle, Percutaneous Endoscopic Approach
+0KN2XZZ	1	Release Right Neck Muscle, External Approach
+0KN30ZZ	1	Release Left Neck Muscle, Open Approach
+0KN33ZZ	1	Release Left Neck Muscle, Percutaneous Approach
+0KN34ZZ	1	Release Left Neck Muscle, Percutaneous Endoscopic Approach
+0KN3XZZ	1	Release Left Neck Muscle, External Approach
+0KN40ZZ	1	Release Tongue, Palate, Pharynx Muscle, Open Approach
+0KN43ZZ	1	Release Tongue, Palate, Pharynx Muscle, Percutaneous Approach
+0KN44ZZ	1	Release Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0KN4XZZ	1	Release Tongue, Palate, Pharynx Muscle, External Approach
+0KN50ZZ	1	Release Right Shoulder Muscle, Open Approach
+0KN53ZZ	1	Release Right Shoulder Muscle, Percutaneous Approach
+0KN54ZZ	1	Release Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0KN5XZZ	1	Release Right Shoulder Muscle, External Approach
+0KN60ZZ	1	Release Left Shoulder Muscle, Open Approach
+0KN63ZZ	1	Release Left Shoulder Muscle, Percutaneous Approach
+0KN64ZZ	1	Release Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0KN6XZZ	1	Release Left Shoulder Muscle, External Approach
+0KN70ZZ	1	Release Right Upper Arm Muscle, Open Approach
+0KN73ZZ	1	Release Right Upper Arm Muscle, Percutaneous Approach
+0KN74ZZ	1	Release Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KN7XZZ	1	Release Right Upper Arm Muscle, External Approach
+0KN80ZZ	1	Release Left Upper Arm Muscle, Open Approach
+0KN83ZZ	1	Release Left Upper Arm Muscle, Percutaneous Approach
+0KN84ZZ	1	Release Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KN8XZZ	1	Release Left Upper Arm Muscle, External Approach
+0KN90ZZ	1	Release Right Lower Arm and Wrist Muscle, Open Approach
+0KN93ZZ	1	Release Right Lower Arm and Wrist Muscle, Percutaneous Approach
+0KN94ZZ	1	Release Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KN9XZZ	1	Release Right Lower Arm and Wrist Muscle, External Approach
+0KNB0ZZ	1	Release Left Lower Arm and Wrist Muscle, Open Approach
+0KNB3ZZ	1	Release Left Lower Arm and Wrist Muscle, Percutaneous Approach
+0KNB4ZZ	1	Release Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KNBXZZ	1	Release Left Lower Arm and Wrist Muscle, External Approach
+0KNC0ZZ	1	Release Right Hand Muscle, Open Approach
+0KNC3ZZ	1	Release Right Hand Muscle, Percutaneous Approach
+0KNC4ZZ	1	Release Right Hand Muscle, Percutaneous Endoscopic Approach
+0KNCXZZ	1	Release Right Hand Muscle, External Approach
+0KND0ZZ	1	Release Left Hand Muscle, Open Approach
+0KND3ZZ	1	Release Left Hand Muscle, Percutaneous Approach
+0KND4ZZ	1	Release Left Hand Muscle, Percutaneous Endoscopic Approach
+0KNDXZZ	1	Release Left Hand Muscle, External Approach
+0KNF0ZZ	1	Release Right Trunk Muscle, Open Approach
+0KNF3ZZ	1	Release Right Trunk Muscle, Percutaneous Approach
+0KNF4ZZ	1	Release Right Trunk Muscle, Percutaneous Endoscopic Approach
+0KNFXZZ	1	Release Right Trunk Muscle, External Approach
+0KNG0ZZ	1	Release Left Trunk Muscle, Open Approach
+0KNG3ZZ	1	Release Left Trunk Muscle, Percutaneous Approach
+0KNG4ZZ	1	Release Left Trunk Muscle, Percutaneous Endoscopic Approach
+0KNGXZZ	1	Release Left Trunk Muscle, External Approach
+0KNH0ZZ	1	Release Right Thorax Muscle, Open Approach
+0KNH3ZZ	1	Release Right Thorax Muscle, Percutaneous Approach
+0KNH4ZZ	1	Release Right Thorax Muscle, Percutaneous Endoscopic Approach
+0KNHXZZ	1	Release Right Thorax Muscle, External Approach
+0KNJ0ZZ	1	Release Left Thorax Muscle, Open Approach
+0KNJ3ZZ	1	Release Left Thorax Muscle, Percutaneous Approach
+0KNJ4ZZ	1	Release Left Thorax Muscle, Percutaneous Endoscopic Approach
+0KNJXZZ	1	Release Left Thorax Muscle, External Approach
+0KNK0ZZ	1	Release Right Abdomen Muscle, Open Approach
+0KNK3ZZ	1	Release Right Abdomen Muscle, Percutaneous Approach
+0KNK4ZZ	1	Release Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0KNKXZZ	1	Release Right Abdomen Muscle, External Approach
+0KNL0ZZ	1	Release Left Abdomen Muscle, Open Approach
+0KNL3ZZ	1	Release Left Abdomen Muscle, Percutaneous Approach
+0KNL4ZZ	1	Release Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0KNLXZZ	1	Release Left Abdomen Muscle, External Approach
+0KNM0ZZ	1	Release Perineum Muscle, Open Approach
+0KNM3ZZ	1	Release Perineum Muscle, Percutaneous Approach
+0KNM4ZZ	1	Release Perineum Muscle, Percutaneous Endoscopic Approach
+0KNMXZZ	1	Release Perineum Muscle, External Approach
+0KNN0ZZ	1	Release Right Hip Muscle, Open Approach
+0KNN3ZZ	1	Release Right Hip Muscle, Percutaneous Approach
+0KNN4ZZ	1	Release Right Hip Muscle, Percutaneous Endoscopic Approach
+0KNNXZZ	1	Release Right Hip Muscle, External Approach
+0KNP0ZZ	1	Release Left Hip Muscle, Open Approach
+0KNP3ZZ	1	Release Left Hip Muscle, Percutaneous Approach
+0KNP4ZZ	1	Release Left Hip Muscle, Percutaneous Endoscopic Approach
+0KNPXZZ	1	Release Left Hip Muscle, External Approach
+0KNQ0ZZ	1	Release Right Upper Leg Muscle, Open Approach
+0KNQ3ZZ	1	Release Right Upper Leg Muscle, Percutaneous Approach
+0KNQ4ZZ	1	Release Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KNQXZZ	1	Release Right Upper Leg Muscle, External Approach
+0KNR0ZZ	1	Release Left Upper Leg Muscle, Open Approach
+0KNR3ZZ	1	Release Left Upper Leg Muscle, Percutaneous Approach
+0KNR4ZZ	1	Release Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KNRXZZ	1	Release Left Upper Leg Muscle, External Approach
+0KNS0ZZ	1	Release Right Lower Leg Muscle, Open Approach
+0KNS3ZZ	1	Release Right Lower Leg Muscle, Percutaneous Approach
+0KNS4ZZ	1	Release Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KNSXZZ	1	Release Right Lower Leg Muscle, External Approach
+0KNT0ZZ	1	Release Left Lower Leg Muscle, Open Approach
+0KNT3ZZ	1	Release Left Lower Leg Muscle, Percutaneous Approach
+0KNT4ZZ	1	Release Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KNTXZZ	1	Release Left Lower Leg Muscle, External Approach
+0KNV0ZZ	1	Release Right Foot Muscle, Open Approach
+0KNV3ZZ	1	Release Right Foot Muscle, Percutaneous Approach
+0KNV4ZZ	1	Release Right Foot Muscle, Percutaneous Endoscopic Approach
+0KNVXZZ	1	Release Right Foot Muscle, External Approach
+0KNW0ZZ	1	Release Left Foot Muscle, Open Approach
+0KNW3ZZ	1	Release Left Foot Muscle, Percutaneous Approach
+0KNW4ZZ	1	Release Left Foot Muscle, Percutaneous Endoscopic Approach
+0KNWXZZ	1	Release Left Foot Muscle, External Approach
+0KP	0	Muscles, Removal
+0KPX00Z	1	Removal of Drainage Device from Upper Muscle, Open Approach
+0KPX07Z	1	Removal of Autologous Tissue Substitute from Upper Muscle, Open Approach
+0KPX0JZ	1	Removal of Synthetic Substitute from Upper Muscle, Open Approach
+0KPX0KZ	1	Removal of Nonautologous Tissue Substitute from Upper Muscle, Open Approach
+0KPX0MZ	1	Removal of Stimulator Lead from Upper Muscle, Open Approach
+0KPX0YZ	1	Removal of Other Device from Upper Muscle, Open Approach
+0KPX30Z	1	Removal of Drainage Device from Upper Muscle, Percutaneous Approach
+0KPX37Z	1	Removal of Autologous Tissue Substitute from Upper Muscle, Percutaneous Approach
+0KPX3JZ	1	Removal of Synthetic Substitute from Upper Muscle, Percutaneous Approach
+0KPX3KZ	1	Removal of Nonautologous Tissue Substitute from Upper Muscle, Percutaneous Approach
+0KPX3MZ	1	Removal of Stimulator Lead from Upper Muscle, Percutaneous Approach
+0KPX3YZ	1	Removal of Other Device from Upper Muscle, Percutaneous Approach
+0KPX40Z	1	Removal of Drainage Device from Upper Muscle, Percutaneous Endoscopic Approach
+0KPX47Z	1	Removal of Autologous Tissue Substitute from Upper Muscle, Percutaneous Endoscopic Approach
+0KPX4JZ	1	Removal of Synthetic Substitute from Upper Muscle, Percutaneous Endoscopic Approach
+0KPX4KZ	1	Removal of Nonautologous Tissue Substitute from Upper Muscle, Percutaneous Endoscopic Approach
+0KPX4MZ	1	Removal of Stimulator Lead from Upper Muscle, Percutaneous Endoscopic Approach
+0KPX4YZ	1	Removal of Other Device from Upper Muscle, Percutaneous Endoscopic Approach
+0KPXX0Z	1	Removal of Drainage Device from Upper Muscle, External Approach
+0KPXXMZ	1	Removal of Stimulator Lead from Upper Muscle, External Approach
+0KPY00Z	1	Removal of Drainage Device from Lower Muscle, Open Approach
+0KPY07Z	1	Removal of Autologous Tissue Substitute from Lower Muscle, Open Approach
+0KPY0JZ	1	Removal of Synthetic Substitute from Lower Muscle, Open Approach
+0KPY0KZ	1	Removal of Nonautologous Tissue Substitute from Lower Muscle, Open Approach
+0KPY0MZ	1	Removal of Stimulator Lead from Lower Muscle, Open Approach
+0KPY0YZ	1	Removal of Other Device from Lower Muscle, Open Approach
+0KPY30Z	1	Removal of Drainage Device from Lower Muscle, Percutaneous Approach
+0KPY37Z	1	Removal of Autologous Tissue Substitute from Lower Muscle, Percutaneous Approach
+0KPY3JZ	1	Removal of Synthetic Substitute from Lower Muscle, Percutaneous Approach
+0KPY3KZ	1	Removal of Nonautologous Tissue Substitute from Lower Muscle, Percutaneous Approach
+0KPY3MZ	1	Removal of Stimulator Lead from Lower Muscle, Percutaneous Approach
+0KPY3YZ	1	Removal of Other Device from Lower Muscle, Percutaneous Approach
+0KPY40Z	1	Removal of Drainage Device from Lower Muscle, Percutaneous Endoscopic Approach
+0KPY47Z	1	Removal of Autologous Tissue Substitute from Lower Muscle, Percutaneous Endoscopic Approach
+0KPY4JZ	1	Removal of Synthetic Substitute from Lower Muscle, Percutaneous Endoscopic Approach
+0KPY4KZ	1	Removal of Nonautologous Tissue Substitute from Lower Muscle, Percutaneous Endoscopic Approach
+0KPY4MZ	1	Removal of Stimulator Lead from Lower Muscle, Percutaneous Endoscopic Approach
+0KPY4YZ	1	Removal of Other Device from Lower Muscle, Percutaneous Endoscopic Approach
+0KPYX0Z	1	Removal of Drainage Device from Lower Muscle, External Approach
+0KPYXMZ	1	Removal of Stimulator Lead from Lower Muscle, External Approach
+0KQ	0	Muscles, Repair
+0KQ00ZZ	1	Repair Head Muscle, Open Approach
+0KQ03ZZ	1	Repair Head Muscle, Percutaneous Approach
+0KQ04ZZ	1	Repair Head Muscle, Percutaneous Endoscopic Approach
+0KQ10ZZ	1	Repair Facial Muscle, Open Approach
+0KQ13ZZ	1	Repair Facial Muscle, Percutaneous Approach
+0KQ14ZZ	1	Repair Facial Muscle, Percutaneous Endoscopic Approach
+0KQ20ZZ	1	Repair Right Neck Muscle, Open Approach
+0KQ23ZZ	1	Repair Right Neck Muscle, Percutaneous Approach
+0KQ24ZZ	1	Repair Right Neck Muscle, Percutaneous Endoscopic Approach
+0KQ30ZZ	1	Repair Left Neck Muscle, Open Approach
+0KQ33ZZ	1	Repair Left Neck Muscle, Percutaneous Approach
+0KQ34ZZ	1	Repair Left Neck Muscle, Percutaneous Endoscopic Approach
+0KQ40ZZ	1	Repair Tongue, Palate, Pharynx Muscle, Open Approach
+0KQ43ZZ	1	Repair Tongue, Palate, Pharynx Muscle, Percutaneous Approach
+0KQ44ZZ	1	Repair Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0KQ50ZZ	1	Repair Right Shoulder Muscle, Open Approach
+0KQ53ZZ	1	Repair Right Shoulder Muscle, Percutaneous Approach
+0KQ54ZZ	1	Repair Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0KQ60ZZ	1	Repair Left Shoulder Muscle, Open Approach
+0KQ63ZZ	1	Repair Left Shoulder Muscle, Percutaneous Approach
+0KQ64ZZ	1	Repair Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0KQ70ZZ	1	Repair Right Upper Arm Muscle, Open Approach
+0KQ73ZZ	1	Repair Right Upper Arm Muscle, Percutaneous Approach
+0KQ74ZZ	1	Repair Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KQ80ZZ	1	Repair Left Upper Arm Muscle, Open Approach
+0KQ83ZZ	1	Repair Left Upper Arm Muscle, Percutaneous Approach
+0KQ84ZZ	1	Repair Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KQ90ZZ	1	Repair Right Lower Arm and Wrist Muscle, Open Approach
+0KQ93ZZ	1	Repair Right Lower Arm and Wrist Muscle, Percutaneous Approach
+0KQ94ZZ	1	Repair Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KQB0ZZ	1	Repair Left Lower Arm and Wrist Muscle, Open Approach
+0KQB3ZZ	1	Repair Left Lower Arm and Wrist Muscle, Percutaneous Approach
+0KQB4ZZ	1	Repair Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KQC0ZZ	1	Repair Right Hand Muscle, Open Approach
+0KQC3ZZ	1	Repair Right Hand Muscle, Percutaneous Approach
+0KQC4ZZ	1	Repair Right Hand Muscle, Percutaneous Endoscopic Approach
+0KQD0ZZ	1	Repair Left Hand Muscle, Open Approach
+0KQD3ZZ	1	Repair Left Hand Muscle, Percutaneous Approach
+0KQD4ZZ	1	Repair Left Hand Muscle, Percutaneous Endoscopic Approach
+0KQF0ZZ	1	Repair Right Trunk Muscle, Open Approach
+0KQF3ZZ	1	Repair Right Trunk Muscle, Percutaneous Approach
+0KQF4ZZ	1	Repair Right Trunk Muscle, Percutaneous Endoscopic Approach
+0KQG0ZZ	1	Repair Left Trunk Muscle, Open Approach
+0KQG3ZZ	1	Repair Left Trunk Muscle, Percutaneous Approach
+0KQG4ZZ	1	Repair Left Trunk Muscle, Percutaneous Endoscopic Approach
+0KQH0ZZ	1	Repair Right Thorax Muscle, Open Approach
+0KQH3ZZ	1	Repair Right Thorax Muscle, Percutaneous Approach
+0KQH4ZZ	1	Repair Right Thorax Muscle, Percutaneous Endoscopic Approach
+0KQJ0ZZ	1	Repair Left Thorax Muscle, Open Approach
+0KQJ3ZZ	1	Repair Left Thorax Muscle, Percutaneous Approach
+0KQJ4ZZ	1	Repair Left Thorax Muscle, Percutaneous Endoscopic Approach
+0KQK0ZZ	1	Repair Right Abdomen Muscle, Open Approach
+0KQK3ZZ	1	Repair Right Abdomen Muscle, Percutaneous Approach
+0KQK4ZZ	1	Repair Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0KQL0ZZ	1	Repair Left Abdomen Muscle, Open Approach
+0KQL3ZZ	1	Repair Left Abdomen Muscle, Percutaneous Approach
+0KQL4ZZ	1	Repair Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0KQM0ZZ	1	Repair Perineum Muscle, Open Approach
+0KQM3ZZ	1	Repair Perineum Muscle, Percutaneous Approach
+0KQM4ZZ	1	Repair Perineum Muscle, Percutaneous Endoscopic Approach
+0KQN0ZZ	1	Repair Right Hip Muscle, Open Approach
+0KQN3ZZ	1	Repair Right Hip Muscle, Percutaneous Approach
+0KQN4ZZ	1	Repair Right Hip Muscle, Percutaneous Endoscopic Approach
+0KQP0ZZ	1	Repair Left Hip Muscle, Open Approach
+0KQP3ZZ	1	Repair Left Hip Muscle, Percutaneous Approach
+0KQP4ZZ	1	Repair Left Hip Muscle, Percutaneous Endoscopic Approach
+0KQQ0ZZ	1	Repair Right Upper Leg Muscle, Open Approach
+0KQQ3ZZ	1	Repair Right Upper Leg Muscle, Percutaneous Approach
+0KQQ4ZZ	1	Repair Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KQR0ZZ	1	Repair Left Upper Leg Muscle, Open Approach
+0KQR3ZZ	1	Repair Left Upper Leg Muscle, Percutaneous Approach
+0KQR4ZZ	1	Repair Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KQS0ZZ	1	Repair Right Lower Leg Muscle, Open Approach
+0KQS3ZZ	1	Repair Right Lower Leg Muscle, Percutaneous Approach
+0KQS4ZZ	1	Repair Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KQT0ZZ	1	Repair Left Lower Leg Muscle, Open Approach
+0KQT3ZZ	1	Repair Left Lower Leg Muscle, Percutaneous Approach
+0KQT4ZZ	1	Repair Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KQV0ZZ	1	Repair Right Foot Muscle, Open Approach
+0KQV3ZZ	1	Repair Right Foot Muscle, Percutaneous Approach
+0KQV4ZZ	1	Repair Right Foot Muscle, Percutaneous Endoscopic Approach
+0KQW0ZZ	1	Repair Left Foot Muscle, Open Approach
+0KQW3ZZ	1	Repair Left Foot Muscle, Percutaneous Approach
+0KQW4ZZ	1	Repair Left Foot Muscle, Percutaneous Endoscopic Approach
+0KR	0	Muscles, Replacement
+0KR007Z	1	Replacement of Head Muscle with Autologous Tissue Substitute, Open Approach
+0KR00JZ	1	Replacement of Head Muscle with Synthetic Substitute, Open Approach
+0KR00KZ	1	Replacement of Head Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR047Z	1	Replacement of Head Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR04JZ	1	Replacement of Head Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR04KZ	1	Replacement of Head Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR107Z	1	Replacement of Facial Muscle with Autologous Tissue Substitute, Open Approach
+0KR10JZ	1	Replacement of Facial Muscle with Synthetic Substitute, Open Approach
+0KR10KZ	1	Replacement of Facial Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR147Z	1	Replacement of Facial Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR14JZ	1	Replacement of Facial Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR14KZ	1	Replacement of Facial Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR207Z	1	Replacement of Right Neck Muscle with Autologous Tissue Substitute, Open Approach
+0KR20JZ	1	Replacement of Right Neck Muscle with Synthetic Substitute, Open Approach
+0KR20KZ	1	Replacement of Right Neck Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR247Z	1	Replacement of Right Neck Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR24JZ	1	Replacement of Right Neck Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR24KZ	1	Replacement of Right Neck Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR307Z	1	Replacement of Left Neck Muscle with Autologous Tissue Substitute, Open Approach
+0KR30JZ	1	Replacement of Left Neck Muscle with Synthetic Substitute, Open Approach
+0KR30KZ	1	Replacement of Left Neck Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR347Z	1	Replacement of Left Neck Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR34JZ	1	Replacement of Left Neck Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR34KZ	1	Replacement of Left Neck Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR407Z	1	Replacement of Tongue, Palate, Pharynx Muscle with Autologous Tissue Substitute, Open Approach
+0KR40JZ	1	Replacement of Tongue, Palate, Pharynx Muscle with Synthetic Substitute, Open Approach
+0KR40KZ	1	Replacement of Tongue, Palate, Pharynx Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR447Z	1	Replacement of Tongue, Palate, Pharynx Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR44JZ	1	Replacement of Tongue, Palate, Pharynx Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR44KZ	1	Replacement of Tongue, Palate, Pharynx Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR507Z	1	Replacement of Right Shoulder Muscle with Autologous Tissue Substitute, Open Approach
+0KR50JZ	1	Replacement of Right Shoulder Muscle with Synthetic Substitute, Open Approach
+0KR50KZ	1	Replacement of Right Shoulder Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR547Z	1	Replacement of Right Shoulder Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR54JZ	1	Replacement of Right Shoulder Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR54KZ	1	Replacement of Right Shoulder Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR607Z	1	Replacement of Left Shoulder Muscle with Autologous Tissue Substitute, Open Approach
+0KR60JZ	1	Replacement of Left Shoulder Muscle with Synthetic Substitute, Open Approach
+0KR60KZ	1	Replacement of Left Shoulder Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR647Z	1	Replacement of Left Shoulder Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR64JZ	1	Replacement of Left Shoulder Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR64KZ	1	Replacement of Left Shoulder Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR707Z	1	Replacement of Right Upper Arm Muscle with Autologous Tissue Substitute, Open Approach
+0KR70JZ	1	Replacement of Right Upper Arm Muscle with Synthetic Substitute, Open Approach
+0KR70KZ	1	Replacement of Right Upper Arm Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR747Z	1	Replacement of Right Upper Arm Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR74JZ	1	Replacement of Right Upper Arm Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR74KZ	1	Replacement of Right Upper Arm Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR807Z	1	Replacement of Left Upper Arm Muscle with Autologous Tissue Substitute, Open Approach
+0KR80JZ	1	Replacement of Left Upper Arm Muscle with Synthetic Substitute, Open Approach
+0KR80KZ	1	Replacement of Left Upper Arm Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR847Z	1	Replacement of Left Upper Arm Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR84JZ	1	Replacement of Left Upper Arm Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR84KZ	1	Replacement of Left Upper Arm Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR907Z	1	Replacement of Right Lower Arm and Wrist Muscle with Autologous Tissue Substitute, Open Approach
+0KR90JZ	1	Replacement of Right Lower Arm and Wrist Muscle with Synthetic Substitute, Open Approach
+0KR90KZ	1	Replacement of Right Lower Arm and Wrist Muscle with Nonautologous Tissue Substitute, Open Approach
+0KR947Z	1	Replacement of Right Lower Arm and Wrist Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KR94JZ	1	Replacement of Right Lower Arm and Wrist Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KR94KZ	1	Replacement of Right Lower Arm and Wrist Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRB07Z	1	Replacement of Left Lower Arm and Wrist Muscle with Autologous Tissue Substitute, Open Approach
+0KRB0JZ	1	Replacement of Left Lower Arm and Wrist Muscle with Synthetic Substitute, Open Approach
+0KRB0KZ	1	Replacement of Left Lower Arm and Wrist Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRB47Z	1	Replacement of Left Lower Arm and Wrist Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRB4JZ	1	Replacement of Left Lower Arm and Wrist Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRB4KZ	1	Replacement of Left Lower Arm and Wrist Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRC07Z	1	Replacement of Right Hand Muscle with Autologous Tissue Substitute, Open Approach
+0KRC0JZ	1	Replacement of Right Hand Muscle with Synthetic Substitute, Open Approach
+0KRC0KZ	1	Replacement of Right Hand Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRC47Z	1	Replacement of Right Hand Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRC4JZ	1	Replacement of Right Hand Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRC4KZ	1	Replacement of Right Hand Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRD07Z	1	Replacement of Left Hand Muscle with Autologous Tissue Substitute, Open Approach
+0KRD0JZ	1	Replacement of Left Hand Muscle with Synthetic Substitute, Open Approach
+0KRD0KZ	1	Replacement of Left Hand Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRD47Z	1	Replacement of Left Hand Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRD4JZ	1	Replacement of Left Hand Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRD4KZ	1	Replacement of Left Hand Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRF07Z	1	Replacement of Right Trunk Muscle with Autologous Tissue Substitute, Open Approach
+0KRF0JZ	1	Replacement of Right Trunk Muscle with Synthetic Substitute, Open Approach
+0KRF0KZ	1	Replacement of Right Trunk Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRF47Z	1	Replacement of Right Trunk Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRF4JZ	1	Replacement of Right Trunk Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRF4KZ	1	Replacement of Right Trunk Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRG07Z	1	Replacement of Left Trunk Muscle with Autologous Tissue Substitute, Open Approach
+0KRG0JZ	1	Replacement of Left Trunk Muscle with Synthetic Substitute, Open Approach
+0KRG0KZ	1	Replacement of Left Trunk Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRG47Z	1	Replacement of Left Trunk Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRG4JZ	1	Replacement of Left Trunk Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRG4KZ	1	Replacement of Left Trunk Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRH07Z	1	Replacement of Right Thorax Muscle with Autologous Tissue Substitute, Open Approach
+0KRH0JZ	1	Replacement of Right Thorax Muscle with Synthetic Substitute, Open Approach
+0KRH0KZ	1	Replacement of Right Thorax Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRH47Z	1	Replacement of Right Thorax Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRH4JZ	1	Replacement of Right Thorax Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRH4KZ	1	Replacement of Right Thorax Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRJ07Z	1	Replacement of Left Thorax Muscle with Autologous Tissue Substitute, Open Approach
+0KRJ0JZ	1	Replacement of Left Thorax Muscle with Synthetic Substitute, Open Approach
+0KRJ0KZ	1	Replacement of Left Thorax Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRJ47Z	1	Replacement of Left Thorax Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRJ4JZ	1	Replacement of Left Thorax Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRJ4KZ	1	Replacement of Left Thorax Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRK07Z	1	Replacement of Right Abdomen Muscle with Autologous Tissue Substitute, Open Approach
+0KRK0JZ	1	Replacement of Right Abdomen Muscle with Synthetic Substitute, Open Approach
+0KRK0KZ	1	Replacement of Right Abdomen Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRK47Z	1	Replacement of Right Abdomen Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRK4JZ	1	Replacement of Right Abdomen Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRK4KZ	1	Replacement of Right Abdomen Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRL07Z	1	Replacement of Left Abdomen Muscle with Autologous Tissue Substitute, Open Approach
+0KRL0JZ	1	Replacement of Left Abdomen Muscle with Synthetic Substitute, Open Approach
+0KRL0KZ	1	Replacement of Left Abdomen Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRL47Z	1	Replacement of Left Abdomen Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRL4JZ	1	Replacement of Left Abdomen Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRL4KZ	1	Replacement of Left Abdomen Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRM07Z	1	Replacement of Perineum Muscle with Autologous Tissue Substitute, Open Approach
+0KRM0JZ	1	Replacement of Perineum Muscle with Synthetic Substitute, Open Approach
+0KRM0KZ	1	Replacement of Perineum Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRM47Z	1	Replacement of Perineum Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRM4JZ	1	Replacement of Perineum Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRM4KZ	1	Replacement of Perineum Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRN07Z	1	Replacement of Right Hip Muscle with Autologous Tissue Substitute, Open Approach
+0KRN0JZ	1	Replacement of Right Hip Muscle with Synthetic Substitute, Open Approach
+0KRN0KZ	1	Replacement of Right Hip Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRN47Z	1	Replacement of Right Hip Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRN4JZ	1	Replacement of Right Hip Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRN4KZ	1	Replacement of Right Hip Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRP07Z	1	Replacement of Left Hip Muscle with Autologous Tissue Substitute, Open Approach
+0KRP0JZ	1	Replacement of Left Hip Muscle with Synthetic Substitute, Open Approach
+0KRP0KZ	1	Replacement of Left Hip Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRP47Z	1	Replacement of Left Hip Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRP4JZ	1	Replacement of Left Hip Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRP4KZ	1	Replacement of Left Hip Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRQ07Z	1	Replacement of Right Upper Leg Muscle with Autologous Tissue Substitute, Open Approach
+0KRQ0JZ	1	Replacement of Right Upper Leg Muscle with Synthetic Substitute, Open Approach
+0KRQ0KZ	1	Replacement of Right Upper Leg Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRQ47Z	1	Replacement of Right Upper Leg Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRQ4JZ	1	Replacement of Right Upper Leg Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRQ4KZ	1	Replacement of Right Upper Leg Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRR07Z	1	Replacement of Left Upper Leg Muscle with Autologous Tissue Substitute, Open Approach
+0KRR0JZ	1	Replacement of Left Upper Leg Muscle with Synthetic Substitute, Open Approach
+0KRR0KZ	1	Replacement of Left Upper Leg Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRR47Z	1	Replacement of Left Upper Leg Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRR4JZ	1	Replacement of Left Upper Leg Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRR4KZ	1	Replacement of Left Upper Leg Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRS07Z	1	Replacement of Right Lower Leg Muscle with Autologous Tissue Substitute, Open Approach
+0KRS0JZ	1	Replacement of Right Lower Leg Muscle with Synthetic Substitute, Open Approach
+0KRS0KZ	1	Replacement of Right Lower Leg Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRS47Z	1	Replacement of Right Lower Leg Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRS4JZ	1	Replacement of Right Lower Leg Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRS4KZ	1	Replacement of Right Lower Leg Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRT07Z	1	Replacement of Left Lower Leg Muscle with Autologous Tissue Substitute, Open Approach
+0KRT0JZ	1	Replacement of Left Lower Leg Muscle with Synthetic Substitute, Open Approach
+0KRT0KZ	1	Replacement of Left Lower Leg Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRT47Z	1	Replacement of Left Lower Leg Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRT4JZ	1	Replacement of Left Lower Leg Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRT4KZ	1	Replacement of Left Lower Leg Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRV07Z	1	Replacement of Right Foot Muscle with Autologous Tissue Substitute, Open Approach
+0KRV0JZ	1	Replacement of Right Foot Muscle with Synthetic Substitute, Open Approach
+0KRV0KZ	1	Replacement of Right Foot Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRV47Z	1	Replacement of Right Foot Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRV4JZ	1	Replacement of Right Foot Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRV4KZ	1	Replacement of Right Foot Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRW07Z	1	Replacement of Left Foot Muscle with Autologous Tissue Substitute, Open Approach
+0KRW0JZ	1	Replacement of Left Foot Muscle with Synthetic Substitute, Open Approach
+0KRW0KZ	1	Replacement of Left Foot Muscle with Nonautologous Tissue Substitute, Open Approach
+0KRW47Z	1	Replacement of Left Foot Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KRW4JZ	1	Replacement of Left Foot Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KRW4KZ	1	Replacement of Left Foot Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KS	0	Muscles, Reposition
+0KS00ZZ	1	Reposition Head Muscle, Open Approach
+0KS04ZZ	1	Reposition Head Muscle, Percutaneous Endoscopic Approach
+0KS10ZZ	1	Reposition Facial Muscle, Open Approach
+0KS14ZZ	1	Reposition Facial Muscle, Percutaneous Endoscopic Approach
+0KS20ZZ	1	Reposition Right Neck Muscle, Open Approach
+0KS24ZZ	1	Reposition Right Neck Muscle, Percutaneous Endoscopic Approach
+0KS30ZZ	1	Reposition Left Neck Muscle, Open Approach
+0KS34ZZ	1	Reposition Left Neck Muscle, Percutaneous Endoscopic Approach
+0KS40ZZ	1	Reposition Tongue, Palate, Pharynx Muscle, Open Approach
+0KS44ZZ	1	Reposition Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0KS50ZZ	1	Reposition Right Shoulder Muscle, Open Approach
+0KS54ZZ	1	Reposition Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0KS60ZZ	1	Reposition Left Shoulder Muscle, Open Approach
+0KS64ZZ	1	Reposition Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0KS70ZZ	1	Reposition Right Upper Arm Muscle, Open Approach
+0KS74ZZ	1	Reposition Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KS80ZZ	1	Reposition Left Upper Arm Muscle, Open Approach
+0KS84ZZ	1	Reposition Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KS90ZZ	1	Reposition Right Lower Arm and Wrist Muscle, Open Approach
+0KS94ZZ	1	Reposition Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KSB0ZZ	1	Reposition Left Lower Arm and Wrist Muscle, Open Approach
+0KSB4ZZ	1	Reposition Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KSC0ZZ	1	Reposition Right Hand Muscle, Open Approach
+0KSC4ZZ	1	Reposition Right Hand Muscle, Percutaneous Endoscopic Approach
+0KSD0ZZ	1	Reposition Left Hand Muscle, Open Approach
+0KSD4ZZ	1	Reposition Left Hand Muscle, Percutaneous Endoscopic Approach
+0KSF0ZZ	1	Reposition Right Trunk Muscle, Open Approach
+0KSF4ZZ	1	Reposition Right Trunk Muscle, Percutaneous Endoscopic Approach
+0KSG0ZZ	1	Reposition Left Trunk Muscle, Open Approach
+0KSG4ZZ	1	Reposition Left Trunk Muscle, Percutaneous Endoscopic Approach
+0KSH0ZZ	1	Reposition Right Thorax Muscle, Open Approach
+0KSH4ZZ	1	Reposition Right Thorax Muscle, Percutaneous Endoscopic Approach
+0KSJ0ZZ	1	Reposition Left Thorax Muscle, Open Approach
+0KSJ4ZZ	1	Reposition Left Thorax Muscle, Percutaneous Endoscopic Approach
+0KSK0ZZ	1	Reposition Right Abdomen Muscle, Open Approach
+0KSK4ZZ	1	Reposition Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0KSL0ZZ	1	Reposition Left Abdomen Muscle, Open Approach
+0KSL4ZZ	1	Reposition Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0KSM0ZZ	1	Reposition Perineum Muscle, Open Approach
+0KSM4ZZ	1	Reposition Perineum Muscle, Percutaneous Endoscopic Approach
+0KSN0ZZ	1	Reposition Right Hip Muscle, Open Approach
+0KSN4ZZ	1	Reposition Right Hip Muscle, Percutaneous Endoscopic Approach
+0KSP0ZZ	1	Reposition Left Hip Muscle, Open Approach
+0KSP4ZZ	1	Reposition Left Hip Muscle, Percutaneous Endoscopic Approach
+0KSQ0ZZ	1	Reposition Right Upper Leg Muscle, Open Approach
+0KSQ4ZZ	1	Reposition Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KSR0ZZ	1	Reposition Left Upper Leg Muscle, Open Approach
+0KSR4ZZ	1	Reposition Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KSS0ZZ	1	Reposition Right Lower Leg Muscle, Open Approach
+0KSS4ZZ	1	Reposition Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KST0ZZ	1	Reposition Left Lower Leg Muscle, Open Approach
+0KST4ZZ	1	Reposition Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KSV0ZZ	1	Reposition Right Foot Muscle, Open Approach
+0KSV4ZZ	1	Reposition Right Foot Muscle, Percutaneous Endoscopic Approach
+0KSW0ZZ	1	Reposition Left Foot Muscle, Open Approach
+0KSW4ZZ	1	Reposition Left Foot Muscle, Percutaneous Endoscopic Approach
+0KT	0	Muscles, Resection
+0KT00ZZ	1	Resection of Head Muscle, Open Approach
+0KT04ZZ	1	Resection of Head Muscle, Percutaneous Endoscopic Approach
+0KT10ZZ	1	Resection of Facial Muscle, Open Approach
+0KT14ZZ	1	Resection of Facial Muscle, Percutaneous Endoscopic Approach
+0KT20ZZ	1	Resection of Right Neck Muscle, Open Approach
+0KT24ZZ	1	Resection of Right Neck Muscle, Percutaneous Endoscopic Approach
+0KT30ZZ	1	Resection of Left Neck Muscle, Open Approach
+0KT34ZZ	1	Resection of Left Neck Muscle, Percutaneous Endoscopic Approach
+0KT40ZZ	1	Resection of Tongue, Palate, Pharynx Muscle, Open Approach
+0KT44ZZ	1	Resection of Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0KT50ZZ	1	Resection of Right Shoulder Muscle, Open Approach
+0KT54ZZ	1	Resection of Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0KT60ZZ	1	Resection of Left Shoulder Muscle, Open Approach
+0KT64ZZ	1	Resection of Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0KT70ZZ	1	Resection of Right Upper Arm Muscle, Open Approach
+0KT74ZZ	1	Resection of Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KT80ZZ	1	Resection of Left Upper Arm Muscle, Open Approach
+0KT84ZZ	1	Resection of Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KT90ZZ	1	Resection of Right Lower Arm and Wrist Muscle, Open Approach
+0KT94ZZ	1	Resection of Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KTB0ZZ	1	Resection of Left Lower Arm and Wrist Muscle, Open Approach
+0KTB4ZZ	1	Resection of Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KTC0ZZ	1	Resection of Right Hand Muscle, Open Approach
+0KTC4ZZ	1	Resection of Right Hand Muscle, Percutaneous Endoscopic Approach
+0KTD0ZZ	1	Resection of Left Hand Muscle, Open Approach
+0KTD4ZZ	1	Resection of Left Hand Muscle, Percutaneous Endoscopic Approach
+0KTF0ZZ	1	Resection of Right Trunk Muscle, Open Approach
+0KTF4ZZ	1	Resection of Right Trunk Muscle, Percutaneous Endoscopic Approach
+0KTG0ZZ	1	Resection of Left Trunk Muscle, Open Approach
+0KTG4ZZ	1	Resection of Left Trunk Muscle, Percutaneous Endoscopic Approach
+0KTH0ZZ	1	Resection of Right Thorax Muscle, Open Approach
+0KTH4ZZ	1	Resection of Right Thorax Muscle, Percutaneous Endoscopic Approach
+0KTJ0ZZ	1	Resection of Left Thorax Muscle, Open Approach
+0KTJ4ZZ	1	Resection of Left Thorax Muscle, Percutaneous Endoscopic Approach
+0KTK0ZZ	1	Resection of Right Abdomen Muscle, Open Approach
+0KTK4ZZ	1	Resection of Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0KTL0ZZ	1	Resection of Left Abdomen Muscle, Open Approach
+0KTL4ZZ	1	Resection of Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0KTM0ZZ	1	Resection of Perineum Muscle, Open Approach
+0KTM4ZZ	1	Resection of Perineum Muscle, Percutaneous Endoscopic Approach
+0KTN0ZZ	1	Resection of Right Hip Muscle, Open Approach
+0KTN4ZZ	1	Resection of Right Hip Muscle, Percutaneous Endoscopic Approach
+0KTP0ZZ	1	Resection of Left Hip Muscle, Open Approach
+0KTP4ZZ	1	Resection of Left Hip Muscle, Percutaneous Endoscopic Approach
+0KTQ0ZZ	1	Resection of Right Upper Leg Muscle, Open Approach
+0KTQ4ZZ	1	Resection of Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KTR0ZZ	1	Resection of Left Upper Leg Muscle, Open Approach
+0KTR4ZZ	1	Resection of Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KTS0ZZ	1	Resection of Right Lower Leg Muscle, Open Approach
+0KTS4ZZ	1	Resection of Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KTT0ZZ	1	Resection of Left Lower Leg Muscle, Open Approach
+0KTT4ZZ	1	Resection of Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KTV0ZZ	1	Resection of Right Foot Muscle, Open Approach
+0KTV4ZZ	1	Resection of Right Foot Muscle, Percutaneous Endoscopic Approach
+0KTW0ZZ	1	Resection of Left Foot Muscle, Open Approach
+0KTW4ZZ	1	Resection of Left Foot Muscle, Percutaneous Endoscopic Approach
+0KU	0	Muscles, Supplement
+0KU007Z	1	Supplement Head Muscle with Autologous Tissue Substitute, Open Approach
+0KU00JZ	1	Supplement Head Muscle with Synthetic Substitute, Open Approach
+0KU00KZ	1	Supplement Head Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU047Z	1	Supplement Head Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU04JZ	1	Supplement Head Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU04KZ	1	Supplement Head Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU107Z	1	Supplement Facial Muscle with Autologous Tissue Substitute, Open Approach
+0KU10JZ	1	Supplement Facial Muscle with Synthetic Substitute, Open Approach
+0KU10KZ	1	Supplement Facial Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU147Z	1	Supplement Facial Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU14JZ	1	Supplement Facial Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU14KZ	1	Supplement Facial Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU207Z	1	Supplement Right Neck Muscle with Autologous Tissue Substitute, Open Approach
+0KU20JZ	1	Supplement Right Neck Muscle with Synthetic Substitute, Open Approach
+0KU20KZ	1	Supplement Right Neck Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU247Z	1	Supplement Right Neck Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU24JZ	1	Supplement Right Neck Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU24KZ	1	Supplement Right Neck Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU307Z	1	Supplement Left Neck Muscle with Autologous Tissue Substitute, Open Approach
+0KU30JZ	1	Supplement Left Neck Muscle with Synthetic Substitute, Open Approach
+0KU30KZ	1	Supplement Left Neck Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU347Z	1	Supplement Left Neck Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU34JZ	1	Supplement Left Neck Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU34KZ	1	Supplement Left Neck Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU407Z	1	Supplement Tongue, Palate, Pharynx Muscle with Autologous Tissue Substitute, Open Approach
+0KU40JZ	1	Supplement Tongue, Palate, Pharynx Muscle with Synthetic Substitute, Open Approach
+0KU40KZ	1	Supplement Tongue, Palate, Pharynx Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU447Z	1	Supplement Tongue, Palate, Pharynx Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU44JZ	1	Supplement Tongue, Palate, Pharynx Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU44KZ	1	Supplement Tongue, Palate, Pharynx Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU507Z	1	Supplement Right Shoulder Muscle with Autologous Tissue Substitute, Open Approach
+0KU50JZ	1	Supplement Right Shoulder Muscle with Synthetic Substitute, Open Approach
+0KU50KZ	1	Supplement Right Shoulder Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU547Z	1	Supplement Right Shoulder Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU54JZ	1	Supplement Right Shoulder Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU54KZ	1	Supplement Right Shoulder Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU607Z	1	Supplement Left Shoulder Muscle with Autologous Tissue Substitute, Open Approach
+0KU60JZ	1	Supplement Left Shoulder Muscle with Synthetic Substitute, Open Approach
+0KU60KZ	1	Supplement Left Shoulder Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU647Z	1	Supplement Left Shoulder Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU64JZ	1	Supplement Left Shoulder Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU64KZ	1	Supplement Left Shoulder Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU707Z	1	Supplement Right Upper Arm Muscle with Autologous Tissue Substitute, Open Approach
+0KU70JZ	1	Supplement Right Upper Arm Muscle with Synthetic Substitute, Open Approach
+0KU70KZ	1	Supplement Right Upper Arm Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU747Z	1	Supplement Right Upper Arm Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU74JZ	1	Supplement Right Upper Arm Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU74KZ	1	Supplement Right Upper Arm Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU807Z	1	Supplement Left Upper Arm Muscle with Autologous Tissue Substitute, Open Approach
+0KU80JZ	1	Supplement Left Upper Arm Muscle with Synthetic Substitute, Open Approach
+0KU80KZ	1	Supplement Left Upper Arm Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU847Z	1	Supplement Left Upper Arm Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU84JZ	1	Supplement Left Upper Arm Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU84KZ	1	Supplement Left Upper Arm Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU907Z	1	Supplement Right Lower Arm and Wrist Muscle with Autologous Tissue Substitute, Open Approach
+0KU90JZ	1	Supplement Right Lower Arm and Wrist Muscle with Synthetic Substitute, Open Approach
+0KU90KZ	1	Supplement Right Lower Arm and Wrist Muscle with Nonautologous Tissue Substitute, Open Approach
+0KU947Z	1	Supplement Right Lower Arm and Wrist Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KU94JZ	1	Supplement Right Lower Arm and Wrist Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KU94KZ	1	Supplement Right Lower Arm and Wrist Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUB07Z	1	Supplement Left Lower Arm and Wrist Muscle with Autologous Tissue Substitute, Open Approach
+0KUB0JZ	1	Supplement Left Lower Arm and Wrist Muscle with Synthetic Substitute, Open Approach
+0KUB0KZ	1	Supplement Left Lower Arm and Wrist Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUB47Z	1	Supplement Left Lower Arm and Wrist Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUB4JZ	1	Supplement Left Lower Arm and Wrist Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUB4KZ	1	Supplement Left Lower Arm and Wrist Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUC07Z	1	Supplement Right Hand Muscle with Autologous Tissue Substitute, Open Approach
+0KUC0JZ	1	Supplement Right Hand Muscle with Synthetic Substitute, Open Approach
+0KUC0KZ	1	Supplement Right Hand Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUC47Z	1	Supplement Right Hand Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUC4JZ	1	Supplement Right Hand Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUC4KZ	1	Supplement Right Hand Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUD07Z	1	Supplement Left Hand Muscle with Autologous Tissue Substitute, Open Approach
+0KUD0JZ	1	Supplement Left Hand Muscle with Synthetic Substitute, Open Approach
+0KUD0KZ	1	Supplement Left Hand Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUD47Z	1	Supplement Left Hand Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUD4JZ	1	Supplement Left Hand Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUD4KZ	1	Supplement Left Hand Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUF07Z	1	Supplement Right Trunk Muscle with Autologous Tissue Substitute, Open Approach
+0KUF0JZ	1	Supplement Right Trunk Muscle with Synthetic Substitute, Open Approach
+0KUF0KZ	1	Supplement Right Trunk Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUF47Z	1	Supplement Right Trunk Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUF4JZ	1	Supplement Right Trunk Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUF4KZ	1	Supplement Right Trunk Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUG07Z	1	Supplement Left Trunk Muscle with Autologous Tissue Substitute, Open Approach
+0KUG0JZ	1	Supplement Left Trunk Muscle with Synthetic Substitute, Open Approach
+0KUG0KZ	1	Supplement Left Trunk Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUG47Z	1	Supplement Left Trunk Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUG4JZ	1	Supplement Left Trunk Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUG4KZ	1	Supplement Left Trunk Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUH07Z	1	Supplement Right Thorax Muscle with Autologous Tissue Substitute, Open Approach
+0KUH0JZ	1	Supplement Right Thorax Muscle with Synthetic Substitute, Open Approach
+0KUH0KZ	1	Supplement Right Thorax Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUH47Z	1	Supplement Right Thorax Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUH4JZ	1	Supplement Right Thorax Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUH4KZ	1	Supplement Right Thorax Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUJ07Z	1	Supplement Left Thorax Muscle with Autologous Tissue Substitute, Open Approach
+0KUJ0JZ	1	Supplement Left Thorax Muscle with Synthetic Substitute, Open Approach
+0KUJ0KZ	1	Supplement Left Thorax Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUJ47Z	1	Supplement Left Thorax Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUJ4JZ	1	Supplement Left Thorax Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUJ4KZ	1	Supplement Left Thorax Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUK07Z	1	Supplement Right Abdomen Muscle with Autologous Tissue Substitute, Open Approach
+0KUK0JZ	1	Supplement Right Abdomen Muscle with Synthetic Substitute, Open Approach
+0KUK0KZ	1	Supplement Right Abdomen Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUK47Z	1	Supplement Right Abdomen Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUK4JZ	1	Supplement Right Abdomen Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUK4KZ	1	Supplement Right Abdomen Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUL07Z	1	Supplement Left Abdomen Muscle with Autologous Tissue Substitute, Open Approach
+0KUL0JZ	1	Supplement Left Abdomen Muscle with Synthetic Substitute, Open Approach
+0KUL0KZ	1	Supplement Left Abdomen Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUL47Z	1	Supplement Left Abdomen Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUL4JZ	1	Supplement Left Abdomen Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUL4KZ	1	Supplement Left Abdomen Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUM07Z	1	Supplement Perineum Muscle with Autologous Tissue Substitute, Open Approach
+0KUM0JZ	1	Supplement Perineum Muscle with Synthetic Substitute, Open Approach
+0KUM0KZ	1	Supplement Perineum Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUM47Z	1	Supplement Perineum Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUM4JZ	1	Supplement Perineum Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUM4KZ	1	Supplement Perineum Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUN07Z	1	Supplement Right Hip Muscle with Autologous Tissue Substitute, Open Approach
+0KUN0JZ	1	Supplement Right Hip Muscle with Synthetic Substitute, Open Approach
+0KUN0KZ	1	Supplement Right Hip Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUN47Z	1	Supplement Right Hip Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUN4JZ	1	Supplement Right Hip Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUN4KZ	1	Supplement Right Hip Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUP07Z	1	Supplement Left Hip Muscle with Autologous Tissue Substitute, Open Approach
+0KUP0JZ	1	Supplement Left Hip Muscle with Synthetic Substitute, Open Approach
+0KUP0KZ	1	Supplement Left Hip Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUP47Z	1	Supplement Left Hip Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUP4JZ	1	Supplement Left Hip Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUP4KZ	1	Supplement Left Hip Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUQ07Z	1	Supplement Right Upper Leg Muscle with Autologous Tissue Substitute, Open Approach
+0KUQ0JZ	1	Supplement Right Upper Leg Muscle with Synthetic Substitute, Open Approach
+0KUQ0KZ	1	Supplement Right Upper Leg Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUQ47Z	1	Supplement Right Upper Leg Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUQ4JZ	1	Supplement Right Upper Leg Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUQ4KZ	1	Supplement Right Upper Leg Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUR07Z	1	Supplement Left Upper Leg Muscle with Autologous Tissue Substitute, Open Approach
+0KUR0JZ	1	Supplement Left Upper Leg Muscle with Synthetic Substitute, Open Approach
+0KUR0KZ	1	Supplement Left Upper Leg Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUR47Z	1	Supplement Left Upper Leg Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUR4JZ	1	Supplement Left Upper Leg Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUR4KZ	1	Supplement Left Upper Leg Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUS07Z	1	Supplement Right Lower Leg Muscle with Autologous Tissue Substitute, Open Approach
+0KUS0JZ	1	Supplement Right Lower Leg Muscle with Synthetic Substitute, Open Approach
+0KUS0KZ	1	Supplement Right Lower Leg Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUS47Z	1	Supplement Right Lower Leg Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUS4JZ	1	Supplement Right Lower Leg Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUS4KZ	1	Supplement Right Lower Leg Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUT07Z	1	Supplement Left Lower Leg Muscle with Autologous Tissue Substitute, Open Approach
+0KUT0JZ	1	Supplement Left Lower Leg Muscle with Synthetic Substitute, Open Approach
+0KUT0KZ	1	Supplement Left Lower Leg Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUT47Z	1	Supplement Left Lower Leg Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUT4JZ	1	Supplement Left Lower Leg Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUT4KZ	1	Supplement Left Lower Leg Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUV07Z	1	Supplement Right Foot Muscle with Autologous Tissue Substitute, Open Approach
+0KUV0JZ	1	Supplement Right Foot Muscle with Synthetic Substitute, Open Approach
+0KUV0KZ	1	Supplement Right Foot Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUV47Z	1	Supplement Right Foot Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUV4JZ	1	Supplement Right Foot Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUV4KZ	1	Supplement Right Foot Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUW07Z	1	Supplement Left Foot Muscle with Autologous Tissue Substitute, Open Approach
+0KUW0JZ	1	Supplement Left Foot Muscle with Synthetic Substitute, Open Approach
+0KUW0KZ	1	Supplement Left Foot Muscle with Nonautologous Tissue Substitute, Open Approach
+0KUW47Z	1	Supplement Left Foot Muscle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KUW4JZ	1	Supplement Left Foot Muscle with Synthetic Substitute, Percutaneous Endoscopic Approach
+0KUW4KZ	1	Supplement Left Foot Muscle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0KW	0	Muscles, Revision
+0KWX00Z	1	Revision of Drainage Device in Upper Muscle, Open Approach
+0KWX07Z	1	Revision of Autologous Tissue Substitute in Upper Muscle, Open Approach
+0KWX0JZ	1	Revision of Synthetic Substitute in Upper Muscle, Open Approach
+0KWX0KZ	1	Revision of Nonautologous Tissue Substitute in Upper Muscle, Open Approach
+0KWX0MZ	1	Revision of Stimulator Lead in Upper Muscle, Open Approach
+0KWX0YZ	1	Revision of Other Device in Upper Muscle, Open Approach
+0KWX30Z	1	Revision of Drainage Device in Upper Muscle, Percutaneous Approach
+0KWX37Z	1	Revision of Autologous Tissue Substitute in Upper Muscle, Percutaneous Approach
+0KWX3JZ	1	Revision of Synthetic Substitute in Upper Muscle, Percutaneous Approach
+0KWX3KZ	1	Revision of Nonautologous Tissue Substitute in Upper Muscle, Percutaneous Approach
+0KWX3MZ	1	Revision of Stimulator Lead in Upper Muscle, Percutaneous Approach
+0KWX3YZ	1	Revision of Other Device in Upper Muscle, Percutaneous Approach
+0KWX40Z	1	Revision of Drainage Device in Upper Muscle, Percutaneous Endoscopic Approach
+0KWX47Z	1	Revision of Autologous Tissue Substitute in Upper Muscle, Percutaneous Endoscopic Approach
+0KWX4JZ	1	Revision of Synthetic Substitute in Upper Muscle, Percutaneous Endoscopic Approach
+0KWX4KZ	1	Revision of Nonautologous Tissue Substitute in Upper Muscle, Percutaneous Endoscopic Approach
+0KWX4MZ	1	Revision of Stimulator Lead in Upper Muscle, Percutaneous Endoscopic Approach
+0KWX4YZ	1	Revision of Other Device in Upper Muscle, Percutaneous Endoscopic Approach
+0KWXX0Z	1	Revision of Drainage Device in Upper Muscle, External Approach
+0KWXX7Z	1	Revision of Autologous Tissue Substitute in Upper Muscle, External Approach
+0KWXXJZ	1	Revision of Synthetic Substitute in Upper Muscle, External Approach
+0KWXXKZ	1	Revision of Nonautologous Tissue Substitute in Upper Muscle, External Approach
+0KWXXMZ	1	Revision of Stimulator Lead in Upper Muscle, External Approach
+0KWY00Z	1	Revision of Drainage Device in Lower Muscle, Open Approach
+0KWY07Z	1	Revision of Autologous Tissue Substitute in Lower Muscle, Open Approach
+0KWY0JZ	1	Revision of Synthetic Substitute in Lower Muscle, Open Approach
+0KWY0KZ	1	Revision of Nonautologous Tissue Substitute in Lower Muscle, Open Approach
+0KWY0MZ	1	Revision of Stimulator Lead in Lower Muscle, Open Approach
+0KWY0YZ	1	Revision of Other Device in Lower Muscle, Open Approach
+0KWY30Z	1	Revision of Drainage Device in Lower Muscle, Percutaneous Approach
+0KWY37Z	1	Revision of Autologous Tissue Substitute in Lower Muscle, Percutaneous Approach
+0KWY3JZ	1	Revision of Synthetic Substitute in Lower Muscle, Percutaneous Approach
+0KWY3KZ	1	Revision of Nonautologous Tissue Substitute in Lower Muscle, Percutaneous Approach
+0KWY3MZ	1	Revision of Stimulator Lead in Lower Muscle, Percutaneous Approach
+0KWY3YZ	1	Revision of Other Device in Lower Muscle, Percutaneous Approach
+0KWY40Z	1	Revision of Drainage Device in Lower Muscle, Percutaneous Endoscopic Approach
+0KWY47Z	1	Revision of Autologous Tissue Substitute in Lower Muscle, Percutaneous Endoscopic Approach
+0KWY4JZ	1	Revision of Synthetic Substitute in Lower Muscle, Percutaneous Endoscopic Approach
+0KWY4KZ	1	Revision of Nonautologous Tissue Substitute in Lower Muscle, Percutaneous Endoscopic Approach
+0KWY4MZ	1	Revision of Stimulator Lead in Lower Muscle, Percutaneous Endoscopic Approach
+0KWY4YZ	1	Revision of Other Device in Lower Muscle, Percutaneous Endoscopic Approach
+0KWYX0Z	1	Revision of Drainage Device in Lower Muscle, External Approach
+0KWYX7Z	1	Revision of Autologous Tissue Substitute in Lower Muscle, External Approach
+0KWYXJZ	1	Revision of Synthetic Substitute in Lower Muscle, External Approach
+0KWYXKZ	1	Revision of Nonautologous Tissue Substitute in Lower Muscle, External Approach
+0KWYXMZ	1	Revision of Stimulator Lead in Lower Muscle, External Approach
+0KX	0	Muscles, Transfer
+0KX00Z0	1	Transfer Head Muscle with Skin, Open Approach
+0KX00Z1	1	Transfer Head Muscle with Subcutaneous Tissue, Open Approach
+0KX00Z2	1	Transfer Head Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX00ZZ	1	Transfer Head Muscle, Open Approach
+0KX04Z0	1	Transfer Head Muscle with Skin, Percutaneous Endoscopic Approach
+0KX04Z1	1	Transfer Head Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX04Z2	1	Transfer Head Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX04ZZ	1	Transfer Head Muscle, Percutaneous Endoscopic Approach
+0KX10Z0	1	Transfer Facial Muscle with Skin, Open Approach
+0KX10Z1	1	Transfer Facial Muscle with Subcutaneous Tissue, Open Approach
+0KX10Z2	1	Transfer Facial Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX10ZZ	1	Transfer Facial Muscle, Open Approach
+0KX14Z0	1	Transfer Facial Muscle with Skin, Percutaneous Endoscopic Approach
+0KX14Z1	1	Transfer Facial Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX14Z2	1	Transfer Facial Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX14ZZ	1	Transfer Facial Muscle, Percutaneous Endoscopic Approach
+0KX20Z0	1	Transfer Right Neck Muscle with Skin, Open Approach
+0KX20Z1	1	Transfer Right Neck Muscle with Subcutaneous Tissue, Open Approach
+0KX20Z2	1	Transfer Right Neck Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX20ZZ	1	Transfer Right Neck Muscle, Open Approach
+0KX24Z0	1	Transfer Right Neck Muscle with Skin, Percutaneous Endoscopic Approach
+0KX24Z1	1	Transfer Right Neck Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX24Z2	1	Transfer Right Neck Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX24ZZ	1	Transfer Right Neck Muscle, Percutaneous Endoscopic Approach
+0KX30Z0	1	Transfer Left Neck Muscle with Skin, Open Approach
+0KX30Z1	1	Transfer Left Neck Muscle with Subcutaneous Tissue, Open Approach
+0KX30Z2	1	Transfer Left Neck Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX30ZZ	1	Transfer Left Neck Muscle, Open Approach
+0KX34Z0	1	Transfer Left Neck Muscle with Skin, Percutaneous Endoscopic Approach
+0KX34Z1	1	Transfer Left Neck Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX34Z2	1	Transfer Left Neck Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX34ZZ	1	Transfer Left Neck Muscle, Percutaneous Endoscopic Approach
+0KX40Z0	1	Transfer Tongue, Palate, Pharynx Muscle with Skin, Open Approach
+0KX40Z1	1	Transfer Tongue, Palate, Pharynx Muscle with Subcutaneous Tissue, Open Approach
+0KX40Z2	1	Transfer Tongue, Palate, Pharynx Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX40ZZ	1	Transfer Tongue, Palate, Pharynx Muscle, Open Approach
+0KX44Z0	1	Transfer Tongue, Palate, Pharynx Muscle with Skin, Percutaneous Endoscopic Approach
+0KX44Z1	1	Transfer Tongue, Palate, Pharynx Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX44Z2	1	Transfer Tongue, Palate, Pharynx Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX44ZZ	1	Transfer Tongue, Palate, Pharynx Muscle, Percutaneous Endoscopic Approach
+0KX50Z0	1	Transfer Right Shoulder Muscle with Skin, Open Approach
+0KX50Z1	1	Transfer Right Shoulder Muscle with Subcutaneous Tissue, Open Approach
+0KX50Z2	1	Transfer Right Shoulder Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX50ZZ	1	Transfer Right Shoulder Muscle, Open Approach
+0KX54Z0	1	Transfer Right Shoulder Muscle with Skin, Percutaneous Endoscopic Approach
+0KX54Z1	1	Transfer Right Shoulder Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX54Z2	1	Transfer Right Shoulder Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX54ZZ	1	Transfer Right Shoulder Muscle, Percutaneous Endoscopic Approach
+0KX60Z0	1	Transfer Left Shoulder Muscle with Skin, Open Approach
+0KX60Z1	1	Transfer Left Shoulder Muscle with Subcutaneous Tissue, Open Approach
+0KX60Z2	1	Transfer Left Shoulder Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX60ZZ	1	Transfer Left Shoulder Muscle, Open Approach
+0KX64Z0	1	Transfer Left Shoulder Muscle with Skin, Percutaneous Endoscopic Approach
+0KX64Z1	1	Transfer Left Shoulder Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX64Z2	1	Transfer Left Shoulder Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX64ZZ	1	Transfer Left Shoulder Muscle, Percutaneous Endoscopic Approach
+0KX70Z0	1	Transfer Right Upper Arm Muscle with Skin, Open Approach
+0KX70Z1	1	Transfer Right Upper Arm Muscle with Subcutaneous Tissue, Open Approach
+0KX70Z2	1	Transfer Right Upper Arm Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX70ZZ	1	Transfer Right Upper Arm Muscle, Open Approach
+0KX74Z0	1	Transfer Right Upper Arm Muscle with Skin, Percutaneous Endoscopic Approach
+0KX74Z1	1	Transfer Right Upper Arm Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX74Z2	1	Transfer Right Upper Arm Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX74ZZ	1	Transfer Right Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KX80Z0	1	Transfer Left Upper Arm Muscle with Skin, Open Approach
+0KX80Z1	1	Transfer Left Upper Arm Muscle with Subcutaneous Tissue, Open Approach
+0KX80Z2	1	Transfer Left Upper Arm Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX80ZZ	1	Transfer Left Upper Arm Muscle, Open Approach
+0KX84Z0	1	Transfer Left Upper Arm Muscle with Skin, Percutaneous Endoscopic Approach
+0KX84Z1	1	Transfer Left Upper Arm Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX84Z2	1	Transfer Left Upper Arm Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX84ZZ	1	Transfer Left Upper Arm Muscle, Percutaneous Endoscopic Approach
+0KX90Z0	1	Transfer Right Lower Arm and Wrist Muscle with Skin, Open Approach
+0KX90Z1	1	Transfer Right Lower Arm and Wrist Muscle with Subcutaneous Tissue, Open Approach
+0KX90Z2	1	Transfer Right Lower Arm and Wrist Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KX90ZZ	1	Transfer Right Lower Arm and Wrist Muscle, Open Approach
+0KX94Z0	1	Transfer Right Lower Arm and Wrist Muscle with Skin, Percutaneous Endoscopic Approach
+0KX94Z1	1	Transfer Right Lower Arm and Wrist Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX94Z2	1	Transfer Right Lower Arm and Wrist Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KX94ZZ	1	Transfer Right Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KXB0Z0	1	Transfer Left Lower Arm and Wrist Muscle with Skin, Open Approach
+0KXB0Z1	1	Transfer Left Lower Arm and Wrist Muscle with Subcutaneous Tissue, Open Approach
+0KXB0Z2	1	Transfer Left Lower Arm and Wrist Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXB0ZZ	1	Transfer Left Lower Arm and Wrist Muscle, Open Approach
+0KXB4Z0	1	Transfer Left Lower Arm and Wrist Muscle with Skin, Percutaneous Endoscopic Approach
+0KXB4Z1	1	Transfer Left Lower Arm and Wrist Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXB4Z2	1	Transfer Left Lower Arm and Wrist Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXB4ZZ	1	Transfer Left Lower Arm and Wrist Muscle, Percutaneous Endoscopic Approach
+0KXC0Z0	1	Transfer Right Hand Muscle with Skin, Open Approach
+0KXC0Z1	1	Transfer Right Hand Muscle with Subcutaneous Tissue, Open Approach
+0KXC0Z2	1	Transfer Right Hand Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXC0ZZ	1	Transfer Right Hand Muscle, Open Approach
+0KXC4Z0	1	Transfer Right Hand Muscle with Skin, Percutaneous Endoscopic Approach
+0KXC4Z1	1	Transfer Right Hand Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXC4Z2	1	Transfer Right Hand Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXC4ZZ	1	Transfer Right Hand Muscle, Percutaneous Endoscopic Approach
+0KXD0Z0	1	Transfer Left Hand Muscle with Skin, Open Approach
+0KXD0Z1	1	Transfer Left Hand Muscle with Subcutaneous Tissue, Open Approach
+0KXD0Z2	1	Transfer Left Hand Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXD0ZZ	1	Transfer Left Hand Muscle, Open Approach
+0KXD4Z0	1	Transfer Left Hand Muscle with Skin, Percutaneous Endoscopic Approach
+0KXD4Z1	1	Transfer Left Hand Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXD4Z2	1	Transfer Left Hand Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXD4ZZ	1	Transfer Left Hand Muscle, Percutaneous Endoscopic Approach
+0KXF0Z0	1	Transfer Right Trunk Muscle with Skin, Open Approach
+0KXF0Z1	1	Transfer Right Trunk Muscle with Subcutaneous Tissue, Open Approach
+0KXF0Z2	1	Transfer Right Trunk Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXF0Z5	1	Transfer Right Trunk Muscle, Latissimus Dorsi Myocutaneous Flap, Open Approach
+0KXF0Z7	1	Transfer Right Trunk Muscle, Deep Inferior Epigastric Artery Perforator Flap, Open Approach
+0KXF0Z8	1	Transfer Right Trunk Muscle, Superficial Inferior Epigastric Artery Flap, Open Approach
+0KXF0Z9	1	Transfer Right Trunk Muscle, Gluteal Artery Perforator Flap, Open Approach
+0KXF0ZZ	1	Transfer Right Trunk Muscle, Open Approach
+0KXF4Z0	1	Transfer Right Trunk Muscle with Skin, Percutaneous Endoscopic Approach
+0KXF4Z1	1	Transfer Right Trunk Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXF4Z2	1	Transfer Right Trunk Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXF4Z5	1	Transfer Right Trunk Muscle, Latissimus Dorsi Myocutaneous Flap, Percutaneous Endoscopic Approach
+0KXF4Z7	1	Transfer Right Trunk Muscle, Deep Inferior Epigastric Artery Perforator Flap, Percutaneous Endoscopic Approach
+0KXF4Z8	1	Transfer Right Trunk Muscle, Superficial Inferior Epigastric Artery Flap, Percutaneous Endoscopic Approach
+0KXF4Z9	1	Transfer Right Trunk Muscle, Gluteal Artery Perforator Flap, Percutaneous Endoscopic Approach
+0KXF4ZZ	1	Transfer Right Trunk Muscle, Percutaneous Endoscopic Approach
+0KXG0Z0	1	Transfer Left Trunk Muscle with Skin, Open Approach
+0KXG0Z1	1	Transfer Left Trunk Muscle with Subcutaneous Tissue, Open Approach
+0KXG0Z2	1	Transfer Left Trunk Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXG0Z5	1	Transfer Left Trunk Muscle, Latissimus Dorsi Myocutaneous Flap, Open Approach
+0KXG0Z7	1	Transfer Left Trunk Muscle, Deep Inferior Epigastric Artery Perforator Flap, Open Approach
+0KXG0Z8	1	Transfer Left Trunk Muscle, Superficial Inferior Epigastric Artery Flap, Open Approach
+0KXG0Z9	1	Transfer Left Trunk Muscle, Gluteal Artery Perforator Flap, Open Approach
+0KXG0ZZ	1	Transfer Left Trunk Muscle, Open Approach
+0KXG4Z0	1	Transfer Left Trunk Muscle with Skin, Percutaneous Endoscopic Approach
+0KXG4Z1	1	Transfer Left Trunk Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXG4Z2	1	Transfer Left Trunk Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXG4Z5	1	Transfer Left Trunk Muscle, Latissimus Dorsi Myocutaneous Flap, Percutaneous Endoscopic Approach
+0KXG4Z7	1	Transfer Left Trunk Muscle, Deep Inferior Epigastric Artery Perforator Flap, Percutaneous Endoscopic Approach
+0KXG4Z8	1	Transfer Left Trunk Muscle, Superficial Inferior Epigastric Artery Flap, Percutaneous Endoscopic Approach
+0KXG4Z9	1	Transfer Left Trunk Muscle, Gluteal Artery Perforator Flap, Percutaneous Endoscopic Approach
+0KXG4ZZ	1	Transfer Left Trunk Muscle, Percutaneous Endoscopic Approach
+0KXH0Z0	1	Transfer Right Thorax Muscle with Skin, Open Approach
+0KXH0Z1	1	Transfer Right Thorax Muscle with Subcutaneous Tissue, Open Approach
+0KXH0Z2	1	Transfer Right Thorax Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXH0ZZ	1	Transfer Right Thorax Muscle, Open Approach
+0KXH4Z0	1	Transfer Right Thorax Muscle with Skin, Percutaneous Endoscopic Approach
+0KXH4Z1	1	Transfer Right Thorax Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXH4Z2	1	Transfer Right Thorax Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXH4ZZ	1	Transfer Right Thorax Muscle, Percutaneous Endoscopic Approach
+0KXJ0Z0	1	Transfer Left Thorax Muscle with Skin, Open Approach
+0KXJ0Z1	1	Transfer Left Thorax Muscle with Subcutaneous Tissue, Open Approach
+0KXJ0Z2	1	Transfer Left Thorax Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXJ0ZZ	1	Transfer Left Thorax Muscle, Open Approach
+0KXJ4Z0	1	Transfer Left Thorax Muscle with Skin, Percutaneous Endoscopic Approach
+0KXJ4Z1	1	Transfer Left Thorax Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXJ4Z2	1	Transfer Left Thorax Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXJ4ZZ	1	Transfer Left Thorax Muscle, Percutaneous Endoscopic Approach
+0KXK0Z0	1	Transfer Right Abdomen Muscle with Skin, Open Approach
+0KXK0Z1	1	Transfer Right Abdomen Muscle with Subcutaneous Tissue, Open Approach
+0KXK0Z2	1	Transfer Right Abdomen Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXK0Z6	1	Transfer Right Abdomen Muscle, Transverse Rectus Abdominis Myocutaneous Flap, Open Approach
+0KXK0ZZ	1	Transfer Right Abdomen Muscle, Open Approach
+0KXK4Z0	1	Transfer Right Abdomen Muscle with Skin, Percutaneous Endoscopic Approach
+0KXK4Z1	1	Transfer Right Abdomen Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXK4Z2	1	Transfer Right Abdomen Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXK4Z6	1	Transfer Right Abdomen Muscle, Transverse Rectus Abdominis Myocutaneous Flap, Percutaneous Endoscopic Approach
+0KXK4ZZ	1	Transfer Right Abdomen Muscle, Percutaneous Endoscopic Approach
+0KXL0Z0	1	Transfer Left Abdomen Muscle with Skin, Open Approach
+0KXL0Z1	1	Transfer Left Abdomen Muscle with Subcutaneous Tissue, Open Approach
+0KXL0Z2	1	Transfer Left Abdomen Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXL0Z6	1	Transfer Left Abdomen Muscle, Transverse Rectus Abdominis Myocutaneous Flap, Open Approach
+0KXL0ZZ	1	Transfer Left Abdomen Muscle, Open Approach
+0KXL4Z0	1	Transfer Left Abdomen Muscle with Skin, Percutaneous Endoscopic Approach
+0KXL4Z1	1	Transfer Left Abdomen Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXL4Z2	1	Transfer Left Abdomen Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXL4Z6	1	Transfer Left Abdomen Muscle, Transverse Rectus Abdominis Myocutaneous Flap, Percutaneous Endoscopic Approach
+0KXL4ZZ	1	Transfer Left Abdomen Muscle, Percutaneous Endoscopic Approach
+0KXM0Z0	1	Transfer Perineum Muscle with Skin, Open Approach
+0KXM0Z1	1	Transfer Perineum Muscle with Subcutaneous Tissue, Open Approach
+0KXM0Z2	1	Transfer Perineum Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXM0ZZ	1	Transfer Perineum Muscle, Open Approach
+0KXM4Z0	1	Transfer Perineum Muscle with Skin, Percutaneous Endoscopic Approach
+0KXM4Z1	1	Transfer Perineum Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXM4Z2	1	Transfer Perineum Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXM4ZZ	1	Transfer Perineum Muscle, Percutaneous Endoscopic Approach
+0KXN0Z0	1	Transfer Right Hip Muscle with Skin, Open Approach
+0KXN0Z1	1	Transfer Right Hip Muscle with Subcutaneous Tissue, Open Approach
+0KXN0Z2	1	Transfer Right Hip Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXN0ZZ	1	Transfer Right Hip Muscle, Open Approach
+0KXN4Z0	1	Transfer Right Hip Muscle with Skin, Percutaneous Endoscopic Approach
+0KXN4Z1	1	Transfer Right Hip Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXN4Z2	1	Transfer Right Hip Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXN4ZZ	1	Transfer Right Hip Muscle, Percutaneous Endoscopic Approach
+0KXP0Z0	1	Transfer Left Hip Muscle with Skin, Open Approach
+0KXP0Z1	1	Transfer Left Hip Muscle with Subcutaneous Tissue, Open Approach
+0KXP0Z2	1	Transfer Left Hip Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXP0ZZ	1	Transfer Left Hip Muscle, Open Approach
+0KXP4Z0	1	Transfer Left Hip Muscle with Skin, Percutaneous Endoscopic Approach
+0KXP4Z1	1	Transfer Left Hip Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXP4Z2	1	Transfer Left Hip Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXP4ZZ	1	Transfer Left Hip Muscle, Percutaneous Endoscopic Approach
+0KXQ0Z0	1	Transfer Right Upper Leg Muscle with Skin, Open Approach
+0KXQ0Z1	1	Transfer Right Upper Leg Muscle with Subcutaneous Tissue, Open Approach
+0KXQ0Z2	1	Transfer Right Upper Leg Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXQ0ZZ	1	Transfer Right Upper Leg Muscle, Open Approach
+0KXQ4Z0	1	Transfer Right Upper Leg Muscle with Skin, Percutaneous Endoscopic Approach
+0KXQ4Z1	1	Transfer Right Upper Leg Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXQ4Z2	1	Transfer Right Upper Leg Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXQ4ZZ	1	Transfer Right Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KXR0Z0	1	Transfer Left Upper Leg Muscle with Skin, Open Approach
+0KXR0Z1	1	Transfer Left Upper Leg Muscle with Subcutaneous Tissue, Open Approach
+0KXR0Z2	1	Transfer Left Upper Leg Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXR0ZZ	1	Transfer Left Upper Leg Muscle, Open Approach
+0KXR4Z0	1	Transfer Left Upper Leg Muscle with Skin, Percutaneous Endoscopic Approach
+0KXR4Z1	1	Transfer Left Upper Leg Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXR4Z2	1	Transfer Left Upper Leg Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXR4ZZ	1	Transfer Left Upper Leg Muscle, Percutaneous Endoscopic Approach
+0KXS0Z0	1	Transfer Right Lower Leg Muscle with Skin, Open Approach
+0KXS0Z1	1	Transfer Right Lower Leg Muscle with Subcutaneous Tissue, Open Approach
+0KXS0Z2	1	Transfer Right Lower Leg Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXS0ZZ	1	Transfer Right Lower Leg Muscle, Open Approach
+0KXS4Z0	1	Transfer Right Lower Leg Muscle with Skin, Percutaneous Endoscopic Approach
+0KXS4Z1	1	Transfer Right Lower Leg Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXS4Z2	1	Transfer Right Lower Leg Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXS4ZZ	1	Transfer Right Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KXT0Z0	1	Transfer Left Lower Leg Muscle with Skin, Open Approach
+0KXT0Z1	1	Transfer Left Lower Leg Muscle with Subcutaneous Tissue, Open Approach
+0KXT0Z2	1	Transfer Left Lower Leg Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXT0ZZ	1	Transfer Left Lower Leg Muscle, Open Approach
+0KXT4Z0	1	Transfer Left Lower Leg Muscle with Skin, Percutaneous Endoscopic Approach
+0KXT4Z1	1	Transfer Left Lower Leg Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXT4Z2	1	Transfer Left Lower Leg Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXT4ZZ	1	Transfer Left Lower Leg Muscle, Percutaneous Endoscopic Approach
+0KXV0Z0	1	Transfer Right Foot Muscle with Skin, Open Approach
+0KXV0Z1	1	Transfer Right Foot Muscle with Subcutaneous Tissue, Open Approach
+0KXV0Z2	1	Transfer Right Foot Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXV0ZZ	1	Transfer Right Foot Muscle, Open Approach
+0KXV4Z0	1	Transfer Right Foot Muscle with Skin, Percutaneous Endoscopic Approach
+0KXV4Z1	1	Transfer Right Foot Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXV4Z2	1	Transfer Right Foot Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXV4ZZ	1	Transfer Right Foot Muscle, Percutaneous Endoscopic Approach
+0KXW0Z0	1	Transfer Left Foot Muscle with Skin, Open Approach
+0KXW0Z1	1	Transfer Left Foot Muscle with Subcutaneous Tissue, Open Approach
+0KXW0Z2	1	Transfer Left Foot Muscle with Skin and Subcutaneous Tissue, Open Approach
+0KXW0ZZ	1	Transfer Left Foot Muscle, Open Approach
+0KXW4Z0	1	Transfer Left Foot Muscle with Skin, Percutaneous Endoscopic Approach
+0KXW4Z1	1	Transfer Left Foot Muscle with Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXW4Z2	1	Transfer Left Foot Muscle with Skin and Subcutaneous Tissue, Percutaneous Endoscopic Approach
+0KXW4ZZ	1	Transfer Left Foot Muscle, Percutaneous Endoscopic Approach

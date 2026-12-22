@@ -1,0 +1,2028 @@
+0T1	0	Urinary System, Bypass
+0T13073	1	Bypass Right Kidney Pelvis to Right Kidney Pelvis with Autologous Tissue Substitute, Open Approach
+0T13074	1	Bypass Right Kidney Pelvis to Left Kidney Pelvis with Autologous Tissue Substitute, Open Approach
+0T13076	1	Bypass Right Kidney Pelvis to Right Ureter with Autologous Tissue Substitute, Open Approach
+0T13077	1	Bypass Right Kidney Pelvis to Left Ureter with Autologous Tissue Substitute, Open Approach
+0T13078	1	Bypass Right Kidney Pelvis to Colon with Autologous Tissue Substitute, Open Approach
+0T13079	1	Bypass Right Kidney Pelvis to Colocutaneous with Autologous Tissue Substitute, Open Approach
+0T1307A	1	Bypass Right Kidney Pelvis to Ileum with Autologous Tissue Substitute, Open Approach
+0T1307B	1	Bypass Right Kidney Pelvis to Bladder with Autologous Tissue Substitute, Open Approach
+0T1307C	1	Bypass Right Kidney Pelvis to Ileocutaneous with Autologous Tissue Substitute, Open Approach
+0T1307D	1	Bypass Right Kidney Pelvis to Cutaneous with Autologous Tissue Substitute, Open Approach
+0T130J3	1	Bypass Right Kidney Pelvis to Right Kidney Pelvis with Synthetic Substitute, Open Approach
+0T130J4	1	Bypass Right Kidney Pelvis to Left Kidney Pelvis with Synthetic Substitute, Open Approach
+0T130J6	1	Bypass Right Kidney Pelvis to Right Ureter with Synthetic Substitute, Open Approach
+0T130J7	1	Bypass Right Kidney Pelvis to Left Ureter with Synthetic Substitute, Open Approach
+0T130J8	1	Bypass Right Kidney Pelvis to Colon with Synthetic Substitute, Open Approach
+0T130J9	1	Bypass Right Kidney Pelvis to Colocutaneous with Synthetic Substitute, Open Approach
+0T130JA	1	Bypass Right Kidney Pelvis to Ileum with Synthetic Substitute, Open Approach
+0T130JB	1	Bypass Right Kidney Pelvis to Bladder with Synthetic Substitute, Open Approach
+0T130JC	1	Bypass Right Kidney Pelvis to Ileocutaneous with Synthetic Substitute, Open Approach
+0T130JD	1	Bypass Right Kidney Pelvis to Cutaneous with Synthetic Substitute, Open Approach
+0T130K3	1	Bypass Right Kidney Pelvis to Right Kidney Pelvis with Nonautologous Tissue Substitute, Open Approach
+0T130K4	1	Bypass Right Kidney Pelvis to Left Kidney Pelvis with Nonautologous Tissue Substitute, Open Approach
+0T130K6	1	Bypass Right Kidney Pelvis to Right Ureter with Nonautologous Tissue Substitute, Open Approach
+0T130K7	1	Bypass Right Kidney Pelvis to Left Ureter with Nonautologous Tissue Substitute, Open Approach
+0T130K8	1	Bypass Right Kidney Pelvis to Colon with Nonautologous Tissue Substitute, Open Approach
+0T130K9	1	Bypass Right Kidney Pelvis to Colocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T130KA	1	Bypass Right Kidney Pelvis to Ileum with Nonautologous Tissue Substitute, Open Approach
+0T130KB	1	Bypass Right Kidney Pelvis to Bladder with Nonautologous Tissue Substitute, Open Approach
+0T130KC	1	Bypass Right Kidney Pelvis to Ileocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T130KD	1	Bypass Right Kidney Pelvis to Cutaneous with Nonautologous Tissue Substitute, Open Approach
+0T130Z3	1	Bypass Right Kidney Pelvis to Right Kidney Pelvis, Open Approach
+0T130Z4	1	Bypass Right Kidney Pelvis to Left Kidney Pelvis, Open Approach
+0T130Z6	1	Bypass Right Kidney Pelvis to Right Ureter, Open Approach
+0T130Z7	1	Bypass Right Kidney Pelvis to Left Ureter, Open Approach
+0T130Z8	1	Bypass Right Kidney Pelvis to Colon, Open Approach
+0T130Z9	1	Bypass Right Kidney Pelvis to Colocutaneous, Open Approach
+0T130ZA	1	Bypass Right Kidney Pelvis to Ileum, Open Approach
+0T130ZB	1	Bypass Right Kidney Pelvis to Bladder, Open Approach
+0T130ZC	1	Bypass Right Kidney Pelvis to Ileocutaneous, Open Approach
+0T130ZD	1	Bypass Right Kidney Pelvis to Cutaneous, Open Approach
+0T133JD	1	Bypass Right Kidney Pelvis to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0T13473	1	Bypass Right Kidney Pelvis to Right Kidney Pelvis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T13474	1	Bypass Right Kidney Pelvis to Left Kidney Pelvis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T13476	1	Bypass Right Kidney Pelvis to Right Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T13477	1	Bypass Right Kidney Pelvis to Left Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T13478	1	Bypass Right Kidney Pelvis to Colon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T13479	1	Bypass Right Kidney Pelvis to Colocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1347A	1	Bypass Right Kidney Pelvis to Ileum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1347B	1	Bypass Right Kidney Pelvis to Bladder with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1347C	1	Bypass Right Kidney Pelvis to Ileocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1347D	1	Bypass Right Kidney Pelvis to Cutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134J3	1	Bypass Right Kidney Pelvis to Right Kidney Pelvis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134J4	1	Bypass Right Kidney Pelvis to Left Kidney Pelvis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134J6	1	Bypass Right Kidney Pelvis to Right Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134J7	1	Bypass Right Kidney Pelvis to Left Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134J8	1	Bypass Right Kidney Pelvis to Colon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134J9	1	Bypass Right Kidney Pelvis to Colocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134JA	1	Bypass Right Kidney Pelvis to Ileum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134JB	1	Bypass Right Kidney Pelvis to Bladder with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134JC	1	Bypass Right Kidney Pelvis to Ileocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134JD	1	Bypass Right Kidney Pelvis to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T134K3	1	Bypass Right Kidney Pelvis to Right Kidney Pelvis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134K4	1	Bypass Right Kidney Pelvis to Left Kidney Pelvis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134K6	1	Bypass Right Kidney Pelvis to Right Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134K7	1	Bypass Right Kidney Pelvis to Left Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134K8	1	Bypass Right Kidney Pelvis to Colon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134K9	1	Bypass Right Kidney Pelvis to Colocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134KA	1	Bypass Right Kidney Pelvis to Ileum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134KB	1	Bypass Right Kidney Pelvis to Bladder with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134KC	1	Bypass Right Kidney Pelvis to Ileocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134KD	1	Bypass Right Kidney Pelvis to Cutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T134Z3	1	Bypass Right Kidney Pelvis to Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0T134Z4	1	Bypass Right Kidney Pelvis to Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0T134Z6	1	Bypass Right Kidney Pelvis to Right Ureter, Percutaneous Endoscopic Approach
+0T134Z7	1	Bypass Right Kidney Pelvis to Left Ureter, Percutaneous Endoscopic Approach
+0T134Z8	1	Bypass Right Kidney Pelvis to Colon, Percutaneous Endoscopic Approach
+0T134Z9	1	Bypass Right Kidney Pelvis to Colocutaneous, Percutaneous Endoscopic Approach
+0T134ZA	1	Bypass Right Kidney Pelvis to Ileum, Percutaneous Endoscopic Approach
+0T134ZB	1	Bypass Right Kidney Pelvis to Bladder, Percutaneous Endoscopic Approach
+0T134ZC	1	Bypass Right Kidney Pelvis to Ileocutaneous, Percutaneous Endoscopic Approach
+0T134ZD	1	Bypass Right Kidney Pelvis to Cutaneous, Percutaneous Endoscopic Approach
+0T14073	1	Bypass Left Kidney Pelvis to Right Kidney Pelvis with Autologous Tissue Substitute, Open Approach
+0T14074	1	Bypass Left Kidney Pelvis to Left Kidney Pelvis with Autologous Tissue Substitute, Open Approach
+0T14076	1	Bypass Left Kidney Pelvis to Right Ureter with Autologous Tissue Substitute, Open Approach
+0T14077	1	Bypass Left Kidney Pelvis to Left Ureter with Autologous Tissue Substitute, Open Approach
+0T14078	1	Bypass Left Kidney Pelvis to Colon with Autologous Tissue Substitute, Open Approach
+0T14079	1	Bypass Left Kidney Pelvis to Colocutaneous with Autologous Tissue Substitute, Open Approach
+0T1407A	1	Bypass Left Kidney Pelvis to Ileum with Autologous Tissue Substitute, Open Approach
+0T1407B	1	Bypass Left Kidney Pelvis to Bladder with Autologous Tissue Substitute, Open Approach
+0T1407C	1	Bypass Left Kidney Pelvis to Ileocutaneous with Autologous Tissue Substitute, Open Approach
+0T1407D	1	Bypass Left Kidney Pelvis to Cutaneous with Autologous Tissue Substitute, Open Approach
+0T140J3	1	Bypass Left Kidney Pelvis to Right Kidney Pelvis with Synthetic Substitute, Open Approach
+0T140J4	1	Bypass Left Kidney Pelvis to Left Kidney Pelvis with Synthetic Substitute, Open Approach
+0T140J6	1	Bypass Left Kidney Pelvis to Right Ureter with Synthetic Substitute, Open Approach
+0T140J7	1	Bypass Left Kidney Pelvis to Left Ureter with Synthetic Substitute, Open Approach
+0T140J8	1	Bypass Left Kidney Pelvis to Colon with Synthetic Substitute, Open Approach
+0T140J9	1	Bypass Left Kidney Pelvis to Colocutaneous with Synthetic Substitute, Open Approach
+0T140JA	1	Bypass Left Kidney Pelvis to Ileum with Synthetic Substitute, Open Approach
+0T140JB	1	Bypass Left Kidney Pelvis to Bladder with Synthetic Substitute, Open Approach
+0T140JC	1	Bypass Left Kidney Pelvis to Ileocutaneous with Synthetic Substitute, Open Approach
+0T140JD	1	Bypass Left Kidney Pelvis to Cutaneous with Synthetic Substitute, Open Approach
+0T140K3	1	Bypass Left Kidney Pelvis to Right Kidney Pelvis with Nonautologous Tissue Substitute, Open Approach
+0T140K4	1	Bypass Left Kidney Pelvis to Left Kidney Pelvis with Nonautologous Tissue Substitute, Open Approach
+0T140K6	1	Bypass Left Kidney Pelvis to Right Ureter with Nonautologous Tissue Substitute, Open Approach
+0T140K7	1	Bypass Left Kidney Pelvis to Left Ureter with Nonautologous Tissue Substitute, Open Approach
+0T140K8	1	Bypass Left Kidney Pelvis to Colon with Nonautologous Tissue Substitute, Open Approach
+0T140K9	1	Bypass Left Kidney Pelvis to Colocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T140KA	1	Bypass Left Kidney Pelvis to Ileum with Nonautologous Tissue Substitute, Open Approach
+0T140KB	1	Bypass Left Kidney Pelvis to Bladder with Nonautologous Tissue Substitute, Open Approach
+0T140KC	1	Bypass Left Kidney Pelvis to Ileocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T140KD	1	Bypass Left Kidney Pelvis to Cutaneous with Nonautologous Tissue Substitute, Open Approach
+0T140Z3	1	Bypass Left Kidney Pelvis to Right Kidney Pelvis, Open Approach
+0T140Z4	1	Bypass Left Kidney Pelvis to Left Kidney Pelvis, Open Approach
+0T140Z6	1	Bypass Left Kidney Pelvis to Right Ureter, Open Approach
+0T140Z7	1	Bypass Left Kidney Pelvis to Left Ureter, Open Approach
+0T140Z8	1	Bypass Left Kidney Pelvis to Colon, Open Approach
+0T140Z9	1	Bypass Left Kidney Pelvis to Colocutaneous, Open Approach
+0T140ZA	1	Bypass Left Kidney Pelvis to Ileum, Open Approach
+0T140ZB	1	Bypass Left Kidney Pelvis to Bladder, Open Approach
+0T140ZC	1	Bypass Left Kidney Pelvis to Ileocutaneous, Open Approach
+0T140ZD	1	Bypass Left Kidney Pelvis to Cutaneous, Open Approach
+0T143JD	1	Bypass Left Kidney Pelvis to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0T14473	1	Bypass Left Kidney Pelvis to Right Kidney Pelvis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T14474	1	Bypass Left Kidney Pelvis to Left Kidney Pelvis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T14476	1	Bypass Left Kidney Pelvis to Right Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T14477	1	Bypass Left Kidney Pelvis to Left Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T14478	1	Bypass Left Kidney Pelvis to Colon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T14479	1	Bypass Left Kidney Pelvis to Colocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1447A	1	Bypass Left Kidney Pelvis to Ileum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1447B	1	Bypass Left Kidney Pelvis to Bladder with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1447C	1	Bypass Left Kidney Pelvis to Ileocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1447D	1	Bypass Left Kidney Pelvis to Cutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144J3	1	Bypass Left Kidney Pelvis to Right Kidney Pelvis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144J4	1	Bypass Left Kidney Pelvis to Left Kidney Pelvis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144J6	1	Bypass Left Kidney Pelvis to Right Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144J7	1	Bypass Left Kidney Pelvis to Left Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144J8	1	Bypass Left Kidney Pelvis to Colon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144J9	1	Bypass Left Kidney Pelvis to Colocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144JA	1	Bypass Left Kidney Pelvis to Ileum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144JB	1	Bypass Left Kidney Pelvis to Bladder with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144JC	1	Bypass Left Kidney Pelvis to Ileocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144JD	1	Bypass Left Kidney Pelvis to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T144K3	1	Bypass Left Kidney Pelvis to Right Kidney Pelvis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144K4	1	Bypass Left Kidney Pelvis to Left Kidney Pelvis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144K6	1	Bypass Left Kidney Pelvis to Right Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144K7	1	Bypass Left Kidney Pelvis to Left Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144K8	1	Bypass Left Kidney Pelvis to Colon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144K9	1	Bypass Left Kidney Pelvis to Colocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144KA	1	Bypass Left Kidney Pelvis to Ileum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144KB	1	Bypass Left Kidney Pelvis to Bladder with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144KC	1	Bypass Left Kidney Pelvis to Ileocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144KD	1	Bypass Left Kidney Pelvis to Cutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T144Z3	1	Bypass Left Kidney Pelvis to Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0T144Z4	1	Bypass Left Kidney Pelvis to Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0T144Z6	1	Bypass Left Kidney Pelvis to Right Ureter, Percutaneous Endoscopic Approach
+0T144Z7	1	Bypass Left Kidney Pelvis to Left Ureter, Percutaneous Endoscopic Approach
+0T144Z8	1	Bypass Left Kidney Pelvis to Colon, Percutaneous Endoscopic Approach
+0T144Z9	1	Bypass Left Kidney Pelvis to Colocutaneous, Percutaneous Endoscopic Approach
+0T144ZA	1	Bypass Left Kidney Pelvis to Ileum, Percutaneous Endoscopic Approach
+0T144ZB	1	Bypass Left Kidney Pelvis to Bladder, Percutaneous Endoscopic Approach
+0T144ZC	1	Bypass Left Kidney Pelvis to Ileocutaneous, Percutaneous Endoscopic Approach
+0T144ZD	1	Bypass Left Kidney Pelvis to Cutaneous, Percutaneous Endoscopic Approach
+0T16076	1	Bypass Right Ureter to Right Ureter with Autologous Tissue Substitute, Open Approach
+0T16077	1	Bypass Right Ureter to Left Ureter with Autologous Tissue Substitute, Open Approach
+0T16078	1	Bypass Right Ureter to Colon with Autologous Tissue Substitute, Open Approach
+0T16079	1	Bypass Right Ureter to Colocutaneous with Autologous Tissue Substitute, Open Approach
+0T1607A	1	Bypass Right Ureter to Ileum with Autologous Tissue Substitute, Open Approach
+0T1607B	1	Bypass Right Ureter to Bladder with Autologous Tissue Substitute, Open Approach
+0T1607C	1	Bypass Right Ureter to Ileocutaneous with Autologous Tissue Substitute, Open Approach
+0T1607D	1	Bypass Right Ureter to Cutaneous with Autologous Tissue Substitute, Open Approach
+0T160J6	1	Bypass Right Ureter to Right Ureter with Synthetic Substitute, Open Approach
+0T160J7	1	Bypass Right Ureter to Left Ureter with Synthetic Substitute, Open Approach
+0T160J8	1	Bypass Right Ureter to Colon with Synthetic Substitute, Open Approach
+0T160J9	1	Bypass Right Ureter to Colocutaneous with Synthetic Substitute, Open Approach
+0T160JA	1	Bypass Right Ureter to Ileum with Synthetic Substitute, Open Approach
+0T160JB	1	Bypass Right Ureter to Bladder with Synthetic Substitute, Open Approach
+0T160JC	1	Bypass Right Ureter to Ileocutaneous with Synthetic Substitute, Open Approach
+0T160JD	1	Bypass Right Ureter to Cutaneous with Synthetic Substitute, Open Approach
+0T160K6	1	Bypass Right Ureter to Right Ureter with Nonautologous Tissue Substitute, Open Approach
+0T160K7	1	Bypass Right Ureter to Left Ureter with Nonautologous Tissue Substitute, Open Approach
+0T160K8	1	Bypass Right Ureter to Colon with Nonautologous Tissue Substitute, Open Approach
+0T160K9	1	Bypass Right Ureter to Colocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T160KA	1	Bypass Right Ureter to Ileum with Nonautologous Tissue Substitute, Open Approach
+0T160KB	1	Bypass Right Ureter to Bladder with Nonautologous Tissue Substitute, Open Approach
+0T160KC	1	Bypass Right Ureter to Ileocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T160KD	1	Bypass Right Ureter to Cutaneous with Nonautologous Tissue Substitute, Open Approach
+0T160Z6	1	Bypass Right Ureter to Right Ureter, Open Approach
+0T160Z7	1	Bypass Right Ureter to Left Ureter, Open Approach
+0T160Z8	1	Bypass Right Ureter to Colon, Open Approach
+0T160Z9	1	Bypass Right Ureter to Colocutaneous, Open Approach
+0T160ZA	1	Bypass Right Ureter to Ileum, Open Approach
+0T160ZB	1	Bypass Right Ureter to Bladder, Open Approach
+0T160ZC	1	Bypass Right Ureter to Ileocutaneous, Open Approach
+0T160ZD	1	Bypass Right Ureter to Cutaneous, Open Approach
+0T163JD	1	Bypass Right Ureter to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0T16476	1	Bypass Right Ureter to Right Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T16477	1	Bypass Right Ureter to Left Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T16478	1	Bypass Right Ureter to Colon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T16479	1	Bypass Right Ureter to Colocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1647A	1	Bypass Right Ureter to Ileum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1647B	1	Bypass Right Ureter to Bladder with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1647C	1	Bypass Right Ureter to Ileocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1647D	1	Bypass Right Ureter to Cutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164J6	1	Bypass Right Ureter to Right Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T164J7	1	Bypass Right Ureter to Left Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T164J8	1	Bypass Right Ureter to Colon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T164J9	1	Bypass Right Ureter to Colocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T164JA	1	Bypass Right Ureter to Ileum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T164JB	1	Bypass Right Ureter to Bladder with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T164JC	1	Bypass Right Ureter to Ileocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T164JD	1	Bypass Right Ureter to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T164K6	1	Bypass Right Ureter to Right Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164K7	1	Bypass Right Ureter to Left Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164K8	1	Bypass Right Ureter to Colon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164K9	1	Bypass Right Ureter to Colocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164KA	1	Bypass Right Ureter to Ileum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164KB	1	Bypass Right Ureter to Bladder with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164KC	1	Bypass Right Ureter to Ileocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164KD	1	Bypass Right Ureter to Cutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T164Z6	1	Bypass Right Ureter to Right Ureter, Percutaneous Endoscopic Approach
+0T164Z7	1	Bypass Right Ureter to Left Ureter, Percutaneous Endoscopic Approach
+0T164Z8	1	Bypass Right Ureter to Colon, Percutaneous Endoscopic Approach
+0T164Z9	1	Bypass Right Ureter to Colocutaneous, Percutaneous Endoscopic Approach
+0T164ZA	1	Bypass Right Ureter to Ileum, Percutaneous Endoscopic Approach
+0T164ZB	1	Bypass Right Ureter to Bladder, Percutaneous Endoscopic Approach
+0T164ZC	1	Bypass Right Ureter to Ileocutaneous, Percutaneous Endoscopic Approach
+0T164ZD	1	Bypass Right Ureter to Cutaneous, Percutaneous Endoscopic Approach
+0T17076	1	Bypass Left Ureter to Right Ureter with Autologous Tissue Substitute, Open Approach
+0T17077	1	Bypass Left Ureter to Left Ureter with Autologous Tissue Substitute, Open Approach
+0T17078	1	Bypass Left Ureter to Colon with Autologous Tissue Substitute, Open Approach
+0T17079	1	Bypass Left Ureter to Colocutaneous with Autologous Tissue Substitute, Open Approach
+0T1707A	1	Bypass Left Ureter to Ileum with Autologous Tissue Substitute, Open Approach
+0T1707B	1	Bypass Left Ureter to Bladder with Autologous Tissue Substitute, Open Approach
+0T1707C	1	Bypass Left Ureter to Ileocutaneous with Autologous Tissue Substitute, Open Approach
+0T1707D	1	Bypass Left Ureter to Cutaneous with Autologous Tissue Substitute, Open Approach
+0T170J6	1	Bypass Left Ureter to Right Ureter with Synthetic Substitute, Open Approach
+0T170J7	1	Bypass Left Ureter to Left Ureter with Synthetic Substitute, Open Approach
+0T170J8	1	Bypass Left Ureter to Colon with Synthetic Substitute, Open Approach
+0T170J9	1	Bypass Left Ureter to Colocutaneous with Synthetic Substitute, Open Approach
+0T170JA	1	Bypass Left Ureter to Ileum with Synthetic Substitute, Open Approach
+0T170JB	1	Bypass Left Ureter to Bladder with Synthetic Substitute, Open Approach
+0T170JC	1	Bypass Left Ureter to Ileocutaneous with Synthetic Substitute, Open Approach
+0T170JD	1	Bypass Left Ureter to Cutaneous with Synthetic Substitute, Open Approach
+0T170K6	1	Bypass Left Ureter to Right Ureter with Nonautologous Tissue Substitute, Open Approach
+0T170K7	1	Bypass Left Ureter to Left Ureter with Nonautologous Tissue Substitute, Open Approach
+0T170K8	1	Bypass Left Ureter to Colon with Nonautologous Tissue Substitute, Open Approach
+0T170K9	1	Bypass Left Ureter to Colocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T170KA	1	Bypass Left Ureter to Ileum with Nonautologous Tissue Substitute, Open Approach
+0T170KB	1	Bypass Left Ureter to Bladder with Nonautologous Tissue Substitute, Open Approach
+0T170KC	1	Bypass Left Ureter to Ileocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T170KD	1	Bypass Left Ureter to Cutaneous with Nonautologous Tissue Substitute, Open Approach
+0T170Z6	1	Bypass Left Ureter to Right Ureter, Open Approach
+0T170Z7	1	Bypass Left Ureter to Left Ureter, Open Approach
+0T170Z8	1	Bypass Left Ureter to Colon, Open Approach
+0T170Z9	1	Bypass Left Ureter to Colocutaneous, Open Approach
+0T170ZA	1	Bypass Left Ureter to Ileum, Open Approach
+0T170ZB	1	Bypass Left Ureter to Bladder, Open Approach
+0T170ZC	1	Bypass Left Ureter to Ileocutaneous, Open Approach
+0T170ZD	1	Bypass Left Ureter to Cutaneous, Open Approach
+0T173JD	1	Bypass Left Ureter to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0T17476	1	Bypass Left Ureter to Right Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T17477	1	Bypass Left Ureter to Left Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T17478	1	Bypass Left Ureter to Colon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T17479	1	Bypass Left Ureter to Colocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1747A	1	Bypass Left Ureter to Ileum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1747B	1	Bypass Left Ureter to Bladder with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1747C	1	Bypass Left Ureter to Ileocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1747D	1	Bypass Left Ureter to Cutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174J6	1	Bypass Left Ureter to Right Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T174J7	1	Bypass Left Ureter to Left Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T174J8	1	Bypass Left Ureter to Colon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T174J9	1	Bypass Left Ureter to Colocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T174JA	1	Bypass Left Ureter to Ileum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T174JB	1	Bypass Left Ureter to Bladder with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T174JC	1	Bypass Left Ureter to Ileocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T174JD	1	Bypass Left Ureter to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T174K6	1	Bypass Left Ureter to Right Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174K7	1	Bypass Left Ureter to Left Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174K8	1	Bypass Left Ureter to Colon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174K9	1	Bypass Left Ureter to Colocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174KA	1	Bypass Left Ureter to Ileum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174KB	1	Bypass Left Ureter to Bladder with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174KC	1	Bypass Left Ureter to Ileocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174KD	1	Bypass Left Ureter to Cutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T174Z6	1	Bypass Left Ureter to Right Ureter, Percutaneous Endoscopic Approach
+0T174Z7	1	Bypass Left Ureter to Left Ureter, Percutaneous Endoscopic Approach
+0T174Z8	1	Bypass Left Ureter to Colon, Percutaneous Endoscopic Approach
+0T174Z9	1	Bypass Left Ureter to Colocutaneous, Percutaneous Endoscopic Approach
+0T174ZA	1	Bypass Left Ureter to Ileum, Percutaneous Endoscopic Approach
+0T174ZB	1	Bypass Left Ureter to Bladder, Percutaneous Endoscopic Approach
+0T174ZC	1	Bypass Left Ureter to Ileocutaneous, Percutaneous Endoscopic Approach
+0T174ZD	1	Bypass Left Ureter to Cutaneous, Percutaneous Endoscopic Approach
+0T18076	1	Bypass Bilateral Ureters to Right Ureter with Autologous Tissue Substitute, Open Approach
+0T18077	1	Bypass Bilateral Ureters to Left Ureter with Autologous Tissue Substitute, Open Approach
+0T18078	1	Bypass Bilateral Ureters to Colon with Autologous Tissue Substitute, Open Approach
+0T18079	1	Bypass Bilateral Ureters to Colocutaneous with Autologous Tissue Substitute, Open Approach
+0T1807A	1	Bypass Bilateral Ureters to Ileum with Autologous Tissue Substitute, Open Approach
+0T1807B	1	Bypass Bilateral Ureters to Bladder with Autologous Tissue Substitute, Open Approach
+0T1807C	1	Bypass Bilateral Ureters to Ileocutaneous with Autologous Tissue Substitute, Open Approach
+0T1807D	1	Bypass Bilateral Ureters to Cutaneous with Autologous Tissue Substitute, Open Approach
+0T180J6	1	Bypass Bilateral Ureters to Right Ureter with Synthetic Substitute, Open Approach
+0T180J7	1	Bypass Bilateral Ureters to Left Ureter with Synthetic Substitute, Open Approach
+0T180J8	1	Bypass Bilateral Ureters to Colon with Synthetic Substitute, Open Approach
+0T180J9	1	Bypass Bilateral Ureters to Colocutaneous with Synthetic Substitute, Open Approach
+0T180JA	1	Bypass Bilateral Ureters to Ileum with Synthetic Substitute, Open Approach
+0T180JB	1	Bypass Bilateral Ureters to Bladder with Synthetic Substitute, Open Approach
+0T180JC	1	Bypass Bilateral Ureters to Ileocutaneous with Synthetic Substitute, Open Approach
+0T180JD	1	Bypass Bilateral Ureters to Cutaneous with Synthetic Substitute, Open Approach
+0T180K6	1	Bypass Bilateral Ureters to Right Ureter with Nonautologous Tissue Substitute, Open Approach
+0T180K7	1	Bypass Bilateral Ureters to Left Ureter with Nonautologous Tissue Substitute, Open Approach
+0T180K8	1	Bypass Bilateral Ureters to Colon with Nonautologous Tissue Substitute, Open Approach
+0T180K9	1	Bypass Bilateral Ureters to Colocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T180KA	1	Bypass Bilateral Ureters to Ileum with Nonautologous Tissue Substitute, Open Approach
+0T180KB	1	Bypass Bilateral Ureters to Bladder with Nonautologous Tissue Substitute, Open Approach
+0T180KC	1	Bypass Bilateral Ureters to Ileocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T180KD	1	Bypass Bilateral Ureters to Cutaneous with Nonautologous Tissue Substitute, Open Approach
+0T180Z6	1	Bypass Bilateral Ureters to Right Ureter, Open Approach
+0T180Z7	1	Bypass Bilateral Ureters to Left Ureter, Open Approach
+0T180Z8	1	Bypass Bilateral Ureters to Colon, Open Approach
+0T180Z9	1	Bypass Bilateral Ureters to Colocutaneous, Open Approach
+0T180ZA	1	Bypass Bilateral Ureters to Ileum, Open Approach
+0T180ZB	1	Bypass Bilateral Ureters to Bladder, Open Approach
+0T180ZC	1	Bypass Bilateral Ureters to Ileocutaneous, Open Approach
+0T180ZD	1	Bypass Bilateral Ureters to Cutaneous, Open Approach
+0T183JD	1	Bypass Bilateral Ureters to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0T18476	1	Bypass Bilateral Ureters to Right Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T18477	1	Bypass Bilateral Ureters to Left Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T18478	1	Bypass Bilateral Ureters to Colon with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T18479	1	Bypass Bilateral Ureters to Colocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1847A	1	Bypass Bilateral Ureters to Ileum with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1847B	1	Bypass Bilateral Ureters to Bladder with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1847C	1	Bypass Bilateral Ureters to Ileocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1847D	1	Bypass Bilateral Ureters to Cutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184J6	1	Bypass Bilateral Ureters to Right Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T184J7	1	Bypass Bilateral Ureters to Left Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T184J8	1	Bypass Bilateral Ureters to Colon with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T184J9	1	Bypass Bilateral Ureters to Colocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T184JA	1	Bypass Bilateral Ureters to Ileum with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T184JB	1	Bypass Bilateral Ureters to Bladder with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T184JC	1	Bypass Bilateral Ureters to Ileocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T184JD	1	Bypass Bilateral Ureters to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T184K6	1	Bypass Bilateral Ureters to Right Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184K7	1	Bypass Bilateral Ureters to Left Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184K8	1	Bypass Bilateral Ureters to Colon with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184K9	1	Bypass Bilateral Ureters to Colocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184KA	1	Bypass Bilateral Ureters to Ileum with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184KB	1	Bypass Bilateral Ureters to Bladder with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184KC	1	Bypass Bilateral Ureters to Ileocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184KD	1	Bypass Bilateral Ureters to Cutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T184Z6	1	Bypass Bilateral Ureters to Right Ureter, Percutaneous Endoscopic Approach
+0T184Z7	1	Bypass Bilateral Ureters to Left Ureter, Percutaneous Endoscopic Approach
+0T184Z8	1	Bypass Bilateral Ureters to Colon, Percutaneous Endoscopic Approach
+0T184Z9	1	Bypass Bilateral Ureters to Colocutaneous, Percutaneous Endoscopic Approach
+0T184ZA	1	Bypass Bilateral Ureters to Ileum, Percutaneous Endoscopic Approach
+0T184ZB	1	Bypass Bilateral Ureters to Bladder, Percutaneous Endoscopic Approach
+0T184ZC	1	Bypass Bilateral Ureters to Ileocutaneous, Percutaneous Endoscopic Approach
+0T184ZD	1	Bypass Bilateral Ureters to Cutaneous, Percutaneous Endoscopic Approach
+0T1B079	1	Bypass Bladder to Colocutaneous with Autologous Tissue Substitute, Open Approach
+0T1B07C	1	Bypass Bladder to Ileocutaneous with Autologous Tissue Substitute, Open Approach
+0T1B07D	1	Bypass Bladder to Cutaneous with Autologous Tissue Substitute, Open Approach
+0T1B0J9	1	Bypass Bladder to Colocutaneous with Synthetic Substitute, Open Approach
+0T1B0JC	1	Bypass Bladder to Ileocutaneous with Synthetic Substitute, Open Approach
+0T1B0JD	1	Bypass Bladder to Cutaneous with Synthetic Substitute, Open Approach
+0T1B0K9	1	Bypass Bladder to Colocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T1B0KC	1	Bypass Bladder to Ileocutaneous with Nonautologous Tissue Substitute, Open Approach
+0T1B0KD	1	Bypass Bladder to Cutaneous with Nonautologous Tissue Substitute, Open Approach
+0T1B0Z9	1	Bypass Bladder to Colocutaneous, Open Approach
+0T1B0ZC	1	Bypass Bladder to Ileocutaneous, Open Approach
+0T1B0ZD	1	Bypass Bladder to Cutaneous, Open Approach
+0T1B3JD	1	Bypass Bladder to Cutaneous with Synthetic Substitute, Percutaneous Approach
+0T1B479	1	Bypass Bladder to Colocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1B47C	1	Bypass Bladder to Ileocutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1B47D	1	Bypass Bladder to Cutaneous with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1B4J9	1	Bypass Bladder to Colocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T1B4JC	1	Bypass Bladder to Ileocutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T1B4JD	1	Bypass Bladder to Cutaneous with Synthetic Substitute, Percutaneous Endoscopic Approach
+0T1B4K9	1	Bypass Bladder to Colocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1B4KC	1	Bypass Bladder to Ileocutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1B4KD	1	Bypass Bladder to Cutaneous with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0T1B4Z9	1	Bypass Bladder to Colocutaneous, Percutaneous Endoscopic Approach
+0T1B4ZC	1	Bypass Bladder to Ileocutaneous, Percutaneous Endoscopic Approach
+0T1B4ZD	1	Bypass Bladder to Cutaneous, Percutaneous Endoscopic Approach
+0T2	0	Urinary System, Change
+0T25X0Z	1	Change Drainage Device in Kidney, External Approach
+0T25XYZ	1	Change Other Device in Kidney, External Approach
+0T29X0Z	1	Change Drainage Device in Ureter, External Approach
+0T29XYZ	1	Change Other Device in Ureter, External Approach
+0T2BX0Z	1	Change Drainage Device in Bladder, External Approach
+0T2BXYZ	1	Change Other Device in Bladder, External Approach
+0T2DX0Z	1	Change Drainage Device in Urethra, External Approach
+0T2DXYZ	1	Change Other Device in Urethra, External Approach
+0T5	0	Urinary System, Destruction
+0T500ZZ	1	Destruction of Right Kidney, Open Approach
+0T503ZZ	1	Destruction of Right Kidney, Percutaneous Approach
+0T504ZZ	1	Destruction of Right Kidney, Percutaneous Endoscopic Approach
+0T507ZZ	1	Destruction of Right Kidney, Via Natural or Artificial Opening
+0T508ZZ	1	Destruction of Right Kidney, Via Natural or Artificial Opening Endoscopic
+0T510ZZ	1	Destruction of Left Kidney, Open Approach
+0T513ZZ	1	Destruction of Left Kidney, Percutaneous Approach
+0T514ZZ	1	Destruction of Left Kidney, Percutaneous Endoscopic Approach
+0T517ZZ	1	Destruction of Left Kidney, Via Natural or Artificial Opening
+0T518ZZ	1	Destruction of Left Kidney, Via Natural or Artificial Opening Endoscopic
+0T530ZZ	1	Destruction of Right Kidney Pelvis, Open Approach
+0T533ZZ	1	Destruction of Right Kidney Pelvis, Percutaneous Approach
+0T534ZZ	1	Destruction of Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0T537ZZ	1	Destruction of Right Kidney Pelvis, Via Natural or Artificial Opening
+0T538ZZ	1	Destruction of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0T540ZZ	1	Destruction of Left Kidney Pelvis, Open Approach
+0T543ZZ	1	Destruction of Left Kidney Pelvis, Percutaneous Approach
+0T544ZZ	1	Destruction of Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0T547ZZ	1	Destruction of Left Kidney Pelvis, Via Natural or Artificial Opening
+0T548ZZ	1	Destruction of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0T560ZZ	1	Destruction of Right Ureter, Open Approach
+0T563ZZ	1	Destruction of Right Ureter, Percutaneous Approach
+0T564ZZ	1	Destruction of Right Ureter, Percutaneous Endoscopic Approach
+0T567ZZ	1	Destruction of Right Ureter, Via Natural or Artificial Opening
+0T568ZZ	1	Destruction of Right Ureter, Via Natural or Artificial Opening Endoscopic
+0T570ZZ	1	Destruction of Left Ureter, Open Approach
+0T573ZZ	1	Destruction of Left Ureter, Percutaneous Approach
+0T574ZZ	1	Destruction of Left Ureter, Percutaneous Endoscopic Approach
+0T577ZZ	1	Destruction of Left Ureter, Via Natural or Artificial Opening
+0T578ZZ	1	Destruction of Left Ureter, Via Natural or Artificial Opening Endoscopic
+0T5B0ZZ	1	Destruction of Bladder, Open Approach
+0T5B3ZZ	1	Destruction of Bladder, Percutaneous Approach
+0T5B4ZZ	1	Destruction of Bladder, Percutaneous Endoscopic Approach
+0T5B7ZZ	1	Destruction of Bladder, Via Natural or Artificial Opening
+0T5B8ZZ	1	Destruction of Bladder, Via Natural or Artificial Opening Endoscopic
+0T5C0ZZ	1	Destruction of Bladder Neck, Open Approach
+0T5C3ZZ	1	Destruction of Bladder Neck, Percutaneous Approach
+0T5C4ZZ	1	Destruction of Bladder Neck, Percutaneous Endoscopic Approach
+0T5C7ZZ	1	Destruction of Bladder Neck, Via Natural or Artificial Opening
+0T5C8ZZ	1	Destruction of Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0T5D0ZZ	1	Destruction of Urethra, Open Approach
+0T5D3ZZ	1	Destruction of Urethra, Percutaneous Approach
+0T5D4ZZ	1	Destruction of Urethra, Percutaneous Endoscopic Approach
+0T5D7ZZ	1	Destruction of Urethra, Via Natural or Artificial Opening
+0T5D8ZZ	1	Destruction of Urethra, Via Natural or Artificial Opening Endoscopic
+0T5DXZZ	1	Destruction of Urethra, External Approach
+0T7	0	Urinary System, Dilation
+0T730DZ	1	Dilation of Right Kidney Pelvis with Intraluminal Device, Open Approach
+0T730ZZ	1	Dilation of Right Kidney Pelvis, Open Approach
+0T733DZ	1	Dilation of Right Kidney Pelvis with Intraluminal Device, Percutaneous Approach
+0T733ZZ	1	Dilation of Right Kidney Pelvis, Percutaneous Approach
+0T734DZ	1	Dilation of Right Kidney Pelvis with Intraluminal Device, Percutaneous Endoscopic Approach
+0T734ZZ	1	Dilation of Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0T737DZ	1	Dilation of Right Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening
+0T737ZZ	1	Dilation of Right Kidney Pelvis, Via Natural or Artificial Opening
+0T738DZ	1	Dilation of Right Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0T738ZZ	1	Dilation of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0T740DZ	1	Dilation of Left Kidney Pelvis with Intraluminal Device, Open Approach
+0T740ZZ	1	Dilation of Left Kidney Pelvis, Open Approach
+0T743DZ	1	Dilation of Left Kidney Pelvis with Intraluminal Device, Percutaneous Approach
+0T743ZZ	1	Dilation of Left Kidney Pelvis, Percutaneous Approach
+0T744DZ	1	Dilation of Left Kidney Pelvis with Intraluminal Device, Percutaneous Endoscopic Approach
+0T744ZZ	1	Dilation of Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0T747DZ	1	Dilation of Left Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening
+0T747ZZ	1	Dilation of Left Kidney Pelvis, Via Natural or Artificial Opening
+0T748DZ	1	Dilation of Left Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0T748ZZ	1	Dilation of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0T760DZ	1	Dilation of Right Ureter with Intraluminal Device, Open Approach
+0T760ZZ	1	Dilation of Right Ureter, Open Approach
+0T763DZ	1	Dilation of Right Ureter with Intraluminal Device, Percutaneous Approach
+0T763ZZ	1	Dilation of Right Ureter, Percutaneous Approach
+0T764DZ	1	Dilation of Right Ureter with Intraluminal Device, Percutaneous Endoscopic Approach
+0T764ZZ	1	Dilation of Right Ureter, Percutaneous Endoscopic Approach
+0T767DZ	1	Dilation of Right Ureter with Intraluminal Device, Via Natural or Artificial Opening
+0T767ZZ	1	Dilation of Right Ureter, Via Natural or Artificial Opening
+0T768DZ	1	Dilation of Right Ureter with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0T768ZZ	1	Dilation of Right Ureter, Via Natural or Artificial Opening Endoscopic
+0T770DZ	1	Dilation of Left Ureter with Intraluminal Device, Open Approach
+0T770ZZ	1	Dilation of Left Ureter, Open Approach
+0T773DZ	1	Dilation of Left Ureter with Intraluminal Device, Percutaneous Approach
+0T773ZZ	1	Dilation of Left Ureter, Percutaneous Approach
+0T774DZ	1	Dilation of Left Ureter with Intraluminal Device, Percutaneous Endoscopic Approach
+0T774ZZ	1	Dilation of Left Ureter, Percutaneous Endoscopic Approach
+0T777DZ	1	Dilation of Left Ureter with Intraluminal Device, Via Natural or Artificial Opening
+0T777ZZ	1	Dilation of Left Ureter, Via Natural or Artificial Opening
+0T778DZ	1	Dilation of Left Ureter with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0T778ZZ	1	Dilation of Left Ureter, Via Natural or Artificial Opening Endoscopic
+0T780DZ	1	Dilation of Bilateral Ureters with Intraluminal Device, Open Approach
+0T780ZZ	1	Dilation of Bilateral Ureters, Open Approach
+0T783DZ	1	Dilation of Bilateral Ureters with Intraluminal Device, Percutaneous Approach
+0T783ZZ	1	Dilation of Bilateral Ureters, Percutaneous Approach
+0T784DZ	1	Dilation of Bilateral Ureters with Intraluminal Device, Percutaneous Endoscopic Approach
+0T784ZZ	1	Dilation of Bilateral Ureters, Percutaneous Endoscopic Approach
+0T787DZ	1	Dilation of Bilateral Ureters with Intraluminal Device, Via Natural or Artificial Opening
+0T787ZZ	1	Dilation of Bilateral Ureters, Via Natural or Artificial Opening
+0T788DZ	1	Dilation of Bilateral Ureters with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0T788ZZ	1	Dilation of Bilateral Ureters, Via Natural or Artificial Opening Endoscopic
+0T7B0DZ	1	Dilation of Bladder with Intraluminal Device, Open Approach
+0T7B0ZZ	1	Dilation of Bladder, Open Approach
+0T7B3DZ	1	Dilation of Bladder with Intraluminal Device, Percutaneous Approach
+0T7B3ZZ	1	Dilation of Bladder, Percutaneous Approach
+0T7B4DZ	1	Dilation of Bladder with Intraluminal Device, Percutaneous Endoscopic Approach
+0T7B4ZZ	1	Dilation of Bladder, Percutaneous Endoscopic Approach
+0T7B7DZ	1	Dilation of Bladder with Intraluminal Device, Via Natural or Artificial Opening
+0T7B7ZZ	1	Dilation of Bladder, Via Natural or Artificial Opening
+0T7B8DZ	1	Dilation of Bladder with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0T7B8ZZ	1	Dilation of Bladder, Via Natural or Artificial Opening Endoscopic
+0T7C0DZ	1	Dilation of Bladder Neck with Intraluminal Device, Open Approach
+0T7C0ZZ	1	Dilation of Bladder Neck, Open Approach
+0T7C3DZ	1	Dilation of Bladder Neck with Intraluminal Device, Percutaneous Approach
+0T7C3ZZ	1	Dilation of Bladder Neck, Percutaneous Approach
+0T7C4DZ	1	Dilation of Bladder Neck with Intraluminal Device, Percutaneous Endoscopic Approach
+0T7C4ZZ	1	Dilation of Bladder Neck, Percutaneous Endoscopic Approach
+0T7C7DZ	1	Dilation of Bladder Neck with Intraluminal Device, Via Natural or Artificial Opening
+0T7C7ZZ	1	Dilation of Bladder Neck, Via Natural or Artificial Opening
+0T7C8DZ	1	Dilation of Bladder Neck with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0T7C8ZZ	1	Dilation of Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0T7D0DZ	1	Dilation of Urethra with Intraluminal Device, Open Approach
+0T7D0ZZ	1	Dilation of Urethra, Open Approach
+0T7D3DZ	1	Dilation of Urethra with Intraluminal Device, Percutaneous Approach
+0T7D3ZZ	1	Dilation of Urethra, Percutaneous Approach
+0T7D4DZ	1	Dilation of Urethra with Intraluminal Device, Percutaneous Endoscopic Approach
+0T7D4ZZ	1	Dilation of Urethra, Percutaneous Endoscopic Approach
+0T7D7DZ	1	Dilation of Urethra with Intraluminal Device, Via Natural or Artificial Opening
+0T7D7ZZ	1	Dilation of Urethra, Via Natural or Artificial Opening
+0T7D8DZ	1	Dilation of Urethra with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0T7D8Z1	1	Dilation of Urethra using Drug-Coated Balloon, Via Natural or Artificial Opening Endoscopic
+0T7D8ZZ	1	Dilation of Urethra, Via Natural or Artificial Opening Endoscopic
+0T8	0	Urinary System, Division
+0T820ZZ	1	Division of Bilateral Kidneys, Open Approach
+0T823ZZ	1	Division of Bilateral Kidneys, Percutaneous Approach
+0T824ZZ	1	Division of Bilateral Kidneys, Percutaneous Endoscopic Approach
+0T8C0ZZ	1	Division of Bladder Neck, Open Approach
+0T8C3ZZ	1	Division of Bladder Neck, Percutaneous Approach
+0T8C4ZZ	1	Division of Bladder Neck, Percutaneous Endoscopic Approach
+0T9	0	Urinary System, Drainage
+0T9000Z	1	Drainage of Right Kidney with Drainage Device, Open Approach
+0T900ZX	1	Drainage of Right Kidney, Open Approach, Diagnostic
+0T900ZZ	1	Drainage of Right Kidney, Open Approach
+0T9030Z	1	Drainage of Right Kidney with Drainage Device, Percutaneous Approach
+0T903ZX	1	Drainage of Right Kidney, Percutaneous Approach, Diagnostic
+0T903ZZ	1	Drainage of Right Kidney, Percutaneous Approach
+0T9040Z	1	Drainage of Right Kidney with Drainage Device, Percutaneous Endoscopic Approach
+0T904ZX	1	Drainage of Right Kidney, Percutaneous Endoscopic Approach, Diagnostic
+0T904ZZ	1	Drainage of Right Kidney, Percutaneous Endoscopic Approach
+0T9070Z	1	Drainage of Right Kidney with Drainage Device, Via Natural or Artificial Opening
+0T907ZX	1	Drainage of Right Kidney, Via Natural or Artificial Opening, Diagnostic
+0T907ZZ	1	Drainage of Right Kidney, Via Natural or Artificial Opening
+0T9080Z	1	Drainage of Right Kidney with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T908ZX	1	Drainage of Right Kidney, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T908ZZ	1	Drainage of Right Kidney, Via Natural or Artificial Opening Endoscopic
+0T9100Z	1	Drainage of Left Kidney with Drainage Device, Open Approach
+0T910ZX	1	Drainage of Left Kidney, Open Approach, Diagnostic
+0T910ZZ	1	Drainage of Left Kidney, Open Approach
+0T9130Z	1	Drainage of Left Kidney with Drainage Device, Percutaneous Approach
+0T913ZX	1	Drainage of Left Kidney, Percutaneous Approach, Diagnostic
+0T913ZZ	1	Drainage of Left Kidney, Percutaneous Approach
+0T9140Z	1	Drainage of Left Kidney with Drainage Device, Percutaneous Endoscopic Approach
+0T914ZX	1	Drainage of Left Kidney, Percutaneous Endoscopic Approach, Diagnostic
+0T914ZZ	1	Drainage of Left Kidney, Percutaneous Endoscopic Approach
+0T9170Z	1	Drainage of Left Kidney with Drainage Device, Via Natural or Artificial Opening
+0T917ZX	1	Drainage of Left Kidney, Via Natural or Artificial Opening, Diagnostic
+0T917ZZ	1	Drainage of Left Kidney, Via Natural or Artificial Opening
+0T9180Z	1	Drainage of Left Kidney with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T918ZX	1	Drainage of Left Kidney, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T918ZZ	1	Drainage of Left Kidney, Via Natural or Artificial Opening Endoscopic
+0T9300Z	1	Drainage of Right Kidney Pelvis with Drainage Device, Open Approach
+0T930ZX	1	Drainage of Right Kidney Pelvis, Open Approach, Diagnostic
+0T930ZZ	1	Drainage of Right Kidney Pelvis, Open Approach
+0T9330Z	1	Drainage of Right Kidney Pelvis with Drainage Device, Percutaneous Approach
+0T933ZX	1	Drainage of Right Kidney Pelvis, Percutaneous Approach, Diagnostic
+0T933ZZ	1	Drainage of Right Kidney Pelvis, Percutaneous Approach
+0T9340Z	1	Drainage of Right Kidney Pelvis with Drainage Device, Percutaneous Endoscopic Approach
+0T934ZX	1	Drainage of Right Kidney Pelvis, Percutaneous Endoscopic Approach, Diagnostic
+0T934ZZ	1	Drainage of Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0T9370Z	1	Drainage of Right Kidney Pelvis with Drainage Device, Via Natural or Artificial Opening
+0T937ZX	1	Drainage of Right Kidney Pelvis, Via Natural or Artificial Opening, Diagnostic
+0T937ZZ	1	Drainage of Right Kidney Pelvis, Via Natural or Artificial Opening
+0T9380Z	1	Drainage of Right Kidney Pelvis with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T938ZX	1	Drainage of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T938ZZ	1	Drainage of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0T9400Z	1	Drainage of Left Kidney Pelvis with Drainage Device, Open Approach
+0T940ZX	1	Drainage of Left Kidney Pelvis, Open Approach, Diagnostic
+0T940ZZ	1	Drainage of Left Kidney Pelvis, Open Approach
+0T9430Z	1	Drainage of Left Kidney Pelvis with Drainage Device, Percutaneous Approach
+0T943ZX	1	Drainage of Left Kidney Pelvis, Percutaneous Approach, Diagnostic
+0T943ZZ	1	Drainage of Left Kidney Pelvis, Percutaneous Approach
+0T9440Z	1	Drainage of Left Kidney Pelvis with Drainage Device, Percutaneous Endoscopic Approach
+0T944ZX	1	Drainage of Left Kidney Pelvis, Percutaneous Endoscopic Approach, Diagnostic
+0T944ZZ	1	Drainage of Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0T9470Z	1	Drainage of Left Kidney Pelvis with Drainage Device, Via Natural or Artificial Opening
+0T947ZX	1	Drainage of Left Kidney Pelvis, Via Natural or Artificial Opening, Diagnostic
+0T947ZZ	1	Drainage of Left Kidney Pelvis, Via Natural or Artificial Opening
+0T9480Z	1	Drainage of Left Kidney Pelvis with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T948ZX	1	Drainage of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T948ZZ	1	Drainage of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0T9600Z	1	Drainage of Right Ureter with Drainage Device, Open Approach
+0T960ZX	1	Drainage of Right Ureter, Open Approach, Diagnostic
+0T960ZZ	1	Drainage of Right Ureter, Open Approach
+0T9630Z	1	Drainage of Right Ureter with Drainage Device, Percutaneous Approach
+0T963ZX	1	Drainage of Right Ureter, Percutaneous Approach, Diagnostic
+0T963ZZ	1	Drainage of Right Ureter, Percutaneous Approach
+0T9640Z	1	Drainage of Right Ureter with Drainage Device, Percutaneous Endoscopic Approach
+0T964ZX	1	Drainage of Right Ureter, Percutaneous Endoscopic Approach, Diagnostic
+0T964ZZ	1	Drainage of Right Ureter, Percutaneous Endoscopic Approach
+0T9670Z	1	Drainage of Right Ureter with Drainage Device, Via Natural or Artificial Opening
+0T967ZX	1	Drainage of Right Ureter, Via Natural or Artificial Opening, Diagnostic
+0T967ZZ	1	Drainage of Right Ureter, Via Natural or Artificial Opening
+0T9680Z	1	Drainage of Right Ureter with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T968ZX	1	Drainage of Right Ureter, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T968ZZ	1	Drainage of Right Ureter, Via Natural or Artificial Opening Endoscopic
+0T9700Z	1	Drainage of Left Ureter with Drainage Device, Open Approach
+0T970ZX	1	Drainage of Left Ureter, Open Approach, Diagnostic
+0T970ZZ	1	Drainage of Left Ureter, Open Approach
+0T9730Z	1	Drainage of Left Ureter with Drainage Device, Percutaneous Approach
+0T973ZX	1	Drainage of Left Ureter, Percutaneous Approach, Diagnostic
+0T973ZZ	1	Drainage of Left Ureter, Percutaneous Approach
+0T9740Z	1	Drainage of Left Ureter with Drainage Device, Percutaneous Endoscopic Approach
+0T974ZX	1	Drainage of Left Ureter, Percutaneous Endoscopic Approach, Diagnostic
+0T974ZZ	1	Drainage of Left Ureter, Percutaneous Endoscopic Approach
+0T9770Z	1	Drainage of Left Ureter with Drainage Device, Via Natural or Artificial Opening
+0T977ZX	1	Drainage of Left Ureter, Via Natural or Artificial Opening, Diagnostic
+0T977ZZ	1	Drainage of Left Ureter, Via Natural or Artificial Opening
+0T9780Z	1	Drainage of Left Ureter with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T978ZX	1	Drainage of Left Ureter, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T978ZZ	1	Drainage of Left Ureter, Via Natural or Artificial Opening Endoscopic
+0T9800Z	1	Drainage of Bilateral Ureters with Drainage Device, Open Approach
+0T980ZX	1	Drainage of Bilateral Ureters, Open Approach, Diagnostic
+0T980ZZ	1	Drainage of Bilateral Ureters, Open Approach
+0T9830Z	1	Drainage of Bilateral Ureters with Drainage Device, Percutaneous Approach
+0T983ZX	1	Drainage of Bilateral Ureters, Percutaneous Approach, Diagnostic
+0T983ZZ	1	Drainage of Bilateral Ureters, Percutaneous Approach
+0T9840Z	1	Drainage of Bilateral Ureters with Drainage Device, Percutaneous Endoscopic Approach
+0T984ZX	1	Drainage of Bilateral Ureters, Percutaneous Endoscopic Approach, Diagnostic
+0T984ZZ	1	Drainage of Bilateral Ureters, Percutaneous Endoscopic Approach
+0T9870Z	1	Drainage of Bilateral Ureters with Drainage Device, Via Natural or Artificial Opening
+0T987ZX	1	Drainage of Bilateral Ureters, Via Natural or Artificial Opening, Diagnostic
+0T987ZZ	1	Drainage of Bilateral Ureters, Via Natural or Artificial Opening
+0T9880Z	1	Drainage of Bilateral Ureters with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T988ZX	1	Drainage of Bilateral Ureters, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T988ZZ	1	Drainage of Bilateral Ureters, Via Natural or Artificial Opening Endoscopic
+0T9B00Z	1	Drainage of Bladder with Drainage Device, Open Approach
+0T9B0ZX	1	Drainage of Bladder, Open Approach, Diagnostic
+0T9B0ZZ	1	Drainage of Bladder, Open Approach
+0T9B30Z	1	Drainage of Bladder with Drainage Device, Percutaneous Approach
+0T9B3ZX	1	Drainage of Bladder, Percutaneous Approach, Diagnostic
+0T9B3ZZ	1	Drainage of Bladder, Percutaneous Approach
+0T9B40Z	1	Drainage of Bladder with Drainage Device, Percutaneous Endoscopic Approach
+0T9B4ZX	1	Drainage of Bladder, Percutaneous Endoscopic Approach, Diagnostic
+0T9B4ZZ	1	Drainage of Bladder, Percutaneous Endoscopic Approach
+0T9B70Z	1	Drainage of Bladder with Drainage Device, Via Natural or Artificial Opening
+0T9B7ZX	1	Drainage of Bladder, Via Natural or Artificial Opening, Diagnostic
+0T9B7ZZ	1	Drainage of Bladder, Via Natural or Artificial Opening
+0T9B80Z	1	Drainage of Bladder with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T9B8ZX	1	Drainage of Bladder, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T9B8ZZ	1	Drainage of Bladder, Via Natural or Artificial Opening Endoscopic
+0T9C00Z	1	Drainage of Bladder Neck with Drainage Device, Open Approach
+0T9C0ZX	1	Drainage of Bladder Neck, Open Approach, Diagnostic
+0T9C0ZZ	1	Drainage of Bladder Neck, Open Approach
+0T9C30Z	1	Drainage of Bladder Neck with Drainage Device, Percutaneous Approach
+0T9C3ZX	1	Drainage of Bladder Neck, Percutaneous Approach, Diagnostic
+0T9C3ZZ	1	Drainage of Bladder Neck, Percutaneous Approach
+0T9C40Z	1	Drainage of Bladder Neck with Drainage Device, Percutaneous Endoscopic Approach
+0T9C4ZX	1	Drainage of Bladder Neck, Percutaneous Endoscopic Approach, Diagnostic
+0T9C4ZZ	1	Drainage of Bladder Neck, Percutaneous Endoscopic Approach
+0T9C70Z	1	Drainage of Bladder Neck with Drainage Device, Via Natural or Artificial Opening
+0T9C7ZX	1	Drainage of Bladder Neck, Via Natural or Artificial Opening, Diagnostic
+0T9C7ZZ	1	Drainage of Bladder Neck, Via Natural or Artificial Opening
+0T9C80Z	1	Drainage of Bladder Neck with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T9C8ZX	1	Drainage of Bladder Neck, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T9C8ZZ	1	Drainage of Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0T9D00Z	1	Drainage of Urethra with Drainage Device, Open Approach
+0T9D0ZX	1	Drainage of Urethra, Open Approach, Diagnostic
+0T9D0ZZ	1	Drainage of Urethra, Open Approach
+0T9D30Z	1	Drainage of Urethra with Drainage Device, Percutaneous Approach
+0T9D3ZX	1	Drainage of Urethra, Percutaneous Approach, Diagnostic
+0T9D3ZZ	1	Drainage of Urethra, Percutaneous Approach
+0T9D40Z	1	Drainage of Urethra with Drainage Device, Percutaneous Endoscopic Approach
+0T9D4ZX	1	Drainage of Urethra, Percutaneous Endoscopic Approach, Diagnostic
+0T9D4ZZ	1	Drainage of Urethra, Percutaneous Endoscopic Approach
+0T9D70Z	1	Drainage of Urethra with Drainage Device, Via Natural or Artificial Opening
+0T9D7ZX	1	Drainage of Urethra, Via Natural or Artificial Opening, Diagnostic
+0T9D7ZZ	1	Drainage of Urethra, Via Natural or Artificial Opening
+0T9D80Z	1	Drainage of Urethra with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0T9D8ZX	1	Drainage of Urethra, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0T9D8ZZ	1	Drainage of Urethra, Via Natural or Artificial Opening Endoscopic
+0T9DX0Z	1	Drainage of Urethra with Drainage Device, External Approach
+0T9DXZX	1	Drainage of Urethra, External Approach, Diagnostic
+0T9DXZZ	1	Drainage of Urethra, External Approach
+0TB	0	Urinary System, Excision
+0TB00ZX	1	Excision of Right Kidney, Open Approach, Diagnostic
+0TB00ZZ	1	Excision of Right Kidney, Open Approach
+0TB03ZX	1	Excision of Right Kidney, Percutaneous Approach, Diagnostic
+0TB03ZZ	1	Excision of Right Kidney, Percutaneous Approach
+0TB04ZX	1	Excision of Right Kidney, Percutaneous Endoscopic Approach, Diagnostic
+0TB04ZZ	1	Excision of Right Kidney, Percutaneous Endoscopic Approach
+0TB07ZX	1	Excision of Right Kidney, Via Natural or Artificial Opening, Diagnostic
+0TB07ZZ	1	Excision of Right Kidney, Via Natural or Artificial Opening
+0TB08ZX	1	Excision of Right Kidney, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TB08ZZ	1	Excision of Right Kidney, Via Natural or Artificial Opening Endoscopic
+0TB10ZX	1	Excision of Left Kidney, Open Approach, Diagnostic
+0TB10ZZ	1	Excision of Left Kidney, Open Approach
+0TB13ZX	1	Excision of Left Kidney, Percutaneous Approach, Diagnostic
+0TB13ZZ	1	Excision of Left Kidney, Percutaneous Approach
+0TB14ZX	1	Excision of Left Kidney, Percutaneous Endoscopic Approach, Diagnostic
+0TB14ZZ	1	Excision of Left Kidney, Percutaneous Endoscopic Approach
+0TB17ZX	1	Excision of Left Kidney, Via Natural or Artificial Opening, Diagnostic
+0TB17ZZ	1	Excision of Left Kidney, Via Natural or Artificial Opening
+0TB18ZX	1	Excision of Left Kidney, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TB18ZZ	1	Excision of Left Kidney, Via Natural or Artificial Opening Endoscopic
+0TB30ZX	1	Excision of Right Kidney Pelvis, Open Approach, Diagnostic
+0TB30ZZ	1	Excision of Right Kidney Pelvis, Open Approach
+0TB33ZX	1	Excision of Right Kidney Pelvis, Percutaneous Approach, Diagnostic
+0TB33ZZ	1	Excision of Right Kidney Pelvis, Percutaneous Approach
+0TB34ZX	1	Excision of Right Kidney Pelvis, Percutaneous Endoscopic Approach, Diagnostic
+0TB34ZZ	1	Excision of Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TB37ZX	1	Excision of Right Kidney Pelvis, Via Natural or Artificial Opening, Diagnostic
+0TB37ZZ	1	Excision of Right Kidney Pelvis, Via Natural or Artificial Opening
+0TB38ZX	1	Excision of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TB38ZZ	1	Excision of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TB40ZX	1	Excision of Left Kidney Pelvis, Open Approach, Diagnostic
+0TB40ZZ	1	Excision of Left Kidney Pelvis, Open Approach
+0TB43ZX	1	Excision of Left Kidney Pelvis, Percutaneous Approach, Diagnostic
+0TB43ZZ	1	Excision of Left Kidney Pelvis, Percutaneous Approach
+0TB44ZX	1	Excision of Left Kidney Pelvis, Percutaneous Endoscopic Approach, Diagnostic
+0TB44ZZ	1	Excision of Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TB47ZX	1	Excision of Left Kidney Pelvis, Via Natural or Artificial Opening, Diagnostic
+0TB47ZZ	1	Excision of Left Kidney Pelvis, Via Natural or Artificial Opening
+0TB48ZX	1	Excision of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TB48ZZ	1	Excision of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TB60ZX	1	Excision of Right Ureter, Open Approach, Diagnostic
+0TB60ZZ	1	Excision of Right Ureter, Open Approach
+0TB63ZX	1	Excision of Right Ureter, Percutaneous Approach, Diagnostic
+0TB63ZZ	1	Excision of Right Ureter, Percutaneous Approach
+0TB64ZX	1	Excision of Right Ureter, Percutaneous Endoscopic Approach, Diagnostic
+0TB64ZZ	1	Excision of Right Ureter, Percutaneous Endoscopic Approach
+0TB67ZX	1	Excision of Right Ureter, Via Natural or Artificial Opening, Diagnostic
+0TB67ZZ	1	Excision of Right Ureter, Via Natural or Artificial Opening
+0TB68ZX	1	Excision of Right Ureter, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TB68ZZ	1	Excision of Right Ureter, Via Natural or Artificial Opening Endoscopic
+0TB70ZX	1	Excision of Left Ureter, Open Approach, Diagnostic
+0TB70ZZ	1	Excision of Left Ureter, Open Approach
+0TB73ZX	1	Excision of Left Ureter, Percutaneous Approach, Diagnostic
+0TB73ZZ	1	Excision of Left Ureter, Percutaneous Approach
+0TB74ZX	1	Excision of Left Ureter, Percutaneous Endoscopic Approach, Diagnostic
+0TB74ZZ	1	Excision of Left Ureter, Percutaneous Endoscopic Approach
+0TB77ZX	1	Excision of Left Ureter, Via Natural or Artificial Opening, Diagnostic
+0TB77ZZ	1	Excision of Left Ureter, Via Natural or Artificial Opening
+0TB78ZX	1	Excision of Left Ureter, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TB78ZZ	1	Excision of Left Ureter, Via Natural or Artificial Opening Endoscopic
+0TBB0ZX	1	Excision of Bladder, Open Approach, Diagnostic
+0TBB0ZZ	1	Excision of Bladder, Open Approach
+0TBB3ZX	1	Excision of Bladder, Percutaneous Approach, Diagnostic
+0TBB3ZZ	1	Excision of Bladder, Percutaneous Approach
+0TBB4ZX	1	Excision of Bladder, Percutaneous Endoscopic Approach, Diagnostic
+0TBB4ZZ	1	Excision of Bladder, Percutaneous Endoscopic Approach
+0TBB7ZX	1	Excision of Bladder, Via Natural or Artificial Opening, Diagnostic
+0TBB7ZZ	1	Excision of Bladder, Via Natural or Artificial Opening
+0TBB8ZX	1	Excision of Bladder, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TBB8ZZ	1	Excision of Bladder, Via Natural or Artificial Opening Endoscopic
+0TBC0ZX	1	Excision of Bladder Neck, Open Approach, Diagnostic
+0TBC0ZZ	1	Excision of Bladder Neck, Open Approach
+0TBC3ZX	1	Excision of Bladder Neck, Percutaneous Approach, Diagnostic
+0TBC3ZZ	1	Excision of Bladder Neck, Percutaneous Approach
+0TBC4ZX	1	Excision of Bladder Neck, Percutaneous Endoscopic Approach, Diagnostic
+0TBC4ZZ	1	Excision of Bladder Neck, Percutaneous Endoscopic Approach
+0TBC7ZX	1	Excision of Bladder Neck, Via Natural or Artificial Opening, Diagnostic
+0TBC7ZZ	1	Excision of Bladder Neck, Via Natural or Artificial Opening
+0TBC8ZX	1	Excision of Bladder Neck, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TBC8ZZ	1	Excision of Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0TBD0ZX	1	Excision of Urethra, Open Approach, Diagnostic
+0TBD0ZZ	1	Excision of Urethra, Open Approach
+0TBD3ZX	1	Excision of Urethra, Percutaneous Approach, Diagnostic
+0TBD3ZZ	1	Excision of Urethra, Percutaneous Approach
+0TBD4ZX	1	Excision of Urethra, Percutaneous Endoscopic Approach, Diagnostic
+0TBD4ZZ	1	Excision of Urethra, Percutaneous Endoscopic Approach
+0TBD7ZX	1	Excision of Urethra, Via Natural or Artificial Opening, Diagnostic
+0TBD7ZZ	1	Excision of Urethra, Via Natural or Artificial Opening
+0TBD8ZX	1	Excision of Urethra, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0TBD8ZZ	1	Excision of Urethra, Via Natural or Artificial Opening Endoscopic
+0TBDXZX	1	Excision of Urethra, External Approach, Diagnostic
+0TBDXZZ	1	Excision of Urethra, External Approach
+0TC	0	Urinary System, Extirpation
+0TC00ZZ	1	Extirpation of Matter from Right Kidney, Open Approach
+0TC03ZZ	1	Extirpation of Matter from Right Kidney, Percutaneous Approach
+0TC04ZZ	1	Extirpation of Matter from Right Kidney, Percutaneous Endoscopic Approach
+0TC07ZZ	1	Extirpation of Matter from Right Kidney, Via Natural or Artificial Opening
+0TC08ZZ	1	Extirpation of Matter from Right Kidney, Via Natural or Artificial Opening Endoscopic
+0TC10ZZ	1	Extirpation of Matter from Left Kidney, Open Approach
+0TC13ZZ	1	Extirpation of Matter from Left Kidney, Percutaneous Approach
+0TC14ZZ	1	Extirpation of Matter from Left Kidney, Percutaneous Endoscopic Approach
+0TC17ZZ	1	Extirpation of Matter from Left Kidney, Via Natural or Artificial Opening
+0TC18ZZ	1	Extirpation of Matter from Left Kidney, Via Natural or Artificial Opening Endoscopic
+0TC30ZZ	1	Extirpation of Matter from Right Kidney Pelvis, Open Approach
+0TC33ZZ	1	Extirpation of Matter from Right Kidney Pelvis, Percutaneous Approach
+0TC34ZZ	1	Extirpation of Matter from Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TC37ZZ	1	Extirpation of Matter from Right Kidney Pelvis, Via Natural or Artificial Opening
+0TC38ZZ	1	Extirpation of Matter from Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TC40ZZ	1	Extirpation of Matter from Left Kidney Pelvis, Open Approach
+0TC43ZZ	1	Extirpation of Matter from Left Kidney Pelvis, Percutaneous Approach
+0TC44ZZ	1	Extirpation of Matter from Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TC47ZZ	1	Extirpation of Matter from Left Kidney Pelvis, Via Natural or Artificial Opening
+0TC48ZZ	1	Extirpation of Matter from Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TC60ZZ	1	Extirpation of Matter from Right Ureter, Open Approach
+0TC63ZZ	1	Extirpation of Matter from Right Ureter, Percutaneous Approach
+0TC64ZZ	1	Extirpation of Matter from Right Ureter, Percutaneous Endoscopic Approach
+0TC67ZZ	1	Extirpation of Matter from Right Ureter, Via Natural or Artificial Opening
+0TC68ZZ	1	Extirpation of Matter from Right Ureter, Via Natural or Artificial Opening Endoscopic
+0TC70ZZ	1	Extirpation of Matter from Left Ureter, Open Approach
+0TC73ZZ	1	Extirpation of Matter from Left Ureter, Percutaneous Approach
+0TC74ZZ	1	Extirpation of Matter from Left Ureter, Percutaneous Endoscopic Approach
+0TC77ZZ	1	Extirpation of Matter from Left Ureter, Via Natural or Artificial Opening
+0TC78ZZ	1	Extirpation of Matter from Left Ureter, Via Natural or Artificial Opening Endoscopic
+0TCB0ZZ	1	Extirpation of Matter from Bladder, Open Approach
+0TCB3ZZ	1	Extirpation of Matter from Bladder, Percutaneous Approach
+0TCB4ZZ	1	Extirpation of Matter from Bladder, Percutaneous Endoscopic Approach
+0TCB7ZZ	1	Extirpation of Matter from Bladder, Via Natural or Artificial Opening
+0TCB8ZZ	1	Extirpation of Matter from Bladder, Via Natural or Artificial Opening Endoscopic
+0TCC0ZZ	1	Extirpation of Matter from Bladder Neck, Open Approach
+0TCC3ZZ	1	Extirpation of Matter from Bladder Neck, Percutaneous Approach
+0TCC4ZZ	1	Extirpation of Matter from Bladder Neck, Percutaneous Endoscopic Approach
+0TCC7ZZ	1	Extirpation of Matter from Bladder Neck, Via Natural or Artificial Opening
+0TCC8ZZ	1	Extirpation of Matter from Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0TCD0ZZ	1	Extirpation of Matter from Urethra, Open Approach
+0TCD3ZZ	1	Extirpation of Matter from Urethra, Percutaneous Approach
+0TCD4ZZ	1	Extirpation of Matter from Urethra, Percutaneous Endoscopic Approach
+0TCD7ZZ	1	Extirpation of Matter from Urethra, Via Natural or Artificial Opening
+0TCD8ZZ	1	Extirpation of Matter from Urethra, Via Natural or Artificial Opening Endoscopic
+0TCDXZZ	1	Extirpation of Matter from Urethra, External Approach
+0TD	0	Urinary System, Extraction
+0TD00ZZ	1	Extraction of Right Kidney, Open Approach
+0TD03ZZ	1	Extraction of Right Kidney, Percutaneous Approach
+0TD04ZZ	1	Extraction of Right Kidney, Percutaneous Endoscopic Approach
+0TD10ZZ	1	Extraction of Left Kidney, Open Approach
+0TD13ZZ	1	Extraction of Left Kidney, Percutaneous Approach
+0TD14ZZ	1	Extraction of Left Kidney, Percutaneous Endoscopic Approach
+0TF	0	Urinary System, Fragmentation
+0TF30ZZ	1	Fragmentation in Right Kidney Pelvis, Open Approach
+0TF33ZZ	1	Fragmentation in Right Kidney Pelvis, Percutaneous Approach
+0TF34ZZ	1	Fragmentation in Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TF37ZZ	1	Fragmentation in Right Kidney Pelvis, Via Natural or Artificial Opening
+0TF38ZZ	1	Fragmentation in Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TF3XZZ	1	Fragmentation in Right Kidney Pelvis, External Approach
+0TF40ZZ	1	Fragmentation in Left Kidney Pelvis, Open Approach
+0TF43ZZ	1	Fragmentation in Left Kidney Pelvis, Percutaneous Approach
+0TF44ZZ	1	Fragmentation in Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TF47ZZ	1	Fragmentation in Left Kidney Pelvis, Via Natural or Artificial Opening
+0TF48ZZ	1	Fragmentation in Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TF4XZZ	1	Fragmentation in Left Kidney Pelvis, External Approach
+0TF60ZZ	1	Fragmentation in Right Ureter, Open Approach
+0TF63ZZ	1	Fragmentation in Right Ureter, Percutaneous Approach
+0TF64ZZ	1	Fragmentation in Right Ureter, Percutaneous Endoscopic Approach
+0TF67ZZ	1	Fragmentation in Right Ureter, Via Natural or Artificial Opening
+0TF68ZZ	1	Fragmentation in Right Ureter, Via Natural or Artificial Opening Endoscopic
+0TF6XZZ	1	Fragmentation in Right Ureter, External Approach
+0TF70ZZ	1	Fragmentation in Left Ureter, Open Approach
+0TF73ZZ	1	Fragmentation in Left Ureter, Percutaneous Approach
+0TF74ZZ	1	Fragmentation in Left Ureter, Percutaneous Endoscopic Approach
+0TF77ZZ	1	Fragmentation in Left Ureter, Via Natural or Artificial Opening
+0TF78ZZ	1	Fragmentation in Left Ureter, Via Natural or Artificial Opening Endoscopic
+0TF7XZZ	1	Fragmentation in Left Ureter, External Approach
+0TFB0ZZ	1	Fragmentation in Bladder, Open Approach
+0TFB3ZZ	1	Fragmentation in Bladder, Percutaneous Approach
+0TFB4ZZ	1	Fragmentation in Bladder, Percutaneous Endoscopic Approach
+0TFB7ZZ	1	Fragmentation in Bladder, Via Natural or Artificial Opening
+0TFB8ZZ	1	Fragmentation in Bladder, Via Natural or Artificial Opening Endoscopic
+0TFBXZZ	1	Fragmentation in Bladder, External Approach
+0TFC0ZZ	1	Fragmentation in Bladder Neck, Open Approach
+0TFC3ZZ	1	Fragmentation in Bladder Neck, Percutaneous Approach
+0TFC4ZZ	1	Fragmentation in Bladder Neck, Percutaneous Endoscopic Approach
+0TFC7ZZ	1	Fragmentation in Bladder Neck, Via Natural or Artificial Opening
+0TFC8ZZ	1	Fragmentation in Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0TFCXZZ	1	Fragmentation in Bladder Neck, External Approach
+0TFD0ZZ	1	Fragmentation in Urethra, Open Approach
+0TFD3ZZ	1	Fragmentation in Urethra, Percutaneous Approach
+0TFD4ZZ	1	Fragmentation in Urethra, Percutaneous Endoscopic Approach
+0TFD7ZZ	1	Fragmentation in Urethra, Via Natural or Artificial Opening
+0TFD8ZZ	1	Fragmentation in Urethra, Via Natural or Artificial Opening Endoscopic
+0TFDXZZ	1	Fragmentation in Urethra, External Approach
+0TH	0	Urinary System, Insertion
+0TH501Z	1	Insertion of Radioactive Element into Kidney, Open Approach
+0TH502Z	1	Insertion of Monitoring Device into Kidney, Open Approach
+0TH503Z	1	Insertion of Infusion Device into Kidney, Open Approach
+0TH50YZ	1	Insertion of Other Device into Kidney, Open Approach
+0TH531Z	1	Insertion of Radioactive Element into Kidney, Percutaneous Approach
+0TH532Z	1	Insertion of Monitoring Device into Kidney, Percutaneous Approach
+0TH533Z	1	Insertion of Infusion Device into Kidney, Percutaneous Approach
+0TH53YZ	1	Insertion of Other Device into Kidney, Percutaneous Approach
+0TH541Z	1	Insertion of Radioactive Element into Kidney, Percutaneous Endoscopic Approach
+0TH542Z	1	Insertion of Monitoring Device into Kidney, Percutaneous Endoscopic Approach
+0TH543Z	1	Insertion of Infusion Device into Kidney, Percutaneous Endoscopic Approach
+0TH54YZ	1	Insertion of Other Device into Kidney, Percutaneous Endoscopic Approach
+0TH571Z	1	Insertion of Radioactive Element into Kidney, Via Natural or Artificial Opening
+0TH572Z	1	Insertion of Monitoring Device into Kidney, Via Natural or Artificial Opening
+0TH573Z	1	Insertion of Infusion Device into Kidney, Via Natural or Artificial Opening
+0TH57YZ	1	Insertion of Other Device into Kidney, Via Natural or Artificial Opening
+0TH581Z	1	Insertion of Radioactive Element into Kidney, Via Natural or Artificial Opening Endoscopic
+0TH582Z	1	Insertion of Monitoring Device into Kidney, Via Natural or Artificial Opening Endoscopic
+0TH583Z	1	Insertion of Infusion Device into Kidney, Via Natural or Artificial Opening Endoscopic
+0TH58YZ	1	Insertion of Other Device into Kidney, Via Natural or Artificial Opening Endoscopic
+0TH901Z	1	Insertion of Radioactive Element into Ureter, Open Approach
+0TH902Z	1	Insertion of Monitoring Device into Ureter, Open Approach
+0TH903Z	1	Insertion of Infusion Device into Ureter, Open Approach
+0TH90MZ	1	Insertion of Stimulator Lead into Ureter, Open Approach
+0TH90YZ	1	Insertion of Other Device into Ureter, Open Approach
+0TH931Z	1	Insertion of Radioactive Element into Ureter, Percutaneous Approach
+0TH932Z	1	Insertion of Monitoring Device into Ureter, Percutaneous Approach
+0TH933Z	1	Insertion of Infusion Device into Ureter, Percutaneous Approach
+0TH93MZ	1	Insertion of Stimulator Lead into Ureter, Percutaneous Approach
+0TH93YZ	1	Insertion of Other Device into Ureter, Percutaneous Approach
+0TH941Z	1	Insertion of Radioactive Element into Ureter, Percutaneous Endoscopic Approach
+0TH942Z	1	Insertion of Monitoring Device into Ureter, Percutaneous Endoscopic Approach
+0TH943Z	1	Insertion of Infusion Device into Ureter, Percutaneous Endoscopic Approach
+0TH94MZ	1	Insertion of Stimulator Lead into Ureter, Percutaneous Endoscopic Approach
+0TH94YZ	1	Insertion of Other Device into Ureter, Percutaneous Endoscopic Approach
+0TH971Z	1	Insertion of Radioactive Element into Ureter, Via Natural or Artificial Opening
+0TH972Z	1	Insertion of Monitoring Device into Ureter, Via Natural or Artificial Opening
+0TH973Z	1	Insertion of Infusion Device into Ureter, Via Natural or Artificial Opening
+0TH97MZ	1	Insertion of Stimulator Lead into Ureter, Via Natural or Artificial Opening
+0TH97YZ	1	Insertion of Other Device into Ureter, Via Natural or Artificial Opening
+0TH981Z	1	Insertion of Radioactive Element into Ureter, Via Natural or Artificial Opening Endoscopic
+0TH982Z	1	Insertion of Monitoring Device into Ureter, Via Natural or Artificial Opening Endoscopic
+0TH983Z	1	Insertion of Infusion Device into Ureter, Via Natural or Artificial Opening Endoscopic
+0TH98MZ	1	Insertion of Stimulator Lead into Ureter, Via Natural or Artificial Opening Endoscopic
+0TH98YZ	1	Insertion of Other Device into Ureter, Via Natural or Artificial Opening Endoscopic
+0THB01Z	1	Insertion of Radioactive Element into Bladder, Open Approach
+0THB02Z	1	Insertion of Monitoring Device into Bladder, Open Approach
+0THB03Z	1	Insertion of Infusion Device into Bladder, Open Approach
+0THB0LZ	1	Insertion of Artificial Sphincter into Bladder, Open Approach
+0THB0MZ	1	Insertion of Stimulator Lead into Bladder, Open Approach
+0THB0YZ	1	Insertion of Other Device into Bladder, Open Approach
+0THB31Z	1	Insertion of Radioactive Element into Bladder, Percutaneous Approach
+0THB32Z	1	Insertion of Monitoring Device into Bladder, Percutaneous Approach
+0THB33Z	1	Insertion of Infusion Device into Bladder, Percutaneous Approach
+0THB3LZ	1	Insertion of Artificial Sphincter into Bladder, Percutaneous Approach
+0THB3MZ	1	Insertion of Stimulator Lead into Bladder, Percutaneous Approach
+0THB3YZ	1	Insertion of Other Device into Bladder, Percutaneous Approach
+0THB41Z	1	Insertion of Radioactive Element into Bladder, Percutaneous Endoscopic Approach
+0THB42Z	1	Insertion of Monitoring Device into Bladder, Percutaneous Endoscopic Approach
+0THB43Z	1	Insertion of Infusion Device into Bladder, Percutaneous Endoscopic Approach
+0THB4LZ	1	Insertion of Artificial Sphincter into Bladder, Percutaneous Endoscopic Approach
+0THB4MZ	1	Insertion of Stimulator Lead into Bladder, Percutaneous Endoscopic Approach
+0THB4YZ	1	Insertion of Other Device into Bladder, Percutaneous Endoscopic Approach
+0THB71Z	1	Insertion of Radioactive Element into Bladder, Via Natural or Artificial Opening
+0THB72Z	1	Insertion of Monitoring Device into Bladder, Via Natural or Artificial Opening
+0THB73Z	1	Insertion of Infusion Device into Bladder, Via Natural or Artificial Opening
+0THB7LZ	1	Insertion of Artificial Sphincter into Bladder, Via Natural or Artificial Opening
+0THB7MZ	1	Insertion of Stimulator Lead into Bladder, Via Natural or Artificial Opening
+0THB7YZ	1	Insertion of Other Device into Bladder, Via Natural or Artificial Opening
+0THB81Z	1	Insertion of Radioactive Element into Bladder, Via Natural or Artificial Opening Endoscopic
+0THB82Z	1	Insertion of Monitoring Device into Bladder, Via Natural or Artificial Opening Endoscopic
+0THB83Z	1	Insertion of Infusion Device into Bladder, Via Natural or Artificial Opening Endoscopic
+0THB8LZ	1	Insertion of Artificial Sphincter into Bladder, Via Natural or Artificial Opening Endoscopic
+0THB8MZ	1	Insertion of Stimulator Lead into Bladder, Via Natural or Artificial Opening Endoscopic
+0THB8YZ	1	Insertion of Other Device into Bladder, Via Natural or Artificial Opening Endoscopic
+0THC0LZ	1	Insertion of Artificial Sphincter into Bladder Neck, Open Approach
+0THC3LZ	1	Insertion of Artificial Sphincter into Bladder Neck, Percutaneous Approach
+0THC4LZ	1	Insertion of Artificial Sphincter into Bladder Neck, Percutaneous Endoscopic Approach
+0THC7LZ	1	Insertion of Artificial Sphincter into Bladder Neck, Via Natural or Artificial Opening
+0THC8LZ	1	Insertion of Artificial Sphincter into Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0THD01Z	1	Insertion of Radioactive Element into Urethra, Open Approach
+0THD02Z	1	Insertion of Monitoring Device into Urethra, Open Approach
+0THD03Z	1	Insertion of Infusion Device into Urethra, Open Approach
+0THD0LZ	1	Insertion of Artificial Sphincter into Urethra, Open Approach
+0THD0YZ	1	Insertion of Other Device into Urethra, Open Approach
+0THD31Z	1	Insertion of Radioactive Element into Urethra, Percutaneous Approach
+0THD32Z	1	Insertion of Monitoring Device into Urethra, Percutaneous Approach
+0THD33Z	1	Insertion of Infusion Device into Urethra, Percutaneous Approach
+0THD3LZ	1	Insertion of Artificial Sphincter into Urethra, Percutaneous Approach
+0THD3YZ	1	Insertion of Other Device into Urethra, Percutaneous Approach
+0THD41Z	1	Insertion of Radioactive Element into Urethra, Percutaneous Endoscopic Approach
+0THD42Z	1	Insertion of Monitoring Device into Urethra, Percutaneous Endoscopic Approach
+0THD43Z	1	Insertion of Infusion Device into Urethra, Percutaneous Endoscopic Approach
+0THD4LZ	1	Insertion of Artificial Sphincter into Urethra, Percutaneous Endoscopic Approach
+0THD4YZ	1	Insertion of Other Device into Urethra, Percutaneous Endoscopic Approach
+0THD71Z	1	Insertion of Radioactive Element into Urethra, Via Natural or Artificial Opening
+0THD72Z	1	Insertion of Monitoring Device into Urethra, Via Natural or Artificial Opening
+0THD73Z	1	Insertion of Infusion Device into Urethra, Via Natural or Artificial Opening
+0THD7LZ	1	Insertion of Artificial Sphincter into Urethra, Via Natural or Artificial Opening
+0THD7YZ	1	Insertion of Other Device into Urethra, Via Natural or Artificial Opening
+0THD81Z	1	Insertion of Radioactive Element into Urethra, Via Natural or Artificial Opening Endoscopic
+0THD82Z	1	Insertion of Monitoring Device into Urethra, Via Natural or Artificial Opening Endoscopic
+0THD83Z	1	Insertion of Infusion Device into Urethra, Via Natural or Artificial Opening Endoscopic
+0THD8LZ	1	Insertion of Artificial Sphincter into Urethra, Via Natural or Artificial Opening Endoscopic
+0THD8YZ	1	Insertion of Other Device into Urethra, Via Natural or Artificial Opening Endoscopic
+0THDX2Z	1	Insertion of Monitoring Device into Urethra, External Approach
+0THDX3Z	1	Insertion of Infusion Device into Urethra, External Approach
+0THDXLZ	1	Insertion of Artificial Sphincter into Urethra, External Approach
+0TJ	0	Urinary System, Inspection
+0TJ50ZZ	1	Inspection of Kidney, Open Approach
+0TJ53ZZ	1	Inspection of Kidney, Percutaneous Approach
+0TJ54ZZ	1	Inspection of Kidney, Percutaneous Endoscopic Approach
+0TJ57ZZ	1	Inspection of Kidney, Via Natural or Artificial Opening
+0TJ58ZZ	1	Inspection of Kidney, Via Natural or Artificial Opening Endoscopic
+0TJ5XZZ	1	Inspection of Kidney, External Approach
+0TJ90ZZ	1	Inspection of Ureter, Open Approach
+0TJ93ZZ	1	Inspection of Ureter, Percutaneous Approach
+0TJ94ZZ	1	Inspection of Ureter, Percutaneous Endoscopic Approach
+0TJ97ZZ	1	Inspection of Ureter, Via Natural or Artificial Opening
+0TJ98ZZ	1	Inspection of Ureter, Via Natural or Artificial Opening Endoscopic
+0TJ9XZZ	1	Inspection of Ureter, External Approach
+0TJB0ZZ	1	Inspection of Bladder, Open Approach
+0TJB3ZZ	1	Inspection of Bladder, Percutaneous Approach
+0TJB4ZZ	1	Inspection of Bladder, Percutaneous Endoscopic Approach
+0TJB7ZZ	1	Inspection of Bladder, Via Natural or Artificial Opening
+0TJB8ZZ	1	Inspection of Bladder, Via Natural or Artificial Opening Endoscopic
+0TJBXZZ	1	Inspection of Bladder, External Approach
+0TJD0ZZ	1	Inspection of Urethra, Open Approach
+0TJD3ZZ	1	Inspection of Urethra, Percutaneous Approach
+0TJD4ZZ	1	Inspection of Urethra, Percutaneous Endoscopic Approach
+0TJD7ZZ	1	Inspection of Urethra, Via Natural or Artificial Opening
+0TJD8ZZ	1	Inspection of Urethra, Via Natural or Artificial Opening Endoscopic
+0TJDXZZ	1	Inspection of Urethra, External Approach
+0TL	0	Urinary System, Occlusion
+0TL30CZ	1	Occlusion of Right Kidney Pelvis with Extraluminal Device, Open Approach
+0TL30DZ	1	Occlusion of Right Kidney Pelvis with Intraluminal Device, Open Approach
+0TL30ZZ	1	Occlusion of Right Kidney Pelvis, Open Approach
+0TL33CZ	1	Occlusion of Right Kidney Pelvis with Extraluminal Device, Percutaneous Approach
+0TL33DZ	1	Occlusion of Right Kidney Pelvis with Intraluminal Device, Percutaneous Approach
+0TL33ZZ	1	Occlusion of Right Kidney Pelvis, Percutaneous Approach
+0TL34CZ	1	Occlusion of Right Kidney Pelvis with Extraluminal Device, Percutaneous Endoscopic Approach
+0TL34DZ	1	Occlusion of Right Kidney Pelvis with Intraluminal Device, Percutaneous Endoscopic Approach
+0TL34ZZ	1	Occlusion of Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TL37DZ	1	Occlusion of Right Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening
+0TL37ZZ	1	Occlusion of Right Kidney Pelvis, Via Natural or Artificial Opening
+0TL38DZ	1	Occlusion of Right Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TL38ZZ	1	Occlusion of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TL40CZ	1	Occlusion of Left Kidney Pelvis with Extraluminal Device, Open Approach
+0TL40DZ	1	Occlusion of Left Kidney Pelvis with Intraluminal Device, Open Approach
+0TL40ZZ	1	Occlusion of Left Kidney Pelvis, Open Approach
+0TL43CZ	1	Occlusion of Left Kidney Pelvis with Extraluminal Device, Percutaneous Approach
+0TL43DZ	1	Occlusion of Left Kidney Pelvis with Intraluminal Device, Percutaneous Approach
+0TL43ZZ	1	Occlusion of Left Kidney Pelvis, Percutaneous Approach
+0TL44CZ	1	Occlusion of Left Kidney Pelvis with Extraluminal Device, Percutaneous Endoscopic Approach
+0TL44DZ	1	Occlusion of Left Kidney Pelvis with Intraluminal Device, Percutaneous Endoscopic Approach
+0TL44ZZ	1	Occlusion of Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TL47DZ	1	Occlusion of Left Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening
+0TL47ZZ	1	Occlusion of Left Kidney Pelvis, Via Natural or Artificial Opening
+0TL48DZ	1	Occlusion of Left Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TL48ZZ	1	Occlusion of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TL60CZ	1	Occlusion of Right Ureter with Extraluminal Device, Open Approach
+0TL60DZ	1	Occlusion of Right Ureter with Intraluminal Device, Open Approach
+0TL60ZZ	1	Occlusion of Right Ureter, Open Approach
+0TL63CZ	1	Occlusion of Right Ureter with Extraluminal Device, Percutaneous Approach
+0TL63DZ	1	Occlusion of Right Ureter with Intraluminal Device, Percutaneous Approach
+0TL63ZZ	1	Occlusion of Right Ureter, Percutaneous Approach
+0TL64CZ	1	Occlusion of Right Ureter with Extraluminal Device, Percutaneous Endoscopic Approach
+0TL64DZ	1	Occlusion of Right Ureter with Intraluminal Device, Percutaneous Endoscopic Approach
+0TL64ZZ	1	Occlusion of Right Ureter, Percutaneous Endoscopic Approach
+0TL67DZ	1	Occlusion of Right Ureter with Intraluminal Device, Via Natural or Artificial Opening
+0TL67ZZ	1	Occlusion of Right Ureter, Via Natural or Artificial Opening
+0TL68DZ	1	Occlusion of Right Ureter with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TL68ZZ	1	Occlusion of Right Ureter, Via Natural or Artificial Opening Endoscopic
+0TL70CZ	1	Occlusion of Left Ureter with Extraluminal Device, Open Approach
+0TL70DZ	1	Occlusion of Left Ureter with Intraluminal Device, Open Approach
+0TL70ZZ	1	Occlusion of Left Ureter, Open Approach
+0TL73CZ	1	Occlusion of Left Ureter with Extraluminal Device, Percutaneous Approach
+0TL73DZ	1	Occlusion of Left Ureter with Intraluminal Device, Percutaneous Approach
+0TL73ZZ	1	Occlusion of Left Ureter, Percutaneous Approach
+0TL74CZ	1	Occlusion of Left Ureter with Extraluminal Device, Percutaneous Endoscopic Approach
+0TL74DZ	1	Occlusion of Left Ureter with Intraluminal Device, Percutaneous Endoscopic Approach
+0TL74ZZ	1	Occlusion of Left Ureter, Percutaneous Endoscopic Approach
+0TL77DZ	1	Occlusion of Left Ureter with Intraluminal Device, Via Natural or Artificial Opening
+0TL77ZZ	1	Occlusion of Left Ureter, Via Natural or Artificial Opening
+0TL78DZ	1	Occlusion of Left Ureter with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TL78ZZ	1	Occlusion of Left Ureter, Via Natural or Artificial Opening Endoscopic
+0TLB0CZ	1	Occlusion of Bladder with Extraluminal Device, Open Approach
+0TLB0DZ	1	Occlusion of Bladder with Intraluminal Device, Open Approach
+0TLB0ZZ	1	Occlusion of Bladder, Open Approach
+0TLB3CZ	1	Occlusion of Bladder with Extraluminal Device, Percutaneous Approach
+0TLB3DZ	1	Occlusion of Bladder with Intraluminal Device, Percutaneous Approach
+0TLB3ZZ	1	Occlusion of Bladder, Percutaneous Approach
+0TLB4CZ	1	Occlusion of Bladder with Extraluminal Device, Percutaneous Endoscopic Approach
+0TLB4DZ	1	Occlusion of Bladder with Intraluminal Device, Percutaneous Endoscopic Approach
+0TLB4ZZ	1	Occlusion of Bladder, Percutaneous Endoscopic Approach
+0TLB7DZ	1	Occlusion of Bladder with Intraluminal Device, Via Natural or Artificial Opening
+0TLB7ZZ	1	Occlusion of Bladder, Via Natural or Artificial Opening
+0TLB8DZ	1	Occlusion of Bladder with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TLB8ZZ	1	Occlusion of Bladder, Via Natural or Artificial Opening Endoscopic
+0TLC0CZ	1	Occlusion of Bladder Neck with Extraluminal Device, Open Approach
+0TLC0DZ	1	Occlusion of Bladder Neck with Intraluminal Device, Open Approach
+0TLC0ZZ	1	Occlusion of Bladder Neck, Open Approach
+0TLC3CZ	1	Occlusion of Bladder Neck with Extraluminal Device, Percutaneous Approach
+0TLC3DZ	1	Occlusion of Bladder Neck with Intraluminal Device, Percutaneous Approach
+0TLC3ZZ	1	Occlusion of Bladder Neck, Percutaneous Approach
+0TLC4CZ	1	Occlusion of Bladder Neck with Extraluminal Device, Percutaneous Endoscopic Approach
+0TLC4DZ	1	Occlusion of Bladder Neck with Intraluminal Device, Percutaneous Endoscopic Approach
+0TLC4ZZ	1	Occlusion of Bladder Neck, Percutaneous Endoscopic Approach
+0TLC7DZ	1	Occlusion of Bladder Neck with Intraluminal Device, Via Natural or Artificial Opening
+0TLC7ZZ	1	Occlusion of Bladder Neck, Via Natural or Artificial Opening
+0TLC8DZ	1	Occlusion of Bladder Neck with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TLC8ZZ	1	Occlusion of Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0TLD0CZ	1	Occlusion of Urethra with Extraluminal Device, Open Approach
+0TLD0DZ	1	Occlusion of Urethra with Intraluminal Device, Open Approach
+0TLD0ZZ	1	Occlusion of Urethra, Open Approach
+0TLD3CZ	1	Occlusion of Urethra with Extraluminal Device, Percutaneous Approach
+0TLD3DZ	1	Occlusion of Urethra with Intraluminal Device, Percutaneous Approach
+0TLD3ZZ	1	Occlusion of Urethra, Percutaneous Approach
+0TLD4CZ	1	Occlusion of Urethra with Extraluminal Device, Percutaneous Endoscopic Approach
+0TLD4DZ	1	Occlusion of Urethra with Intraluminal Device, Percutaneous Endoscopic Approach
+0TLD4ZZ	1	Occlusion of Urethra, Percutaneous Endoscopic Approach
+0TLD7DZ	1	Occlusion of Urethra with Intraluminal Device, Via Natural or Artificial Opening
+0TLD7ZZ	1	Occlusion of Urethra, Via Natural or Artificial Opening
+0TLD8DZ	1	Occlusion of Urethra with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TLD8ZZ	1	Occlusion of Urethra, Via Natural or Artificial Opening Endoscopic
+0TLDXCZ	1	Occlusion of Urethra with Extraluminal Device, External Approach
+0TLDXDZ	1	Occlusion of Urethra with Intraluminal Device, External Approach
+0TLDXZZ	1	Occlusion of Urethra, External Approach
+0TM	0	Urinary System, Reattachment
+0TM00ZZ	1	Reattachment of Right Kidney, Open Approach
+0TM04ZZ	1	Reattachment of Right Kidney, Percutaneous Endoscopic Approach
+0TM10ZZ	1	Reattachment of Left Kidney, Open Approach
+0TM14ZZ	1	Reattachment of Left Kidney, Percutaneous Endoscopic Approach
+0TM20ZZ	1	Reattachment of Bilateral Kidneys, Open Approach
+0TM24ZZ	1	Reattachment of Bilateral Kidneys, Percutaneous Endoscopic Approach
+0TM30ZZ	1	Reattachment of Right Kidney Pelvis, Open Approach
+0TM34ZZ	1	Reattachment of Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TM40ZZ	1	Reattachment of Left Kidney Pelvis, Open Approach
+0TM44ZZ	1	Reattachment of Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TM60ZZ	1	Reattachment of Right Ureter, Open Approach
+0TM64ZZ	1	Reattachment of Right Ureter, Percutaneous Endoscopic Approach
+0TM70ZZ	1	Reattachment of Left Ureter, Open Approach
+0TM74ZZ	1	Reattachment of Left Ureter, Percutaneous Endoscopic Approach
+0TM80ZZ	1	Reattachment of Bilateral Ureters, Open Approach
+0TM84ZZ	1	Reattachment of Bilateral Ureters, Percutaneous Endoscopic Approach
+0TMB0ZZ	1	Reattachment of Bladder, Open Approach
+0TMB4ZZ	1	Reattachment of Bladder, Percutaneous Endoscopic Approach
+0TMC0ZZ	1	Reattachment of Bladder Neck, Open Approach
+0TMC4ZZ	1	Reattachment of Bladder Neck, Percutaneous Endoscopic Approach
+0TMD0ZZ	1	Reattachment of Urethra, Open Approach
+0TMD4ZZ	1	Reattachment of Urethra, Percutaneous Endoscopic Approach
+0TN	0	Urinary System, Release
+0TN00ZZ	1	Release Right Kidney, Open Approach
+0TN03ZZ	1	Release Right Kidney, Percutaneous Approach
+0TN04ZZ	1	Release Right Kidney, Percutaneous Endoscopic Approach
+0TN07ZZ	1	Release Right Kidney, Via Natural or Artificial Opening
+0TN08ZZ	1	Release Right Kidney, Via Natural or Artificial Opening Endoscopic
+0TN10ZZ	1	Release Left Kidney, Open Approach
+0TN13ZZ	1	Release Left Kidney, Percutaneous Approach
+0TN14ZZ	1	Release Left Kidney, Percutaneous Endoscopic Approach
+0TN17ZZ	1	Release Left Kidney, Via Natural or Artificial Opening
+0TN18ZZ	1	Release Left Kidney, Via Natural or Artificial Opening Endoscopic
+0TN30ZZ	1	Release Right Kidney Pelvis, Open Approach
+0TN33ZZ	1	Release Right Kidney Pelvis, Percutaneous Approach
+0TN34ZZ	1	Release Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TN37ZZ	1	Release Right Kidney Pelvis, Via Natural or Artificial Opening
+0TN38ZZ	1	Release Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TN40ZZ	1	Release Left Kidney Pelvis, Open Approach
+0TN43ZZ	1	Release Left Kidney Pelvis, Percutaneous Approach
+0TN44ZZ	1	Release Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TN47ZZ	1	Release Left Kidney Pelvis, Via Natural or Artificial Opening
+0TN48ZZ	1	Release Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TN60ZZ	1	Release Right Ureter, Open Approach
+0TN63ZZ	1	Release Right Ureter, Percutaneous Approach
+0TN64ZZ	1	Release Right Ureter, Percutaneous Endoscopic Approach
+0TN67ZZ	1	Release Right Ureter, Via Natural or Artificial Opening
+0TN68ZZ	1	Release Right Ureter, Via Natural or Artificial Opening Endoscopic
+0TN70ZZ	1	Release Left Ureter, Open Approach
+0TN73ZZ	1	Release Left Ureter, Percutaneous Approach
+0TN74ZZ	1	Release Left Ureter, Percutaneous Endoscopic Approach
+0TN77ZZ	1	Release Left Ureter, Via Natural or Artificial Opening
+0TN78ZZ	1	Release Left Ureter, Via Natural or Artificial Opening Endoscopic
+0TNB0ZZ	1	Release Bladder, Open Approach
+0TNB3ZZ	1	Release Bladder, Percutaneous Approach
+0TNB4ZZ	1	Release Bladder, Percutaneous Endoscopic Approach
+0TNB7ZZ	1	Release Bladder, Via Natural or Artificial Opening
+0TNB8ZZ	1	Release Bladder, Via Natural or Artificial Opening Endoscopic
+0TNC0ZZ	1	Release Bladder Neck, Open Approach
+0TNC3ZZ	1	Release Bladder Neck, Percutaneous Approach
+0TNC4ZZ	1	Release Bladder Neck, Percutaneous Endoscopic Approach
+0TNC7ZZ	1	Release Bladder Neck, Via Natural or Artificial Opening
+0TNC8ZZ	1	Release Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0TND0ZZ	1	Release Urethra, Open Approach
+0TND3ZZ	1	Release Urethra, Percutaneous Approach
+0TND4ZZ	1	Release Urethra, Percutaneous Endoscopic Approach
+0TND7ZZ	1	Release Urethra, Via Natural or Artificial Opening
+0TND8ZZ	1	Release Urethra, Via Natural or Artificial Opening Endoscopic
+0TNDXZZ	1	Release Urethra, External Approach
+0TP	0	Urinary System, Removal
+0TP500Z	1	Removal of Drainage Device from Kidney, Open Approach
+0TP502Z	1	Removal of Monitoring Device from Kidney, Open Approach
+0TP503Z	1	Removal of Infusion Device from Kidney, Open Approach
+0TP507Z	1	Removal of Autologous Tissue Substitute from Kidney, Open Approach
+0TP50CZ	1	Removal of Extraluminal Device from Kidney, Open Approach
+0TP50DZ	1	Removal of Intraluminal Device from Kidney, Open Approach
+0TP50JZ	1	Removal of Synthetic Substitute from Kidney, Open Approach
+0TP50KZ	1	Removal of Nonautologous Tissue Substitute from Kidney, Open Approach
+0TP50YZ	1	Removal of Other Device from Kidney, Open Approach
+0TP530Z	1	Removal of Drainage Device from Kidney, Percutaneous Approach
+0TP532Z	1	Removal of Monitoring Device from Kidney, Percutaneous Approach
+0TP533Z	1	Removal of Infusion Device from Kidney, Percutaneous Approach
+0TP537Z	1	Removal of Autologous Tissue Substitute from Kidney, Percutaneous Approach
+0TP53CZ	1	Removal of Extraluminal Device from Kidney, Percutaneous Approach
+0TP53DZ	1	Removal of Intraluminal Device from Kidney, Percutaneous Approach
+0TP53JZ	1	Removal of Synthetic Substitute from Kidney, Percutaneous Approach
+0TP53KZ	1	Removal of Nonautologous Tissue Substitute from Kidney, Percutaneous Approach
+0TP53YZ	1	Removal of Other Device from Kidney, Percutaneous Approach
+0TP540Z	1	Removal of Drainage Device from Kidney, Percutaneous Endoscopic Approach
+0TP542Z	1	Removal of Monitoring Device from Kidney, Percutaneous Endoscopic Approach
+0TP543Z	1	Removal of Infusion Device from Kidney, Percutaneous Endoscopic Approach
+0TP547Z	1	Removal of Autologous Tissue Substitute from Kidney, Percutaneous Endoscopic Approach
+0TP54CZ	1	Removal of Extraluminal Device from Kidney, Percutaneous Endoscopic Approach
+0TP54DZ	1	Removal of Intraluminal Device from Kidney, Percutaneous Endoscopic Approach
+0TP54JZ	1	Removal of Synthetic Substitute from Kidney, Percutaneous Endoscopic Approach
+0TP54KZ	1	Removal of Nonautologous Tissue Substitute from Kidney, Percutaneous Endoscopic Approach
+0TP54YZ	1	Removal of Other Device from Kidney, Percutaneous Endoscopic Approach
+0TP570Z	1	Removal of Drainage Device from Kidney, Via Natural or Artificial Opening
+0TP572Z	1	Removal of Monitoring Device from Kidney, Via Natural or Artificial Opening
+0TP573Z	1	Removal of Infusion Device from Kidney, Via Natural or Artificial Opening
+0TP577Z	1	Removal of Autologous Tissue Substitute from Kidney, Via Natural or Artificial Opening
+0TP57CZ	1	Removal of Extraluminal Device from Kidney, Via Natural or Artificial Opening
+0TP57DZ	1	Removal of Intraluminal Device from Kidney, Via Natural or Artificial Opening
+0TP57JZ	1	Removal of Synthetic Substitute from Kidney, Via Natural or Artificial Opening
+0TP57KZ	1	Removal of Nonautologous Tissue Substitute from Kidney, Via Natural or Artificial Opening
+0TP57YZ	1	Removal of Other Device from Kidney, Via Natural or Artificial Opening
+0TP580Z	1	Removal of Drainage Device from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP582Z	1	Removal of Monitoring Device from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP583Z	1	Removal of Infusion Device from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP587Z	1	Removal of Autologous Tissue Substitute from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP58CZ	1	Removal of Extraluminal Device from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP58DZ	1	Removal of Intraluminal Device from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP58JZ	1	Removal of Synthetic Substitute from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP58KZ	1	Removal of Nonautologous Tissue Substitute from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP58YZ	1	Removal of Other Device from Kidney, Via Natural or Artificial Opening Endoscopic
+0TP5X0Z	1	Removal of Drainage Device from Kidney, External Approach
+0TP5X2Z	1	Removal of Monitoring Device from Kidney, External Approach
+0TP5X3Z	1	Removal of Infusion Device from Kidney, External Approach
+0TP5XDZ	1	Removal of Intraluminal Device from Kidney, External Approach
+0TP900Z	1	Removal of Drainage Device from Ureter, Open Approach
+0TP902Z	1	Removal of Monitoring Device from Ureter, Open Approach
+0TP903Z	1	Removal of Infusion Device from Ureter, Open Approach
+0TP907Z	1	Removal of Autologous Tissue Substitute from Ureter, Open Approach
+0TP90CZ	1	Removal of Extraluminal Device from Ureter, Open Approach
+0TP90DZ	1	Removal of Intraluminal Device from Ureter, Open Approach
+0TP90JZ	1	Removal of Synthetic Substitute from Ureter, Open Approach
+0TP90KZ	1	Removal of Nonautologous Tissue Substitute from Ureter, Open Approach
+0TP90MZ	1	Removal of Stimulator Lead from Ureter, Open Approach
+0TP90YZ	1	Removal of Other Device from Ureter, Open Approach
+0TP930Z	1	Removal of Drainage Device from Ureter, Percutaneous Approach
+0TP932Z	1	Removal of Monitoring Device from Ureter, Percutaneous Approach
+0TP933Z	1	Removal of Infusion Device from Ureter, Percutaneous Approach
+0TP937Z	1	Removal of Autologous Tissue Substitute from Ureter, Percutaneous Approach
+0TP93CZ	1	Removal of Extraluminal Device from Ureter, Percutaneous Approach
+0TP93DZ	1	Removal of Intraluminal Device from Ureter, Percutaneous Approach
+0TP93JZ	1	Removal of Synthetic Substitute from Ureter, Percutaneous Approach
+0TP93KZ	1	Removal of Nonautologous Tissue Substitute from Ureter, Percutaneous Approach
+0TP93MZ	1	Removal of Stimulator Lead from Ureter, Percutaneous Approach
+0TP93YZ	1	Removal of Other Device from Ureter, Percutaneous Approach
+0TP940Z	1	Removal of Drainage Device from Ureter, Percutaneous Endoscopic Approach
+0TP942Z	1	Removal of Monitoring Device from Ureter, Percutaneous Endoscopic Approach
+0TP943Z	1	Removal of Infusion Device from Ureter, Percutaneous Endoscopic Approach
+0TP947Z	1	Removal of Autologous Tissue Substitute from Ureter, Percutaneous Endoscopic Approach
+0TP94CZ	1	Removal of Extraluminal Device from Ureter, Percutaneous Endoscopic Approach
+0TP94DZ	1	Removal of Intraluminal Device from Ureter, Percutaneous Endoscopic Approach
+0TP94JZ	1	Removal of Synthetic Substitute from Ureter, Percutaneous Endoscopic Approach
+0TP94KZ	1	Removal of Nonautologous Tissue Substitute from Ureter, Percutaneous Endoscopic Approach
+0TP94MZ	1	Removal of Stimulator Lead from Ureter, Percutaneous Endoscopic Approach
+0TP94YZ	1	Removal of Other Device from Ureter, Percutaneous Endoscopic Approach
+0TP970Z	1	Removal of Drainage Device from Ureter, Via Natural or Artificial Opening
+0TP972Z	1	Removal of Monitoring Device from Ureter, Via Natural or Artificial Opening
+0TP973Z	1	Removal of Infusion Device from Ureter, Via Natural or Artificial Opening
+0TP977Z	1	Removal of Autologous Tissue Substitute from Ureter, Via Natural or Artificial Opening
+0TP97CZ	1	Removal of Extraluminal Device from Ureter, Via Natural or Artificial Opening
+0TP97DZ	1	Removal of Intraluminal Device from Ureter, Via Natural or Artificial Opening
+0TP97JZ	1	Removal of Synthetic Substitute from Ureter, Via Natural or Artificial Opening
+0TP97KZ	1	Removal of Nonautologous Tissue Substitute from Ureter, Via Natural or Artificial Opening
+0TP97MZ	1	Removal of Stimulator Lead from Ureter, Via Natural or Artificial Opening
+0TP97YZ	1	Removal of Other Device from Ureter, Via Natural or Artificial Opening
+0TP980Z	1	Removal of Drainage Device from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP982Z	1	Removal of Monitoring Device from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP983Z	1	Removal of Infusion Device from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP987Z	1	Removal of Autologous Tissue Substitute from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP98CZ	1	Removal of Extraluminal Device from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP98DZ	1	Removal of Intraluminal Device from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP98JZ	1	Removal of Synthetic Substitute from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP98KZ	1	Removal of Nonautologous Tissue Substitute from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP98MZ	1	Removal of Stimulator Lead from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP98YZ	1	Removal of Other Device from Ureter, Via Natural or Artificial Opening Endoscopic
+0TP9X0Z	1	Removal of Drainage Device from Ureter, External Approach
+0TP9X2Z	1	Removal of Monitoring Device from Ureter, External Approach
+0TP9X3Z	1	Removal of Infusion Device from Ureter, External Approach
+0TP9XDZ	1	Removal of Intraluminal Device from Ureter, External Approach
+0TP9XMZ	1	Removal of Stimulator Lead from Ureter, External Approach
+0TPB00Z	1	Removal of Drainage Device from Bladder, Open Approach
+0TPB02Z	1	Removal of Monitoring Device from Bladder, Open Approach
+0TPB03Z	1	Removal of Infusion Device from Bladder, Open Approach
+0TPB07Z	1	Removal of Autologous Tissue Substitute from Bladder, Open Approach
+0TPB0CZ	1	Removal of Extraluminal Device from Bladder, Open Approach
+0TPB0DZ	1	Removal of Intraluminal Device from Bladder, Open Approach
+0TPB0JZ	1	Removal of Synthetic Substitute from Bladder, Open Approach
+0TPB0KZ	1	Removal of Nonautologous Tissue Substitute from Bladder, Open Approach
+0TPB0LZ	1	Removal of Artificial Sphincter from Bladder, Open Approach
+0TPB0MZ	1	Removal of Stimulator Lead from Bladder, Open Approach
+0TPB0YZ	1	Removal of Other Device from Bladder, Open Approach
+0TPB30Z	1	Removal of Drainage Device from Bladder, Percutaneous Approach
+0TPB32Z	1	Removal of Monitoring Device from Bladder, Percutaneous Approach
+0TPB33Z	1	Removal of Infusion Device from Bladder, Percutaneous Approach
+0TPB37Z	1	Removal of Autologous Tissue Substitute from Bladder, Percutaneous Approach
+0TPB3CZ	1	Removal of Extraluminal Device from Bladder, Percutaneous Approach
+0TPB3DZ	1	Removal of Intraluminal Device from Bladder, Percutaneous Approach
+0TPB3JZ	1	Removal of Synthetic Substitute from Bladder, Percutaneous Approach
+0TPB3KZ	1	Removal of Nonautologous Tissue Substitute from Bladder, Percutaneous Approach
+0TPB3LZ	1	Removal of Artificial Sphincter from Bladder, Percutaneous Approach
+0TPB3MZ	1	Removal of Stimulator Lead from Bladder, Percutaneous Approach
+0TPB3YZ	1	Removal of Other Device from Bladder, Percutaneous Approach
+0TPB40Z	1	Removal of Drainage Device from Bladder, Percutaneous Endoscopic Approach
+0TPB42Z	1	Removal of Monitoring Device from Bladder, Percutaneous Endoscopic Approach
+0TPB43Z	1	Removal of Infusion Device from Bladder, Percutaneous Endoscopic Approach
+0TPB47Z	1	Removal of Autologous Tissue Substitute from Bladder, Percutaneous Endoscopic Approach
+0TPB4CZ	1	Removal of Extraluminal Device from Bladder, Percutaneous Endoscopic Approach
+0TPB4DZ	1	Removal of Intraluminal Device from Bladder, Percutaneous Endoscopic Approach
+0TPB4JZ	1	Removal of Synthetic Substitute from Bladder, Percutaneous Endoscopic Approach
+0TPB4KZ	1	Removal of Nonautologous Tissue Substitute from Bladder, Percutaneous Endoscopic Approach
+0TPB4LZ	1	Removal of Artificial Sphincter from Bladder, Percutaneous Endoscopic Approach
+0TPB4MZ	1	Removal of Stimulator Lead from Bladder, Percutaneous Endoscopic Approach
+0TPB4YZ	1	Removal of Other Device from Bladder, Percutaneous Endoscopic Approach
+0TPB70Z	1	Removal of Drainage Device from Bladder, Via Natural or Artificial Opening
+0TPB72Z	1	Removal of Monitoring Device from Bladder, Via Natural or Artificial Opening
+0TPB73Z	1	Removal of Infusion Device from Bladder, Via Natural or Artificial Opening
+0TPB77Z	1	Removal of Autologous Tissue Substitute from Bladder, Via Natural or Artificial Opening
+0TPB7CZ	1	Removal of Extraluminal Device from Bladder, Via Natural or Artificial Opening
+0TPB7DZ	1	Removal of Intraluminal Device from Bladder, Via Natural or Artificial Opening
+0TPB7JZ	1	Removal of Synthetic Substitute from Bladder, Via Natural or Artificial Opening
+0TPB7KZ	1	Removal of Nonautologous Tissue Substitute from Bladder, Via Natural or Artificial Opening
+0TPB7LZ	1	Removal of Artificial Sphincter from Bladder, Via Natural or Artificial Opening
+0TPB7MZ	1	Removal of Stimulator Lead from Bladder, Via Natural or Artificial Opening
+0TPB7YZ	1	Removal of Other Device from Bladder, Via Natural or Artificial Opening
+0TPB80Z	1	Removal of Drainage Device from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB82Z	1	Removal of Monitoring Device from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB83Z	1	Removal of Infusion Device from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB87Z	1	Removal of Autologous Tissue Substitute from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB8CZ	1	Removal of Extraluminal Device from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB8DZ	1	Removal of Intraluminal Device from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB8JZ	1	Removal of Synthetic Substitute from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB8KZ	1	Removal of Nonautologous Tissue Substitute from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB8LZ	1	Removal of Artificial Sphincter from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB8MZ	1	Removal of Stimulator Lead from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPB8YZ	1	Removal of Other Device from Bladder, Via Natural or Artificial Opening Endoscopic
+0TPBX0Z	1	Removal of Drainage Device from Bladder, External Approach
+0TPBX2Z	1	Removal of Monitoring Device from Bladder, External Approach
+0TPBX3Z	1	Removal of Infusion Device from Bladder, External Approach
+0TPBXDZ	1	Removal of Intraluminal Device from Bladder, External Approach
+0TPBXLZ	1	Removal of Artificial Sphincter from Bladder, External Approach
+0TPBXMZ	1	Removal of Stimulator Lead from Bladder, External Approach
+0TPD00Z	1	Removal of Drainage Device from Urethra, Open Approach
+0TPD02Z	1	Removal of Monitoring Device from Urethra, Open Approach
+0TPD03Z	1	Removal of Infusion Device from Urethra, Open Approach
+0TPD07Z	1	Removal of Autologous Tissue Substitute from Urethra, Open Approach
+0TPD0CZ	1	Removal of Extraluminal Device from Urethra, Open Approach
+0TPD0DZ	1	Removal of Intraluminal Device from Urethra, Open Approach
+0TPD0JZ	1	Removal of Synthetic Substitute from Urethra, Open Approach
+0TPD0KZ	1	Removal of Nonautologous Tissue Substitute from Urethra, Open Approach
+0TPD0LZ	1	Removal of Artificial Sphincter from Urethra, Open Approach
+0TPD0YZ	1	Removal of Other Device from Urethra, Open Approach
+0TPD30Z	1	Removal of Drainage Device from Urethra, Percutaneous Approach
+0TPD32Z	1	Removal of Monitoring Device from Urethra, Percutaneous Approach
+0TPD33Z	1	Removal of Infusion Device from Urethra, Percutaneous Approach
+0TPD37Z	1	Removal of Autologous Tissue Substitute from Urethra, Percutaneous Approach
+0TPD3CZ	1	Removal of Extraluminal Device from Urethra, Percutaneous Approach
+0TPD3DZ	1	Removal of Intraluminal Device from Urethra, Percutaneous Approach
+0TPD3JZ	1	Removal of Synthetic Substitute from Urethra, Percutaneous Approach
+0TPD3KZ	1	Removal of Nonautologous Tissue Substitute from Urethra, Percutaneous Approach
+0TPD3LZ	1	Removal of Artificial Sphincter from Urethra, Percutaneous Approach
+0TPD3YZ	1	Removal of Other Device from Urethra, Percutaneous Approach
+0TPD40Z	1	Removal of Drainage Device from Urethra, Percutaneous Endoscopic Approach
+0TPD42Z	1	Removal of Monitoring Device from Urethra, Percutaneous Endoscopic Approach
+0TPD43Z	1	Removal of Infusion Device from Urethra, Percutaneous Endoscopic Approach
+0TPD47Z	1	Removal of Autologous Tissue Substitute from Urethra, Percutaneous Endoscopic Approach
+0TPD4CZ	1	Removal of Extraluminal Device from Urethra, Percutaneous Endoscopic Approach
+0TPD4DZ	1	Removal of Intraluminal Device from Urethra, Percutaneous Endoscopic Approach
+0TPD4JZ	1	Removal of Synthetic Substitute from Urethra, Percutaneous Endoscopic Approach
+0TPD4KZ	1	Removal of Nonautologous Tissue Substitute from Urethra, Percutaneous Endoscopic Approach
+0TPD4LZ	1	Removal of Artificial Sphincter from Urethra, Percutaneous Endoscopic Approach
+0TPD4YZ	1	Removal of Other Device from Urethra, Percutaneous Endoscopic Approach
+0TPD70Z	1	Removal of Drainage Device from Urethra, Via Natural or Artificial Opening
+0TPD72Z	1	Removal of Monitoring Device from Urethra, Via Natural or Artificial Opening
+0TPD73Z	1	Removal of Infusion Device from Urethra, Via Natural or Artificial Opening
+0TPD77Z	1	Removal of Autologous Tissue Substitute from Urethra, Via Natural or Artificial Opening
+0TPD7CZ	1	Removal of Extraluminal Device from Urethra, Via Natural or Artificial Opening
+0TPD7DZ	1	Removal of Intraluminal Device from Urethra, Via Natural or Artificial Opening
+0TPD7JZ	1	Removal of Synthetic Substitute from Urethra, Via Natural or Artificial Opening
+0TPD7KZ	1	Removal of Nonautologous Tissue Substitute from Urethra, Via Natural or Artificial Opening
+0TPD7LZ	1	Removal of Artificial Sphincter from Urethra, Via Natural or Artificial Opening
+0TPD7YZ	1	Removal of Other Device from Urethra, Via Natural or Artificial Opening
+0TPD80Z	1	Removal of Drainage Device from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD82Z	1	Removal of Monitoring Device from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD83Z	1	Removal of Infusion Device from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD87Z	1	Removal of Autologous Tissue Substitute from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD8CZ	1	Removal of Extraluminal Device from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD8DZ	1	Removal of Intraluminal Device from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD8JZ	1	Removal of Synthetic Substitute from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD8KZ	1	Removal of Nonautologous Tissue Substitute from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD8LZ	1	Removal of Artificial Sphincter from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPD8YZ	1	Removal of Other Device from Urethra, Via Natural or Artificial Opening Endoscopic
+0TPDX0Z	1	Removal of Drainage Device from Urethra, External Approach
+0TPDX2Z	1	Removal of Monitoring Device from Urethra, External Approach
+0TPDX3Z	1	Removal of Infusion Device from Urethra, External Approach
+0TPDXDZ	1	Removal of Intraluminal Device from Urethra, External Approach
+0TPDXLZ	1	Removal of Artificial Sphincter from Urethra, External Approach
+0TQ	0	Urinary System, Repair
+0TQ00ZZ	1	Repair Right Kidney, Open Approach
+0TQ03ZZ	1	Repair Right Kidney, Percutaneous Approach
+0TQ04ZZ	1	Repair Right Kidney, Percutaneous Endoscopic Approach
+0TQ07ZZ	1	Repair Right Kidney, Via Natural or Artificial Opening
+0TQ08ZZ	1	Repair Right Kidney, Via Natural or Artificial Opening Endoscopic
+0TQ10ZZ	1	Repair Left Kidney, Open Approach
+0TQ13ZZ	1	Repair Left Kidney, Percutaneous Approach
+0TQ14ZZ	1	Repair Left Kidney, Percutaneous Endoscopic Approach
+0TQ17ZZ	1	Repair Left Kidney, Via Natural or Artificial Opening
+0TQ18ZZ	1	Repair Left Kidney, Via Natural or Artificial Opening Endoscopic
+0TQ30ZZ	1	Repair Right Kidney Pelvis, Open Approach
+0TQ33ZZ	1	Repair Right Kidney Pelvis, Percutaneous Approach
+0TQ34ZZ	1	Repair Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TQ37ZZ	1	Repair Right Kidney Pelvis, Via Natural or Artificial Opening
+0TQ38ZZ	1	Repair Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TQ40ZZ	1	Repair Left Kidney Pelvis, Open Approach
+0TQ43ZZ	1	Repair Left Kidney Pelvis, Percutaneous Approach
+0TQ44ZZ	1	Repair Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TQ47ZZ	1	Repair Left Kidney Pelvis, Via Natural or Artificial Opening
+0TQ48ZZ	1	Repair Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TQ60ZZ	1	Repair Right Ureter, Open Approach
+0TQ63ZZ	1	Repair Right Ureter, Percutaneous Approach
+0TQ64ZZ	1	Repair Right Ureter, Percutaneous Endoscopic Approach
+0TQ67ZZ	1	Repair Right Ureter, Via Natural or Artificial Opening
+0TQ68ZZ	1	Repair Right Ureter, Via Natural or Artificial Opening Endoscopic
+0TQ70ZZ	1	Repair Left Ureter, Open Approach
+0TQ73ZZ	1	Repair Left Ureter, Percutaneous Approach
+0TQ74ZZ	1	Repair Left Ureter, Percutaneous Endoscopic Approach
+0TQ77ZZ	1	Repair Left Ureter, Via Natural or Artificial Opening
+0TQ78ZZ	1	Repair Left Ureter, Via Natural or Artificial Opening Endoscopic
+0TQB0ZZ	1	Repair Bladder, Open Approach
+0TQB3ZZ	1	Repair Bladder, Percutaneous Approach
+0TQB4ZZ	1	Repair Bladder, Percutaneous Endoscopic Approach
+0TQB7ZZ	1	Repair Bladder, Via Natural or Artificial Opening
+0TQB8ZZ	1	Repair Bladder, Via Natural or Artificial Opening Endoscopic
+0TQC0ZZ	1	Repair Bladder Neck, Open Approach
+0TQC3ZZ	1	Repair Bladder Neck, Percutaneous Approach
+0TQC4ZZ	1	Repair Bladder Neck, Percutaneous Endoscopic Approach
+0TQC7ZZ	1	Repair Bladder Neck, Via Natural or Artificial Opening
+0TQC8ZZ	1	Repair Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0TQD0ZZ	1	Repair Urethra, Open Approach
+0TQD3ZZ	1	Repair Urethra, Percutaneous Approach
+0TQD4ZZ	1	Repair Urethra, Percutaneous Endoscopic Approach
+0TQD7ZZ	1	Repair Urethra, Via Natural or Artificial Opening
+0TQD8ZZ	1	Repair Urethra, Via Natural or Artificial Opening Endoscopic
+0TQDXZZ	1	Repair Urethra, External Approach
+0TR	0	Urinary System, Replacement
+0TR307Z	1	Replacement of Right Kidney Pelvis with Autologous Tissue Substitute, Open Approach
+0TR30JZ	1	Replacement of Right Kidney Pelvis with Synthetic Substitute, Open Approach
+0TR30KZ	1	Replacement of Right Kidney Pelvis with Nonautologous Tissue Substitute, Open Approach
+0TR347Z	1	Replacement of Right Kidney Pelvis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TR34JZ	1	Replacement of Right Kidney Pelvis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TR34KZ	1	Replacement of Right Kidney Pelvis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TR377Z	1	Replacement of Right Kidney Pelvis with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TR37JZ	1	Replacement of Right Kidney Pelvis with Synthetic Substitute, Via Natural or Artificial Opening
+0TR37KZ	1	Replacement of Right Kidney Pelvis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TR387Z	1	Replacement of Right Kidney Pelvis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TR38JZ	1	Replacement of Right Kidney Pelvis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TR38KZ	1	Replacement of Right Kidney Pelvis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TR407Z	1	Replacement of Left Kidney Pelvis with Autologous Tissue Substitute, Open Approach
+0TR40JZ	1	Replacement of Left Kidney Pelvis with Synthetic Substitute, Open Approach
+0TR40KZ	1	Replacement of Left Kidney Pelvis with Nonautologous Tissue Substitute, Open Approach
+0TR447Z	1	Replacement of Left Kidney Pelvis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TR44JZ	1	Replacement of Left Kidney Pelvis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TR44KZ	1	Replacement of Left Kidney Pelvis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TR477Z	1	Replacement of Left Kidney Pelvis with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TR47JZ	1	Replacement of Left Kidney Pelvis with Synthetic Substitute, Via Natural or Artificial Opening
+0TR47KZ	1	Replacement of Left Kidney Pelvis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TR487Z	1	Replacement of Left Kidney Pelvis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TR48JZ	1	Replacement of Left Kidney Pelvis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TR48KZ	1	Replacement of Left Kidney Pelvis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TR607Z	1	Replacement of Right Ureter with Autologous Tissue Substitute, Open Approach
+0TR60JZ	1	Replacement of Right Ureter with Synthetic Substitute, Open Approach
+0TR60KZ	1	Replacement of Right Ureter with Nonautologous Tissue Substitute, Open Approach
+0TR647Z	1	Replacement of Right Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TR64JZ	1	Replacement of Right Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TR64KZ	1	Replacement of Right Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TR677Z	1	Replacement of Right Ureter with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TR67JZ	1	Replacement of Right Ureter with Synthetic Substitute, Via Natural or Artificial Opening
+0TR67KZ	1	Replacement of Right Ureter with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TR687Z	1	Replacement of Right Ureter with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TR68JZ	1	Replacement of Right Ureter with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TR68KZ	1	Replacement of Right Ureter with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TR707Z	1	Replacement of Left Ureter with Autologous Tissue Substitute, Open Approach
+0TR70JZ	1	Replacement of Left Ureter with Synthetic Substitute, Open Approach
+0TR70KZ	1	Replacement of Left Ureter with Nonautologous Tissue Substitute, Open Approach
+0TR747Z	1	Replacement of Left Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TR74JZ	1	Replacement of Left Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TR74KZ	1	Replacement of Left Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TR777Z	1	Replacement of Left Ureter with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TR77JZ	1	Replacement of Left Ureter with Synthetic Substitute, Via Natural or Artificial Opening
+0TR77KZ	1	Replacement of Left Ureter with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TR787Z	1	Replacement of Left Ureter with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TR78JZ	1	Replacement of Left Ureter with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TR78KZ	1	Replacement of Left Ureter with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TRB07Z	1	Replacement of Bladder with Autologous Tissue Substitute, Open Approach
+0TRB0JZ	1	Replacement of Bladder with Synthetic Substitute, Open Approach
+0TRB0KZ	1	Replacement of Bladder with Nonautologous Tissue Substitute, Open Approach
+0TRB47Z	1	Replacement of Bladder with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TRB4JZ	1	Replacement of Bladder with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TRB4KZ	1	Replacement of Bladder with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TRB77Z	1	Replacement of Bladder with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TRB7JZ	1	Replacement of Bladder with Synthetic Substitute, Via Natural or Artificial Opening
+0TRB7KZ	1	Replacement of Bladder with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TRB87Z	1	Replacement of Bladder with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TRB8JZ	1	Replacement of Bladder with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TRB8KZ	1	Replacement of Bladder with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TRC07Z	1	Replacement of Bladder Neck with Autologous Tissue Substitute, Open Approach
+0TRC0JZ	1	Replacement of Bladder Neck with Synthetic Substitute, Open Approach
+0TRC0KZ	1	Replacement of Bladder Neck with Nonautologous Tissue Substitute, Open Approach
+0TRC47Z	1	Replacement of Bladder Neck with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TRC4JZ	1	Replacement of Bladder Neck with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TRC4KZ	1	Replacement of Bladder Neck with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TRC77Z	1	Replacement of Bladder Neck with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TRC7JZ	1	Replacement of Bladder Neck with Synthetic Substitute, Via Natural or Artificial Opening
+0TRC7KZ	1	Replacement of Bladder Neck with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TRC87Z	1	Replacement of Bladder Neck with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TRC8JZ	1	Replacement of Bladder Neck with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TRC8KZ	1	Replacement of Bladder Neck with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TRD07Z	1	Replacement of Urethra with Autologous Tissue Substitute, Open Approach
+0TRD0JZ	1	Replacement of Urethra with Synthetic Substitute, Open Approach
+0TRD0KZ	1	Replacement of Urethra with Nonautologous Tissue Substitute, Open Approach
+0TRD47Z	1	Replacement of Urethra with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TRD4JZ	1	Replacement of Urethra with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TRD4KZ	1	Replacement of Urethra with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TRD77Z	1	Replacement of Urethra with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TRD7JZ	1	Replacement of Urethra with Synthetic Substitute, Via Natural or Artificial Opening
+0TRD7KZ	1	Replacement of Urethra with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TRD87Z	1	Replacement of Urethra with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TRD8JZ	1	Replacement of Urethra with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TRD8KZ	1	Replacement of Urethra with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TRDX7Z	1	Replacement of Urethra with Autologous Tissue Substitute, External Approach
+0TRDXJZ	1	Replacement of Urethra with Synthetic Substitute, External Approach
+0TRDXKZ	1	Replacement of Urethra with Nonautologous Tissue Substitute, External Approach
+0TS	0	Urinary System, Reposition
+0TS00ZZ	1	Reposition Right Kidney, Open Approach
+0TS04ZZ	1	Reposition Right Kidney, Percutaneous Endoscopic Approach
+0TS10ZZ	1	Reposition Left Kidney, Open Approach
+0TS14ZZ	1	Reposition Left Kidney, Percutaneous Endoscopic Approach
+0TS20ZZ	1	Reposition Bilateral Kidneys, Open Approach
+0TS24ZZ	1	Reposition Bilateral Kidneys, Percutaneous Endoscopic Approach
+0TS30ZZ	1	Reposition Right Kidney Pelvis, Open Approach
+0TS34ZZ	1	Reposition Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TS40ZZ	1	Reposition Left Kidney Pelvis, Open Approach
+0TS44ZZ	1	Reposition Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TS60ZZ	1	Reposition Right Ureter, Open Approach
+0TS64ZZ	1	Reposition Right Ureter, Percutaneous Endoscopic Approach
+0TS70ZZ	1	Reposition Left Ureter, Open Approach
+0TS74ZZ	1	Reposition Left Ureter, Percutaneous Endoscopic Approach
+0TS80ZZ	1	Reposition Bilateral Ureters, Open Approach
+0TS84ZZ	1	Reposition Bilateral Ureters, Percutaneous Endoscopic Approach
+0TSB0ZZ	1	Reposition Bladder, Open Approach
+0TSB4ZZ	1	Reposition Bladder, Percutaneous Endoscopic Approach
+0TSC0ZZ	1	Reposition Bladder Neck, Open Approach
+0TSC4ZZ	1	Reposition Bladder Neck, Percutaneous Endoscopic Approach
+0TSD0ZZ	1	Reposition Urethra, Open Approach
+0TSD4ZZ	1	Reposition Urethra, Percutaneous Endoscopic Approach
+0TT	0	Urinary System, Resection
+0TT00Z0	1	Resection of Right Kidney, Open Approach, Allogeneic
+0TT00Z1	1	Resection of Right Kidney, Open Approach, Syngeneic
+0TT00Z2	1	Resection of Right Kidney, Open Approach, Zooplastic
+0TT00ZZ	1	Resection of Right Kidney, Open Approach
+0TT04ZG	1	Resection of Right Kidney, Percutaneous Endoscopic Approach, Hand-Assisted
+0TT04ZZ	1	Resection of Right Kidney, Percutaneous Endoscopic Approach
+0TT10Z0	1	Resection of Left Kidney, Open Approach, Allogeneic
+0TT10Z1	1	Resection of Left Kidney, Open Approach, Syngeneic
+0TT10Z2	1	Resection of Left Kidney, Open Approach, Zooplastic
+0TT10ZZ	1	Resection of Left Kidney, Open Approach
+0TT14ZG	1	Resection of Left Kidney, Percutaneous Endoscopic Approach, Hand-Assisted
+0TT14ZZ	1	Resection of Left Kidney, Percutaneous Endoscopic Approach
+0TT20ZZ	1	Resection of Bilateral Kidneys, Open Approach
+0TT24ZG	1	Resection of Bilateral Kidneys, Percutaneous Endoscopic Approach, Hand-Assisted
+0TT24ZZ	1	Resection of Bilateral Kidneys, Percutaneous Endoscopic Approach
+0TT30ZZ	1	Resection of Right Kidney Pelvis, Open Approach
+0TT34ZZ	1	Resection of Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TT37ZZ	1	Resection of Right Kidney Pelvis, Via Natural or Artificial Opening
+0TT38ZZ	1	Resection of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TT40ZZ	1	Resection of Left Kidney Pelvis, Open Approach
+0TT44ZZ	1	Resection of Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TT47ZZ	1	Resection of Left Kidney Pelvis, Via Natural or Artificial Opening
+0TT48ZZ	1	Resection of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TT60ZZ	1	Resection of Right Ureter, Open Approach
+0TT64ZZ	1	Resection of Right Ureter, Percutaneous Endoscopic Approach
+0TT67ZZ	1	Resection of Right Ureter, Via Natural or Artificial Opening
+0TT68ZZ	1	Resection of Right Ureter, Via Natural or Artificial Opening Endoscopic
+0TT70ZZ	1	Resection of Left Ureter, Open Approach
+0TT74ZZ	1	Resection of Left Ureter, Percutaneous Endoscopic Approach
+0TT77ZZ	1	Resection of Left Ureter, Via Natural or Artificial Opening
+0TT78ZZ	1	Resection of Left Ureter, Via Natural or Artificial Opening Endoscopic
+0TTB0ZZ	1	Resection of Bladder, Open Approach
+0TTB4ZZ	1	Resection of Bladder, Percutaneous Endoscopic Approach
+0TTB7ZZ	1	Resection of Bladder, Via Natural or Artificial Opening
+0TTB8ZZ	1	Resection of Bladder, Via Natural or Artificial Opening Endoscopic
+0TTC0ZZ	1	Resection of Bladder Neck, Open Approach
+0TTC4ZZ	1	Resection of Bladder Neck, Percutaneous Endoscopic Approach
+0TTC7ZZ	1	Resection of Bladder Neck, Via Natural or Artificial Opening
+0TTC8ZZ	1	Resection of Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0TTD0ZZ	1	Resection of Urethra, Open Approach
+0TTD4ZZ	1	Resection of Urethra, Percutaneous Endoscopic Approach
+0TTD7ZZ	1	Resection of Urethra, Via Natural or Artificial Opening
+0TTD8ZZ	1	Resection of Urethra, Via Natural or Artificial Opening Endoscopic
+0TU	0	Urinary System, Supplement
+0TU307Z	1	Supplement Right Kidney Pelvis with Autologous Tissue Substitute, Open Approach
+0TU30JZ	1	Supplement Right Kidney Pelvis with Synthetic Substitute, Open Approach
+0TU30KZ	1	Supplement Right Kidney Pelvis with Nonautologous Tissue Substitute, Open Approach
+0TU347Z	1	Supplement Right Kidney Pelvis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TU34JZ	1	Supplement Right Kidney Pelvis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TU34KZ	1	Supplement Right Kidney Pelvis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TU377Z	1	Supplement Right Kidney Pelvis with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TU37JZ	1	Supplement Right Kidney Pelvis with Synthetic Substitute, Via Natural or Artificial Opening
+0TU37KZ	1	Supplement Right Kidney Pelvis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TU387Z	1	Supplement Right Kidney Pelvis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TU38JZ	1	Supplement Right Kidney Pelvis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TU38KZ	1	Supplement Right Kidney Pelvis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TU407Z	1	Supplement Left Kidney Pelvis with Autologous Tissue Substitute, Open Approach
+0TU40JZ	1	Supplement Left Kidney Pelvis with Synthetic Substitute, Open Approach
+0TU40KZ	1	Supplement Left Kidney Pelvis with Nonautologous Tissue Substitute, Open Approach
+0TU447Z	1	Supplement Left Kidney Pelvis with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TU44JZ	1	Supplement Left Kidney Pelvis with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TU44KZ	1	Supplement Left Kidney Pelvis with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TU477Z	1	Supplement Left Kidney Pelvis with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TU47JZ	1	Supplement Left Kidney Pelvis with Synthetic Substitute, Via Natural or Artificial Opening
+0TU47KZ	1	Supplement Left Kidney Pelvis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TU487Z	1	Supplement Left Kidney Pelvis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TU48JZ	1	Supplement Left Kidney Pelvis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TU48KZ	1	Supplement Left Kidney Pelvis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TU607Z	1	Supplement Right Ureter with Autologous Tissue Substitute, Open Approach
+0TU60JZ	1	Supplement Right Ureter with Synthetic Substitute, Open Approach
+0TU60KZ	1	Supplement Right Ureter with Nonautologous Tissue Substitute, Open Approach
+0TU647Z	1	Supplement Right Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TU64JZ	1	Supplement Right Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TU64KZ	1	Supplement Right Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TU677Z	1	Supplement Right Ureter with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TU67JZ	1	Supplement Right Ureter with Synthetic Substitute, Via Natural or Artificial Opening
+0TU67KZ	1	Supplement Right Ureter with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TU687Z	1	Supplement Right Ureter with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TU68JZ	1	Supplement Right Ureter with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TU68KZ	1	Supplement Right Ureter with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TU707Z	1	Supplement Left Ureter with Autologous Tissue Substitute, Open Approach
+0TU70JZ	1	Supplement Left Ureter with Synthetic Substitute, Open Approach
+0TU70KZ	1	Supplement Left Ureter with Nonautologous Tissue Substitute, Open Approach
+0TU747Z	1	Supplement Left Ureter with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TU74JZ	1	Supplement Left Ureter with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TU74KZ	1	Supplement Left Ureter with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TU777Z	1	Supplement Left Ureter with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TU77JZ	1	Supplement Left Ureter with Synthetic Substitute, Via Natural or Artificial Opening
+0TU77KZ	1	Supplement Left Ureter with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TU787Z	1	Supplement Left Ureter with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TU78JZ	1	Supplement Left Ureter with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TU78KZ	1	Supplement Left Ureter with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TUB07Z	1	Supplement Bladder with Autologous Tissue Substitute, Open Approach
+0TUB0JZ	1	Supplement Bladder with Synthetic Substitute, Open Approach
+0TUB0KZ	1	Supplement Bladder with Nonautologous Tissue Substitute, Open Approach
+0TUB47Z	1	Supplement Bladder with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TUB4JZ	1	Supplement Bladder with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TUB4KZ	1	Supplement Bladder with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TUB77Z	1	Supplement Bladder with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TUB7JZ	1	Supplement Bladder with Synthetic Substitute, Via Natural or Artificial Opening
+0TUB7KZ	1	Supplement Bladder with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TUB87Z	1	Supplement Bladder with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TUB8JZ	1	Supplement Bladder with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TUB8KZ	1	Supplement Bladder with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TUC07Z	1	Supplement Bladder Neck with Autologous Tissue Substitute, Open Approach
+0TUC0JZ	1	Supplement Bladder Neck with Synthetic Substitute, Open Approach
+0TUC0KZ	1	Supplement Bladder Neck with Nonautologous Tissue Substitute, Open Approach
+0TUC47Z	1	Supplement Bladder Neck with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TUC4JZ	1	Supplement Bladder Neck with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TUC4KZ	1	Supplement Bladder Neck with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TUC77Z	1	Supplement Bladder Neck with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TUC7JZ	1	Supplement Bladder Neck with Synthetic Substitute, Via Natural or Artificial Opening
+0TUC7KZ	1	Supplement Bladder Neck with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TUC87Z	1	Supplement Bladder Neck with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TUC8JZ	1	Supplement Bladder Neck with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TUC8KZ	1	Supplement Bladder Neck with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TUD07Z	1	Supplement Urethra with Autologous Tissue Substitute, Open Approach
+0TUD0JZ	1	Supplement Urethra with Synthetic Substitute, Open Approach
+0TUD0KZ	1	Supplement Urethra with Nonautologous Tissue Substitute, Open Approach
+0TUD47Z	1	Supplement Urethra with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TUD4JZ	1	Supplement Urethra with Synthetic Substitute, Percutaneous Endoscopic Approach
+0TUD4KZ	1	Supplement Urethra with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0TUD77Z	1	Supplement Urethra with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0TUD7JZ	1	Supplement Urethra with Synthetic Substitute, Via Natural or Artificial Opening
+0TUD7KZ	1	Supplement Urethra with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0TUD87Z	1	Supplement Urethra with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TUD8JZ	1	Supplement Urethra with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0TUD8KZ	1	Supplement Urethra with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0TUDX7Z	1	Supplement Urethra with Autologous Tissue Substitute, External Approach
+0TUDXJZ	1	Supplement Urethra with Synthetic Substitute, External Approach
+0TUDXKZ	1	Supplement Urethra with Nonautologous Tissue Substitute, External Approach
+0TV	0	Urinary System, Restriction
+0TV30CZ	1	Restriction of Right Kidney Pelvis with Extraluminal Device, Open Approach
+0TV30DZ	1	Restriction of Right Kidney Pelvis with Intraluminal Device, Open Approach
+0TV30ZZ	1	Restriction of Right Kidney Pelvis, Open Approach
+0TV33CZ	1	Restriction of Right Kidney Pelvis with Extraluminal Device, Percutaneous Approach
+0TV33DZ	1	Restriction of Right Kidney Pelvis with Intraluminal Device, Percutaneous Approach
+0TV33ZZ	1	Restriction of Right Kidney Pelvis, Percutaneous Approach
+0TV34CZ	1	Restriction of Right Kidney Pelvis with Extraluminal Device, Percutaneous Endoscopic Approach
+0TV34DZ	1	Restriction of Right Kidney Pelvis with Intraluminal Device, Percutaneous Endoscopic Approach
+0TV34ZZ	1	Restriction of Right Kidney Pelvis, Percutaneous Endoscopic Approach
+0TV37DZ	1	Restriction of Right Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening
+0TV37ZZ	1	Restriction of Right Kidney Pelvis, Via Natural or Artificial Opening
+0TV38DZ	1	Restriction of Right Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TV38ZZ	1	Restriction of Right Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TV40CZ	1	Restriction of Left Kidney Pelvis with Extraluminal Device, Open Approach
+0TV40DZ	1	Restriction of Left Kidney Pelvis with Intraluminal Device, Open Approach
+0TV40ZZ	1	Restriction of Left Kidney Pelvis, Open Approach
+0TV43CZ	1	Restriction of Left Kidney Pelvis with Extraluminal Device, Percutaneous Approach
+0TV43DZ	1	Restriction of Left Kidney Pelvis with Intraluminal Device, Percutaneous Approach
+0TV43ZZ	1	Restriction of Left Kidney Pelvis, Percutaneous Approach
+0TV44CZ	1	Restriction of Left Kidney Pelvis with Extraluminal Device, Percutaneous Endoscopic Approach
+0TV44DZ	1	Restriction of Left Kidney Pelvis with Intraluminal Device, Percutaneous Endoscopic Approach
+0TV44ZZ	1	Restriction of Left Kidney Pelvis, Percutaneous Endoscopic Approach
+0TV47DZ	1	Restriction of Left Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening
+0TV47ZZ	1	Restriction of Left Kidney Pelvis, Via Natural or Artificial Opening
+0TV48DZ	1	Restriction of Left Kidney Pelvis with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TV48ZZ	1	Restriction of Left Kidney Pelvis, Via Natural or Artificial Opening Endoscopic
+0TV60CZ	1	Restriction of Right Ureter with Extraluminal Device, Open Approach
+0TV60DZ	1	Restriction of Right Ureter with Intraluminal Device, Open Approach
+0TV60ZZ	1	Restriction of Right Ureter, Open Approach
+0TV63CZ	1	Restriction of Right Ureter with Extraluminal Device, Percutaneous Approach
+0TV63DZ	1	Restriction of Right Ureter with Intraluminal Device, Percutaneous Approach
+0TV63ZZ	1	Restriction of Right Ureter, Percutaneous Approach
+0TV64CZ	1	Restriction of Right Ureter with Extraluminal Device, Percutaneous Endoscopic Approach
+0TV64DZ	1	Restriction of Right Ureter with Intraluminal Device, Percutaneous Endoscopic Approach
+0TV64ZZ	1	Restriction of Right Ureter, Percutaneous Endoscopic Approach
+0TV67DZ	1	Restriction of Right Ureter with Intraluminal Device, Via Natural or Artificial Opening
+0TV67ZZ	1	Restriction of Right Ureter, Via Natural or Artificial Opening
+0TV68DZ	1	Restriction of Right Ureter with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TV68ZZ	1	Restriction of Right Ureter, Via Natural or Artificial Opening Endoscopic
+0TV70CZ	1	Restriction of Left Ureter with Extraluminal Device, Open Approach
+0TV70DZ	1	Restriction of Left Ureter with Intraluminal Device, Open Approach
+0TV70ZZ	1	Restriction of Left Ureter, Open Approach
+0TV73CZ	1	Restriction of Left Ureter with Extraluminal Device, Percutaneous Approach
+0TV73DZ	1	Restriction of Left Ureter with Intraluminal Device, Percutaneous Approach
+0TV73ZZ	1	Restriction of Left Ureter, Percutaneous Approach
+0TV74CZ	1	Restriction of Left Ureter with Extraluminal Device, Percutaneous Endoscopic Approach
+0TV74DZ	1	Restriction of Left Ureter with Intraluminal Device, Percutaneous Endoscopic Approach
+0TV74ZZ	1	Restriction of Left Ureter, Percutaneous Endoscopic Approach
+0TV77DZ	1	Restriction of Left Ureter with Intraluminal Device, Via Natural or Artificial Opening
+0TV77ZZ	1	Restriction of Left Ureter, Via Natural or Artificial Opening
+0TV78DZ	1	Restriction of Left Ureter with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TV78ZZ	1	Restriction of Left Ureter, Via Natural or Artificial Opening Endoscopic
+0TVB0CZ	1	Restriction of Bladder with Extraluminal Device, Open Approach
+0TVB0DZ	1	Restriction of Bladder with Intraluminal Device, Open Approach
+0TVB0ZZ	1	Restriction of Bladder, Open Approach
+0TVB3CZ	1	Restriction of Bladder with Extraluminal Device, Percutaneous Approach
+0TVB3DZ	1	Restriction of Bladder with Intraluminal Device, Percutaneous Approach
+0TVB3ZZ	1	Restriction of Bladder, Percutaneous Approach
+0TVB4CZ	1	Restriction of Bladder with Extraluminal Device, Percutaneous Endoscopic Approach
+0TVB4DZ	1	Restriction of Bladder with Intraluminal Device, Percutaneous Endoscopic Approach
+0TVB4ZZ	1	Restriction of Bladder, Percutaneous Endoscopic Approach
+0TVB7DZ	1	Restriction of Bladder with Intraluminal Device, Via Natural or Artificial Opening
+0TVB7ZZ	1	Restriction of Bladder, Via Natural or Artificial Opening
+0TVB8DZ	1	Restriction of Bladder with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TVB8ZZ	1	Restriction of Bladder, Via Natural or Artificial Opening Endoscopic
+0TVC0CZ	1	Restriction of Bladder Neck with Extraluminal Device, Open Approach
+0TVC0DZ	1	Restriction of Bladder Neck with Intraluminal Device, Open Approach
+0TVC0ZZ	1	Restriction of Bladder Neck, Open Approach
+0TVC3CZ	1	Restriction of Bladder Neck with Extraluminal Device, Percutaneous Approach
+0TVC3DZ	1	Restriction of Bladder Neck with Intraluminal Device, Percutaneous Approach
+0TVC3ZZ	1	Restriction of Bladder Neck, Percutaneous Approach
+0TVC4CZ	1	Restriction of Bladder Neck with Extraluminal Device, Percutaneous Endoscopic Approach
+0TVC4DZ	1	Restriction of Bladder Neck with Intraluminal Device, Percutaneous Endoscopic Approach
+0TVC4ZZ	1	Restriction of Bladder Neck, Percutaneous Endoscopic Approach
+0TVC7DZ	1	Restriction of Bladder Neck with Intraluminal Device, Via Natural or Artificial Opening
+0TVC7ZZ	1	Restriction of Bladder Neck, Via Natural or Artificial Opening
+0TVC8DZ	1	Restriction of Bladder Neck with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TVC8ZZ	1	Restriction of Bladder Neck, Via Natural or Artificial Opening Endoscopic
+0TVD0CZ	1	Restriction of Urethra with Extraluminal Device, Open Approach
+0TVD0DZ	1	Restriction of Urethra with Intraluminal Device, Open Approach
+0TVD0ZZ	1	Restriction of Urethra, Open Approach
+0TVD3CZ	1	Restriction of Urethra with Extraluminal Device, Percutaneous Approach
+0TVD3DZ	1	Restriction of Urethra with Intraluminal Device, Percutaneous Approach
+0TVD3ZZ	1	Restriction of Urethra, Percutaneous Approach
+0TVD4CZ	1	Restriction of Urethra with Extraluminal Device, Percutaneous Endoscopic Approach
+0TVD4DZ	1	Restriction of Urethra with Intraluminal Device, Percutaneous Endoscopic Approach
+0TVD4ZZ	1	Restriction of Urethra, Percutaneous Endoscopic Approach
+0TVD7DZ	1	Restriction of Urethra with Intraluminal Device, Via Natural or Artificial Opening
+0TVD7ZZ	1	Restriction of Urethra, Via Natural or Artificial Opening
+0TVD8DZ	1	Restriction of Urethra with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0TVD8ZZ	1	Restriction of Urethra, Via Natural or Artificial Opening Endoscopic
+0TVDXZZ	1	Restriction of Urethra, External Approach
+0TW	0	Urinary System, Revision
+0TW500Z	1	Revision of Drainage Device in Kidney, Open Approach
+0TW502Z	1	Revision of Monitoring Device in Kidney, Open Approach
+0TW503Z	1	Revision of Infusion Device in Kidney, Open Approach
+0TW507Z	1	Revision of Autologous Tissue Substitute in Kidney, Open Approach
+0TW50CZ	1	Revision of Extraluminal Device in Kidney, Open Approach
+0TW50DZ	1	Revision of Intraluminal Device in Kidney, Open Approach
+0TW50JZ	1	Revision of Synthetic Substitute in Kidney, Open Approach
+0TW50KZ	1	Revision of Nonautologous Tissue Substitute in Kidney, Open Approach
+0TW50YZ	1	Revision of Other Device in Kidney, Open Approach
+0TW530Z	1	Revision of Drainage Device in Kidney, Percutaneous Approach
+0TW532Z	1	Revision of Monitoring Device in Kidney, Percutaneous Approach
+0TW533Z	1	Revision of Infusion Device in Kidney, Percutaneous Approach
+0TW537Z	1	Revision of Autologous Tissue Substitute in Kidney, Percutaneous Approach
+0TW53CZ	1	Revision of Extraluminal Device in Kidney, Percutaneous Approach
+0TW53DZ	1	Revision of Intraluminal Device in Kidney, Percutaneous Approach
+0TW53JZ	1	Revision of Synthetic Substitute in Kidney, Percutaneous Approach
+0TW53KZ	1	Revision of Nonautologous Tissue Substitute in Kidney, Percutaneous Approach
+0TW53YZ	1	Revision of Other Device in Kidney, Percutaneous Approach
+0TW540Z	1	Revision of Drainage Device in Kidney, Percutaneous Endoscopic Approach
+0TW542Z	1	Revision of Monitoring Device in Kidney, Percutaneous Endoscopic Approach
+0TW543Z	1	Revision of Infusion Device in Kidney, Percutaneous Endoscopic Approach
+0TW547Z	1	Revision of Autologous Tissue Substitute in Kidney, Percutaneous Endoscopic Approach
+0TW54CZ	1	Revision of Extraluminal Device in Kidney, Percutaneous Endoscopic Approach
+0TW54DZ	1	Revision of Intraluminal Device in Kidney, Percutaneous Endoscopic Approach
+0TW54JZ	1	Revision of Synthetic Substitute in Kidney, Percutaneous Endoscopic Approach
+0TW54KZ	1	Revision of Nonautologous Tissue Substitute in Kidney, Percutaneous Endoscopic Approach
+0TW54YZ	1	Revision of Other Device in Kidney, Percutaneous Endoscopic Approach
+0TW570Z	1	Revision of Drainage Device in Kidney, Via Natural or Artificial Opening
+0TW572Z	1	Revision of Monitoring Device in Kidney, Via Natural or Artificial Opening
+0TW573Z	1	Revision of Infusion Device in Kidney, Via Natural or Artificial Opening
+0TW577Z	1	Revision of Autologous Tissue Substitute in Kidney, Via Natural or Artificial Opening
+0TW57CZ	1	Revision of Extraluminal Device in Kidney, Via Natural or Artificial Opening
+0TW57DZ	1	Revision of Intraluminal Device in Kidney, Via Natural or Artificial Opening
+0TW57JZ	1	Revision of Synthetic Substitute in Kidney, Via Natural or Artificial Opening
+0TW57KZ	1	Revision of Nonautologous Tissue Substitute in Kidney, Via Natural or Artificial Opening
+0TW57YZ	1	Revision of Other Device in Kidney, Via Natural or Artificial Opening
+0TW580Z	1	Revision of Drainage Device in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW582Z	1	Revision of Monitoring Device in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW583Z	1	Revision of Infusion Device in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW587Z	1	Revision of Autologous Tissue Substitute in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW58CZ	1	Revision of Extraluminal Device in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW58DZ	1	Revision of Intraluminal Device in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW58JZ	1	Revision of Synthetic Substitute in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW58KZ	1	Revision of Nonautologous Tissue Substitute in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW58YZ	1	Revision of Other Device in Kidney, Via Natural or Artificial Opening Endoscopic
+0TW5X0Z	1	Revision of Drainage Device in Kidney, External Approach
+0TW5X2Z	1	Revision of Monitoring Device in Kidney, External Approach
+0TW5X3Z	1	Revision of Infusion Device in Kidney, External Approach
+0TW5X7Z	1	Revision of Autologous Tissue Substitute in Kidney, External Approach
+0TW5XCZ	1	Revision of Extraluminal Device in Kidney, External Approach
+0TW5XDZ	1	Revision of Intraluminal Device in Kidney, External Approach
+0TW5XJZ	1	Revision of Synthetic Substitute in Kidney, External Approach
+0TW5XKZ	1	Revision of Nonautologous Tissue Substitute in Kidney, External Approach
+0TW900Z	1	Revision of Drainage Device in Ureter, Open Approach
+0TW902Z	1	Revision of Monitoring Device in Ureter, Open Approach
+0TW903Z	1	Revision of Infusion Device in Ureter, Open Approach
+0TW907Z	1	Revision of Autologous Tissue Substitute in Ureter, Open Approach
+0TW90CZ	1	Revision of Extraluminal Device in Ureter, Open Approach
+0TW90DZ	1	Revision of Intraluminal Device in Ureter, Open Approach
+0TW90JZ	1	Revision of Synthetic Substitute in Ureter, Open Approach
+0TW90KZ	1	Revision of Nonautologous Tissue Substitute in Ureter, Open Approach
+0TW90MZ	1	Revision of Stimulator Lead in Ureter, Open Approach
+0TW90YZ	1	Revision of Other Device in Ureter, Open Approach
+0TW930Z	1	Revision of Drainage Device in Ureter, Percutaneous Approach
+0TW932Z	1	Revision of Monitoring Device in Ureter, Percutaneous Approach
+0TW933Z	1	Revision of Infusion Device in Ureter, Percutaneous Approach
+0TW937Z	1	Revision of Autologous Tissue Substitute in Ureter, Percutaneous Approach
+0TW93CZ	1	Revision of Extraluminal Device in Ureter, Percutaneous Approach
+0TW93DZ	1	Revision of Intraluminal Device in Ureter, Percutaneous Approach
+0TW93JZ	1	Revision of Synthetic Substitute in Ureter, Percutaneous Approach
+0TW93KZ	1	Revision of Nonautologous Tissue Substitute in Ureter, Percutaneous Approach
+0TW93MZ	1	Revision of Stimulator Lead in Ureter, Percutaneous Approach
+0TW93YZ	1	Revision of Other Device in Ureter, Percutaneous Approach
+0TW940Z	1	Revision of Drainage Device in Ureter, Percutaneous Endoscopic Approach
+0TW942Z	1	Revision of Monitoring Device in Ureter, Percutaneous Endoscopic Approach
+0TW943Z	1	Revision of Infusion Device in Ureter, Percutaneous Endoscopic Approach
+0TW947Z	1	Revision of Autologous Tissue Substitute in Ureter, Percutaneous Endoscopic Approach
+0TW94CZ	1	Revision of Extraluminal Device in Ureter, Percutaneous Endoscopic Approach
+0TW94DZ	1	Revision of Intraluminal Device in Ureter, Percutaneous Endoscopic Approach
+0TW94JZ	1	Revision of Synthetic Substitute in Ureter, Percutaneous Endoscopic Approach
+0TW94KZ	1	Revision of Nonautologous Tissue Substitute in Ureter, Percutaneous Endoscopic Approach
+0TW94MZ	1	Revision of Stimulator Lead in Ureter, Percutaneous Endoscopic Approach
+0TW94YZ	1	Revision of Other Device in Ureter, Percutaneous Endoscopic Approach
+0TW970Z	1	Revision of Drainage Device in Ureter, Via Natural or Artificial Opening
+0TW972Z	1	Revision of Monitoring Device in Ureter, Via Natural or Artificial Opening
+0TW973Z	1	Revision of Infusion Device in Ureter, Via Natural or Artificial Opening
+0TW977Z	1	Revision of Autologous Tissue Substitute in Ureter, Via Natural or Artificial Opening
+0TW97CZ	1	Revision of Extraluminal Device in Ureter, Via Natural or Artificial Opening
+0TW97DZ	1	Revision of Intraluminal Device in Ureter, Via Natural or Artificial Opening
+0TW97JZ	1	Revision of Synthetic Substitute in Ureter, Via Natural or Artificial Opening
+0TW97KZ	1	Revision of Nonautologous Tissue Substitute in Ureter, Via Natural or Artificial Opening
+0TW97MZ	1	Revision of Stimulator Lead in Ureter, Via Natural or Artificial Opening
+0TW97YZ	1	Revision of Other Device in Ureter, Via Natural or Artificial Opening
+0TW980Z	1	Revision of Drainage Device in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW982Z	1	Revision of Monitoring Device in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW983Z	1	Revision of Infusion Device in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW987Z	1	Revision of Autologous Tissue Substitute in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW98CZ	1	Revision of Extraluminal Device in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW98DZ	1	Revision of Intraluminal Device in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW98JZ	1	Revision of Synthetic Substitute in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW98KZ	1	Revision of Nonautologous Tissue Substitute in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW98MZ	1	Revision of Stimulator Lead in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW98YZ	1	Revision of Other Device in Ureter, Via Natural or Artificial Opening Endoscopic
+0TW9X0Z	1	Revision of Drainage Device in Ureter, External Approach
+0TW9X2Z	1	Revision of Monitoring Device in Ureter, External Approach
+0TW9X3Z	1	Revision of Infusion Device in Ureter, External Approach
+0TW9X7Z	1	Revision of Autologous Tissue Substitute in Ureter, External Approach
+0TW9XCZ	1	Revision of Extraluminal Device in Ureter, External Approach
+0TW9XDZ	1	Revision of Intraluminal Device in Ureter, External Approach
+0TW9XJZ	1	Revision of Synthetic Substitute in Ureter, External Approach
+0TW9XKZ	1	Revision of Nonautologous Tissue Substitute in Ureter, External Approach
+0TW9XMZ	1	Revision of Stimulator Lead in Ureter, External Approach
+0TWB00Z	1	Revision of Drainage Device in Bladder, Open Approach
+0TWB02Z	1	Revision of Monitoring Device in Bladder, Open Approach
+0TWB03Z	1	Revision of Infusion Device in Bladder, Open Approach
+0TWB07Z	1	Revision of Autologous Tissue Substitute in Bladder, Open Approach
+0TWB0CZ	1	Revision of Extraluminal Device in Bladder, Open Approach
+0TWB0DZ	1	Revision of Intraluminal Device in Bladder, Open Approach
+0TWB0JZ	1	Revision of Synthetic Substitute in Bladder, Open Approach
+0TWB0KZ	1	Revision of Nonautologous Tissue Substitute in Bladder, Open Approach
+0TWB0LZ	1	Revision of Artificial Sphincter in Bladder, Open Approach
+0TWB0MZ	1	Revision of Stimulator Lead in Bladder, Open Approach
+0TWB0YZ	1	Revision of Other Device in Bladder, Open Approach
+0TWB30Z	1	Revision of Drainage Device in Bladder, Percutaneous Approach
+0TWB32Z	1	Revision of Monitoring Device in Bladder, Percutaneous Approach
+0TWB33Z	1	Revision of Infusion Device in Bladder, Percutaneous Approach
+0TWB37Z	1	Revision of Autologous Tissue Substitute in Bladder, Percutaneous Approach
+0TWB3CZ	1	Revision of Extraluminal Device in Bladder, Percutaneous Approach
+0TWB3DZ	1	Revision of Intraluminal Device in Bladder, Percutaneous Approach
+0TWB3JZ	1	Revision of Synthetic Substitute in Bladder, Percutaneous Approach
+0TWB3KZ	1	Revision of Nonautologous Tissue Substitute in Bladder, Percutaneous Approach
+0TWB3LZ	1	Revision of Artificial Sphincter in Bladder, Percutaneous Approach
+0TWB3MZ	1	Revision of Stimulator Lead in Bladder, Percutaneous Approach
+0TWB3YZ	1	Revision of Other Device in Bladder, Percutaneous Approach
+0TWB40Z	1	Revision of Drainage Device in Bladder, Percutaneous Endoscopic Approach
+0TWB42Z	1	Revision of Monitoring Device in Bladder, Percutaneous Endoscopic Approach
+0TWB43Z	1	Revision of Infusion Device in Bladder, Percutaneous Endoscopic Approach
+0TWB47Z	1	Revision of Autologous Tissue Substitute in Bladder, Percutaneous Endoscopic Approach
+0TWB4CZ	1	Revision of Extraluminal Device in Bladder, Percutaneous Endoscopic Approach
+0TWB4DZ	1	Revision of Intraluminal Device in Bladder, Percutaneous Endoscopic Approach
+0TWB4JZ	1	Revision of Synthetic Substitute in Bladder, Percutaneous Endoscopic Approach
+0TWB4KZ	1	Revision of Nonautologous Tissue Substitute in Bladder, Percutaneous Endoscopic Approach
+0TWB4LZ	1	Revision of Artificial Sphincter in Bladder, Percutaneous Endoscopic Approach
+0TWB4MZ	1	Revision of Stimulator Lead in Bladder, Percutaneous Endoscopic Approach
+0TWB4YZ	1	Revision of Other Device in Bladder, Percutaneous Endoscopic Approach
+0TWB70Z	1	Revision of Drainage Device in Bladder, Via Natural or Artificial Opening
+0TWB72Z	1	Revision of Monitoring Device in Bladder, Via Natural or Artificial Opening
+0TWB73Z	1	Revision of Infusion Device in Bladder, Via Natural or Artificial Opening
+0TWB77Z	1	Revision of Autologous Tissue Substitute in Bladder, Via Natural or Artificial Opening
+0TWB7CZ	1	Revision of Extraluminal Device in Bladder, Via Natural or Artificial Opening
+0TWB7DZ	1	Revision of Intraluminal Device in Bladder, Via Natural or Artificial Opening
+0TWB7JZ	1	Revision of Synthetic Substitute in Bladder, Via Natural or Artificial Opening
+0TWB7KZ	1	Revision of Nonautologous Tissue Substitute in Bladder, Via Natural or Artificial Opening
+0TWB7LZ	1	Revision of Artificial Sphincter in Bladder, Via Natural or Artificial Opening
+0TWB7MZ	1	Revision of Stimulator Lead in Bladder, Via Natural or Artificial Opening
+0TWB7YZ	1	Revision of Other Device in Bladder, Via Natural or Artificial Opening
+0TWB80Z	1	Revision of Drainage Device in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB82Z	1	Revision of Monitoring Device in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB83Z	1	Revision of Infusion Device in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB87Z	1	Revision of Autologous Tissue Substitute in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB8CZ	1	Revision of Extraluminal Device in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB8DZ	1	Revision of Intraluminal Device in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB8JZ	1	Revision of Synthetic Substitute in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB8KZ	1	Revision of Nonautologous Tissue Substitute in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB8LZ	1	Revision of Artificial Sphincter in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB8MZ	1	Revision of Stimulator Lead in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWB8YZ	1	Revision of Other Device in Bladder, Via Natural or Artificial Opening Endoscopic
+0TWBX0Z	1	Revision of Drainage Device in Bladder, External Approach
+0TWBX2Z	1	Revision of Monitoring Device in Bladder, External Approach
+0TWBX3Z	1	Revision of Infusion Device in Bladder, External Approach
+0TWBX7Z	1	Revision of Autologous Tissue Substitute in Bladder, External Approach
+0TWBXCZ	1	Revision of Extraluminal Device in Bladder, External Approach
+0TWBXDZ	1	Revision of Intraluminal Device in Bladder, External Approach
+0TWBXJZ	1	Revision of Synthetic Substitute in Bladder, External Approach
+0TWBXKZ	1	Revision of Nonautologous Tissue Substitute in Bladder, External Approach
+0TWBXLZ	1	Revision of Artificial Sphincter in Bladder, External Approach
+0TWBXMZ	1	Revision of Stimulator Lead in Bladder, External Approach
+0TWD00Z	1	Revision of Drainage Device in Urethra, Open Approach
+0TWD02Z	1	Revision of Monitoring Device in Urethra, Open Approach
+0TWD03Z	1	Revision of Infusion Device in Urethra, Open Approach
+0TWD07Z	1	Revision of Autologous Tissue Substitute in Urethra, Open Approach
+0TWD0CZ	1	Revision of Extraluminal Device in Urethra, Open Approach
+0TWD0DZ	1	Revision of Intraluminal Device in Urethra, Open Approach
+0TWD0JZ	1	Revision of Synthetic Substitute in Urethra, Open Approach
+0TWD0KZ	1	Revision of Nonautologous Tissue Substitute in Urethra, Open Approach
+0TWD0LZ	1	Revision of Artificial Sphincter in Urethra, Open Approach
+0TWD0YZ	1	Revision of Other Device in Urethra, Open Approach
+0TWD30Z	1	Revision of Drainage Device in Urethra, Percutaneous Approach
+0TWD32Z	1	Revision of Monitoring Device in Urethra, Percutaneous Approach
+0TWD33Z	1	Revision of Infusion Device in Urethra, Percutaneous Approach
+0TWD37Z	1	Revision of Autologous Tissue Substitute in Urethra, Percutaneous Approach
+0TWD3CZ	1	Revision of Extraluminal Device in Urethra, Percutaneous Approach
+0TWD3DZ	1	Revision of Intraluminal Device in Urethra, Percutaneous Approach
+0TWD3JZ	1	Revision of Synthetic Substitute in Urethra, Percutaneous Approach
+0TWD3KZ	1	Revision of Nonautologous Tissue Substitute in Urethra, Percutaneous Approach
+0TWD3LZ	1	Revision of Artificial Sphincter in Urethra, Percutaneous Approach
+0TWD3YZ	1	Revision of Other Device in Urethra, Percutaneous Approach
+0TWD40Z	1	Revision of Drainage Device in Urethra, Percutaneous Endoscopic Approach
+0TWD42Z	1	Revision of Monitoring Device in Urethra, Percutaneous Endoscopic Approach
+0TWD43Z	1	Revision of Infusion Device in Urethra, Percutaneous Endoscopic Approach
+0TWD47Z	1	Revision of Autologous Tissue Substitute in Urethra, Percutaneous Endoscopic Approach
+0TWD4CZ	1	Revision of Extraluminal Device in Urethra, Percutaneous Endoscopic Approach
+0TWD4DZ	1	Revision of Intraluminal Device in Urethra, Percutaneous Endoscopic Approach
+0TWD4JZ	1	Revision of Synthetic Substitute in Urethra, Percutaneous Endoscopic Approach
+0TWD4KZ	1	Revision of Nonautologous Tissue Substitute in Urethra, Percutaneous Endoscopic Approach
+0TWD4LZ	1	Revision of Artificial Sphincter in Urethra, Percutaneous Endoscopic Approach
+0TWD4YZ	1	Revision of Other Device in Urethra, Percutaneous Endoscopic Approach
+0TWD70Z	1	Revision of Drainage Device in Urethra, Via Natural or Artificial Opening
+0TWD72Z	1	Revision of Monitoring Device in Urethra, Via Natural or Artificial Opening
+0TWD73Z	1	Revision of Infusion Device in Urethra, Via Natural or Artificial Opening
+0TWD77Z	1	Revision of Autologous Tissue Substitute in Urethra, Via Natural or Artificial Opening
+0TWD7CZ	1	Revision of Extraluminal Device in Urethra, Via Natural or Artificial Opening
+0TWD7DZ	1	Revision of Intraluminal Device in Urethra, Via Natural or Artificial Opening
+0TWD7JZ	1	Revision of Synthetic Substitute in Urethra, Via Natural or Artificial Opening
+0TWD7KZ	1	Revision of Nonautologous Tissue Substitute in Urethra, Via Natural or Artificial Opening
+0TWD7LZ	1	Revision of Artificial Sphincter in Urethra, Via Natural or Artificial Opening
+0TWD7YZ	1	Revision of Other Device in Urethra, Via Natural or Artificial Opening
+0TWD80Z	1	Revision of Drainage Device in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD82Z	1	Revision of Monitoring Device in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD83Z	1	Revision of Infusion Device in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD87Z	1	Revision of Autologous Tissue Substitute in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD8CZ	1	Revision of Extraluminal Device in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD8DZ	1	Revision of Intraluminal Device in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD8JZ	1	Revision of Synthetic Substitute in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD8KZ	1	Revision of Nonautologous Tissue Substitute in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD8LZ	1	Revision of Artificial Sphincter in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWD8YZ	1	Revision of Other Device in Urethra, Via Natural or Artificial Opening Endoscopic
+0TWDX0Z	1	Revision of Drainage Device in Urethra, External Approach
+0TWDX2Z	1	Revision of Monitoring Device in Urethra, External Approach
+0TWDX3Z	1	Revision of Infusion Device in Urethra, External Approach
+0TWDX7Z	1	Revision of Autologous Tissue Substitute in Urethra, External Approach
+0TWDXCZ	1	Revision of Extraluminal Device in Urethra, External Approach
+0TWDXDZ	1	Revision of Intraluminal Device in Urethra, External Approach
+0TWDXJZ	1	Revision of Synthetic Substitute in Urethra, External Approach
+0TWDXKZ	1	Revision of Nonautologous Tissue Substitute in Urethra, External Approach
+0TWDXLZ	1	Revision of Artificial Sphincter in Urethra, External Approach
+0TX	0	Urinary System, Transfer
+0TXB0Z6	1	Transfer Bladder to Right Ureter, Open Approach
+0TXB0Z7	1	Transfer Bladder to Left Ureter, Open Approach
+0TXB0ZF	1	Transfer Bladder to Bladder Neck, Open Approach
+0TXB0ZG	1	Transfer Bladder to Urethra, Open Approach
+0TXB4Z6	1	Transfer Bladder to Right Ureter, Percutaneous Endoscopic Approach
+0TXB4Z7	1	Transfer Bladder to Left Ureter, Percutaneous Endoscopic Approach
+0TXB4ZF	1	Transfer Bladder to Bladder Neck, Percutaneous Endoscopic Approach
+0TXB4ZG	1	Transfer Bladder to Urethra, Percutaneous Endoscopic Approach
+0TY	0	Urinary System, Transplantation
+0TY00Z0	1	Transplantation of Right Kidney, Allogeneic, Open Approach
+0TY00Z1	1	Transplantation of Right Kidney, Syngeneic, Open Approach
+0TY00Z2	1	Transplantation of Right Kidney, Zooplastic, Open Approach
+0TY10Z0	1	Transplantation of Left Kidney, Allogeneic, Open Approach
+0TY10Z1	1	Transplantation of Left Kidney, Syngeneic, Open Approach
+0TY10Z2	1	Transplantation of Left Kidney, Zooplastic, Open Approach

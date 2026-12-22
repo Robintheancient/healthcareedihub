@@ -19,9 +19,11 @@
     var r = releases[kind].filter(function (x) { return x.from <= today; });
     return r[r.length - 1] || releases[kind][0];
   }
-  var ICD = current('icd10cm'), HC = current('hcpcs');
+  var ICD = current('icd10cm'), HC = current('hcpcs'), PCS = current('icd10pcs'), POS = releases.pos[0];
 
   function norm(s) { return s.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
+  // Searchable text: small words go, so "replacement knee" is a phrase in "Replacement of Knee".
+  function hay(s) { return ' ' + norm(s).replace(/\b(?:of|the|and|in|to|with|for|on|or|an?) /g, ''); }
   function get(path) {
     if (!cache[path]) {
       cache[path] = fetch(base + path).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); });
@@ -30,13 +32,15 @@
     return cache[path];
   }
   var tables = {};
-  function icd(part) {
-    var key = 'i' + part;
+  function icd(part) { return icd10('icd10cm', ICD.id, part); }
+  function pcs(part) { return icd10('icd10pcs', PCS.id, part); }
+  function icd10(kind, id, part) {
+    var key = kind + part;
     if (!tables[key]) {
-      tables[key] = get('icd10cm/' + ICD.id + '/' + part + '.txt').then(function (t) {
+      tables[key] = get(kind + '/' + id + '/' + part + '.txt').then(function (t) {
         return t.trim().split('\n').map(function (l) {
           var f = l.split('\t');
-          return { set: 'icd10cm', code: f[0], bill: f[1] === '1', text: f[2], hay: ' ' + norm(f[2]) };
+          return { set: kind, code: f[0], bill: f[1] === '1', text: f[2], hay: hay(f[2]) };
         });
       });
       tables[key].catch(function () { delete tables[key]; });
@@ -48,21 +52,41 @@
       tables.h = get('hcpcs/' + HC.id + '/all.txt').then(function (t) {
         return t.trim().split('\n').map(function (l) {
           var f = l.split('\t');
-          return { set: 'hcpcs', code: f[0], mod: f[1] === 'm', text: f[2], added: f[3] || '', ended: f[4] || '', hay: ' ' + norm(f[2]) };
+          return { set: 'hcpcs', code: f[0], mod: f[1] === 'm', text: f[2], added: f[3] || '', ended: f[4] || '', hay: hay(f[2]) };
         });
       });
       tables.h.catch(function () { delete tables.h; });
     }
     return tables.h;
   }
+  function pos() {
+    if (!tables.p) {
+      tables.p = get('pos/' + POS.id + '/all.txt').then(function (t) {
+        return t.trim().split('\n').map(function (l) {
+          var f = l.split('\t');
+          return { set: 'pos', code: f[0], text: f[2], desc: f[3], hay: hay(f[2]), more: hay(f[2] + ' ' + f[3]) };
+        });
+      });
+      tables.p.catch(function () { delete tables.p; });
+    }
+    return tables.p;
+  }
   function everyday() { return get('everyday-terms.json').then(JSON.parse); }
 
   function dotted(c) { return c.code.length > 3 && c.set === 'icd10cm' ? c.code.slice(0, 3) + '.' + c.code.slice(3) : c.code; }
 
   // ---- What was typed ----
+  // ICD-10-PCS: seven letters and digits, never I or O. Any start of one counts once it has a digit in it.
+  function isPcs(q) {
+    var c = asCode(q);
+    return q.indexOf('.') === -1 && !/\s/.test(q.trim()) && /^[0-9BCDFGHX][0-9A-HJ-NP-Z]{1,6}$/.test(c) && /\d/.test(c);
+  }
+  // Surgery (section 0) is stored by its first two characters, the rest by the first.
+  function pcsPart(c) { return (c[0] === '0' ? c.slice(0, 2) : c[0]).toLowerCase(); }
   function asCode(q) { return q.toUpperCase().replace(/[\s.]/g, ''); }
   function looksLikeCode(q) {
     var c = asCode(q);
+    if (isPcs(q) || /^\d{2}$/.test(c)) return true;
     return /^[A-Z](?:[0-9]|[A-Z][0-9])[0-9A-Z]{0,5}$/.test(c) && c.length < 8 && !/\s\S*[a-z]{2}/i.test(q.trim());
   }
   function elsewhere(q) {
@@ -70,17 +94,17 @@
     if (/\./.test(q)) return null;
     if (/^\d{4}[0-9FTUM]$/.test(c)) return ['This looks like a CPT code.', ' CPT covers office visits, surgery, imaging and lab tests. The American Medical Association owns it and requires a license to show the descriptions, so it is not in this lookup. On a claim it goes in the same place as a HCPCS code: SV101 on the 837P, SV202 on the 837I, with qualifier HC.'];
     if (/^D\d{4}$/.test(c)) return ['A D and four digits is also the format of a dental (CDT) code.', ' The American Dental Association owns CDT and requires a license, so dental codes are not in this lookup. On a dental claim (837D) the code goes in SV301 with qualifier AD.'];
-    if (/^[0-9A-HJ-NP-Z]{7}$/.test(c) && /\d/.test(c) && !/^[A-Z]\d[0-9A-Z]\d/.test(c) && !/\s/.test(q.trim())) return ['This looks like an ICD-10-PCS code.', ' Those describe procedures done during an inpatient hospital stay. They are not in this lookup yet.'];
     return null;
   }
 
   // ---- Matching ----
   function stem(w) { return w.length > 4 && /ies$/.test(w) ? w.slice(0, -3) : w.length > 3 && /[^su]s$/.test(w) ? w.slice(0, -1) : w; }
-  var STOP = { a: 1, an: 1, the: 1, of: 1, 'in': 1, on: 1, and: 1, or: 1, 'with': 1, 'for': 1, to: 1, my: 1, is: 1, code: 1, codes: 1, icd: 1, hcpcs: 1, diagnosis: 1 };
-  function words(q) {
+  var STOP = { a: 1, an: 1, the: 1, of: 1, 'in': 1, on: 1, and: 1, or: 1, 'with': 1, 'for': 1, to: 1, my: 1, is: 1, code: 1, codes: 1, icd: 1, hcpcs: 1, pcs: 1, diagnosis: 1 };
+  function words(q) { return plain(q).map(stem); }
+  function plain(q) {
     var w = norm(q).split(' ').filter(Boolean);
     var k = w.filter(function (x) { return !STOP[x]; });
-    return (k.length ? k : w).map(stem);
+    return k.length ? k : w;
   }
   // "broken arm" -> ["fracture humerus", ...]. The longest everyday phrase found is swapped; other words stay.
   function rewrites(q, terms) {
@@ -90,16 +114,24 @@
     var alts = terms[best].map(function (a) { return t.replace(' ' + norm(best) + ' ', ' ' + norm(a) + ' '); });
     return { alts: alts, used: terms[best].filter(function (a) { return norm(a) !== norm(best); }) };
   }
-  var ASIDE = / (history|screening|family|exposure|newborn|resulting|sequela|stress|pathological|osteoporosis|torus|pregnancy|childbirth|puerperium|delivery|underlying|drug|assault|self|abortion)/;
+  var ASIDE = / (history|screening|family|exposure|newborn|resulting|sequela|stress|pathological|osteoporosis|torus|pregnancy|childbirth|puerperium|delivery|underlying|drug|assault|self|abortion|status|failure|rejection|following|infection)/g;
   function score(r, ws, phrase, rank, whole) {
+    var s = rate(r, r.hay, ws, phrase, rank, whole);
+    if (s < 0 && r.more) { s = rate(r, r.more, ws, phrase, rank, whole); if (s >= 0) s = Math.max(0, s - 250); }   // only in the long description
+    return s;
+  }
+  function rate(r, text, ws, phrase, rank, whole) {
     // Short everyday words (flu, tia) must match whole words, or "flu" finds "fluid".
-    for (var i = 0; i < ws.length; i++) if ((whole && ws[i].length < 4 ? (r.hay + ' ').indexOf(' ' + ws[i] + ' ') : r.hay.indexOf(' ' + ws[i])) === -1) return -1;
-    var s = 1000 - Math.min(r.hay.length, 400) - rank * 20;
+    for (var i = 0; i < ws.length; i++) if ((whole && ws[i].length < 4 ? (text + ' ').indexOf(' ' + ws[i] + ' ') : text.indexOf(' ' + ws[i])) === -1) return -1;
+    var s = 1000 - Math.min(text.length, 400) - rank * 20;
     if (r.hay.indexOf(' ' + phrase) === 0) s += 150; else if (r.hay.indexOf(' ' + phrase) !== -1) s += 80;
     if (/ unspecified| not otherwise| without complication| uncomplicated/.test(r.hay)) s += 45;   // the general code first
     if (/ (subsequent|sequela)/.test(r.hay)) s -= 40;
-    if (ASIDE.test(r.hay) && !ASIDE.test(' ' + phrase)) s -= 120;                    // special cases after the plain condition
-    if (r.set === 'icd10cm' && !r.bill) s -= 30;
+    var side = (r.hay.match(ASIDE) || []).some(function (w) { return (' ' + phrase).indexOf(w) === -1; });
+    if (side) s -= 120;                    // special cases after the plain condition
+    if (r.set === 'icd10pcs' && /^ (revision|removal|change) /.test(r.hay) && !/revision|removal|change/.test(phrase)) s -= 150;
+    if (r.set === 'hcpcs' && /^(M|G[89])\d/.test(r.code)) s -= 100;                  // quality-reporting codes
+    if (r.bill === false) s -= 60;
     if (r.ended && r.ended < today) s -= 200;
     return s;
   }
@@ -133,10 +165,30 @@
   }
   function detail(r) {
     var box = el('div', 'code-detail');
-    if (r.set === 'icd10cm' && !r.bill) {
-      box.appendChild(para('This is a heading, not a complete code.', 'A claim that carries it can be rejected because the diagnosis needs more characters.'));
+    if (r.set === 'pos') {
+      box.appendChild(el('p', '', r.desc));
+      box.appendChild(el('h3', '', 'Where it goes in the claim'));
+      box.appendChild(table([
+        ['Whole claim, professional (837P)', 'Loop 2300, CLM05, first part', 'CLM*…*' + r.code + ':B:1*…~'],
+        ['One service line, only when it differs from the claim', 'Loop 2400, SV105', 'SV1*HC:[code]*…*' + r.code + '*…~']
+      ]));
+      box.appendChild(para('Not on hospital claims.', 'The 837I uses the same CLM05 spot for the type of bill, so 11 there means something else.'));
+      return box;
+    }
+    if (r.bill === false) {
+      box.appendChild(para('This is a heading, not a complete code.', 'A claim that carries it can be rejected because the ' + (r.set === 'icd10pcs' ? 'procedure code needs all seven characters.' : 'diagnosis needs more characters.')));
       var b = el('button', 'btn outline', 'Show the codes under ' + dotted(r)); b.type = 'button'; b.setAttribute('data-q', dotted(r));
       box.appendChild(b);
+      return box;
+    }
+    if (r.set === 'icd10pcs') {
+      box.appendChild(el('h3', '', 'Where it goes in the claim'));
+      box.appendChild(table([
+        ['Main procedure, inpatient hospital claim (837I)', 'Loop 2300, HI segment, qualifier BBR, with the procedure date', 'HI*BBR:' + r.code + ':D8:[date]~'],
+        ['Other procedures, same claim', 'Loop 2300, a separate HI segment, qualifier BBQ', 'HI*BBQ:' + r.code + ':D8:[date]~']
+      ]));
+      box.appendChild(para('Inpatient hospital claims only.', 'The surgeon\u2019s own claim (837P) and outpatient hospital claims report the procedure with a CPT or HCPCS code on the service line.'));
+      if (r.code[0] === '0') box.appendChild(para('How to read it.', 'Each of the seven characters has a job: section, body system, type of operation, body part, approach, device and qualifier. Z in the last two means none.'));
       return box;
     }
     if (r.set === 'icd10cm') {
@@ -176,11 +228,11 @@
     return box;
   }
   function item(x, open) {
-    var r = x.r, li = el('li', r.set === 'icd10cm' ? 'is-dx' : 'is-hc'), det = el('details'), sum = el('summary');
+    var r = x.r, li = el('li', { icd10cm: 'is-dx', icd10pcs: 'is-px', hcpcs: 'is-hc', pos: 'is-pos' }[r.set]), det = el('details'), sum = el('summary');
     sum.appendChild(el('span', 'code-id', dotted(r)));
     var body = el('span', 'code-text', r.text), tags = el('span', 'code-tags');
-    tags.appendChild(el('span', 'code-kind', r.set === 'icd10cm' ? 'Diagnosis' : r.mod ? 'HCPCS modifier' : 'HCPCS'));
-    if (r.set === 'icd10cm') tags.appendChild(el('span', r.bill ? 'code-ok' : 'code-no', r.bill ? '✓ Complete code' : '✕ Needs more characters'));
+    tags.appendChild(el('span', 'code-kind', r.set === 'icd10cm' ? 'Diagnosis' : r.set === 'icd10pcs' ? 'Inpatient procedure' : r.set === 'pos' ? 'Place of service' : r.mod ? 'HCPCS modifier' : 'HCPCS'));
+    if (r.bill != null) tags.appendChild(el('span', r.bill ? 'code-ok' : 'code-no', r.bill ? '✓ Complete code' : '✕ Needs more characters'));
     else if (r.ended && r.ended < today) tags.appendChild(el('span', 'code-no', '✕ Ended ' + r.ended));
     body.appendChild(tags); sum.appendChild(body); det.appendChild(sum);
     function fill() { if (!det.querySelector('.code-detail')) det.appendChild(detail(r)); }
@@ -220,29 +272,38 @@
 
     if (looksLikeCode(q)) {
       var c = asCode(q), jobs = [], dot = q.indexOf('.') !== -1;   // a dot means a diagnosis
-      if (set !== 'hcpcs' && ICD.parts.indexOf(c[0].toLowerCase()) !== -1) jobs.push(icd(c[0].toLowerCase()));
-      if (set !== 'icd10cm' && !dot) jobs.push(hcpcs());
+      if ((!set || set === 'icd10cm') && /^[A-Z]/.test(c) && ICD.parts.indexOf(c[0].toLowerCase()) !== -1) jobs.push(icd(c[0].toLowerCase()));
+      if ((!set || set === 'hcpcs') && !dot) jobs.push(hcpcs());
+      if ((!set || set === 'pos') && /^\d{1,2}$/.test(c)) jobs.push(pos());
+      if ((!set || set === 'icd10pcs') && isPcs(q) && PCS.parts.indexOf(pcsPart(c)) !== -1) jobs.push(pcs(pcsPart(c)));
       Promise.all(jobs).then(function (t) {
         if (my !== seq) return;
         t.forEach(function (rows) { found = found.concat(byCode(rows, c)); });
+        // B12 or H1N1 looks like a code but is not one: search it as a word instead.
+        if (!found.length && !other && !dot && c.length < 5) { byWord(); return; }
         sortFound(); show(true);
         var exact = found.filter(function (x) { return x.s === 1e6; }).length;
-        if (exact > 1) tell(['The same characters mean two things.', ' ' + c + ' is both a diagnosis and a HCPCS code. In a claim, its position and qualifier tell them apart.']);
+        if (exact > 1) tell(['The same characters mean two things.', ' ' + c + ' is a code in more than one set. In a claim, its position and qualifier tell them apart.']);
         if (!found.length && other) status.textContent = '';
         else say(found.length ? '' : 'It may be mistyped, retired, or from a code set this lookup does not have.');
       }).catch(fail);
       return;
     }
     if (other) { list.textContent = ''; status.textContent = ''; return; }
+    byWord();
 
-    // Words. Everything except injuries first (two thirds of ICD-10-CM is S and T codes), then injuries.
+    function byWord() {
+
+    // Words. Injuries (two thirds of ICD-10-CM is S and T codes) and inpatient procedures come second, because they are the biggest tables.
     everyday().then(function (terms) {
       var rw = rewrites(q, terms);
-      var tries = [q].concat(rw.alts).map(function (x, i) { return { ws: words(x), phrase: words(x).join(' '), rank: i ? i - 1 : rw.alts.length ? 8 : 0, whole: i === 0 && rw.alts.length > 0 }; });
+      var tries = [q].concat(rw.alts).map(function (x, i) { return { ws: words(x), phrase: plain(x).join(' '), rank: i ? i - 1 : rw.alts.length ? 8 : 0, whole: i === 0 && rw.alts.length > 0 }; });
       if (rw.used.length) tell(['Medical wording:', ' also searched for ' + rw.used.join(', ') + '.']);
-      var letters = set === 'hcpcs' ? [] : ICD.parts;
+      var letters = !set || set === 'icd10cm' ? ICD.parts : [];
+      var procs = !set || set === 'icd10pcs' ? PCS.parts : [];
       var first = letters.filter(function (p) { return !INJURY[p]; }).map(icd);
-      if (set !== 'icd10cm') first.push(hcpcs());
+      if (!set || set === 'hcpcs') first.push(hcpcs());
+      if (!set || set === 'pos') first.push(pos());
       // A two-character modifier such as RT or LT is also a word search.
       var mod = /^[a-z][a-z0-9]$/i.test(q) ? q.toUpperCase() : '';
       function add(t) {
@@ -259,10 +320,12 @@
       return Promise.all(first).then(function (t) {
         if (my !== seq) return;
         add(t); show(true);
-        var rest = letters.filter(function (p) { return INJURY[p]; });
+        var rest = letters.filter(function (p) { return INJURY[p]; }).map(function (p) { return function () { return icd(p); }; })
+          .concat(procs.map(function (p) { return function () { return pcs(p); }; }));
         if (!rest.length) { say(found.length ? '' : 'Try fewer or simpler words.'); return; }
-        say('Checking injury codes…');
-        return Promise.all(rest.map(icd)).then(function (t2) {
+        if (letters.length) say('Checking ' + (procs.length ? 'injuries and inpatient procedures…' : 'injury codes…'));
+        else status.textContent = 'Searching…';
+        return Promise.all(rest.map(function (f) { return f(); })).then(function (t2) {
           if (my !== seq) return;
           if (list.querySelector('details[open]')) {      // someone is already reading: keep what is on screen, add below
             var kept = found.slice(0, shown); found = found.slice(shown);
@@ -274,6 +337,7 @@
         });
       });
     }).catch(fail);
+    }
   }
 
   function look(q) { input.value = q; run(); input.scrollIntoView({ block: 'nearest' }); }
@@ -289,6 +353,6 @@
     run();
   });
   // The page may have been built before the latest switchover, so name the releases by today's date.
-  $('code-release').textContent = 'In effect today: ICD-10-CM ' + ICD.label + ' and HCPCS ' + HC.label + '.';
+  $('code-release').textContent = 'In effect today: ICD-10-CM ' + ICD.label + ', ICD-10-PCS ' + PCS.label + ' and HCPCS ' + HC.label + '.';
   if (input.value) run();   // text kept by the browser after Back
 })();
