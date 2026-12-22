@@ -13,11 +13,15 @@ The page picks the release by today's date, so a new quarter takes over with no 
 
 Place of service codes have no download: they are read from the table on the CMS page.
 
-Licensing: only ICD-10-CM, ICD-10-PCS (US government), HCPCS Level II and place of service (CMS) are built. CMS leaves CPT and
+Provider Taxonomy comes from NUCC and is copyright American Medical Association. Indusvector LLC accepted NUCC's
+free permission on 2026-12-22 for three years, so it must be renewed or the taxonomy removed by 2029-12-22.
+Terms: keep the notices, never change the text (our everyday words stay in everyday-terms.json).
+
+Licensing: apart from that, only ICD-10-CM, ICD-10-PCS (US government), HCPCS Level II and place of service (CMS) are built. CMS leaves CPT and
 CDT codes out of the HCPCS file; this script also refuses them, so neither can reach this public repo.
 Standard library only. Raw downloads are never written into the repo.
 """
-import argparse, datetime as dt, hashlib, html.parser, io, json, pathlib, re, shutil, sys, urllib.error, urllib.request, zipfile
+import argparse, csv, datetime as dt, hashlib, html.parser, io, json, pathlib, re, shutil, sys, urllib.error, urllib.request, zipfile
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / 'public/data/codes'
@@ -29,6 +33,7 @@ PAGES = {
     'hcpcs': f'{CMS}/medicare/coding/hcpcsreleasecodesets/hcpcs-quarterly-update',
 }
 POS_PAGE = f'{CMS}/medicare/coding-billing/place-of-service-codes/code-sets'
+NUCC = 'https://www.nucc.org'
 MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august',
           'september', 'october', 'november', 'december']
 ICD = re.compile(r'^[A-Z](?:[0-9][0-9A-Z]|[A-Z][0-9])[0-9A-Z]{0,4}$')   # QA0 (FY 2027) has a letter second
@@ -39,8 +44,8 @@ MAX_ZIP = 80_000_000
 
 
 def fetch(url):
-    if not url.startswith(CMS + '/'):
-        raise SystemExit(f'refusing non-CMS address {url}')
+    if not url.startswith((CMS + '/', NUCC + '/')):
+        raise SystemExit(f'refusing address {url}')
     req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0 (compatible; code-table-update)'})
     with urllib.request.urlopen(req, timeout=120) as r:
         data = r.read(MAX_ZIP + 1)
@@ -180,6 +185,54 @@ def build_pos(old, today):
     return [{'id': rid, 'label': f'as posted {today:%B %Y}', 'from': today.isoformat(), 'source': POS_PAGE, 'codes': len(rows), 'parts': parts}]
 
 
+def parse_taxonomy(text):
+    """All eight NUCC columns, word for word. Only line breaks and repeated spaces change, to fit one line per code."""
+    rows = []
+    for r in csv.DictReader(io.StringIO(text, newline='')):
+        if not re.match(r'^\d{3}[0-9A-Z]{6}X$', r['Code']) or not r['Display Name']:
+            raise SystemExit(f'unexpected taxonomy row {r["Code"]!r}')
+        rows.append((r['Code'], 't', *(clean(r[k]) for k in
+                     ('Display Name', 'Grouping', 'Classification', 'Specialization', 'Section', 'Definition', 'Notes'))))
+    return rows
+
+
+def build_taxonomy(old, today):
+    """NUCC posts version YY.0 each January (in effect April 1) and YY.1 each July (in effect October 1)."""
+    have = {r['id']: r for r in old or []}
+    found = []
+    for year in (today.year - 1, today.year, today.year + 1):
+        for half, month in ((0, 4), (1, 10)):
+            start, rid = dt.date(year, month, 1), f'{year % 100}.{half}'
+            if start < today - dt.timedelta(days=400):
+                continue
+            url = f'{NUCC}/images/stories/CSV/nucc_taxonomy_{year % 100}{half}.csv'
+            if rid in have and (OUT / 'taxonomy' / rid).is_dir():
+                found.append(have[rid])
+                continue
+            try:
+                text = fetch(url).decode('utf-8-sig')
+            except (OSError, urllib.error.URLError) as e:
+                if getattr(e, 'code', None) != 404:
+                    print(f'  taxonomy {rid}: could not check ({e})')
+                continue
+            if not text.startswith('Code,Grouping,'):      # a web page, not the file
+                print(f'  taxonomy {rid}: got something other than the file, skipped')
+                continue
+            rows = parse_taxonomy(text)
+            if len(rows) < 800 or len({r[0] for r in rows}) != len(rows):
+                raise SystemExit(f'{url}: {len(rows)} rows. The file layout may have changed.')
+            found.append({'id': rid, 'label': f'version {rid}', 'from': start.isoformat(), 'source': url, 'codes': len(rows), 'rows': rows})
+    past = [r for r in found if r['from'] <= today.isoformat()]
+    keep = past[-1:] + [r for r in found if r['from'] > today.isoformat()]
+    if not past:
+        raise SystemExit('no current taxonomy version found')
+    for r in keep:
+        if 'rows' in r:
+            r['parts'] = write('taxonomy', r['id'], r.pop('rows'))
+            print(f'  taxonomy {r["id"]}: {r["codes"]} codes')
+    return keep
+
+
 def write(kind, rid, rows):
     folder = OUT / kind / rid
     shutil.rmtree(folder, ignore_errors=True)
@@ -187,7 +240,7 @@ def write(kind, rid, rows):
     groups = {}
     for r in rows:
         # ICD-10-PCS section 0 (surgery) is most of that set, so it is split by the first two characters.
-        part = 'all' if kind in ('hcpcs', 'pos') else r[0][:2] if r[0][0] == '0' else r[0][0]
+        part = 'all' if kind in ('hcpcs', 'pos', 'taxonomy') else r[0][:2] if r[0][0] == '0' else r[0][0]
         groups.setdefault(part.lower(), []).append(r)
     for name, rs in groups.items():
         (folder / f'{name}.txt').write_text('\n'.join('\t'.join(r).rstrip('\t') for r in rs) + '\n', encoding='utf-8')
@@ -249,9 +302,11 @@ def main():
             if d.name not in keep:
                 shutil.rmtree(d)
     new['pos'] = build_pos(old.get('pos'), a.today)
-    for d in sorted((OUT / 'pos').iterdir()):
-        if d.name != new['pos'][0]['id']:
-            shutil.rmtree(d)
+    new['taxonomy'] = build_taxonomy(old.get('taxonomy'), a.today)
+    for kind in ('pos', 'taxonomy'):
+        for d in sorted((OUT / kind).iterdir()):
+            if d.is_dir() and d.name not in {r['id'] for r in new[kind]}:
+                shutil.rmtree(d)
     if new == old:
         print('Already up to date.')
         return

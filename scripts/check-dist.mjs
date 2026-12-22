@@ -77,12 +77,15 @@ for (const [set, list] of Object.entries(releases)) for (const r of list) {
     for (const line of readFileSync(p, 'utf8').trim().split('\n')) {
       rows++;
       const [code, kind, text] = line.split('\t');
-      const ok = set === 'icd10cm' ? /^[A-Z](?:[0-9][0-9A-Z]|[A-Z][0-9])[0-9A-Z]{0,4}$/ : set === 'pos' ? /^[0-9]{2}$/ : set === 'icd10pcs' ? /^[0-9A-HJ-NP-Z]{3}([0-9A-HJ-NP-Z]{4})?$/ : kind === 'm' ? /^[A-Z][A-Z0-9]$/ : /^[A-CE-V][0-9]{4}$/;
+      const ok = set === 'icd10cm' ? /^[A-Z](?:[0-9][0-9A-Z]|[A-Z][0-9])[0-9A-Z]{0,4}$/ : set === 'taxonomy' ? /^[0-9]{3}[0-9A-Z]{6}X$/ : set === 'pos' ? /^[0-9]{2}$/ : set === 'icd10pcs' ? /^[0-9A-HJ-NP-Z]{3}([0-9A-HJ-NP-Z]{4})?$/ : kind === 'm' ? /^[A-Z][A-Z0-9]$/ : /^[A-CE-V][0-9]{4}$/;
       if (!ok.test(code) || !text) errors.push(`${p}: unexpected line ${line.slice(0, 60)}`);
     }
   }
   if (rows !== r.codes + (r.modifiers ?? 0)) errors.push(`${set} ${r.id}: ${rows} rows, expected ${r.codes + (r.modifiers ?? 0)}`);
 }
+
+// The taxonomy may only be shown with its copyright notice.
+if (releases.taxonomy && !/American Medical Association/.test(readFileSync(join(root, 'free/code-lookup/index.html'), 'utf8'))) errors.push('code lookup: taxonomy copyright notice is missing');
 
 if (errors.length) {
   console.error(errors.join('\n'));

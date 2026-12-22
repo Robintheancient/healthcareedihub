@@ -1,0 +1,5 @@
+Health Care Provider Taxonomy Code Set (files in the taxonomy folder)
+(c) Copyright 2026 American Medical Association.
+Published in cooperation with the National Uniform Claim Committee (NUCC) by the American Medical Association.
+Used with permission. Text unchanged. Provided "AS IS" without warranty of any kind. Applicable FARS/DFARS restrictions apply.
+Provided for use in the United States. May be passed on only on the same terms, with these notices kept. NUCC permission terms: https://nucc.org/index.php/nucc-structure-mainmenu-36/contact-us-mainmenu-34?id=111
