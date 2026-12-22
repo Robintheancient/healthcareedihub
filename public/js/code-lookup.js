@@ -299,6 +299,17 @@
     Array.prototype.forEach.call(chips.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-set') === s)); });
   }
   function chip(s) { return chips.querySelector('button[data-set="' + s + '"]'); }
+  var NAMES = {};
+  SETS.forEach(function (s) { NAMES[s] = chip(s).textContent; });
+  // Mark the filters that results came from when it is not the chosen one: { hcpcs: 5 }.
+  function mark(counts) {
+    SETS.forEach(function (s) {
+      var b = chip(s), old = b.querySelector('span');
+      if (old) b.removeChild(old);
+      b.classList.toggle('has-hits', !!counts[s]);
+      if (counts[s]) b.appendChild(el('span', '', ' ✓ ' + counts[s].toLocaleString('en-US')));
+    });
+  }
 
   // The tables of one code set that could hold this code.
   function codeTables(s, q, c) {
@@ -313,25 +324,27 @@
   function wordTables(s) {
     return s === 'icd10cm' ? ICD.parts.map(icd) : s === 'icd10pcs' ? PCS.parts.map(pcs) : [s === 'hcpcs' ? hcpcs() : s === 'pos' ? pos() : taxonomy()];
   }
-  // The chosen filter found nothing. Look in the other sets and offer what is there. Resolves to true if something is.
-  function elsewhereInLookup(my, tablesOf, match) {
+  // The chosen filter found nothing. Search the other sets and show what they have, good news first.
+  // Resolves to true if there was something to show.
+  function searchOthers(my, tablesOf, match) {
     var others = set ? SETS.filter(function (s) { return s !== set; }) : [];
     if (!others.length) return Promise.resolve(false);
-    status.textContent = 'Checking the other code sets…';
+    status.textContent = 'Searching all code sets…';
     return Promise.all(others.map(function (s) {
-      return Promise.all(tablesOf(s)).then(function (t) { return { set: s, n: t.reduce(function (n, rows) { return n + match(rows).length; }, 0) }; });
+      return Promise.all(tablesOf(s)).then(function (t) { return { set: s, hits: t.reduce(function (h, rows) { return h.concat(match(rows)); }, []) }; });
     })).then(function (all) {
-      var hits = all.filter(function (x) { return x.n; });
-      if (my !== seq || !hits.length) return false;
-      list.textContent = '';
-      status.textContent = 'No matches for “' + query + '” in ' + chip(set).textContent + ', but it is in this lookup.';
-      var p = el('p', 'code-found'); p.appendChild(el('b', '', 'Found in:'));
-      hits.forEach(function (x) {
-        var b = el('button', 'code-eg', chip(x.set).textContent + ', ' + x.n.toLocaleString('en-US') + (x.n === 1 ? ' match' : ' matches'));
-        b.type = 'button'; b.setAttribute('data-go', x.set);
-        p.appendChild(document.createTextNode(' ')); p.appendChild(b);
-      });
-      note.appendChild(p); note.hidden = false;
+      all = all.filter(function (x) { return x.hits.length; });
+      if (my !== seq || !all.length) return false;
+      var counts = {};
+      all.forEach(function (x) { counts[x.set] = x.hits.length; found = found.concat(x.hits); });
+      sortFound(); show(true); mark(counts);
+      var n = found.length;
+      status.textContent = '';
+      status.className = 'search-status is-found';
+      status.appendChild(el('b', '', all.length === 1 ? 'Found in ' + NAMES[all[0].set]
+        : 'Found in ' + all.length + ' other code sets: ' + all.map(function (x) { return (/\((.+)\)/.exec(NAMES[x.set]) || [0, NAMES[x.set]])[1]; }).join(', ')));
+      status.appendChild(document.createTextNode(' '));
+      status.appendChild(el('span', '', n.toLocaleString('en-US') + (n === 1 ? ' match' : ' matches') + ' for “' + query + '”. Nothing in ' + NAMES[set] + ', so we searched all code sets.'));
       return true;
     });
   }
@@ -339,12 +352,16 @@
   function run() {
     var my = ++seq, q = input.value.trim();
     query = q; found = []; more.hidden = true;
+    status.className = 'search-status'; mark({});
     var other = q ? elsewhere(q) : null;
     tell(other);
     if (q.length < 2) { list.textContent = ''; status.textContent = q ? 'Keep typing: two letters or more.' : ''; return; }
     status.textContent = 'Searching…';
     var fail = function () { if (my === seq) { list.textContent = ''; status.textContent = 'The code tables could not load. Check your connection and try again.'; } };
 
+    function twins() {
+      if (found.filter(function (x) { return x.s === 1e6; }).length > 1) tell(['The same characters mean two things.', ' ' + asCode(q) + ' is a code in more than one set. In a claim, its position and qualifier tell them apart.']);
+    }
     if (looksLikeCode(q)) {
       var c = asCode(q), jobs = [], dot = q.indexOf('.') !== -1;
       (set ? [set] : SETS).forEach(function (s) { jobs = jobs.concat(codeTables(s, q, c)); });
@@ -352,8 +369,9 @@
         if (my !== seq) return;
         t.forEach(function (rows) { found = found.concat(byCode(rows, c)); });
         if (!found.length) {
-          return elsewhereInLookup(my, function (s) { return codeTables(s, q, c); }, function (rows) { return byCode(rows, c); }).then(function (offered) {
-            if (my !== seq || offered) return;
+          return searchOthers(my, function (s) { return codeTables(s, q, c); }, function (rows) { return byCode(rows, c); }).then(function (shownOthers) {
+            if (my !== seq) return;
+            if (shownOthers) { twins(); return; }
             // B12 or H1N1 looks like a code but is not one: search it as a word instead.
             if (!other && !dot && c.length < 5) { byWord(); return; }
             show(true);
@@ -362,8 +380,7 @@
           });
         }
         sortFound(); show(true);
-        var exact = found.filter(function (x) { return x.s === 1e6; }).length;
-        if (exact > 1) tell(['The same characters mean two things.', ' ' + c + ' is a code in more than one set. In a claim, its position and qualifier tell them apart.']);
+        twins();
         say('');
       }).catch(fail);
       return;
@@ -400,8 +417,8 @@
       }
       function done() {
         if (found.length) { say(''); return; }
-        return elsewhereInLookup(my, wordTables, hitsIn).then(function (offered) {
-          if (my === seq && !offered) say('Try fewer or simpler words.');
+        return searchOthers(my, wordTables, hitsIn).then(function (shownOthers) {
+          if (my === seq && !shownOthers) say('Try fewer or simpler words.');
         });
       }
       return Promise.all(first).then(function (t) {
@@ -431,11 +448,6 @@
   form.addEventListener('submit', function (e) { e.preventDefault(); clearTimeout(timer); run(); });
   input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 250); });
   $('code-try').addEventListener('click', function (e) { var b = e.target.closest('[data-q]'); if (b) { pick(''); look(b.getAttribute('data-q')); } });   // an example must always find something
-  note.addEventListener('click', function (e) {
-    var b = e.target.closest('button[data-go]'); if (!b) return;
-    var s = b.getAttribute('data-go');
-    pick(s); chip(s).focus({ preventScroll: true }); run();
-  });
   list.addEventListener('click', function (e) { var b = e.target.closest('button[data-q]'); if (b) look(b.getAttribute('data-q')); });
   more.addEventListener('click', function () { show(false); });
   chips.addEventListener('click', function (e) {

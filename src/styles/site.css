@@ -710,4 +710,9 @@ ol.code-results summary:hover { background: #f4f6f8; }
 #code-more[hidden], #code-note[hidden] { display: none; }
 #code-note p { margin: 0; }
 @media (max-width: 480px) { ol.code-results summary { grid-template-columns: 1fr 16px; } .code-text { grid-column: 1 / -1; grid-row: 2; } }
-.code-found .code-eg { margin-right: 10px; }
+.search-status.is-found { border-left: 5px solid var(--ok); border-radius: 0 10px 10px 0; background: #eef5f1; padding: 12px 16px; color: var(--ink); }
+.is-found b { display: block; font-size: 18px; line-height: 1.35; color: var(--ok); }
+.is-found b::before { content: "✓ " / ""; }
+.is-found span { display: block; margin-top: 2px; }
+.search-filters button.has-hits { border-color: var(--ok); background: #eef5f1; }
+.search-filters button.has-hits span { color: var(--ok); font-weight: 700; }
