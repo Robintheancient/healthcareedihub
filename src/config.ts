@@ -29,12 +29,12 @@ export const SITE = {
   lastReviewed: '2026-12-10',
   // Google Analytics 4 measurement ID ('' turns analytics off site-wide).
   gaId: 'G-K5Q6R3XDTB',
-  privacyUpdated: '2026-12-14',
-  termsUpdated: '2026-12-10',
+  privacyUpdated: '2026-12-22',
+  termsUpdated: '2026-12-22',
   // Email sign-ups (Kit free plan). Paste the form's number from Kit, e.g. '1234567'.
   // While empty, sign-up boxes show but the button is off with "opens soon".
   signup: { provider: 'Kit', formId: '10334928' },
-  // Member accounts (Google sign-in, see accounts/README.md). Set to 'https://api.healthcareedihub.com' once the AWS
-  // stack is live. While empty: no sign-in links anywhere, and the Privacy page says the site has no accounts.
-  accountsApi: '',
+  // Member accounts (Google sign-in, see accounts/README.md). Live since 2026-12-22. Set to '' to switch sign-in off:
+  // then there are no sign-in links anywhere, and the Privacy page says the site has no accounts.
+  accountsApi: 'https://api.healthcareedihub.com',
 };
