@@ -710,3 +710,4 @@ ol.code-results summary:hover { background: #f4f6f8; }
 #code-more[hidden], #code-note[hidden] { display: none; }
 #code-note p { margin: 0; }
 @media (max-width: 480px) { ol.code-results summary { grid-template-columns: 1fr 16px; } .code-text { grid-column: 1 / -1; grid-row: 2; } }
+.code-found .code-eg { margin-right: 10px; }

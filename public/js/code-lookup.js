@@ -8,6 +8,7 @@
   var input = $('cq'), list = $('code-results'), status = $('code-status'), note = $('code-note'), more = $('code-more'), chips = $('code-filters');
   var base = form.getAttribute('data-base');
   var releases = JSON.parse(form.getAttribute('data-releases'));
+  var SETS = ['icd10cm', 'icd10pcs', 'hcpcs', 'pos', 'taxonomy'];
   var PAGE = 25, INJURY = { s: 1, t: 1 };
   var d = new Date();
   var today = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
@@ -293,6 +294,48 @@
     if (parts) { var p = el('p'); p.appendChild(el('b', '', parts[0])); p.appendChild(document.createTextNode(parts[1])); note.appendChild(p); }
   }
 
+  function pick(s) {
+    set = s;
+    Array.prototype.forEach.call(chips.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x.getAttribute('data-set') === s)); });
+  }
+  function chip(s) { return chips.querySelector('button[data-set="' + s + '"]'); }
+
+  // The tables of one code set that could hold this code.
+  function codeTables(s, q, c) {
+    var dot = q.indexOf('.') !== -1;   // a dot means a diagnosis
+    if (s === 'icd10cm') return /^[A-Z]/.test(c) && ICD.parts.indexOf(c[0].toLowerCase()) !== -1 ? [icd(c[0].toLowerCase())] : [];
+    if (s === 'icd10pcs') return isPcs(q) && PCS.parts.indexOf(pcsPart(c)) !== -1 ? [pcs(pcsPart(c))] : [];
+    if (dot) return [];
+    if (s === 'hcpcs') return [hcpcs()];
+    if (s === 'pos') return /^\d{1,2}$/.test(c) ? [pos()] : [];
+    return isTaxonomy(c) ? [taxonomy()] : [];
+  }
+  function wordTables(s) {
+    return s === 'icd10cm' ? ICD.parts.map(icd) : s === 'icd10pcs' ? PCS.parts.map(pcs) : [s === 'hcpcs' ? hcpcs() : s === 'pos' ? pos() : taxonomy()];
+  }
+  // The chosen filter found nothing. Look in the other sets and offer what is there. Resolves to true if something is.
+  function elsewhereInLookup(my, tablesOf, match) {
+    var others = set ? SETS.filter(function (s) { return s !== set; }) : [];
+    if (!others.length) return Promise.resolve(false);
+    status.textContent = 'Checking the other code sets…';
+    return Promise.all(others.map(function (s) {
+      return Promise.all(tablesOf(s)).then(function (t) { return { set: s, n: t.reduce(function (n, rows) { return n + match(rows).length; }, 0) }; });
+    })).then(function (all) {
+      var hits = all.filter(function (x) { return x.n; });
+      if (my !== seq || !hits.length) return false;
+      list.textContent = '';
+      status.textContent = 'No matches for “' + query + '” in ' + chip(set).textContent + ', but it is in this lookup.';
+      var p = el('p', 'code-found'); p.appendChild(el('b', '', 'Found in:'));
+      hits.forEach(function (x) {
+        var b = el('button', 'code-eg', chip(x.set).textContent + ', ' + x.n.toLocaleString('en-US') + (x.n === 1 ? ' match' : ' matches'));
+        b.type = 'button'; b.setAttribute('data-go', x.set);
+        p.appendChild(document.createTextNode(' ')); p.appendChild(b);
+      });
+      note.appendChild(p); note.hidden = false;
+      return true;
+    });
+  }
+
   function run() {
     var my = ++seq, q = input.value.trim();
     query = q; found = []; more.hidden = true;
@@ -303,22 +346,25 @@
     var fail = function () { if (my === seq) { list.textContent = ''; status.textContent = 'The code tables could not load. Check your connection and try again.'; } };
 
     if (looksLikeCode(q)) {
-      var c = asCode(q), jobs = [], dot = q.indexOf('.') !== -1;   // a dot means a diagnosis
-      if ((!set || set === 'icd10cm') && /^[A-Z]/.test(c) && ICD.parts.indexOf(c[0].toLowerCase()) !== -1) jobs.push(icd(c[0].toLowerCase()));
-      if ((!set || set === 'hcpcs') && !dot) jobs.push(hcpcs());
-      if ((!set || set === 'pos') && /^\d{1,2}$/.test(c)) jobs.push(pos());
-      if ((!set || set === 'taxonomy') && !dot && isTaxonomy(c)) jobs.push(taxonomy());
-      if ((!set || set === 'icd10pcs') && isPcs(q) && PCS.parts.indexOf(pcsPart(c)) !== -1) jobs.push(pcs(pcsPart(c)));
+      var c = asCode(q), jobs = [], dot = q.indexOf('.') !== -1;
+      (set ? [set] : SETS).forEach(function (s) { jobs = jobs.concat(codeTables(s, q, c)); });
       Promise.all(jobs).then(function (t) {
         if (my !== seq) return;
         t.forEach(function (rows) { found = found.concat(byCode(rows, c)); });
-        // B12 or H1N1 looks like a code but is not one: search it as a word instead.
-        if (!found.length && !other && !dot && c.length < 5) { byWord(); return; }
+        if (!found.length) {
+          return elsewhereInLookup(my, function (s) { return codeTables(s, q, c); }, function (rows) { return byCode(rows, c); }).then(function (offered) {
+            if (my !== seq || offered) return;
+            // B12 or H1N1 looks like a code but is not one: search it as a word instead.
+            if (!other && !dot && c.length < 5) { byWord(); return; }
+            show(true);
+            if (other) status.textContent = '';
+            else say('It may be mistyped, retired, or from a code set this lookup does not have.');
+          });
+        }
         sortFound(); show(true);
         var exact = found.filter(function (x) { return x.s === 1e6; }).length;
         if (exact > 1) tell(['The same characters mean two things.', ' ' + c + ' is a code in more than one set. In a claim, its position and qualifier tell them apart.']);
-        if (!found.length && other) status.textContent = '';
-        else say(found.length ? '' : 'It may be mistyped, retired, or from a code set this lookup does not have.');
+        say('');
       }).catch(fail);
       return;
     }
@@ -340,23 +386,30 @@
       if (!set || set === 'taxonomy') first.push(taxonomy());
       // A two-character modifier such as RT or LT is also a word search.
       var mod = /^[a-z][a-z0-9]$/i.test(q) ? q.toUpperCase() : '';
+      function hitsIn(rows) {
+        var hits = byWords(rows, tries, PROVIDER.test(q.trim()));
+        if (mod) {
+          hits = hits.filter(function (x) { return x.r.code !== mod; });
+          rows.forEach(function (r) { if (r.mod && r.code === mod) hits.push({ r: r, s: 1e6 }); });
+        }
+        return hits;
+      }
       function add(t) {
-        t.forEach(function (rows) {
-          var hits = byWords(rows, tries, PROVIDER.test(q.trim()));
-          if (mod) {
-            hits = hits.filter(function (x) { return x.r.code !== mod; });
-            rows.forEach(function (r) { if (r.mod && r.code === mod) hits.push({ r: r, s: 1e6 }); });
-          }
-          found = found.concat(hits);
-        });
+        t.forEach(function (rows) { found = found.concat(hitsIn(rows)); });
         sortFound();
+      }
+      function done() {
+        if (found.length) { say(''); return; }
+        return elsewhereInLookup(my, wordTables, hitsIn).then(function (offered) {
+          if (my === seq && !offered) say('Try fewer or simpler words.');
+        });
       }
       return Promise.all(first).then(function (t) {
         if (my !== seq) return;
         add(t); show(true);
         var rest = letters.filter(function (p) { return INJURY[p]; }).map(function (p) { return function () { return icd(p); }; })
           .concat(procs.map(function (p) { return function () { return pcs(p); }; }));
-        if (!rest.length) { say(found.length ? '' : 'Try fewer or simpler words.'); return; }
+        if (!rest.length) return done();
         if (letters.length) say('Checking ' + (procs.length ? 'injuries and inpatient procedures…' : 'injury codes…'));
         else status.textContent = 'Searching…';
         return Promise.all(rest.map(function (f) { return f(); })).then(function (t2) {
@@ -367,7 +420,7 @@
             more.hidden = shown >= found.length;
             more.textContent = 'Show more (' + (found.length - shown).toLocaleString('en-US') + ' left)';
           } else { add(t2); show(true); }
-          say(found.length ? '' : 'Try fewer or simpler words.');
+          return done();
         });
       });
     }).catch(fail);
@@ -377,13 +430,17 @@
   function look(q) { input.value = q; run(); input.scrollIntoView({ block: 'nearest' }); }
   form.addEventListener('submit', function (e) { e.preventDefault(); clearTimeout(timer); run(); });
   input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 250); });
-  $('code-try').addEventListener('click', function (e) { var b = e.target.closest('[data-q]'); if (b) look(b.getAttribute('data-q')); });
+  $('code-try').addEventListener('click', function (e) { var b = e.target.closest('[data-q]'); if (b) { pick(''); look(b.getAttribute('data-q')); } });   // an example must always find something
+  note.addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-go]'); if (!b) return;
+    var s = b.getAttribute('data-go');
+    pick(s); chip(s).focus({ preventScroll: true }); run();
+  });
   list.addEventListener('click', function (e) { var b = e.target.closest('button[data-q]'); if (b) look(b.getAttribute('data-q')); });
   more.addEventListener('click', function () { show(false); });
   chips.addEventListener('click', function (e) {
     var b = e.target.closest('button[data-set]'); if (!b) return;
-    set = b.getAttribute('data-set');
-    Array.prototype.forEach.call(chips.querySelectorAll('button'), function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+    pick(b.getAttribute('data-set'));
     run();
   });
   // The page may have been built before the latest switchover, so name the releases by today's date.
