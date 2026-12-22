@@ -26,7 +26,7 @@ const offers = [
     what: 'Self-paced video courses that follow the same path as the book, from enrollment to payment, with hands-on exercises on synthetic files.',
     who: 'Two paths: operations staff (nurses, billers, claims and enrollment teams) and technical staff (EDI analysts, BAs, QA/UAT testers, IT).',
     how: 'Short lessons around one running case, so each new transaction connects to the last one.' },
-  { id: 'library', icon: 'library', name: 'Premium Library', href: '/library/', status: 'Coming soon',
+  { id: 'library', icon: 'library', name: 'Premium Library', href: '/library/', status: SITE.accountsApi ? 'Live' : 'Coming soon',
     what: 'Field guides for each core transaction, lab packs with synthetic files and defects to find, and QA/UAT test scenarios you can adapt.',
     who: 'Practitioners who want ready-to-use reference and test material.',
     how: 'Built from the same checked content as the book and courses; all data is synthetic.' },

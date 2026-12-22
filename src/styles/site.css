@@ -661,6 +661,10 @@ details.video-chapters a:hover .vc-name, details.video-chapters a:hover { text-d
 @media (min-width: 1140px) and (max-width: 1400px) { .site-header:has(.nav-account) .brand-tagline { white-space: normal; line-height: 1.25; max-width: 210px; } }
 @media (min-width: 1140px) and (max-width: 1200px) { .site-header:has(.nav-account) .wordmark { font-size: 23px; } }
 .member .signup-note { margin-top: 12px; }
+.release { display: grid; grid-template-columns: 180px 1fr; gap: 22px; align-items: start; border: 1px solid var(--line); border-top: 4px solid var(--a); border-radius: 0 0 12px 12px; padding: 18px 20px; }
+.release img { width: 100%; height: auto; border: 1px solid var(--line); }
+.page .release h3 { margin: 0 0 8px; font-size: 21px; } .release p { margin: 0 0 8px; } .release ul { margin: 0; }
+@media (max-width: 600px) { .release { grid-template-columns: 1fr; } .release img { max-width: 180px; } }
 .member-list { list-style: none; margin: 0; padding: 0; }
 .member-list li { padding: 12px 0; border-top: 1px solid var(--line); }
 .member-list a { font: 700 18px/1.3 var(--font-head); }

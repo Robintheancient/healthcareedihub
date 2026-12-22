@@ -14,7 +14,7 @@ const ld = [{
 const tiles = [
   { icon: 'free', title: 'Research', href: '/research/', text: 'Free articles on U.S. healthcare EDI, operations and the revenue cycle.', link: 'Browse research' },
   { icon: 'courses', title: 'Courses', href: '/courses/', text: 'Practical, step-by-step video courses to build real-world EDI and payer skills.', link: 'Explore courses', soon: true },
-  { icon: 'library', title: 'Premium Library', href: '/library/', text: 'In-depth field guides, lab packs and test scenarios for practitioners.', link: "See what's inside", soon: true },
+  { icon: 'library', title: 'Premium Library', href: '/library/', text: 'In-depth field guides, lab packs and test scenarios for practitioners.', link: "See what's inside", soon: SITE.accountsApi === '' },
   { icon: 'book', title: 'The book', href: '/book/', text: 'The complete guide to healthcare EDI, from enrollment to payment.', link: 'Learn about the book' },
 ] as const;
 ---
