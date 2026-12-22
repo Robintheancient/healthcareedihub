@@ -4,10 +4,11 @@ import Icon from '../../components/Icon.astro';
 import { u } from '../../lib/url';
 import { playbooks } from '../../data/playbooks';
 import { quiz } from '../../data/quiz';
+import { videos } from '../../data/videos';
 
 const items = [
   { icon: 'wrench', title: 'Troubleshooting playbooks', href: '/playbooks/', tag: `${playbooks.length} playbooks`, text: 'Start from the symptom you can see, walk the checks in order, and find who acts next.' },
-  { icon: 'play', title: 'Videos', href: '/free/videos/', tag: 'YouTube', text: 'Short videos that explain one EDI topic at a time, starting with how an 837 claim is processed.' },
+  { icon: 'play', title: 'Videos', href: '/free/videos/', tag: `${videos.length} videos`, text: 'Short videos that explain one EDI topic at a time: claims, the 999 and 277CA acknowledgments, and adjudication.' },
   { icon: 'quiz', title: 'Quiz', href: '/free/quiz/', tag: `${quiz.length} questions`, text: 'Test what you know about EDI transactions, acknowledgments and claim outcomes, with every answer explained.' },
   { icon: 'az', title: 'Glossary', href: '/glossary/', tag: 'Plain English', text: 'Short definitions of the EDI and payer terms used across the site.' },
   { icon: 'open-book', title: 'From the book', href: '/book/#readers', tag: 'Free sample + companions', text: 'The free Prologue, chapter companions with full answer keys, and trace exercises now live under Book.' },
