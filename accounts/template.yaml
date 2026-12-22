@@ -40,15 +40,14 @@ Conditions:
   NewProvider: !Equals [!Ref CreateGitHubProvider, "yes"]
 
 Resources:
-  # ---------- Data (kept even if the stack is deleted) ----------
+  # ---------- Data (kept if the stack is deleted; removed only if its first create fails, so a retry works) ----------
   MembersTable:
     Type: AWS::DynamoDB::Table
-    DeletionPolicy: Retain
+    DeletionPolicy: RetainExceptOnCreate
     UpdateReplacePolicy: Retain
     Properties:
       TableName: healthcareedihub-members
       BillingMode: PAY_PER_REQUEST
-      DeletionProtectionEnabled: true
       PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
       SSESpecification: { SSEEnabled: false }   # still encrypted at rest, with the free AWS-owned key
       AttributeDefinitions: [{ AttributeName: memberId, AttributeType: S }]
@@ -67,7 +66,7 @@ Resources:
 
   PremiumBucket:
     Type: AWS::S3::Bucket
-    DeletionPolicy: Retain
+    DeletionPolicy: RetainExceptOnCreate
     UpdateReplacePolicy: Retain
     Properties:
       BucketName: !Sub healthcareedihub-premium-${AWS::AccountId}
@@ -231,7 +230,7 @@ Resources:
   GitHubProvider:
     Type: AWS::IAM::OIDCProvider
     Condition: NewProvider
-    DeletionPolicy: Retain
+    DeletionPolicy: RetainExceptOnCreate
     UpdateReplacePolicy: Retain
     Properties:
       Url: https://token.actions.githubusercontent.com

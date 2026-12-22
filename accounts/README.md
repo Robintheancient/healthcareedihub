@@ -32,10 +32,10 @@ Reader > "Continue with Google" > api.healthcareedihub.com (Lambda) > Google > b
    - Data access: only `openid`, `userinfo.email`, `userinfo.profile`.
    - Clients > Create > Web application, authorized redirect URI `https://api.healthcareedihub.com/auth/callback`. Copy the client ID and client secret.
 2. **AWS console, region us-east-1**, Systems Manager > Parameter Store > Create parameter: name `/healthcareedihub/google-client-secret`, type **SecureString**, value = the client secret. Never put the secret in GitHub, email or chat.
-3. **CloudFormation > Create stack**, upload `template.yaml`, stack name `healthcareedihub-accounts`. Pick the hosted zone, paste the client ID and an alert email. Set `CreateGitHubProvider` to `no` if IAM > Identity providers already lists `token.actions.githubusercontent.com`.
+3. **CloudFormation > Create stack**, upload `template.yaml`, stack name `healthcareedihub-accounts`. Pick the hosted zone, paste the client ID and an alert email. Set `CreateGitHubProvider` to `no` if IAM > Identity providers already lists `token.actions.githubusercontent.com`. When the stack is complete, turn on deletion protection: DynamoDB > `healthcareedihub-members` > Additional settings.
 4. **GitHub** > repo Settings > Secrets and variables > Actions > Variables: `AWS_ACCOUNTS_ROLE_ARN` = the stack's `DeployRoleArn` output. Then Actions > Accounts service > Run workflow.
 5. Open `https://api.healthcareedihub.com/me`. `{"error":"signed_out"}` means it works.
-6. Set `accountsApi: 'https://api.healthcareedihub.com'` and today's `privacyUpdated` in `src/config.ts`, and merge.
+6. Set `accountsApi: 'https://api.healthcareedihub.com'` and today's date in `privacyUpdated` and `termsUpdated` in `src/config.ts`, and merge. `TERMS_VERSION` in the function's environment must match `termsUpdated`.
 
 Google shows the domain instead of the app name until the brand is verified, which needs the domain verified in Google Search Console. Sign-in works either way.
 
@@ -61,4 +61,4 @@ Upload the file to the premium bucket, then upload `catalog.json` to the top of 
 
 ## Changing things
 
-Code changes deploy from `main`. The deploy role can only replace this function's code. Changes to `template.yaml` are applied by hand in CloudFormation. If the terms change in a way members must accept, update `TERMS_VERSION`.
+Code changes deploy from `main`. The deploy role can only replace this function's code. Changes to `template.yaml` are applied by hand in CloudFormation. If the terms change in a way members must accept, update `TERMS_VERSION` in `template.yaml` and `termsUpdated` in `src/config.ts` together.

@@ -10,7 +10,7 @@ const { section } = Astro.props;
   <div data-when="out">
     <p>Members get these titles as they are released. Joining is free. Everything else on the site stays open without an account.</p>
     <GoogleButton returnTo={`/${section}/`} />
-    <p class="signup-note">We receive your name and email address from Google, never your password. See the <a href={u('/privacy/#accounts')}>privacy policy</a> and <a href={u('/terms/#accounts')}>terms</a>.</p>
+    <p class="signup-note">By continuing you agree to the <a href={u('/terms/#accounts')}>terms of use</a> and confirm you are at least 18. We receive your name and email address from Google, never your password: see the <a href={u('/privacy/#accounts')}>privacy policy</a>.</p>
   </div>
   <div data-when="in" hidden>
     <p>Signed in as <b data-member="email"></b>. <a href={u('/account/')}>My account</a></p>
