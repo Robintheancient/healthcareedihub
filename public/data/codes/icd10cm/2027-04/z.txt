@@ -1,0 +1,1861 @@
+Z00	0	Encounter for general examination without complaint, suspected or reported diagnosis
+Z000	0	Encounter for general adult medical examination
+Z0000	1	Encounter for general adult medical examination without abnormal findings
+Z0001	1	Encounter for general adult medical examination with abnormal findings
+Z001	0	Encounter for newborn, infant and child health examinations
+Z0011	0	Newborn health examination
+Z00110	1	Health examination for newborn under 8 days old
+Z00111	1	Health examination for newborn 8 to 28 days old
+Z0012	0	Encounter for routine child health examination
+Z00121	1	Encounter for routine child health examination with abnormal findings
+Z00129	1	Encounter for routine child health examination without abnormal findings
+Z002	1	Encounter for examination for period of rapid growth in childhood
+Z003	1	Encounter for examination for adolescent development state
+Z005	1	Encounter for examination of potential donor of organ and tissue
+Z006	1	Encounter for examination for normal comparison and control in clinical research program
+Z007	0	Encounter for examination for period of delayed growth in childhood
+Z0070	1	Encounter for examination for period of delayed growth in childhood without abnormal findings
+Z0071	1	Encounter for examination for period of delayed growth in childhood with abnormal findings
+Z008	1	Encounter for other general examination
+Z01	0	Encounter for other special examination without complaint, suspected or reported diagnosis
+Z010	0	Encounter for examination of eyes and vision
+Z0100	1	Encounter for examination of eyes and vision without abnormal findings
+Z0101	1	Encounter for examination of eyes and vision with abnormal findings
+Z0102	0	Encounter for examination of eyes and vision following failed vision screening
+Z01020	1	Encounter for examination of eyes and vision following failed vision screening without abnormal findings
+Z01021	1	Encounter for examination of eyes and vision following failed vision screening with abnormal findings
+Z011	0	Encounter for examination of ears and hearing
+Z0110	1	Encounter for examination of ears and hearing without abnormal findings
+Z0111	0	Encounter for examination of ears and hearing with abnormal findings
+Z01110	1	Encounter for hearing examination following failed hearing screening
+Z01118	1	Encounter for examination of ears and hearing with other abnormal findings
+Z0112	1	Encounter for hearing conservation and treatment
+Z012	0	Encounter for dental examination and cleaning
+Z0120	1	Encounter for dental examination and cleaning without abnormal findings
+Z0121	1	Encounter for dental examination and cleaning with abnormal findings
+Z013	0	Encounter for examination of blood pressure
+Z0130	1	Encounter for examination of blood pressure without abnormal findings
+Z0131	1	Encounter for examination of blood pressure with abnormal findings
+Z014	0	Encounter for gynecological examination
+Z0141	0	Encounter for routine gynecological examination
+Z01411	1	Encounter for gynecological examination (general) (routine) with abnormal findings
+Z01419	1	Encounter for gynecological examination (general) (routine) without abnormal findings
+Z0142	1	Encounter for cervical smear to confirm findings of recent normal smear following initial abnormal smear
+Z018	0	Encounter for other specified special examinations
+Z0181	0	Encounter for preprocedural examinations
+Z01810	1	Encounter for preprocedural cardiovascular examination
+Z01811	1	Encounter for preprocedural respiratory examination
+Z01812	1	Encounter for preprocedural laboratory examination
+Z01818	1	Encounter for other preprocedural examination
+Z0182	1	Encounter for allergy testing
+Z0183	1	Encounter for blood typing
+Z0184	1	Encounter for antibody response examination
+Z0189	1	Encounter for other specified special examinations
+Z02	0	Encounter for administrative examination
+Z020	1	Encounter for examination for admission to educational institution
+Z021	1	Encounter for pre-employment examination
+Z022	1	Encounter for examination for admission to residential institution
+Z023	1	Encounter for examination for recruitment to armed forces
+Z024	1	Encounter for examination for driving license
+Z025	1	Encounter for examination for participation in sport
+Z026	1	Encounter for examination for insurance purposes
+Z027	0	Encounter for issue of medical certificate
+Z0271	1	Encounter for disability determination
+Z0279	1	Encounter for issue of other medical certificate
+Z028	0	Encounter for other administrative examinations
+Z0281	1	Encounter for paternity testing
+Z0282	1	Encounter for adoption services
+Z0283	1	Encounter for blood-alcohol and blood-drug test
+Z0284	1	Encounter for child welfare exam
+Z0289	1	Encounter for other administrative examinations
+Z029	1	Encounter for administrative examinations, unspecified
+Z03	0	Encounter for medical observation for suspected diseases and conditions ruled out
+Z036	1	Encounter for observation for suspected toxic effect from ingested substance ruled out
+Z037	0	Encounter for suspected maternal and fetal conditions ruled out
+Z0371	1	Encounter for suspected problem with amniotic cavity and membrane ruled out
+Z0372	1	Encounter for suspected placental problem ruled out
+Z0373	1	Encounter for suspected fetal anomaly ruled out
+Z0374	1	Encounter for suspected problem with fetal growth ruled out
+Z0375	1	Encounter for suspected cervical shortening ruled out
+Z0379	1	Encounter for other suspected maternal and fetal conditions ruled out
+Z038	0	Encounter for observation for other suspected diseases and conditions ruled out
+Z0381	0	Encounter for observation for suspected exposure to biological agents ruled out
+Z03810	1	Encounter for observation for suspected exposure to anthrax ruled out
+Z03818	1	Encounter for observation for suspected exposure to other biological agents ruled out
+Z0382	0	Encounter for observation for suspected foreign body ruled out
+Z03821	1	Encounter for observation for suspected ingested foreign body ruled out
+Z03822	1	Encounter for observation for suspected aspirated (inhaled) foreign body ruled out
+Z03823	1	Encounter for observation for suspected inserted (injected) foreign body ruled out
+Z0383	1	Encounter for observation for suspected conditions related to home physiologic monitoring device ruled out
+Z0389	1	Encounter for observation for other suspected diseases and conditions ruled out
+Z04	0	Encounter for examination and observation for other reasons
+Z041	1	Encounter for examination and observation following transport accident
+Z042	1	Encounter for examination and observation following work accident
+Z043	1	Encounter for examination and observation following other accident
+Z044	0	Encounter for examination and observation following alleged rape
+Z0441	1	Encounter for examination and observation following alleged adult rape
+Z0442	1	Encounter for examination and observation following alleged child rape
+Z046	1	Encounter for general psychiatric examination, requested by authority
+Z047	0	Encounter for examination and observation following alleged physical abuse
+Z0471	1	Encounter for examination and observation following alleged adult physical abuse
+Z0472	1	Encounter for examination and observation following alleged child physical abuse
+Z048	0	Encounter for examination and observation for other specified reasons
+Z0481	1	Encounter for examination and observation of victim following forced sexual exploitation
+Z0482	1	Encounter for examination and observation of victim following forced labor exploitation
+Z0489	1	Encounter for examination and observation for other specified reasons
+Z049	1	Encounter for examination and observation for unspecified reason
+Z05	0	Encounter for observation and evaluation of newborn for suspected diseases and conditions ruled out
+Z050	1	Observation and evaluation of newborn for suspected cardiac condition ruled out
+Z051	1	Observation and evaluation of newborn for suspected infectious condition ruled out
+Z052	1	Observation and evaluation of newborn for suspected neurological condition ruled out
+Z053	1	Observation and evaluation of newborn for suspected respiratory condition ruled out
+Z054	0	Observation and evaluation of newborn for suspected genetic, metabolic or immunologic condition ruled out
+Z0541	1	Observation and evaluation of newborn for suspected genetic condition ruled out
+Z0542	1	Observation and evaluation of newborn for suspected metabolic condition ruled out
+Z0543	1	Observation and evaluation of newborn for suspected immunologic condition ruled out
+Z055	1	Observation and evaluation of newborn for suspected gastrointestinal condition ruled out
+Z056	1	Observation and evaluation of newborn for suspected genitourinary condition ruled out
+Z057	0	Observation and evaluation of newborn for suspected skin, subcutaneous, musculoskeletal and connective tissue condition ruled out
+Z0571	1	Observation and evaluation of newborn for suspected skin and subcutaneous tissue condition ruled out
+Z0572	1	Observation and evaluation of newborn for suspected musculoskeletal condition ruled out
+Z0573	1	Observation and evaluation of newborn for suspected connective tissue condition ruled out
+Z058	0	Observation and evaluation of newborn for other specified suspected condition ruled out
+Z0581	1	Observation and evaluation of newborn for suspected condition related to home physiologic monitoring device ruled out
+Z0589	1	Observation and evaluation of newborn for other specified suspected condition ruled out
+Z059	1	Observation and evaluation of newborn for unspecified suspected condition ruled out
+Z08	1	Encounter for follow-up examination after completed treatment for malignant neoplasm
+Z09	1	Encounter for follow-up examination after completed treatment for conditions other than malignant neoplasm
+Z11	0	Encounter for screening for infectious and parasitic diseases
+Z110	1	Encounter for screening for intestinal infectious diseases
+Z111	1	Encounter for screening for respiratory tuberculosis
+Z112	1	Encounter for screening for other bacterial diseases
+Z113	1	Encounter for screening for infections with a predominantly sexual mode of transmission
+Z114	1	Encounter for screening for human immunodeficiency virus [HIV]
+Z115	0	Encounter for screening for other viral diseases
+Z1151	1	Encounter for screening for human papillomavirus (HPV)
+Z1152	1	Encounter for screening for COVID-19
+Z1159	1	Encounter for screening for other viral diseases
+Z116	1	Encounter for screening for other protozoal diseases and helminthiases
+Z117	1	Encounter for testing for latent tuberculosis infection
+Z118	1	Encounter for screening for other infectious and parasitic diseases
+Z119	1	Encounter for screening for infectious and parasitic diseases, unspecified
+Z12	0	Encounter for screening for malignant neoplasms
+Z120	1	Encounter for screening for malignant neoplasm of stomach
+Z121	0	Encounter for screening for malignant neoplasm of intestinal tract
+Z1210	1	Encounter for screening for malignant neoplasm of intestinal tract, unspecified
+Z1211	1	Encounter for screening for malignant neoplasm of colon
+Z1212	1	Encounter for screening for malignant neoplasm of rectum
+Z1213	1	Encounter for screening for malignant neoplasm of small intestine
+Z122	1	Encounter for screening for malignant neoplasm of respiratory organs
+Z123	0	Encounter for screening for malignant neoplasm of breast
+Z1231	1	Encounter for screening mammogram for malignant neoplasm of breast
+Z1239	1	Encounter for other screening for malignant neoplasm of breast
+Z124	1	Encounter for screening for malignant neoplasm of cervix
+Z125	1	Encounter for screening for malignant neoplasm of prostate
+Z126	1	Encounter for screening for malignant neoplasm of bladder
+Z127	0	Encounter for screening for malignant neoplasm of other genitourinary organs
+Z1271	1	Encounter for screening for malignant neoplasm of testis
+Z1272	1	Encounter for screening for malignant neoplasm of vagina
+Z1273	1	Encounter for screening for malignant neoplasm of ovary
+Z1279	1	Encounter for screening for malignant neoplasm of other genitourinary organs
+Z128	0	Encounter for screening for malignant neoplasm of other sites
+Z1281	1	Encounter for screening for malignant neoplasm of oral cavity
+Z1282	1	Encounter for screening for malignant neoplasm of nervous system
+Z1283	1	Encounter for screening for malignant neoplasm of skin
+Z1289	1	Encounter for screening for malignant neoplasm of other sites
+Z129	1	Encounter for screening for malignant neoplasm, site unspecified
+Z13	0	Encounter for screening for other diseases and disorders
+Z130	1	Encounter for screening for diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism
+Z131	1	Encounter for screening for diabetes mellitus
+Z132	0	Encounter for screening for nutritional, metabolic and other endocrine disorders
+Z1321	1	Encounter for screening for nutritional disorder
+Z1322	0	Encounter for screening for metabolic disorder
+Z13220	1	Encounter for screening for lipoid disorders
+Z13228	1	Encounter for screening for other metabolic disorders
+Z1329	1	Encounter for screening for other suspected endocrine disorder
+Z133	0	Encounter for screening examination for mental health and behavioral disorders
+Z1330	1	Encounter for screening examination for mental health and behavioral disorders, unspecified
+Z1331	1	Encounter for screening for depression
+Z1332	1	Encounter for screening for maternal depression
+Z1339	1	Encounter for screening examination for other mental health and behavioral disorders
+Z134	0	Encounter for screening for certain developmental disorders in childhood
+Z1340	1	Encounter for screening for unspecified developmental delays
+Z1341	1	Encounter for autism screening
+Z1342	1	Encounter for screening for global developmental delays (milestones)
+Z1349	1	Encounter for screening for other developmental delays
+Z135	1	Encounter for screening for eye and ear disorders
+Z136	1	Encounter for screening for cardiovascular disorders
+Z137	0	Encounter for screening for genetic and chromosomal anomalies
+Z1371	1	Encounter for nonprocreative screening for genetic disease carrier status
+Z1379	1	Encounter for other screening for genetic and chromosomal anomalies
+Z138	0	Encounter for screening for other specified diseases and disorders
+Z1381	0	Encounter for screening for digestive system disorders
+Z13810	1	Encounter for screening for upper gastrointestinal disorder
+Z13811	1	Encounter for screening for lower gastrointestinal disorder
+Z13818	1	Encounter for screening for other digestive system disorders
+Z1382	0	Encounter for screening for musculoskeletal disorder
+Z13820	1	Encounter for screening for osteoporosis
+Z13828	1	Encounter for screening for other musculoskeletal disorder
+Z1383	1	Encounter for screening for respiratory disorder NEC
+Z1384	1	Encounter for screening for dental disorders
+Z1385	0	Encounter for screening for nervous system disorders
+Z13850	1	Encounter for screening for traumatic brain injury
+Z13858	1	Encounter for screening for other nervous system disorders
+Z1388	1	Encounter for screening for disorder due to exposure to contaminants
+Z1389	1	Encounter for screening for other disorder
+Z139	1	Encounter for screening, unspecified
+Z14	0	Genetic carrier
+Z140	0	Hemophilia A carrier
+Z1401	1	Asymptomatic hemophilia A carrier
+Z1402	1	Symptomatic hemophilia A carrier
+Z141	1	Cystic fibrosis carrier
+Z148	1	Genetic carrier of other disease
+Z15	0	Genetic susceptibility to disease
+Z150	0	Genetic susceptibility to malignant neoplasm
+Z1501	1	Genetic susceptibility to malignant neoplasm of breast
+Z1502	1	Genetic susceptibility to malignant neoplasm of ovary
+Z1503	1	Genetic susceptibility to malignant neoplasm of prostate
+Z1504	1	Genetic susceptibility to malignant neoplasm of endometrium
+Z1505	1	Genetic susceptibility to malignant neoplasm of fallopian tube(s)
+Z1506	0	Genetic susceptibility to malignant neoplasm of digestive system
+Z15060	1	Genetic susceptibility to colorectal cancer
+Z15068	1	Genetic susceptibility to other malignant neoplasm of digestive system
+Z1507	1	Genetic susceptibility to malignant neoplasm of urinary tract
+Z1509	1	Genetic susceptibility to other malignant neoplasm
+Z151	1	Genetic susceptibility to epilepsy and neurodevelopmental disorders
+Z152	1	Genetic susceptibility to obesity
+Z153	1	Genetic susceptibility to kidney disease
+Z158	0	Genetic susceptibility to other disease
+Z1581	1	Genetic susceptibility to multiple endocrine neoplasia [MEN]
+Z1589	1	Genetic susceptibility to other disease
+Z16	0	Resistance to antimicrobial drugs
+Z161	0	Resistance to beta lactam antibiotics
+Z1610	1	Resistance to unspecified beta lactam antibiotics
+Z1611	1	Resistance to penicillins
+Z1612	1	Extended spectrum beta lactamase (ESBL) resistance
+Z1613	1	Resistance to carbapenem
+Z1619	1	Resistance to other specified beta lactam antibiotics
+Z162	0	Resistance to other antibiotics
+Z1620	1	Resistance to unspecified antibiotic
+Z1621	1	Resistance to vancomycin
+Z1622	1	Resistance to vancomycin related antibiotics
+Z1623	1	Resistance to quinolones and fluoroquinolones
+Z1624	1	Resistance to multiple antibiotics
+Z1629	1	Resistance to other single specified antibiotic
+Z163	0	Resistance to other antimicrobial drugs
+Z1630	1	Resistance to unspecified antimicrobial drugs
+Z1631	1	Resistance to antiparasitic drug(s)
+Z1632	1	Resistance to antifungal drug(s)
+Z1633	1	Resistance to antiviral drug(s)
+Z1634	0	Resistance to antimycobacterial drug(s)
+Z16341	1	Resistance to single antimycobacterial drug
+Z16342	1	Resistance to multiple antimycobacterial drugs
+Z1635	1	Resistance to multiple antimicrobial drugs
+Z1639	1	Resistance to other specified antimicrobial drug
+Z17	0	Estrogen, and other hormones and factors receptor status
+Z170	1	Estrogen receptor positive status [ER+]
+Z171	1	Estrogen receptor negative status [ER-]
+Z172	0	Progesterone receptor status
+Z1721	1	Progesterone receptor positive status
+Z1722	1	Progesterone receptor negative status
+Z173	0	Human epidermal growth factor 2 receptor
+Z1731	1	Human epidermal growth factor receptor 2 positive status
+Z1732	1	Human epidermal growth factor receptor 2 negative status
+Z174	0	Combined receptor status
+Z1741	0	Hormone receptor positive
+Z17410	1	Hormone receptor positive with human epidermal growth factor receptor 2 positive status
+Z17411	1	Hormone receptor positive with human epidermal growth factor receptor 2 negative status
+Z1742	0	Hormone receptor negative
+Z17420	1	Hormone receptor negative with human epidermal growth factor receptor 2 positive status
+Z17421	1	Hormone receptor negative with human epidermal growth factor receptor 2 negative status
+Z18	0	Retained foreign body fragments
+Z180	0	Retained radioactive fragments
+Z1801	1	Retained depleted uranium fragments
+Z1809	1	Other retained radioactive fragments
+Z181	0	Retained metal fragments
+Z1810	1	Retained metal fragments, unspecified
+Z1811	1	Retained magnetic metal fragments
+Z1812	1	Retained nonmagnetic metal fragments
+Z182	1	Retained plastic fragments
+Z183	0	Retained organic fragments
+Z1831	1	Retained animal quills or spines
+Z1832	1	Retained tooth
+Z1833	1	Retained wood fragments
+Z1839	1	Other retained organic fragments
+Z188	0	Other specified retained foreign body
+Z1881	1	Retained glass fragments
+Z1883	1	Retained stone or crystalline fragments
+Z1889	1	Other specified retained foreign body fragments
+Z189	1	Retained foreign body fragments, unspecified material
+Z19	0	Hormone sensitivity malignancy status
+Z191	1	Hormone sensitive malignancy status
+Z192	1	Hormone resistant malignancy status
+Z20	0	Contact with and (suspected) exposure to communicable diseases
+Z200	0	Contact with and (suspected) exposure to intestinal infectious diseases
+Z2001	1	Contact with and (suspected) exposure to intestinal infectious diseases due to Escherichia coli (E. coli)
+Z2009	1	Contact with and (suspected) exposure to other intestinal infectious diseases
+Z201	1	Contact with and (suspected) exposure to tuberculosis
+Z202	1	Contact with and (suspected) exposure to infections with a predominantly sexual mode of transmission
+Z203	1	Contact with and (suspected) exposure to rabies
+Z204	1	Contact with and (suspected) exposure to rubella
+Z205	1	Contact with and (suspected) exposure to viral hepatitis
+Z206	1	Contact with and (suspected) exposure to human immunodeficiency virus [HIV]
+Z207	1	Contact with and (suspected) exposure to pediculosis, acariasis and other infestations
+Z208	0	Contact with and (suspected) exposure to other communicable diseases
+Z2081	0	Contact with and (suspected) exposure to other bacterial communicable diseases
+Z20810	1	Contact with and (suspected) exposure to anthrax
+Z20811	1	Contact with and (suspected) exposure to meningococcus
+Z20818	1	Contact with and (suspected) exposure to other bacterial communicable diseases
+Z2082	0	Contact with and (suspected) exposure to other viral communicable diseases
+Z20820	1	Contact with and (suspected) exposure to varicella
+Z20821	1	Contact with and (suspected) exposure to Zika virus
+Z20822	1	Contact with and (suspected) exposure to COVID-19
+Z20828	1	Contact with and (suspected) exposure to other viral communicable diseases
+Z2089	1	Contact with and (suspected) exposure to other communicable diseases
+Z209	1	Contact with and (suspected) exposure to unspecified communicable disease
+Z21	1	Asymptomatic human immunodeficiency virus [HIV] infection status
+Z22	0	Carrier of infectious disease
+Z220	1	Carrier of typhoid
+Z221	1	Carrier of other intestinal infectious diseases
+Z222	1	Carrier of diphtheria
+Z223	0	Carrier of other specified bacterial diseases
+Z2231	1	Carrier of bacterial disease due to meningococci
+Z2232	0	Carrier of bacterial disease due to staphylococci
+Z22321	1	Carrier or suspected carrier of Methicillin susceptible Staphylococcus aureus
+Z22322	1	Carrier or suspected carrier of Methicillin resistant Staphylococcus aureus
+Z2233	0	Carrier of bacterial disease due to streptococci
+Z22330	1	Carrier of Group B streptococcus
+Z22338	1	Carrier of other streptococcus
+Z2234	0	Carrier of Acinetobacter baumannii
+Z22340	1	Carrier of carbapenem-resistant Acinetobacter baumannii
+Z22341	1	Carrier of carbapenem-sensitive Acinetobacter baumannii
+Z22349	1	Carrier of Acinetobacter baumannii, unspecified
+Z2235	0	Carrier of Enterobacterales
+Z22350	1	Carrier of carbapenem-resistant Enterobacterales
+Z22358	1	Carrier of other Enterobacterales
+Z22359	1	Carrier of Enterobacterales, unspecified
+Z2239	1	Carrier of other specified bacterial diseases
+Z224	1	Carrier of infections with a predominantly sexual mode of transmission
+Z226	1	Carrier of human T-lymphotropic virus type-1 [HTLV-1] infection
+Z227	1	Latent tuberculosis
+Z228	1	Carrier of other infectious diseases
+Z229	1	Carrier of infectious disease, unspecified
+Z23	1	Encounter for immunization
+Z28	0	Immunization not carried out and underimmunization status
+Z280	0	Immunization not carried out because of contraindication
+Z2801	1	Immunization not carried out because of acute illness of patient
+Z2802	1	Immunization not carried out because of chronic illness or condition of patient
+Z2803	1	Immunization not carried out because of immune compromised state of patient
+Z2804	1	Immunization not carried out because of patient allergy to vaccine or component
+Z2809	1	Immunization not carried out because of other contraindication
+Z281	1	Immunization not carried out because of patient decision for reasons of belief or group pressure
+Z282	0	Immunization not carried out because of patient decision for other and unspecified reason
+Z2820	1	Immunization not carried out because of patient decision for unspecified reason
+Z2821	1	Immunization not carried out because of patient refusal
+Z2829	1	Immunization not carried out because of patient decision for other reason
+Z283	0	Underimmunization status
+Z2831	0	Underimmunization for COVID-19 status
+Z28310	1	Unvaccinated for COVID-19
+Z28311	1	Partially vaccinated for COVID-19
+Z2839	1	Other underimmunization status
+Z288	0	Immunization not carried out for other reason
+Z2881	1	Immunization not carried out due to patient having had the disease
+Z2882	1	Immunization not carried out because of caregiver refusal
+Z2883	1	Immunization not carried out due to unavailability of vaccine
+Z2889	1	Immunization not carried out for other reason
+Z289	1	Immunization not carried out for unspecified reason
+Z29	0	Encounter for other prophylactic measures
+Z291	0	Encounter for prophylactic immunotherapy
+Z2911	1	Encounter for prophylactic immunotherapy for respiratory syncytial virus (RSV)
+Z2912	1	Encounter for prophylactic antivenin
+Z2913	1	Encounter for prophylactic Rho(D) immune globulin
+Z2914	1	Encounter for prophylactic rabies immune globulin
+Z293	1	Encounter for prophylactic fluoride administration
+Z298	0	Encounter for other specified prophylactic measures
+Z2981	1	Encounter for HIV pre-exposure prophylaxis
+Z2989	1	Encounter for other specified prophylactic measures
+Z299	1	Encounter for prophylactic measures, unspecified
+Z30	0	Encounter for contraceptive management
+Z300	0	Encounter for general counseling and advice on contraception
+Z3001	0	Encounter for initial prescription of contraceptives
+Z30011	1	Encounter for initial prescription of contraceptive pills
+Z30012	1	Encounter for prescription of emergency contraception
+Z30013	1	Encounter for initial prescription of injectable contraceptive
+Z30014	1	Encounter for initial prescription of intrauterine contraceptive device
+Z30015	1	Encounter for initial prescription of vaginal ring hormonal contraceptive
+Z30016	1	Encounter for initial prescription of transdermal patch hormonal contraceptive device
+Z30017	1	Encounter for initial prescription of implantable subdermal contraceptive
+Z30018	1	Encounter for initial prescription of other contraceptives
+Z30019	1	Encounter for initial prescription of contraceptives, unspecified
+Z3002	1	Counseling and instruction in natural family planning to avoid pregnancy
+Z3009	1	Encounter for other general counseling and advice on contraception
+Z302	1	Encounter for sterilization
+Z304	0	Encounter for surveillance of contraceptives
+Z3040	1	Encounter for surveillance of contraceptives, unspecified
+Z3041	1	Encounter for surveillance of contraceptive pills
+Z3042	1	Encounter for surveillance of injectable contraceptive
+Z3043	0	Encounter for surveillance of intrauterine contraceptive device
+Z30430	1	Encounter for insertion of intrauterine contraceptive device
+Z30431	1	Encounter for routine checking of intrauterine contraceptive device
+Z30432	1	Encounter for removal of intrauterine contraceptive device
+Z30433	1	Encounter for removal and reinsertion of intrauterine contraceptive device
+Z3044	1	Encounter for surveillance of vaginal ring hormonal contraceptive device
+Z3045	1	Encounter for surveillance of transdermal patch hormonal contraceptive device
+Z3046	1	Encounter for surveillance of implantable subdermal contraceptive
+Z3049	1	Encounter for surveillance of other contraceptives
+Z308	1	Encounter for other contraceptive management
+Z309	1	Encounter for contraceptive management, unspecified
+Z31	0	Encounter for procreative management
+Z310	1	Encounter for reversal of previous sterilization
+Z314	0	Encounter for procreative investigation and testing
+Z3141	1	Encounter for fertility testing
+Z3142	1	Aftercare following sterilization reversal
+Z3143	0	Encounter for genetic testing of female for procreative management
+Z31430	1	Encounter of female for testing for genetic disease carrier status for procreative management
+Z31438	1	Encounter for other genetic testing of female for procreative management
+Z3144	0	Encounter for genetic testing of male for procreative management
+Z31440	1	Encounter of male for testing for genetic disease carrier status for procreative management
+Z31441	1	Encounter for testing of male partner of patient with recurrent pregnancy loss
+Z31448	1	Encounter for other genetic testing of male for procreative management
+Z3149	1	Encounter for other procreative investigation and testing
+Z315	1	Encounter for procreative genetic counseling
+Z316	0	Encounter for general counseling and advice on procreation
+Z3161	1	Procreative counseling and advice using natural family planning
+Z3162	1	Encounter for fertility preservation counseling
+Z3169	1	Encounter for other general counseling and advice on procreation
+Z317	1	Encounter for procreative management and counseling for gestational carrier
+Z318	0	Encounter for other procreative management
+Z3181	1	Encounter for male factor infertility in female patient
+Z3182	1	Encounter for Rh incompatibility status
+Z3183	1	Encounter for assisted reproductive fertility procedure cycle
+Z3184	1	Encounter for fertility preservation procedure
+Z3189	1	Encounter for other procreative management
+Z319	1	Encounter for procreative management, unspecified
+Z32	0	Encounter for pregnancy test and childbirth and childcare instruction
+Z320	0	Encounter for pregnancy test
+Z3200	1	Encounter for pregnancy test, result unknown
+Z3201	1	Encounter for pregnancy test, result positive
+Z3202	1	Encounter for pregnancy test, result negative
+Z322	1	Encounter for childbirth instruction
+Z323	1	Encounter for childcare instruction
+Z33	0	Pregnant state
+Z331	1	Pregnant state, incidental
+Z332	1	Encounter for elective termination of pregnancy
+Z333	1	Pregnant state, gestational carrier
+Z34	0	Encounter for supervision of normal pregnancy
+Z340	0	Encounter for supervision of normal first pregnancy
+Z3400	1	Encounter for supervision of normal first pregnancy, unspecified trimester
+Z3401	1	Encounter for supervision of normal first pregnancy, first trimester
+Z3402	1	Encounter for supervision of normal first pregnancy, second trimester
+Z3403	1	Encounter for supervision of normal first pregnancy, third trimester
+Z348	0	Encounter for supervision of other normal pregnancy
+Z3480	1	Encounter for supervision of other normal pregnancy, unspecified trimester
+Z3481	1	Encounter for supervision of other normal pregnancy, first trimester
+Z3482	1	Encounter for supervision of other normal pregnancy, second trimester
+Z3483	1	Encounter for supervision of other normal pregnancy, third trimester
+Z349	0	Encounter for supervision of normal pregnancy, unspecified
+Z3490	1	Encounter for supervision of normal pregnancy, unspecified, unspecified trimester
+Z3491	1	Encounter for supervision of normal pregnancy, unspecified, first trimester
+Z3492	1	Encounter for supervision of normal pregnancy, unspecified, second trimester
+Z3493	1	Encounter for supervision of normal pregnancy, unspecified, third trimester
+Z36	0	Encounter for antenatal screening of mother
+Z360	1	Encounter for antenatal screening for chromosomal anomalies
+Z361	1	Encounter for antenatal screening for raised alphafetoprotein level
+Z362	1	Encounter for other antenatal screening follow-up
+Z363	1	Encounter for antenatal screening for malformations
+Z364	1	Encounter for antenatal screening for fetal growth retardation
+Z365	1	Encounter for antenatal screening for isoimmunization
+Z368	0	Encounter for other antenatal screening
+Z3681	1	Encounter for antenatal screening for hydrops fetalis
+Z3682	1	Encounter for antenatal screening for nuchal translucency
+Z3683	1	Encounter for fetal screening for congenital cardiac abnormalities
+Z3684	1	Encounter for antenatal screening for fetal lung maturity
+Z3685	1	Encounter for antenatal screening for Streptococcus B
+Z3686	1	Encounter for antenatal screening for cervical length
+Z3687	1	Encounter for antenatal screening for uncertain dates
+Z3688	1	Encounter for antenatal screening for fetal macrosomia
+Z3689	1	Encounter for other specified antenatal screening
+Z368A	1	Encounter for antenatal screening for other genetic defects
+Z369	1	Encounter for antenatal screening, unspecified
+Z3A	0	Weeks of gestation
+Z3A0	0	Weeks of gestation of pregnancy, unspecified or less than 10 weeks
+Z3A00	1	Weeks of gestation of pregnancy not specified
+Z3A01	1	Less than 8 weeks gestation of pregnancy
+Z3A08	1	8 weeks gestation of pregnancy
+Z3A09	1	9 weeks gestation of pregnancy
+Z3A1	0	Weeks of gestation of pregnancy, weeks 10-19
+Z3A10	1	10 weeks gestation of pregnancy
+Z3A11	1	11 weeks gestation of pregnancy
+Z3A12	1	12 weeks gestation of pregnancy
+Z3A13	1	13 weeks gestation of pregnancy
+Z3A14	1	14 weeks gestation of pregnancy
+Z3A15	1	15 weeks gestation of pregnancy
+Z3A16	1	16 weeks gestation of pregnancy
+Z3A17	1	17 weeks gestation of pregnancy
+Z3A18	1	18 weeks gestation of pregnancy
+Z3A19	1	19 weeks gestation of pregnancy
+Z3A2	0	Weeks of gestation of pregnancy, weeks 20-29
+Z3A20	1	20 weeks gestation of pregnancy
+Z3A21	1	21 weeks gestation of pregnancy
+Z3A22	1	22 weeks gestation of pregnancy
+Z3A23	1	23 weeks gestation of pregnancy
+Z3A24	1	24 weeks gestation of pregnancy
+Z3A25	1	25 weeks gestation of pregnancy
+Z3A26	1	26 weeks gestation of pregnancy
+Z3A27	1	27 weeks gestation of pregnancy
+Z3A28	1	28 weeks gestation of pregnancy
+Z3A29	1	29 weeks gestation of pregnancy
+Z3A3	0	Weeks of gestation of pregnancy, weeks 30-39
+Z3A30	1	30 weeks gestation of pregnancy
+Z3A31	1	31 weeks gestation of pregnancy
+Z3A32	1	32 weeks gestation of pregnancy
+Z3A33	1	33 weeks gestation of pregnancy
+Z3A34	1	34 weeks gestation of pregnancy
+Z3A35	1	35 weeks gestation of pregnancy
+Z3A36	1	36 weeks gestation of pregnancy
+Z3A37	1	37 weeks gestation of pregnancy
+Z3A38	1	38 weeks gestation of pregnancy
+Z3A39	1	39 weeks gestation of pregnancy
+Z3A4	0	Weeks of gestation of pregnancy, weeks 40 or greater
+Z3A40	1	40 weeks gestation of pregnancy
+Z3A41	1	41 weeks gestation of pregnancy
+Z3A42	1	42 weeks gestation of pregnancy
+Z3A49	1	Greater than 42 weeks gestation of pregnancy
+Z37	0	Outcome of delivery
+Z370	1	Single live birth
+Z371	1	Single stillbirth
+Z372	1	Twins, both liveborn
+Z373	1	Twins, one liveborn and one stillborn
+Z374	1	Twins, both stillborn
+Z375	0	Other multiple births, all liveborn
+Z3750	1	Multiple births, unspecified, all liveborn
+Z3751	1	Triplets, all liveborn
+Z3752	1	Quadruplets, all liveborn
+Z3753	1	Quintuplets, all liveborn
+Z3754	1	Sextuplets, all liveborn
+Z3759	1	Other multiple births, all liveborn
+Z376	0	Other multiple births, some liveborn
+Z3760	1	Multiple births, unspecified, some liveborn
+Z3761	1	Triplets, some liveborn
+Z3762	1	Quadruplets, some liveborn
+Z3763	1	Quintuplets, some liveborn
+Z3764	1	Sextuplets, some liveborn
+Z3769	1	Other multiple births, some liveborn
+Z377	1	Other multiple births, all stillborn
+Z379	1	Outcome of delivery, unspecified
+Z38	0	Liveborn infants according to place of birth and type of delivery
+Z380	0	Single liveborn infant, born in hospital
+Z3800	1	Single liveborn infant, delivered vaginally
+Z3801	1	Single liveborn infant, delivered by cesarean
+Z381	1	Single liveborn infant, born outside hospital
+Z382	1	Single liveborn infant, unspecified as to place of birth
+Z383	0	Twin liveborn infant, born in hospital
+Z3830	1	Twin liveborn infant, delivered vaginally
+Z3831	1	Twin liveborn infant, delivered by cesarean
+Z384	1	Twin liveborn infant, born outside hospital
+Z385	1	Twin liveborn infant, unspecified as to place of birth
+Z386	0	Other multiple liveborn infant, born in hospital
+Z3861	1	Triplet liveborn infant, delivered vaginally
+Z3862	1	Triplet liveborn infant, delivered by cesarean
+Z3863	1	Quadruplet liveborn infant, delivered vaginally
+Z3864	1	Quadruplet liveborn infant, delivered by cesarean
+Z3865	1	Quintuplet liveborn infant, delivered vaginally
+Z3866	1	Quintuplet liveborn infant, delivered by cesarean
+Z3868	1	Other multiple liveborn infant, delivered vaginally
+Z3869	1	Other multiple liveborn infant, delivered by cesarean
+Z387	1	Other multiple liveborn infant, born outside hospital
+Z388	1	Other multiple liveborn infant, unspecified as to place of birth
+Z39	0	Encounter for maternal postpartum care and examination
+Z390	1	Encounter for care and examination of mother immediately after delivery
+Z391	1	Encounter for care and examination of lactating mother
+Z392	1	Encounter for routine postpartum follow-up
+Z40	0	Encounter for prophylactic surgery
+Z400	0	Encounter for prophylactic surgery for risk factors related to malignant neoplasms
+Z4000	1	Encounter for prophylactic removal of unspecified organ
+Z4001	1	Encounter for prophylactic removal of breast
+Z4002	1	Encounter for prophylactic removal of ovary(s)
+Z4003	1	Encounter for prophylactic removal of fallopian tube(s)
+Z4009	1	Encounter for prophylactic removal of other organ
+Z408	0	Encounter for other prophylactic surgery
+Z4081	1	Encounter for prophylactic surgery for removal of ovary(s) for persons without known genetic/familial risk factors
+Z4082	1	Encounter for prophylactic surgery for removal of fallopian tube(s) for persons without known genetic/familial risk factors
+Z4089	1	Encounter for other prophylactic surgery
+Z409	1	Encounter for prophylactic surgery, unspecified
+Z41	0	Encounter for procedures for purposes other than remedying health state
+Z411	1	Encounter for cosmetic surgery
+Z412	1	Encounter for routine and ritual male circumcision
+Z413	1	Encounter for ear piercing
+Z418	1	Encounter for other procedures for purposes other than remedying health state
+Z419	1	Encounter for procedure for purposes other than remedying health state, unspecified
+Z42	0	Encounter for plastic and reconstructive surgery following medical procedure or healed injury
+Z421	1	Encounter for breast reconstruction following mastectomy
+Z428	1	Encounter for other plastic and reconstructive surgery following medical procedure or healed injury
+Z43	0	Encounter for attention to artificial openings
+Z430	1	Encounter for attention to tracheostomy
+Z431	1	Encounter for attention to gastrostomy
+Z432	1	Encounter for attention to ileostomy
+Z433	1	Encounter for attention to colostomy
+Z434	1	Encounter for attention to other artificial openings of digestive tract
+Z435	1	Encounter for attention to cystostomy
+Z436	1	Encounter for attention to other artificial openings of urinary tract
+Z437	1	Encounter for attention to artificial vagina
+Z438	1	Encounter for attention to other artificial openings
+Z439	1	Encounter for attention to unspecified artificial opening
+Z44	0	Encounter for fitting and adjustment of external prosthetic device
+Z440	0	Encounter for fitting and adjustment of artificial arm
+Z4400	0	Encounter for fitting and adjustment of unspecified artificial arm
+Z44001	1	Encounter for fitting and adjustment of unspecified right artificial arm
+Z44002	1	Encounter for fitting and adjustment of unspecified left artificial arm
+Z44009	1	Encounter for fitting and adjustment of unspecified artificial arm, unspecified arm
+Z4401	0	Encounter for fitting and adjustment of complete artificial arm
+Z44011	1	Encounter for fitting and adjustment of complete right artificial arm
+Z44012	1	Encounter for fitting and adjustment of complete left artificial arm
+Z44019	1	Encounter for fitting and adjustment of complete artificial arm, unspecified arm
+Z4402	0	Encounter for fitting and adjustment of partial artificial arm
+Z44021	1	Encounter for fitting and adjustment of partial artificial right arm
+Z44022	1	Encounter for fitting and adjustment of partial artificial left arm
+Z44029	1	Encounter for fitting and adjustment of partial artificial arm, unspecified arm
+Z441	0	Encounter for fitting and adjustment of artificial leg
+Z4410	0	Encounter for fitting and adjustment of unspecified artificial leg
+Z44101	1	Encounter for fitting and adjustment of unspecified right artificial leg
+Z44102	1	Encounter for fitting and adjustment of unspecified left artificial leg
+Z44109	1	Encounter for fitting and adjustment of unspecified artificial leg, unspecified leg
+Z4411	0	Encounter for fitting and adjustment of complete artificial leg
+Z44111	1	Encounter for fitting and adjustment of complete right artificial leg
+Z44112	1	Encounter for fitting and adjustment of complete left artificial leg
+Z44119	1	Encounter for fitting and adjustment of complete artificial leg, unspecified leg
+Z4412	0	Encounter for fitting and adjustment of partial artificial leg
+Z44121	1	Encounter for fitting and adjustment of partial artificial right leg
+Z44122	1	Encounter for fitting and adjustment of partial artificial left leg
+Z44129	1	Encounter for fitting and adjustment of partial artificial leg, unspecified leg
+Z442	0	Encounter for fitting and adjustment of artificial eye
+Z4420	1	Encounter for fitting and adjustment of artificial eye, unspecified
+Z4421	1	Encounter for fitting and adjustment of artificial right eye
+Z4422	1	Encounter for fitting and adjustment of artificial left eye
+Z443	0	Encounter for fitting and adjustment of external breast prosthesis
+Z4430	1	Encounter for fitting and adjustment of external breast prosthesis, unspecified breast
+Z4431	1	Encounter for fitting and adjustment of external right breast prosthesis
+Z4432	1	Encounter for fitting and adjustment of external left breast prosthesis
+Z448	1	Encounter for fitting and adjustment of other external prosthetic devices
+Z449	1	Encounter for fitting and adjustment of unspecified external prosthetic device
+Z45	0	Encounter for adjustment and management of implanted device
+Z450	0	Encounter for adjustment and management of cardiac device
+Z4501	0	Encounter for adjustment and management of cardiac pacemaker
+Z45010	1	Encounter for checking and testing of cardiac pacemaker pulse generator [battery]
+Z45018	1	Encounter for adjustment and management of other part of cardiac pacemaker
+Z4502	1	Encounter for adjustment and management of automatic implantable cardiac defibrillator
+Z4509	1	Encounter for adjustment and management of other cardiac device
+Z451	1	Encounter for adjustment and management of infusion pump
+Z452	1	Encounter for adjustment and management of vascular access device
+Z453	0	Encounter for adjustment and management of implanted devices of the special senses
+Z4531	1	Encounter for adjustment and management of implanted visual substitution device
+Z4532	0	Encounter for adjustment and management of implanted hearing device
+Z45320	1	Encounter for adjustment and management of bone conduction device
+Z45321	1	Encounter for adjustment and management of cochlear device
+Z45328	1	Encounter for adjustment and management of other implanted hearing device
+Z454	0	Encounter for adjustment and management of implanted nervous system device
+Z4541	1	Encounter for adjustment and management of cerebrospinal fluid drainage device
+Z4542	1	Encounter for adjustment and management of neurostimulator
+Z4549	1	Encounter for adjustment and management of other implanted nervous system device
+Z458	0	Encounter for adjustment and management of other implanted devices
+Z4581	0	Encounter for adjustment or removal of breast implant
+Z45811	1	Encounter for adjustment or removal of right breast implant
+Z45812	1	Encounter for adjustment or removal of left breast implant
+Z45819	1	Encounter for adjustment or removal of unspecified breast implant
+Z4582	1	Encounter for adjustment or removal of myringotomy device (stent) (tube)
+Z4589	1	Encounter for adjustment and management of other implanted devices
+Z459	1	Encounter for adjustment and management of unspecified implanted device
+Z46	0	Encounter for fitting and adjustment of other devices
+Z460	1	Encounter for fitting and adjustment of spectacles and contact lenses
+Z461	1	Encounter for fitting and adjustment of hearing aid
+Z462	1	Encounter for fitting and adjustment of other devices related to nervous system and special senses
+Z463	1	Encounter for fitting and adjustment of dental prosthetic device
+Z464	1	Encounter for fitting and adjustment of orthodontic device
+Z465	0	Encounter for fitting and adjustment of other gastrointestinal appliance and device
+Z4651	1	Encounter for fitting and adjustment of gastric lap band
+Z4659	1	Encounter for fitting and adjustment of other gastrointestinal appliance and device
+Z466	1	Encounter for fitting and adjustment of urinary device
+Z468	0	Encounter for fitting and adjustment of other specified devices
+Z4681	1	Encounter for fitting and adjustment of insulin pump
+Z4682	1	Encounter for fitting and adjustment of non-vascular catheter
+Z4689	1	Encounter for fitting and adjustment of other specified devices
+Z469	1	Encounter for fitting and adjustment of unspecified device
+Z47	0	Orthopedic aftercare
+Z471	1	Aftercare following joint replacement surgery
+Z472	1	Encounter for removal of internal fixation device
+Z473	0	Aftercare following explantation of joint prosthesis
+Z4731	1	Aftercare following explantation of shoulder joint prosthesis
+Z4732	1	Aftercare following explantation of hip joint prosthesis
+Z4733	1	Aftercare following explantation of knee joint prosthesis
+Z478	0	Encounter for other orthopedic aftercare
+Z4781	1	Encounter for orthopedic aftercare following surgical amputation
+Z4782	1	Encounter for orthopedic aftercare following scoliosis surgery
+Z4789	1	Encounter for other orthopedic aftercare
+Z48	0	Encounter for other postprocedural aftercare
+Z480	0	Encounter for attention to dressings, sutures and drains
+Z4800	1	Encounter for change or removal of nonsurgical wound dressing
+Z4801	1	Encounter for change or removal of surgical wound dressing
+Z4802	1	Encounter for removal of sutures
+Z4803	1	Encounter for change or removal of drains
+Z481	1	Encounter for planned postprocedural wound closure
+Z482	0	Encounter for aftercare following organ transplant
+Z4821	1	Encounter for aftercare following heart transplant
+Z4822	1	Encounter for aftercare following kidney transplant
+Z4823	1	Encounter for aftercare following liver transplant
+Z4824	1	Encounter for aftercare following lung transplant
+Z4828	0	Encounter for aftercare following multiple organ transplant
+Z48280	1	Encounter for aftercare following heart-lung transplant
+Z48288	1	Encounter for aftercare following multiple organ transplant
+Z4829	0	Encounter for aftercare following other organ transplant
+Z48290	1	Encounter for aftercare following bone marrow transplant
+Z48298	1	Encounter for aftercare following other organ transplant
+Z483	1	Aftercare following surgery for neoplasm
+Z488	0	Encounter for other specified postprocedural aftercare
+Z4881	0	Encounter for surgical aftercare following surgery on specified body systems
+Z48810	1	Encounter for surgical aftercare following surgery on the sense organs
+Z48811	1	Encounter for surgical aftercare following surgery on the nervous system
+Z48812	1	Encounter for surgical aftercare following surgery on the circulatory system
+Z48813	1	Encounter for surgical aftercare following surgery on the respiratory system
+Z48814	1	Encounter for surgical aftercare following surgery on the teeth or oral cavity
+Z48815	1	Encounter for surgical aftercare following surgery on the digestive system
+Z48816	1	Encounter for surgical aftercare following surgery on the genitourinary system
+Z48817	1	Encounter for surgical aftercare following surgery on the skin and subcutaneous tissue
+Z4889	1	Encounter for other specified surgical aftercare
+Z49	0	Encounter for care involving renal dialysis
+Z490	0	Preparatory care for renal dialysis
+Z4901	1	Encounter for fitting and adjustment of extracorporeal dialysis catheter
+Z4902	1	Encounter for fitting and adjustment of peritoneal dialysis catheter
+Z493	0	Encounter for adequacy testing for dialysis
+Z4931	1	Encounter for adequacy testing for hemodialysis
+Z4932	1	Encounter for adequacy testing for peritoneal dialysis
+Z51	0	Encounter for other aftercare and medical care
+Z510	1	Encounter for antineoplastic radiation therapy
+Z511	0	Encounter for antineoplastic chemotherapy and immunotherapy
+Z5111	1	Encounter for antineoplastic chemotherapy
+Z5112	1	Encounter for antineoplastic immunotherapy
+Z515	1	Encounter for palliative care
+Z516	1	Encounter for desensitization to allergens
+Z518	0	Encounter for other specified aftercare
+Z5181	1	Encounter for therapeutic drug level monitoring
+Z5189	1	Encounter for other specified aftercare
+Z51A	1	Encounter for sepsis aftercare
+Z52	0	Donors of organs and tissues
+Z520	0	Blood donor
+Z5200	0	Unspecified blood donor
+Z52000	1	Unspecified donor, whole blood
+Z52001	1	Unspecified donor, stem cells
+Z52008	1	Unspecified donor, other blood
+Z5201	0	Autologous blood donor
+Z52010	1	Autologous donor, whole blood
+Z52011	1	Autologous donor, stem cells
+Z52018	1	Autologous donor, other blood
+Z5209	0	Other blood donor
+Z52090	1	Other blood donor, whole blood
+Z52091	1	Other blood donor, stem cells
+Z52098	1	Other blood donor, other blood
+Z521	0	Skin donor
+Z5210	1	Skin donor, unspecified
+Z5211	1	Skin donor, autologous
+Z5219	1	Skin donor, other
+Z522	0	Bone donor
+Z5220	1	Bone donor, unspecified
+Z5221	1	Bone donor, autologous
+Z5229	1	Bone donor, other
+Z523	1	Bone marrow donor
+Z524	1	Kidney donor
+Z525	1	Cornea donor
+Z526	1	Liver donor
+Z528	0	Donor of other specified organs or tissues
+Z5281	0	Egg (Oocyte) donor
+Z52810	1	Egg (Oocyte) donor under age 35, anonymous recipient
+Z52811	1	Egg (Oocyte) donor under age 35, designated recipient
+Z52812	1	Egg (Oocyte) donor age 35 and over, anonymous recipient
+Z52813	1	Egg (Oocyte) donor age 35 and over, designated recipient
+Z52819	1	Egg (Oocyte) donor, unspecified
+Z5289	1	Donor of other specified organs or tissues
+Z529	1	Donor of unspecified organ or tissue
+Z53	0	Persons encountering health services for specific procedures and treatment, not carried out
+Z530	0	Procedure and treatment not carried out because of contraindication
+Z5301	1	Procedure and treatment not carried out due to patient smoking
+Z5309	1	Procedure and treatment not carried out because of other contraindication
+Z531	1	Procedure and treatment not carried out because of patient's decision for reasons of belief and group pressure
+Z532	0	Procedure and treatment not carried out because of patient's decision for other and unspecified reasons
+Z5320	1	Procedure and treatment not carried out because of patient's decision for unspecified reasons
+Z5321	1	Procedure and treatment not carried out due to patient leaving prior to being seen by health care provider
+Z5329	1	Procedure and treatment not carried out because of patient's decision for other reasons
+Z533	0	Procedure converted to open procedure
+Z5331	1	Laparoscopic surgical procedure converted to open procedure
+Z5332	1	Thoracoscopic surgical procedure converted to open procedure
+Z5333	1	Arthroscopic surgical procedure converted to open procedure
+Z5339	1	Other specified procedure converted to open procedure
+Z538	1	Procedure and treatment not carried out for other reasons
+Z539	1	Procedure and treatment not carried out, unspecified reason
+Z55	0	Problems related to education and literacy
+Z550	1	Illiteracy and low-level literacy
+Z551	1	Schooling unavailable and unattainable
+Z552	1	Failed school examinations
+Z553	1	Underachievement in school
+Z554	1	Educational maladjustment and discord with teachers and classmates
+Z555	1	Less than a high school diploma
+Z556	1	Problems related to health literacy
+Z558	1	Other problems related to education and literacy
+Z559	1	Problems related to education and literacy, unspecified
+Z56	0	Problems related to employment and unemployment
+Z560	1	Unemployment, unspecified
+Z561	1	Change of job
+Z562	1	Threat of job loss
+Z563	1	Stressful work schedule
+Z564	1	Discord with boss and workmates
+Z565	1	Uncongenial work environment
+Z566	1	Other physical and mental strain related to work
+Z568	0	Other problems related to employment
+Z5681	1	Sexual harassment on the job
+Z5682	1	Military deployment status
+Z5689	1	Other problems related to employment
+Z569	1	Unspecified problems related to employment
+Z57	0	Occupational exposure to risk factors
+Z570	1	Occupational exposure to noise
+Z571	1	Occupational exposure to radiation
+Z572	1	Occupational exposure to dust
+Z573	0	Occupational exposure to other air contaminants
+Z5731	1	Occupational exposure to environmental tobacco smoke
+Z5739	1	Occupational exposure to other air contaminants
+Z574	1	Occupational exposure to toxic agents in agriculture
+Z575	1	Occupational exposure to toxic agents in other industries
+Z576	1	Occupational exposure to extreme temperature
+Z577	1	Occupational exposure to vibration
+Z578	1	Occupational exposure to other risk factors
+Z579	1	Occupational exposure to unspecified risk factor
+Z58	0	Problems related to physical environment
+Z586	1	Inadequate drinking-water supply
+Z588	0	Other problems related to physical environment
+Z5881	1	Basic services unavailable in physical environment
+Z5889	1	Other problems related to physical environment
+Z59	0	Problems related to housing and economic circumstances
+Z590	0	Homelessness
+Z5900	1	Homelessness unspecified
+Z5901	1	Sheltered homelessness
+Z5902	1	Unsheltered homelessness
+Z591	0	Inadequate housing
+Z5910	1	Inadequate housing, unspecified
+Z5911	1	Inadequate housing environmental temperature
+Z5912	1	Inadequate housing utilities
+Z5919	1	Other inadequate housing
+Z592	1	Discord with neighbors, lodgers and landlord
+Z593	1	Problems related to living in residential institution
+Z594	0	Lack of adequate food
+Z5941	1	Food insecurity
+Z5948	1	Other specified lack of adequate food
+Z595	1	Extreme poverty
+Z596	1	Low income
+Z597	0	Insufficient social insurance and welfare support
+Z5971	1	Insufficient health insurance coverage
+Z5972	1	Insufficient welfare support
+Z598	0	Other problems related to housing and economic circumstances
+Z5981	0	Housing instability, housed
+Z59811	1	Housing instability, housed, with risk of homelessness
+Z59812	1	Housing instability, housed, homelessness in past 12 months
+Z59819	1	Housing instability, housed unspecified
+Z5982	1	Transportation insecurity
+Z5986	0	Financial insecurity
+Z59861	1	Financial insecurity, difficulty paying for utilities
+Z59868	1	Other specified financial insecurity
+Z59869	1	Financial insecurity, unspecified
+Z5987	1	Material hardship due to limited financial resources, not elsewhere classified
+Z5989	1	Other problems related to housing and economic circumstances
+Z599	1	Problem related to housing and economic circumstances, unspecified
+Z60	0	Problems related to social environment
+Z600	1	Problems of adjustment to life-cycle transitions
+Z602	1	Problems related to living alone
+Z603	1	Acculturation difficulty
+Z604	1	Social exclusion and rejection
+Z605	1	Target of (perceived) adverse discrimination and persecution
+Z608	1	Other problems related to social environment
+Z609	1	Problem related to social environment, unspecified
+Z62	0	Problems related to upbringing
+Z620	1	Inadequate parental supervision and control
+Z621	1	Parental overprotection
+Z622	0	Upbringing away from parents
+Z6221	1	Child in welfare custody
+Z6222	1	Institutional upbringing
+Z6223	1	Child in custody of non-parental relative
+Z6224	1	Child in custody of non-relative guardian
+Z6229	1	Other upbringing away from parents
+Z623	1	Hostility towards and scapegoating of child
+Z626	1	Inappropriate (excessive) parental pressure
+Z628	0	Other specified problems related to upbringing
+Z6281	0	Personal history of abuse in childhood
+Z62810	1	Personal history of physical and sexual abuse in childhood
+Z62811	1	Personal history of psychological abuse in childhood
+Z62812	1	Personal history of neglect in childhood
+Z62813	1	Personal history of forced labor or sexual exploitation in childhood
+Z62814	1	Personal history of child financial abuse
+Z62815	1	Personal history of intimate partner abuse in childhood
+Z62819	1	Personal history of unspecified abuse in childhood
+Z6282	0	Parent-child conflict
+Z62820	1	Parent-biological child conflict
+Z62821	1	Parent-adopted child conflict
+Z62822	1	Parent-foster child conflict
+Z62823	1	Parent-step child conflict
+Z6283	0	Non-parental relative or guardian-child conflict
+Z62831	1	Non-parental relative-child conflict
+Z62832	1	Non-relative guardian-child conflict
+Z62833	1	Group home staff-child conflict
+Z6289	0	Other specified problems related to upbringing
+Z62890	1	Parent-child estrangement NEC
+Z62891	1	Sibling rivalry
+Z62892	1	Runaway [from current living environment]
+Z62898	1	Other specified problems related to upbringing
+Z629	1	Problem related to upbringing, unspecified
+Z63	0	Other problems related to primary support group, including family circumstances
+Z630	1	Problems in relationship with spouse or partner
+Z631	1	Problems in relationship with in-laws
+Z633	0	Absence of family member
+Z6331	1	Absence of family member due to military deployment
+Z6332	1	Other absence of family member
+Z634	1	Disappearance and death of family member
+Z635	1	Disruption of family by separation and divorce
+Z636	1	Dependent relative needing care at home
+Z637	0	Other stressful life events affecting family and household
+Z6371	1	Stress on family due to return of family member from military deployment
+Z6372	1	Alcoholism and drug addiction in family
+Z6379	1	Other stressful life events affecting family and household
+Z638	1	Other specified problems related to primary support group
+Z639	1	Problem related to primary support group, unspecified
+Z64	0	Problems related to certain psychosocial circumstances
+Z640	1	Problems related to unwanted pregnancy
+Z641	1	Problems related to multiparity
+Z644	1	Discord with counselors
+Z65	0	Problems related to other psychosocial circumstances
+Z650	1	Conviction in civil and criminal proceedings without imprisonment
+Z651	1	Imprisonment and other incarceration
+Z652	1	Problems related to release from prison
+Z653	1	Problems related to other legal circumstances
+Z654	1	Victim of crime and terrorism
+Z655	1	Exposure to disaster, war and other hostilities
+Z658	1	Other specified problems related to psychosocial circumstances
+Z659	1	Problem related to unspecified psychosocial circumstances
+Z66	1	Do not resuscitate
+Z67	0	Blood type
+Z671	0	Type A blood
+Z6710	1	Type A blood, Rh positive
+Z6711	1	Type A blood, Rh negative
+Z672	0	Type B blood
+Z6720	1	Type B blood, Rh positive
+Z6721	1	Type B blood, Rh negative
+Z673	0	Type AB blood
+Z6730	1	Type AB blood, Rh positive
+Z6731	1	Type AB blood, Rh negative
+Z674	0	Type O blood
+Z6740	1	Type O blood, Rh positive
+Z6741	1	Type O blood, Rh negative
+Z679	0	Unspecified blood type
+Z6790	1	Unspecified blood type, Rh positive
+Z6791	1	Unspecified blood type, Rh negative
+Z67A	0	Duffy phenotype
+Z67A1	1	Duffy null
+Z67A2	1	Duffy a positive
+Z67A3	1	Duffy b positive
+Z67A4	1	Duffy a and b positive
+Z68	0	Body mass index [BMI]
+Z681	0	Body mass index [BMI] 19.9 or less, adult
+Z6818	1	Body mass index [BMI] 18.4 or less, adult
+Z6819	1	Body mass index [BMI] 18.5-19.9, adult
+Z682	0	Body mass index [BMI] 20-29, adult
+Z6820	1	Body mass index [BMI] 20.0-20.9, adult
+Z6821	1	Body mass index [BMI] 21.0-21.9, adult
+Z6822	1	Body mass index [BMI] 22.0-22.9, adult
+Z6823	1	Body mass index [BMI] 23.0-23.9, adult
+Z6824	1	Body mass index [BMI] 24.0-24.9, adult
+Z6825	1	Body mass index [BMI] 25.0-25.9, adult
+Z6826	1	Body mass index [BMI] 26.0-26.9, adult
+Z6827	1	Body mass index [BMI] 27.0-27.9, adult
+Z6828	1	Body mass index [BMI] 28.0-28.9, adult
+Z6829	1	Body mass index [BMI] 29.0-29.9, adult
+Z683	0	Body mass index [BMI] 30-39, adult
+Z6830	1	Body mass index [BMI] 30.0-30.9, adult
+Z6831	1	Body mass index [BMI] 31.0-31.9, adult
+Z6832	1	Body mass index [BMI] 32.0-32.9, adult
+Z6833	1	Body mass index [BMI] 33.0-33.9, adult
+Z6834	1	Body mass index [BMI] 34.0-34.9, adult
+Z6835	1	Body mass index [BMI] 35.0-35.9, adult
+Z6836	1	Body mass index [BMI] 36.0-36.9, adult
+Z6837	1	Body mass index [BMI] 37.0-37.9, adult
+Z6838	1	Body mass index [BMI] 38.0-38.9, adult
+Z6839	1	Body mass index [BMI] 39.0-39.9, adult
+Z684	0	Body mass index [BMI] 40 or greater, adult
+Z6841	1	Body mass index [BMI] 40.0-44.9, adult
+Z6842	1	Body mass index [BMI] 45.0-49.9, adult
+Z6843	1	Body mass index [BMI] 50.0-59.9, adult
+Z6844	1	Body mass index [BMI] 60.0-69.9, adult
+Z6845	1	Body mass index [BMI] 70 or greater, adult
+Z685	0	Body mass index [BMI] pediatric
+Z6851	1	Body mass index [BMI] pediatric, less than 5th percentile for age
+Z6852	1	Body mass index [BMI] pediatric, 5th percentile to less than 85th percentile for age
+Z6853	1	Body mass index [BMI] pediatric, 85th percentile to less than 95th percentile for age
+Z6854	1	Body mass index [BMI] pediatric, 95th percentile for age to less than 120% of the 95th percentile for age
+Z6855	1	Body mass index [BMI] pediatric, 120% of the 95th percentile for age to less than 140% of the 95th percentile for age
+Z6856	1	Body mass index [BMI] pediatric, greater than or equal to 140% of the 95th percentile for age
+Z69	0	Encounter for mental health services for victim and perpetrator of abuse
+Z690	0	Encounter for mental health services for child abuse problems
+Z6901	0	Encounter for mental health services for parental child abuse
+Z69010	1	Encounter for mental health services for victim of parental child abuse
+Z69011	1	Encounter for mental health services for perpetrator of parental child abuse
+Z6902	0	Encounter for mental health services for non-parental child abuse
+Z69020	1	Encounter for mental health services for victim of non-parental child abuse
+Z69021	1	Encounter for mental health services for perpetrator of non-parental child abuse
+Z691	0	Encounter for mental health services for spousal or partner abuse problems
+Z6911	1	Encounter for mental health services for victim of spousal or partner abuse
+Z6912	1	Encounter for mental health services for perpetrator of spousal or partner abuse
+Z698	0	Encounter for mental health services for victim or perpetrator of other abuse
+Z6981	1	Encounter for mental health services for victim of other abuse
+Z6982	1	Encounter for mental health services for perpetrator of other abuse
+Z70	0	Counseling related to sexual attitude, behavior and orientation
+Z700	1	Counseling related to sexual attitude
+Z701	1	Counseling related to patient's sexual behavior and orientation
+Z702	1	Counseling related to sexual behavior and orientation of third party
+Z703	1	Counseling related to combined concerns regarding sexual attitude, behavior and orientation
+Z708	1	Other sex counseling
+Z709	1	Sex counseling, unspecified
+Z71	0	Persons encountering health services for other counseling and medical advice, not elsewhere classified
+Z710	1	Person encountering health services to consult on behalf of another person
+Z711	1	Person with feared health complaint in whom no diagnosis is made
+Z712	1	Person consulting for explanation of examination or test findings
+Z713	1	Dietary counseling and surveillance
+Z714	0	Alcohol abuse counseling and surveillance
+Z7141	1	Alcohol abuse counseling and surveillance of alcoholic
+Z7142	1	Counseling for family member of alcoholic
+Z715	0	Drug abuse counseling and surveillance
+Z7151	1	Drug abuse counseling and surveillance of drug abuser
+Z7152	1	Counseling for family member of drug abuser
+Z716	1	Tobacco abuse counseling
+Z717	1	Human immunodeficiency virus [HIV] counseling
+Z718	0	Other specified counseling
+Z7181	1	Spiritual or religious counseling
+Z7182	1	Exercise counseling
+Z7183	1	Encounter for nonprocreative genetic counseling
+Z7184	1	Encounter for health counseling related to travel
+Z7185	1	Encounter for immunization safety counseling
+Z7187	1	Encounter for pediatric-to-adult transition counseling
+Z7188	1	Encounter for counseling for socioeconomic factors
+Z7189	1	Other specified counseling
+Z719	1	Counseling, unspecified
+Z72	0	Problems related to lifestyle
+Z720	1	Tobacco use
+Z723	1	Lack of physical exercise
+Z724	1	Inappropriate diet and eating habits
+Z725	0	High risk sexual behavior
+Z7251	1	High risk heterosexual behavior
+Z7252	1	High risk homosexual behavior
+Z7253	1	High risk bisexual behavior
+Z726	1	Gambling and betting
+Z728	0	Other problems related to lifestyle
+Z7281	0	Antisocial behavior
+Z72810	1	Child and adolescent antisocial behavior
+Z72811	1	Adult antisocial behavior
+Z7282	0	Problems related to sleep
+Z72820	1	Sleep deprivation
+Z72821	1	Inadequate sleep hygiene
+Z72823	1	Risk of suffocation (smothering) under another while sleeping
+Z7289	1	Other problems related to lifestyle
+Z729	1	Problem related to lifestyle, unspecified
+Z73	0	Problems related to life management difficulty
+Z730	1	Burn-out
+Z731	1	Type A behavior pattern
+Z732	1	Lack of relaxation and leisure
+Z733	1	Stress, not elsewhere classified
+Z734	1	Inadequate social skills, not elsewhere classified
+Z735	1	Social role conflict, not elsewhere classified
+Z736	1	Limitation of activities due to disability
+Z738	0	Other problems related to life management difficulty
+Z7381	0	Behavioral insomnia of childhood
+Z73810	1	Behavioral insomnia of childhood, sleep-onset association type
+Z73811	1	Behavioral insomnia of childhood, limit setting type
+Z73812	1	Behavioral insomnia of childhood, combined type
+Z73819	1	Behavioral insomnia of childhood, unspecified type
+Z7382	1	Dual sensory impairment
+Z7389	1	Other problems related to life management difficulty
+Z739	1	Problem related to life management difficulty, unspecified
+Z74	0	Problems related to care provider dependency
+Z740	0	Reduced mobility
+Z7401	1	Bed confinement status
+Z7409	1	Other reduced mobility
+Z741	1	Need for assistance with personal care
+Z742	1	Need for assistance at home and no other household member able to render care
+Z743	1	Need for continuous supervision
+Z748	1	Other problems related to care provider dependency
+Z749	1	Problem related to care provider dependency, unspecified
+Z75	0	Problems related to medical facilities and other health care
+Z750	1	Medical services not available in home
+Z751	1	Person awaiting admission to adequate facility elsewhere
+Z752	1	Other waiting period for investigation and treatment
+Z753	1	Unavailability and inaccessibility of health-care facilities
+Z754	1	Unavailability and inaccessibility of other helping agencies
+Z755	1	Holiday relief care
+Z758	1	Other problems related to medical facilities and other health care
+Z759	1	Unspecified problem related to medical facilities and other health care
+Z76	0	Persons encountering health services in other circumstances
+Z760	1	Encounter for issue of repeat prescription
+Z761	1	Encounter for health supervision and care of foundling
+Z762	1	Encounter for health supervision and care of other healthy infant and child
+Z763	1	Healthy person accompanying sick person
+Z764	1	Other boarder to healthcare facility
+Z765	1	Malingerer [conscious simulation]
+Z768	0	Persons encountering health services in other specified circumstances
+Z7681	1	Expectant parent(s) prebirth pediatrician visit
+Z7682	1	Awaiting organ transplant status
+Z7689	1	Persons encountering health services in other specified circumstances
+Z77	0	Other contact with and (suspected) exposures hazardous to health
+Z770	0	Contact with and (suspected) exposure to hazardous, chiefly nonmedicinal, chemicals
+Z7701	0	Contact with and (suspected) exposure to hazardous metals
+Z77010	1	Contact with and (suspected) exposure to arsenic
+Z77011	1	Contact with and (suspected) exposure to lead
+Z77012	1	Contact with and (suspected) exposure to uranium
+Z77013	1	Contact with and (suspected) exposure to gadolinium
+Z77018	1	Contact with and (suspected) exposure to other hazardous metals
+Z7702	0	Contact with and (suspected) exposure to hazardous aromatic compounds
+Z77020	1	Contact with and (suspected) exposure to aromatic amines
+Z77021	1	Contact with and (suspected) exposure to benzene
+Z77028	1	Contact with and (suspected) exposure to other hazardous aromatic compounds
+Z7709	0	Contact with and (suspected) exposure to other hazardous, chiefly nonmedicinal, chemicals
+Z77090	1	Contact with and (suspected) exposure to asbestos
+Z77098	1	Contact with and (suspected) exposure to other hazardous, chiefly nonmedicinal, chemicals
+Z771	0	Contact with and (suspected) exposure to environmental pollution and hazards in the physical environment
+Z7711	0	Contact with and (suspected) exposure to environmental pollution
+Z77110	1	Contact with and (suspected) exposure to air pollution
+Z77111	1	Contact with and (suspected) exposure to water pollution
+Z77112	1	Contact with and (suspected) exposure to soil pollution
+Z77118	1	Contact with and (suspected) exposure to other environmental pollution
+Z7712	0	Contact with and (suspected) exposure to hazards in the physical environment
+Z77120	1	Contact with and (suspected) exposure to mold (toxic)
+Z77121	1	Contact with and (suspected) exposure to harmful algae and algae toxins
+Z77122	1	Contact with and (suspected) exposure to noise
+Z77123	1	Contact with and (suspected) exposure to radon and other naturally occurring radiation
+Z77128	1	Contact with and (suspected) exposure to other hazards in the physical environment
+Z772	0	Contact with and (suspected) exposure to other hazardous substances
+Z7721	1	Contact with and (suspected) exposure to potentially hazardous body fluids
+Z7722	1	Contact with and (suspected) exposure to environmental tobacco smoke (acute) (chronic)
+Z7729	1	Contact with and (suspected) exposure to other hazardous substances
+Z773	0	Contact with and (suspected) exposure to war theater
+Z7731	1	Contact with and (suspected) exposure to Gulf War theater
+Z7732	1	Contact with and (suspected) exposure to burn pits in war theater
+Z7733	1	Contact with and (suspected) exposure to Agent Orange
+Z7739	1	Contact with and (suspected) exposure to other war theater
+Z774	0	Contact with and (suspected) exposure to blast overpressure
+Z7740	1	Contact with and (suspected) exposure to unspecified blast overpressure
+Z7741	1	Contact with and (suspected) exposure to low-level blast overpressure
+Z7742	1	Contact with and (suspected) exposure to high-level blast overpressure
+Z7749	1	Contact with and (suspected) exposure to other blast overpressure
+Z779	1	Other contact with and (suspected) exposures hazardous to health
+Z78	0	Other specified health status
+Z780	1	Asymptomatic menopausal state
+Z781	1	Physical restraint status
+Z789	1	Other specified health status
+Z79	0	Long term (current) drug therapy
+Z790	0	Long term (current) use of anticoagulants and antithrombotics/antiplatelets
+Z7901	1	Long term (current) use of anticoagulants
+Z7902	1	Long term (current) use of antithrombotics/antiplatelets
+Z791	1	Long term (current) use of non-steroidal anti-inflammatories (NSAID)
+Z792	1	Long term (current) use of antibiotics
+Z793	1	Long term (current) use of hormonal contraceptives
+Z794	1	Long term (current) use of insulin
+Z795	0	Long term (current) use of steroids
+Z7951	1	Long term (current) use of inhaled steroids
+Z7952	1	Long term (current) use of systemic steroids
+Z796	0	Long term (current) use of immunomodulators and immunosuppressants
+Z7960	1	Long term (current) use of unspecified immunomodulators and immunosuppressants
+Z7961	1	Long term (current) use of immunomodulator
+Z7962	0	Long term (current) use of immunosuppressant
+Z79620	1	Long term (current) use of immunosuppressive biologic
+Z79621	1	Long term (current) use of calcineurin inhibitor
+Z79622	1	Long term (current) use of Janus kinase inhibitor
+Z79623	1	Long term (current) use of mammalian target of rapamycin (mTOR) inhibitor
+Z79624	1	Long term (current) use of inhibitors of nucleotide synthesis
+Z7963	0	Long term (current) use of chemotherapeutic agent
+Z79630	1	Long term (current) use of alkylating agent
+Z79631	1	Long term (current) use of antimetabolite agent
+Z79632	1	Long term (current) use of antitumor antibiotic
+Z79633	1	Long term (current) use of mitotic inhibitor
+Z79634	1	Long term (current) use of topoisomerase inhibitor
+Z7964	1	Long term (current) use of myelosuppressive agent
+Z7969	1	Long term (current) use of other immunomodulators and immunosuppressants
+Z798	0	Other long term (current) drug therapy
+Z7981	0	Long term (current) use of agents affecting estrogen receptors and estrogen levels
+Z79810	1	Long term (current) use of selective estrogen receptor modulators (SERMs)
+Z79811	1	Long term (current) use of aromatase inhibitors
+Z79818	1	Long term (current) use of other agents affecting estrogen receptors and estrogen levels
+Z7982	1	Long term (current) use of aspirin
+Z7983	1	Long term (current) use of bisphosphonates
+Z7984	1	Long term (current) use of oral hypoglycemic drugs
+Z7985	1	Long-term (current) use of injectable non-insulin antidiabetic drugs
+Z7989	0	Other long term (current) drug therapy
+Z79890	1	Hormone replacement therapy
+Z79891	1	Long term (current) use of opiate analgesic
+Z79899	1	Other long term (current) drug therapy
+Z80	0	Family history of primary malignant neoplasm
+Z800	1	Family history of malignant neoplasm of digestive organs
+Z801	1	Family history of malignant neoplasm of trachea, bronchus and lung
+Z802	1	Family history of malignant neoplasm of other respiratory and intrathoracic organs
+Z803	1	Family history of malignant neoplasm of breast
+Z804	0	Family history of malignant neoplasm of genital organs
+Z8041	1	Family history of malignant neoplasm of ovary
+Z8042	1	Family history of malignant neoplasm of prostate
+Z8043	1	Family history of malignant neoplasm of testis
+Z8044	1	Family history of malignant neoplasm of fallopian tube(s)
+Z8049	1	Family history of malignant neoplasm of other genital organs
+Z805	0	Family history of malignant neoplasm of urinary tract
+Z8051	1	Family history of malignant neoplasm of kidney
+Z8052	1	Family history of malignant neoplasm of bladder
+Z8059	1	Family history of malignant neoplasm of other urinary tract organ
+Z806	1	Family history of leukemia
+Z807	1	Family history of other malignant neoplasms of lymphoid, hematopoietic and related tissues
+Z808	1	Family history of malignant neoplasm of other organs or systems
+Z809	1	Family history of malignant neoplasm, unspecified
+Z81	0	Family history of mental and behavioral disorders
+Z810	1	Family history of intellectual disabilities
+Z811	1	Family history of alcohol abuse and dependence
+Z812	1	Family history of tobacco abuse and dependence
+Z813	1	Family history of other psychoactive substance abuse and dependence
+Z814	1	Family history of other substance abuse and dependence
+Z818	1	Family history of other mental and behavioral disorders
+Z82	0	Family history of certain disabilities and chronic diseases (leading to disablement)
+Z820	1	Family history of epilepsy and other diseases of the nervous system
+Z821	1	Family history of blindness and visual loss
+Z822	1	Family history of deafness and hearing loss
+Z823	1	Family history of stroke
+Z824	0	Family history of ischemic heart disease and other diseases of the circulatory system
+Z8241	1	Family history of sudden cardiac death
+Z8249	1	Family history of ischemic heart disease and other diseases of the circulatory system
+Z825	1	Family history of asthma and other chronic lower respiratory diseases
+Z826	0	Family history of arthritis and other diseases of the musculoskeletal system and connective tissue
+Z8261	1	Family history of arthritis
+Z8262	1	Family history of osteoporosis
+Z8269	1	Family history of other diseases of the musculoskeletal system and connective tissue
+Z827	0	Family history of congenital malformations, deformations and chromosomal abnormalities
+Z8271	1	Family history of polycystic kidney
+Z8279	1	Family history of other congenital malformations, deformations and chromosomal abnormalities
+Z828	1	Family history of other disabilities and chronic diseases leading to disablement, not elsewhere classified
+Z83	0	Family history of other specific disorders
+Z830	1	Family history of human immunodeficiency virus [HIV] disease
+Z831	1	Family history of other infectious and parasitic diseases
+Z832	1	Family history of diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism
+Z833	1	Family history of diabetes mellitus
+Z834	0	Family history of other endocrine, nutritional and metabolic diseases
+Z8341	1	Family history of multiple endocrine neoplasia [MEN] syndrome
+Z8342	1	Family history of familial hypercholesterolemia
+Z8343	0	Family history of other disorder of lipoprotein metabolism and other lipidemias
+Z83430	1	Family history of elevated lipoprotein(a)
+Z83438	1	Family history of other disorder of lipoprotein metabolism and other lipidemia
+Z8349	1	Family history of other endocrine, nutritional and metabolic diseases
+Z835	0	Family history of eye and ear disorders
+Z8351	0	Family history of eye disorders
+Z83511	1	Family history of glaucoma
+Z83518	1	Family history of other specified eye disorder
+Z8352	1	Family history of ear disorders
+Z836	1	Family history of other diseases of the respiratory system
+Z837	0	Family history of diseases of the digestive system
+Z8371	0	Family history of colonic polyps
+Z83710	1	Family history of adenomatous and serrated polyps
+Z83711	1	Family history of hyperplastic colon polyps
+Z83718	1	Family history of other colon polyps
+Z83719	1	Family history of colon polyps, unspecified
+Z8372	1	Family history of familial adenomatous polyposis
+Z8379	1	Family history of other diseases of the digestive system
+Z84	0	Family history of other conditions
+Z840	1	Family history of diseases of the skin and subcutaneous tissue
+Z841	0	Family history of disorders of kidney and ureter
+Z8411	1	Family history of APOL1-mediated kidney disease [AMKD]
+Z8419	1	Family history of other disorders of kidney and ureter
+Z842	1	Family history of other diseases of the genitourinary system
+Z843	1	Family history of consanguinity
+Z848	0	Family history of other specified conditions
+Z8481	1	Family history of carrier of genetic disease
+Z8482	1	Family history of sudden infant death syndrome
+Z8489	1	Family history of other specified conditions
+Z84A	1	Family history of exposure to diethylstilbestrol
+Z85	0	Personal history of malignant neoplasm
+Z850	0	Personal history of malignant neoplasm of digestive organs
+Z8500	1	Personal history of malignant neoplasm of unspecified digestive organ
+Z8501	1	Personal history of malignant neoplasm of esophagus
+Z8502	0	Personal history of malignant neoplasm of stomach
+Z85020	1	Personal history of malignant carcinoid tumor of stomach
+Z85028	1	Personal history of other malignant neoplasm of stomach
+Z8503	0	Personal history of malignant neoplasm of large intestine
+Z85030	1	Personal history of malignant carcinoid tumor of large intestine
+Z85038	1	Personal history of other malignant neoplasm of large intestine
+Z8504	0	Personal history of malignant neoplasm of rectum, rectosigmoid junction, and anus
+Z85040	1	Personal history of malignant carcinoid tumor of rectum
+Z85048	1	Personal history of other malignant neoplasm of rectum, rectosigmoid junction, and anus
+Z8505	1	Personal history of malignant neoplasm of liver
+Z8506	0	Personal history of malignant neoplasm of small intestine
+Z85060	1	Personal history of malignant carcinoid tumor of small intestine
+Z85068	1	Personal history of other malignant neoplasm of small intestine
+Z8507	1	Personal history of malignant neoplasm of pancreas
+Z8509	1	Personal history of malignant neoplasm of other digestive organs
+Z851	0	Personal history of malignant neoplasm of trachea, bronchus and lung
+Z8511	0	Personal history of malignant neoplasm of bronchus and lung
+Z85110	1	Personal history of malignant carcinoid tumor of bronchus and lung
+Z85118	1	Personal history of other malignant neoplasm of bronchus and lung
+Z8512	1	Personal history of malignant neoplasm of trachea
+Z852	0	Personal history of malignant neoplasm of other respiratory and intrathoracic organs
+Z8520	1	Personal history of malignant neoplasm of unspecified respiratory organ
+Z8521	1	Personal history of malignant neoplasm of larynx
+Z8522	1	Personal history of malignant neoplasm of nasal cavities, middle ear, and accessory sinuses
+Z8523	0	Personal history of malignant neoplasm of thymus
+Z85230	1	Personal history of malignant carcinoid tumor of thymus
+Z85238	1	Personal history of other malignant neoplasm of thymus
+Z8529	1	Personal history of malignant neoplasm of other respiratory and intrathoracic organs
+Z853	1	Personal history of malignant neoplasm of breast
+Z854	0	Personal history of malignant neoplasm of genital organs
+Z8540	1	Personal history of malignant neoplasm of unspecified female genital organ
+Z8541	1	Personal history of malignant neoplasm of cervix uteri
+Z8542	1	Personal history of malignant neoplasm of other parts of uterus
+Z8543	1	Personal history of malignant neoplasm of ovary
+Z8544	1	Personal history of malignant neoplasm of other female genital organs
+Z8545	1	Personal history of malignant neoplasm of unspecified male genital organ
+Z8546	1	Personal history of malignant neoplasm of prostate
+Z8547	1	Personal history of malignant neoplasm of testis
+Z8548	1	Personal history of malignant neoplasm of epididymis
+Z8549	1	Personal history of malignant neoplasm of other male genital organs
+Z854A	1	Personal history of malignant neoplasm of fallopian tube(s)
+Z855	0	Personal history of malignant neoplasm of urinary tract
+Z8550	1	Personal history of malignant neoplasm of unspecified urinary tract organ
+Z8551	1	Personal history of malignant neoplasm of bladder
+Z8552	0	Personal history of malignant neoplasm of kidney
+Z85520	1	Personal history of malignant carcinoid tumor of kidney
+Z85528	1	Personal history of other malignant neoplasm of kidney
+Z8553	1	Personal history of malignant neoplasm of renal pelvis
+Z8554	1	Personal history of malignant neoplasm of ureter
+Z8559	1	Personal history of malignant neoplasm of other urinary tract organ
+Z856	1	Personal history of leukemia
+Z857	0	Personal history of other malignant neoplasms of lymphoid, hematopoietic and related tissues
+Z8571	1	Personal history of Hodgkin lymphoma
+Z8572	1	Personal history of non-Hodgkin lymphomas
+Z8579	1	Personal history of other malignant neoplasms of lymphoid, hematopoietic and related tissues
+Z858	0	Personal history of malignant neoplasms of other organs and systems
+Z8581	0	Personal history of malignant neoplasm of lip, oral cavity, and pharynx
+Z85810	1	Personal history of malignant neoplasm of tongue
+Z85818	1	Personal history of malignant neoplasm of other sites of lip, oral cavity, and pharynx
+Z85819	1	Personal history of malignant neoplasm of unspecified site of lip, oral cavity, and pharynx
+Z8582	0	Personal history of malignant neoplasm of skin
+Z85820	1	Personal history of malignant melanoma of skin
+Z85821	1	Personal history of Merkel cell carcinoma
+Z85828	1	Personal history of other malignant neoplasm of skin
+Z8583	0	Personal history of malignant neoplasm of bone and soft tissue
+Z85830	1	Personal history of malignant neoplasm of bone
+Z85831	1	Personal history of malignant neoplasm of soft tissue
+Z8584	0	Personal history of malignant neoplasm of eye and nervous tissue
+Z85840	1	Personal history of malignant neoplasm of eye
+Z85841	1	Personal history of malignant neoplasm of brain
+Z85848	1	Personal history of malignant neoplasm of other parts of nervous tissue
+Z8585	0	Personal history of malignant neoplasm of endocrine glands
+Z85850	1	Personal history of malignant neoplasm of thyroid
+Z85858	1	Personal history of malignant neoplasm of other endocrine glands
+Z8589	1	Personal history of malignant neoplasm of other organs and systems
+Z859	1	Personal history of malignant neoplasm, unspecified
+Z86	0	Personal history of certain other diseases
+Z860	0	Personal history of in-situ and benign neoplasms and neoplasms of uncertain behavior
+Z8600	0	Personal history of in-situ neoplasm
+Z86000	1	Personal history of in-situ neoplasm of breast
+Z86001	1	Personal history of in-situ neoplasm of cervix uteri
+Z86002	1	Personal history of in-situ neoplasm of other and unspecified genital organs
+Z86003	1	Personal history of in-situ neoplasm of oral cavity, esophagus and stomach
+Z86004	1	Personal history of in-situ neoplasm of other and unspecified digestive organs
+Z86005	1	Personal history of in-situ neoplasm of middle ear and respiratory system
+Z86006	1	Personal history of melanoma in-situ
+Z86007	1	Personal history of in-situ neoplasm of skin
+Z86008	1	Personal history of in-situ neoplasm of other site
+Z8600A	1	Personal history of in-situ neoplasm of the fallopian tube(s)
+Z8601	0	Personal history of benign neoplasm
+Z86010	0	Personal history of colon polyps
+Z860100	1	Personal history of colon polyps, unspecified
+Z860101	1	Personal history of adenomatous and serrated colon polyps
+Z860102	1	Personal history of hyperplastic colon polyps
+Z860109	1	Personal history of other colon polyps
+Z86011	1	Personal history of benign neoplasm of the brain
+Z86012	1	Personal history of benign carcinoid tumor
+Z86018	1	Personal history of other benign neoplasm
+Z8603	1	Personal history of neoplasm of uncertain behavior
+Z861	0	Personal history of infectious and parasitic diseases
+Z8611	1	Personal history of tuberculosis
+Z8612	1	Personal history of poliomyelitis
+Z8613	1	Personal history of malaria
+Z8614	1	Personal history of Methicillin resistant Staphylococcus aureus infection
+Z8615	1	Personal history of latent tuberculosis infection
+Z8616	1	Personal history of COVID-19
+Z8617	1	Personal history of Clostridioides difficile infection
+Z8619	1	Personal history of other infectious and parasitic diseases
+Z862	1	Personal history of diseases of the blood and blood-forming organs and certain disorders involving the immune mechanism
+Z863	0	Personal history of endocrine, nutritional and metabolic diseases
+Z8631	1	Personal history of diabetic foot ulcer
+Z8632	1	Personal history of gestational diabetes
+Z8639	1	Personal history of other endocrine, nutritional and metabolic disease
+Z865	0	Personal history of mental and behavioral disorders
+Z8651	1	Personal history of combat and operational stress reaction
+Z8659	1	Personal history of other mental and behavioral disorders
+Z866	0	Personal history of diseases of the nervous system and sense organs
+Z8661	1	Personal history of infections of the central nervous system
+Z8669	1	Personal history of other diseases of the nervous system and sense organs
+Z867	0	Personal history of diseases of the circulatory system
+Z8671	0	Personal history of venous thrombosis and embolism
+Z86711	1	Personal history of pulmonary embolism
+Z86718	1	Personal history of other venous thrombosis and embolism
+Z8672	1	Personal history of thrombophlebitis
+Z8673	1	Personal history of transient ischemic attack (TIA), and cerebral infarction without residual deficits
+Z8674	1	Personal history of sudden cardiac arrest
+Z8679	1	Personal history of other diseases of the circulatory system
+Z87	0	Personal history of other diseases and conditions
+Z870	0	Personal history of diseases of the respiratory system
+Z8701	1	Personal history of pneumonia (recurrent)
+Z8709	1	Personal history of other diseases of the respiratory system
+Z871	0	Personal history of diseases of the digestive system
+Z8711	1	Personal history of peptic ulcer disease
+Z8719	1	Personal history of other diseases of the digestive system
+Z872	1	Personal history of diseases of the skin and subcutaneous tissue
+Z873	0	Personal history of diseases of the musculoskeletal system and connective tissue
+Z8731	0	Personal history of (healed) nontraumatic fracture
+Z87310	1	Personal history of (healed) osteoporosis fracture
+Z87311	1	Personal history of (healed) other pathological fracture
+Z87312	1	Personal history of (healed) stress fracture
+Z8739	1	Personal history of other diseases of the musculoskeletal system and connective tissue
+Z874	0	Personal history of diseases of genitourinary system
+Z8741	0	Personal history of dysplasia of the female genital tract
+Z87410	1	Personal history of cervical dysplasia
+Z87411	1	Personal history of vaginal dysplasia
+Z87412	1	Personal history of vulvar dysplasia
+Z8742	1	Personal history of other diseases of the female genital tract
+Z8743	0	Personal history of diseases of male genital organs
+Z87430	1	Personal history of prostatic dysplasia
+Z87438	1	Personal history of other diseases of male genital organs
+Z8744	0	Personal history of diseases of urinary system
+Z87440	1	Personal history of urinary (tract) infections
+Z87441	1	Personal history of nephrotic syndrome
+Z87442	1	Personal history of urinary calculi
+Z87448	1	Personal history of other diseases of urinary system
+Z875	0	Personal history of complications of pregnancy, childbirth and the puerperium
+Z8751	1	Personal history of pre-term labor
+Z8759	1	Personal history of other complications of pregnancy, childbirth and the puerperium
+Z876	0	Personal history of certain (corrected) conditions arising in the perinatal period
+Z8761	1	Personal history of (corrected) necrotizing enterocolitis of newborn
+Z8768	1	Personal history of other (corrected) conditions arising in the perinatal period
+Z877	0	Personal history of (corrected) congenital malformations
+Z8771	0	Personal history of (corrected) congenital malformations of genitourinary system
+Z87710	1	Personal history of (corrected) hypospadias
+Z87718	1	Personal history of other specified (corrected) congenital malformations of genitourinary system
+Z8772	0	Personal history of (corrected) congenital malformations of nervous system and sense organs
+Z87720	1	Personal history of (corrected) congenital malformations of eye
+Z87721	1	Personal history of (corrected) congenital malformations of ear
+Z87728	1	Personal history of other specified (corrected) congenital malformations of nervous system and sense organs
+Z8773	0	Personal history of (corrected) congenital malformations of digestive system
+Z87730	1	Personal history of (corrected) cleft lip and palate
+Z87731	1	Personal history of (corrected) tracheoesophageal fistula or atresia
+Z87732	1	Personal history of (corrected) persistent cloaca or cloacal malformations
+Z87738	1	Personal history of other specified (corrected) congenital malformations of digestive system
+Z8774	1	Personal history of (corrected) congenital malformations of heart and circulatory system
+Z8775	1	Personal history of (corrected) congenital malformations of respiratory system
+Z8776	0	Personal history of (corrected) congenital malformations of integument, limbs and musculoskeletal system
+Z87760	1	Personal history of (corrected) congenital diaphragmatic hernia or other congenital diaphragm malformations
+Z87761	1	Personal history of (corrected) gastroschisis
+Z87762	1	Personal history of (corrected) prune belly malformation
+Z87763	1	Personal history of other (corrected) congenital abdominal wall malformations
+Z87768	1	Personal history of other specified (corrected) congenital malformations of integument, limbs and musculoskeletal system
+Z8779	0	Personal history of other (corrected) congenital malformations
+Z87790	1	Personal history of (corrected) congenital malformations of face and neck
+Z87798	1	Personal history of other (corrected) congenital malformations
+Z878	0	Personal history of other specified conditions
+Z8781	1	Personal history of (healed) traumatic fracture
+Z8782	0	Personal history of other (healed) physical injury and trauma
+Z87820	1	Personal history of traumatic brain injury
+Z87821	1	Personal history of retained foreign body fully removed
+Z87828	1	Personal history of other (healed) physical injury and trauma
+Z8789	0	Personal history of other specified conditions
+Z87890	0	Personal history of sex reassignment
+Z878901	1	Personal history of social gender transition
+Z878902	1	Personal history of medical gender transition
+Z878903	1	Personal history of surgical gender transition
+Z878904	1	Personal history of intersex surgery
+Z878909	1	Personal history of unspecified gender transition
+Z87891	1	Personal history of nicotine dependence
+Z87892	1	Personal history of anaphylaxis
+Z87893	1	Personal history of gender detransition
+Z87898	1	Personal history of other specified conditions
+Z88	0	Allergy status to drugs, medicaments and biological substances
+Z880	1	Allergy status to penicillin
+Z881	1	Allergy status to other antibiotic agents
+Z882	1	Allergy status to sulfonamides
+Z883	1	Allergy status to other anti-infective agents
+Z884	1	Allergy status to anesthetic agent
+Z885	1	Allergy status to narcotic agent
+Z886	1	Allergy status to analgesic agent
+Z887	1	Allergy status to serum and vaccine
+Z888	1	Allergy status to other drugs, medicaments and biological substances
+Z889	1	Allergy status to unspecified drugs, medicaments and biological substances
+Z89	0	Acquired absence of limb
+Z890	0	Acquired absence of thumb and other finger(s)
+Z8901	0	Acquired absence of thumb
+Z89011	1	Acquired absence of right thumb
+Z89012	1	Acquired absence of left thumb
+Z89019	1	Acquired absence of unspecified thumb
+Z8902	0	Acquired absence of other finger(s)
+Z89021	1	Acquired absence of right finger(s)
+Z89022	1	Acquired absence of left finger(s)
+Z89029	1	Acquired absence of unspecified finger(s)
+Z891	0	Acquired absence of hand and wrist
+Z8911	0	Acquired absence of hand
+Z89111	1	Acquired absence of right hand
+Z89112	1	Acquired absence of left hand
+Z89119	1	Acquired absence of unspecified hand
+Z8912	0	Acquired absence of wrist
+Z89121	1	Acquired absence of right wrist
+Z89122	1	Acquired absence of left wrist
+Z89129	1	Acquired absence of unspecified wrist
+Z892	0	Acquired absence of upper limb above wrist
+Z8920	0	Acquired absence of upper limb, unspecified level
+Z89201	1	Acquired absence of right upper limb, unspecified level
+Z89202	1	Acquired absence of left upper limb, unspecified level
+Z89209	1	Acquired absence of unspecified upper limb, unspecified level
+Z8921	0	Acquired absence of upper limb below elbow
+Z89211	1	Acquired absence of right upper limb below elbow
+Z89212	1	Acquired absence of left upper limb below elbow
+Z89219	1	Acquired absence of unspecified upper limb below elbow
+Z8922	0	Acquired absence of upper limb above elbow
+Z89221	1	Acquired absence of right upper limb above elbow
+Z89222	1	Acquired absence of left upper limb above elbow
+Z89229	1	Acquired absence of unspecified upper limb above elbow
+Z8923	0	Acquired absence of shoulder
+Z89231	1	Acquired absence of right shoulder
+Z89232	1	Acquired absence of left shoulder
+Z89239	1	Acquired absence of unspecified shoulder
+Z894	0	Acquired absence of toe(s), foot, and ankle
+Z8941	0	Acquired absence of great toe
+Z89411	1	Acquired absence of right great toe
+Z89412	1	Acquired absence of left great toe
+Z89419	1	Acquired absence of unspecified great toe
+Z8942	0	Acquired absence of other toe(s)
+Z89421	1	Acquired absence of other right toe(s)
+Z89422	1	Acquired absence of other left toe(s)
+Z89429	1	Acquired absence of other toe(s), unspecified side
+Z8943	0	Acquired absence of foot
+Z89431	1	Acquired absence of right foot
+Z89432	1	Acquired absence of left foot
+Z89439	1	Acquired absence of unspecified foot
+Z8944	0	Acquired absence of ankle
+Z89441	1	Acquired absence of right ankle
+Z89442	1	Acquired absence of left ankle
+Z89449	1	Acquired absence of unspecified ankle
+Z895	0	Acquired absence of leg below knee
+Z8951	0	Acquired absence of leg below knee
+Z89511	1	Acquired absence of right leg below knee
+Z89512	1	Acquired absence of left leg below knee
+Z89519	1	Acquired absence of unspecified leg below knee
+Z8952	0	Acquired absence of knee
+Z89521	1	Acquired absence of right knee
+Z89522	1	Acquired absence of left knee
+Z89529	1	Acquired absence of unspecified knee
+Z896	0	Acquired absence of leg above knee
+Z8961	0	Acquired absence of leg above knee
+Z89611	1	Acquired absence of right leg above knee
+Z89612	1	Acquired absence of left leg above knee
+Z89619	1	Acquired absence of unspecified leg above knee
+Z8962	0	Acquired absence of hip
+Z89621	1	Acquired absence of right hip joint
+Z89622	1	Acquired absence of left hip joint
+Z89629	1	Acquired absence of unspecified hip joint
+Z899	1	Acquired absence of limb, unspecified
+Z90	0	Acquired absence of organs, not elsewhere classified
+Z900	0	Acquired absence of part of head and neck
+Z9001	1	Acquired absence of eye
+Z9002	1	Acquired absence of larynx
+Z9009	1	Acquired absence of other part of head and neck
+Z901	0	Acquired absence of breast and nipple
+Z9010	1	Acquired absence of unspecified breast and nipple
+Z9011	1	Acquired absence of right breast and nipple
+Z9012	1	Acquired absence of left breast and nipple
+Z9013	1	Acquired absence of bilateral breasts and nipples
+Z902	1	Acquired absence of lung [part of]
+Z903	1	Acquired absence of stomach [part of]
+Z904	0	Acquired absence of other specified parts of digestive tract
+Z9041	0	Acquired absence of pancreas
+Z90410	1	Acquired total absence of pancreas
+Z90411	1	Acquired partial absence of pancreas
+Z9049	1	Acquired absence of other specified parts of digestive tract
+Z905	1	Acquired absence of kidney
+Z906	1	Acquired absence of other parts of urinary tract
+Z907	0	Acquired absence of genital organ(s)
+Z9071	0	Acquired absence of cervix and uterus
+Z90710	1	Acquired absence of both cervix and uterus
+Z90711	1	Acquired absence of uterus with remaining cervical stump
+Z90712	1	Acquired absence of cervix with remaining uterus
+Z9072	0	Acquired absence of ovaries
+Z90721	1	Acquired absence of ovaries, unilateral
+Z90722	1	Acquired absence of ovaries, bilateral
+Z9079	1	Acquired absence of other genital organ(s)
+Z908	0	Acquired absence of other organs
+Z9081	1	Acquired absence of spleen
+Z9089	1	Acquired absence of other organs
+Z91	0	Personal risk factors, not elsewhere classified
+Z910	0	Allergy status, other than to drugs and biological substances
+Z9101	0	Food allergy status
+Z91010	1	Allergy to peanuts
+Z91011	0	Allergy to milk products
+Z910110	1	Allergy to milk products, unspecified
+Z910111	1	Allergy to milk products with tolerance to baked milk
+Z910112	1	Allergy to milk products with reactivity to baked milk
+Z91012	0	Allergy to eggs
+Z910120	1	Allergy to eggs, unspecified
+Z910121	1	Allergy to eggs with tolerance to baked egg
+Z910122	1	Allergy to eggs with reactivity to baked egg
+Z91013	1	Allergy to seafood
+Z91014	1	Allergy to mammalian meats
+Z91018	1	Allergy to other foods
+Z9102	1	Food additives allergy status
+Z9103	0	Insect allergy status
+Z91030	1	Bee allergy status
+Z91038	1	Other insect allergy status
+Z9104	0	Nonmedicinal substance allergy status
+Z91040	1	Latex allergy status
+Z91041	1	Radiographic dye allergy status
+Z91048	1	Other nonmedicinal substance allergy status
+Z9109	1	Other allergy status, other than to drugs and biological substances
+Z911	0	Patient's noncompliance with medical treatment and regimen
+Z9111	0	Patient's noncompliance with dietary regimen
+Z91110	1	Patient's noncompliance with dietary regimen due to financial hardship
+Z91118	1	Patient's noncompliance with dietary regimen for other reason
+Z91119	1	Patient's noncompliance with dietary regimen due to unspecified reason
+Z9112	0	Patient's intentional underdosing of medication regimen
+Z91120	1	Patient's intentional underdosing of medication regimen due to financial hardship
+Z91128	1	Patient's intentional underdosing of medication regimen for other reason
+Z9113	0	Patient's unintentional underdosing of medication regimen
+Z91130	1	Patient's unintentional underdosing of medication regimen due to age-related debility
+Z91138	1	Patient's unintentional underdosing of medication regimen for other reason
+Z9114	0	Patient's other noncompliance with medication regimen
+Z91141	1	Patient's other noncompliance with medication regimen due to financial hardship
+Z91148	1	Patient's other noncompliance with medication regimen for other reason
+Z9115	0	Patient's noncompliance with renal dialysis
+Z91151	1	Patient's noncompliance with renal dialysis due to financial hardship
+Z91158	1	Patient's noncompliance with renal dialysis for other reason
+Z9119	0	Patient's noncompliance with other medical treatment and regimen
+Z91190	1	Patient's noncompliance with other medical treatment and regimen due to financial hardship
+Z91198	1	Patient's noncompliance with other medical treatment and regimen for other reason
+Z91199	1	Patient's noncompliance with other medical treatment and regimen due to unspecified reason
+Z91A	0	Caregiver's noncompliance with patient's medical treatment and regimen
+Z91A1	0	Caregiver's noncompliance with patient's dietary regimen
+Z91A10	1	Caregiver's noncompliance with patient's dietary regimen due to financial hardship
+Z91A18	1	Caregiver's noncompliance with patient's dietary regimen for other reason
+Z91A2	0	Caregiver's intentional underdosing of patient's medication regimen
+Z91A20	1	Caregiver's intentional underdosing of patient's medication regimen due to financial hardship
+Z91A28	1	Caregiver's intentional underdosing of medication regimen for other reason
+Z91A3	1	Caregiver's unintentional underdosing of patient's medication regimen
+Z91A4	0	Caregiver's other noncompliance with patient's medication regimen
+Z91A41	1	Caregiver's other noncompliance with patient's medication regimen due to financial hardship
+Z91A48	1	Caregiver's other noncompliance with patient's medication regimen for other reason
+Z91A5	0	Caregiver's noncompliance with patient's renal dialysis
+Z91A51	1	Caregiver's noncompliance with patient's renal dialysis due to financial hardship
+Z91A58	1	Caregiver's noncompliance with patient's renal dialysis for other reason
+Z91A9	0	Caregiver's noncompliance with patient's other medical treatment and regimen
+Z91A91	1	Caregiver's noncompliance with patient's other medical treatment and regimen due to financial hardship
+Z91A98	1	Caregiver's noncompliance with patient's other medical treatment and regimen for other reason
+Z914	0	Personal history of psychological trauma, not elsewhere classified
+Z9141	0	Personal history of adult abuse
+Z91410	1	Personal history of adult physical and sexual abuse
+Z91411	1	Personal history of adult psychological abuse
+Z91412	1	Personal history of adult neglect
+Z91413	1	Personal history of adult financial abuse
+Z91414	1	Personal history of adult intimate partner abuse
+Z91419	1	Personal history of unspecified adult abuse
+Z9142	1	Personal history of forced labor or sexual exploitation
+Z9149	1	Other personal history of psychological trauma, not elsewhere classified
+Z915	0	Personal history of self-harm
+Z9151	1	Personal history of suicidal behavior
+Z9152	1	Personal history of nonsuicidal self-harm
+Z918	0	Other specified personal risk factors, not elsewhere classified
+Z9181	1	History of falling
+Z9182	1	Personal history of military deployment
+Z9183	1	Wandering in diseases classified elsewhere
+Z9184	0	Oral health risk factors
+Z91841	1	Risk for dental caries, low
+Z91842	1	Risk for dental caries, moderate
+Z91843	1	Risk for dental caries, high
+Z91849	1	Unspecified risk for dental caries
+Z9185	1	Personal history of military service
+Z9189	1	Other specified personal risk factors, not elsewhere classified
+Z91B	1	Personal risk factor of exposure to diethylstilbestrol
+Z92	0	Personal history of medical treatment
+Z920	1	Personal history of contraception
+Z922	0	Personal history of drug therapy
+Z9221	1	Personal history of antineoplastic chemotherapy
+Z9222	1	Personal history of monoclonal drug therapy
+Z9223	1	Personal history of estrogen therapy
+Z9224	0	Personal history of steroid therapy
+Z92240	1	Personal history of inhaled steroid therapy
+Z92241	1	Personal history of systemic steroid therapy
+Z9225	1	Personal history of immunosuppression therapy
+Z9226	1	Personal history of immune checkpoint inhibitor therapy
+Z9229	1	Personal history of other drug therapy
+Z923	1	Personal history of irradiation
+Z928	0	Personal history of other medical treatment
+Z9281	1	Personal history of extracorporeal membrane oxygenation (ECMO)
+Z9282	1	Status post administration of tPA (rtPA) in a different facility within the last 24 hours prior to admission to current facility
+Z9283	1	Personal history of failed moderate sedation
+Z9284	1	Personal history of unintended awareness under general anesthesia
+Z9285	0	Personal history of cellular therapy
+Z92850	1	Personal history of Chimeric Antigen Receptor T-cell therapy
+Z92858	1	Personal history of other cellular therapy
+Z92859	1	Personal history of cellular therapy, unspecified
+Z9286	1	Personal history of gene therapy
+Z9289	1	Personal history of other medical treatment
+Z93	0	Artificial opening status
+Z930	1	Tracheostomy status
+Z931	1	Gastrostomy status
+Z932	1	Ileostomy status
+Z933	1	Colostomy status
+Z934	1	Other artificial openings of gastrointestinal tract status
+Z935	0	Cystostomy status
+Z9350	1	Unspecified cystostomy status
+Z9351	1	Cutaneous-vesicostomy status
+Z9352	1	Appendico-vesicostomy status
+Z9359	1	Other cystostomy status
+Z936	1	Other artificial openings of urinary tract status
+Z938	1	Other artificial opening status
+Z939	1	Artificial opening status, unspecified
+Z94	0	Transplanted organ and tissue status
+Z940	1	Kidney transplant status
+Z941	1	Heart transplant status
+Z942	1	Lung transplant status
+Z943	1	Heart and lungs transplant status
+Z944	1	Liver transplant status
+Z945	1	Skin transplant status
+Z946	1	Bone transplant status
+Z947	1	Corneal transplant status
+Z948	0	Other transplanted organ and tissue status
+Z9481	1	Bone marrow transplant status
+Z9482	1	Intestine transplant status
+Z9483	1	Pancreas transplant status
+Z9484	1	Stem cells transplant status
+Z9489	1	Other transplanted organ and tissue status
+Z949	1	Transplanted organ and tissue status, unspecified
+Z95	0	Presence of cardiac and vascular implants and grafts
+Z950	1	Presence of cardiac pacemaker
+Z951	1	Presence of aortocoronary bypass graft
+Z952	1	Presence of prosthetic heart valve
+Z953	1	Presence of xenogenic heart valve
+Z954	1	Presence of other heart-valve replacement
+Z955	1	Presence of coronary angioplasty implant and graft
+Z958	0	Presence of other cardiac and vascular implants and grafts
+Z9581	0	Presence of other cardiac implants and grafts
+Z95810	1	Presence of automatic (implantable) cardiac defibrillator
+Z95811	1	Presence of heart assist device
+Z95812	1	Presence of fully implantable artificial heart
+Z95818	1	Presence of other cardiac implants and grafts
+Z9582	0	Presence of other vascular implants and grafts
+Z95820	1	Peripheral vascular angioplasty status with implants and grafts
+Z95828	1	Presence of other vascular implants and grafts
+Z959	1	Presence of cardiac and vascular implant and graft, unspecified
+Z96	0	Presence of other functional implants
+Z960	1	Presence of urogenital implants
+Z961	1	Presence of intraocular lens
+Z962	0	Presence of otological and audiological implants
+Z9620	1	Presence of otological and audiological implant, unspecified
+Z9621	1	Cochlear implant status
+Z9622	1	Myringotomy tube(s) status
+Z9629	1	Presence of other otological and audiological implants
+Z963	1	Presence of artificial larynx
+Z964	0	Presence of endocrine implants
+Z9641	1	Presence of insulin pump (external) (internal)
+Z9649	1	Presence of other endocrine implants
+Z965	1	Presence of tooth-root and mandibular implants
+Z966	0	Presence of orthopedic joint implants
+Z9660	1	Presence of unspecified orthopedic joint implant
+Z9661	0	Presence of artificial shoulder joint
+Z96611	1	Presence of right artificial shoulder joint
+Z96612	1	Presence of left artificial shoulder joint
+Z96619	1	Presence of unspecified artificial shoulder joint
+Z9662	0	Presence of artificial elbow joint
+Z96621	1	Presence of right artificial elbow joint
+Z96622	1	Presence of left artificial elbow joint
+Z96629	1	Presence of unspecified artificial elbow joint
+Z9663	0	Presence of artificial wrist joint
+Z96631	1	Presence of right artificial wrist joint
+Z96632	1	Presence of left artificial wrist joint
+Z96639	1	Presence of unspecified artificial wrist joint
+Z9664	0	Presence of artificial hip joint
+Z96641	1	Presence of right artificial hip joint
+Z96642	1	Presence of left artificial hip joint
+Z96643	1	Presence of artificial hip joint, bilateral
+Z96649	1	Presence of unspecified artificial hip joint
+Z9665	0	Presence of artificial knee joint
+Z96651	1	Presence of right artificial knee joint
+Z96652	1	Presence of left artificial knee joint
+Z96653	1	Presence of artificial knee joint, bilateral
+Z96659	1	Presence of unspecified artificial knee joint
+Z9666	0	Presence of artificial ankle joint
+Z96661	1	Presence of right artificial ankle joint
+Z96662	1	Presence of left artificial ankle joint
+Z96669	1	Presence of unspecified artificial ankle joint
+Z9669	0	Presence of other orthopedic joint implants
+Z96691	1	Finger-joint replacement of right hand
+Z96692	1	Finger-joint replacement of left hand
+Z96693	1	Finger-joint replacement, bilateral
+Z96698	1	Presence of other orthopedic joint implants
+Z967	1	Presence of other bone and tendon implants
+Z968	0	Presence of other specified functional implants
+Z9681	1	Presence of artificial skin
+Z9682	1	Presence of neurostimulator
+Z9689	1	Presence of other specified functional implants
+Z969	1	Presence of functional implant, unspecified
+Z97	0	Presence of other devices
+Z970	1	Presence of artificial eye
+Z971	0	Presence of artificial limb (complete) (partial)
+Z9710	1	Presence of artificial limb (complete) (partial), unspecified
+Z9711	1	Presence of artificial right arm (complete) (partial)
+Z9712	1	Presence of artificial left arm (complete) (partial)
+Z9713	1	Presence of artificial right leg (complete) (partial)
+Z9714	1	Presence of artificial left leg (complete) (partial)
+Z9715	1	Presence of artificial arms, bilateral (complete) (partial)
+Z9716	1	Presence of artificial legs, bilateral (complete) (partial)
+Z972	1	Presence of dental prosthetic device (complete) (partial)
+Z973	1	Presence of spectacles and contact lenses
+Z974	1	Presence of external hearing-aid
+Z975	1	Presence of (intrauterine) contraceptive device
+Z978	1	Presence of other specified devices
+Z98	0	Other postprocedural states
+Z980	1	Intestinal bypass and anastomosis status
+Z981	1	Arthrodesis status
+Z982	1	Presence of cerebrospinal fluid drainage device
+Z983	1	Post therapeutic collapse of lung status
+Z984	0	Cataract extraction status
+Z9841	1	Cataract extraction status, right eye
+Z9842	1	Cataract extraction status, left eye
+Z9849	1	Cataract extraction status, unspecified eye
+Z985	0	Sterilization status
+Z9851	1	Tubal ligation status
+Z9852	1	Vasectomy status
+Z986	0	Angioplasty status
+Z9861	1	Coronary angioplasty status
+Z9862	1	Peripheral vascular angioplasty status
+Z988	0	Other specified postprocedural states
+Z9881	0	Dental procedure status
+Z98810	1	Dental sealant status
+Z98811	1	Dental restoration status
+Z98818	1	Other dental procedure status
+Z9882	1	Breast implant status
+Z9883	1	Filtering (vitreous) bleb after glaucoma surgery status
+Z9884	1	Bariatric surgery status
+Z9885	1	Transplanted organ removal status
+Z9886	1	Personal history of breast implant removal
+Z9887	0	Personal history of in utero procedure
+Z98870	1	Personal history of in utero procedure during pregnancy
+Z98871	1	Personal history of in utero procedure while a fetus
+Z9889	0	Other specified postprocedural states
+Z98890	1	Other specified postprocedural states
+Z98891	1	History of uterine scar from previous surgery
+Z99	0	Dependence on enabling machines and devices, not elsewhere classified
+Z990	1	Dependence on aspirator
+Z991	0	Dependence on respirator
+Z9911	1	Dependence on respirator [ventilator] status
+Z9912	1	Encounter for respirator [ventilator] dependence during power failure
+Z992	1	Dependence on renal dialysis
+Z993	1	Dependence on wheelchair
+Z998	0	Dependence on other enabling machines and devices
+Z9981	1	Dependence on supplemental oxygen
+Z9989	1	Dependence on other enabling machines and devices

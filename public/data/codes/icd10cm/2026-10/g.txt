@@ -1,0 +1,932 @@
+G00	0	Bacterial meningitis, not elsewhere classified
+G000	1	Hemophilus meningitis
+G001	1	Pneumococcal meningitis
+G002	1	Streptococcal meningitis
+G003	1	Staphylococcal meningitis
+G008	1	Other bacterial meningitis
+G009	1	Bacterial meningitis, unspecified
+G01	1	Meningitis in bacterial diseases classified elsewhere
+G02	1	Meningitis in other infectious and parasitic diseases classified elsewhere
+G03	0	Meningitis due to other and unspecified causes
+G030	1	Nonpyogenic meningitis
+G031	1	Chronic meningitis
+G032	1	Benign recurrent meningitis [Mollaret]
+G038	1	Meningitis due to other specified causes
+G039	1	Meningitis, unspecified
+G04	0	Encephalitis, myelitis and encephalomyelitis
+G040	0	Acute disseminated encephalitis and encephalomyelitis (ADEM)
+G0400	1	Acute disseminated encephalitis and encephalomyelitis, unspecified
+G0401	1	Postinfectious acute disseminated encephalitis and encephalomyelitis (postinfectious ADEM)
+G0402	1	Postimmunization acute disseminated encephalitis, myelitis and encephalomyelitis
+G041	1	Tropical spastic paraplegia
+G042	1	Bacterial meningoencephalitis and meningomyelitis, not elsewhere classified
+G043	0	Acute necrotizing hemorrhagic encephalopathy
+G0430	1	Acute necrotizing hemorrhagic encephalopathy, unspecified
+G0431	1	Postinfectious acute necrotizing hemorrhagic encephalopathy
+G0432	1	Postimmunization acute necrotizing hemorrhagic encephalopathy
+G0439	1	Other acute necrotizing hemorrhagic encephalopathy
+G048	0	Other encephalitis, myelitis and encephalomyelitis
+G0481	1	Other encephalitis and encephalomyelitis
+G0482	1	Acute flaccid myelitis
+G0489	1	Other myelitis
+G049	0	Encephalitis, myelitis and encephalomyelitis, unspecified
+G0490	1	Encephalitis and encephalomyelitis, unspecified
+G0491	1	Myelitis, unspecified
+G05	0	Encephalitis, myelitis and encephalomyelitis in diseases classified elsewhere
+G053	1	Encephalitis and encephalomyelitis in diseases classified elsewhere
+G054	1	Myelitis in diseases classified elsewhere
+G06	0	Intracranial and intraspinal abscess and granuloma
+G060	1	Intracranial abscess and granuloma
+G061	1	Intraspinal abscess and granuloma
+G062	1	Extradural and subdural abscess, unspecified
+G07	1	Intracranial and intraspinal abscess and granuloma in diseases classified elsewhere
+G08	1	Intracranial and intraspinal phlebitis and thrombophlebitis
+G09	1	Sequelae of inflammatory diseases of central nervous system
+G10	1	Huntington's disease
+G11	0	Hereditary ataxia
+G110	1	Congenital nonprogressive ataxia
+G111	0	Early-onset cerebellar ataxia
+G1110	1	Early-onset cerebellar ataxia, unspecified
+G1111	1	Friedreich ataxia
+G1119	1	Other early-onset cerebellar ataxia
+G112	1	Late-onset cerebellar ataxia
+G113	1	Cerebellar ataxia with defective DNA repair
+G114	1	Hereditary spastic paraplegia
+G115	1	Hypomyelination - hypogonadotropic hypogonadism - hypodontia
+G116	1	Leukodystrophy with vanishing white matter disease
+G118	1	Other hereditary ataxias
+G119	1	Hereditary ataxia, unspecified
+G12	0	Spinal muscular atrophy and related syndromes
+G120	1	Infantile spinal muscular atrophy, type I [Werdnig-Hoffman]
+G121	1	Other inherited spinal muscular atrophy
+G122	0	Motor neuron disease
+G1220	1	Motor neuron disease, unspecified
+G1221	1	Amyotrophic lateral sclerosis
+G1222	1	Progressive bulbar palsy
+G1223	1	Primary lateral sclerosis
+G1224	1	Familial motor neuron disease
+G1225	1	Progressive spinal muscle atrophy
+G1229	1	Other motor neuron disease
+G128	1	Other spinal muscular atrophies and related syndromes
+G129	1	Spinal muscular atrophy, unspecified
+G13	0	Systemic atrophies primarily affecting central nervous system in diseases classified elsewhere
+G130	1	Paraneoplastic neuromyopathy and neuropathy
+G131	1	Other systemic atrophy primarily affecting central nervous system in neoplastic disease
+G132	1	Systemic atrophy primarily affecting the central nervous system in myxedema
+G138	1	Systemic atrophy primarily affecting central nervous system in other diseases classified elsewhere
+G14	1	Postpolio syndrome
+G20	0	Parkinson's disease
+G20A	0	Parkinson's disease without dyskinesia
+G20A1	1	Parkinson's disease without dyskinesia, without mention of fluctuations
+G20A2	1	Parkinson's disease without dyskinesia, with fluctuations
+G20B	0	Parkinson's disease with dyskinesia
+G20B1	1	Parkinson's disease with dyskinesia, without mention of fluctuations
+G20B2	1	Parkinson's disease with dyskinesia, with fluctuations
+G20C	1	Parkinsonism, unspecified
+G21	0	Secondary parkinsonism
+G210	1	Malignant neuroleptic syndrome
+G211	0	Other drug-induced secondary parkinsonism
+G2111	1	Neuroleptic induced parkinsonism
+G2119	1	Other drug induced secondary parkinsonism
+G212	1	Secondary parkinsonism due to other external agents
+G213	1	Postencephalitic parkinsonism
+G214	1	Vascular parkinsonism
+G218	1	Other secondary parkinsonism
+G219	1	Secondary parkinsonism, unspecified
+G23	0	Other degenerative diseases of basal ganglia
+G230	1	Hallervorden-Spatz disease
+G231	1	Progressive supranuclear ophthalmoplegia [Steele-Richardson-Olszewski]
+G232	1	Striatonigral degeneration
+G233	1	Hypomyelination with atrophy of the basal ganglia and cerebellum
+G238	1	Other specified degenerative diseases of basal ganglia
+G239	1	Degenerative disease of basal ganglia, unspecified
+G24	0	Dystonia
+G240	0	Drug induced dystonia
+G2401	1	Drug induced subacute dyskinesia
+G2402	1	Drug induced acute dystonia
+G2409	1	Other drug induced dystonia
+G241	1	Genetic torsion dystonia
+G242	1	Idiopathic nonfamilial dystonia
+G243	1	Spasmodic torticollis
+G244	1	Idiopathic orofacial dystonia
+G245	1	Blepharospasm
+G248	1	Other dystonia
+G249	1	Dystonia, unspecified
+G25	0	Other extrapyramidal and movement disorders
+G250	1	Essential tremor
+G251	1	Drug-induced tremor
+G252	1	Other specified forms of tremor
+G253	1	Myoclonus
+G254	1	Drug-induced chorea
+G255	1	Other chorea
+G256	0	Drug induced tics and other tics of organic origin
+G2561	1	Drug induced tics
+G2569	1	Other tics of organic origin
+G257	0	Other and unspecified drug induced movement disorders
+G2570	1	Drug induced movement disorder, unspecified
+G2571	1	Drug induced akathisia
+G2579	1	Other drug induced movement disorders
+G258	0	Other specified extrapyramidal and movement disorders
+G2581	1	Restless legs syndrome
+G2582	1	Stiff-man syndrome
+G2583	1	Benign shuddering attacks
+G2589	1	Other specified extrapyramidal and movement disorders
+G259	1	Extrapyramidal and movement disorder, unspecified
+G26	1	Extrapyramidal and movement disorders in diseases classified elsewhere
+G30	0	Alzheimer's disease
+G300	1	Alzheimer's disease with early onset
+G301	1	Alzheimer's disease with late onset
+G308	1	Other Alzheimer's disease
+G309	1	Alzheimer's disease, unspecified
+G31	0	Other degenerative diseases of nervous system, not elsewhere classified
+G310	0	Frontotemporal dementia
+G3101	1	Pick's disease
+G3109	1	Other frontotemporal neurocognitive disorder
+G311	1	Senile degeneration of brain, not elsewhere classified
+G312	1	Degeneration of nervous system due to alcohol
+G318	0	Other specified degenerative diseases of nervous system
+G3180	1	Leukodystrophy, unspecified
+G3181	1	Alpers disease
+G3182	1	Leigh's disease
+G3183	1	Neurocognitive disorder with Lewy bodies
+G3184	1	Mild cognitive impairment of uncertain or unknown etiology
+G3185	1	Corticobasal degeneration
+G3186	1	Alexander disease
+G3187	1	Primary progressive apraxia of speech
+G3189	1	Other specified degenerative diseases of nervous system
+G319	1	Degenerative disease of nervous system, unspecified
+G32	0	Other degenerative disorders of nervous system in diseases classified elsewhere
+G320	1	Subacute combined degeneration of spinal cord in diseases classified elsewhere
+G328	0	Other specified degenerative disorders of nervous system in diseases classified elsewhere
+G3281	1	Cerebellar ataxia in diseases classified elsewhere
+G3289	1	Other specified degenerative disorders of nervous system in diseases classified elsewhere
+G35	0	Multiple sclerosis
+G35A	1	Relapsing-remitting multiple sclerosis
+G35B	0	Primary progressive multiple sclerosis
+G35B0	1	Primary progressive multiple sclerosis, unspecified
+G35B1	1	Active primary progressive multiple sclerosis
+G35B2	1	Non-active primary progressive multiple sclerosis
+G35C	0	Secondary progressive multiple sclerosis
+G35C0	1	Secondary progressive multiple sclerosis, unspecified
+G35C1	1	Active secondary progressive multiple sclerosis
+G35C2	1	Non-active secondary progressive multiple sclerosis
+G35D	1	Multiple sclerosis, unspecified
+G36	0	Other acute disseminated demyelination
+G360	1	Neuromyelitis optica [Devic]
+G361	1	Acute and subacute hemorrhagic leukoencephalitis [Hurst]
+G368	1	Other specified acute disseminated demyelination
+G369	1	Acute disseminated demyelination, unspecified
+G37	0	Other demyelinating diseases of central nervous system
+G370	1	Diffuse sclerosis of central nervous system
+G371	1	Central demyelination of corpus callosum
+G372	1	Central pontine myelinolysis
+G373	1	Acute transverse myelitis in demyelinating disease of central nervous system
+G374	1	Subacute necrotizing myelitis of central nervous system
+G375	1	Concentric sclerosis [Balo] of central nervous system
+G378	0	Other specified demyelinating diseases of central nervous system
+G3781	1	Myelin oligodendrocyte glycoprotein antibody disease
+G3789	1	Other specified demyelinating diseases of central nervous system
+G379	1	Demyelinating disease of central nervous system, unspecified
+G40	0	Epilepsy and recurrent seizures
+G400	0	Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset
+G4000	0	Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable
+G40001	1	Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, with status epilepticus
+G40009	1	Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, not intractable, without status epilepticus
+G4001	0	Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable
+G40011	1	Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, with status epilepticus
+G40019	1	Localization-related (focal) (partial) idiopathic epilepsy and epileptic syndromes with seizures of localized onset, intractable, without status epilepticus
+G401	0	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures
+G4010	0	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable
+G40101	1	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, with status epilepticus
+G40109	1	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, not intractable, without status epilepticus
+G4011	0	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable
+G40111	1	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, with status epilepticus
+G40119	1	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with simple partial seizures, intractable, without status epilepticus
+G402	0	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures
+G4020	0	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable
+G40201	1	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, with status epilepticus
+G40209	1	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, not intractable, without status epilepticus
+G4021	0	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable
+G40211	1	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, with status epilepticus
+G40219	1	Localization-related (focal) (partial) symptomatic epilepsy and epileptic syndromes with complex partial seizures, intractable, without status epilepticus
+G403	0	Generalized idiopathic epilepsy and epileptic syndromes
+G4030	0	Generalized idiopathic epilepsy and epileptic syndromes, not intractable
+G40301	1	Generalized idiopathic epilepsy and epileptic syndromes, not intractable, with status epilepticus
+G40309	1	Generalized idiopathic epilepsy and epileptic syndromes, not intractable, without status epilepticus
+G4031	0	Generalized idiopathic epilepsy and epileptic syndromes, intractable
+G40311	1	Generalized idiopathic epilepsy and epileptic syndromes, intractable, with status epilepticus
+G40319	1	Generalized idiopathic epilepsy and epileptic syndromes, intractable, without status epilepticus
+G40A	0	Absence epileptic syndrome
+G40A0	0	Absence epileptic syndrome, not intractable
+G40A01	1	Absence epileptic syndrome, not intractable, with status epilepticus
+G40A09	1	Absence epileptic syndrome, not intractable, without status epilepticus
+G40A1	0	Absence epileptic syndrome, intractable
+G40A11	1	Absence epileptic syndrome, intractable, with status epilepticus
+G40A19	1	Absence epileptic syndrome, intractable, without status epilepticus
+G40B	0	Juvenile myoclonic epilepsy [impulsive petit mal]
+G40B0	0	Juvenile myoclonic epilepsy, not intractable
+G40B01	1	Juvenile myoclonic epilepsy, not intractable, with status epilepticus
+G40B09	1	Juvenile myoclonic epilepsy, not intractable, without status epilepticus
+G40B1	0	Juvenile myoclonic epilepsy, intractable
+G40B11	1	Juvenile myoclonic epilepsy, intractable, with status epilepticus
+G40B19	1	Juvenile myoclonic epilepsy, intractable, without status epilepticus
+G40C	0	Lafora progressive myoclonus epilepsy
+G40C0	0	Lafora progressive myoclonus epilepsy, not intractable
+G40C01	1	Lafora progressive myoclonus epilepsy, not intractable, with status epilepticus
+G40C09	1	Lafora progressive myoclonus epilepsy, not intractable, without status epilepticus
+G40C1	0	Lafora progressive myoclonus epilepsy, intractable
+G40C11	1	Lafora progressive myoclonus epilepsy, intractable, with status epilepticus
+G40C19	1	Lafora progressive myoclonus epilepsy, intractable, without status epilepticus
+G404	0	Other generalized epilepsy and epileptic syndromes
+G4040	0	Other generalized epilepsy and epileptic syndromes, not intractable
+G40401	1	Other generalized epilepsy and epileptic syndromes, not intractable, with status epilepticus
+G40409	1	Other generalized epilepsy and epileptic syndromes, not intractable, without status epilepticus
+G4041	0	Other generalized epilepsy and epileptic syndromes, intractable
+G40411	1	Other generalized epilepsy and epileptic syndromes, intractable, with status epilepticus
+G40419	1	Other generalized epilepsy and epileptic syndromes, intractable, without status epilepticus
+G4042	1	Cyclin-Dependent Kinase-Like 5 Deficiency Disorder
+G405	0	Epileptic seizures related to external causes
+G4050	0	Epileptic seizures related to external causes, not intractable
+G40501	1	Epileptic seizures related to external causes, not intractable, with status epilepticus
+G40509	1	Epileptic seizures related to external causes, not intractable, without status epilepticus
+G408	0	Other epilepsy and recurrent seizures
+G4080	0	Other epilepsy
+G40801	1	Other epilepsy, not intractable, with status epilepticus
+G40802	1	Other epilepsy, not intractable, without status epilepticus
+G40803	1	Other epilepsy, intractable, with status epilepticus
+G40804	1	Other epilepsy, intractable, without status epilepticus
+G4081	0	Lennox-Gastaut syndrome
+G40811	1	Lennox-Gastaut syndrome, not intractable, with status epilepticus
+G40812	1	Lennox-Gastaut syndrome, not intractable, without status epilepticus
+G40813	1	Lennox-Gastaut syndrome, intractable, with status epilepticus
+G40814	1	Lennox-Gastaut syndrome, intractable, without status epilepticus
+G4082	0	Epileptic spasms
+G40821	1	Epileptic spasms, not intractable, with status epilepticus
+G40822	1	Epileptic spasms, not intractable, without status epilepticus
+G40823	1	Epileptic spasms, intractable, with status epilepticus
+G40824	1	Epileptic spasms, intractable, without status epilepticus
+G4083	0	Dravet syndrome
+G40833	1	Dravet syndrome, intractable, with status epilepticus
+G40834	1	Dravet syndrome, intractable, without status epilepticus
+G4084	0	KCNQ2-related epilepsy
+G40841	1	KCNQ2-related epilepsy, not intractable, with status epilepticus
+G40842	1	KCNQ2-related epilepsy, not intractable, without status epilepticus
+G40843	1	KCNQ2-related epilepsy, intractable, with status epilepticus
+G40844	1	KCNQ2-related epilepsy, intractable, without status epilepticus
+G4089	1	Other seizures
+G409	0	Epilepsy, unspecified
+G4090	0	Epilepsy, unspecified, not intractable
+G40901	1	Epilepsy, unspecified, not intractable, with status epilepticus
+G40909	1	Epilepsy, unspecified, not intractable, without status epilepticus
+G4091	0	Epilepsy, unspecified, intractable
+G40911	1	Epilepsy, unspecified, intractable, with status epilepticus
+G40919	1	Epilepsy, unspecified, intractable, without status epilepticus
+G43	0	Migraine
+G430	0	Migraine without aura
+G4300	0	Migraine without aura, not intractable
+G43001	1	Migraine without aura, not intractable, with status migrainosus
+G43009	1	Migraine without aura, not intractable, without status migrainosus
+G4301	0	Migraine without aura, intractable
+G43011	1	Migraine without aura, intractable, with status migrainosus
+G43019	1	Migraine without aura, intractable, without status migrainosus
+G431	0	Migraine with aura
+G4310	0	Migraine with aura, not intractable
+G43101	1	Migraine with aura, not intractable, with status migrainosus
+G43109	1	Migraine with aura, not intractable, without status migrainosus
+G4311	0	Migraine with aura, intractable
+G43111	1	Migraine with aura, intractable, with status migrainosus
+G43119	1	Migraine with aura, intractable, without status migrainosus
+G434	0	Hemiplegic migraine
+G4340	0	Hemiplegic migraine, not intractable
+G43401	1	Hemiplegic migraine, not intractable, with status migrainosus
+G43409	1	Hemiplegic migraine, not intractable, without status migrainosus
+G4341	0	Hemiplegic migraine, intractable
+G43411	1	Hemiplegic migraine, intractable, with status migrainosus
+G43419	1	Hemiplegic migraine, intractable, without status migrainosus
+G435	0	Persistent migraine aura without cerebral infarction
+G4350	0	Persistent migraine aura without cerebral infarction, not intractable
+G43501	1	Persistent migraine aura without cerebral infarction, not intractable, with status migrainosus
+G43509	1	Persistent migraine aura without cerebral infarction, not intractable, without status migrainosus
+G4351	0	Persistent migraine aura without cerebral infarction, intractable
+G43511	1	Persistent migraine aura without cerebral infarction, intractable, with status migrainosus
+G43519	1	Persistent migraine aura without cerebral infarction, intractable, without status migrainosus
+G436	0	Persistent migraine aura with cerebral infarction
+G4360	0	Persistent migraine aura with cerebral infarction, not intractable
+G43601	1	Persistent migraine aura with cerebral infarction, not intractable, with status migrainosus
+G43609	1	Persistent migraine aura with cerebral infarction, not intractable, without status migrainosus
+G4361	0	Persistent migraine aura with cerebral infarction, intractable
+G43611	1	Persistent migraine aura with cerebral infarction, intractable, with status migrainosus
+G43619	1	Persistent migraine aura with cerebral infarction, intractable, without status migrainosus
+G437	0	Chronic migraine without aura
+G4370	0	Chronic migraine without aura, not intractable
+G43701	1	Chronic migraine without aura, not intractable, with status migrainosus
+G43709	1	Chronic migraine without aura, not intractable, without status migrainosus
+G4371	0	Chronic migraine without aura, intractable
+G43711	1	Chronic migraine without aura, intractable, with status migrainosus
+G43719	1	Chronic migraine without aura, intractable, without status migrainosus
+G43A	0	Cyclical vomiting
+G43A0	1	Cyclical vomiting, in migraine, not intractable
+G43A1	1	Cyclical vomiting, in migraine, intractable
+G43B	0	Ophthalmoplegic migraine
+G43B0	1	Ophthalmoplegic migraine, not intractable
+G43B1	1	Ophthalmoplegic migraine, intractable
+G43C	0	Periodic headache syndromes in child or adult
+G43C0	1	Periodic headache syndromes in child or adult, not intractable
+G43C1	1	Periodic headache syndromes in child or adult, intractable
+G43D	0	Abdominal migraine
+G43D0	1	Abdominal migraine, not intractable
+G43D1	1	Abdominal migraine, intractable
+G438	0	Other migraine
+G4380	0	Other migraine, not intractable
+G43801	1	Other migraine, not intractable, with status migrainosus
+G43809	1	Other migraine, not intractable, without status migrainosus
+G4381	0	Other migraine, intractable
+G43811	1	Other migraine, intractable, with status migrainosus
+G43819	1	Other migraine, intractable, without status migrainosus
+G4382	0	Menstrual migraine, not intractable
+G43821	1	Menstrual migraine, not intractable, with status migrainosus
+G43829	1	Menstrual migraine, not intractable, without status migrainosus
+G4383	0	Menstrual migraine, intractable
+G43831	1	Menstrual migraine, intractable, with status migrainosus
+G43839	1	Menstrual migraine, intractable, without status migrainosus
+G439	0	Migraine, unspecified
+G4390	0	Migraine, unspecified, not intractable
+G43901	1	Migraine, unspecified, not intractable, with status migrainosus
+G43909	1	Migraine, unspecified, not intractable, without status migrainosus
+G4391	0	Migraine, unspecified, intractable
+G43911	1	Migraine, unspecified, intractable, with status migrainosus
+G43919	1	Migraine, unspecified, intractable, without status migrainosus
+G43E	0	Chronic migraine with aura
+G43E0	0	Chronic migraine with aura, not intractable
+G43E01	1	Chronic migraine with aura, not intractable, with status migrainosus
+G43E09	1	Chronic migraine with aura, not intractable, without status migrainosus
+G43E1	0	Chronic migraine with aura, intractable
+G43E11	1	Chronic migraine with aura, intractable, with status migrainosus
+G43E19	1	Chronic migraine with aura, intractable, without status migrainosus
+G44	0	Other headache syndromes
+G440	0	Cluster headaches and other trigeminal autonomic cephalgias (TAC)
+G4400	0	Cluster headache syndrome, unspecified
+G44001	1	Cluster headache syndrome, unspecified, intractable
+G44009	1	Cluster headache syndrome, unspecified, not intractable
+G4401	0	Episodic cluster headache
+G44011	1	Episodic cluster headache, intractable
+G44019	1	Episodic cluster headache, not intractable
+G4402	0	Chronic cluster headache
+G44021	1	Chronic cluster headache, intractable
+G44029	1	Chronic cluster headache, not intractable
+G4403	0	Episodic paroxysmal hemicrania
+G44031	1	Episodic paroxysmal hemicrania, intractable
+G44039	1	Episodic paroxysmal hemicrania, not intractable
+G4404	0	Chronic paroxysmal hemicrania
+G44041	1	Chronic paroxysmal hemicrania, intractable
+G44049	1	Chronic paroxysmal hemicrania, not intractable
+G4405	0	Short lasting unilateral neuralgiform headache with conjunctival injection and tearing (SUNCT)
+G44051	1	Short lasting unilateral neuralgiform headache with conjunctival injection and tearing (SUNCT), intractable
+G44059	1	Short lasting unilateral neuralgiform headache with conjunctival injection and tearing (SUNCT), not intractable
+G4409	0	Other trigeminal autonomic cephalgias (TAC)
+G44091	1	Other trigeminal autonomic cephalgias (TAC), intractable
+G44099	1	Other trigeminal autonomic cephalgias (TAC), not intractable
+G441	1	Vascular headache, not elsewhere classified
+G442	0	Tension-type headache
+G4420	0	Tension-type headache, unspecified
+G44201	1	Tension-type headache, unspecified, intractable
+G44209	1	Tension-type headache, unspecified, not intractable
+G4421	0	Episodic tension-type headache
+G44211	1	Episodic tension-type headache, intractable
+G44219	1	Episodic tension-type headache, not intractable
+G4422	0	Chronic tension-type headache
+G44221	1	Chronic tension-type headache, intractable
+G44229	1	Chronic tension-type headache, not intractable
+G443	0	Post-traumatic headache
+G4430	0	Post-traumatic headache, unspecified
+G44301	1	Post-traumatic headache, unspecified, intractable
+G44309	1	Post-traumatic headache, unspecified, not intractable
+G4431	0	Acute post-traumatic headache
+G44311	1	Acute post-traumatic headache, intractable
+G44319	1	Acute post-traumatic headache, not intractable
+G4432	0	Chronic post-traumatic headache
+G44321	1	Chronic post-traumatic headache, intractable
+G44329	1	Chronic post-traumatic headache, not intractable
+G444	0	Drug-induced headache, not elsewhere classified
+G4440	1	Drug-induced headache, not elsewhere classified, not intractable
+G4441	1	Drug-induced headache, not elsewhere classified, intractable
+G445	0	Complicated headache syndromes
+G4451	1	Hemicrania continua
+G4452	1	New daily persistent headache (NDPH)
+G4453	1	Primary thunderclap headache
+G4459	1	Other complicated headache syndrome
+G448	0	Other specified headache syndromes
+G4481	1	Hypnic headache
+G4482	1	Headache associated with sexual activity
+G4483	1	Primary cough headache
+G4484	1	Primary exertional headache
+G4485	1	Primary stabbing headache
+G4486	1	Cervicogenic headache
+G4489	1	Other headache syndrome
+G45	0	Transient cerebral ischemic attacks and related syndromes
+G450	1	Vertebro-basilar artery syndrome
+G451	1	Carotid artery syndrome (hemispheric)
+G452	1	Multiple and bilateral precerebral artery syndromes
+G453	1	Amaurosis fugax
+G454	1	Transient global amnesia
+G458	1	Other transient cerebral ischemic attacks and related syndromes
+G459	1	Transient cerebral ischemic attack, unspecified
+G46	0	Vascular syndromes of brain in cerebrovascular diseases
+G460	1	Middle cerebral artery syndrome
+G461	1	Anterior cerebral artery syndrome
+G462	1	Posterior cerebral artery syndrome
+G463	1	Brain stem stroke syndrome
+G464	1	Cerebellar stroke syndrome
+G465	1	Pure motor lacunar syndrome
+G466	1	Pure sensory lacunar syndrome
+G467	1	Other lacunar syndromes
+G468	1	Other vascular syndromes of brain in cerebrovascular diseases
+G47	0	Sleep disorders
+G470	0	Insomnia
+G4700	1	Insomnia, unspecified
+G4701	1	Insomnia due to medical condition
+G4709	1	Other insomnia
+G471	0	Hypersomnia
+G4710	1	Hypersomnia, unspecified
+G4711	1	Idiopathic hypersomnia with long sleep time
+G4712	1	Idiopathic hypersomnia without long sleep time
+G4713	1	Recurrent hypersomnia
+G4714	1	Hypersomnia due to medical condition
+G4719	1	Other hypersomnia
+G472	0	Circadian rhythm sleep disorders
+G4720	1	Circadian rhythm sleep disorder, unspecified type
+G4721	1	Circadian rhythm sleep disorder, delayed sleep phase type
+G4722	1	Circadian rhythm sleep disorder, advanced sleep phase type
+G4723	1	Circadian rhythm sleep disorder, irregular sleep wake type
+G4724	1	Circadian rhythm sleep disorder, free running type
+G4725	1	Circadian rhythm sleep disorder, jet lag type
+G4726	1	Circadian rhythm sleep disorder, shift work type
+G4727	1	Circadian rhythm sleep disorder in conditions classified elsewhere
+G4729	1	Other circadian rhythm sleep disorder
+G473	0	Sleep apnea
+G4730	1	Sleep apnea, unspecified
+G4731	1	Primary central sleep apnea
+G4732	1	High altitude periodic breathing
+G4733	1	Obstructive sleep apnea (adult) (pediatric)
+G4734	1	Idiopathic sleep related nonobstructive alveolar hypoventilation
+G4735	1	Congenital central alveolar hypoventilation syndrome
+G4736	1	Sleep related hypoventilation in conditions classified elsewhere
+G4737	1	Central sleep apnea in conditions classified elsewhere
+G4739	1	Other sleep apnea
+G474	0	Narcolepsy and cataplexy
+G4741	0	Narcolepsy
+G47411	1	Narcolepsy with cataplexy
+G47419	1	Narcolepsy without cataplexy
+G4742	0	Narcolepsy in conditions classified elsewhere
+G47421	1	Narcolepsy in conditions classified elsewhere with cataplexy
+G47429	1	Narcolepsy in conditions classified elsewhere without cataplexy
+G475	0	Parasomnia
+G4750	1	Parasomnia, unspecified
+G4751	1	Confusional arousals
+G4752	1	REM sleep behavior disorder
+G4753	1	Recurrent isolated sleep paralysis
+G4754	1	Parasomnia in conditions classified elsewhere
+G4759	1	Other parasomnia
+G476	0	Sleep related movement disorders
+G4761	1	Periodic limb movement disorder
+G4762	1	Sleep related leg cramps
+G4763	1	Sleep related bruxism
+G4769	1	Other sleep related movement disorders
+G478	1	Other sleep disorders
+G479	1	Sleep disorder, unspecified
+G50	0	Disorders of trigeminal nerve
+G500	1	Trigeminal neuralgia
+G501	1	Atypical facial pain
+G508	1	Other disorders of trigeminal nerve
+G509	1	Disorder of trigeminal nerve, unspecified
+G51	0	Facial nerve disorders
+G510	1	Bell's palsy
+G511	1	Geniculate ganglionitis
+G512	1	Melkersson's syndrome
+G513	0	Clonic hemifacial spasm
+G5131	1	Clonic hemifacial spasm, right
+G5132	1	Clonic hemifacial spasm, left
+G5133	1	Clonic hemifacial spasm, bilateral
+G5139	1	Clonic hemifacial spasm, unspecified
+G514	1	Facial myokymia
+G518	1	Other disorders of facial nerve
+G519	1	Disorder of facial nerve, unspecified
+G52	0	Disorders of other cranial nerves
+G520	1	Disorders of olfactory nerve
+G521	1	Disorders of glossopharyngeal nerve
+G522	1	Disorders of vagus nerve
+G523	1	Disorders of hypoglossal nerve
+G527	1	Disorders of multiple cranial nerves
+G528	1	Disorders of other specified cranial nerves
+G529	1	Cranial nerve disorder, unspecified
+G53	1	Cranial nerve disorders in diseases classified elsewhere
+G54	0	Nerve root and plexus disorders
+G540	1	Brachial plexus disorders
+G541	1	Lumbosacral plexus disorders
+G542	1	Cervical root disorders, not elsewhere classified
+G543	1	Thoracic root disorders, not elsewhere classified
+G544	1	Lumbosacral root disorders, not elsewhere classified
+G545	1	Neuralgic amyotrophy
+G546	1	Phantom limb syndrome with pain
+G547	1	Phantom limb syndrome without pain
+G548	1	Other nerve root and plexus disorders
+G549	1	Nerve root and plexus disorder, unspecified
+G55	1	Nerve root and plexus compressions in diseases classified elsewhere
+G56	0	Mononeuropathies of upper limb
+G560	0	Carpal tunnel syndrome
+G5600	1	Carpal tunnel syndrome, unspecified upper limb
+G5601	1	Carpal tunnel syndrome, right upper limb
+G5602	1	Carpal tunnel syndrome, left upper limb
+G5603	1	Carpal tunnel syndrome, bilateral upper limbs
+G561	0	Other lesions of median nerve
+G5610	1	Other lesions of median nerve, unspecified upper limb
+G5611	1	Other lesions of median nerve, right upper limb
+G5612	1	Other lesions of median nerve, left upper limb
+G5613	1	Other lesions of median nerve, bilateral upper limbs
+G562	0	Lesion of ulnar nerve
+G5620	1	Lesion of ulnar nerve, unspecified upper limb
+G5621	1	Lesion of ulnar nerve, right upper limb
+G5622	1	Lesion of ulnar nerve, left upper limb
+G5623	1	Lesion of ulnar nerve, bilateral upper limbs
+G563	0	Lesion of radial nerve
+G5630	1	Lesion of radial nerve, unspecified upper limb
+G5631	1	Lesion of radial nerve, right upper limb
+G5632	1	Lesion of radial nerve, left upper limb
+G5633	1	Lesion of radial nerve, bilateral upper limbs
+G564	0	Causalgia of upper limb
+G5640	1	Causalgia of unspecified upper limb
+G5641	1	Causalgia of right upper limb
+G5642	1	Causalgia of left upper limb
+G5643	1	Causalgia of bilateral upper limbs
+G568	0	Other specified mononeuropathies of upper limb
+G5680	1	Other specified mononeuropathies of unspecified upper limb
+G5681	1	Other specified mononeuropathies of right upper limb
+G5682	1	Other specified mononeuropathies of left upper limb
+G5683	1	Other specified mononeuropathies of bilateral upper limbs
+G569	0	Unspecified mononeuropathy of upper limb
+G5690	1	Unspecified mononeuropathy of unspecified upper limb
+G5691	1	Unspecified mononeuropathy of right upper limb
+G5692	1	Unspecified mononeuropathy of left upper limb
+G5693	1	Unspecified mononeuropathy of bilateral upper limbs
+G57	0	Mononeuropathies of lower limb
+G570	0	Lesion of sciatic nerve
+G5700	1	Lesion of sciatic nerve, unspecified lower limb
+G5701	1	Lesion of sciatic nerve, right lower limb
+G5702	1	Lesion of sciatic nerve, left lower limb
+G5703	1	Lesion of sciatic nerve, bilateral lower limbs
+G571	0	Meralgia paresthetica
+G5710	1	Meralgia paresthetica, unspecified lower limb
+G5711	1	Meralgia paresthetica, right lower limb
+G5712	1	Meralgia paresthetica, left lower limb
+G5713	1	Meralgia paresthetica, bilateral lower limbs
+G572	0	Lesion of femoral nerve
+G5720	1	Lesion of femoral nerve, unspecified lower limb
+G5721	1	Lesion of femoral nerve, right lower limb
+G5722	1	Lesion of femoral nerve, left lower limb
+G5723	1	Lesion of femoral nerve, bilateral lower limbs
+G573	0	Lesion of lateral popliteal nerve
+G5730	1	Lesion of lateral popliteal nerve, unspecified lower limb
+G5731	1	Lesion of lateral popliteal nerve, right lower limb
+G5732	1	Lesion of lateral popliteal nerve, left lower limb
+G5733	1	Lesion of lateral popliteal nerve, bilateral lower limbs
+G574	0	Lesion of medial popliteal nerve
+G5740	1	Lesion of medial popliteal nerve, unspecified lower limb
+G5741	1	Lesion of medial popliteal nerve, right lower limb
+G5742	1	Lesion of medial popliteal nerve, left lower limb
+G5743	1	Lesion of medial popliteal nerve, bilateral lower limbs
+G575	0	Tarsal tunnel syndrome
+G5750	1	Tarsal tunnel syndrome, unspecified lower limb
+G5751	1	Tarsal tunnel syndrome, right lower limb
+G5752	1	Tarsal tunnel syndrome, left lower limb
+G5753	1	Tarsal tunnel syndrome, bilateral lower limbs
+G576	0	Lesion of plantar nerve
+G5760	1	Lesion of plantar nerve, unspecified lower limb
+G5761	1	Lesion of plantar nerve, right lower limb
+G5762	1	Lesion of plantar nerve, left lower limb
+G5763	1	Lesion of plantar nerve, bilateral lower limbs
+G577	0	Causalgia of lower limb
+G5770	1	Causalgia of unspecified lower limb
+G5771	1	Causalgia of right lower limb
+G5772	1	Causalgia of left lower limb
+G5773	1	Causalgia of bilateral lower limbs
+G578	0	Other specified mononeuropathies of lower limb
+G5780	1	Other specified mononeuropathies of unspecified lower limb
+G5781	1	Other specified mononeuropathies of right lower limb
+G5782	1	Other specified mononeuropathies of left lower limb
+G5783	1	Other specified mononeuropathies of bilateral lower limbs
+G579	0	Unspecified mononeuropathy of lower limb
+G5790	1	Unspecified mononeuropathy of unspecified lower limb
+G5791	1	Unspecified mononeuropathy of right lower limb
+G5792	1	Unspecified mononeuropathy of left lower limb
+G5793	1	Unspecified mononeuropathy of bilateral lower limbs
+G58	0	Other mononeuropathies
+G580	1	Intercostal neuropathy
+G587	1	Mononeuritis multiplex
+G588	1	Other specified mononeuropathies
+G589	1	Mononeuropathy, unspecified
+G59	1	Mononeuropathy in diseases classified elsewhere
+G60	0	Hereditary and idiopathic neuropathy
+G600	1	Hereditary motor and sensory neuropathy
+G601	1	Refsum's disease
+G602	1	Neuropathy in association with hereditary ataxia
+G603	1	Idiopathic progressive neuropathy
+G608	1	Other hereditary and idiopathic neuropathies
+G609	1	Hereditary and idiopathic neuropathy, unspecified
+G61	0	Inflammatory polyneuropathy
+G610	1	Guillain-Barre syndrome
+G611	1	Serum neuropathy
+G618	0	Other inflammatory polyneuropathies
+G6181	1	Chronic inflammatory demyelinating polyneuritis
+G6182	1	Multifocal motor neuropathy
+G6189	1	Other inflammatory polyneuropathies
+G619	1	Inflammatory polyneuropathy, unspecified
+G62	0	Other and unspecified polyneuropathies
+G620	1	Drug-induced polyneuropathy
+G621	1	Alcoholic polyneuropathy
+G622	1	Polyneuropathy due to other toxic agents
+G628	0	Other specified polyneuropathies
+G6281	1	Critical illness polyneuropathy
+G6282	1	Radiation-induced polyneuropathy
+G6289	1	Other specified polyneuropathies
+G629	1	Polyneuropathy, unspecified
+G63	1	Polyneuropathy in diseases classified elsewhere
+G64	1	Other disorders of peripheral nervous system
+G65	0	Sequelae of inflammatory and toxic polyneuropathies
+G650	1	Sequelae of Guillain-Barre syndrome
+G651	1	Sequelae of other inflammatory polyneuropathy
+G652	1	Sequelae of toxic polyneuropathy
+G70	0	Myasthenia gravis and other myoneural disorders
+G700	0	Myasthenia gravis
+G7000	1	Myasthenia gravis without (acute) exacerbation
+G7001	1	Myasthenia gravis with (acute) exacerbation
+G701	1	Toxic myoneural disorders
+G702	1	Congenital and developmental myasthenia
+G708	0	Other specified myoneural disorders
+G7080	1	Lambert-Eaton syndrome, unspecified
+G7081	1	Lambert-Eaton syndrome in disease classified elsewhere
+G7089	1	Other specified myoneural disorders
+G709	1	Myoneural disorder, unspecified
+G71	0	Primary disorders of muscles
+G710	0	Muscular dystrophy
+G7100	1	Muscular dystrophy, unspecified
+G7101	1	Duchenne or Becker muscular dystrophy
+G7102	1	Facioscapulohumeral muscular dystrophy
+G7103	0	Limb girdle muscular dystrophies
+G71031	1	Autosomal dominant limb girdle muscular dystrophy
+G71032	1	Autosomal recessive limb girdle muscular dystrophy due to calpain-3 dysfunction
+G71033	1	Limb girdle muscular dystrophy due to dysferlin dysfunction
+G71034	0	Limb girdle muscular dystrophy due to sarcoglycan dysfunction
+G710340	1	Limb girdle muscular dystrophy due to sarcoglycan dysfunction, unspecified
+G710341	1	Limb girdle muscular dystrophy due to alpha sarcoglycan dysfunction
+G710342	1	Limb girdle muscular dystrophy due to beta sarcoglycan dysfunction
+G710349	1	Limb girdle muscular dystrophy due to other sarcoglycan dysfunction
+G71035	1	Limb girdle muscular dystrophy due to anoctamin-5 dysfunction
+G71036	1	Limb girdle muscular dystrophy due to fukutin related protein dysfunction
+G71038	1	Other limb girdle muscular dystrophy
+G71039	1	Limb girdle muscular dystrophy, unspecified
+G7109	1	Other specified muscular dystrophies
+G711	0	Myotonic disorders
+G7111	1	Myotonic muscular dystrophy
+G7112	1	Myotonia congenita
+G7113	1	Myotonic chondrodystrophy
+G7114	1	Drug induced myotonia
+G7119	1	Other specified myotonic disorders
+G712	0	Congenital myopathies
+G7120	1	Congenital myopathy, unspecified
+G7121	1	Nemaline myopathy
+G7122	0	Centronuclear myopathy
+G71220	1	X-linked myotubular myopathy
+G71228	1	Other centronuclear myopathy
+G7129	1	Other congenital myopathy
+G713	1	Mitochondrial myopathy, not elsewhere classified
+G718	1	Other primary disorders of muscles
+G719	1	Primary disorder of muscle, unspecified
+G72	0	Other and unspecified myopathies
+G720	1	Drug-induced myopathy
+G721	1	Alcoholic myopathy
+G722	1	Myopathy due to other toxic agents
+G723	1	Periodic paralysis
+G724	0	Inflammatory and immune myopathies, not elsewhere classified
+G7241	1	Inclusion body myositis [IBM]
+G7249	1	Other inflammatory and immune myopathies, not elsewhere classified
+G728	0	Other specified myopathies
+G7281	1	Critical illness myopathy
+G7289	1	Other specified myopathies
+G729	1	Myopathy, unspecified
+G73	0	Disorders of myoneural junction and muscle in diseases classified elsewhere
+G731	1	Lambert-Eaton syndrome in neoplastic disease
+G733	1	Myasthenic syndromes in other diseases classified elsewhere
+G737	1	Myopathy in diseases classified elsewhere
+G80	0	Cerebral palsy
+G800	1	Spastic quadriplegic cerebral palsy
+G801	1	Spastic diplegic cerebral palsy
+G802	1	Spastic hemiplegic cerebral palsy
+G803	1	Athetoid cerebral palsy
+G804	1	Ataxic cerebral palsy
+G808	1	Other cerebral palsy
+G809	1	Cerebral palsy, unspecified
+G81	0	Hemiplegia and hemiparesis
+G810	0	Flaccid hemiplegia
+G8100	1	Flaccid hemiplegia affecting unspecified side
+G8101	1	Flaccid hemiplegia affecting right dominant side
+G8102	1	Flaccid hemiplegia affecting left dominant side
+G8103	1	Flaccid hemiplegia affecting right nondominant side
+G8104	1	Flaccid hemiplegia affecting left nondominant side
+G811	0	Spastic hemiplegia
+G8110	1	Spastic hemiplegia affecting unspecified side
+G8111	1	Spastic hemiplegia affecting right dominant side
+G8112	1	Spastic hemiplegia affecting left dominant side
+G8113	1	Spastic hemiplegia affecting right nondominant side
+G8114	1	Spastic hemiplegia affecting left nondominant side
+G819	0	Hemiplegia, unspecified
+G8190	1	Hemiplegia, unspecified affecting unspecified side
+G8191	1	Hemiplegia, unspecified affecting right dominant side
+G8192	1	Hemiplegia, unspecified affecting left dominant side
+G8193	1	Hemiplegia, unspecified affecting right nondominant side
+G8194	1	Hemiplegia, unspecified affecting left nondominant side
+G82	0	Paraplegia (paraparesis) and quadriplegia (quadriparesis)
+G822	0	Paraplegia
+G8220	1	Paraplegia, unspecified
+G8221	1	Paraplegia, complete
+G8222	1	Paraplegia, incomplete
+G825	0	Quadriplegia
+G8250	1	Quadriplegia, unspecified
+G8251	1	Quadriplegia, C1-C4 complete
+G8252	1	Quadriplegia, C1-C4 incomplete
+G8253	1	Quadriplegia, C5-C7 complete
+G8254	1	Quadriplegia, C5-C7 incomplete
+G83	0	Other paralytic syndromes
+G830	1	Diplegia of upper limbs
+G831	0	Monoplegia of lower limb
+G8310	1	Monoplegia of lower limb affecting unspecified side
+G8311	1	Monoplegia of lower limb affecting right dominant side
+G8312	1	Monoplegia of lower limb affecting left dominant side
+G8313	1	Monoplegia of lower limb affecting right nondominant side
+G8314	1	Monoplegia of lower limb affecting left nondominant side
+G832	0	Monoplegia of upper limb
+G8320	1	Monoplegia of upper limb affecting unspecified side
+G8321	1	Monoplegia of upper limb affecting right dominant side
+G8322	1	Monoplegia of upper limb affecting left dominant side
+G8323	1	Monoplegia of upper limb affecting right nondominant side
+G8324	1	Monoplegia of upper limb affecting left nondominant side
+G833	0	Monoplegia, unspecified
+G8330	1	Monoplegia, unspecified affecting unspecified side
+G8331	1	Monoplegia, unspecified affecting right dominant side
+G8332	1	Monoplegia, unspecified affecting left dominant side
+G8333	1	Monoplegia, unspecified affecting right nondominant side
+G8334	1	Monoplegia, unspecified affecting left nondominant side
+G834	1	Cauda equina syndrome
+G835	1	Locked-in state
+G838	0	Other specified paralytic syndromes
+G8381	1	Brown-Sequard syndrome
+G8382	1	Anterior cord syndrome
+G8383	1	Posterior cord syndrome
+G8384	1	Todd's paralysis (postepileptic)
+G8389	1	Other specified paralytic syndromes
+G839	1	Paralytic syndrome, unspecified
+G89	0	Pain, not elsewhere classified
+G890	1	Central pain syndrome
+G891	0	Acute pain, not elsewhere classified
+G8911	1	Acute pain due to trauma
+G8912	1	Acute post-thoracotomy pain
+G8918	1	Other acute postprocedural pain
+G892	0	Chronic pain, not elsewhere classified
+G8921	1	Chronic pain due to trauma
+G8922	1	Chronic post-thoracotomy pain
+G8928	1	Other chronic postprocedural pain
+G8929	1	Other chronic pain
+G893	1	Neoplasm related pain (acute) (chronic)
+G894	1	Chronic pain syndrome
+G90	0	Disorders of autonomic nervous system
+G900	0	Idiopathic peripheral autonomic neuropathy
+G9001	1	Carotid sinus syncope
+G9009	1	Other idiopathic peripheral autonomic neuropathy
+G901	1	Familial dysautonomia [Riley-Day]
+G902	1	Horner's syndrome
+G903	1	Multi-system degeneration of the autonomic nervous system
+G904	1	Autonomic dysreflexia
+G905	0	Complex regional pain syndrome I (CRPS I)
+G9050	1	Complex regional pain syndrome I, unspecified
+G9051	0	Complex regional pain syndrome I of upper limb
+G90511	1	Complex regional pain syndrome I of right upper limb
+G90512	1	Complex regional pain syndrome I of left upper limb
+G90513	1	Complex regional pain syndrome I of upper limb, bilateral
+G90519	1	Complex regional pain syndrome I of unspecified upper limb
+G9052	0	Complex regional pain syndrome I of lower limb
+G90521	1	Complex regional pain syndrome I of right lower limb
+G90522	1	Complex regional pain syndrome I of left lower limb
+G90523	1	Complex regional pain syndrome I of lower limb, bilateral
+G90529	1	Complex regional pain syndrome I of unspecified lower limb
+G9059	1	Complex regional pain syndrome I of other specified site
+G908	0	Other disorders of autonomic nervous system
+G9081	1	Serotonin syndrome
+G9089	1	Other disorders of autonomic nervous system
+G909	1	Disorder of the autonomic nervous system, unspecified
+G90A	1	Postural orthostatic tachycardia syndrome [POTS]
+G90B	1	LMNB1-related autosomal dominant leukodystrophy
+G91	0	Hydrocephalus
+G910	1	Communicating hydrocephalus
+G911	1	Obstructive hydrocephalus
+G912	1	(Idiopathic) normal pressure hydrocephalus
+G913	1	Post-traumatic hydrocephalus, unspecified
+G914	1	Hydrocephalus in diseases classified elsewhere
+G918	1	Other hydrocephalus
+G919	1	Hydrocephalus, unspecified
+G92	0	Toxic encephalopathy
+G920	0	Immune effector cell-associated neurotoxicity syndrome
+G9200	1	Immune effector cell-associated neurotoxicity syndrome, grade unspecified
+G9201	1	Immune effector cell-associated neurotoxicity syndrome, grade 1
+G9202	1	Immune effector cell-associated neurotoxicity syndrome, grade 2
+G9203	1	Immune effector cell-associated neurotoxicity syndrome, grade 3
+G9204	1	Immune effector cell-associated neurotoxicity syndrome, grade 4
+G9205	1	Immune effector cell-associated neurotoxicity syndrome, grade 5
+G928	1	Other toxic encephalopathy
+G929	1	Unspecified toxic encephalopathy
+G93	0	Other disorders of brain
+G930	1	Cerebral cysts
+G931	1	Anoxic brain damage, not elsewhere classified
+G932	1	Benign intracranial hypertension
+G933	0	Postviral and related fatigue syndromes
+G9331	1	Postviral fatigue syndrome
+G9332	1	Myalgic encephalomyelitis/chronic fatigue syndrome
+G9339	1	Other post infection and related fatigue syndromes
+G934	0	Other and unspecified encephalopathy
+G9340	1	Encephalopathy, unspecified
+G9341	1	Metabolic encephalopathy
+G9342	1	Megalencephalic leukoencephalopathy with subcortical cysts
+G9343	1	Leukoencephalopathy with calcifications and cysts
+G9344	1	Adult-onset leukodystrophy with axonal spheroids
+G9345	1	Developmental and epileptic encephalopathy
+G9349	1	Other encephalopathy
+G935	1	Compression of brain
+G936	1	Cerebral edema
+G937	1	Reye's syndrome
+G938	0	Other specified disorders of brain
+G9381	1	Temporal sclerosis
+G9382	1	Brain death
+G9389	1	Other specified disorders of brain
+G939	1	Disorder of brain, unspecified
+G94	1	Other disorders of brain in diseases classified elsewhere
+G95	0	Other and unspecified diseases of spinal cord
+G950	1	Syringomyelia and syringobulbia
+G951	0	Vascular myelopathies
+G9511	1	Acute infarction of spinal cord (embolic) (nonembolic)
+G9519	1	Other vascular myelopathies
+G952	0	Other and unspecified cord compression
+G9520	1	Unspecified cord compression
+G9529	1	Other cord compression
+G958	0	Other specified diseases of spinal cord
+G9581	1	Conus medullaris syndrome
+G9589	1	Other specified diseases of spinal cord
+G959	1	Disease of spinal cord, unspecified
+G96	0	Other disorders of central nervous system
+G960	0	Cerebrospinal fluid leak
+G9600	1	Cerebrospinal fluid leak, unspecified
+G9601	1	Cranial cerebrospinal fluid leak, spontaneous
+G9602	1	Spinal cerebrospinal fluid leak, spontaneous
+G9608	1	Other cranial cerebrospinal fluid leak
+G9609	1	Other spinal cerebrospinal fluid leak
+G961	0	Disorders of meninges, not elsewhere classified
+G9611	1	Dural tear
+G9612	1	Meningeal adhesions (cerebral) (spinal)
+G9619	0	Other disorders of meninges, not elsewhere classified
+G96191	1	Perineural cyst
+G96198	1	Other disorders of meninges, not elsewhere classified
+G968	0	Other specified disorders of central nervous system
+G9681	0	Intracranial hypotension
+G96810	1	Intracranial hypotension, unspecified
+G96811	1	Intracranial hypotension, spontaneous
+G96819	1	Other intracranial hypotension
+G9689	1	Other specified disorders of central nervous system
+G969	1	Disorder of central nervous system, unspecified
+G97	0	Intraoperative and postprocedural complications and disorders of nervous system, not elsewhere classified
+G970	1	Cerebrospinal fluid leak from spinal puncture
+G971	1	Other reaction to spinal and lumbar puncture
+G972	1	Intracranial hypotension following ventricular shunting
+G973	0	Intraoperative hemorrhage and hematoma of a nervous system organ or structure complicating a procedure
+G9731	1	Intraoperative hemorrhage and hematoma of a nervous system organ or structure complicating a nervous system procedure
+G9732	1	Intraoperative hemorrhage and hematoma of a nervous system organ or structure complicating other procedure
+G974	0	Accidental puncture and laceration of a nervous system organ or structure during a procedure
+G9741	1	Accidental puncture or laceration of dura during a procedure
+G9748	1	Accidental puncture and laceration of other nervous system organ or structure during a nervous system procedure
+G9749	1	Accidental puncture and laceration of other nervous system organ or structure during other procedure
+G975	0	Postprocedural hemorrhage of a nervous system organ or structure following a procedure
+G9751	1	Postprocedural hemorrhage of a nervous system organ or structure following a nervous system procedure
+G9752	1	Postprocedural hemorrhage of a nervous system organ or structure following other procedure
+G976	0	Postprocedural hematoma and seroma of a nervous system organ or structure following a procedure
+G9761	1	Postprocedural hematoma of a nervous system organ or structure following a nervous system procedure
+G9762	1	Postprocedural hematoma of a nervous system organ or structure following other procedure
+G9763	1	Postprocedural seroma of a nervous system organ or structure following a nervous system procedure
+G9764	1	Postprocedural seroma of a nervous system organ or structure following other procedure
+G978	0	Other intraoperative and postprocedural complications and disorders of nervous system
+G9781	1	Other intraoperative complications of nervous system
+G9782	1	Other postprocedural complications and disorders of nervous system
+G9783	1	Intracranial hypotension following lumbar cerebrospinal fluid shunting
+G9784	1	Intracranial hypotension following other procedure
+G98	0	Other disorders of nervous system not elsewhere classified
+G980	1	Neurogenic arthritis, not elsewhere classified
+G988	1	Other disorders of nervous system
+G99	0	Other disorders of nervous system in diseases classified elsewhere
+G990	1	Autonomic neuropathy in diseases classified elsewhere
+G992	1	Myelopathy in diseases classified elsewhere
+G998	1	Other specified disorders of nervous system in diseases classified elsewhere

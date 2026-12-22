@@ -1,0 +1,5 @@
+U07	0	Emergency use of U07
+U070	1	Vaping-related disorder
+U071	1	COVID-19
+U09	0	Post COVID-19 condition
+U099	1	Post COVID-19 condition, unspecified

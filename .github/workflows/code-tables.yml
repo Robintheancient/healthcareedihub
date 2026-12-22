@@ -1,0 +1,43 @@
+name: Check for new ICD-10-CM and HCPCS files
+
+# CMS posts HCPCS every quarter and ICD-10-CM for October 1 and (some years) April 1.
+# When a new file is up, this pushes a branch and opens an issue with a link to turn it into a pull request.
+# Nothing reaches the live site until that pull request is merged.
+on:
+  schedule:
+    - cron: '23 14 * * 2'   # Tuesdays, 14:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: code-tables
+
+jobs:
+  check:
+    name: check
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write   # push the update branch (main itself is protected)
+      issues: write     # tell Mohan it is ready
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: python3 scripts/build_codes.py
+      - name: Push the update and open an issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A public/data/codes src/data/code-releases.json
+          if git diff --cached --quiet; then echo "No new files."; exit 0; fi
+          branch="code-tables/$(sha256sum src/data/code-releases.json | cut -c1-10)"
+          if git ls-remote --exit-code origin "refs/heads/$branch" > /dev/null; then echo "$branch is already waiting for review."; exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git switch -c "$branch"
+          git commit -m 'Update ICD-10-CM and HCPCS code tables'
+          git push origin "$branch"
+          printf 'CMS has posted new code files. The update is ready on a branch.\n\n1. [Open the pull request](%s/compare/main...%s?expand=1)\n2. Wait for the build check to pass.\n3. Merge it, then close this issue.\n' "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY" "$branch" > "$RUNNER_TEMP/body.md"
+          gh issue create --title 'New medical code files are ready to review' --body-file "$RUNNER_TEMP/body.md"

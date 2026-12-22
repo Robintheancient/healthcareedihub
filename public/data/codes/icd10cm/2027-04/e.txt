@@ -1,0 +1,1270 @@
+E00	0	Congenital iodine-deficiency syndrome
+E000	1	Congenital iodine-deficiency syndrome, neurological type
+E001	1	Congenital iodine-deficiency syndrome, myxedematous type
+E002	1	Congenital iodine-deficiency syndrome, mixed type
+E009	1	Congenital iodine-deficiency syndrome, unspecified
+E01	0	Iodine-deficiency related thyroid disorders and allied conditions
+E010	1	Iodine-deficiency related diffuse (endemic) goiter
+E011	1	Iodine-deficiency related multinodular (endemic) goiter
+E012	1	Iodine-deficiency related (endemic) goiter, unspecified
+E018	1	Other iodine-deficiency related thyroid disorders and allied conditions
+E02	1	Subclinical iodine-deficiency hypothyroidism
+E03	0	Other hypothyroidism
+E030	1	Congenital hypothyroidism with diffuse goiter
+E031	1	Congenital hypothyroidism without goiter
+E032	1	Hypothyroidism due to medicaments and other exogenous substances
+E033	1	Postinfectious hypothyroidism
+E034	1	Atrophy of thyroid (acquired)
+E035	1	Myxedema coma
+E038	1	Other specified hypothyroidism
+E039	1	Hypothyroidism, unspecified
+E04	0	Other nontoxic goiter
+E040	1	Nontoxic diffuse goiter
+E041	1	Nontoxic single thyroid nodule
+E042	1	Nontoxic multinodular goiter
+E048	1	Other specified nontoxic goiter
+E049	1	Nontoxic goiter, unspecified
+E05	0	Thyrotoxicosis [hyperthyroidism]
+E050	0	Thyrotoxicosis with diffuse goiter
+E0500	1	Thyrotoxicosis with diffuse goiter without thyrotoxic crisis or storm
+E0501	1	Thyrotoxicosis with diffuse goiter with thyrotoxic crisis or storm
+E051	0	Thyrotoxicosis with toxic single thyroid nodule
+E0510	1	Thyrotoxicosis with toxic single thyroid nodule without thyrotoxic crisis or storm
+E0511	1	Thyrotoxicosis with toxic single thyroid nodule with thyrotoxic crisis or storm
+E052	0	Thyrotoxicosis with toxic multinodular goiter
+E0520	1	Thyrotoxicosis with toxic multinodular goiter without thyrotoxic crisis or storm
+E0521	1	Thyrotoxicosis with toxic multinodular goiter with thyrotoxic crisis or storm
+E053	0	Thyrotoxicosis from ectopic thyroid tissue
+E0530	1	Thyrotoxicosis from ectopic thyroid tissue without thyrotoxic crisis or storm
+E0531	1	Thyrotoxicosis from ectopic thyroid tissue with thyrotoxic crisis or storm
+E054	0	Thyrotoxicosis factitia
+E0540	1	Thyrotoxicosis factitia without thyrotoxic crisis or storm
+E0541	1	Thyrotoxicosis factitia with thyrotoxic crisis or storm
+E058	0	Other thyrotoxicosis
+E0580	1	Other thyrotoxicosis without thyrotoxic crisis or storm
+E0581	1	Other thyrotoxicosis with thyrotoxic crisis or storm
+E059	0	Thyrotoxicosis, unspecified
+E0590	1	Thyrotoxicosis, unspecified without thyrotoxic crisis or storm
+E0591	1	Thyrotoxicosis, unspecified with thyrotoxic crisis or storm
+E06	0	Thyroiditis
+E060	1	Acute thyroiditis
+E061	1	Subacute thyroiditis
+E062	1	Chronic thyroiditis with transient thyrotoxicosis
+E063	1	Autoimmune thyroiditis
+E064	1	Drug-induced thyroiditis
+E065	1	Other chronic thyroiditis
+E069	1	Thyroiditis, unspecified
+E07	0	Other disorders of thyroid
+E070	1	Hypersecretion of calcitonin
+E071	1	Dyshormogenetic goiter
+E078	0	Other specified disorders of thyroid
+E0781	1	Sick-euthyroid syndrome
+E0789	1	Other specified disorders of thyroid
+E079	1	Disorder of thyroid, unspecified
+E08	0	Diabetes mellitus due to underlying condition
+E080	0	Diabetes mellitus due to underlying condition with hyperosmolarity
+E0800	1	Diabetes mellitus due to underlying condition with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+E0801	1	Diabetes mellitus due to underlying condition with hyperosmolarity with coma
+E081	0	Diabetes mellitus due to underlying condition with ketoacidosis
+E0810	1	Diabetes mellitus due to underlying condition with ketoacidosis without coma
+E0811	1	Diabetes mellitus due to underlying condition with ketoacidosis with coma
+E082	0	Diabetes mellitus due to underlying condition with kidney complications
+E0821	1	Diabetes mellitus due to underlying condition with diabetic nephropathy
+E0822	1	Diabetes mellitus due to underlying condition with diabetic chronic kidney disease
+E0829	1	Diabetes mellitus due to underlying condition with other diabetic kidney complication
+E083	0	Diabetes mellitus due to underlying condition with ophthalmic complications
+E0831	0	Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy
+E08311	1	Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy with macular edema
+E08319	1	Diabetes mellitus due to underlying condition with unspecified diabetic retinopathy without macular edema
+E0832	0	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy
+E08321	0	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema
+E083211	1	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, right eye
+E083212	1	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, left eye
+E083213	1	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, bilateral
+E083219	1	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E08329	0	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema
+E083291	1	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, right eye
+E083292	1	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, left eye
+E083293	1	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, bilateral
+E083299	1	Diabetes mellitus due to underlying condition with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E0833	0	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy
+E08331	0	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema
+E083311	1	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, right eye
+E083312	1	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, left eye
+E083313	1	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, bilateral
+E083319	1	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E08339	0	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema
+E083391	1	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, right eye
+E083392	1	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, left eye
+E083393	1	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, bilateral
+E083399	1	Diabetes mellitus due to underlying condition with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E0834	0	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy
+E08341	0	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema
+E083411	1	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, right eye
+E083412	1	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, left eye
+E083413	1	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, bilateral
+E083419	1	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E08349	0	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema
+E083491	1	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, right eye
+E083492	1	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, left eye
+E083493	1	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, bilateral
+E083499	1	Diabetes mellitus due to underlying condition with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E0835	0	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy
+E08351	0	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema
+E083511	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, right eye
+E083512	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, left eye
+E083513	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, bilateral
+E083519	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with macular edema, unspecified eye
+E08352	0	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula
+E083521	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye
+E083522	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye
+E083523	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral
+E083529	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye
+E08353	0	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula
+E083531	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye
+E083532	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye
+E083533	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral
+E083539	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye
+E08354	0	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment
+E083541	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye
+E083542	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye
+E083543	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral
+E083549	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye
+E08355	0	Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy
+E083551	1	Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, right eye
+E083552	1	Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, left eye
+E083553	1	Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, bilateral
+E083559	1	Diabetes mellitus due to underlying condition with stable proliferative diabetic retinopathy, unspecified eye
+E08359	0	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema
+E083591	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, right eye
+E083592	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, left eye
+E083593	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, bilateral
+E083599	1	Diabetes mellitus due to underlying condition with proliferative diabetic retinopathy without macular edema, unspecified eye
+E0836	1	Diabetes mellitus due to underlying condition with diabetic cataract
+E0837	0	Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment
+E0837X1	1	Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, right eye
+E0837X2	1	Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, left eye
+E0837X3	1	Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, bilateral
+E0837X9	1	Diabetes mellitus due to underlying condition with diabetic macular edema, resolved following treatment, unspecified eye
+E0839	1	Diabetes mellitus due to underlying condition with other diabetic ophthalmic complication
+E084	0	Diabetes mellitus due to underlying condition with neurological complications
+E0840	1	Diabetes mellitus due to underlying condition with diabetic neuropathy, unspecified
+E0841	1	Diabetes mellitus due to underlying condition with diabetic mononeuropathy
+E0842	1	Diabetes mellitus due to underlying condition with diabetic polyneuropathy
+E0843	1	Diabetes mellitus due to underlying condition with diabetic autonomic (poly)neuropathy
+E0844	1	Diabetes mellitus due to underlying condition with diabetic amyotrophy
+E0849	1	Diabetes mellitus due to underlying condition with other diabetic neurological complication
+E085	0	Diabetes mellitus due to underlying condition with circulatory complications
+E0851	1	Diabetes mellitus due to underlying condition with diabetic peripheral angiopathy without gangrene
+E0852	1	Diabetes mellitus due to underlying condition with diabetic peripheral angiopathy with gangrene
+E0859	1	Diabetes mellitus due to underlying condition with other circulatory complications
+E086	0	Diabetes mellitus due to underlying condition with other specified complications
+E0861	0	Diabetes mellitus due to underlying condition with diabetic arthropathy
+E08610	1	Diabetes mellitus due to underlying condition with diabetic neuropathic arthropathy
+E08618	1	Diabetes mellitus due to underlying condition with other diabetic arthropathy
+E0862	0	Diabetes mellitus due to underlying condition with skin complications
+E08620	1	Diabetes mellitus due to underlying condition with diabetic dermatitis
+E08621	1	Diabetes mellitus due to underlying condition with foot ulcer
+E08622	1	Diabetes mellitus due to underlying condition with other skin ulcer
+E08628	1	Diabetes mellitus due to underlying condition with other skin complications
+E0863	0	Diabetes mellitus due to underlying condition with oral complications
+E08630	1	Diabetes mellitus due to underlying condition with periodontal disease
+E08638	1	Diabetes mellitus due to underlying condition with other oral complications
+E0864	0	Diabetes mellitus due to underlying condition with hypoglycemia
+E08641	1	Diabetes mellitus due to underlying condition with hypoglycemia with coma
+E08649	1	Diabetes mellitus due to underlying condition with hypoglycemia without coma
+E0865	1	Diabetes mellitus due to underlying condition with hyperglycemia
+E0869	1	Diabetes mellitus due to underlying condition with other specified complication
+E088	1	Diabetes mellitus due to underlying condition with unspecified complications
+E089	1	Diabetes mellitus due to underlying condition without complications
+E09	0	Drug or chemical induced diabetes mellitus
+E090	0	Drug or chemical induced diabetes mellitus with hyperosmolarity
+E0900	1	Drug or chemical induced diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+E0901	1	Drug or chemical induced diabetes mellitus with hyperosmolarity with coma
+E091	0	Drug or chemical induced diabetes mellitus with ketoacidosis
+E0910	1	Drug or chemical induced diabetes mellitus with ketoacidosis without coma
+E0911	1	Drug or chemical induced diabetes mellitus with ketoacidosis with coma
+E092	0	Drug or chemical induced diabetes mellitus with kidney complications
+E0921	1	Drug or chemical induced diabetes mellitus with diabetic nephropathy
+E0922	1	Drug or chemical induced diabetes mellitus with diabetic chronic kidney disease
+E0929	1	Drug or chemical induced diabetes mellitus with other diabetic kidney complication
+E093	0	Drug or chemical induced diabetes mellitus with ophthalmic complications
+E0931	0	Drug or chemical induced diabetes mellitus with unspecified diabetic retinopathy
+E09311	1	Drug or chemical induced diabetes mellitus with unspecified diabetic retinopathy with macular edema
+E09319	1	Drug or chemical induced diabetes mellitus with unspecified diabetic retinopathy without macular edema
+E0932	0	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy
+E09321	0	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema
+E093211	1	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye
+E093212	1	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye
+E093213	1	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral
+E093219	1	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E09329	0	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema
+E093291	1	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye
+E093292	1	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye
+E093293	1	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral
+E093299	1	Drug or chemical induced diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E0933	0	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy
+E09331	0	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema
+E093311	1	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye
+E093312	1	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye
+E093313	1	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral
+E093319	1	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E09339	0	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema
+E093391	1	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye
+E093392	1	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye
+E093393	1	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral
+E093399	1	Drug or chemical induced diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E0934	0	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy
+E09341	0	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema
+E093411	1	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye
+E093412	1	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye
+E093413	1	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral
+E093419	1	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E09349	0	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema
+E093491	1	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye
+E093492	1	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye
+E093493	1	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral
+E093499	1	Drug or chemical induced diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E0935	0	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy
+E09351	0	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema
+E093511	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye
+E093512	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye
+E093513	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral
+E093519	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye
+E09352	0	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula
+E093521	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye
+E093522	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye
+E093523	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral
+E093529	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye
+E09353	0	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula
+E093531	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye
+E093532	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye
+E093533	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral
+E093539	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye
+E09354	0	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment
+E093541	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye
+E093542	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye
+E093543	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral
+E093549	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye
+E09355	0	Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy
+E093551	1	Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy, right eye
+E093552	1	Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy, left eye
+E093553	1	Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy, bilateral
+E093559	1	Drug or chemical induced diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye
+E09359	0	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema
+E093591	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye
+E093592	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye
+E093593	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral
+E093599	1	Drug or chemical induced diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye
+E0936	1	Drug or chemical induced diabetes mellitus with diabetic cataract
+E0937	0	Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment
+E0937X1	1	Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment, right eye
+E0937X2	1	Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment, left eye
+E0937X3	1	Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral
+E0937X9	1	Drug or chemical induced diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye
+E0939	1	Drug or chemical induced diabetes mellitus with other diabetic ophthalmic complication
+E094	0	Drug or chemical induced diabetes mellitus with neurological complications
+E0940	1	Drug or chemical induced diabetes mellitus with neurological complications with diabetic neuropathy, unspecified
+E0941	1	Drug or chemical induced diabetes mellitus with neurological complications with diabetic mononeuropathy
+E0942	1	Drug or chemical induced diabetes mellitus with neurological complications with diabetic polyneuropathy
+E0943	1	Drug or chemical induced diabetes mellitus with neurological complications with diabetic autonomic (poly)neuropathy
+E0944	1	Drug or chemical induced diabetes mellitus with neurological complications with diabetic amyotrophy
+E0949	1	Drug or chemical induced diabetes mellitus with neurological complications with other diabetic neurological complication
+E095	0	Drug or chemical induced diabetes mellitus with circulatory complications
+E0951	1	Drug or chemical induced diabetes mellitus with diabetic peripheral angiopathy without gangrene
+E0952	1	Drug or chemical induced diabetes mellitus with diabetic peripheral angiopathy with gangrene
+E0959	1	Drug or chemical induced diabetes mellitus with other circulatory complications
+E096	0	Drug or chemical induced diabetes mellitus with other specified complications
+E0961	0	Drug or chemical induced diabetes mellitus with diabetic arthropathy
+E09610	1	Drug or chemical induced diabetes mellitus with diabetic neuropathic arthropathy
+E09618	1	Drug or chemical induced diabetes mellitus with other diabetic arthropathy
+E0962	0	Drug or chemical induced diabetes mellitus with skin complications
+E09620	1	Drug or chemical induced diabetes mellitus with diabetic dermatitis
+E09621	1	Drug or chemical induced diabetes mellitus with foot ulcer
+E09622	1	Drug or chemical induced diabetes mellitus with other skin ulcer
+E09628	1	Drug or chemical induced diabetes mellitus with other skin complications
+E0963	0	Drug or chemical induced diabetes mellitus with oral complications
+E09630	1	Drug or chemical induced diabetes mellitus with periodontal disease
+E09638	1	Drug or chemical induced diabetes mellitus with other oral complications
+E0964	0	Drug or chemical induced diabetes mellitus with hypoglycemia
+E09641	1	Drug or chemical induced diabetes mellitus with hypoglycemia with coma
+E09649	1	Drug or chemical induced diabetes mellitus with hypoglycemia without coma
+E0965	1	Drug or chemical induced diabetes mellitus with hyperglycemia
+E0969	1	Drug or chemical induced diabetes mellitus with other specified complication
+E098	1	Drug or chemical induced diabetes mellitus with unspecified complications
+E099	1	Drug or chemical induced diabetes mellitus without complications
+E10	0	Type 1 diabetes mellitus
+E101	0	Type 1 diabetes mellitus with ketoacidosis
+E1010	1	Type 1 diabetes mellitus with ketoacidosis without coma
+E1011	1	Type 1 diabetes mellitus with ketoacidosis with coma
+E102	0	Type 1 diabetes mellitus with kidney complications
+E1021	1	Type 1 diabetes mellitus with diabetic nephropathy
+E1022	1	Type 1 diabetes mellitus with diabetic chronic kidney disease
+E1029	1	Type 1 diabetes mellitus with other diabetic kidney complication
+E103	0	Type 1 diabetes mellitus with ophthalmic complications
+E1031	0	Type 1 diabetes mellitus with unspecified diabetic retinopathy
+E10311	1	Type 1 diabetes mellitus with unspecified diabetic retinopathy with macular edema
+E10319	1	Type 1 diabetes mellitus with unspecified diabetic retinopathy without macular edema
+E1032	0	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy
+E10321	0	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema
+E103211	1	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye
+E103212	1	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye
+E103213	1	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral
+E103219	1	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E10329	0	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema
+E103291	1	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye
+E103292	1	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye
+E103293	1	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral
+E103299	1	Type 1 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1033	0	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy
+E10331	0	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema
+E103311	1	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye
+E103312	1	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye
+E103313	1	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral
+E103319	1	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E10339	0	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema
+E103391	1	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye
+E103392	1	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye
+E103393	1	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral
+E103399	1	Type 1 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1034	0	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy
+E10341	0	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema
+E103411	1	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye
+E103412	1	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye
+E103413	1	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral
+E103419	1	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E10349	0	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema
+E103491	1	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye
+E103492	1	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye
+E103493	1	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral
+E103499	1	Type 1 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1035	0	Type 1 diabetes mellitus with proliferative diabetic retinopathy
+E10351	0	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema
+E103511	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye
+E103512	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye
+E103513	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral
+E103519	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye
+E10352	0	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula
+E103521	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye
+E103522	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye
+E103523	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral
+E103529	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye
+E10353	0	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula
+E103531	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye
+E103532	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye
+E103533	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral
+E103539	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye
+E10354	0	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment
+E103541	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye
+E103542	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye
+E103543	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral
+E103549	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye
+E10355	0	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy
+E103551	1	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, right eye
+E103552	1	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, left eye
+E103553	1	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral
+E103559	1	Type 1 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye
+E10359	0	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema
+E103591	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye
+E103592	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye
+E103593	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral
+E103599	1	Type 1 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye
+E1036	1	Type 1 diabetes mellitus with diabetic cataract
+E1037	0	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment
+E1037X1	1	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye
+E1037X2	1	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye
+E1037X3	1	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral
+E1037X9	1	Type 1 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye
+E1039	1	Type 1 diabetes mellitus with other diabetic ophthalmic complication
+E104	0	Type 1 diabetes mellitus with neurological complications
+E1040	1	Type 1 diabetes mellitus with diabetic neuropathy, unspecified
+E1041	1	Type 1 diabetes mellitus with diabetic mononeuropathy
+E1042	1	Type 1 diabetes mellitus with diabetic polyneuropathy
+E1043	1	Type 1 diabetes mellitus with diabetic autonomic (poly)neuropathy
+E1044	1	Type 1 diabetes mellitus with diabetic amyotrophy
+E1049	1	Type 1 diabetes mellitus with other diabetic neurological complication
+E105	0	Type 1 diabetes mellitus with circulatory complications
+E1051	1	Type 1 diabetes mellitus with diabetic peripheral angiopathy without gangrene
+E1052	1	Type 1 diabetes mellitus with diabetic peripheral angiopathy with gangrene
+E1059	1	Type 1 diabetes mellitus with other circulatory complications
+E106	0	Type 1 diabetes mellitus with other specified complications
+E1061	0	Type 1 diabetes mellitus with diabetic arthropathy
+E10610	1	Type 1 diabetes mellitus with diabetic neuropathic arthropathy
+E10618	1	Type 1 diabetes mellitus with other diabetic arthropathy
+E1062	0	Type 1 diabetes mellitus with skin complications
+E10620	1	Type 1 diabetes mellitus with diabetic dermatitis
+E10621	1	Type 1 diabetes mellitus with foot ulcer
+E10622	1	Type 1 diabetes mellitus with other skin ulcer
+E10628	1	Type 1 diabetes mellitus with other skin complications
+E1063	0	Type 1 diabetes mellitus with oral complications
+E10630	1	Type 1 diabetes mellitus with periodontal disease
+E10638	1	Type 1 diabetes mellitus with other oral complications
+E1064	0	Type 1 diabetes mellitus with hypoglycemia
+E10641	1	Type 1 diabetes mellitus with hypoglycemia with coma
+E10649	1	Type 1 diabetes mellitus with hypoglycemia without coma
+E1065	1	Type 1 diabetes mellitus with hyperglycemia
+E1069	1	Type 1 diabetes mellitus with other specified complication
+E108	1	Type 1 diabetes mellitus with unspecified complications
+E109	1	Type 1 diabetes mellitus without complications
+E10A	0	Type 1 diabetes mellitus, presymptomatic
+E10A0	1	Type 1 diabetes mellitus, presymptomatic, unspecified
+E10A1	1	Type 1 diabetes mellitus, presymptomatic, Stage 1
+E10A2	1	Type 1 diabetes mellitus, presymptomatic, Stage 2
+E11	0	Type 2 diabetes mellitus
+E110	0	Type 2 diabetes mellitus with hyperosmolarity
+E1100	1	Type 2 diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+E1101	1	Type 2 diabetes mellitus with hyperosmolarity with coma
+E111	0	Type 2 diabetes mellitus with ketoacidosis
+E1110	1	Type 2 diabetes mellitus with ketoacidosis without coma
+E1111	1	Type 2 diabetes mellitus with ketoacidosis with coma
+E112	0	Type 2 diabetes mellitus with kidney complications
+E1121	1	Type 2 diabetes mellitus with diabetic nephropathy
+E1122	1	Type 2 diabetes mellitus with diabetic chronic kidney disease
+E1129	1	Type 2 diabetes mellitus with other diabetic kidney complication
+E113	0	Type 2 diabetes mellitus with ophthalmic complications
+E1131	0	Type 2 diabetes mellitus with unspecified diabetic retinopathy
+E11311	1	Type 2 diabetes mellitus with unspecified diabetic retinopathy with macular edema
+E11319	1	Type 2 diabetes mellitus with unspecified diabetic retinopathy without macular edema
+E1132	0	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy
+E11321	0	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema
+E113211	1	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye
+E113212	1	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye
+E113213	1	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral
+E113219	1	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E11329	0	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema
+E113291	1	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye
+E113292	1	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye
+E113293	1	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral
+E113299	1	Type 2 diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1133	0	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy
+E11331	0	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema
+E113311	1	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye
+E113312	1	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye
+E113313	1	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral
+E113319	1	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E11339	0	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema
+E113391	1	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye
+E113392	1	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye
+E113393	1	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral
+E113399	1	Type 2 diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1134	0	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy
+E11341	0	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema
+E113411	1	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye
+E113412	1	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye
+E113413	1	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral
+E113419	1	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E11349	0	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema
+E113491	1	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye
+E113492	1	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye
+E113493	1	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral
+E113499	1	Type 2 diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1135	0	Type 2 diabetes mellitus with proliferative diabetic retinopathy
+E11351	0	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema
+E113511	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye
+E113512	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye
+E113513	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral
+E113519	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye
+E11352	0	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula
+E113521	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye
+E113522	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye
+E113523	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral
+E113529	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye
+E11353	0	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula
+E113531	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye
+E113532	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye
+E113533	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral
+E113539	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye
+E11354	0	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment
+E113541	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye
+E113542	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye
+E113543	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral
+E113549	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye
+E11355	0	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy
+E113551	1	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, right eye
+E113552	1	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, left eye
+E113553	1	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, bilateral
+E113559	1	Type 2 diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye
+E11359	0	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema
+E113591	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye
+E113592	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye
+E113593	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral
+E113599	1	Type 2 diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye
+E1136	1	Type 2 diabetes mellitus with diabetic cataract
+E1137	0	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment
+E1137X1	1	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, right eye
+E1137X2	1	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, left eye
+E1137X3	1	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral
+E1137X9	1	Type 2 diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye
+E1139	1	Type 2 diabetes mellitus with other diabetic ophthalmic complication
+E114	0	Type 2 diabetes mellitus with neurological complications
+E1140	1	Type 2 diabetes mellitus with diabetic neuropathy, unspecified
+E1141	1	Type 2 diabetes mellitus with diabetic mononeuropathy
+E1142	1	Type 2 diabetes mellitus with diabetic polyneuropathy
+E1143	1	Type 2 diabetes mellitus with diabetic autonomic (poly)neuropathy
+E1144	1	Type 2 diabetes mellitus with diabetic amyotrophy
+E1149	1	Type 2 diabetes mellitus with other diabetic neurological complication
+E115	0	Type 2 diabetes mellitus with circulatory complications
+E1151	1	Type 2 diabetes mellitus with diabetic peripheral angiopathy without gangrene
+E1152	1	Type 2 diabetes mellitus with diabetic peripheral angiopathy with gangrene
+E1159	1	Type 2 diabetes mellitus with other circulatory complications
+E116	0	Type 2 diabetes mellitus with other specified complications
+E1161	0	Type 2 diabetes mellitus with diabetic arthropathy
+E11610	1	Type 2 diabetes mellitus with diabetic neuropathic arthropathy
+E11618	1	Type 2 diabetes mellitus with other diabetic arthropathy
+E1162	0	Type 2 diabetes mellitus with skin complications
+E11620	1	Type 2 diabetes mellitus with diabetic dermatitis
+E11621	1	Type 2 diabetes mellitus with foot ulcer
+E11622	1	Type 2 diabetes mellitus with other skin ulcer
+E11628	1	Type 2 diabetes mellitus with other skin complications
+E1163	0	Type 2 diabetes mellitus with oral complications
+E11630	1	Type 2 diabetes mellitus with periodontal disease
+E11638	1	Type 2 diabetes mellitus with other oral complications
+E1164	0	Type 2 diabetes mellitus with hypoglycemia
+E11641	1	Type 2 diabetes mellitus with hypoglycemia with coma
+E11649	1	Type 2 diabetes mellitus with hypoglycemia without coma
+E1165	1	Type 2 diabetes mellitus with hyperglycemia
+E1169	1	Type 2 diabetes mellitus with other specified complication
+E118	1	Type 2 diabetes mellitus with unspecified complications
+E119	1	Type 2 diabetes mellitus without complications
+E11A	1	Type 2 diabetes mellitus without complications in remission
+E13	0	Other specified diabetes mellitus
+E130	0	Other specified diabetes mellitus with hyperosmolarity
+E1300	1	Other specified diabetes mellitus with hyperosmolarity without nonketotic hyperglycemic-hyperosmolar coma (NKHHC)
+E1301	1	Other specified diabetes mellitus with hyperosmolarity with coma
+E131	0	Other specified diabetes mellitus with ketoacidosis
+E1310	1	Other specified diabetes mellitus with ketoacidosis without coma
+E1311	1	Other specified diabetes mellitus with ketoacidosis with coma
+E132	0	Other specified diabetes mellitus with kidney complications
+E1321	1	Other specified diabetes mellitus with diabetic nephropathy
+E1322	1	Other specified diabetes mellitus with diabetic chronic kidney disease
+E1329	1	Other specified diabetes mellitus with other diabetic kidney complication
+E133	0	Other specified diabetes mellitus with ophthalmic complications
+E1331	0	Other specified diabetes mellitus with unspecified diabetic retinopathy
+E13311	1	Other specified diabetes mellitus with unspecified diabetic retinopathy with macular edema
+E13319	1	Other specified diabetes mellitus with unspecified diabetic retinopathy without macular edema
+E1332	0	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy
+E13321	0	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema
+E133211	1	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, right eye
+E133212	1	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, left eye
+E133213	1	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, bilateral
+E133219	1	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E13329	0	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema
+E133291	1	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, right eye
+E133292	1	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, left eye
+E133293	1	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, bilateral
+E133299	1	Other specified diabetes mellitus with mild nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1333	0	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy
+E13331	0	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema
+E133311	1	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, right eye
+E133312	1	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, left eye
+E133313	1	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, bilateral
+E133319	1	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E13339	0	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema
+E133391	1	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, right eye
+E133392	1	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, left eye
+E133393	1	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, bilateral
+E133399	1	Other specified diabetes mellitus with moderate nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1334	0	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy
+E13341	0	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema
+E133411	1	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, right eye
+E133412	1	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, left eye
+E133413	1	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, bilateral
+E133419	1	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy with macular edema, unspecified eye
+E13349	0	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema
+E133491	1	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, right eye
+E133492	1	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, left eye
+E133493	1	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, bilateral
+E133499	1	Other specified diabetes mellitus with severe nonproliferative diabetic retinopathy without macular edema, unspecified eye
+E1335	0	Other specified diabetes mellitus with proliferative diabetic retinopathy
+E13351	0	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema
+E133511	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, right eye
+E133512	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, left eye
+E133513	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, bilateral
+E133519	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with macular edema, unspecified eye
+E13352	0	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula
+E133521	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, right eye
+E133522	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, left eye
+E133523	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, bilateral
+E133529	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment involving the macula, unspecified eye
+E13353	0	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula
+E133531	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, right eye
+E133532	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, left eye
+E133533	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, bilateral
+E133539	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with traction retinal detachment not involving the macula, unspecified eye
+E13354	0	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment
+E133541	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, right eye
+E133542	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, left eye
+E133543	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, bilateral
+E133549	1	Other specified diabetes mellitus with proliferative diabetic retinopathy with combined traction retinal detachment and rhegmatogenous retinal detachment, unspecified eye
+E13355	0	Other specified diabetes mellitus with stable proliferative diabetic retinopathy
+E133551	1	Other specified diabetes mellitus with stable proliferative diabetic retinopathy, right eye
+E133552	1	Other specified diabetes mellitus with stable proliferative diabetic retinopathy, left eye
+E133553	1	Other specified diabetes mellitus with stable proliferative diabetic retinopathy, bilateral
+E133559	1	Other specified diabetes mellitus with stable proliferative diabetic retinopathy, unspecified eye
+E13359	0	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema
+E133591	1	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, right eye
+E133592	1	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, left eye
+E133593	1	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, bilateral
+E133599	1	Other specified diabetes mellitus with proliferative diabetic retinopathy without macular edema, unspecified eye
+E1336	1	Other specified diabetes mellitus with diabetic cataract
+E1337	0	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment
+E1337X1	1	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, right eye
+E1337X2	1	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, left eye
+E1337X3	1	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, bilateral
+E1337X9	1	Other specified diabetes mellitus with diabetic macular edema, resolved following treatment, unspecified eye
+E1339	1	Other specified diabetes mellitus with other diabetic ophthalmic complication
+E134	0	Other specified diabetes mellitus with neurological complications
+E1340	1	Other specified diabetes mellitus with diabetic neuropathy, unspecified
+E1341	1	Other specified diabetes mellitus with diabetic mononeuropathy
+E1342	1	Other specified diabetes mellitus with diabetic polyneuropathy
+E1343	1	Other specified diabetes mellitus with diabetic autonomic (poly)neuropathy
+E1344	1	Other specified diabetes mellitus with diabetic amyotrophy
+E1349	1	Other specified diabetes mellitus with other diabetic neurological complication
+E135	0	Other specified diabetes mellitus with circulatory complications
+E1351	1	Other specified diabetes mellitus with diabetic peripheral angiopathy without gangrene
+E1352	1	Other specified diabetes mellitus with diabetic peripheral angiopathy with gangrene
+E1359	1	Other specified diabetes mellitus with other circulatory complications
+E136	0	Other specified diabetes mellitus with other specified complications
+E1361	0	Other specified diabetes mellitus with diabetic arthropathy
+E13610	1	Other specified diabetes mellitus with diabetic neuropathic arthropathy
+E13618	1	Other specified diabetes mellitus with other diabetic arthropathy
+E1362	0	Other specified diabetes mellitus with skin complications
+E13620	1	Other specified diabetes mellitus with diabetic dermatitis
+E13621	1	Other specified diabetes mellitus with foot ulcer
+E13622	1	Other specified diabetes mellitus with other skin ulcer
+E13628	1	Other specified diabetes mellitus with other skin complications
+E1363	0	Other specified diabetes mellitus with oral complications
+E13630	1	Other specified diabetes mellitus with periodontal disease
+E13638	1	Other specified diabetes mellitus with other oral complications
+E1364	0	Other specified diabetes mellitus with hypoglycemia
+E13641	1	Other specified diabetes mellitus with hypoglycemia with coma
+E13649	1	Other specified diabetes mellitus with hypoglycemia without coma
+E1365	1	Other specified diabetes mellitus with hyperglycemia
+E1369	1	Other specified diabetes mellitus with other specified complication
+E138	1	Other specified diabetes mellitus with unspecified complications
+E139	1	Other specified diabetes mellitus without complications
+E15	1	Nondiabetic hypoglycemic coma
+E16	0	Other disorders of pancreatic internal secretion
+E160	1	Drug-induced hypoglycemia without coma
+E161	1	Other hypoglycemia
+E162	1	Hypoglycemia, unspecified
+E163	1	Increased secretion of glucagon
+E164	1	Increased secretion of gastrin
+E168	1	Other specified disorders of pancreatic internal secretion
+E169	1	Disorder of pancreatic internal secretion, unspecified
+E16A	0	Hypoglycemia level
+E16A1	1	Hypoglycemia level 1
+E16A2	1	Hypoglycemia level 2
+E16A3	1	Hypoglycemia level 3
+E20	0	Hypoparathyroidism
+E200	1	Idiopathic hypoparathyroidism
+E201	1	Pseudohypoparathyroidism
+E208	0	Other hypoparathyroidism
+E2081	0	Hypoparathyroidism due to impaired parathyroid hormone secretion
+E20810	1	Autosomal dominant hypocalcemia
+E20811	1	Secondary hypoparathyroidism in diseases classified elsewhere
+E20812	1	Autoimmune hypoparathyroidism
+E20818	1	Other specified hypoparathyroidism due to impaired parathyroid hormone secretion
+E20819	1	Hypoparathyroidism due to impaired parathyroid hormone secretion, unspecified
+E2089	1	Other specified hypoparathyroidism
+E209	1	Hypoparathyroidism, unspecified
+E21	0	Hyperparathyroidism and other disorders of parathyroid gland
+E210	1	Primary hyperparathyroidism
+E211	1	Secondary hyperparathyroidism, not elsewhere classified
+E212	1	Other hyperparathyroidism
+E213	1	Hyperparathyroidism, unspecified
+E214	1	Other specified disorders of parathyroid gland
+E215	1	Disorder of parathyroid gland, unspecified
+E22	0	Hyperfunction of pituitary gland
+E220	1	Acromegaly and pituitary gigantism
+E221	1	Hyperprolactinemia
+E222	1	Syndrome of inappropriate secretion of antidiuretic hormone
+E228	1	Other hyperfunction of pituitary gland
+E229	1	Hyperfunction of pituitary gland, unspecified
+E23	0	Hypofunction and other disorders of the pituitary gland
+E230	1	Hypopituitarism
+E231	1	Drug-induced hypopituitarism
+E232	1	Diabetes insipidus
+E233	1	Hypothalamic dysfunction, not elsewhere classified
+E236	1	Other disorders of pituitary gland
+E237	1	Disorder of pituitary gland, unspecified
+E24	0	Cushing's syndrome
+E240	1	Pituitary-dependent Cushing's disease
+E241	1	Nelson's syndrome
+E242	1	Drug-induced Cushing's syndrome
+E243	1	Ectopic ACTH syndrome
+E244	1	Alcohol-induced pseudo-Cushing's syndrome
+E248	1	Other Cushing's syndrome
+E249	1	Cushing's syndrome, unspecified
+E25	0	Adrenogenital disorders
+E250	1	Congenital adrenogenital disorders associated with enzyme deficiency
+E258	1	Other adrenogenital disorders
+E259	1	Adrenogenital disorder, unspecified
+E26	0	Hyperaldosteronism
+E260	0	Primary hyperaldosteronism
+E2601	1	Conn's syndrome
+E2602	1	Glucocorticoid-remediable aldosteronism
+E2609	1	Other primary hyperaldosteronism
+E261	1	Secondary hyperaldosteronism
+E268	0	Other hyperaldosteronism
+E2681	1	Bartter's syndrome
+E2689	1	Other hyperaldosteronism
+E269	1	Hyperaldosteronism, unspecified
+E27	0	Other disorders of adrenal gland
+E270	1	Other adrenocortical overactivity
+E271	1	Primary adrenocortical insufficiency
+E272	1	Addisonian crisis
+E273	1	Drug-induced adrenocortical insufficiency
+E274	0	Other and unspecified adrenocortical insufficiency
+E2740	1	Unspecified adrenocortical insufficiency
+E2749	1	Other adrenocortical insufficiency
+E275	1	Adrenomedullary hyperfunction
+E278	1	Other specified disorders of adrenal gland
+E279	1	Disorder of adrenal gland, unspecified
+E28	0	Ovarian dysfunction
+E280	1	Estrogen excess
+E281	1	Androgen excess
+E282	1	Polycystic ovarian syndrome
+E283	0	Primary ovarian failure
+E2831	0	Premature menopause
+E28310	1	Symptomatic premature menopause
+E28319	1	Asymptomatic premature menopause
+E2839	1	Other primary ovarian failure
+E288	1	Other ovarian dysfunction
+E289	1	Ovarian dysfunction, unspecified
+E29	0	Testicular dysfunction
+E290	1	Testicular hyperfunction
+E291	1	Testicular hypofunction
+E298	1	Other testicular dysfunction
+E299	1	Testicular dysfunction, unspecified
+E30	0	Disorders of puberty, not elsewhere classified
+E300	1	Delayed puberty
+E301	1	Precocious puberty
+E308	1	Other disorders of puberty
+E309	1	Disorder of puberty, unspecified
+E31	0	Polyglandular dysfunction
+E310	1	Autoimmune polyglandular failure
+E311	1	Polyglandular hyperfunction
+E312	0	Multiple endocrine neoplasia [MEN] syndromes
+E3120	1	Multiple endocrine neoplasia [MEN] syndrome, unspecified
+E3121	1	Multiple endocrine neoplasia [MEN] type I
+E3122	1	Multiple endocrine neoplasia [MEN] type IIA
+E3123	1	Multiple endocrine neoplasia [MEN] type IIB
+E318	1	Other polyglandular dysfunction
+E319	1	Polyglandular dysfunction, unspecified
+E32	0	Diseases of thymus
+E320	1	Persistent hyperplasia of thymus
+E321	1	Abscess of thymus
+E328	1	Other diseases of thymus
+E329	1	Disease of thymus, unspecified
+E34	0	Other endocrine disorders
+E340	0	Carcinoid syndrome
+E3400	1	Carcinoid syndrome, unspecified
+E3401	1	Carcinoid heart syndrome
+E3409	1	Other carcinoid syndrome
+E341	1	Other hypersecretion of intestinal hormones
+E342	1	Ectopic hormone secretion, not elsewhere classified
+E343	0	Short stature due to endocrine disorder
+E3430	1	Short stature due to endocrine disorder, unspecified
+E3431	1	Constitutional short stature
+E3432	0	Genetic causes of short stature
+E34321	1	Primary insulin-like growth factor-1 (IGF-1) deficiency
+E34322	1	Insulin-like growth factor-1 (IGF-1) resistance
+E34328	1	Other genetic causes of short stature
+E34329	1	Unspecified genetic causes of short stature
+E3439	1	Other short stature due to endocrine disorder
+E344	1	Constitutional tall stature
+E345	0	Androgen insensitivity syndrome
+E3450	1	Androgen insensitivity syndrome, unspecified
+E3451	1	Complete androgen insensitivity syndrome
+E3452	1	Partial androgen insensitivity syndrome
+E348	1	Other specified endocrine disorders
+E349	1	Endocrine disorder, unspecified
+E35	1	Disorders of endocrine glands in diseases classified elsewhere
+E36	0	Intraoperative complications of endocrine system
+E360	0	Intraoperative hemorrhage and hematoma of an endocrine system organ or structure complicating a procedure
+E3601	1	Intraoperative hemorrhage and hematoma of an endocrine system organ or structure complicating an endocrine system procedure
+E3602	1	Intraoperative hemorrhage and hematoma of an endocrine system organ or structure complicating other procedure
+E361	0	Accidental puncture and laceration of an endocrine system organ or structure during a procedure
+E3611	1	Accidental puncture and laceration of an endocrine system organ or structure during an endocrine system procedure
+E3612	1	Accidental puncture and laceration of an endocrine system organ or structure during other procedure
+E368	1	Other intraoperative complications of endocrine system
+E40	1	Kwashiorkor
+E41	1	Nutritional marasmus
+E42	1	Marasmic kwashiorkor
+E43	1	Unspecified severe protein-calorie malnutrition
+E44	0	Protein-calorie malnutrition of moderate and mild degree
+E440	1	Moderate protein-calorie malnutrition
+E441	1	Mild protein-calorie malnutrition
+E45	1	Retarded development following protein-calorie malnutrition
+E46	1	Unspecified protein-calorie malnutrition
+E50	0	Vitamin A deficiency
+E500	1	Vitamin A deficiency with conjunctival xerosis
+E501	1	Vitamin A deficiency with Bitot's spot and conjunctival xerosis
+E502	1	Vitamin A deficiency with corneal xerosis
+E503	1	Vitamin A deficiency with corneal ulceration and xerosis
+E504	1	Vitamin A deficiency with keratomalacia
+E505	1	Vitamin A deficiency with night blindness
+E506	1	Vitamin A deficiency with xerophthalmic scars of cornea
+E507	1	Other ocular manifestations of vitamin A deficiency
+E508	1	Other manifestations of vitamin A deficiency
+E509	1	Vitamin A deficiency, unspecified
+E51	0	Thiamine deficiency
+E511	0	Beriberi
+E5111	1	Dry beriberi
+E5112	1	Wet beriberi
+E512	1	Wernicke's encephalopathy
+E518	1	Other manifestations of thiamine deficiency
+E519	1	Thiamine deficiency, unspecified
+E52	1	Niacin deficiency [pellagra]
+E53	0	Deficiency of other B group vitamins
+E530	1	Riboflavin deficiency
+E531	1	Pyridoxine deficiency
+E538	1	Deficiency of other specified B group vitamins
+E539	1	Vitamin B deficiency, unspecified
+E54	1	Ascorbic acid deficiency
+E55	0	Vitamin D deficiency
+E550	1	Rickets, active
+E559	1	Vitamin D deficiency, unspecified
+E56	0	Other vitamin deficiencies
+E560	1	Deficiency of vitamin E
+E561	1	Deficiency of vitamin K
+E568	1	Deficiency of other vitamins
+E569	1	Vitamin deficiency, unspecified
+E58	1	Dietary calcium deficiency
+E59	1	Dietary selenium deficiency
+E60	1	Dietary zinc deficiency
+E61	0	Deficiency of other nutrient elements
+E610	1	Copper deficiency
+E611	1	Iron deficiency
+E612	1	Magnesium deficiency
+E613	1	Manganese deficiency
+E614	1	Chromium deficiency
+E615	1	Molybdenum deficiency
+E616	1	Vanadium deficiency
+E617	1	Deficiency of multiple nutrient elements
+E618	1	Deficiency of other specified nutrient elements
+E619	1	Deficiency of nutrient element, unspecified
+E63	0	Other nutritional deficiencies
+E630	1	Essential fatty acid [EFA] deficiency
+E631	1	Imbalance of constituents of food intake
+E638	1	Other specified nutritional deficiencies
+E639	1	Nutritional deficiency, unspecified
+E64	0	Sequelae of malnutrition and other nutritional deficiencies
+E640	1	Sequelae of protein-calorie malnutrition
+E641	1	Sequelae of vitamin A deficiency
+E642	1	Sequelae of vitamin C deficiency
+E643	1	Sequelae of rickets
+E648	1	Sequelae of other nutritional deficiencies
+E649	1	Sequelae of unspecified nutritional deficiency
+E65	1	Localized adiposity
+E66	0	Overweight and obesity
+E660	0	Obesity due to excess calories
+E6601	1	Morbid (severe) obesity due to excess calories
+E6609	1	Other obesity due to excess calories
+E661	1	Drug-induced obesity
+E662	1	Morbid (severe) obesity with alveolar hypoventilation
+E663	1	Overweight
+E668	0	Other obesity
+E6681	0	Obesity class
+E66811	1	Obesity, class 1
+E66812	1	Obesity, class 2
+E66813	1	Obesity, class 3
+E6689	1	Other obesity not elsewhere classified
+E669	1	Obesity, unspecified
+E67	0	Other hyperalimentation
+E670	1	Hypervitaminosis A
+E671	1	Hypercarotenemia
+E672	1	Megavitamin-B6 syndrome
+E673	1	Hypervitaminosis D
+E678	1	Other specified hyperalimentation
+E68	1	Sequelae of hyperalimentation
+E70	0	Disorders of aromatic amino-acid metabolism
+E700	1	Classical phenylketonuria
+E701	1	Other hyperphenylalaninemias
+E702	0	Disorders of tyrosine metabolism
+E7020	1	Disorder of tyrosine metabolism, unspecified
+E7021	1	Tyrosinemia
+E7029	1	Other disorders of tyrosine metabolism
+E703	0	Albinism
+E7030	1	Albinism, unspecified
+E7031	0	Ocular albinism
+E70310	1	X-linked ocular albinism
+E70311	1	Autosomal recessive ocular albinism
+E70318	1	Other ocular albinism
+E70319	1	Ocular albinism, unspecified
+E7032	0	Oculocutaneous albinism
+E70320	1	Tyrosinase negative oculocutaneous albinism
+E70321	1	Tyrosinase positive oculocutaneous albinism
+E70328	1	Other oculocutaneous albinism
+E70329	1	Oculocutaneous albinism, unspecified
+E7033	0	Albinism with hematologic abnormality
+E70330	1	Chediak-Higashi syndrome
+E70331	1	Hermansky-Pudlak syndrome
+E70338	1	Other albinism with hematologic abnormality
+E70339	1	Albinism with hematologic abnormality, unspecified
+E7039	1	Other specified albinism
+E704	0	Disorders of histidine metabolism
+E7040	1	Disorders of histidine metabolism, unspecified
+E7041	1	Histidinemia
+E7049	1	Other disorders of histidine metabolism
+E705	1	Disorders of tryptophan metabolism
+E708	0	Other disorders of aromatic amino-acid metabolism
+E7081	1	Aromatic L-amino acid decarboxylase deficiency
+E7089	1	Other disorders of aromatic amino-acid metabolism
+E709	1	Disorder of aromatic amino-acid metabolism, unspecified
+E71	0	Disorders of branched-chain amino-acid metabolism and fatty-acid metabolism
+E710	1	Maple-syrup-urine disease
+E711	0	Other disorders of branched-chain amino-acid metabolism
+E7111	0	Branched-chain organic acidurias
+E71110	1	Isovaleric acidemia
+E71111	1	3-methylglutaconic aciduria
+E71118	1	Other branched-chain organic acidurias
+E7112	0	Disorders of propionate metabolism
+E71120	1	Methylmalonic acidemia
+E71121	1	Propionic acidemia
+E71128	1	Other disorders of propionate metabolism
+E7119	1	Other disorders of branched-chain amino-acid metabolism
+E712	1	Disorder of branched-chain amino-acid metabolism, unspecified
+E713	0	Disorders of fatty-acid metabolism
+E7130	1	Disorder of fatty-acid metabolism, unspecified
+E7131	0	Disorders of fatty-acid oxidation
+E71310	1	Long chain/very long chain acyl CoA dehydrogenase deficiency
+E71311	1	Medium chain acyl CoA dehydrogenase deficiency
+E71312	1	Short chain acyl CoA dehydrogenase deficiency
+E71313	1	Glutaric aciduria type II
+E71314	1	Muscle carnitine palmitoyltransferase deficiency
+E71318	1	Other disorders of fatty-acid oxidation
+E7132	1	Disorders of ketone metabolism
+E7139	1	Other disorders of fatty-acid metabolism
+E714	0	Disorders of carnitine metabolism
+E7140	1	Disorder of carnitine metabolism, unspecified
+E7141	1	Primary carnitine deficiency
+E7142	1	Carnitine deficiency due to inborn errors of metabolism
+E7143	1	Iatrogenic carnitine deficiency
+E7144	0	Other secondary carnitine deficiency
+E71440	1	Ruvalcaba-Myhre-Smith syndrome
+E71448	1	Other secondary carnitine deficiency
+E715	0	Peroxisomal disorders
+E7150	1	Peroxisomal disorder, unspecified
+E7151	0	Disorders of peroxisome biogenesis
+E71510	1	Zellweger syndrome
+E71511	1	Neonatal adrenoleukodystrophy
+E71518	1	Other disorders of peroxisome biogenesis
+E7152	0	X-linked adrenoleukodystrophy
+E71520	1	Childhood cerebral X-linked adrenoleukodystrophy
+E71521	1	Adolescent X-linked adrenoleukodystrophy
+E71522	1	Adrenomyeloneuropathy
+E71528	1	Other X-linked adrenoleukodystrophy
+E71529	1	X-linked adrenoleukodystrophy, unspecified type
+E7153	1	Other group 2 peroxisomal disorders
+E7154	0	Other peroxisomal disorders
+E71540	1	Rhizomelic chondrodysplasia punctata
+E71541	1	Zellweger-like syndrome
+E71542	1	Other group 3 peroxisomal disorders
+E71548	1	Other peroxisomal disorders
+E72	0	Other disorders of amino-acid metabolism
+E720	0	Disorders of amino-acid transport
+E7200	1	Disorders of amino-acid transport, unspecified
+E7201	1	Cystinuria
+E7202	1	Hartnup's disease
+E7203	1	Lowe's syndrome
+E7204	1	Cystinosis
+E7209	1	Other disorders of amino-acid transport
+E721	0	Disorders of sulfur-bearing amino-acid metabolism
+E7210	1	Disorders of sulfur-bearing amino-acid metabolism, unspecified
+E7211	1	Homocystinuria
+E7212	1	Methylenetetrahydrofolate reductase deficiency
+E7219	1	Other disorders of sulfur-bearing amino-acid metabolism
+E722	0	Disorders of urea cycle metabolism
+E7220	1	Disorder of urea cycle metabolism, unspecified
+E7221	1	Argininemia
+E7222	1	Arginosuccinic aciduria
+E7223	1	Citrullinemia
+E7229	1	Other disorders of urea cycle metabolism
+E723	1	Disorders of lysine and hydroxylysine metabolism
+E724	1	Disorders of ornithine metabolism
+E725	0	Disorders of glycine metabolism
+E7250	1	Disorder of glycine metabolism, unspecified
+E7251	1	Non-ketotic hyperglycinemia
+E7252	1	Trimethylaminuria
+E7253	0	Primary hyperoxaluria
+E72530	1	Primary hyperoxaluria, type 1
+E72538	1	Other specified primary hyperoxaluria
+E72539	1	Primary hyperoxaluria, unspecified
+E7254	0	Secondary hyperoxaluria
+E72540	1	Dietary hyperoxaluria
+E72541	1	Enteric hyperoxaluria
+E72548	1	Other secondary hyperoxaluria
+E72549	1	Secondary hyperoxaluria, unspecified
+E7259	1	Other disorders of glycine metabolism
+E728	0	Other specified disorders of amino-acid metabolism
+E7281	1	Disorders of gamma aminobutyric acid metabolism
+E7289	1	Other specified disorders of amino-acid metabolism
+E729	1	Disorder of amino-acid metabolism, unspecified
+E73	0	Lactose intolerance
+E730	1	Congenital lactase deficiency
+E731	1	Secondary lactase deficiency
+E738	1	Other lactose intolerance
+E739	1	Lactose intolerance, unspecified
+E74	0	Other disorders of carbohydrate metabolism
+E740	0	Glycogen storage disease
+E7400	1	Glycogen storage disease, unspecified
+E7401	1	von Gierke disease
+E7402	1	Pompe disease
+E7403	1	Cori disease
+E7404	1	McArdle disease
+E7405	1	Lysosome-associated membrane protein 2 [LAMP2] deficiency
+E7409	1	Other glycogen storage disease
+E741	0	Disorders of fructose metabolism
+E7410	1	Disorder of fructose metabolism, unspecified
+E7411	1	Essential fructosuria
+E7412	1	Hereditary fructose intolerance
+E7419	1	Other disorders of fructose metabolism
+E742	0	Disorders of galactose metabolism
+E7420	1	Disorders of galactose metabolism, unspecified
+E7421	1	Galactosemia
+E7429	1	Other disorders of galactose metabolism
+E743	0	Other disorders of intestinal carbohydrate absorption
+E7431	1	Sucrase-isomaltase deficiency
+E7439	1	Other disorders of intestinal carbohydrate absorption
+E744	1	Disorders of pyruvate metabolism and gluconeogenesis
+E748	0	Other specified disorders of carbohydrate metabolism
+E7481	0	Disorders of glucose transport, not elsewhere classified
+E74810	1	Glucose transporter protein type 1 deficiency
+E74818	1	Other disorders of glucose transport
+E74819	1	Disorders of glucose transport, unspecified
+E7482	0	Disorders of citrate metabolism
+E74820	1	SLC13A5 Citrate Transporter Disorder
+E74829	1	Other disorders of citrate metabolism
+E7489	1	Other specified disorders of carbohydrate metabolism
+E749	1	Disorder of carbohydrate metabolism, unspecified
+E75	0	Disorders of sphingolipid metabolism and other lipid storage disorders
+E750	0	GM2 gangliosidosis
+E7500	1	GM2 gangliosidosis, unspecified
+E7501	1	Sandhoff disease
+E7502	1	Tay-Sachs disease
+E7509	1	Other GM2 gangliosidosis
+E751	0	Other and unspecified gangliosidosis
+E7510	1	Unspecified gangliosidosis
+E7511	1	Mucolipidosis IV
+E7519	1	Other gangliosidosis
+E752	0	Other sphingolipidosis
+E7521	1	Fabry (-Anderson) disease
+E7522	1	Gaucher disease
+E7523	1	Krabbe disease
+E7524	0	Niemann-Pick disease
+E75240	1	Niemann-Pick disease type A
+E75241	1	Niemann-Pick disease type B
+E75242	1	Niemann-Pick disease type C
+E75243	1	Niemann-Pick disease type D
+E75244	1	Niemann-Pick disease type A/B
+E75248	1	Other Niemann-Pick disease
+E75249	1	Niemann-Pick disease, unspecified
+E7525	1	Metachromatic leukodystrophy
+E7526	1	Sulfatase deficiency
+E7527	1	Pelizaeus-Merzbacher disease
+E7528	1	Canavan disease
+E7529	1	Other sphingolipidosis
+E753	1	Sphingolipidosis, unspecified
+E754	1	Neuronal ceroid lipofuscinosis
+E755	1	Other lipid storage disorders
+E756	1	Lipid storage disorder, unspecified
+E76	0	Disorders of glycosaminoglycan metabolism
+E760	0	Mucopolysaccharidosis, type I
+E7601	1	Hurler's syndrome
+E7602	1	Hurler-Scheie syndrome
+E7603	1	Scheie's syndrome
+E761	1	Mucopolysaccharidosis, type II
+E762	0	Other mucopolysaccharidoses
+E7621	0	Morquio mucopolysaccharidoses
+E76210	1	Morquio A mucopolysaccharidoses
+E76211	1	Morquio B mucopolysaccharidoses
+E76219	1	Morquio mucopolysaccharidoses, unspecified
+E7622	1	Sanfilippo mucopolysaccharidoses
+E7629	1	Other mucopolysaccharidoses
+E763	1	Mucopolysaccharidosis, unspecified
+E768	1	Other disorders of glucosaminoglycan metabolism
+E769	1	Glucosaminoglycan metabolism disorder, unspecified
+E77	0	Disorders of glycoprotein metabolism
+E770	1	Defects in post-translational modification of lysosomal enzymes
+E771	1	Defects in glycoprotein degradation
+E778	1	Other disorders of glycoprotein metabolism
+E779	1	Disorder of glycoprotein metabolism, unspecified
+E78	0	Disorders of lipoprotein metabolism and other lipidemias
+E780	0	Pure hypercholesterolemia
+E7800	1	Pure hypercholesterolemia, unspecified
+E7801	0	Familial hypercholesterolemia
+E78010	1	Homozygous familial hypercholesterolemia [HoFH]
+E78011	1	Heterozygous familial hypercholesterolemia [HeFH]
+E78019	1	Familial hypercholesterolemia, unspecified
+E781	1	Pure hyperglyceridemia
+E782	1	Mixed hyperlipidemia
+E783	1	Hyperchylomicronemia
+E784	0	Other hyperlipidemia
+E7841	1	Elevated Lipoprotein(a)
+E7849	1	Other hyperlipidemia
+E785	1	Hyperlipidemia, unspecified
+E786	1	Lipoprotein deficiency
+E787	0	Disorders of bile acid and cholesterol metabolism
+E7870	1	Disorder of bile acid and cholesterol metabolism, unspecified
+E7871	1	Barth syndrome
+E7872	1	Smith-Lemli-Opitz syndrome
+E7879	1	Other disorders of bile acid and cholesterol metabolism
+E788	0	Other disorders of lipoprotein metabolism
+E7881	1	Lipoid dermatoarthritis
+E7889	1	Other lipoprotein metabolism disorders
+E789	1	Disorder of lipoprotein metabolism, unspecified
+E79	0	Disorders of purine and pyrimidine metabolism
+E790	1	Hyperuricemia without signs of inflammatory arthritis and tophaceous disease
+E791	1	Lesch-Nyhan syndrome
+E792	1	Myoadenylate deaminase deficiency
+E798	0	Other disorders of purine and pyrimidine metabolism
+E7981	1	Aicardi-Goutieres syndrome
+E7982	1	Hereditary xanthinuria
+E7989	1	Other specified disorders of purine and pyrimidine metabolism
+E799	1	Disorder of purine and pyrimidine metabolism, unspecified
+E80	0	Disorders of porphyrin and bilirubin metabolism
+E800	1	Hereditary erythropoietic porphyria
+E801	1	Porphyria cutanea tarda
+E802	0	Other and unspecified porphyria
+E8020	1	Unspecified porphyria
+E8021	1	Acute intermittent (hepatic) porphyria
+E8029	1	Other porphyria
+E803	1	Defects of catalase and peroxidase
+E804	1	Gilbert syndrome
+E805	1	Crigler-Najjar syndrome
+E806	1	Other disorders of bilirubin metabolism
+E807	1	Disorder of bilirubin metabolism, unspecified
+E83	0	Disorders of mineral metabolism
+E830	0	Disorders of copper metabolism
+E8300	1	Disorder of copper metabolism, unspecified
+E8301	1	Wilson's disease
+E8309	1	Other disorders of copper metabolism
+E831	0	Disorders of iron metabolism
+E8310	1	Disorder of iron metabolism, unspecified
+E8311	0	Hemochromatosis
+E83110	1	Hereditary hemochromatosis
+E83111	1	Hemochromatosis due to repeated red blood cell transfusions
+E83118	1	Other hemochromatosis
+E83119	1	Hemochromatosis, unspecified
+E8319	1	Other disorders of iron metabolism
+E832	1	Disorders of zinc metabolism
+E833	0	Disorders of phosphorus metabolism and phosphatases
+E8330	1	Disorder of phosphorus metabolism, unspecified
+E8331	1	Familial hypophosphatemia
+E8332	1	Hereditary vitamin D-dependent rickets (type 1) (type 2)
+E8339	1	Other disorders of phosphorus metabolism
+E834	0	Disorders of magnesium metabolism
+E8340	1	Disorders of magnesium metabolism, unspecified
+E8341	1	Hypermagnesemia
+E8342	1	Hypomagnesemia
+E8349	1	Other disorders of magnesium metabolism
+E835	0	Disorders of calcium metabolism
+E8350	1	Unspecified disorder of calcium metabolism
+E8351	1	Hypocalcemia
+E8352	1	Hypercalcemia
+E8359	1	Other disorders of calcium metabolism
+E838	0	Other disorders of mineral metabolism
+E8381	1	Hungry bone syndrome
+E8382	0	Disorders of pyrophosphate metabolism
+E83820	1	Generalized arterial calcification of infancy with unspecified genetic causality
+E83821	1	ENPP1 deficiency causing generalized arterial calcification of infancy
+E83822	1	ENPP1 deficiency causing autosomal recessive hypophosphatemic rickets type 2
+E83823	1	ABCC6 deficiency causing generalized arterial calcification of infancy
+E83824	1	ABCC6 deficiency causing pseudoxanthoma elasticum
+E83825	1	CD73 deficiency causing arterial calcification
+E8389	1	Other disorders of mineral metabolism
+E839	1	Disorder of mineral metabolism, unspecified
+E84	0	Cystic fibrosis
+E840	1	Cystic fibrosis with pulmonary manifestations
+E841	0	Cystic fibrosis with intestinal manifestations
+E8411	1	Meconium ileus in cystic fibrosis
+E8419	1	Cystic fibrosis with other intestinal manifestations
+E848	1	Cystic fibrosis with other manifestations
+E849	1	Cystic fibrosis, unspecified
+E85	0	Amyloidosis
+E850	1	Non-neuropathic heredofamilial amyloidosis
+E851	1	Neuropathic heredofamilial amyloidosis
+E852	1	Heredofamilial amyloidosis, unspecified
+E853	1	Secondary systemic amyloidosis
+E854	1	Organ-limited amyloidosis
+E858	0	Other amyloidosis
+E8581	1	Light chain (AL) amyloidosis
+E8582	1	Wild-type transthyretin-related (ATTR) amyloidosis
+E8589	1	Other amyloidosis
+E859	1	Amyloidosis, unspecified
+E86	0	Volume depletion
+E860	1	Dehydration
+E861	1	Hypovolemia
+E869	1	Volume depletion, unspecified
+E87	0	Other disorders of fluid, electrolyte and acid-base balance
+E870	1	Hyperosmolality and hypernatremia
+E871	1	Hypo-osmolality and hyponatremia
+E872	0	Acidosis
+E8720	1	Acidosis, unspecified
+E8721	1	Acute metabolic acidosis
+E8722	1	Chronic metabolic acidosis
+E8729	1	Other acidosis
+E873	1	Alkalosis
+E874	1	Mixed disorder of acid-base balance
+E875	1	Hyperkalemia
+E876	1	Hypokalemia
+E877	0	Fluid overload
+E8770	1	Fluid overload, unspecified
+E8771	1	Transfusion associated circulatory overload
+E8779	1	Other fluid overload
+E878	1	Other disorders of electrolyte and fluid balance, not elsewhere classified
+E88	0	Other and unspecified metabolic disorders
+E880	0	Disorders of plasma-protein metabolism, not elsewhere classified
+E8801	1	Alpha-1-antitrypsin deficiency
+E8802	1	Plasminogen deficiency
+E8809	1	Other disorders of plasma-protein metabolism, not elsewhere classified
+E881	0	Lipodystrophy, not elsewhere classified
+E8810	1	Lipodystrophy, unspecified
+E8811	1	Partial lipodystrophy
+E8812	1	Generalized lipodystrophy
+E8813	1	Localized lipodystrophy
+E8814	1	HIV-associated lipodystrophy
+E8819	1	Other lipodystrophy, not elsewhere classified
+E882	1	Lipomatosis, not elsewhere classified
+E883	1	Tumor lysis syndrome
+E884	0	Mitochondrial metabolism disorders
+E8840	1	Mitochondrial metabolism disorder, unspecified
+E8841	1	MELAS syndrome
+E8842	1	MERRF syndrome
+E8843	1	Disorders of mitochondrial tRNA synthetases
+E8849	1	Other mitochondrial metabolism disorders
+E888	0	Other specified metabolic disorders
+E8881	0	Metabolic syndrome and other insulin resistance
+E88810	1	Metabolic syndrome
+E88811	1	Insulin resistance syndrome, Type A
+E88818	1	Other insulin resistance
+E88819	1	Insulin resistance, unspecified
+E8882	1	Obesity due to disruption of MC4R pathway
+E8889	1	Other specified metabolic disorders
+E889	1	Metabolic disorder, unspecified
+E88A	1	Wasting disease (syndrome) due to underlying condition
+E89	0	Postprocedural endocrine and metabolic complications and disorders, not elsewhere classified
+E890	1	Postprocedural hypothyroidism
+E891	1	Postprocedural hypoinsulinemia
+E892	1	Postprocedural hypoparathyroidism
+E893	1	Postprocedural hypopituitarism
+E894	0	Postprocedural ovarian failure
+E8940	1	Asymptomatic postprocedural ovarian failure
+E8941	1	Symptomatic postprocedural ovarian failure
+E895	1	Postprocedural testicular hypofunction
+E896	1	Postprocedural adrenocortical (-medullary) hypofunction
+E898	0	Other postprocedural endocrine and metabolic complications and disorders
+E8981	0	Postprocedural hemorrhage of an endocrine system organ or structure following a procedure
+E89810	1	Postprocedural hemorrhage of an endocrine system organ or structure following an endocrine system procedure
+E89811	1	Postprocedural hemorrhage of an endocrine system organ or structure following other procedure
+E8982	0	Postprocedural hematoma and seroma of an endocrine system organ or structure
+E89820	1	Postprocedural hematoma of an endocrine system organ or structure following an endocrine system procedure
+E89821	1	Postprocedural hematoma of an endocrine system organ or structure following other procedure
+E89822	1	Postprocedural seroma of an endocrine system organ or structure following an endocrine system procedure
+E89823	1	Postprocedural seroma of an endocrine system organ or structure following other procedure
+E8983	0	Postprocedural hypoglycemia following a procedure
+E89830	1	Post bariatric hypoglycemia
+E89838	1	Other postprocedural hypoglycemia
+E8989	1	Other postprocedural endocrine and metabolic complications and disorders

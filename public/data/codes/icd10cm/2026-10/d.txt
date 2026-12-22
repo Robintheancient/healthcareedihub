@@ -1,0 +1,1042 @@
+D00	0	Carcinoma in situ of oral cavity, esophagus and stomach
+D000	0	Carcinoma in situ of lip, oral cavity and pharynx
+D0000	1	Carcinoma in situ of oral cavity, unspecified site
+D0001	1	Carcinoma in situ of labial mucosa and vermilion border
+D0002	1	Carcinoma in situ of buccal mucosa
+D0003	1	Carcinoma in situ of gingiva and edentulous alveolar ridge
+D0004	1	Carcinoma in situ of soft palate
+D0005	1	Carcinoma in situ of hard palate
+D0006	1	Carcinoma in situ of floor of mouth
+D0007	1	Carcinoma in situ of tongue
+D0008	1	Carcinoma in situ of pharynx
+D001	1	Carcinoma in situ of esophagus
+D002	1	Carcinoma in situ of stomach
+D01	0	Carcinoma in situ of other and unspecified digestive organs
+D010	1	Carcinoma in situ of colon
+D011	1	Carcinoma in situ of rectosigmoid junction
+D012	1	Carcinoma in situ of rectum
+D013	1	Carcinoma in situ of anus and anal canal
+D014	0	Carcinoma in situ of other and unspecified parts of intestine
+D0140	1	Carcinoma in situ of unspecified part of intestine
+D0149	1	Carcinoma in situ of other parts of intestine
+D015	1	Carcinoma in situ of liver, gallbladder and bile ducts
+D017	1	Carcinoma in situ of other specified digestive organs
+D019	1	Carcinoma in situ of digestive organ, unspecified
+D02	0	Carcinoma in situ of middle ear and respiratory system
+D020	1	Carcinoma in situ of larynx
+D021	1	Carcinoma in situ of trachea
+D022	0	Carcinoma in situ of bronchus and lung
+D0220	1	Carcinoma in situ of unspecified bronchus and lung
+D0221	1	Carcinoma in situ of right bronchus and lung
+D0222	1	Carcinoma in situ of left bronchus and lung
+D023	1	Carcinoma in situ of other parts of respiratory system
+D024	1	Carcinoma in situ of respiratory system, unspecified
+D03	0	Melanoma in situ
+D030	1	Melanoma in situ of lip
+D031	0	Melanoma in situ of eyelid, including canthus
+D0310	1	Melanoma in situ of unspecified eyelid, including canthus
+D0311	0	Melanoma in situ of right eyelid, including canthus
+D03111	1	Melanoma in situ of right upper eyelid, including canthus
+D03112	1	Melanoma in situ of right lower eyelid, including canthus
+D0312	0	Melanoma in situ of left eyelid, including canthus
+D03121	1	Melanoma in situ of left upper eyelid, including canthus
+D03122	1	Melanoma in situ of left lower eyelid, including canthus
+D032	0	Melanoma in situ of ear and external auricular canal
+D0320	1	Melanoma in situ of unspecified ear and external auricular canal
+D0321	1	Melanoma in situ of right ear and external auricular canal
+D0322	1	Melanoma in situ of left ear and external auricular canal
+D033	0	Melanoma in situ of other and unspecified parts of face
+D0330	1	Melanoma in situ of unspecified part of face
+D0339	1	Melanoma in situ of other parts of face
+D034	1	Melanoma in situ of scalp and neck
+D035	0	Melanoma in situ of trunk
+D0351	1	Melanoma in situ of anal skin
+D0352	1	Melanoma in situ of breast (skin) (soft tissue)
+D0359	1	Melanoma in situ of other part of trunk
+D036	0	Melanoma in situ of upper limb, including shoulder
+D0360	1	Melanoma in situ of unspecified upper limb, including shoulder
+D0361	1	Melanoma in situ of right upper limb, including shoulder
+D0362	1	Melanoma in situ of left upper limb, including shoulder
+D037	0	Melanoma in situ of lower limb, including hip
+D0370	1	Melanoma in situ of unspecified lower limb, including hip
+D0371	1	Melanoma in situ of right lower limb, including hip
+D0372	1	Melanoma in situ of left lower limb, including hip
+D038	1	Melanoma in situ of other sites
+D039	1	Melanoma in situ, unspecified
+D04	0	Carcinoma in situ of skin
+D040	1	Carcinoma in situ of skin of lip
+D041	0	Carcinoma in situ of skin of eyelid, including canthus
+D0410	1	Carcinoma in situ of skin of unspecified eyelid, including canthus
+D0411	0	Carcinoma in situ of skin of right eyelid, including canthus
+D04111	1	Carcinoma in situ of skin of right upper eyelid, including canthus
+D04112	1	Carcinoma in situ of skin of right lower eyelid, including canthus
+D0412	0	Carcinoma in situ of skin of left eyelid, including canthus
+D04121	1	Carcinoma in situ of skin of left upper eyelid, including canthus
+D04122	1	Carcinoma in situ of skin of left lower eyelid, including canthus
+D042	0	Carcinoma in situ of skin of ear and external auricular canal
+D0420	1	Carcinoma in situ of skin of unspecified ear and external auricular canal
+D0421	1	Carcinoma in situ of skin of right ear and external auricular canal
+D0422	1	Carcinoma in situ of skin of left ear and external auricular canal
+D043	0	Carcinoma in situ of skin of other and unspecified parts of face
+D0430	1	Carcinoma in situ of skin of unspecified part of face
+D0439	1	Carcinoma in situ of skin of other parts of face
+D044	1	Carcinoma in situ of skin of scalp and neck
+D045	1	Carcinoma in situ of skin of trunk
+D046	0	Carcinoma in situ of skin of upper limb, including shoulder
+D0460	1	Carcinoma in situ of skin of unspecified upper limb, including shoulder
+D0461	1	Carcinoma in situ of skin of right upper limb, including shoulder
+D0462	1	Carcinoma in situ of skin of left upper limb, including shoulder
+D047	0	Carcinoma in situ of skin of lower limb, including hip
+D0470	1	Carcinoma in situ of skin of unspecified lower limb, including hip
+D0471	1	Carcinoma in situ of skin of right lower limb, including hip
+D0472	1	Carcinoma in situ of skin of left lower limb, including hip
+D048	1	Carcinoma in situ of skin of other sites
+D049	1	Carcinoma in situ of skin, unspecified
+D05	0	Carcinoma in situ of breast
+D050	0	Lobular carcinoma in situ of breast
+D0500	1	Lobular carcinoma in situ of unspecified breast
+D0501	1	Lobular carcinoma in situ of right breast
+D0502	1	Lobular carcinoma in situ of left breast
+D051	0	Intraductal carcinoma in situ of breast
+D0510	1	Intraductal carcinoma in situ of unspecified breast
+D0511	1	Intraductal carcinoma in situ of right breast
+D0512	1	Intraductal carcinoma in situ of left breast
+D058	0	Other specified type of carcinoma in situ of breast
+D0580	1	Other specified type of carcinoma in situ of unspecified breast
+D0581	1	Other specified type of carcinoma in situ of right breast
+D0582	1	Other specified type of carcinoma in situ of left breast
+D059	0	Unspecified type of carcinoma in situ of breast
+D0590	1	Unspecified type of carcinoma in situ of unspecified breast
+D0591	1	Unspecified type of carcinoma in situ of right breast
+D0592	1	Unspecified type of carcinoma in situ of left breast
+D06	0	Carcinoma in situ of cervix uteri
+D060	1	Carcinoma in situ of endocervix
+D061	1	Carcinoma in situ of exocervix
+D067	1	Carcinoma in situ of other parts of cervix
+D069	1	Carcinoma in situ of cervix, unspecified
+D07	0	Carcinoma in situ of other and unspecified genital organs
+D070	1	Carcinoma in situ of endometrium
+D071	1	Carcinoma in situ of vulva
+D072	1	Carcinoma in situ of vagina
+D073	0	Carcinoma in situ of other and unspecified female genital organs
+D0730	1	Carcinoma in situ of unspecified female genital organs
+D0739	1	Carcinoma in situ of other female genital organs
+D074	1	Carcinoma in situ of penis
+D075	1	Carcinoma in situ of prostate
+D076	0	Carcinoma in situ of other and unspecified male genital organs
+D0760	1	Carcinoma in situ of unspecified male genital organs
+D0761	1	Carcinoma in situ of scrotum
+D0769	1	Carcinoma in situ of other male genital organs
+D09	0	Carcinoma in situ of other and unspecified sites
+D090	1	Carcinoma in situ of bladder
+D091	0	Carcinoma in situ of other and unspecified urinary organs
+D0910	1	Carcinoma in situ of unspecified urinary organ
+D0919	1	Carcinoma in situ of other urinary organs
+D092	0	Carcinoma in situ of eye
+D0920	1	Carcinoma in situ of unspecified eye
+D0921	1	Carcinoma in situ of right eye
+D0922	1	Carcinoma in situ of left eye
+D093	1	Carcinoma in situ of thyroid and other endocrine glands
+D098	1	Carcinoma in situ of other specified sites
+D099	1	Carcinoma in situ, unspecified
+D10	0	Benign neoplasm of mouth and pharynx
+D100	1	Benign neoplasm of lip
+D101	1	Benign neoplasm of tongue
+D102	1	Benign neoplasm of floor of mouth
+D103	0	Benign neoplasm of other and unspecified parts of mouth
+D1030	1	Benign neoplasm of unspecified part of mouth
+D1039	1	Benign neoplasm of other parts of mouth
+D104	1	Benign neoplasm of tonsil
+D105	1	Benign neoplasm of other parts of oropharynx
+D106	1	Benign neoplasm of nasopharynx
+D107	1	Benign neoplasm of hypopharynx
+D109	1	Benign neoplasm of pharynx, unspecified
+D11	0	Benign neoplasm of major salivary glands
+D110	1	Benign neoplasm of parotid gland
+D117	1	Benign neoplasm of other major salivary glands
+D119	1	Benign neoplasm of major salivary gland, unspecified
+D12	0	Benign neoplasm of colon, rectum, anus and anal canal
+D120	1	Benign neoplasm of cecum
+D121	1	Benign neoplasm of appendix
+D122	1	Benign neoplasm of ascending colon
+D123	1	Benign neoplasm of transverse colon
+D124	1	Benign neoplasm of descending colon
+D125	1	Benign neoplasm of sigmoid colon
+D126	1	Benign neoplasm of colon, unspecified
+D127	1	Benign neoplasm of rectosigmoid junction
+D128	1	Benign neoplasm of rectum
+D129	1	Benign neoplasm of anus and anal canal
+D13	0	Benign neoplasm of other and ill-defined parts of digestive system
+D130	1	Benign neoplasm of esophagus
+D131	1	Benign neoplasm of stomach
+D132	1	Benign neoplasm of duodenum
+D133	0	Benign neoplasm of other and unspecified parts of small intestine
+D1330	1	Benign neoplasm of unspecified part of small intestine
+D1339	1	Benign neoplasm of other parts of small intestine
+D134	1	Benign neoplasm of liver
+D135	1	Benign neoplasm of extrahepatic bile ducts
+D136	1	Benign neoplasm of pancreas
+D137	1	Benign neoplasm of endocrine pancreas
+D139	0	Benign neoplasm of ill-defined sites within the digestive system
+D1391	1	Familial adenomatous polyposis
+D1399	1	Benign neoplasm of ill-defined sites within the digestive system
+D14	0	Benign neoplasm of middle ear and respiratory system
+D140	1	Benign neoplasm of middle ear, nasal cavity and accessory sinuses
+D141	1	Benign neoplasm of larynx
+D142	1	Benign neoplasm of trachea
+D143	0	Benign neoplasm of bronchus and lung
+D1430	1	Benign neoplasm of unspecified bronchus and lung
+D1431	1	Benign neoplasm of right bronchus and lung
+D1432	1	Benign neoplasm of left bronchus and lung
+D144	1	Benign neoplasm of respiratory system, unspecified
+D15	0	Benign neoplasm of other and unspecified intrathoracic organs
+D150	1	Benign neoplasm of thymus
+D151	1	Benign neoplasm of heart
+D152	1	Benign neoplasm of mediastinum
+D157	1	Benign neoplasm of other specified intrathoracic organs
+D159	1	Benign neoplasm of intrathoracic organ, unspecified
+D16	0	Benign neoplasm of bone and articular cartilage
+D160	0	Benign neoplasm of scapula and long bones of upper limb
+D1600	1	Benign neoplasm of scapula and long bones of unspecified upper limb
+D1601	1	Benign neoplasm of scapula and long bones of right upper limb
+D1602	1	Benign neoplasm of scapula and long bones of left upper limb
+D161	0	Benign neoplasm of short bones of upper limb
+D1610	1	Benign neoplasm of short bones of unspecified upper limb
+D1611	1	Benign neoplasm of short bones of right upper limb
+D1612	1	Benign neoplasm of short bones of left upper limb
+D162	0	Benign neoplasm of long bones of lower limb
+D1620	1	Benign neoplasm of long bones of unspecified lower limb
+D1621	1	Benign neoplasm of long bones of right lower limb
+D1622	1	Benign neoplasm of long bones of left lower limb
+D163	0	Benign neoplasm of short bones of lower limb
+D1630	1	Benign neoplasm of short bones of unspecified lower limb
+D1631	1	Benign neoplasm of short bones of right lower limb
+D1632	1	Benign neoplasm of short bones of left lower limb
+D164	1	Benign neoplasm of bones of skull and face
+D165	1	Benign neoplasm of lower jaw bone
+D166	1	Benign neoplasm of vertebral column
+D167	1	Benign neoplasm of ribs, sternum and clavicle
+D168	1	Benign neoplasm of pelvic bones, sacrum and coccyx
+D169	1	Benign neoplasm of bone and articular cartilage, unspecified
+D17	0	Benign lipomatous neoplasm
+D170	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of head, face and neck
+D171	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of trunk
+D172	0	Benign lipomatous neoplasm of skin and subcutaneous tissue of limb
+D1720	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of unspecified limb
+D1721	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of right arm
+D1722	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of left arm
+D1723	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of right leg
+D1724	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of left leg
+D173	0	Benign lipomatous neoplasm of skin and subcutaneous tissue of other and unspecified sites
+D1730	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of unspecified sites
+D1739	1	Benign lipomatous neoplasm of skin and subcutaneous tissue of other sites
+D174	1	Benign lipomatous neoplasm of intrathoracic organs
+D175	1	Benign lipomatous neoplasm of intra-abdominal organs
+D176	1	Benign lipomatous neoplasm of spermatic cord
+D177	0	Benign lipomatous neoplasm of other sites
+D1771	1	Benign lipomatous neoplasm of kidney
+D1772	1	Benign lipomatous neoplasm of other genitourinary organ
+D1779	1	Benign lipomatous neoplasm of other sites
+D179	1	Benign lipomatous neoplasm, unspecified
+D18	0	Hemangioma and lymphangioma, any site
+D180	0	Hemangioma
+D1800	1	Hemangioma unspecified site
+D1801	1	Hemangioma of skin and subcutaneous tissue
+D1802	1	Hemangioma of intracranial structures
+D1803	1	Hemangioma of intra-abdominal structures
+D1809	1	Hemangioma of other sites
+D181	1	Lymphangioma, any site
+D19	0	Benign neoplasm of mesothelial tissue
+D190	1	Benign neoplasm of mesothelial tissue of pleura
+D191	1	Benign neoplasm of mesothelial tissue of peritoneum
+D197	1	Benign neoplasm of mesothelial tissue of other sites
+D199	1	Benign neoplasm of mesothelial tissue, unspecified
+D20	0	Benign neoplasm of soft tissue of retroperitoneum and peritoneum
+D200	1	Benign neoplasm of soft tissue of retroperitoneum
+D201	1	Benign neoplasm of soft tissue of peritoneum
+D21	0	Other benign neoplasms of connective and other soft tissue
+D210	1	Benign neoplasm of connective and other soft tissue of head, face and neck
+D211	0	Benign neoplasm of connective and other soft tissue of upper limb, including shoulder
+D2110	1	Benign neoplasm of connective and other soft tissue of unspecified upper limb, including shoulder
+D2111	1	Benign neoplasm of connective and other soft tissue of right upper limb, including shoulder
+D2112	1	Benign neoplasm of connective and other soft tissue of left upper limb, including shoulder
+D212	0	Benign neoplasm of connective and other soft tissue of lower limb, including hip
+D2120	1	Benign neoplasm of connective and other soft tissue of unspecified lower limb, including hip
+D2121	1	Benign neoplasm of connective and other soft tissue of right lower limb, including hip
+D2122	1	Benign neoplasm of connective and other soft tissue of left lower limb, including hip
+D213	1	Benign neoplasm of connective and other soft tissue of thorax
+D214	1	Benign neoplasm of connective and other soft tissue of abdomen
+D215	1	Benign neoplasm of connective and other soft tissue of pelvis
+D216	1	Benign neoplasm of connective and other soft tissue of trunk, unspecified
+D219	1	Benign neoplasm of connective and other soft tissue, unspecified
+D22	0	Melanocytic nevi
+D220	1	Melanocytic nevi of lip
+D221	0	Melanocytic nevi of eyelid, including canthus
+D2210	1	Melanocytic nevi of unspecified eyelid, including canthus
+D2211	0	Melanocytic nevi of right eyelid, including canthus
+D22111	1	Melanocytic nevi of right upper eyelid, including canthus
+D22112	1	Melanocytic nevi of right lower eyelid, including canthus
+D2212	0	Melanocytic nevi of left eyelid, including canthus
+D22121	1	Melanocytic nevi of left upper eyelid, including canthus
+D22122	1	Melanocytic nevi of left lower eyelid, including canthus
+D222	0	Melanocytic nevi of ear and external auricular canal
+D2220	1	Melanocytic nevi of unspecified ear and external auricular canal
+D2221	1	Melanocytic nevi of right ear and external auricular canal
+D2222	1	Melanocytic nevi of left ear and external auricular canal
+D223	0	Melanocytic nevi of other and unspecified parts of face
+D2230	1	Melanocytic nevi of unspecified part of face
+D2239	1	Melanocytic nevi of other parts of face
+D224	1	Melanocytic nevi of scalp and neck
+D225	1	Melanocytic nevi of trunk
+D226	0	Melanocytic nevi of upper limb, including shoulder
+D2260	1	Melanocytic nevi of unspecified upper limb, including shoulder
+D2261	1	Melanocytic nevi of right upper limb, including shoulder
+D2262	1	Melanocytic nevi of left upper limb, including shoulder
+D227	0	Melanocytic nevi of lower limb, including hip
+D2270	1	Melanocytic nevi of unspecified lower limb, including hip
+D2271	1	Melanocytic nevi of right lower limb, including hip
+D2272	1	Melanocytic nevi of left lower limb, including hip
+D229	1	Melanocytic nevi, unspecified
+D23	0	Other benign neoplasms of skin
+D230	1	Other benign neoplasm of skin of lip
+D231	0	Other benign neoplasm of skin of eyelid, including canthus
+D2310	1	Other benign neoplasm of skin of unspecified eyelid, including canthus
+D2311	0	Other benign neoplasm of skin of right eyelid, including canthus
+D23111	1	Other benign neoplasm of skin of right upper eyelid, including canthus
+D23112	1	Other benign neoplasm of skin of right lower eyelid, including canthus
+D2312	0	Other benign neoplasm of skin of left eyelid, including canthus
+D23121	1	Other benign neoplasm of skin of left upper eyelid, including canthus
+D23122	1	Other benign neoplasm of skin of left lower eyelid, including canthus
+D232	0	Other benign neoplasm of skin of ear and external auricular canal
+D2320	1	Other benign neoplasm of skin of unspecified ear and external auricular canal
+D2321	1	Other benign neoplasm of skin of right ear and external auricular canal
+D2322	1	Other benign neoplasm of skin of left ear and external auricular canal
+D233	0	Other benign neoplasm of skin of other and unspecified parts of face
+D2330	1	Other benign neoplasm of skin of unspecified part of face
+D2339	1	Other benign neoplasm of skin of other parts of face
+D234	1	Other benign neoplasm of skin of scalp and neck
+D235	1	Other benign neoplasm of skin of trunk
+D236	0	Other benign neoplasm of skin of upper limb, including shoulder
+D2360	1	Other benign neoplasm of skin of unspecified upper limb, including shoulder
+D2361	1	Other benign neoplasm of skin of right upper limb, including shoulder
+D2362	1	Other benign neoplasm of skin of left upper limb, including shoulder
+D237	0	Other benign neoplasm of skin of lower limb, including hip
+D2370	1	Other benign neoplasm of skin of unspecified lower limb, including hip
+D2371	1	Other benign neoplasm of skin of right lower limb, including hip
+D2372	1	Other benign neoplasm of skin of left lower limb, including hip
+D239	1	Other benign neoplasm of skin, unspecified
+D24	0	Benign neoplasm of breast
+D241	1	Benign neoplasm of right breast
+D242	1	Benign neoplasm of left breast
+D249	1	Benign neoplasm of unspecified breast
+D25	0	Leiomyoma of uterus
+D250	1	Submucous leiomyoma of uterus
+D251	1	Intramural leiomyoma of uterus
+D252	1	Subserosal leiomyoma of uterus
+D259	1	Leiomyoma of uterus, unspecified
+D26	0	Other benign neoplasms of uterus
+D260	1	Other benign neoplasm of cervix uteri
+D261	1	Other benign neoplasm of corpus uteri
+D267	1	Other benign neoplasm of other parts of uterus
+D269	1	Other benign neoplasm of uterus, unspecified
+D27	0	Benign neoplasm of ovary
+D270	1	Benign neoplasm of right ovary
+D271	1	Benign neoplasm of left ovary
+D279	1	Benign neoplasm of unspecified ovary
+D28	0	Benign neoplasm of other and unspecified female genital organs
+D280	1	Benign neoplasm of vulva
+D281	1	Benign neoplasm of vagina
+D282	1	Benign neoplasm of uterine tubes and ligaments
+D287	1	Benign neoplasm of other specified female genital organs
+D289	1	Benign neoplasm of female genital organ, unspecified
+D29	0	Benign neoplasm of male genital organs
+D290	1	Benign neoplasm of penis
+D291	1	Benign neoplasm of prostate
+D292	0	Benign neoplasm of testis
+D2920	1	Benign neoplasm of unspecified testis
+D2921	1	Benign neoplasm of right testis
+D2922	1	Benign neoplasm of left testis
+D293	0	Benign neoplasm of epididymis
+D2930	1	Benign neoplasm of unspecified epididymis
+D2931	1	Benign neoplasm of right epididymis
+D2932	1	Benign neoplasm of left epididymis
+D294	1	Benign neoplasm of scrotum
+D298	1	Benign neoplasm of other specified male genital organs
+D299	1	Benign neoplasm of male genital organ, unspecified
+D30	0	Benign neoplasm of urinary organs
+D300	0	Benign neoplasm of kidney
+D3000	1	Benign neoplasm of unspecified kidney
+D3001	1	Benign neoplasm of right kidney
+D3002	1	Benign neoplasm of left kidney
+D301	0	Benign neoplasm of renal pelvis
+D3010	1	Benign neoplasm of unspecified renal pelvis
+D3011	1	Benign neoplasm of right renal pelvis
+D3012	1	Benign neoplasm of left renal pelvis
+D302	0	Benign neoplasm of ureter
+D3020	1	Benign neoplasm of unspecified ureter
+D3021	1	Benign neoplasm of right ureter
+D3022	1	Benign neoplasm of left ureter
+D303	1	Benign neoplasm of bladder
+D304	1	Benign neoplasm of urethra
+D308	1	Benign neoplasm of other specified urinary organs
+D309	1	Benign neoplasm of urinary organ, unspecified
+D31	0	Benign neoplasm of eye and adnexa
+D310	0	Benign neoplasm of conjunctiva
+D3100	1	Benign neoplasm of unspecified conjunctiva
+D3101	1	Benign neoplasm of right conjunctiva
+D3102	1	Benign neoplasm of left conjunctiva
+D311	0	Benign neoplasm of cornea
+D3110	1	Benign neoplasm of unspecified cornea
+D3111	1	Benign neoplasm of right cornea
+D3112	1	Benign neoplasm of left cornea
+D312	0	Benign neoplasm of retina
+D3120	1	Benign neoplasm of unspecified retina
+D3121	1	Benign neoplasm of right retina
+D3122	1	Benign neoplasm of left retina
+D313	0	Benign neoplasm of choroid
+D3130	1	Benign neoplasm of unspecified choroid
+D3131	1	Benign neoplasm of right choroid
+D3132	1	Benign neoplasm of left choroid
+D314	0	Benign neoplasm of ciliary body
+D3140	1	Benign neoplasm of unspecified ciliary body
+D3141	1	Benign neoplasm of right ciliary body
+D3142	1	Benign neoplasm of left ciliary body
+D315	0	Benign neoplasm of lacrimal gland and duct
+D3150	1	Benign neoplasm of unspecified lacrimal gland and duct
+D3151	1	Benign neoplasm of right lacrimal gland and duct
+D3152	1	Benign neoplasm of left lacrimal gland and duct
+D316	0	Benign neoplasm of unspecified site of orbit
+D3160	1	Benign neoplasm of unspecified site of unspecified orbit
+D3161	1	Benign neoplasm of unspecified site of right orbit
+D3162	1	Benign neoplasm of unspecified site of left orbit
+D319	0	Benign neoplasm of unspecified part of eye
+D3190	1	Benign neoplasm of unspecified part of unspecified eye
+D3191	1	Benign neoplasm of unspecified part of right eye
+D3192	1	Benign neoplasm of unspecified part of left eye
+D32	0	Benign neoplasm of meninges
+D320	1	Benign neoplasm of cerebral meninges
+D321	1	Benign neoplasm of spinal meninges
+D329	1	Benign neoplasm of meninges, unspecified
+D33	0	Benign neoplasm of brain and other parts of central nervous system
+D330	1	Benign neoplasm of brain, supratentorial
+D331	1	Benign neoplasm of brain, infratentorial
+D332	1	Benign neoplasm of brain, unspecified
+D333	1	Benign neoplasm of cranial nerves
+D334	1	Benign neoplasm of spinal cord
+D337	1	Benign neoplasm of other specified parts of central nervous system
+D339	1	Benign neoplasm of central nervous system, unspecified
+D34	1	Benign neoplasm of thyroid gland
+D35	0	Benign neoplasm of other and unspecified endocrine glands
+D350	0	Benign neoplasm of adrenal gland
+D3500	1	Benign neoplasm of unspecified adrenal gland
+D3501	1	Benign neoplasm of right adrenal gland
+D3502	1	Benign neoplasm of left adrenal gland
+D351	1	Benign neoplasm of parathyroid gland
+D352	1	Benign neoplasm of pituitary gland
+D353	1	Benign neoplasm of craniopharyngeal duct
+D354	1	Benign neoplasm of pineal gland
+D355	1	Benign neoplasm of carotid body
+D356	1	Benign neoplasm of aortic body and other paraganglia
+D357	1	Benign neoplasm of other specified endocrine glands
+D359	1	Benign neoplasm of endocrine gland, unspecified
+D36	0	Benign neoplasm of other and unspecified sites
+D360	1	Benign neoplasm of lymph nodes
+D361	0	Benign neoplasm of peripheral nerves and autonomic nervous system
+D3610	1	Benign neoplasm of peripheral nerves and autonomic nervous system, unspecified
+D3611	1	Benign neoplasm of peripheral nerves and autonomic nervous system of face, head, and neck
+D3612	1	Benign neoplasm of peripheral nerves and autonomic nervous system, upper limb, including shoulder
+D3613	1	Benign neoplasm of peripheral nerves and autonomic nervous system of lower limb, including hip
+D3614	1	Benign neoplasm of peripheral nerves and autonomic nervous system of thorax
+D3615	1	Benign neoplasm of peripheral nerves and autonomic nervous system of abdomen
+D3616	1	Benign neoplasm of peripheral nerves and autonomic nervous system of pelvis
+D3617	1	Benign neoplasm of peripheral nerves and autonomic nervous system of trunk, unspecified
+D367	1	Benign neoplasm of other specified sites
+D369	1	Benign neoplasm, unspecified site
+D3A	0	Benign neuroendocrine tumors
+D3A0	0	Benign carcinoid tumors
+D3A00	1	Benign carcinoid tumor of unspecified site
+D3A01	0	Benign carcinoid tumors of the small intestine
+D3A010	1	Benign carcinoid tumor of the duodenum
+D3A011	1	Benign carcinoid tumor of the jejunum
+D3A012	1	Benign carcinoid tumor of the ileum
+D3A019	1	Benign carcinoid tumor of the small intestine, unspecified portion
+D3A02	0	Benign carcinoid tumors of the appendix, large intestine, and rectum
+D3A020	1	Benign carcinoid tumor of the appendix
+D3A021	1	Benign carcinoid tumor of the cecum
+D3A022	1	Benign carcinoid tumor of the ascending colon
+D3A023	1	Benign carcinoid tumor of the transverse colon
+D3A024	1	Benign carcinoid tumor of the descending colon
+D3A025	1	Benign carcinoid tumor of the sigmoid colon
+D3A026	1	Benign carcinoid tumor of the rectum
+D3A029	1	Benign carcinoid tumor of the large intestine, unspecified portion
+D3A09	0	Benign carcinoid tumors of other sites
+D3A090	1	Benign carcinoid tumor of the bronchus and lung
+D3A091	1	Benign carcinoid tumor of the thymus
+D3A092	1	Benign carcinoid tumor of the stomach
+D3A093	1	Benign carcinoid tumor of the kidney
+D3A094	1	Benign carcinoid tumor of the foregut, unspecified
+D3A095	1	Benign carcinoid tumor of the midgut, unspecified
+D3A096	1	Benign carcinoid tumor of the hindgut, unspecified
+D3A098	1	Benign carcinoid tumors of other sites
+D3A8	1	Other benign neuroendocrine tumors
+D37	0	Neoplasm of uncertain behavior of oral cavity and digestive organs
+D370	0	Neoplasm of uncertain behavior of lip, oral cavity and pharynx
+D3701	1	Neoplasm of uncertain behavior of lip
+D3702	1	Neoplasm of uncertain behavior of tongue
+D3703	0	Neoplasm of uncertain behavior of the major salivary glands
+D37030	1	Neoplasm of uncertain behavior of the parotid salivary glands
+D37031	1	Neoplasm of uncertain behavior of the sublingual salivary glands
+D37032	1	Neoplasm of uncertain behavior of the submandibular salivary glands
+D37039	1	Neoplasm of uncertain behavior of the major salivary glands, unspecified
+D3704	1	Neoplasm of uncertain behavior of the minor salivary glands
+D3705	1	Neoplasm of uncertain behavior of pharynx
+D3709	1	Neoplasm of uncertain behavior of other specified sites of the oral cavity
+D371	1	Neoplasm of uncertain behavior of stomach
+D372	1	Neoplasm of uncertain behavior of small intestine
+D373	1	Neoplasm of uncertain behavior of appendix
+D374	1	Neoplasm of uncertain behavior of colon
+D375	1	Neoplasm of uncertain behavior of rectum
+D376	1	Neoplasm of uncertain behavior of liver, gallbladder and bile ducts
+D378	1	Neoplasm of uncertain behavior of other specified digestive organs
+D379	1	Neoplasm of uncertain behavior of digestive organ, unspecified
+D38	0	Neoplasm of uncertain behavior of middle ear and respiratory and intrathoracic organs
+D380	1	Neoplasm of uncertain behavior of larynx
+D381	1	Neoplasm of uncertain behavior of trachea, bronchus and lung
+D382	1	Neoplasm of uncertain behavior of pleura
+D383	1	Neoplasm of uncertain behavior of mediastinum
+D384	1	Neoplasm of uncertain behavior of thymus
+D385	1	Neoplasm of uncertain behavior of other respiratory organs
+D386	1	Neoplasm of uncertain behavior of respiratory organ, unspecified
+D39	0	Neoplasm of uncertain behavior of female genital organs
+D390	1	Neoplasm of uncertain behavior of uterus
+D391	0	Neoplasm of uncertain behavior of ovary
+D3910	1	Neoplasm of uncertain behavior of unspecified ovary
+D3911	1	Neoplasm of uncertain behavior of right ovary
+D3912	1	Neoplasm of uncertain behavior of left ovary
+D392	1	Neoplasm of uncertain behavior of placenta
+D398	1	Neoplasm of uncertain behavior of other specified female genital organs
+D399	1	Neoplasm of uncertain behavior of female genital organ, unspecified
+D40	0	Neoplasm of uncertain behavior of male genital organs
+D400	1	Neoplasm of uncertain behavior of prostate
+D401	0	Neoplasm of uncertain behavior of testis
+D4010	1	Neoplasm of uncertain behavior of unspecified testis
+D4011	1	Neoplasm of uncertain behavior of right testis
+D4012	1	Neoplasm of uncertain behavior of left testis
+D408	1	Neoplasm of uncertain behavior of other specified male genital organs
+D409	1	Neoplasm of uncertain behavior of male genital organ, unspecified
+D41	0	Neoplasm of uncertain behavior of urinary organs
+D410	0	Neoplasm of uncertain behavior of kidney
+D4100	1	Neoplasm of uncertain behavior of unspecified kidney
+D4101	1	Neoplasm of uncertain behavior of right kidney
+D4102	1	Neoplasm of uncertain behavior of left kidney
+D411	0	Neoplasm of uncertain behavior of renal pelvis
+D4110	1	Neoplasm of uncertain behavior of unspecified renal pelvis
+D4111	1	Neoplasm of uncertain behavior of right renal pelvis
+D4112	1	Neoplasm of uncertain behavior of left renal pelvis
+D412	0	Neoplasm of uncertain behavior of ureter
+D4120	1	Neoplasm of uncertain behavior of unspecified ureter
+D4121	1	Neoplasm of uncertain behavior of right ureter
+D4122	1	Neoplasm of uncertain behavior of left ureter
+D413	1	Neoplasm of uncertain behavior of urethra
+D414	1	Neoplasm of uncertain behavior of bladder
+D418	1	Neoplasm of uncertain behavior of other specified urinary organs
+D419	1	Neoplasm of uncertain behavior of unspecified urinary organ
+D42	0	Neoplasm of uncertain behavior of meninges
+D420	1	Neoplasm of uncertain behavior of cerebral meninges
+D421	1	Neoplasm of uncertain behavior of spinal meninges
+D429	1	Neoplasm of uncertain behavior of meninges, unspecified
+D43	0	Neoplasm of uncertain behavior of brain and central nervous system
+D430	1	Neoplasm of uncertain behavior of brain, supratentorial
+D431	1	Neoplasm of uncertain behavior of brain, infratentorial
+D432	1	Neoplasm of uncertain behavior of brain, unspecified
+D433	1	Neoplasm of uncertain behavior of cranial nerves
+D434	1	Neoplasm of uncertain behavior of spinal cord
+D438	1	Neoplasm of uncertain behavior of other specified parts of central nervous system
+D439	1	Neoplasm of uncertain behavior of central nervous system, unspecified
+D44	0	Neoplasm of uncertain behavior of endocrine glands
+D440	1	Neoplasm of uncertain behavior of thyroid gland
+D441	0	Neoplasm of uncertain behavior of adrenal gland
+D4410	1	Neoplasm of uncertain behavior of unspecified adrenal gland
+D4411	1	Neoplasm of uncertain behavior of right adrenal gland
+D4412	1	Neoplasm of uncertain behavior of left adrenal gland
+D442	1	Neoplasm of uncertain behavior of parathyroid gland
+D443	1	Neoplasm of uncertain behavior of pituitary gland
+D444	1	Neoplasm of uncertain behavior of craniopharyngeal duct
+D445	1	Neoplasm of uncertain behavior of pineal gland
+D446	1	Neoplasm of uncertain behavior of carotid body
+D447	1	Neoplasm of uncertain behavior of aortic body and other paraganglia
+D449	1	Neoplasm of uncertain behavior of unspecified endocrine gland
+D45	1	Polycythemia vera
+D46	0	Myelodysplastic syndromes
+D460	1	Refractory anemia without ring sideroblasts, so stated
+D461	1	Refractory anemia with ring sideroblasts
+D462	0	Refractory anemia with excess of blasts [RAEB]
+D4620	1	Refractory anemia with excess of blasts, unspecified
+D4621	1	Refractory anemia with excess of blasts 1
+D4622	1	Refractory anemia with excess of blasts 2
+D46A	1	Refractory cytopenia with multilineage dysplasia
+D46B	1	Refractory cytopenia with multilineage dysplasia and ring sideroblasts
+D46C	1	Myelodysplastic syndrome with isolated del(5q) chromosomal abnormality
+D464	1	Refractory anemia, unspecified
+D46Z	1	Other myelodysplastic syndromes
+D469	1	Myelodysplastic syndrome, unspecified
+D47	0	Other neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue
+D470	0	Mast cell neoplasms of uncertain behavior
+D4701	1	Cutaneous mastocytosis
+D4702	1	Systemic mastocytosis
+D4709	1	Other mast cell neoplasms of uncertain behavior
+D471	1	Chronic myeloproliferative disease
+D472	1	Monoclonal gammopathy
+D473	1	Essential (hemorrhagic) thrombocythemia
+D474	1	Osteomyelofibrosis
+D47Z	0	Other specified neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue
+D47Z1	1	Post-transplant lymphoproliferative disorder (PTLD)
+D47Z2	1	Castleman disease
+D47Z9	1	Other specified neoplasms of uncertain behavior of lymphoid, hematopoietic and related tissue
+D479	1	Neoplasm of uncertain behavior of lymphoid, hematopoietic and related tissue, unspecified
+D48	0	Neoplasm of uncertain behavior of other and unspecified sites
+D480	1	Neoplasm of uncertain behavior of bone and articular cartilage
+D481	0	Neoplasm of uncertain behavior of connective and other soft tissue
+D4811	0	Desmoid tumor
+D48110	1	Desmoid tumor of head and neck
+D48111	1	Desmoid tumor of chest wall
+D48112	1	Desmoid tumor, intrathoracic
+D48113	1	Desmoid tumor of abdominal wall
+D48114	1	Desmoid tumor, intraabdominal
+D48115	1	Desmoid tumor of upper extremity and shoulder girdle
+D48116	1	Desmoid tumor of lower extremity and pelvic girdle
+D48117	1	Desmoid tumor of back
+D48118	1	Desmoid tumor of other site
+D48119	1	Desmoid tumor of unspecified site
+D4819	1	Other specified neoplasm of uncertain behavior of connective and other soft tissue
+D482	1	Neoplasm of uncertain behavior of peripheral nerves and autonomic nervous system
+D483	1	Neoplasm of uncertain behavior of retroperitoneum
+D484	1	Neoplasm of uncertain behavior of peritoneum
+D485	1	Neoplasm of uncertain behavior of skin
+D486	0	Neoplasm of uncertain behavior of breast
+D4860	1	Neoplasm of uncertain behavior of unspecified breast
+D4861	1	Neoplasm of uncertain behavior of right breast
+D4862	1	Neoplasm of uncertain behavior of left breast
+D487	1	Neoplasm of uncertain behavior of other specified sites
+D489	1	Neoplasm of uncertain behavior, unspecified
+D49	0	Neoplasms of unspecified behavior
+D490	1	Neoplasm of unspecified behavior of digestive system
+D491	1	Neoplasm of unspecified behavior of respiratory system
+D492	1	Neoplasm of unspecified behavior of bone, soft tissue, and skin
+D493	1	Neoplasm of unspecified behavior of breast
+D494	1	Neoplasm of unspecified behavior of bladder
+D495	0	Neoplasm of unspecified behavior of other genitourinary organs
+D4951	0	Neoplasm of unspecified behavior of kidney
+D49511	1	Neoplasm of unspecified behavior of right kidney
+D49512	1	Neoplasm of unspecified behavior of left kidney
+D49519	1	Neoplasm of unspecified behavior of unspecified kidney
+D4959	1	Neoplasm of unspecified behavior of other genitourinary organ
+D496	1	Neoplasm of unspecified behavior of brain
+D497	1	Neoplasm of unspecified behavior of endocrine glands and other parts of nervous system
+D498	0	Neoplasm of unspecified behavior of other specified sites
+D4981	1	Neoplasm of unspecified behavior of retina and choroid
+D4989	1	Neoplasm of unspecified behavior of other specified sites
+D499	1	Neoplasm of unspecified behavior of unspecified site
+D50	0	Iron deficiency anemia
+D500	1	Iron deficiency anemia secondary to blood loss (chronic)
+D501	1	Sideropenic dysphagia
+D508	1	Other iron deficiency anemias
+D509	1	Iron deficiency anemia, unspecified
+D51	0	Vitamin B12 deficiency anemia
+D510	1	Vitamin B12 deficiency anemia due to intrinsic factor deficiency
+D511	1	Vitamin B12 deficiency anemia due to selective vitamin B12 malabsorption with proteinuria
+D512	1	Transcobalamin II deficiency
+D513	1	Other dietary vitamin B12 deficiency anemia
+D518	1	Other vitamin B12 deficiency anemias
+D519	1	Vitamin B12 deficiency anemia, unspecified
+D52	0	Folate deficiency anemia
+D520	1	Dietary folate deficiency anemia
+D521	1	Drug-induced folate deficiency anemia
+D528	1	Other folate deficiency anemias
+D529	1	Folate deficiency anemia, unspecified
+D53	0	Other nutritional anemias
+D530	1	Protein deficiency anemia
+D531	1	Other megaloblastic anemias, not elsewhere classified
+D532	1	Scorbutic anemia
+D538	1	Other specified nutritional anemias
+D539	1	Nutritional anemia, unspecified
+D55	0	Anemia due to enzyme disorders
+D550	1	Anemia due to glucose-6-phosphate dehydrogenase [G6PD] deficiency
+D551	1	Anemia due to other disorders of glutathione metabolism
+D552	0	Anemia due to disorders of glycolytic enzymes
+D5521	1	Anemia due to pyruvate kinase deficiency
+D5529	1	Anemia due to other disorders of glycolytic enzymes
+D553	1	Anemia due to disorders of nucleotide metabolism
+D558	1	Other anemias due to enzyme disorders
+D559	1	Anemia due to enzyme disorder, unspecified
+D56	0	Thalassemia
+D560	1	Alpha thalassemia
+D561	1	Beta thalassemia
+D562	1	Delta-beta thalassemia
+D563	1	Thalassemia minor
+D564	1	Hereditary persistence of fetal hemoglobin [HPFH]
+D565	1	Hemoglobin E-beta thalassemia
+D568	1	Other thalassemias
+D569	1	Thalassemia, unspecified
+D57	0	Sickle-cell disorders
+D570	0	Hb-SS disease with crisis
+D5700	1	Hb-SS disease with crisis, unspecified
+D5701	1	Hb-SS disease with acute chest syndrome
+D5702	1	Hb-SS disease with splenic sequestration
+D5703	1	Hb-SS disease with cerebral vascular involvement
+D5704	1	Hb-SS disease with dactylitis
+D5709	1	Hb-SS disease with crisis with other specified complication
+D571	1	Sickle-cell disease without crisis
+D572	0	Sickle-cell/Hb-C disease
+D5720	1	Sickle-cell/Hb-C disease without crisis
+D5721	0	Sickle-cell/Hb-C disease with crisis
+D57211	1	Sickle-cell/Hb-C disease with acute chest syndrome
+D57212	1	Sickle-cell/Hb-C disease with splenic sequestration
+D57213	1	Sickle-cell/Hb-C disease with cerebral vascular involvement
+D57214	1	Sickle-cell/Hb-C disease with dactylitis
+D57218	1	Sickle-cell/Hb-C disease with crisis with other specified complication
+D57219	1	Sickle-cell/Hb-C disease with crisis, unspecified
+D573	1	Sickle-cell trait
+D574	0	Sickle-cell thalassemia
+D5740	1	Sickle-cell thalassemia without crisis
+D5741	0	Sickle-cell thalassemia, unspecified, with crisis
+D57411	1	Sickle-cell thalassemia, unspecified, with acute chest syndrome
+D57412	1	Sickle-cell thalassemia, unspecified, with splenic sequestration
+D57413	1	Sickle-cell thalassemia, unspecified, with cerebral vascular involvement
+D57414	1	Sickle-cell thalassemia, unspecified, with dactylitis
+D57418	1	Sickle-cell thalassemia, unspecified, with crisis with other specified complication
+D57419	1	Sickle-cell thalassemia, unspecified, with crisis
+D5742	1	Sickle-cell thalassemia beta zero without crisis
+D5743	0	Sickle-cell thalassemia beta zero with crisis
+D57431	1	Sickle-cell thalassemia beta zero with acute chest syndrome
+D57432	1	Sickle-cell thalassemia beta zero with splenic sequestration
+D57433	1	Sickle-cell thalassemia beta zero with cerebral vascular involvement
+D57434	1	Sickle-cell thalassemia beta zero with dactylitis
+D57438	1	Sickle-cell thalassemia beta zero with crisis with other specified complication
+D57439	1	Sickle-cell thalassemia beta zero with crisis, unspecified
+D5744	1	Sickle-cell thalassemia beta plus without crisis
+D5745	0	Sickle-cell thalassemia beta plus with crisis
+D57451	1	Sickle-cell thalassemia beta plus with acute chest syndrome
+D57452	1	Sickle-cell thalassemia beta plus with splenic sequestration
+D57453	1	Sickle-cell thalassemia beta plus with cerebral vascular involvement
+D57454	1	Sickle-cell thalassemia beta plus with dactylitis
+D57458	1	Sickle-cell thalassemia beta plus with crisis with other specified complication
+D57459	1	Sickle-cell thalassemia beta plus with crisis, unspecified
+D578	0	Other sickle-cell disorders
+D5780	1	Other sickle-cell disorders without crisis
+D5781	0	Other sickle-cell disorders with crisis
+D57811	1	Other sickle-cell disorders with acute chest syndrome
+D57812	1	Other sickle-cell disorders with splenic sequestration
+D57813	1	Other sickle-cell disorders with cerebral vascular involvement
+D57814	1	Other sickle-cell disorders with dactylitis
+D57818	1	Other sickle-cell disorders with crisis with other specified complication
+D57819	1	Other sickle-cell disorders with crisis, unspecified
+D58	0	Other hereditary hemolytic anemias
+D580	1	Hereditary spherocytosis
+D581	1	Hereditary elliptocytosis
+D582	1	Other hemoglobinopathies
+D588	1	Other specified hereditary hemolytic anemias
+D589	1	Hereditary hemolytic anemia, unspecified
+D59	0	Acquired hemolytic anemia
+D590	1	Drug-induced autoimmune hemolytic anemia
+D591	0	Other autoimmune hemolytic anemias
+D5910	1	Autoimmune hemolytic anemia, unspecified
+D5911	1	Warm autoimmune hemolytic anemia
+D5912	1	Cold autoimmune hemolytic anemia
+D5913	1	Mixed type autoimmune hemolytic anemia
+D5919	1	Other autoimmune hemolytic anemia
+D592	1	Drug-induced nonautoimmune hemolytic anemia
+D593	0	Hemolytic-uremic syndrome
+D5930	1	Hemolytic-uremic syndrome, unspecified
+D5931	1	Infection-associated hemolytic-uremic syndrome
+D5932	1	Hereditary hemolytic-uremic syndrome
+D5939	1	Other hemolytic-uremic syndrome
+D594	1	Other nonautoimmune hemolytic anemias
+D595	1	Paroxysmal nocturnal hemoglobinuria [Marchiafava-Micheli]
+D596	1	Hemoglobinuria due to hemolysis from other external causes
+D598	1	Other acquired hemolytic anemias
+D599	1	Acquired hemolytic anemia, unspecified
+D60	0	Acquired pure red cell aplasia [erythroblastopenia]
+D600	1	Chronic acquired pure red cell aplasia
+D601	1	Transient acquired pure red cell aplasia
+D608	1	Other acquired pure red cell aplasias
+D609	1	Acquired pure red cell aplasia, unspecified
+D61	0	Other aplastic anemias and other bone marrow failure syndromes
+D610	0	Constitutional aplastic anemia
+D6101	1	Constitutional (pure) red blood cell aplasia
+D6102	1	Shwachman-Diamond syndrome
+D6103	1	Fanconi anemia
+D6109	1	Other constitutional aplastic anemia
+D611	1	Drug-induced aplastic anemia
+D612	1	Aplastic anemia due to other external agents
+D613	1	Idiopathic aplastic anemia
+D618	0	Other specified aplastic anemias and other bone marrow failure syndromes
+D6181	0	Pancytopenia
+D61810	1	Antineoplastic chemotherapy induced pancytopenia
+D61811	1	Other drug-induced pancytopenia
+D61818	1	Other pancytopenia
+D6182	1	Myelophthisis
+D6189	1	Other specified aplastic anemias and other bone marrow failure syndromes
+D619	1	Aplastic anemia, unspecified
+D62	1	Acute posthemorrhagic anemia
+D63	0	Anemia in chronic diseases classified elsewhere
+D630	1	Anemia in neoplastic disease
+D631	1	Anemia in chronic kidney disease
+D638	1	Anemia in other chronic diseases classified elsewhere
+D64	0	Other anemias
+D640	1	Hereditary sideroblastic anemia
+D641	1	Secondary sideroblastic anemia due to disease
+D642	1	Secondary sideroblastic anemia due to drugs and toxins
+D643	1	Other sideroblastic anemias
+D644	1	Congenital dyserythropoietic anemia
+D648	0	Other specified anemias
+D6481	1	Anemia due to antineoplastic chemotherapy
+D6489	1	Other specified anemias
+D649	1	Anemia, unspecified
+D65	1	Disseminated intravascular coagulation [defibrination syndrome]
+D66	1	Hereditary factor VIII deficiency
+D67	1	Hereditary factor IX deficiency
+D68	0	Other coagulation defects
+D680	0	Von Willebrand disease
+D6800	1	Von Willebrand disease, unspecified
+D6801	1	Von Willebrand disease, type 1
+D6802	0	Von Willebrand disease, type 2
+D68020	1	Von Willebrand disease, type 2A
+D68021	1	Von Willebrand disease, type 2B
+D68022	1	Von Willebrand disease, type 2M
+D68023	1	Von Willebrand disease, type 2N
+D68029	1	Von Willebrand disease, type 2, unspecified
+D6803	1	Von Willebrand disease, type 3
+D6804	1	Acquired von Willebrand disease
+D6809	1	Other von Willebrand disease
+D681	1	Hereditary factor XI deficiency
+D682	1	Hereditary deficiency of other clotting factors
+D683	0	Hemorrhagic disorder due to circulating anticoagulants
+D6831	0	Hemorrhagic disorder due to intrinsic circulating anticoagulants, antibodies, or inhibitors
+D68311	1	Acquired hemophilia
+D68312	1	Antiphospholipid antibody with hemorrhagic disorder
+D68318	1	Other hemorrhagic disorder due to intrinsic circulating anticoagulants, antibodies, or inhibitors
+D6832	1	Hemorrhagic disorder due to extrinsic circulating anticoagulants
+D684	1	Acquired coagulation factor deficiency
+D685	0	Primary thrombophilia
+D6851	1	Activated protein C resistance
+D6852	1	Prothrombin gene mutation
+D6859	1	Other primary thrombophilia
+D686	0	Other thrombophilia
+D6861	1	Antiphospholipid syndrome
+D6862	1	Lupus anticoagulant syndrome
+D6869	1	Other thrombophilia
+D688	1	Other specified coagulation defects
+D689	1	Coagulation defect, unspecified
+D69	0	Purpura and other hemorrhagic conditions
+D690	1	Allergic purpura
+D691	0	Qualitative platelet defects
+D6911	1	Glanzmann thrombasthenia
+D6919	1	Other qualitative platelet defects
+D692	1	Other nonthrombocytopenic purpura
+D693	1	Immune thrombocytopenic purpura
+D694	0	Other primary thrombocytopenia
+D6941	1	Evans syndrome
+D6942	1	Congenital and hereditary thrombocytopenia purpura
+D6949	1	Other primary thrombocytopenia
+D695	0	Secondary thrombocytopenia
+D6951	1	Posttransfusion purpura
+D6959	1	Other secondary thrombocytopenia
+D696	1	Thrombocytopenia, unspecified
+D698	1	Other specified hemorrhagic conditions
+D699	1	Hemorrhagic condition, unspecified
+D70	0	Neutropenia
+D700	1	Congenital agranulocytosis
+D701	1	Agranulocytosis secondary to cancer chemotherapy
+D702	1	Other drug-induced agranulocytosis
+D703	1	Neutropenia due to infection
+D704	1	Cyclic neutropenia
+D708	1	Other neutropenia
+D709	1	Neutropenia, unspecified
+D71	0	Functional disorders of polymorphonuclear neutrophils
+D711	1	Leukocyte adhesion deficiency
+D718	1	Other functional disorders of polymorphonuclear neutrophils
+D719	1	Functional disorders of polymorphonuclear neutrophils, unspecified
+D72	0	Other disorders of white blood cells
+D720	1	Genetic anomalies of leukocytes
+D721	0	Eosinophilia
+D7210	1	Eosinophilia, unspecified
+D7211	0	Hypereosinophilic syndrome [HES]
+D72110	1	Idiopathic hypereosinophilic syndrome [IHES]
+D72111	1	Lymphocytic Variant Hypereosinophilic Syndrome [LHES]
+D72118	1	Other hypereosinophilic syndrome
+D72119	1	Hypereosinophilic syndrome [HES], unspecified
+D7212	1	Drug rash with eosinophilia and systemic symptoms syndrome
+D7218	1	Eosinophilia in diseases classified elsewhere
+D7219	1	Other eosinophilia
+D728	0	Other specified disorders of white blood cells
+D7281	0	Decreased white blood cell count
+D72810	1	Lymphocytopenia
+D72818	1	Other decreased white blood cell count
+D72819	1	Decreased white blood cell count, unspecified
+D7282	0	Elevated white blood cell count
+D72820	1	Lymphocytosis (symptomatic)
+D72821	1	Monocytosis (symptomatic)
+D72822	1	Plasmacytosis
+D72823	1	Leukemoid reaction
+D72824	1	Basophilia
+D72825	1	Bandemia
+D72828	1	Other elevated white blood cell count
+D72829	1	Elevated white blood cell count, unspecified
+D7289	1	Other specified disorders of white blood cells
+D729	1	Disorder of white blood cells, unspecified
+D73	0	Diseases of spleen
+D730	1	Hyposplenism
+D731	1	Hypersplenism
+D732	1	Chronic congestive splenomegaly
+D733	1	Abscess of spleen
+D734	1	Cyst of spleen
+D735	1	Infarction of spleen
+D738	0	Other diseases of spleen
+D7381	1	Neutropenic splenomegaly
+D7389	1	Other diseases of spleen
+D739	1	Disease of spleen, unspecified
+D74	0	Methemoglobinemia
+D740	1	Congenital methemoglobinemia
+D748	1	Other methemoglobinemias
+D749	1	Methemoglobinemia, unspecified
+D75	0	Other and unspecified diseases of blood and blood-forming organs
+D750	1	Familial erythrocytosis
+D751	1	Secondary polycythemia
+D758	0	Other specified diseases of blood and blood-forming organs
+D7581	1	Myelofibrosis
+D7582	0	Heparin induced thrombocytopenia (HIT)
+D75821	1	Non-immune heparin-induced thrombocytopenia
+D75822	1	Immune-mediated heparin-induced thrombocytopenia
+D75828	1	Other heparin-induced thrombocytopenia syndrome
+D75829	1	Heparin-induced thrombocytopenia, unspecified
+D7583	0	Thrombocytosis
+D75838	1	Other thrombocytosis
+D75839	1	Thrombocytosis, unspecified
+D7584	1	Other platelet-activating anti-PF4 disorders
+D7589	1	Other specified diseases of blood and blood-forming organs
+D759	1	Disease of blood and blood-forming organs, unspecified
+D75A	1	Glucose-6-phosphate dehydrogenase (G6PD) deficiency without anemia
+D76	0	Other specified diseases with participation of lymphoreticular and reticulohistiocytic tissue
+D761	1	Hemophagocytic lymphohistiocytosis
+D762	1	Hemophagocytic syndrome, infection-associated
+D763	1	Other histiocytosis syndromes
+D77	1	Other disorders of blood and blood-forming organs in diseases classified elsewhere
+D78	0	Intraoperative and postprocedural complications of the spleen
+D780	0	Intraoperative hemorrhage and hematoma of the spleen complicating a procedure
+D7801	1	Intraoperative hemorrhage and hematoma of the spleen complicating a procedure on the spleen
+D7802	1	Intraoperative hemorrhage and hematoma of the spleen complicating other procedure
+D781	0	Accidental puncture and laceration of the spleen during a procedure
+D7811	1	Accidental puncture and laceration of the spleen during a procedure on the spleen
+D7812	1	Accidental puncture and laceration of the spleen during other procedure
+D782	0	Postprocedural hemorrhage of the spleen following a procedure
+D7821	1	Postprocedural hemorrhage of the spleen following a procedure on the spleen
+D7822	1	Postprocedural hemorrhage of the spleen following other procedure
+D783	0	Postprocedural hematoma and seroma of the spleen following a procedure
+D7831	1	Postprocedural hematoma of the spleen following a procedure on the spleen
+D7832	1	Postprocedural hematoma of the spleen following other procedure
+D7833	1	Postprocedural seroma of the spleen following a procedure on the spleen
+D7834	1	Postprocedural seroma of the spleen following other procedure
+D788	0	Other intraoperative and postprocedural complications of the spleen
+D7881	1	Other intraoperative complications of the spleen
+D7889	1	Other postprocedural complications of the spleen
+D80	0	Immunodeficiency with predominantly antibody defects
+D800	1	Hereditary hypogammaglobulinemia
+D801	1	Nonfamilial hypogammaglobulinemia
+D802	1	Selective deficiency of immunoglobulin A [IgA]
+D803	1	Selective deficiency of immunoglobulin G [IgG] subclasses
+D804	1	Selective deficiency of immunoglobulin M [IgM]
+D805	1	Immunodeficiency with increased immunoglobulin M [IgM]
+D806	1	Antibody deficiency with near-normal immunoglobulins or with hyperimmunoglobulinemia
+D807	1	Transient hypogammaglobulinemia of infancy
+D808	1	Other immunodeficiencies with predominantly antibody defects
+D809	1	Immunodeficiency with predominantly antibody defects, unspecified
+D81	0	Combined immunodeficiencies
+D810	1	Severe combined immunodeficiency [SCID] with reticular dysgenesis
+D811	1	Severe combined immunodeficiency [SCID] with low T- and B-cell numbers
+D812	1	Severe combined immunodeficiency [SCID] with low or normal B-cell numbers
+D813	0	Adenosine deaminase [ADA] deficiency
+D8130	1	Adenosine deaminase deficiency, unspecified
+D8131	1	Severe combined immunodeficiency due to adenosine deaminase deficiency
+D8132	1	Adenosine deaminase 2 deficiency
+D8139	1	Other adenosine deaminase deficiency
+D814	1	Nezelof's syndrome
+D815	1	Purine nucleoside phosphorylase [PNP] deficiency
+D816	1	Major histocompatibility complex class I deficiency
+D817	1	Major histocompatibility complex class II deficiency
+D818	0	Other combined immunodeficiencies
+D8181	0	Biotin-dependent carboxylase deficiency
+D81810	1	Biotinidase deficiency
+D81818	1	Other biotin-dependent carboxylase deficiency
+D81819	1	Biotin-dependent carboxylase deficiency, unspecified
+D8182	1	Activated Phosphoinositide 3-kinase Delta Syndrome [APDS]
+D8189	1	Other combined immunodeficiencies
+D819	1	Combined immunodeficiency, unspecified
+D82	0	Immunodeficiency associated with other major defects
+D820	1	Wiskott-Aldrich syndrome
+D821	1	Di George's syndrome
+D822	1	Immunodeficiency with short-limbed stature
+D823	1	Immunodeficiency following hereditary defective response to Epstein-Barr virus
+D824	1	Hyperimmunoglobulin E [IgE] syndrome
+D828	1	Immunodeficiency associated with other specified major defects
+D829	1	Immunodeficiency associated with major defect, unspecified
+D83	0	Common variable immunodeficiency
+D830	1	Common variable immunodeficiency with predominant abnormalities of B-cell numbers and function
+D831	1	Common variable immunodeficiency with predominant immunoregulatory T-cell disorders
+D832	1	Common variable immunodeficiency with autoantibodies to B- or T-cells
+D838	1	Other common variable immunodeficiencies
+D839	1	Common variable immunodeficiency, unspecified
+D84	0	Other immunodeficiencies
+D840	1	Lymphocyte function antigen-1 [LFA-1] defect
+D841	1	Defects in the complement system
+D848	0	Other specified immunodeficiencies
+D8481	1	Immunodeficiency due to conditions classified elsewhere
+D8482	0	Immunodeficiency due to drugs and external causes
+D84821	1	Immunodeficiency due to drugs
+D84822	1	Immunodeficiency due to external causes
+D8489	1	Other immunodeficiencies
+D849	1	Immunodeficiency, unspecified
+D86	0	Sarcoidosis
+D860	1	Sarcoidosis of lung
+D861	1	Sarcoidosis of lymph nodes
+D862	1	Sarcoidosis of lung with sarcoidosis of lymph nodes
+D863	1	Sarcoidosis of skin
+D868	0	Sarcoidosis of other sites
+D8681	1	Sarcoid meningitis
+D8682	1	Multiple cranial nerve palsies in sarcoidosis
+D8683	1	Sarcoid iridocyclitis
+D8684	1	Sarcoid pyelonephritis
+D8685	1	Sarcoid myocarditis
+D8686	1	Sarcoid arthropathy
+D8687	1	Sarcoid myositis
+D8689	1	Sarcoidosis of other sites
+D869	1	Sarcoidosis, unspecified
+D89	0	Other disorders involving the immune mechanism, not elsewhere classified
+D890	1	Polyclonal hypergammaglobulinemia
+D891	1	Cryoglobulinemia
+D892	1	Hypergammaglobulinemia, unspecified
+D893	1	Immune reconstitution syndrome
+D894	0	Mast cell activation syndrome and related disorders
+D8940	1	Mast cell activation, unspecified
+D8941	1	Monoclonal mast cell activation syndrome
+D8942	1	Idiopathic mast cell activation syndrome
+D8943	1	Secondary mast cell activation
+D8944	1	Hereditary alpha tryptasemia
+D8949	1	Other mast cell activation disorder
+D898	0	Other specified disorders involving the immune mechanism, not elsewhere classified
+D8981	0	Graft-versus-host disease
+D89810	1	Acute graft-versus-host disease
+D89811	1	Chronic graft-versus-host disease
+D89812	1	Acute on chronic graft-versus-host disease
+D89813	1	Graft-versus-host disease, unspecified
+D8982	1	Autoimmune lymphoproliferative syndrome [ALPS]
+D8983	0	Cytokine release syndrome
+D89831	1	Cytokine release syndrome, grade 1
+D89832	1	Cytokine release syndrome, grade 2
+D89833	1	Cytokine release syndrome, grade 3
+D89834	1	Cytokine release syndrome, grade 4
+D89835	1	Cytokine release syndrome, grade 5
+D89839	1	Cytokine release syndrome, grade unspecified
+D8984	1	IgG4-related disease
+D8989	1	Other specified disorders involving the immune mechanism, not elsewhere classified
+D899	1	Disorder involving the immune mechanism, unspecified

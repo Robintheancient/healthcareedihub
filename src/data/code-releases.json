@@ -1,0 +1,100 @@
+{
+  "icd10cm": [
+    {
+      "id": "2026-10",
+      "label": "FY 2027",
+      "from": "2026-10-01",
+      "source": "https://www.cms.gov/files/zip/2027-code-descriptions-tabular-order.zip",
+      "codes": 98403,
+      "billable": 74879,
+      "parts": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    {
+      "id": "2027-04",
+      "label": "FY 2027, April update",
+      "from": "2027-04-01",
+      "source": "https://www.cms.gov/files/zip/april-1-2027-code-descriptions-tabular-order.zip",
+      "codes": 98405,
+      "billable": 74880,
+      "parts": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ]
+    }
+  ],
+  "hcpcs": [
+    {
+      "id": "2026-10",
+      "label": "October 2026",
+      "from": "2026-10-01",
+      "source": "https://www.cms.gov/files/zip/october-2026-alpha-numeric-hcpcs-file.zip",
+      "codes": 8770,
+      "modifiers": 384,
+      "parts": [
+        "all"
+      ]
+    },
+    {
+      "id": "2027-01",
+      "label": "January 2027",
+      "from": "2027-01-01",
+      "source": "https://www.cms.gov/files/zip/january-2027-alpha-numeric-hcpcs-file.zip",
+      "codes": 8929,
+      "modifiers": 389,
+      "parts": [
+        "all"
+      ]
+    }
+  ]
+}

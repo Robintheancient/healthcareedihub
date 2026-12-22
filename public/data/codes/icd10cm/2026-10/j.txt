@@ -1,0 +1,478 @@
+J00	1	Acute nasopharyngitis [common cold]
+J01	0	Acute sinusitis
+J010	0	Acute maxillary sinusitis
+J0100	1	Acute maxillary sinusitis, unspecified
+J0101	1	Acute recurrent maxillary sinusitis
+J011	0	Acute frontal sinusitis
+J0110	1	Acute frontal sinusitis, unspecified
+J0111	1	Acute recurrent frontal sinusitis
+J012	0	Acute ethmoidal sinusitis
+J0120	1	Acute ethmoidal sinusitis, unspecified
+J0121	1	Acute recurrent ethmoidal sinusitis
+J013	0	Acute sphenoidal sinusitis
+J0130	1	Acute sphenoidal sinusitis, unspecified
+J0131	1	Acute recurrent sphenoidal sinusitis
+J014	0	Acute pansinusitis
+J0140	1	Acute pansinusitis, unspecified
+J0141	1	Acute recurrent pansinusitis
+J018	0	Other acute sinusitis
+J0180	1	Other acute sinusitis
+J0181	1	Other acute recurrent sinusitis
+J019	0	Acute sinusitis, unspecified
+J0190	1	Acute sinusitis, unspecified
+J0191	1	Acute recurrent sinusitis, unspecified
+J02	0	Acute pharyngitis
+J020	1	Streptococcal pharyngitis
+J028	1	Acute pharyngitis due to other specified organisms
+J029	1	Acute pharyngitis, unspecified
+J03	0	Acute tonsillitis
+J030	0	Streptococcal tonsillitis
+J0300	1	Acute streptococcal tonsillitis, unspecified
+J0301	1	Acute recurrent streptococcal tonsillitis
+J038	0	Acute tonsillitis due to other specified organisms
+J0380	1	Acute tonsillitis due to other specified organisms
+J0381	1	Acute recurrent tonsillitis due to other specified organisms
+J039	0	Acute tonsillitis, unspecified
+J0390	1	Acute tonsillitis, unspecified
+J0391	1	Acute recurrent tonsillitis, unspecified
+J04	0	Acute laryngitis and tracheitis
+J040	1	Acute laryngitis
+J041	0	Acute tracheitis
+J0410	1	Acute tracheitis without obstruction
+J0411	1	Acute tracheitis with obstruction
+J042	1	Acute laryngotracheitis
+J043	0	Supraglottitis, unspecified
+J0430	1	Supraglottitis, unspecified, without obstruction
+J0431	1	Supraglottitis, unspecified, with obstruction
+J05	0	Acute obstructive laryngitis [croup] and epiglottitis
+J050	1	Acute obstructive laryngitis [croup]
+J051	0	Acute epiglottitis
+J0510	1	Acute epiglottitis without obstruction
+J0511	1	Acute epiglottitis with obstruction
+J06	0	Acute upper respiratory infections of multiple and unspecified sites
+J060	1	Acute laryngopharyngitis
+J069	1	Acute upper respiratory infection, unspecified
+J09	0	Influenza due to certain identified influenza viruses
+J09X	0	Influenza due to identified novel influenza A virus
+J09X1	1	Influenza due to identified novel influenza A virus with pneumonia
+J09X2	1	Influenza due to identified novel influenza A virus with other respiratory manifestations
+J09X3	1	Influenza due to identified novel influenza A virus with gastrointestinal manifestations
+J09X9	1	Influenza due to identified novel influenza A virus with other manifestations
+J10	0	Influenza due to other identified influenza virus
+J100	0	Influenza due to other identified influenza virus with pneumonia
+J1000	1	Influenza due to other identified influenza virus with unspecified type of pneumonia
+J1001	1	Influenza due to other identified influenza virus with the same other identified influenza virus pneumonia
+J1008	1	Influenza due to other identified influenza virus with other specified pneumonia
+J101	1	Influenza due to other identified influenza virus with other respiratory manifestations
+J102	1	Influenza due to other identified influenza virus with gastrointestinal manifestations
+J108	0	Influenza due to other identified influenza virus with other manifestations
+J1081	1	Influenza due to other identified influenza virus with encephalopathy
+J1082	1	Influenza due to other identified influenza virus with myocarditis
+J1083	1	Influenza due to other identified influenza virus with otitis media
+J1089	1	Influenza due to other identified influenza virus with other manifestations
+J11	0	Influenza due to unidentified influenza virus
+J110	0	Influenza due to unidentified influenza virus with pneumonia
+J1100	1	Influenza due to unidentified influenza virus with unspecified type of pneumonia
+J1108	1	Influenza due to unidentified influenza virus with specified pneumonia
+J111	1	Influenza due to unidentified influenza virus with other respiratory manifestations
+J112	1	Influenza due to unidentified influenza virus with gastrointestinal manifestations
+J118	0	Influenza due to unidentified influenza virus with other manifestations
+J1181	1	Influenza due to unidentified influenza virus with encephalopathy
+J1182	1	Influenza due to unidentified influenza virus with myocarditis
+J1183	1	Influenza due to unidentified influenza virus with otitis media
+J1189	1	Influenza due to unidentified influenza virus with other manifestations
+J12	0	Viral pneumonia, not elsewhere classified
+J120	1	Adenoviral pneumonia
+J121	1	Respiratory syncytial virus pneumonia
+J122	1	Parainfluenza virus pneumonia
+J123	1	Human metapneumovirus pneumonia
+J128	0	Other viral pneumonia
+J1281	1	Pneumonia due to SARS-associated coronavirus
+J1282	1	Pneumonia due to coronavirus disease 2019
+J1289	1	Other viral pneumonia
+J129	1	Viral pneumonia, unspecified
+J13	1	Pneumonia due to Streptococcus pneumoniae
+J14	1	Pneumonia due to Hemophilus influenzae
+J15	0	Bacterial pneumonia, not elsewhere classified
+J150	1	Pneumonia due to Klebsiella pneumoniae
+J151	1	Pneumonia due to Pseudomonas
+J152	0	Pneumonia due to staphylococcus
+J1520	1	Pneumonia due to staphylococcus, unspecified
+J1521	0	Pneumonia due to staphylococcus aureus
+J15211	1	Pneumonia due to Methicillin susceptible Staphylococcus aureus
+J15212	1	Pneumonia due to Methicillin resistant Staphylococcus aureus
+J1529	1	Pneumonia due to other staphylococcus
+J153	1	Pneumonia due to streptococcus, group B
+J154	1	Pneumonia due to other streptococci
+J155	1	Pneumonia due to Escherichia coli
+J156	0	Pneumonia due to other Gram-negative bacteria
+J1561	1	Pneumonia due to Acinetobacter baumannii
+J1569	1	Pneumonia due to other Gram-negative bacteria
+J157	1	Pneumonia due to Mycoplasma pneumoniae
+J158	1	Pneumonia due to other specified bacteria
+J159	1	Unspecified bacterial pneumonia
+J16	0	Pneumonia due to other infectious organisms, not elsewhere classified
+J160	1	Chlamydial pneumonia
+J168	1	Pneumonia due to other specified infectious organisms
+J17	1	Pneumonia in diseases classified elsewhere
+J18	0	Pneumonia, unspecified organism
+J180	1	Bronchopneumonia, unspecified organism
+J181	1	Lobar pneumonia, unspecified organism
+J182	1	Hypostatic pneumonia, unspecified organism
+J188	1	Other pneumonia, unspecified organism
+J189	1	Pneumonia, unspecified organism
+J20	0	Acute bronchitis
+J200	1	Acute bronchitis due to Mycoplasma pneumoniae
+J201	1	Acute bronchitis due to Hemophilus influenzae
+J202	1	Acute bronchitis due to streptococcus
+J203	1	Acute bronchitis due to coxsackievirus
+J204	1	Acute bronchitis due to parainfluenza virus
+J205	1	Acute bronchitis due to respiratory syncytial virus
+J206	1	Acute bronchitis due to rhinovirus
+J207	1	Acute bronchitis due to echovirus
+J208	1	Acute bronchitis due to other specified organisms
+J209	1	Acute bronchitis, unspecified
+J21	0	Acute bronchiolitis
+J210	1	Acute bronchiolitis due to respiratory syncytial virus
+J211	1	Acute bronchiolitis due to human metapneumovirus
+J218	1	Acute bronchiolitis due to other specified organisms
+J219	1	Acute bronchiolitis, unspecified
+J22	1	Unspecified acute lower respiratory infection
+J30	0	Vasomotor and allergic rhinitis
+J300	1	Vasomotor rhinitis
+J301	1	Allergic rhinitis due to pollen
+J302	1	Other seasonal allergic rhinitis
+J305	1	Allergic rhinitis due to food
+J308	0	Other allergic rhinitis
+J3081	1	Allergic rhinitis due to animal (cat) (dog) hair and dander
+J3089	1	Other allergic rhinitis
+J309	1	Allergic rhinitis, unspecified
+J31	0	Chronic rhinitis, nasopharyngitis and pharyngitis
+J310	1	Chronic rhinitis
+J311	1	Chronic nasopharyngitis
+J312	1	Chronic pharyngitis
+J32	0	Chronic sinusitis
+J320	1	Chronic maxillary sinusitis
+J321	1	Chronic frontal sinusitis
+J322	1	Chronic ethmoidal sinusitis
+J323	1	Chronic sphenoidal sinusitis
+J324	1	Chronic pansinusitis
+J328	1	Other chronic sinusitis
+J329	1	Chronic sinusitis, unspecified
+J33	0	Nasal polyp
+J330	1	Polyp of nasal cavity
+J331	1	Polypoid sinus degeneration
+J338	1	Other polyp of sinus
+J339	1	Nasal polyp, unspecified
+J34	0	Other and unspecified disorders of nose and nasal sinuses
+J340	1	Abscess, furuncle and carbuncle of nose
+J341	1	Cyst and mucocele of nose and nasal sinus
+J342	1	Deviated nasal septum
+J343	1	Hypertrophy of nasal turbinates
+J348	0	Other specified disorders of nose and nasal sinuses
+J3481	1	Nasal mucositis (ulcerative)
+J3482	0	Nasal valve collapse
+J34820	0	Internal nasal valve collapse
+J348200	1	Internal nasal valve collapse, unspecified
+J348201	1	Internal nasal valve collapse, static
+J348202	1	Internal nasal valve collapse, dynamic
+J34821	0	External nasal valve collapse
+J348210	1	External nasal valve collapse, unspecified
+J348211	1	External nasal valve collapse, static
+J348212	1	External nasal valve collapse, dynamic
+J34829	1	Nasal valve collapse, unspecified
+J3483	0	Odontogenic sinusitis
+J34830	1	Odontogenic sinusitis, maxillary sinus
+J34831	1	Odontogenic sinusitis, ethmoid sinus
+J34832	1	Odontogenic sinusitis, frontal sinus
+J34833	1	Odontogenic sinusitis, sphenoid sinus
+J34839	1	Odontogenic sinusitis, unspecified
+J3489	1	Other specified disorders of nose and nasal sinuses
+J349	1	Unspecified disorder of nose and nasal sinuses
+J35	0	Chronic diseases of tonsils and adenoids
+J350	0	Chronic tonsillitis and adenoiditis
+J3501	1	Chronic tonsillitis
+J3502	1	Chronic adenoiditis
+J3503	1	Chronic tonsillitis and adenoiditis
+J351	1	Hypertrophy of tonsils
+J352	1	Hypertrophy of adenoids
+J353	1	Hypertrophy of tonsils with hypertrophy of adenoids
+J358	1	Other chronic diseases of tonsils and adenoids
+J359	1	Chronic disease of tonsils and adenoids, unspecified
+J36	1	Peritonsillar abscess
+J37	0	Chronic laryngitis and laryngotracheitis
+J370	1	Chronic laryngitis
+J371	1	Chronic laryngotracheitis
+J38	0	Diseases of vocal cords and larynx, not elsewhere classified
+J380	0	Paralysis of vocal cords and larynx
+J3800	1	Paralysis of vocal cords and larynx, unspecified
+J3801	1	Paralysis of vocal cords and larynx, unilateral
+J3802	1	Paralysis of vocal cords and larynx, bilateral
+J381	1	Polyp of vocal cord and larynx
+J382	1	Nodules of vocal cords
+J383	1	Other diseases of vocal cords
+J384	1	Edema of larynx
+J385	1	Laryngeal spasm
+J386	1	Stenosis of larynx
+J387	1	Other diseases of larynx
+J39	0	Other diseases of upper respiratory tract
+J390	1	Retropharyngeal and parapharyngeal abscess
+J391	1	Other abscess of pharynx
+J392	1	Other diseases of pharynx
+J393	1	Upper respiratory tract hypersensitivity reaction, site unspecified
+J398	1	Other specified diseases of upper respiratory tract
+J399	1	Disease of upper respiratory tract, unspecified
+J40	1	Bronchitis, not specified as acute or chronic
+J41	0	Simple and mucopurulent chronic bronchitis
+J410	1	Simple chronic bronchitis
+J411	1	Mucopurulent chronic bronchitis
+J418	1	Mixed simple and mucopurulent chronic bronchitis
+J42	1	Unspecified chronic bronchitis
+J43	0	Emphysema
+J430	1	Unilateral pulmonary emphysema [MacLeod's syndrome]
+J431	1	Panlobular emphysema
+J432	1	Centrilobular emphysema
+J438	1	Other emphysema
+J439	1	Emphysema, unspecified
+J44	0	Other chronic obstructive pulmonary disease
+J440	1	Chronic obstructive pulmonary disease with (acute) lower respiratory infection
+J441	1	Chronic obstructive pulmonary disease with (acute) exacerbation
+J448	0	Other specified chronic obstructive pulmonary disease
+J4481	1	Bronchiolitis obliterans and bronchiolitis obliterans syndrome
+J4489	1	Other specified chronic obstructive pulmonary disease
+J449	1	Chronic obstructive pulmonary disease, unspecified
+J4A	0	Chronic lung allograft dysfunction
+J4A0	1	Restrictive allograft syndrome
+J4A8	1	Other chronic lung allograft dysfunction
+J4A9	1	Chronic lung allograft dysfunction, unspecified
+J4B	1	Pulmonary mycetoma
+J45	0	Asthma
+J452	0	Mild intermittent asthma
+J4520	1	Mild intermittent asthma, uncomplicated
+J4521	1	Mild intermittent asthma with (acute) exacerbation
+J4522	1	Mild intermittent asthma with status asthmaticus
+J453	0	Mild persistent asthma
+J4530	1	Mild persistent asthma, uncomplicated
+J4531	1	Mild persistent asthma with (acute) exacerbation
+J4532	1	Mild persistent asthma with status asthmaticus
+J454	0	Moderate persistent asthma
+J4540	1	Moderate persistent asthma, uncomplicated
+J4541	1	Moderate persistent asthma with (acute) exacerbation
+J4542	1	Moderate persistent asthma with status asthmaticus
+J455	0	Severe persistent asthma
+J4550	1	Severe persistent asthma, uncomplicated
+J4551	1	Severe persistent asthma with (acute) exacerbation
+J4552	1	Severe persistent asthma with status asthmaticus
+J459	0	Other and unspecified asthma
+J4590	0	Unspecified asthma
+J45901	1	Unspecified asthma with (acute) exacerbation
+J45902	1	Unspecified asthma with status asthmaticus
+J45909	1	Unspecified asthma, uncomplicated
+J4599	0	Other asthma
+J45990	1	Exercise induced bronchospasm
+J45991	1	Cough variant asthma
+J45998	1	Other asthma
+J47	0	Bronchiectasis
+J470	1	Bronchiectasis with acute lower respiratory infection
+J471	1	Bronchiectasis with (acute) exacerbation
+J479	1	Bronchiectasis, uncomplicated
+J60	1	Coalworker's pneumoconiosis
+J61	1	Pneumoconiosis due to asbestos and other mineral fibers
+J62	0	Pneumoconiosis due to dust containing silica
+J620	1	Pneumoconiosis due to talc dust
+J628	1	Pneumoconiosis due to other dust containing silica
+J63	0	Pneumoconiosis due to other inorganic dusts
+J630	1	Aluminosis (of lung)
+J631	1	Bauxite fibrosis (of lung)
+J632	1	Berylliosis
+J633	1	Graphite fibrosis (of lung)
+J634	1	Siderosis
+J635	1	Stannosis
+J636	1	Pneumoconiosis due to other specified inorganic dusts
+J64	1	Unspecified pneumoconiosis
+J65	1	Pneumoconiosis associated with tuberculosis
+J66	0	Airway disease due to specific organic dust
+J660	1	Byssinosis
+J661	1	Flax-dressers' disease
+J662	1	Cannabinosis
+J668	1	Airway disease due to other specific organic dusts
+J67	0	Hypersensitivity pneumonitis due to organic dust
+J670	1	Farmer's lung
+J671	1	Bagassosis
+J672	1	Bird fancier's lung
+J673	1	Suberosis
+J674	1	Maltworker's lung
+J675	1	Mushroom-worker's lung
+J676	1	Maple-bark-stripper's lung
+J677	1	Air conditioner and humidifier lung
+J678	1	Hypersensitivity pneumonitis due to other organic dusts
+J679	1	Hypersensitivity pneumonitis due to unspecified organic dust
+J68	0	Respiratory conditions due to inhalation of chemicals, gases, fumes and vapors
+J680	1	Bronchitis and pneumonitis due to chemicals, gases, fumes and vapors
+J681	1	Pulmonary edema due to chemicals, gases, fumes and vapors
+J682	1	Upper respiratory inflammation due to chemicals, gases, fumes and vapors, not elsewhere classified
+J683	1	Other acute and subacute respiratory conditions due to chemicals, gases, fumes and vapors
+J684	1	Chronic respiratory conditions due to chemicals, gases, fumes and vapors
+J688	1	Other respiratory conditions due to chemicals, gases, fumes and vapors
+J689	1	Unspecified respiratory condition due to chemicals, gases, fumes and vapors
+J69	0	Pneumonitis due to solids and liquids
+J690	1	Pneumonitis due to inhalation of food and vomit
+J691	1	Pneumonitis due to inhalation of oils and essences
+J698	1	Pneumonitis due to inhalation of other solids and liquids
+J70	0	Respiratory conditions due to other external agents
+J700	1	Acute pulmonary manifestations due to radiation
+J701	1	Chronic and other pulmonary manifestations due to radiation
+J702	1	Acute drug-induced interstitial lung disorders
+J703	1	Chronic drug-induced interstitial lung disorders
+J704	1	Drug-induced interstitial lung disorders, unspecified
+J705	1	Respiratory conditions due to smoke inhalation
+J708	1	Respiratory conditions due to other specified external agents
+J709	1	Respiratory conditions due to unspecified external agent
+J80	1	Acute respiratory distress syndrome
+J81	0	Pulmonary edema
+J810	1	Acute pulmonary edema
+J811	1	Chronic pulmonary edema
+J82	0	Pulmonary eosinophilia, not elsewhere classified
+J828	0	Pulmonary eosinophilia, not elsewhere classified
+J8281	1	Chronic eosinophilic pneumonia
+J8282	1	Acute eosinophilic pneumonia
+J8283	1	Eosinophilic asthma
+J8289	1	Other pulmonary eosinophilia, not elsewhere classified
+J84	0	Other interstitial pulmonary diseases
+J840	0	Alveolar and parieto-alveolar conditions
+J8401	1	Alveolar proteinosis
+J8402	1	Pulmonary alveolar microlithiasis
+J8403	1	Idiopathic pulmonary hemosiderosis
+J8409	1	Other alveolar and parieto-alveolar conditions
+J841	0	Other interstitial pulmonary diseases with fibrosis
+J8410	1	Pulmonary fibrosis, unspecified
+J8411	0	Idiopathic interstitial pneumonia
+J84111	1	Idiopathic interstitial pneumonia, not otherwise specified
+J84112	1	Idiopathic pulmonary fibrosis
+J84113	1	Idiopathic non-specific interstitial pneumonitis
+J84114	1	Acute interstitial pneumonitis
+J84115	1	Respiratory bronchiolitis interstitial lung disease
+J84116	1	Cryptogenic organizing pneumonia
+J84117	1	Desquamative interstitial pneumonia
+J8417	0	Other interstitial pulmonary diseases with fibrosis in diseases classified elsewhere
+J84170	1	Interstitial lung disease with progressive fibrotic phenotype in diseases classified elsewhere
+J84178	1	Other interstitial pulmonary diseases with fibrosis in diseases classified elsewhere
+J842	1	Lymphoid interstitial pneumonia
+J848	0	Other specified interstitial pulmonary diseases
+J8481	1	Lymphangioleiomyomatosis
+J8482	1	Adult pulmonary Langerhans cell histiocytosis
+J8483	1	Surfactant mutations of the lung
+J8484	0	Other interstitial lung diseases of childhood
+J84841	1	Neuroendocrine cell hyperplasia of infancy
+J84842	1	Pulmonary interstitial glycogenosis
+J84843	1	Alveolar capillary dysplasia with vein misalignment
+J84848	1	Other interstitial lung diseases of childhood
+J8489	1	Other specified interstitial pulmonary diseases
+J849	1	Interstitial pulmonary disease, unspecified
+J85	0	Abscess of lung and mediastinum
+J850	1	Gangrene and necrosis of lung
+J851	1	Abscess of lung with pneumonia
+J852	1	Abscess of lung without pneumonia
+J853	1	Abscess of mediastinum
+J86	0	Pyothorax
+J860	1	Pyothorax with fistula
+J869	1	Pyothorax without fistula
+J90	1	Pleural effusion, not elsewhere classified
+J91	0	Pleural effusion in conditions classified elsewhere
+J910	1	Malignant pleural effusion
+J918	1	Pleural effusion in other conditions classified elsewhere
+J92	0	Pleural plaque
+J920	1	Pleural plaque with presence of asbestos
+J929	1	Pleural plaque without asbestos
+J93	0	Pneumothorax and air leak
+J930	1	Spontaneous tension pneumothorax
+J931	0	Other spontaneous pneumothorax
+J9311	1	Primary spontaneous pneumothorax
+J9312	1	Secondary spontaneous pneumothorax
+J938	0	Other pneumothorax and air leak
+J9381	1	Chronic pneumothorax
+J9382	1	Other air leak
+J9383	1	Other pneumothorax
+J939	1	Pneumothorax, unspecified
+J94	0	Other pleural conditions
+J940	1	Chylous effusion
+J941	1	Fibrothorax
+J942	1	Hemothorax
+J948	1	Other specified pleural conditions
+J949	1	Pleural condition, unspecified
+J95	0	Intraoperative and postprocedural complications and disorders of respiratory system, not elsewhere classified
+J950	0	Tracheostomy complications
+J9500	1	Unspecified tracheostomy complication
+J9501	1	Hemorrhage from tracheostomy stoma
+J9502	1	Infection of tracheostomy stoma
+J9503	1	Malfunction of tracheostomy stoma
+J9504	1	Tracheo-esophageal fistula following tracheostomy
+J9509	1	Other tracheostomy complication
+J951	1	Acute pulmonary insufficiency following thoracic surgery
+J952	1	Acute pulmonary insufficiency following nonthoracic surgery
+J953	1	Chronic pulmonary insufficiency following surgery
+J954	1	Chemical pneumonitis due to anesthesia
+J955	1	Postprocedural subglottic stenosis
+J956	0	Intraoperative hemorrhage and hematoma of a respiratory system organ or structure complicating a procedure
+J9561	1	Intraoperative hemorrhage and hematoma of a respiratory system organ or structure complicating a respiratory system procedure
+J9562	1	Intraoperative hemorrhage and hematoma of a respiratory system organ or structure complicating other procedure
+J957	0	Accidental puncture and laceration of a respiratory system organ or structure during a procedure
+J9571	1	Accidental puncture and laceration of a respiratory system organ or structure during a respiratory system procedure
+J9572	1	Accidental puncture and laceration of a respiratory system organ or structure during other procedure
+J958	0	Other intraoperative and postprocedural complications and disorders of respiratory system, not elsewhere classified
+J9581	0	Postprocedural pneumothorax and air leak
+J95811	1	Postprocedural pneumothorax
+J95812	1	Postprocedural air leak
+J9582	0	Postprocedural respiratory failure
+J95821	1	Acute postprocedural respiratory failure
+J95822	1	Acute and chronic postprocedural respiratory failure
+J9583	0	Postprocedural hemorrhage of a respiratory system organ or structure following a procedure
+J95830	1	Postprocedural hemorrhage of a respiratory system organ or structure following a respiratory system procedure
+J95831	1	Postprocedural hemorrhage of a respiratory system organ or structure following other procedure
+J9584	1	Transfusion-related acute lung injury (TRALI)
+J9585	0	Complication of respirator [ventilator]
+J95850	1	Mechanical complication of respirator
+J95851	1	Ventilator associated pneumonia
+J95859	1	Other complication of respirator [ventilator]
+J9586	0	Postprocedural hematoma and seroma of a respiratory system organ or structure following a procedure
+J95860	1	Postprocedural hematoma of a respiratory system organ or structure following a respiratory system procedure
+J95861	1	Postprocedural hematoma of a respiratory system organ or structure following other procedure
+J95862	1	Postprocedural seroma of a respiratory system organ or structure following a respiratory system procedure
+J95863	1	Postprocedural seroma of a respiratory system organ or structure following other procedure
+J9587	1	Transfusion-associated dyspnea (TAD)
+J9588	1	Other intraoperative complications of respiratory system, not elsewhere classified
+J9589	1	Other postprocedural complications and disorders of respiratory system, not elsewhere classified
+J96	0	Respiratory failure, not elsewhere classified
+J960	0	Acute respiratory failure
+J9600	1	Acute respiratory failure, unspecified whether with hypoxia or hypercapnia
+J9601	1	Acute respiratory failure with hypoxia
+J9602	1	Acute respiratory failure with hypercapnia
+J961	0	Chronic respiratory failure
+J9610	1	Chronic respiratory failure, unspecified whether with hypoxia or hypercapnia
+J9611	1	Chronic respiratory failure with hypoxia
+J9612	1	Chronic respiratory failure with hypercapnia
+J962	0	Acute and chronic respiratory failure
+J9620	1	Acute and chronic respiratory failure, unspecified whether with hypoxia or hypercapnia
+J9621	1	Acute and chronic respiratory failure with hypoxia
+J9622	1	Acute and chronic respiratory failure with hypercapnia
+J969	0	Respiratory failure, unspecified
+J9690	1	Respiratory failure, unspecified, unspecified whether with hypoxia or hypercapnia
+J9691	1	Respiratory failure, unspecified with hypoxia
+J9692	1	Respiratory failure, unspecified with hypercapnia
+J98	0	Other respiratory disorders
+J980	0	Diseases of bronchus, not elsewhere classified
+J9801	1	Acute bronchospasm
+J9809	1	Other diseases of bronchus, not elsewhere classified
+J981	0	Pulmonary collapse
+J9811	1	Atelectasis
+J9819	1	Other pulmonary collapse
+J982	1	Interstitial emphysema
+J983	1	Compensatory emphysema
+J984	1	Other disorders of lung
+J985	0	Diseases of mediastinum, not elsewhere classified
+J9851	1	Mediastinitis
+J9859	1	Other diseases of mediastinum, not elsewhere classified
+J986	1	Disorders of diaphragm
+J988	1	Other specified respiratory disorders
+J989	1	Respiratory disorder, unspecified
+J99	1	Respiratory disorders in diseases classified elsewhere

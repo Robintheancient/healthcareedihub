@@ -1,0 +1,614 @@
+B00	0	Herpesviral [herpes simplex] infections
+B000	1	Eczema herpeticum
+B001	1	Herpesviral vesicular dermatitis
+B002	1	Herpesviral gingivostomatitis and pharyngotonsillitis
+B003	1	Herpesviral meningitis
+B004	1	Herpesviral encephalitis
+B005	0	Herpesviral ocular disease
+B0050	1	Herpesviral ocular disease, unspecified
+B0051	1	Herpesviral iridocyclitis
+B0052	1	Herpesviral keratitis
+B0053	1	Herpesviral conjunctivitis
+B0059	1	Other herpesviral disease of eye
+B007	1	Disseminated herpesviral disease
+B008	0	Other forms of herpesviral infections
+B0081	1	Herpesviral hepatitis
+B0082	1	Herpes simplex myelitis
+B0089	1	Other herpesviral infection
+B009	1	Herpesviral infection, unspecified
+B01	0	Varicella [chickenpox]
+B010	1	Varicella meningitis
+B011	0	Varicella encephalitis, myelitis and encephalomyelitis
+B0111	1	Varicella encephalitis and encephalomyelitis
+B0112	1	Varicella myelitis
+B012	1	Varicella pneumonia
+B018	0	Varicella with other complications
+B0181	1	Varicella keratitis
+B0189	1	Other varicella complications
+B019	1	Varicella without complication
+B02	0	Zoster [herpes zoster]
+B020	1	Zoster encephalitis
+B021	1	Zoster meningitis
+B022	0	Zoster with other nervous system involvement
+B0221	1	Postherpetic geniculate ganglionitis
+B0222	1	Postherpetic trigeminal neuralgia
+B0223	1	Postherpetic polyneuropathy
+B0224	1	Postherpetic myelitis
+B0229	1	Other postherpetic nervous system involvement
+B023	0	Zoster ocular disease
+B0230	1	Zoster ocular disease, unspecified
+B0231	1	Zoster conjunctivitis
+B0232	1	Zoster iridocyclitis
+B0233	1	Zoster keratitis
+B0234	1	Zoster scleritis
+B0239	1	Other herpes zoster eye disease
+B027	1	Disseminated zoster
+B028	1	Zoster with other complications
+B029	1	Zoster without complications
+B03	1	Smallpox
+B04	1	Monkeypox
+B05	0	Measles
+B050	1	Measles complicated by encephalitis
+B051	1	Measles complicated by meningitis
+B052	1	Measles complicated by pneumonia
+B053	1	Measles complicated by otitis media
+B054	1	Measles with intestinal complications
+B058	0	Measles with other complications
+B0581	1	Measles keratitis and keratoconjunctivitis
+B0589	1	Other measles complications
+B059	1	Measles without complication
+B06	0	Rubella [German measles]
+B060	0	Rubella with neurological complications
+B0600	1	Rubella with neurological complication, unspecified
+B0601	1	Rubella encephalitis
+B0602	1	Rubella meningitis
+B0609	1	Other neurological complications of rubella
+B068	0	Rubella with other complications
+B0681	1	Rubella pneumonia
+B0682	1	Rubella arthritis
+B0689	1	Other rubella complications
+B069	1	Rubella without complication
+B07	0	Viral warts
+B070	1	Plantar wart
+B078	1	Other viral warts
+B079	1	Viral wart, unspecified
+B08	0	Other viral infections characterized by skin and mucous membrane lesions, not elsewhere classified
+B080	0	Other orthopoxvirus infections
+B0801	0	Cowpox and vaccinia not from vaccine
+B08010	1	Cowpox
+B08011	1	Vaccinia not from vaccine
+B0802	1	Orf virus disease
+B0803	1	Pseudocowpox [milker's node]
+B0804	1	Paravaccinia, unspecified
+B0809	1	Other orthopoxvirus infections
+B081	1	Molluscum contagiosum
+B082	0	Exanthema subitum [sixth disease]
+B0820	1	Exanthema subitum [sixth disease], unspecified
+B0821	1	Exanthema subitum [sixth disease] due to human herpesvirus 6
+B0822	1	Exanthema subitum [sixth disease] due to human herpesvirus 7
+B083	1	Erythema infectiosum [fifth disease]
+B084	1	Enteroviral vesicular stomatitis with exanthem
+B085	1	Enteroviral vesicular pharyngitis
+B086	0	Parapoxvirus infections
+B0860	1	Parapoxvirus infection, unspecified
+B0861	1	Bovine stomatitis
+B0862	1	Sealpox
+B0869	1	Other parapoxvirus infections
+B087	0	Yatapoxvirus infections
+B0870	1	Yatapoxvirus infection, unspecified
+B0871	1	Tanapox virus disease
+B0872	1	Yaba pox virus disease
+B0879	1	Other yatapoxvirus infections
+B088	1	Other specified viral infections characterized by skin and mucous membrane lesions
+B09	1	Unspecified viral infection characterized by skin and mucous membrane lesions
+B10	0	Other human herpesviruses
+B100	0	Other human herpesvirus encephalitis
+B1001	1	Human herpesvirus 6 encephalitis
+B1009	1	Other human herpesvirus encephalitis
+B108	0	Other human herpesvirus infection
+B1081	1	Human herpesvirus 6 infection
+B1082	1	Human herpesvirus 7 infection
+B1089	1	Other human herpesvirus infection
+B15	0	Acute hepatitis A
+B150	1	Hepatitis A with hepatic coma
+B159	1	Hepatitis A without hepatic coma
+B16	0	Acute hepatitis B
+B160	1	Acute hepatitis B with delta-agent with hepatic coma
+B161	1	Acute hepatitis B with delta-agent without hepatic coma
+B162	1	Acute hepatitis B without delta-agent with hepatic coma
+B169	1	Acute hepatitis B without delta-agent and without hepatic coma
+B17	0	Other acute viral hepatitis
+B170	1	Acute delta-(super) infection of hepatitis B carrier
+B171	0	Acute hepatitis C
+B1710	1	Acute hepatitis C without hepatic coma
+B1711	1	Acute hepatitis C with hepatic coma
+B172	1	Acute hepatitis E
+B178	1	Other specified acute viral hepatitis
+B179	1	Acute viral hepatitis, unspecified
+B18	0	Chronic viral hepatitis
+B180	1	Chronic viral hepatitis B with delta-agent
+B181	1	Chronic viral hepatitis B without delta-agent
+B182	1	Chronic viral hepatitis C
+B188	1	Other chronic viral hepatitis
+B189	1	Chronic viral hepatitis, unspecified
+B19	0	Unspecified viral hepatitis
+B190	1	Unspecified viral hepatitis with hepatic coma
+B191	0	Unspecified viral hepatitis B
+B1910	1	Unspecified viral hepatitis B without hepatic coma
+B1911	1	Unspecified viral hepatitis B with hepatic coma
+B192	0	Unspecified viral hepatitis C
+B1920	1	Unspecified viral hepatitis C without hepatic coma
+B1921	1	Unspecified viral hepatitis C with hepatic coma
+B199	1	Unspecified viral hepatitis without hepatic coma
+B20	1	Human immunodeficiency virus [HIV] disease
+B25	0	Cytomegaloviral disease
+B250	1	Cytomegaloviral pneumonitis
+B251	1	Cytomegaloviral hepatitis
+B252	1	Cytomegaloviral pancreatitis
+B258	1	Other cytomegaloviral diseases
+B259	1	Cytomegaloviral disease, unspecified
+B26	0	Mumps
+B260	1	Mumps orchitis
+B261	1	Mumps meningitis
+B262	1	Mumps encephalitis
+B263	1	Mumps pancreatitis
+B268	0	Mumps with other complications
+B2681	1	Mumps hepatitis
+B2682	1	Mumps myocarditis
+B2683	1	Mumps nephritis
+B2684	1	Mumps polyneuropathy
+B2685	1	Mumps arthritis
+B2689	1	Other mumps complications
+B269	1	Mumps without complication
+B27	0	Infectious mononucleosis
+B270	0	Gammaherpesviral mononucleosis
+B2700	1	Gammaherpesviral mononucleosis without complication
+B2701	1	Gammaherpesviral mononucleosis with polyneuropathy
+B2702	1	Gammaherpesviral mononucleosis with meningitis
+B2709	1	Gammaherpesviral mononucleosis with other complications
+B271	0	Cytomegaloviral mononucleosis
+B2710	1	Cytomegaloviral mononucleosis without complications
+B2711	1	Cytomegaloviral mononucleosis with polyneuropathy
+B2712	1	Cytomegaloviral mononucleosis with meningitis
+B2719	1	Cytomegaloviral mononucleosis with other complication
+B278	0	Other infectious mononucleosis
+B2780	1	Other infectious mononucleosis without complication
+B2781	1	Other infectious mononucleosis with polyneuropathy
+B2782	1	Other infectious mononucleosis with meningitis
+B2789	1	Other infectious mononucleosis with other complication
+B279	0	Infectious mononucleosis, unspecified
+B2790	1	Infectious mononucleosis, unspecified without complication
+B2791	1	Infectious mononucleosis, unspecified with polyneuropathy
+B2792	1	Infectious mononucleosis, unspecified with meningitis
+B2799	1	Infectious mononucleosis, unspecified with other complication
+B30	0	Viral conjunctivitis
+B300	1	Keratoconjunctivitis due to adenovirus
+B301	1	Conjunctivitis due to adenovirus
+B302	1	Viral pharyngoconjunctivitis
+B303	1	Acute epidemic hemorrhagic conjunctivitis (enteroviral)
+B308	1	Other viral conjunctivitis
+B309	1	Viral conjunctivitis, unspecified
+B33	0	Other viral diseases, not elsewhere classified
+B330	1	Epidemic myalgia
+B331	1	Ross River disease
+B332	0	Viral carditis
+B3320	1	Viral carditis, unspecified
+B3321	1	Viral endocarditis
+B3322	1	Viral myocarditis
+B3323	1	Viral pericarditis
+B3324	1	Viral cardiomyopathy
+B333	1	Retrovirus infections, not elsewhere classified
+B334	1	Hantavirus (cardio)-pulmonary syndrome [HPS] [HCPS]
+B338	1	Other specified viral diseases
+B34	0	Viral infection of unspecified site
+B340	1	Adenovirus infection, unspecified
+B341	1	Enterovirus infection, unspecified
+B342	1	Coronavirus infection, unspecified
+B343	1	Parvovirus infection, unspecified
+B344	1	Papovavirus infection, unspecified
+B348	1	Other viral infections of unspecified site
+B349	1	Viral infection, unspecified
+B35	0	Dermatophytosis
+B350	1	Tinea barbae and tinea capitis
+B351	1	Tinea unguium
+B352	1	Tinea manuum
+B353	1	Tinea pedis
+B354	1	Tinea corporis
+B355	1	Tinea imbricata
+B356	1	Tinea cruris
+B358	1	Other dermatophytoses
+B359	1	Dermatophytosis, unspecified
+B36	0	Other superficial mycoses
+B360	1	Pityriasis versicolor
+B361	1	Tinea nigra
+B362	1	White piedra
+B363	1	Black piedra
+B368	1	Other specified superficial mycoses
+B369	1	Superficial mycosis, unspecified
+B37	0	Candidiasis
+B370	1	Candidal stomatitis
+B371	1	Pulmonary candidiasis
+B372	1	Candidiasis of skin and nail
+B373	0	Candidiasis of vulva and vagina
+B3731	1	Acute candidiasis of vulva and vagina
+B3732	1	Chronic candidiasis of vulva and vagina
+B374	0	Candidiasis of other urogenital sites
+B3741	1	Candidal cystitis and urethritis
+B3742	1	Candidal balanitis
+B3749	1	Other urogenital candidiasis
+B375	1	Candidal meningitis
+B376	1	Candidal endocarditis
+B377	1	Candidal sepsis
+B378	0	Candidiasis of other sites
+B3781	1	Candidal esophagitis
+B3782	1	Candidal enteritis
+B3783	1	Candidal cheilitis
+B3784	1	Candidal otitis externa
+B3789	1	Other sites of candidiasis
+B379	1	Candidiasis, unspecified
+B38	0	Coccidioidomycosis
+B380	1	Acute pulmonary coccidioidomycosis
+B381	1	Chronic pulmonary coccidioidomycosis
+B382	1	Pulmonary coccidioidomycosis, unspecified
+B383	1	Cutaneous coccidioidomycosis
+B384	1	Coccidioidomycosis meningitis
+B387	1	Disseminated coccidioidomycosis
+B388	0	Other forms of coccidioidomycosis
+B3881	1	Prostatic coccidioidomycosis
+B3889	1	Other forms of coccidioidomycosis
+B389	1	Coccidioidomycosis, unspecified
+B39	0	Histoplasmosis
+B390	1	Acute pulmonary histoplasmosis capsulati
+B391	1	Chronic pulmonary histoplasmosis capsulati
+B392	1	Pulmonary histoplasmosis capsulati, unspecified
+B393	1	Disseminated histoplasmosis capsulati
+B394	1	Histoplasmosis capsulati, unspecified
+B395	1	Histoplasmosis duboisii
+B399	1	Histoplasmosis, unspecified
+B40	0	Blastomycosis
+B400	1	Acute pulmonary blastomycosis
+B401	1	Chronic pulmonary blastomycosis
+B402	1	Pulmonary blastomycosis, unspecified
+B403	1	Cutaneous blastomycosis
+B407	1	Disseminated blastomycosis
+B408	0	Other forms of blastomycosis
+B4081	1	Blastomycotic meningoencephalitis
+B4089	1	Other forms of blastomycosis
+B409	1	Blastomycosis, unspecified
+B41	0	Paracoccidioidomycosis
+B410	1	Pulmonary paracoccidioidomycosis
+B417	1	Disseminated paracoccidioidomycosis
+B418	1	Other forms of paracoccidioidomycosis
+B419	1	Paracoccidioidomycosis, unspecified
+B42	0	Sporotrichosis
+B420	1	Pulmonary sporotrichosis
+B421	1	Lymphocutaneous sporotrichosis
+B427	1	Disseminated sporotrichosis
+B428	0	Other forms of sporotrichosis
+B4281	1	Cerebral sporotrichosis
+B4282	1	Sporotrichosis arthritis
+B4289	1	Other forms of sporotrichosis
+B429	1	Sporotrichosis, unspecified
+B43	0	Chromomycosis and pheomycotic abscess
+B430	1	Cutaneous chromomycosis
+B431	1	Pheomycotic brain abscess
+B432	1	Subcutaneous pheomycotic abscess and cyst
+B438	1	Other forms of chromomycosis
+B439	1	Chromomycosis, unspecified
+B44	0	Aspergillosis
+B440	1	Invasive pulmonary aspergillosis
+B441	1	Other pulmonary aspergillosis
+B442	1	Tonsillar aspergillosis
+B447	1	Disseminated aspergillosis
+B448	0	Other forms of aspergillosis
+B4481	1	Allergic bronchopulmonary aspergillosis
+B4489	1	Other forms of aspergillosis
+B449	1	Aspergillosis, unspecified
+B45	0	Cryptococcosis
+B450	1	Pulmonary cryptococcosis
+B451	1	Cerebral cryptococcosis
+B452	1	Cutaneous cryptococcosis
+B453	1	Osseous cryptococcosis
+B457	1	Disseminated cryptococcosis
+B458	1	Other forms of cryptococcosis
+B459	1	Cryptococcosis, unspecified
+B46	0	Zygomycosis
+B460	1	Pulmonary mucormycosis
+B461	1	Rhinocerebral mucormycosis
+B462	1	Gastrointestinal mucormycosis
+B463	1	Cutaneous mucormycosis
+B464	1	Disseminated mucormycosis
+B465	1	Mucormycosis, unspecified
+B468	1	Other zygomycoses
+B469	1	Zygomycosis, unspecified
+B47	0	Mycetoma
+B470	1	Eumycetoma
+B471	1	Actinomycetoma
+B479	1	Mycetoma, unspecified
+B48	0	Other mycoses, not elsewhere classified
+B480	1	Lobomycosis
+B481	1	Rhinosporidiosis
+B482	1	Allescheriasis
+B483	1	Geotrichosis
+B484	1	Penicillosis
+B488	1	Other specified mycoses
+B49	1	Unspecified mycosis
+B50	0	Plasmodium falciparum malaria
+B500	1	Plasmodium falciparum malaria with cerebral complications
+B508	1	Other severe and complicated Plasmodium falciparum malaria
+B509	1	Plasmodium falciparum malaria, unspecified
+B51	0	Plasmodium vivax malaria
+B510	1	Plasmodium vivax malaria with rupture of spleen
+B518	1	Plasmodium vivax malaria with other complications
+B519	1	Plasmodium vivax malaria without complication
+B52	0	Plasmodium malariae malaria
+B520	1	Plasmodium malariae malaria with nephropathy
+B528	1	Plasmodium malariae malaria with other complications
+B529	1	Plasmodium malariae malaria without complication
+B53	0	Other specified malaria
+B530	1	Plasmodium ovale malaria
+B531	1	Malaria due to simian plasmodia
+B538	1	Other malaria, not elsewhere classified
+B54	1	Unspecified malaria
+B55	0	Leishmaniasis
+B550	1	Visceral leishmaniasis
+B551	1	Cutaneous leishmaniasis
+B552	1	Mucocutaneous leishmaniasis
+B559	1	Leishmaniasis, unspecified
+B56	0	African trypanosomiasis
+B560	1	Gambiense trypanosomiasis
+B561	1	Rhodesiense trypanosomiasis
+B569	1	African trypanosomiasis, unspecified
+B57	0	Chagas' disease
+B570	1	Acute Chagas' disease with heart involvement
+B571	1	Acute Chagas' disease without heart involvement
+B572	1	Chagas' disease (chronic) with heart involvement
+B573	0	Chagas' disease (chronic) with digestive system involvement
+B5730	1	Chagas' disease with digestive system involvement, unspecified
+B5731	1	Megaesophagus in Chagas' disease
+B5732	1	Megacolon in Chagas' disease
+B5739	1	Other digestive system involvement in Chagas' disease
+B574	0	Chagas' disease (chronic) with nervous system involvement
+B5740	1	Chagas' disease with nervous system involvement, unspecified
+B5741	1	Meningitis in Chagas' disease
+B5742	1	Meningoencephalitis in Chagas' disease
+B5749	1	Other nervous system involvement in Chagas' disease
+B575	1	Chagas' disease (chronic) with other organ involvement
+B58	0	Toxoplasmosis
+B580	0	Toxoplasma oculopathy
+B5800	1	Toxoplasma oculopathy, unspecified
+B5801	1	Toxoplasma chorioretinitis
+B5809	1	Other toxoplasma oculopathy
+B581	1	Toxoplasma hepatitis
+B582	1	Toxoplasma meningoencephalitis
+B583	1	Pulmonary toxoplasmosis
+B588	0	Toxoplasmosis with other organ involvement
+B5881	1	Toxoplasma myocarditis
+B5882	1	Toxoplasma myositis
+B5883	1	Toxoplasma tubulo-interstitial nephropathy
+B5889	1	Toxoplasmosis with other organ involvement
+B589	1	Toxoplasmosis, unspecified
+B59	1	Pneumocystosis
+B60	0	Other protozoal diseases, not elsewhere classified
+B600	0	Babesiosis
+B6000	1	Babesiosis, unspecified
+B6001	1	Babesiosis due to Babesia microti
+B6002	1	Babesiosis due to Babesia duncani
+B6003	1	Babesiosis due to Babesia divergens
+B6009	1	Other babesiosis
+B601	0	Acanthamebiasis
+B6010	1	Acanthamebiasis, unspecified
+B6011	1	Meningoencephalitis due to Acanthamoeba (culbertsoni)
+B6012	1	Conjunctivitis due to Acanthamoeba
+B6013	1	Keratoconjunctivitis due to Acanthamoeba
+B6019	1	Other acanthamebic disease
+B602	1	Naegleriasis
+B608	1	Other specified protozoal diseases
+B64	1	Unspecified protozoal disease
+B65	0	Schistosomiasis [bilharziasis]
+B650	1	Schistosomiasis due to Schistosoma haematobium [urinary schistosomiasis]
+B651	1	Schistosomiasis due to Schistosoma mansoni [intestinal schistosomiasis]
+B652	1	Schistosomiasis due to Schistosoma japonicum
+B653	1	Cercarial dermatitis
+B658	1	Other schistosomiasis
+B659	1	Schistosomiasis, unspecified
+B66	0	Other fluke infections
+B660	1	Opisthorchiasis
+B661	1	Clonorchiasis
+B662	1	Dicroceliasis
+B663	1	Fascioliasis
+B664	1	Paragonimiasis
+B665	1	Fasciolopsiasis
+B668	1	Other specified fluke infections
+B669	1	Fluke infection, unspecified
+B67	0	Echinococcosis
+B670	1	Echinococcus granulosus infection of liver
+B671	1	Echinococcus granulosus infection of lung
+B672	1	Echinococcus granulosus infection of bone
+B673	0	Echinococcus granulosus infection, other and multiple sites
+B6731	1	Echinococcus granulosus infection, thyroid gland
+B6732	1	Echinococcus granulosus infection, multiple sites
+B6739	1	Echinococcus granulosus infection, other sites
+B674	1	Echinococcus granulosus infection, unspecified
+B675	1	Echinococcus multilocularis infection of liver
+B676	0	Echinococcus multilocularis infection, other and multiple sites
+B6761	1	Echinococcus multilocularis infection, multiple sites
+B6769	1	Echinococcus multilocularis infection, other sites
+B677	1	Echinococcus multilocularis infection, unspecified
+B678	1	Echinococcosis, unspecified, of liver
+B679	0	Echinococcosis, other and unspecified
+B6790	1	Echinococcosis, unspecified
+B6799	1	Other echinococcosis
+B68	0	Taeniasis
+B680	1	Taenia solium taeniasis
+B681	1	Taenia saginata taeniasis
+B689	1	Taeniasis, unspecified
+B69	0	Cysticercosis
+B690	1	Cysticercosis of central nervous system
+B691	1	Cysticercosis of eye
+B698	0	Cysticercosis of other sites
+B6981	1	Myositis in cysticercosis
+B6989	1	Cysticercosis of other sites
+B699	1	Cysticercosis, unspecified
+B70	0	Diphyllobothriasis and sparganosis
+B700	1	Diphyllobothriasis
+B701	1	Sparganosis
+B71	0	Other cestode infections
+B710	1	Hymenolepiasis
+B711	1	Dipylidiasis
+B718	1	Other specified cestode infections
+B719	1	Cestode infection, unspecified
+B72	1	Dracunculiasis
+B73	0	Onchocerciasis
+B730	0	Onchocerciasis with eye disease
+B7300	1	Onchocerciasis with eye involvement, unspecified
+B7301	1	Onchocerciasis with endophthalmitis
+B7302	1	Onchocerciasis with glaucoma
+B7309	1	Onchocerciasis with other eye involvement
+B731	1	Onchocerciasis without eye disease
+B74	0	Filariasis
+B740	1	Filariasis due to Wuchereria bancrofti
+B741	1	Filariasis due to Brugia malayi
+B742	1	Filariasis due to Brugia timori
+B743	1	Loiasis
+B744	1	Mansonelliasis
+B748	1	Other filariases
+B749	1	Filariasis, unspecified
+B75	1	Trichinellosis
+B76	0	Hookworm diseases
+B760	1	Ancylostomiasis
+B761	1	Necatoriasis
+B768	1	Other hookworm diseases
+B769	1	Hookworm disease, unspecified
+B77	0	Ascariasis
+B770	1	Ascariasis with intestinal complications
+B778	0	Ascariasis with other complications
+B7781	1	Ascariasis pneumonia
+B7789	1	Ascariasis with other complications
+B779	1	Ascariasis, unspecified
+B78	0	Strongyloidiasis
+B780	1	Intestinal strongyloidiasis
+B781	1	Cutaneous strongyloidiasis
+B787	1	Disseminated strongyloidiasis
+B789	1	Strongyloidiasis, unspecified
+B79	1	Trichuriasis
+B80	1	Enterobiasis
+B81	0	Other intestinal helminthiases, not elsewhere classified
+B810	1	Anisakiasis
+B811	1	Intestinal capillariasis
+B812	1	Trichostrongyliasis
+B813	1	Intestinal angiostrongyliasis
+B814	1	Mixed intestinal helminthiases
+B818	1	Other specified intestinal helminthiases
+B82	0	Unspecified intestinal parasitism
+B820	1	Intestinal helminthiasis, unspecified
+B829	1	Intestinal parasitism, unspecified
+B83	0	Other helminthiases
+B830	1	Visceral larva migrans
+B831	1	Gnathostomiasis
+B832	1	Angiostrongyliasis due to Parastrongylus cantonensis
+B833	1	Syngamiasis
+B834	1	Internal hirudiniasis
+B838	1	Other specified helminthiases
+B839	1	Helminthiasis, unspecified
+B85	0	Pediculosis and phthiriasis
+B850	1	Pediculosis due to Pediculus humanus capitis
+B851	1	Pediculosis due to Pediculus humanus corporis
+B852	1	Pediculosis, unspecified
+B853	1	Phthiriasis
+B854	1	Mixed pediculosis and phthiriasis
+B86	1	Scabies
+B87	0	Myiasis
+B870	1	Cutaneous myiasis
+B871	1	Wound myiasis
+B872	1	Ocular myiasis
+B873	1	Nasopharyngeal myiasis
+B874	1	Aural myiasis
+B878	0	Myiasis of other sites
+B8781	1	Genitourinary myiasis
+B8782	1	Intestinal myiasis
+B8789	1	Myiasis of other sites
+B879	1	Myiasis, unspecified
+B88	0	Other infestations
+B880	0	Other acariasis
+B8801	1	Infestation by Demodex mites
+B8809	1	Other acariasis
+B881	1	Tungiasis [sandflea infestation]
+B882	1	Other arthropod infestations
+B883	1	External hirudiniasis
+B888	1	Other specified infestations
+B889	1	Infestation, unspecified
+B89	1	Unspecified parasitic disease
+B90	0	Sequelae of tuberculosis
+B900	1	Sequelae of central nervous system tuberculosis
+B901	1	Sequelae of genitourinary tuberculosis
+B902	1	Sequelae of tuberculosis of bones and joints
+B908	1	Sequelae of tuberculosis of other organs
+B909	1	Sequelae of respiratory and unspecified tuberculosis
+B91	1	Sequelae of poliomyelitis
+B92	1	Sequelae of leprosy
+B94	0	Sequelae of other and unspecified infectious and parasitic diseases
+B940	1	Sequelae of trachoma
+B941	1	Sequelae of viral encephalitis
+B942	1	Sequelae of viral hepatitis
+B948	1	Sequelae of other specified infectious and parasitic diseases
+B949	1	Sequelae of unspecified infectious and parasitic disease
+B95	0	Streptococcus, Staphylococcus, and Enterococcus as the cause of diseases classified elsewhere
+B950	1	Streptococcus, group A, as the cause of diseases classified elsewhere
+B951	1	Streptococcus, group B, as the cause of diseases classified elsewhere
+B952	1	Enterococcus as the cause of diseases classified elsewhere
+B953	1	Streptococcus pneumoniae as the cause of diseases classified elsewhere
+B954	1	Other streptococcus as the cause of diseases classified elsewhere
+B955	1	Unspecified streptococcus as the cause of diseases classified elsewhere
+B956	0	Staphylococcus aureus as the cause of diseases classified elsewhere
+B9561	1	Methicillin susceptible Staphylococcus aureus infection as the cause of diseases classified elsewhere
+B9562	1	Methicillin resistant Staphylococcus aureus infection as the cause of diseases classified elsewhere
+B957	1	Other staphylococcus as the cause of diseases classified elsewhere
+B958	1	Unspecified staphylococcus as the cause of diseases classified elsewhere
+B96	0	Other bacterial agents as the cause of diseases classified elsewhere
+B960	1	Mycoplasma pneumoniae [M. pneumoniae] as the cause of diseases classified elsewhere
+B961	1	Klebsiella pneumoniae [K. pneumoniae] as the cause of diseases classified elsewhere
+B962	0	Escherichia coli [E. coli ] as the cause of diseases classified elsewhere
+B9620	1	Unspecified Escherichia coli [E. coli] as the cause of diseases classified elsewhere
+B9621	1	Shiga toxin-producing Escherichia coli [E. coli] [STEC] O157 as the cause of diseases classified elsewhere
+B9622	1	Other specified Shiga toxin-producing Escherichia coli [E. coli] [STEC] as the cause of diseases classified elsewhere
+B9623	1	Unspecified Shiga toxin-producing Escherichia coli [E. coli] [STEC] as the cause of diseases classified elsewhere
+B9629	1	Other Escherichia coli [E. coli] as the cause of diseases classified elsewhere
+B963	1	Hemophilus influenzae [H. influenzae] as the cause of diseases classified elsewhere
+B964	1	Proteus (mirabilis) (morganii) as the cause of diseases classified elsewhere
+B965	1	Pseudomonas (aeruginosa) (mallei) (pseudomallei) as the cause of diseases classified elsewhere
+B966	1	Bacteroides fragilis [B. fragilis] as the cause of diseases classified elsewhere
+B967	1	Clostridium perfringens [C. perfringens] as the cause of diseases classified elsewhere
+B968	0	Other specified bacterial agents as the cause of diseases classified elsewhere
+B9681	1	Helicobacter pylori [H. pylori] as the cause of diseases classified elsewhere
+B9682	1	Vibrio vulnificus as the cause of diseases classified elsewhere
+B9683	1	Acinetobacter baumannii as the cause of diseases classified elsewhere
+B9689	1	Other specified bacterial agents as the cause of diseases classified elsewhere
+B97	0	Viral agents as the cause of diseases classified elsewhere
+B970	1	Adenovirus as the cause of diseases classified elsewhere
+B971	0	Enterovirus as the cause of diseases classified elsewhere
+B9710	1	Unspecified enterovirus as the cause of diseases classified elsewhere
+B9711	1	Coxsackievirus as the cause of diseases classified elsewhere
+B9712	1	Echovirus as the cause of diseases classified elsewhere
+B9719	1	Other enterovirus as the cause of diseases classified elsewhere
+B972	0	Coronavirus as the cause of diseases classified elsewhere
+B9721	1	SARS-associated coronavirus as the cause of diseases classified elsewhere
+B9729	1	Other coronavirus as the cause of diseases classified elsewhere
+B973	0	Retrovirus as the cause of diseases classified elsewhere
+B9730	1	Unspecified retrovirus as the cause of diseases classified elsewhere
+B9731	1	Lentivirus as the cause of diseases classified elsewhere
+B9732	1	Oncovirus as the cause of diseases classified elsewhere
+B9733	1	Human T-cell lymphotrophic virus, type I [HTLV-I] as the cause of diseases classified elsewhere
+B9734	1	Human T-cell lymphotrophic virus, type II [HTLV-II] as the cause of diseases classified elsewhere
+B9735	1	Human immunodeficiency virus, type 2 [HIV 2] as the cause of diseases classified elsewhere
+B9739	1	Other retrovirus as the cause of diseases classified elsewhere
+B974	1	Respiratory syncytial virus as the cause of diseases classified elsewhere
+B975	1	Reovirus as the cause of diseases classified elsewhere
+B976	1	Parvovirus as the cause of diseases classified elsewhere
+B977	1	Papillomavirus as the cause of diseases classified elsewhere
+B978	0	Other viral agents as the cause of diseases classified elsewhere
+B9781	1	Human metapneumovirus as the cause of diseases classified elsewhere
+B9789	1	Other viral agents as the cause of diseases classified elsewhere
+B99	0	Other and unspecified infectious diseases
+B998	1	Other infectious disease
+B999	1	Unspecified infectious disease

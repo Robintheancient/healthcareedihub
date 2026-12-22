@@ -67,6 +67,23 @@ for (const f of files) {
   }
 }
 
+// Code lookup tables: every listed file is there, and no CPT (all digits) or CDT (D + 4 digits) code slipped in.
+const releases = JSON.parse(readFileSync('src/data/code-releases.json', 'utf8'));
+for (const [set, list] of Object.entries(releases)) for (const r of list) {
+  let rows = 0;
+  for (const part of r.parts) {
+    const p = join(root, 'data/codes', set, r.id, `${part}.txt`);
+    if (!existsSync(p)) { errors.push(`${p}: missing code table`); continue; }
+    for (const line of readFileSync(p, 'utf8').trim().split('\n')) {
+      rows++;
+      const [code, kind, text] = line.split('\t');
+      const ok = set === 'icd10cm' ? /^[A-Z](?:[0-9][0-9A-Z]|[A-Z][0-9])[0-9A-Z]{0,4}$/ : kind === 'm' ? /^[A-Z][A-Z0-9]$/ : /^[A-CE-V][0-9]{4}$/;
+      if (!ok.test(code) || !text) errors.push(`${p}: unexpected line ${line.slice(0, 60)}`);
+    }
+  }
+  if (rows !== r.codes + (r.modifiers ?? 0)) errors.push(`${set} ${r.id}: ${rows} rows, expected ${r.codes + (r.modifiers ?? 0)}`);
+}
+
 if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);

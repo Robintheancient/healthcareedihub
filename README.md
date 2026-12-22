@@ -25,6 +25,8 @@ npm run build && npm run check:links
 | `src/data/playbooks.ts` | Playbook list for the index page |
 | `src/content/*.html` + `src/styles/chapters/*.css` | Imported book chapters (generated, see below) |
 | `scripts/import_chapter.py` | Imports a reviewed chapter HTML and strips editorial notes, `[VERIFY]` tags and draft sections |
+| `scripts/build_codes.py` | Builds the `/free/code-lookup/` tables (`public/data/codes/`, `src/data/code-releases.json`) from the official CMS files. `.github/workflows/code-tables.yml` runs it weekly and opens an issue when CMS posts a new file |
+| `public/data/codes/everyday-terms.json` | Everyday words and the medical wording they search for (ours; add more any time) |
 | `scripts/check-dist.mjs` | CI gate: one H1, title, description, canonical, no editorial tags, no third-party scripts, every internal link and #anchor resolves |
 | `accounts/` | Member accounts service (Google sign-in, member table, private premium files) on AWS. Setup steps in `accounts/README.md` |
 | `scripts/requirements.txt` | Python deps for the local chapter import (`pip install -r scripts/requirements.txt`) |

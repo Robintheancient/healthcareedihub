@@ -1,0 +1,696 @@
+X00	0	Exposure to uncontrolled fire in building or structure
+X000	0	Exposure to flames in uncontrolled fire in building or structure
+X000XXA	1	Exposure to flames in uncontrolled fire in building or structure, initial encounter
+X000XXD	1	Exposure to flames in uncontrolled fire in building or structure, subsequent encounter
+X000XXS	1	Exposure to flames in uncontrolled fire in building or structure, sequela
+X001	0	Exposure to smoke in uncontrolled fire in building or structure
+X001XXA	1	Exposure to smoke in uncontrolled fire in building or structure, initial encounter
+X001XXD	1	Exposure to smoke in uncontrolled fire in building or structure, subsequent encounter
+X001XXS	1	Exposure to smoke in uncontrolled fire in building or structure, sequela
+X002	0	Injury due to collapse of burning building or structure in uncontrolled fire
+X002XXA	1	Injury due to collapse of burning building or structure in uncontrolled fire, initial encounter
+X002XXD	1	Injury due to collapse of burning building or structure in uncontrolled fire, subsequent encounter
+X002XXS	1	Injury due to collapse of burning building or structure in uncontrolled fire, sequela
+X003	0	Fall from burning building or structure in uncontrolled fire
+X003XXA	1	Fall from burning building or structure in uncontrolled fire, initial encounter
+X003XXD	1	Fall from burning building or structure in uncontrolled fire, subsequent encounter
+X003XXS	1	Fall from burning building or structure in uncontrolled fire, sequela
+X004	0	Hit by object from burning building or structure in uncontrolled fire
+X004XXA	1	Hit by object from burning building or structure in uncontrolled fire, initial encounter
+X004XXD	1	Hit by object from burning building or structure in uncontrolled fire, subsequent encounter
+X004XXS	1	Hit by object from burning building or structure in uncontrolled fire, sequela
+X005	0	Jump from burning building or structure in uncontrolled fire
+X005XXA	1	Jump from burning building or structure in uncontrolled fire, initial encounter
+X005XXD	1	Jump from burning building or structure in uncontrolled fire, subsequent encounter
+X005XXS	1	Jump from burning building or structure in uncontrolled fire, sequela
+X008	0	Other exposure to uncontrolled fire in building or structure
+X008XXA	1	Other exposure to uncontrolled fire in building or structure, initial encounter
+X008XXD	1	Other exposure to uncontrolled fire in building or structure, subsequent encounter
+X008XXS	1	Other exposure to uncontrolled fire in building or structure, sequela
+X01	0	Exposure to uncontrolled fire, not in building or structure
+X010	0	Exposure to flames in uncontrolled fire, not in building or structure
+X010XXA	1	Exposure to flames in uncontrolled fire, not in building or structure, initial encounter
+X010XXD	1	Exposure to flames in uncontrolled fire, not in building or structure, subsequent encounter
+X010XXS	1	Exposure to flames in uncontrolled fire, not in building or structure, sequela
+X011	0	Exposure to smoke in uncontrolled fire, not in building or structure
+X011XXA	1	Exposure to smoke in uncontrolled fire, not in building or structure, initial encounter
+X011XXD	1	Exposure to smoke in uncontrolled fire, not in building or structure, subsequent encounter
+X011XXS	1	Exposure to smoke in uncontrolled fire, not in building or structure, sequela
+X013	0	Fall due to uncontrolled fire, not in building or structure
+X013XXA	1	Fall due to uncontrolled fire, not in building or structure, initial encounter
+X013XXD	1	Fall due to uncontrolled fire, not in building or structure, subsequent encounter
+X013XXS	1	Fall due to uncontrolled fire, not in building or structure, sequela
+X014	0	Hit by object due to uncontrolled fire, not in building or structure
+X014XXA	1	Hit by object due to uncontrolled fire, not in building or structure, initial encounter
+X014XXD	1	Hit by object due to uncontrolled fire, not in building or structure, subsequent encounter
+X014XXS	1	Hit by object due to uncontrolled fire, not in building or structure, sequela
+X018	0	Other exposure to uncontrolled fire, not in building or structure
+X018XXA	1	Other exposure to uncontrolled fire, not in building or structure, initial encounter
+X018XXD	1	Other exposure to uncontrolled fire, not in building or structure, subsequent encounter
+X018XXS	1	Other exposure to uncontrolled fire, not in building or structure, sequela
+X02	0	Exposure to controlled fire in building or structure
+X020	0	Exposure to flames in controlled fire in building or structure
+X020XXA	1	Exposure to flames in controlled fire in building or structure, initial encounter
+X020XXD	1	Exposure to flames in controlled fire in building or structure, subsequent encounter
+X020XXS	1	Exposure to flames in controlled fire in building or structure, sequela
+X021	0	Exposure to smoke in controlled fire in building or structure
+X021XXA	1	Exposure to smoke in controlled fire in building or structure, initial encounter
+X021XXD	1	Exposure to smoke in controlled fire in building or structure, subsequent encounter
+X021XXS	1	Exposure to smoke in controlled fire in building or structure, sequela
+X022	0	Injury due to collapse of burning building or structure in controlled fire
+X022XXA	1	Injury due to collapse of burning building or structure in controlled fire, initial encounter
+X022XXD	1	Injury due to collapse of burning building or structure in controlled fire, subsequent encounter
+X022XXS	1	Injury due to collapse of burning building or structure in controlled fire, sequela
+X023	0	Fall from burning building or structure in controlled fire
+X023XXA	1	Fall from burning building or structure in controlled fire, initial encounter
+X023XXD	1	Fall from burning building or structure in controlled fire, subsequent encounter
+X023XXS	1	Fall from burning building or structure in controlled fire, sequela
+X024	0	Hit by object from burning building or structure in controlled fire
+X024XXA	1	Hit by object from burning building or structure in controlled fire, initial encounter
+X024XXD	1	Hit by object from burning building or structure in controlled fire, subsequent encounter
+X024XXS	1	Hit by object from burning building or structure in controlled fire, sequela
+X025	0	Jump from burning building or structure in controlled fire
+X025XXA	1	Jump from burning building or structure in controlled fire, initial encounter
+X025XXD	1	Jump from burning building or structure in controlled fire, subsequent encounter
+X025XXS	1	Jump from burning building or structure in controlled fire, sequela
+X028	0	Other exposure to controlled fire in building or structure
+X028XXA	1	Other exposure to controlled fire in building or structure, initial encounter
+X028XXD	1	Other exposure to controlled fire in building or structure, subsequent encounter
+X028XXS	1	Other exposure to controlled fire in building or structure, sequela
+X03	0	Exposure to controlled fire, not in building or structure
+X030	0	Exposure to flames in controlled fire, not in building or structure
+X030XXA	1	Exposure to flames in controlled fire, not in building or structure, initial encounter
+X030XXD	1	Exposure to flames in controlled fire, not in building or structure, subsequent encounter
+X030XXS	1	Exposure to flames in controlled fire, not in building or structure, sequela
+X031	0	Exposure to smoke in controlled fire, not in building or structure
+X031XXA	1	Exposure to smoke in controlled fire, not in building or structure, initial encounter
+X031XXD	1	Exposure to smoke in controlled fire, not in building or structure, subsequent encounter
+X031XXS	1	Exposure to smoke in controlled fire, not in building or structure, sequela
+X033	0	Fall due to controlled fire, not in building or structure
+X033XXA	1	Fall due to controlled fire, not in building or structure, initial encounter
+X033XXD	1	Fall due to controlled fire, not in building or structure, subsequent encounter
+X033XXS	1	Fall due to controlled fire, not in building or structure, sequela
+X034	0	Hit by object due to controlled fire, not in building or structure
+X034XXA	1	Hit by object due to controlled fire, not in building or structure, initial encounter
+X034XXD	1	Hit by object due to controlled fire, not in building or structure, subsequent encounter
+X034XXS	1	Hit by object due to controlled fire, not in building or structure, sequela
+X038	0	Other exposure to controlled fire, not in building or structure
+X038XXA	1	Other exposure to controlled fire, not in building or structure, initial encounter
+X038XXD	1	Other exposure to controlled fire, not in building or structure, subsequent encounter
+X038XXS	1	Other exposure to controlled fire, not in building or structure, sequela
+X04	0	Exposure to ignition of highly flammable material
+X04XXXA	1	Exposure to ignition of highly flammable material, initial encounter
+X04XXXD	1	Exposure to ignition of highly flammable material, subsequent encounter
+X04XXXS	1	Exposure to ignition of highly flammable material, sequela
+X05	0	Exposure to ignition or melting of nightwear
+X05XXXA	1	Exposure to ignition or melting of nightwear, initial encounter
+X05XXXD	1	Exposure to ignition or melting of nightwear, subsequent encounter
+X05XXXS	1	Exposure to ignition or melting of nightwear, sequela
+X06	0	Exposure to ignition or melting of other clothing and apparel
+X060	0	Exposure to ignition of plastic jewelry
+X060XXA	1	Exposure to ignition of plastic jewelry, initial encounter
+X060XXD	1	Exposure to ignition of plastic jewelry, subsequent encounter
+X060XXS	1	Exposure to ignition of plastic jewelry, sequela
+X061	0	Exposure to melting of plastic jewelry
+X061XXA	1	Exposure to melting of plastic jewelry, initial encounter
+X061XXD	1	Exposure to melting of plastic jewelry, subsequent encounter
+X061XXS	1	Exposure to melting of plastic jewelry, sequela
+X062	0	Exposure to ignition of other clothing and apparel
+X062XXA	1	Exposure to ignition of other clothing and apparel, initial encounter
+X062XXD	1	Exposure to ignition of other clothing and apparel, subsequent encounter
+X062XXS	1	Exposure to ignition of other clothing and apparel, sequela
+X063	0	Exposure to melting of other clothing and apparel
+X063XXA	1	Exposure to melting of other clothing and apparel, initial encounter
+X063XXD	1	Exposure to melting of other clothing and apparel, subsequent encounter
+X063XXS	1	Exposure to melting of other clothing and apparel, sequela
+X08	0	Exposure to other specified smoke, fire and flames
+X080	0	Exposure to bed fire
+X0800	0	Exposure to bed fire due to unspecified burning material
+X0800XA	1	Exposure to bed fire due to unspecified burning material, initial encounter
+X0800XD	1	Exposure to bed fire due to unspecified burning material, subsequent encounter
+X0800XS	1	Exposure to bed fire due to unspecified burning material, sequela
+X0801	0	Exposure to bed fire due to burning cigarette
+X0801XA	1	Exposure to bed fire due to burning cigarette, initial encounter
+X0801XD	1	Exposure to bed fire due to burning cigarette, subsequent encounter
+X0801XS	1	Exposure to bed fire due to burning cigarette, sequela
+X0809	0	Exposure to bed fire due to other burning material
+X0809XA	1	Exposure to bed fire due to other burning material, initial encounter
+X0809XD	1	Exposure to bed fire due to other burning material, subsequent encounter
+X0809XS	1	Exposure to bed fire due to other burning material, sequela
+X081	0	Exposure to sofa fire
+X0810	0	Exposure to sofa fire due to unspecified burning material
+X0810XA	1	Exposure to sofa fire due to unspecified burning material, initial encounter
+X0810XD	1	Exposure to sofa fire due to unspecified burning material, subsequent encounter
+X0810XS	1	Exposure to sofa fire due to unspecified burning material, sequela
+X0811	0	Exposure to sofa fire due to burning cigarette
+X0811XA	1	Exposure to sofa fire due to burning cigarette, initial encounter
+X0811XD	1	Exposure to sofa fire due to burning cigarette, subsequent encounter
+X0811XS	1	Exposure to sofa fire due to burning cigarette, sequela
+X0819	0	Exposure to sofa fire due to other burning material
+X0819XA	1	Exposure to sofa fire due to other burning material, initial encounter
+X0819XD	1	Exposure to sofa fire due to other burning material, subsequent encounter
+X0819XS	1	Exposure to sofa fire due to other burning material, sequela
+X082	0	Exposure to other furniture fire
+X0820	0	Exposure to other furniture fire due to unspecified burning material
+X0820XA	1	Exposure to other furniture fire due to unspecified burning material, initial encounter
+X0820XD	1	Exposure to other furniture fire due to unspecified burning material, subsequent encounter
+X0820XS	1	Exposure to other furniture fire due to unspecified burning material, sequela
+X0821	0	Exposure to other furniture fire due to burning cigarette
+X0821XA	1	Exposure to other furniture fire due to burning cigarette, initial encounter
+X0821XD	1	Exposure to other furniture fire due to burning cigarette, subsequent encounter
+X0821XS	1	Exposure to other furniture fire due to burning cigarette, sequela
+X0829	0	Exposure to other furniture fire due to other burning material
+X0829XA	1	Exposure to other furniture fire due to other burning material, initial encounter
+X0829XD	1	Exposure to other furniture fire due to other burning material, subsequent encounter
+X0829XS	1	Exposure to other furniture fire due to other burning material, sequela
+X088	0	Exposure to other specified smoke, fire and flames
+X088XXA	1	Exposure to other specified smoke, fire and flames, initial encounter
+X088XXD	1	Exposure to other specified smoke, fire and flames, subsequent encounter
+X088XXS	1	Exposure to other specified smoke, fire and flames, sequela
+X10	0	Contact with hot drinks, food, fats and cooking oils
+X100	0	Contact with hot drinks
+X100XXA	1	Contact with hot drinks, initial encounter
+X100XXD	1	Contact with hot drinks, subsequent encounter
+X100XXS	1	Contact with hot drinks, sequela
+X101	0	Contact with hot food
+X101XXA	1	Contact with hot food, initial encounter
+X101XXD	1	Contact with hot food, subsequent encounter
+X101XXS	1	Contact with hot food, sequela
+X102	0	Contact with fats and cooking oils
+X102XXA	1	Contact with fats and cooking oils, initial encounter
+X102XXD	1	Contact with fats and cooking oils, subsequent encounter
+X102XXS	1	Contact with fats and cooking oils, sequela
+X11	0	Contact with hot tap-water
+X110	0	Contact with hot water in bath or tub
+X110XXA	1	Contact with hot water in bath or tub, initial encounter
+X110XXD	1	Contact with hot water in bath or tub, subsequent encounter
+X110XXS	1	Contact with hot water in bath or tub, sequela
+X111	0	Contact with running hot water
+X111XXA	1	Contact with running hot water, initial encounter
+X111XXD	1	Contact with running hot water, subsequent encounter
+X111XXS	1	Contact with running hot water, sequela
+X118	0	Contact with other hot tap-water
+X118XXA	1	Contact with other hot tap-water, initial encounter
+X118XXD	1	Contact with other hot tap-water, subsequent encounter
+X118XXS	1	Contact with other hot tap-water, sequela
+X12	0	Contact with other hot fluids
+X12XXXA	1	Contact with other hot fluids, initial encounter
+X12XXXD	1	Contact with other hot fluids, subsequent encounter
+X12XXXS	1	Contact with other hot fluids, sequela
+X13	0	Contact with steam and other hot vapors
+X130	0	Inhalation of steam and other hot vapors
+X130XXA	1	Inhalation of steam and other hot vapors, initial encounter
+X130XXD	1	Inhalation of steam and other hot vapors, subsequent encounter
+X130XXS	1	Inhalation of steam and other hot vapors, sequela
+X131	0	Other contact with steam and other hot vapors
+X131XXA	1	Other contact with steam and other hot vapors, initial encounter
+X131XXD	1	Other contact with steam and other hot vapors, subsequent encounter
+X131XXS	1	Other contact with steam and other hot vapors, sequela
+X14	0	Contact with hot air and other hot gases
+X140	0	Inhalation of hot air and gases
+X140XXA	1	Inhalation of hot air and gases, initial encounter
+X140XXD	1	Inhalation of hot air and gases, subsequent encounter
+X140XXS	1	Inhalation of hot air and gases, sequela
+X141	0	Other contact with hot air and other hot gases
+X141XXA	1	Other contact with hot air and other hot gases, initial encounter
+X141XXD	1	Other contact with hot air and other hot gases, subsequent encounter
+X141XXS	1	Other contact with hot air and other hot gases, sequela
+X15	0	Contact with hot household appliances
+X150	0	Contact with hot stove (kitchen)
+X150XXA	1	Contact with hot stove (kitchen), initial encounter
+X150XXD	1	Contact with hot stove (kitchen), subsequent encounter
+X150XXS	1	Contact with hot stove (kitchen), sequela
+X151	0	Contact with hot toaster
+X151XXA	1	Contact with hot toaster, initial encounter
+X151XXD	1	Contact with hot toaster, subsequent encounter
+X151XXS	1	Contact with hot toaster, sequela
+X152	0	Contact with hotplate
+X152XXA	1	Contact with hotplate, initial encounter
+X152XXD	1	Contact with hotplate, subsequent encounter
+X152XXS	1	Contact with hotplate, sequela
+X153	0	Contact with hot saucepan or skillet
+X153XXA	1	Contact with hot saucepan or skillet, initial encounter
+X153XXD	1	Contact with hot saucepan or skillet, subsequent encounter
+X153XXS	1	Contact with hot saucepan or skillet, sequela
+X158	0	Contact with other hot household appliances
+X158XXA	1	Contact with other hot household appliances, initial encounter
+X158XXD	1	Contact with other hot household appliances, subsequent encounter
+X158XXS	1	Contact with other hot household appliances, sequela
+X16	0	Contact with hot heating appliances, radiators and pipes
+X16XXXA	1	Contact with hot heating appliances, radiators and pipes, initial encounter
+X16XXXD	1	Contact with hot heating appliances, radiators and pipes, subsequent encounter
+X16XXXS	1	Contact with hot heating appliances, radiators and pipes, sequela
+X17	0	Contact with hot engines, machinery and tools
+X17XXXA	1	Contact with hot engines, machinery and tools, initial encounter
+X17XXXD	1	Contact with hot engines, machinery and tools, subsequent encounter
+X17XXXS	1	Contact with hot engines, machinery and tools, sequela
+X18	0	Contact with other hot metals
+X18XXXA	1	Contact with other hot metals, initial encounter
+X18XXXD	1	Contact with other hot metals, subsequent encounter
+X18XXXS	1	Contact with other hot metals, sequela
+X19	0	Contact with other heat and hot substances
+X19XXXA	1	Contact with other heat and hot substances, initial encounter
+X19XXXD	1	Contact with other heat and hot substances, subsequent encounter
+X19XXXS	1	Contact with other heat and hot substances, sequela
+X30	0	Exposure to excessive natural heat
+X30XXXA	1	Exposure to excessive natural heat, initial encounter
+X30XXXD	1	Exposure to excessive natural heat, subsequent encounter
+X30XXXS	1	Exposure to excessive natural heat, sequela
+X31	0	Exposure to excessive natural cold
+X31XXXA	1	Exposure to excessive natural cold, initial encounter
+X31XXXD	1	Exposure to excessive natural cold, subsequent encounter
+X31XXXS	1	Exposure to excessive natural cold, sequela
+X32	0	Exposure to sunlight
+X32XXXA	1	Exposure to sunlight, initial encounter
+X32XXXD	1	Exposure to sunlight, subsequent encounter
+X32XXXS	1	Exposure to sunlight, sequela
+X34	0	Earthquake
+X34XXXA	1	Earthquake, initial encounter
+X34XXXD	1	Earthquake, subsequent encounter
+X34XXXS	1	Earthquake, sequela
+X35	0	Volcanic eruption
+X35XXXA	1	Volcanic eruption, initial encounter
+X35XXXD	1	Volcanic eruption, subsequent encounter
+X35XXXS	1	Volcanic eruption, sequela
+X36	0	Avalanche, landslide and other earth movements
+X360	0	Collapse of dam or man-made structure causing earth movement
+X360XXA	1	Collapse of dam or man-made structure causing earth movement, initial encounter
+X360XXD	1	Collapse of dam or man-made structure causing earth movement, subsequent encounter
+X360XXS	1	Collapse of dam or man-made structure causing earth movement, sequela
+X361	0	Avalanche, landslide, or mudslide
+X361XXA	1	Avalanche, landslide, or mudslide, initial encounter
+X361XXD	1	Avalanche, landslide, or mudslide, subsequent encounter
+X361XXS	1	Avalanche, landslide, or mudslide, sequela
+X37	0	Cataclysmic storm
+X370	0	Hurricane
+X370XXA	1	Hurricane, initial encounter
+X370XXD	1	Hurricane, subsequent encounter
+X370XXS	1	Hurricane, sequela
+X371	0	Tornado
+X371XXA	1	Tornado, initial encounter
+X371XXD	1	Tornado, subsequent encounter
+X371XXS	1	Tornado, sequela
+X372	0	Blizzard (snow)(ice)
+X372XXA	1	Blizzard (snow)(ice), initial encounter
+X372XXD	1	Blizzard (snow)(ice), subsequent encounter
+X372XXS	1	Blizzard (snow)(ice), sequela
+X373	0	Dust storm
+X373XXA	1	Dust storm, initial encounter
+X373XXD	1	Dust storm, subsequent encounter
+X373XXS	1	Dust storm, sequela
+X374	0	Tidalwave
+X3741	0	Tidal wave due to earthquake or volcanic eruption
+X3741XA	1	Tidal wave due to earthquake or volcanic eruption, initial encounter
+X3741XD	1	Tidal wave due to earthquake or volcanic eruption, subsequent encounter
+X3741XS	1	Tidal wave due to earthquake or volcanic eruption, sequela
+X3742	0	Tidal wave due to storm
+X3742XA	1	Tidal wave due to storm, initial encounter
+X3742XD	1	Tidal wave due to storm, subsequent encounter
+X3742XS	1	Tidal wave due to storm, sequela
+X3743	0	Tidal wave due to landslide
+X3743XA	1	Tidal wave due to landslide, initial encounter
+X3743XD	1	Tidal wave due to landslide, subsequent encounter
+X3743XS	1	Tidal wave due to landslide, sequela
+X378	0	Other cataclysmic storms
+X378XXA	1	Other cataclysmic storms, initial encounter
+X378XXD	1	Other cataclysmic storms, subsequent encounter
+X378XXS	1	Other cataclysmic storms, sequela
+X379	0	Unspecified cataclysmic storm
+X379XXA	1	Unspecified cataclysmic storm, initial encounter
+X379XXD	1	Unspecified cataclysmic storm, subsequent encounter
+X379XXS	1	Unspecified cataclysmic storm, sequela
+X38	0	Flood
+X38XXXA	1	Flood, initial encounter
+X38XXXD	1	Flood, subsequent encounter
+X38XXXS	1	Flood, sequela
+X39	0	Exposure to other forces of nature
+X390	0	Exposure to natural radiation
+X3901	0	Exposure to radon
+X3901XA	1	Exposure to radon, initial encounter
+X3901XD	1	Exposure to radon, subsequent encounter
+X3901XS	1	Exposure to radon, sequela
+X3908	0	Exposure to other natural radiation
+X3908XA	1	Exposure to other natural radiation, initial encounter
+X3908XD	1	Exposure to other natural radiation, subsequent encounter
+X3908XS	1	Exposure to other natural radiation, sequela
+X398	0	Other exposure to forces of nature
+X398XXA	1	Other exposure to forces of nature, initial encounter
+X398XXD	1	Other exposure to forces of nature, subsequent encounter
+X398XXS	1	Other exposure to forces of nature, sequela
+X50	0	Overexertion and strenuous or repetitive movements
+X500	0	Overexertion from strenuous movement or load
+X500XXA	1	Overexertion from strenuous movement or load, initial encounter
+X500XXD	1	Overexertion from strenuous movement or load, subsequent encounter
+X500XXS	1	Overexertion from strenuous movement or load, sequela
+X501	0	Overexertion from prolonged static or awkward postures
+X501XXA	1	Overexertion from prolonged static or awkward postures, initial encounter
+X501XXD	1	Overexertion from prolonged static or awkward postures, subsequent encounter
+X501XXS	1	Overexertion from prolonged static or awkward postures, sequela
+X503	0	Overexertion from repetitive movements
+X503XXA	1	Overexertion from repetitive movements, initial encounter
+X503XXD	1	Overexertion from repetitive movements, subsequent encounter
+X503XXS	1	Overexertion from repetitive movements, sequela
+X509	0	Other and unspecified overexertion or strenuous movements or postures
+X509XXA	1	Other and unspecified overexertion or strenuous movements or postures, initial encounter
+X509XXD	1	Other and unspecified overexertion or strenuous movements or postures, subsequent encounter
+X509XXS	1	Other and unspecified overexertion or strenuous movements or postures, sequela
+X52	0	Prolonged stay in weightless environment
+X52XXXA	1	Prolonged stay in weightless environment, initial encounter
+X52XXXD	1	Prolonged stay in weightless environment, subsequent encounter
+X52XXXS	1	Prolonged stay in weightless environment, sequela
+X58	0	Exposure to other specified factors
+X58XXXA	1	Exposure to other specified factors, initial encounter
+X58XXXD	1	Exposure to other specified factors, subsequent encounter
+X58XXXS	1	Exposure to other specified factors, sequela
+X71	0	Intentional self-harm by drowning and submersion
+X710	0	Intentional self-harm by drowning and submersion while in bathtub
+X710XXA	1	Intentional self-harm by drowning and submersion while in bathtub, initial encounter
+X710XXD	1	Intentional self-harm by drowning and submersion while in bathtub, subsequent encounter
+X710XXS	1	Intentional self-harm by drowning and submersion while in bathtub, sequela
+X711	0	Intentional self-harm by drowning and submersion while in swimming pool
+X711XXA	1	Intentional self-harm by drowning and submersion while in swimming pool, initial encounter
+X711XXD	1	Intentional self-harm by drowning and submersion while in swimming pool, subsequent encounter
+X711XXS	1	Intentional self-harm by drowning and submersion while in swimming pool, sequela
+X712	0	Intentional self-harm by drowning and submersion after jump into swimming pool
+X712XXA	1	Intentional self-harm by drowning and submersion after jump into swimming pool, initial encounter
+X712XXD	1	Intentional self-harm by drowning and submersion after jump into swimming pool, subsequent encounter
+X712XXS	1	Intentional self-harm by drowning and submersion after jump into swimming pool, sequela
+X713	0	Intentional self-harm by drowning and submersion in natural water
+X713XXA	1	Intentional self-harm by drowning and submersion in natural water, initial encounter
+X713XXD	1	Intentional self-harm by drowning and submersion in natural water, subsequent encounter
+X713XXS	1	Intentional self-harm by drowning and submersion in natural water, sequela
+X718	0	Other intentional self-harm by drowning and submersion
+X718XXA	1	Other intentional self-harm by drowning and submersion, initial encounter
+X718XXD	1	Other intentional self-harm by drowning and submersion, subsequent encounter
+X718XXS	1	Other intentional self-harm by drowning and submersion, sequela
+X719	0	Intentional self-harm by drowning and submersion, unspecified
+X719XXA	1	Intentional self-harm by drowning and submersion, unspecified, initial encounter
+X719XXD	1	Intentional self-harm by drowning and submersion, unspecified, subsequent encounter
+X719XXS	1	Intentional self-harm by drowning and submersion, unspecified, sequela
+X72	0	Intentional self-harm by handgun discharge
+X72XXXA	1	Intentional self-harm by handgun discharge, initial encounter
+X72XXXD	1	Intentional self-harm by handgun discharge, subsequent encounter
+X72XXXS	1	Intentional self-harm by handgun discharge, sequela
+X73	0	Intentional self-harm by rifle, shotgun and larger firearm discharge
+X730	0	Intentional self-harm by shotgun discharge
+X730XXA	1	Intentional self-harm by shotgun discharge, initial encounter
+X730XXD	1	Intentional self-harm by shotgun discharge, subsequent encounter
+X730XXS	1	Intentional self-harm by shotgun discharge, sequela
+X731	0	Intentional self-harm by hunting rifle discharge
+X731XXA	1	Intentional self-harm by hunting rifle discharge, initial encounter
+X731XXD	1	Intentional self-harm by hunting rifle discharge, subsequent encounter
+X731XXS	1	Intentional self-harm by hunting rifle discharge, sequela
+X732	0	Intentional self-harm by machine gun discharge
+X732XXA	1	Intentional self-harm by machine gun discharge, initial encounter
+X732XXD	1	Intentional self-harm by machine gun discharge, subsequent encounter
+X732XXS	1	Intentional self-harm by machine gun discharge, sequela
+X738	0	Intentional self-harm by other larger firearm discharge
+X738XXA	1	Intentional self-harm by other larger firearm discharge, initial encounter
+X738XXD	1	Intentional self-harm by other larger firearm discharge, subsequent encounter
+X738XXS	1	Intentional self-harm by other larger firearm discharge, sequela
+X739	0	Intentional self-harm by unspecified larger firearm discharge
+X739XXA	1	Intentional self-harm by unspecified larger firearm discharge, initial encounter
+X739XXD	1	Intentional self-harm by unspecified larger firearm discharge, subsequent encounter
+X739XXS	1	Intentional self-harm by unspecified larger firearm discharge, sequela
+X74	0	Intentional self-harm by other and unspecified firearm and gun discharge
+X740	0	Intentional self-harm by gas, air or spring-operated guns
+X7401	0	Intentional self-harm by airgun
+X7401XA	1	Intentional self-harm by airgun, initial encounter
+X7401XD	1	Intentional self-harm by airgun, subsequent encounter
+X7401XS	1	Intentional self-harm by airgun, sequela
+X7402	0	Intentional self-harm by paintball gun
+X7402XA	1	Intentional self-harm by paintball gun, initial encounter
+X7402XD	1	Intentional self-harm by paintball gun, subsequent encounter
+X7402XS	1	Intentional self-harm by paintball gun, sequela
+X7409	0	Intentional self-harm by other gas, air or spring-operated gun
+X7409XA	1	Intentional self-harm by other gas, air or spring-operated gun, initial encounter
+X7409XD	1	Intentional self-harm by other gas, air or spring-operated gun, subsequent encounter
+X7409XS	1	Intentional self-harm by other gas, air or spring-operated gun, sequela
+X748	0	Intentional self-harm by other firearm discharge
+X748XXA	1	Intentional self-harm by other firearm discharge, initial encounter
+X748XXD	1	Intentional self-harm by other firearm discharge, subsequent encounter
+X748XXS	1	Intentional self-harm by other firearm discharge, sequela
+X749	0	Intentional self-harm by unspecified firearm discharge
+X749XXA	1	Intentional self-harm by unspecified firearm discharge, initial encounter
+X749XXD	1	Intentional self-harm by unspecified firearm discharge, subsequent encounter
+X749XXS	1	Intentional self-harm by unspecified firearm discharge, sequela
+X75	0	Intentional self-harm by explosive material
+X75XXXA	1	Intentional self-harm by explosive material, initial encounter
+X75XXXD	1	Intentional self-harm by explosive material, subsequent encounter
+X75XXXS	1	Intentional self-harm by explosive material, sequela
+X76	0	Intentional self-harm by smoke, fire and flames
+X76XXXA	1	Intentional self-harm by smoke, fire and flames, initial encounter
+X76XXXD	1	Intentional self-harm by smoke, fire and flames, subsequent encounter
+X76XXXS	1	Intentional self-harm by smoke, fire and flames, sequela
+X77	0	Intentional self-harm by steam, hot vapors and hot objects
+X770	0	Intentional self-harm by steam or hot vapors
+X770XXA	1	Intentional self-harm by steam or hot vapors, initial encounter
+X770XXD	1	Intentional self-harm by steam or hot vapors, subsequent encounter
+X770XXS	1	Intentional self-harm by steam or hot vapors, sequela
+X771	0	Intentional self-harm by hot tap water
+X771XXA	1	Intentional self-harm by hot tap water, initial encounter
+X771XXD	1	Intentional self-harm by hot tap water, subsequent encounter
+X771XXS	1	Intentional self-harm by hot tap water, sequela
+X772	0	Intentional self-harm by other hot fluids
+X772XXA	1	Intentional self-harm by other hot fluids, initial encounter
+X772XXD	1	Intentional self-harm by other hot fluids, subsequent encounter
+X772XXS	1	Intentional self-harm by other hot fluids, sequela
+X773	0	Intentional self-harm by hot household appliances
+X773XXA	1	Intentional self-harm by hot household appliances, initial encounter
+X773XXD	1	Intentional self-harm by hot household appliances, subsequent encounter
+X773XXS	1	Intentional self-harm by hot household appliances, sequela
+X778	0	Intentional self-harm by other hot objects
+X778XXA	1	Intentional self-harm by other hot objects, initial encounter
+X778XXD	1	Intentional self-harm by other hot objects, subsequent encounter
+X778XXS	1	Intentional self-harm by other hot objects, sequela
+X779	0	Intentional self-harm by unspecified hot objects
+X779XXA	1	Intentional self-harm by unspecified hot objects, initial encounter
+X779XXD	1	Intentional self-harm by unspecified hot objects, subsequent encounter
+X779XXS	1	Intentional self-harm by unspecified hot objects, sequela
+X78	0	Intentional self-harm by sharp object
+X780	0	Intentional self-harm by sharp glass
+X780XXA	1	Intentional self-harm by sharp glass, initial encounter
+X780XXD	1	Intentional self-harm by sharp glass, subsequent encounter
+X780XXS	1	Intentional self-harm by sharp glass, sequela
+X781	0	Intentional self-harm by knife
+X781XXA	1	Intentional self-harm by knife, initial encounter
+X781XXD	1	Intentional self-harm by knife, subsequent encounter
+X781XXS	1	Intentional self-harm by knife, sequela
+X782	0	Intentional self-harm by sword or dagger
+X782XXA	1	Intentional self-harm by sword or dagger, initial encounter
+X782XXD	1	Intentional self-harm by sword or dagger, subsequent encounter
+X782XXS	1	Intentional self-harm by sword or dagger, sequela
+X788	0	Intentional self-harm by other sharp object
+X788XXA	1	Intentional self-harm by other sharp object, initial encounter
+X788XXD	1	Intentional self-harm by other sharp object, subsequent encounter
+X788XXS	1	Intentional self-harm by other sharp object, sequela
+X789	0	Intentional self-harm by unspecified sharp object
+X789XXA	1	Intentional self-harm by unspecified sharp object, initial encounter
+X789XXD	1	Intentional self-harm by unspecified sharp object, subsequent encounter
+X789XXS	1	Intentional self-harm by unspecified sharp object, sequela
+X79	0	Intentional self-harm by blunt object
+X79XXXA	1	Intentional self-harm by blunt object, initial encounter
+X79XXXD	1	Intentional self-harm by blunt object, subsequent encounter
+X79XXXS	1	Intentional self-harm by blunt object, sequela
+X80	0	Intentional self-harm by jumping from a high place
+X80XXXA	1	Intentional self-harm by jumping from a high place, initial encounter
+X80XXXD	1	Intentional self-harm by jumping from a high place, subsequent encounter
+X80XXXS	1	Intentional self-harm by jumping from a high place, sequela
+X81	0	Intentional self-harm by jumping or lying in front of moving object
+X810	0	Intentional self-harm by jumping or lying in front of motor vehicle
+X810XXA	1	Intentional self-harm by jumping or lying in front of motor vehicle, initial encounter
+X810XXD	1	Intentional self-harm by jumping or lying in front of motor vehicle, subsequent encounter
+X810XXS	1	Intentional self-harm by jumping or lying in front of motor vehicle, sequela
+X811	0	Intentional self-harm by jumping or lying in front of (subway) train
+X811XXA	1	Intentional self-harm by jumping or lying in front of (subway) train, initial encounter
+X811XXD	1	Intentional self-harm by jumping or lying in front of (subway) train, subsequent encounter
+X811XXS	1	Intentional self-harm by jumping or lying in front of (subway) train, sequela
+X818	0	Intentional self-harm by jumping or lying in front of other moving object
+X818XXA	1	Intentional self-harm by jumping or lying in front of other moving object, initial encounter
+X818XXD	1	Intentional self-harm by jumping or lying in front of other moving object, subsequent encounter
+X818XXS	1	Intentional self-harm by jumping or lying in front of other moving object, sequela
+X82	0	Intentional self-harm by crashing of motor vehicle
+X820	0	Intentional collision of motor vehicle with other motor vehicle
+X820XXA	1	Intentional collision of motor vehicle with other motor vehicle, initial encounter
+X820XXD	1	Intentional collision of motor vehicle with other motor vehicle, subsequent encounter
+X820XXS	1	Intentional collision of motor vehicle with other motor vehicle, sequela
+X821	0	Intentional collision of motor vehicle with train
+X821XXA	1	Intentional collision of motor vehicle with train, initial encounter
+X821XXD	1	Intentional collision of motor vehicle with train, subsequent encounter
+X821XXS	1	Intentional collision of motor vehicle with train, sequela
+X822	0	Intentional collision of motor vehicle with tree
+X822XXA	1	Intentional collision of motor vehicle with tree, initial encounter
+X822XXD	1	Intentional collision of motor vehicle with tree, subsequent encounter
+X822XXS	1	Intentional collision of motor vehicle with tree, sequela
+X828	0	Other intentional self-harm by crashing of motor vehicle
+X828XXA	1	Other intentional self-harm by crashing of motor vehicle, initial encounter
+X828XXD	1	Other intentional self-harm by crashing of motor vehicle, subsequent encounter
+X828XXS	1	Other intentional self-harm by crashing of motor vehicle, sequela
+X83	0	Intentional self-harm by other specified means
+X830	0	Intentional self-harm by crashing of aircraft
+X830XXA	1	Intentional self-harm by crashing of aircraft, initial encounter
+X830XXD	1	Intentional self-harm by crashing of aircraft, subsequent encounter
+X830XXS	1	Intentional self-harm by crashing of aircraft, sequela
+X831	0	Intentional self-harm by electrocution
+X831XXA	1	Intentional self-harm by electrocution, initial encounter
+X831XXD	1	Intentional self-harm by electrocution, subsequent encounter
+X831XXS	1	Intentional self-harm by electrocution, sequela
+X832	0	Intentional self-harm by exposure to extremes of cold
+X832XXA	1	Intentional self-harm by exposure to extremes of cold, initial encounter
+X832XXD	1	Intentional self-harm by exposure to extremes of cold, subsequent encounter
+X832XXS	1	Intentional self-harm by exposure to extremes of cold, sequela
+X838	0	Intentional self-harm by other specified means
+X838XXA	1	Intentional self-harm by other specified means, initial encounter
+X838XXD	1	Intentional self-harm by other specified means, subsequent encounter
+X838XXS	1	Intentional self-harm by other specified means, sequela
+X92	0	Assault by drowning and submersion
+X920	0	Assault by drowning and submersion while in bathtub
+X920XXA	1	Assault by drowning and submersion while in bathtub, initial encounter
+X920XXD	1	Assault by drowning and submersion while in bathtub, subsequent encounter
+X920XXS	1	Assault by drowning and submersion while in bathtub, sequela
+X921	0	Assault by drowning and submersion while in swimming pool
+X921XXA	1	Assault by drowning and submersion while in swimming pool, initial encounter
+X921XXD	1	Assault by drowning and submersion while in swimming pool, subsequent encounter
+X921XXS	1	Assault by drowning and submersion while in swimming pool, sequela
+X922	0	Assault by drowning and submersion after push into swimming pool
+X922XXA	1	Assault by drowning and submersion after push into swimming pool, initial encounter
+X922XXD	1	Assault by drowning and submersion after push into swimming pool, subsequent encounter
+X922XXS	1	Assault by drowning and submersion after push into swimming pool, sequela
+X923	0	Assault by drowning and submersion in natural water
+X923XXA	1	Assault by drowning and submersion in natural water, initial encounter
+X923XXD	1	Assault by drowning and submersion in natural water, subsequent encounter
+X923XXS	1	Assault by drowning and submersion in natural water, sequela
+X928	0	Other assault by drowning and submersion
+X928XXA	1	Other assault by drowning and submersion, initial encounter
+X928XXD	1	Other assault by drowning and submersion, subsequent encounter
+X928XXS	1	Other assault by drowning and submersion, sequela
+X929	0	Assault by drowning and submersion, unspecified
+X929XXA	1	Assault by drowning and submersion, unspecified, initial encounter
+X929XXD	1	Assault by drowning and submersion, unspecified, subsequent encounter
+X929XXS	1	Assault by drowning and submersion, unspecified, sequela
+X93	0	Assault by handgun discharge
+X93XXXA	1	Assault by handgun discharge, initial encounter
+X93XXXD	1	Assault by handgun discharge, subsequent encounter
+X93XXXS	1	Assault by handgun discharge, sequela
+X94	0	Assault by rifle, shotgun and larger firearm discharge
+X940	0	Assault by shotgun
+X940XXA	1	Assault by shotgun, initial encounter
+X940XXD	1	Assault by shotgun, subsequent encounter
+X940XXS	1	Assault by shotgun, sequela
+X941	0	Assault by hunting rifle
+X941XXA	1	Assault by hunting rifle, initial encounter
+X941XXD	1	Assault by hunting rifle, subsequent encounter
+X941XXS	1	Assault by hunting rifle, sequela
+X942	0	Assault by machine gun
+X942XXA	1	Assault by machine gun, initial encounter
+X942XXD	1	Assault by machine gun, subsequent encounter
+X942XXS	1	Assault by machine gun, sequela
+X948	0	Assault by other larger firearm discharge
+X948XXA	1	Assault by other larger firearm discharge, initial encounter
+X948XXD	1	Assault by other larger firearm discharge, subsequent encounter
+X948XXS	1	Assault by other larger firearm discharge, sequela
+X949	0	Assault by unspecified larger firearm discharge
+X949XXA	1	Assault by unspecified larger firearm discharge, initial encounter
+X949XXD	1	Assault by unspecified larger firearm discharge, subsequent encounter
+X949XXS	1	Assault by unspecified larger firearm discharge, sequela
+X95	0	Assault by other and unspecified firearm and gun discharge
+X950	0	Assault by gas, air or spring-operated guns
+X9501	0	Assault by airgun discharge
+X9501XA	1	Assault by airgun discharge, initial encounter
+X9501XD	1	Assault by airgun discharge, subsequent encounter
+X9501XS	1	Assault by airgun discharge, sequela
+X9502	0	Assault by paintball gun discharge
+X9502XA	1	Assault by paintball gun discharge, initial encounter
+X9502XD	1	Assault by paintball gun discharge, subsequent encounter
+X9502XS	1	Assault by paintball gun discharge, sequela
+X9509	0	Assault by other gas, air or spring-operated gun
+X9509XA	1	Assault by other gas, air or spring-operated gun, initial encounter
+X9509XD	1	Assault by other gas, air or spring-operated gun, subsequent encounter
+X9509XS	1	Assault by other gas, air or spring-operated gun, sequela
+X958	0	Assault by other firearm discharge
+X958XXA	1	Assault by other firearm discharge, initial encounter
+X958XXD	1	Assault by other firearm discharge, subsequent encounter
+X958XXS	1	Assault by other firearm discharge, sequela
+X959	0	Assault by unspecified firearm discharge
+X959XXA	1	Assault by unspecified firearm discharge, initial encounter
+X959XXD	1	Assault by unspecified firearm discharge, subsequent encounter
+X959XXS	1	Assault by unspecified firearm discharge, sequela
+X96	0	Assault by explosive material
+X960	0	Assault by antipersonnel bomb
+X960XXA	1	Assault by antipersonnel bomb, initial encounter
+X960XXD	1	Assault by antipersonnel bomb, subsequent encounter
+X960XXS	1	Assault by antipersonnel bomb, sequela
+X961	0	Assault by gasoline bomb
+X961XXA	1	Assault by gasoline bomb, initial encounter
+X961XXD	1	Assault by gasoline bomb, subsequent encounter
+X961XXS	1	Assault by gasoline bomb, sequela
+X962	0	Assault by letter bomb
+X962XXA	1	Assault by letter bomb, initial encounter
+X962XXD	1	Assault by letter bomb, subsequent encounter
+X962XXS	1	Assault by letter bomb, sequela
+X963	0	Assault by fertilizer bomb
+X963XXA	1	Assault by fertilizer bomb, initial encounter
+X963XXD	1	Assault by fertilizer bomb, subsequent encounter
+X963XXS	1	Assault by fertilizer bomb, sequela
+X964	0	Assault by pipe bomb
+X964XXA	1	Assault by pipe bomb, initial encounter
+X964XXD	1	Assault by pipe bomb, subsequent encounter
+X964XXS	1	Assault by pipe bomb, sequela
+X968	0	Assault by other specified explosive
+X968XXA	1	Assault by other specified explosive, initial encounter
+X968XXD	1	Assault by other specified explosive, subsequent encounter
+X968XXS	1	Assault by other specified explosive, sequela
+X969	0	Assault by unspecified explosive
+X969XXA	1	Assault by unspecified explosive, initial encounter
+X969XXD	1	Assault by unspecified explosive, subsequent encounter
+X969XXS	1	Assault by unspecified explosive, sequela
+X97	0	Assault by smoke, fire and flames
+X97XXXA	1	Assault by smoke, fire and flames, initial encounter
+X97XXXD	1	Assault by smoke, fire and flames, subsequent encounter
+X97XXXS	1	Assault by smoke, fire and flames, sequela
+X98	0	Assault by steam, hot vapors and hot objects
+X980	0	Assault by steam or hot vapors
+X980XXA	1	Assault by steam or hot vapors, initial encounter
+X980XXD	1	Assault by steam or hot vapors, subsequent encounter
+X980XXS	1	Assault by steam or hot vapors, sequela
+X981	0	Assault by hot tap water
+X981XXA	1	Assault by hot tap water, initial encounter
+X981XXD	1	Assault by hot tap water, subsequent encounter
+X981XXS	1	Assault by hot tap water, sequela
+X982	0	Assault by hot fluids
+X982XXA	1	Assault by hot fluids, initial encounter
+X982XXD	1	Assault by hot fluids, subsequent encounter
+X982XXS	1	Assault by hot fluids, sequela
+X983	0	Assault by hot household appliances
+X983XXA	1	Assault by hot household appliances, initial encounter
+X983XXD	1	Assault by hot household appliances, subsequent encounter
+X983XXS	1	Assault by hot household appliances, sequela
+X988	0	Assault by other hot objects
+X988XXA	1	Assault by other hot objects, initial encounter
+X988XXD	1	Assault by other hot objects, subsequent encounter
+X988XXS	1	Assault by other hot objects, sequela
+X989	0	Assault by unspecified hot objects
+X989XXA	1	Assault by unspecified hot objects, initial encounter
+X989XXD	1	Assault by unspecified hot objects, subsequent encounter
+X989XXS	1	Assault by unspecified hot objects, sequela
+X99	0	Assault by sharp object
+X990	0	Assault by sharp glass
+X990XXA	1	Assault by sharp glass, initial encounter
+X990XXD	1	Assault by sharp glass, subsequent encounter
+X990XXS	1	Assault by sharp glass, sequela
+X991	0	Assault by knife
+X991XXA	1	Assault by knife, initial encounter
+X991XXD	1	Assault by knife, subsequent encounter
+X991XXS	1	Assault by knife, sequela
+X992	0	Assault by sword or dagger
+X992XXA	1	Assault by sword or dagger, initial encounter
+X992XXD	1	Assault by sword or dagger, subsequent encounter
+X992XXS	1	Assault by sword or dagger, sequela
+X998	0	Assault by other sharp object
+X998XXA	1	Assault by other sharp object, initial encounter
+X998XXD	1	Assault by other sharp object, subsequent encounter
+X998XXS	1	Assault by other sharp object, sequela
+X999	0	Assault by unspecified sharp object
+X999XXA	1	Assault by unspecified sharp object, initial encounter
+X999XXD	1	Assault by unspecified sharp object, subsequent encounter
+X999XXS	1	Assault by unspecified sharp object, sequela
