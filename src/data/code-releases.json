@@ -224,5 +224,17 @@
         "all"
       ]
     }
+  ],
+  "taxonomy": [
+    {
+      "id": "26.1",
+      "label": "version 26.1",
+      "from": "2026-10-01",
+      "source": "https://www.nucc.org/images/stories/CSV/nucc_taxonomy_261.csv",
+      "codes": 883,
+      "parts": [
+        "all"
+      ]
+    }
   ]
 }

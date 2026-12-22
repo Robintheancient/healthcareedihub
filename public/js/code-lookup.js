@@ -19,7 +19,7 @@
     var r = releases[kind].filter(function (x) { return x.from <= today; });
     return r[r.length - 1] || releases[kind][0];
   }
-  var ICD = current('icd10cm'), HC = current('hcpcs'), PCS = current('icd10pcs'), POS = releases.pos[0];
+  var ICD = current('icd10cm'), HC = current('hcpcs'), PCS = current('icd10pcs'), POS = releases.pos[0], TAX = current('taxonomy');
 
   function norm(s) { return s.toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
   // Searchable text: small words go, so "replacement knee" is a phrase in "Replacement of Knee".
@@ -71,6 +71,20 @@
     }
     return tables.p;
   }
+  function taxonomy() {
+    if (!tables.t) {
+      tables.t = get('taxonomy/' + TAX.id + '/all.txt').then(function (t) {
+        return t.trim().split('\n').map(function (l) {
+          var f = l.split('\t');
+          return { set: 'taxonomy', code: f[0], text: f[2], path: [f[3], f[4], f[5]].filter(Boolean).join(' › '), section: f[6] || '', desc: f[7] || '', notes: f[8] || '',
+            hay: hay(f[2]), more: hay([f[2], f[3], f[4], f[5], f[7]].join(' ')) };
+        });
+      });
+      tables.t.catch(function () { delete tables.t; });
+    }
+    return tables.t;
+  }
+  function isTaxonomy(c) { return /^\d{3}[0-9A-Z]{0,7}$/.test(c); }
   function everyday() { return get('everyday-terms.json').then(JSON.parse); }
 
   function dotted(c) { return c.code.length > 3 && c.set === 'icd10cm' ? c.code.slice(0, 3) + '.' + c.code.slice(3) : c.code; }
@@ -86,7 +100,7 @@
   function asCode(q) { return q.toUpperCase().replace(/[\s.]/g, ''); }
   function looksLikeCode(q) {
     var c = asCode(q);
-    if (isPcs(q) || /^\d{2}$/.test(c)) return true;
+    if (isPcs(q) || /^\d{2}$/.test(c) || (isTaxonomy(c) && !/\s/.test(q.trim()))) return true;
     return /^[A-Z](?:[0-9]|[A-Z][0-9])[0-9A-Z]{0,5}$/.test(c) && c.length < 8 && !/\s\S*[a-z]{2}/i.test(q.trim());
   }
   function elsewhere(q) {
@@ -130,17 +144,19 @@
     var side = (r.hay.match(ASIDE) || []).some(function (w) { return (' ' + phrase).indexOf(w) === -1; });
     if (side) s -= 120;                    // special cases after the plain condition
     if (r.set === 'icd10pcs' && /^ (revision|removal|change) /.test(r.hay) && !/revision|removal|change/.test(phrase)) s -= 150;
-    if (r.set === 'hcpcs' && /^(M|G[89])\d/.test(r.code)) s -= 100;                  // quality-reporting codes
+    if (r.set === 'hcpcs' && (/^(M|G[89])\d/.test(r.code) || / mips specialty set/.test(r.hay))) s -= 100;   // quality-reporting codes
     if (r.bill === false) s -= 60;
     if (r.ended && r.ended < today) s -= 200;
     return s;
   }
-  function byWords(rows, tries) {
+  // Someone who types a kind of provider wants its taxonomy code; anyone else wants the condition or service first.
+  var PROVIDER = /\b(doctor|physician|surgeon|nurse|therapist|specialist|dentist|pediatrician|psychiatrist|podiatrist|optometrist|obgyn|\w+ologist|allergist|primary care)s?$/i;
+  function byWords(rows, tries, provider) {
     var out = [];
     rows.forEach(function (r) {
       var best = -1;
       tries.forEach(function (t) { var s = score(r, t.ws, t.phrase, t.rank, t.whole); if (s > best) best = s; });
-      if (best >= 0) out.push({ r: r, s: best });
+      if (best >= 0) out.push({ r: r, s: r.set === 'taxonomy' ? Math.max(0, best + (provider ? 80 : -80)) : best });
     });
     return out;
   }
@@ -151,6 +167,8 @@
   // ---- Showing results ----
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
   function para(label, text) { var p = el('p'); p.appendChild(el('b', '', label)); p.appendChild(document.createTextNode(' ' + text)); return p; }
+  // NUCC text carries <br/> and list tags: show them as separate lines, words untouched.
+  function lines(s) { return s.split(/<\/?(?:br|ul|li)\s*\/?>/).map(function (x) { return x.trim(); }).filter(Boolean); }
   function table(rows) {
     var t = el('table', 'stack code-where'), h = el('thead'), hr = el('tr'), b = el('tbody');
     ['Used as', 'Where', 'Looks like'].forEach(function (x) { var th = el('th', '', x); th.scope = 'col'; hr.appendChild(th); });
@@ -165,6 +183,20 @@
   }
   function detail(r) {
     var box = el('div', 'code-detail');
+    if (r.set === 'taxonomy') {
+      box.appendChild(para('Group:', r.path + (r.section ? ' (' + r.section + ')' : '')));
+      if (r.desc) lines(r.desc).forEach(function (x) { box.appendChild(el('p', '', x)); });
+      box.appendChild(el('h3', '', 'Where it goes in the claim'));
+      var who = [['Billing provider (837P and 837I)', 'Loop 2000A, PRV03', 'PRV*BI*PXC*' + r.code + '~']];
+      if (r.section !== 'Non-Individual') who.push(
+        ['Rendering provider (837P)', 'Loop 2310B, PRV03; loop 2420A for one service line', 'PRV*PE*PXC*' + r.code + '~'],
+        ['Attending provider (837I)', 'Loop 2310A, PRV03', 'PRV*AT*PXC*' + r.code + '~']);
+      box.appendChild(table(who));
+      box.appendChild(para('Match it to the provider\u2019s NPI record.', 'Some payers use the taxonomy code to find the right provider record or contract, so a mismatch can hold up or deny a claim.'));
+      if (r.notes) { box.appendChild(el('h3', '', 'NUCC notes')); lines(r.notes).forEach(function (x) { box.appendChild(el('p', 'code-src', x)); }); }
+      box.appendChild(el('p', 'code-src', '\u00a9 2026 American Medical Association, published with the National Uniform Claim Committee. See the full notice below.'));
+      return box;
+    }
     if (r.set === 'pos') {
       box.appendChild(el('p', '', r.desc));
       box.appendChild(el('h3', '', 'Where it goes in the claim'));
@@ -228,10 +260,10 @@
     return box;
   }
   function item(x, open) {
-    var r = x.r, li = el('li', { icd10cm: 'is-dx', icd10pcs: 'is-px', hcpcs: 'is-hc', pos: 'is-pos' }[r.set]), det = el('details'), sum = el('summary');
+    var r = x.r, li = el('li', { icd10cm: 'is-dx', icd10pcs: 'is-px', hcpcs: 'is-hc', pos: 'is-pos', taxonomy: 'is-tax' }[r.set]), det = el('details'), sum = el('summary');
     sum.appendChild(el('span', 'code-id', dotted(r)));
     var body = el('span', 'code-text', r.text), tags = el('span', 'code-tags');
-    tags.appendChild(el('span', 'code-kind', r.set === 'icd10cm' ? 'Diagnosis' : r.set === 'icd10pcs' ? 'Inpatient procedure' : r.set === 'pos' ? 'Place of service' : r.mod ? 'HCPCS modifier' : 'HCPCS'));
+    tags.appendChild(el('span', 'code-kind', r.set === 'icd10cm' ? 'Diagnosis' : r.set === 'icd10pcs' ? 'Inpatient procedure' : r.set === 'taxonomy' ? 'Provider taxonomy' : r.set === 'pos' ? 'Place of service' : r.mod ? 'HCPCS modifier' : 'HCPCS'));
     if (r.bill != null) tags.appendChild(el('span', r.bill ? 'code-ok' : 'code-no', r.bill ? '✓ Complete code' : '✕ Needs more characters'));
     else if (r.ended && r.ended < today) tags.appendChild(el('span', 'code-no', '✕ Ended ' + r.ended));
     body.appendChild(tags); sum.appendChild(body); det.appendChild(sum);
@@ -275,6 +307,7 @@
       if ((!set || set === 'icd10cm') && /^[A-Z]/.test(c) && ICD.parts.indexOf(c[0].toLowerCase()) !== -1) jobs.push(icd(c[0].toLowerCase()));
       if ((!set || set === 'hcpcs') && !dot) jobs.push(hcpcs());
       if ((!set || set === 'pos') && /^\d{1,2}$/.test(c)) jobs.push(pos());
+      if ((!set || set === 'taxonomy') && !dot && isTaxonomy(c)) jobs.push(taxonomy());
       if ((!set || set === 'icd10pcs') && isPcs(q) && PCS.parts.indexOf(pcsPart(c)) !== -1) jobs.push(pcs(pcsPart(c)));
       Promise.all(jobs).then(function (t) {
         if (my !== seq) return;
@@ -304,11 +337,12 @@
       var first = letters.filter(function (p) { return !INJURY[p]; }).map(icd);
       if (!set || set === 'hcpcs') first.push(hcpcs());
       if (!set || set === 'pos') first.push(pos());
+      if (!set || set === 'taxonomy') first.push(taxonomy());
       // A two-character modifier such as RT or LT is also a word search.
       var mod = /^[a-z][a-z0-9]$/i.test(q) ? q.toUpperCase() : '';
       function add(t) {
         t.forEach(function (rows) {
-          var hits = byWords(rows, tries);
+          var hits = byWords(rows, tries, PROVIDER.test(q.trim()));
           if (mod) {
             hits = hits.filter(function (x) { return x.r.code !== mod; });
             rows.forEach(function (r) { if (r.mod && r.code === mod) hits.push({ r: r, s: 1e6 }); });
