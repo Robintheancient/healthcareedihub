@@ -1,0 +1,287 @@
+AWSTemplateFormatVersion: "2010-09-09"
+Description: >-
+  HealthcareEDIHub accounts: Google sign-in, member table, private premium files. Deployed by hand in
+  CloudFormation (us-east-1). GitHub Actions may only replace the function's code.
+
+Parameters:
+  HostedZoneId:
+    Type: AWS::Route53::HostedZone::Id
+    Description: Pick healthcareedihub.com.
+  GoogleClientId:
+    Type: String
+    Description: OAuth client ID from Google Cloud (ends in .apps.googleusercontent.com). Not a secret.
+    AllowedPattern: ".+\\.apps\\.googleusercontent\\.com"
+  AlertEmail:
+    Type: String
+    Description: Gets an email if this account's AWS bill passes the monthly budget.
+    AllowedPattern: "[^@\\s]+@[^@\\s]+\\.[^@\\s]+"
+  MonthlyBudgetUsd:
+    Type: Number
+    Default: 5
+  CreateGitHubProvider:
+    Type: String
+    AllowedValues: ["yes", "no"]
+    Default: "yes"
+    Description: Choose "no" if IAM > Identity providers already lists token.actions.githubusercontent.com.
+  GitHubSubject:
+    Type: String
+    Default: repo:Robintheancient@181363031/healthcareedihub@1491833151:ref:refs/heads/main
+    Description: Only this repository's main branch may deploy (GitHub's 2026 subject format, with permanent IDs).
+  DomainName:
+    Type: String
+    Default: healthcareedihub.com
+  GoogleSecretParameter:
+    Type: String
+    Default: /healthcareedihub/google-client-secret
+    Description: Parameter Store name (SecureString) that holds the Google client secret. Create it before this stack.
+    AllowedPattern: "/[a-zA-Z0-9/_-]+"
+
+Conditions:
+  NewProvider: !Equals [!Ref CreateGitHubProvider, "yes"]
+
+Resources:
+  # ---------- Data (kept even if the stack is deleted) ----------
+  MembersTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      TableName: healthcareedihub-members
+      BillingMode: PAY_PER_REQUEST
+      DeletionProtectionEnabled: true
+      PointInTimeRecoverySpecification: { PointInTimeRecoveryEnabled: true }
+      SSESpecification: { SSEEnabled: false }   # still encrypted at rest, with the free AWS-owned key
+      AttributeDefinitions: [{ AttributeName: memberId, AttributeType: S }]
+      KeySchema: [{ AttributeName: memberId, KeyType: HASH }]
+
+  SessionsTable:
+    Type: AWS::DynamoDB::Table
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      TableName: healthcareedihub-sessions
+      BillingMode: PAY_PER_REQUEST
+      AttributeDefinitions: [{ AttributeName: sessionId, AttributeType: S }]
+      KeySchema: [{ AttributeName: sessionId, KeyType: HASH }]
+      TimeToLiveSpecification: { AttributeName: expiresAt, Enabled: true }
+
+  PremiumBucket:
+    Type: AWS::S3::Bucket
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      BucketName: !Sub healthcareedihub-premium-${AWS::AccountId}
+      PublicAccessBlockConfiguration:
+        BlockPublicAcls: true
+        BlockPublicPolicy: true
+        IgnorePublicAcls: true
+        RestrictPublicBuckets: true
+      OwnershipControls: { Rules: [{ ObjectOwnership: BucketOwnerEnforced }] }
+      BucketEncryption: { ServerSideEncryptionConfiguration: [{ ServerSideEncryptionByDefault: { SSEAlgorithm: AES256 } }] }
+      VersioningConfiguration: { Status: Enabled }
+      LifecycleConfiguration:
+        Rules: [{ Id: old-versions, Status: Enabled, NoncurrentVersionExpiration: { NoncurrentDays: 90 } }]
+
+  PremiumBucketPolicy:
+    Type: AWS::S3::BucketPolicy
+    Properties:
+      Bucket: !Ref PremiumBucket
+      PolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Sid: HttpsOnly
+            Effect: Deny
+            Principal: "*"
+            Action: s3:*
+            Resource: [!GetAtt PremiumBucket.Arn, !Sub "${PremiumBucket.Arn}/*"]
+            Condition: { Bool: { "aws:SecureTransport": "false" } }
+
+  # ---------- Service ----------
+  FunctionRole:
+    Type: AWS::IAM::Role
+    Properties:
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement: [{ Effect: Allow, Principal: { Service: lambda.amazonaws.com }, Action: sts:AssumeRole }]
+      Policies:
+        - PolicyName: accounts
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement:
+              - Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:UpdateItem, dynamodb:DeleteItem]
+                Resource: !GetAtt MembersTable.Arn
+              - Effect: Allow
+                Action: [dynamodb:GetItem, dynamodb:PutItem, dynamodb:DeleteItem]
+                Resource: !GetAtt SessionsTable.Arn
+              - Effect: Allow
+                Action: s3:GetObject
+                Resource: !Sub "${PremiumBucket.Arn}/*"
+              - Effect: Allow   # lets a missing catalog.json read as "nothing published yet" instead of an error
+                Action: s3:ListBucket
+                Resource: !GetAtt PremiumBucket.Arn
+              - Effect: Allow
+                Action: ssm:GetParameter
+                Resource: !Sub "arn:${AWS::Partition}:ssm:${AWS::Region}:${AWS::AccountId}:parameter${GoogleSecretParameter}"
+              - Effect: Allow
+                Action: [logs:CreateLogStream, logs:PutLogEvents]
+                Resource: !Sub "${FunctionLogs.Arn}"
+
+  FunctionLogs:
+    Type: AWS::Logs::LogGroup
+    DeletionPolicy: Delete
+    UpdateReplacePolicy: Delete
+    Properties:
+      LogGroupName: /aws/lambda/healthcareedihub-accounts
+      RetentionInDays: 30
+
+  Function:
+    Type: AWS::Lambda::Function
+    DependsOn: FunctionLogs
+    Properties:
+      FunctionName: healthcareedihub-accounts
+      Runtime: nodejs24.x
+      Architectures: [arm64]
+      Handler: index.handler
+      MemorySize: 512
+      Timeout: 10
+      Role: !GetAtt FunctionRole.Arn
+      Environment:
+        Variables:
+          SITE_ORIGIN: !Sub https://${DomainName}
+          API_ORIGIN: !Sub https://api.${DomainName}
+          COOKIE_DOMAIN: !Ref DomainName
+          GOOGLE_CLIENT_ID: !Ref GoogleClientId
+          GOOGLE_SECRET_PARAM: !Ref GoogleSecretParameter
+          MEMBERS_TABLE: !Ref MembersTable
+          SESSIONS_TABLE: !Ref SessionsTable
+          PREMIUM_BUCKET: !Ref PremiumBucket
+          TERMS_VERSION: "2026-12-22"
+      Code:   # placeholder until the first GitHub Actions deploy
+        ZipFile: "exports.handler = async () => ({ statusCode: 503, body: 'Not deployed yet' });"
+
+  Api:
+    Type: AWS::ApiGatewayV2::Api
+    Properties:
+      Name: healthcareedihub-accounts
+      ProtocolType: HTTP
+      DisableExecuteApiEndpoint: true
+
+  ApiIntegration:
+    Type: AWS::ApiGatewayV2::Integration
+    Properties:
+      ApiId: !Ref Api
+      IntegrationType: AWS_PROXY
+      IntegrationUri: !GetAtt Function.Arn
+      PayloadFormatVersion: "2.0"
+
+  GetRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties: { ApiId: !Ref Api, RouteKey: "GET /{proxy+}", Target: !Sub "integrations/${ApiIntegration}" }
+
+  PostRoute:
+    Type: AWS::ApiGatewayV2::Route
+    Properties: { ApiId: !Ref Api, RouteKey: "POST /{proxy+}", Target: !Sub "integrations/${ApiIntegration}" }
+
+  ApiStage:
+    Type: AWS::ApiGatewayV2::Stage
+    Properties:
+      ApiId: !Ref Api
+      StageName: $default
+      AutoDeploy: true
+      DefaultRouteSettings: { ThrottlingRateLimit: 10, ThrottlingBurstLimit: 30 }   # caps abuse and cost
+
+  ApiPermission:
+    Type: AWS::Lambda::Permission
+    Properties:
+      FunctionName: !Ref Function
+      Action: lambda:InvokeFunction
+      Principal: apigateway.amazonaws.com
+      SourceArn: !Sub "arn:${AWS::Partition}:execute-api:${AWS::Region}:${AWS::AccountId}:${Api}/*"
+
+  # ---------- api.healthcareedihub.com ----------
+  Certificate:
+    Type: AWS::CertificateManager::Certificate
+    Properties:
+      DomainName: !Sub api.${DomainName}
+      ValidationMethod: DNS
+      DomainValidationOptions: [{ DomainName: !Sub "api.${DomainName}", HostedZoneId: !Ref HostedZoneId }]
+
+  ApiDomain:
+    Type: AWS::ApiGatewayV2::DomainName
+    Properties:
+      DomainName: !Sub api.${DomainName}
+      DomainNameConfigurations: [{ CertificateArn: !Ref Certificate, EndpointType: REGIONAL, SecurityPolicy: TLS_1_2 }]
+
+  ApiMapping:
+    Type: AWS::ApiGatewayV2::ApiMapping
+    Properties: { ApiId: !Ref Api, DomainName: !Ref ApiDomain, Stage: !Ref ApiStage }
+
+  ApiDns:
+    Type: AWS::Route53::RecordSet
+    Properties:
+      HostedZoneId: !Ref HostedZoneId
+      Name: !Sub api.${DomainName}
+      Type: A
+      AliasTarget:
+        DNSName: !GetAtt ApiDomain.RegionalDomainName
+        HostedZoneId: !GetAtt ApiDomain.RegionalHostedZoneId
+
+  # ---------- Deploys from GitHub: no stored keys, one permission ----------
+  GitHubProvider:
+    Type: AWS::IAM::OIDCProvider
+    Condition: NewProvider
+    DeletionPolicy: Retain
+    UpdateReplacePolicy: Retain
+    Properties:
+      Url: https://token.actions.githubusercontent.com
+      ClientIdList: [sts.amazonaws.com]
+
+  DeployRole:
+    Type: AWS::IAM::Role
+    Properties:
+      MaxSessionDuration: 3600
+      AssumeRolePolicyDocument:
+        Version: "2012-10-17"
+        Statement:
+          - Effect: Allow
+            Principal:
+              Federated: !If
+                - NewProvider
+                - !Ref GitHubProvider
+                - !Sub "arn:${AWS::Partition}:iam::${AWS::AccountId}:oidc-provider/token.actions.githubusercontent.com"
+            Action: sts:AssumeRoleWithWebIdentity
+            Condition:
+              StringEquals:
+                token.actions.githubusercontent.com:aud: sts.amazonaws.com
+                token.actions.githubusercontent.com:sub: !Ref GitHubSubject
+      Policies:
+        - PolicyName: update-function-code
+          PolicyDocument:
+            Version: "2012-10-17"
+            Statement: [{ Effect: Allow, Action: lambda:UpdateFunctionCode, Resource: !GetAtt Function.Arn }]
+
+  Budget:
+    Type: AWS::Budgets::Budget
+    Properties:
+      Budget:
+        BudgetName: healthcareedihub-monthly
+        BudgetType: COST
+        TimeUnit: MONTHLY
+        BudgetLimit: { Amount: !Ref MonthlyBudgetUsd, Unit: USD }
+      NotificationsWithSubscribers:
+        - Notification: { NotificationType: ACTUAL, ComparisonOperator: GREATER_THAN, Threshold: 80 }
+          Subscribers: [{ SubscriptionType: EMAIL, Address: !Ref AlertEmail }]
+        - Notification: { NotificationType: FORECASTED, ComparisonOperator: GREATER_THAN, Threshold: 100 }
+          Subscribers: [{ SubscriptionType: EMAIL, Address: !Ref AlertEmail }]
+
+Outputs:
+  DeployRoleArn:
+    Description: Save as the GitHub Actions repository variable AWS_ACCOUNTS_ROLE_ARN.
+    Value: !GetAtt DeployRole.Arn
+  RedirectUri:
+    Description: Must match the authorized redirect URI in the Google OAuth client.
+    Value: !Sub https://api.${DomainName}/auth/callback
+  PremiumBucketName:
+    Description: Upload premium files and catalog.json here.
+    Value: !Ref PremiumBucket

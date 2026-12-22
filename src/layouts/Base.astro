@@ -71,8 +71,8 @@ const csp = [
   "style-src 'self' 'unsafe-inline'",
   SITE.gaId ? "img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com" : "img-src 'self' data:",
   "font-src 'self'",
-  // Analytics beacons, plus the contact form's background send to Formspree.
-  ["connect-src 'self'", SITE.gaId && 'https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com', SITE.contactFormId && 'https://formspree.io'].filter(Boolean).join(' '),
+  // Analytics beacons, the contact form's background send to Formspree, and member accounts.
+  ["connect-src 'self'", SITE.gaId && 'https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com', SITE.contactFormId && 'https://formspree.io', SITE.accountsApi].filter(Boolean).join(' '),
   // Videos: the YouTube (nocookie) player loads in a frame only after the reader clicks play.
   "frame-src https://www.youtube-nocookie.com",
   "object-src 'none'",
@@ -96,6 +96,7 @@ const csp = [
   <meta name="author" content={author} />
   <meta name="theme-color" content="#0c1b2a" />
   {SITE.gaId && <script is:inline src={u('/js/ga.js')} data-ga-id={SITE.gaId} async></script>}
+  {SITE.accountsApi && <script is:inline src={u('/js/account.js')} data-api={SITE.accountsApi} defer></script>}
   <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
   <link rel="sitemap" href={u('/sitemap.xml')} />
   <meta property="og:type" content={ogType} />
@@ -129,6 +130,7 @@ const csp = [
             <li><a href={u(n.path)} aria-current={u(n.path) === active ? 'page' : undefined}>{n.name}</a></li>
           ))}
           <li><a class="nav-search" href={u('/search/')} aria-label="Search the site" title="Search" aria-current={path.startsWith(u('/search/')) ? 'page' : undefined}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a></li>
+          {SITE.accountsApi && <li><a class="nav-account" data-account-link data-account-href={u('/account/')} href={u('/sign-in/')}>Sign in</a></li>}
           <li><a class="nav-cta" href={u(cta.path)} aria-current={path.startsWith(u(cta.path)) ? 'page' : undefined}>{cta.name} <span aria-hidden="true">↗</span></a></li>
         </ul>
       </nav>
@@ -140,6 +142,7 @@ const csp = [
               <li><a href={u(n.path)} aria-current={u(n.path) === active ? 'page' : undefined}>{n.name}</a></li>
             ))}
             <li><a class="nav-search-m" href={u('/search/')}><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg> Search</a></li>
+            {SITE.accountsApi && <li><a data-account-link data-account-href={u('/account/')} href={u('/sign-in/')}>Sign in</a></li>}
             <li><a class="nav-cta" href={u(cta.path)}>{cta.name}</a></li>
           </ul>
         </details>

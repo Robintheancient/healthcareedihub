@@ -33,4 +33,7 @@ export const SITE = {
   // Email sign-ups (Kit free plan). Paste the form's number from Kit, e.g. '1234567'.
   // While empty, sign-up boxes show but the button is off with "opens soon".
   signup: { provider: 'Kit', formId: '10334928' },
+  // Member accounts (Google sign-in, see accounts/README.md). Set to 'https://api.healthcareedihub.com' once the AWS
+  // stack is live. While empty: no sign-in links anywhere, and the Privacy page says the site has no accounts.
+  accountsApi: '',
 };

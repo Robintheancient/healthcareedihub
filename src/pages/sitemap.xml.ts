@@ -2,11 +2,11 @@ import type { APIRoute } from 'astro';
 import { SITE } from '../config';
 import companions from '../data/companions.json';
 
-// Every static .astro page except 404 and the two email thank-you pages (noindex) becomes a sitemap entry automatically;
+// Every static .astro page except 404 and the noindex pages (email thank-yous, sign-in, account) becomes a sitemap entry automatically;
 // dynamic routes ([param].astro) are added from their data source.
 const files = Object.keys(import.meta.glob('./**/*.astro'));
 const pages = files
-  .filter((f) => !f.endsWith('404.astro') && !f.includes('[') && !/\/(subscribed|confirmed)\.astro$/.test(f))
+  .filter((f) => !f.endsWith('404.astro') && !f.includes('[') && !/\/(subscribed|confirmed|sign-in|account)\.astro$/.test(f))
   .map((f) => f.replace(/^\./, '').replace(/\.astro$/, '').replace(/\/index$/, '/').replace(/([^/])$/, '$1/'))
   .concat(companions.map((c) => `/b/1/${c.ch}/`))
   .sort();

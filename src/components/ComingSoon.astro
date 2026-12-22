@@ -1,9 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
+import MemberItems from './MemberItems.astro';
 import SignupForm from './SignupForm.astro';
+import { SITE } from '../config';
 import { u } from '../lib/url';
-interface Props { title: string; path: string; description: string; kicker: string; lede: string; points: string[]; interest: string; teaser?: { text: string; href: string; cta: string }; meanwhile?: { text: string; href: string }[] }
-const { title, path, description, kicker, lede, points, interest, teaser, meanwhile = [
+interface Props { title: string; path: string; description: string; kicker: string; lede: string; points: string[]; interest: string; teaser?: { text: string; href: string; cta: string }; members?: 'library' | 'courses'; meanwhile?: { text: string; href: string }[] }
+const { title, path, description, kicker, lede, points, interest, teaser, members, meanwhile = [
   { text: 'Read the free Prologue', href: '/book/prologue/' },
   { text: 'Try a troubleshooting playbook', href: '/playbooks/' },
 ] } = Astro.props;
@@ -16,6 +18,7 @@ const { title, path, description, kicker, lede, points, interest, teaser, meanwh
     {teaser && <div class="notice"><b>Free now:</b> {teaser.text} <a href={u(teaser.href)}>{teaser.cta} <span aria-hidden="true">→</span></a></div>}
     <h2>What to expect</h2>
     <ul>{points.map((p) => <li>{p}</li>)}</ul>
+    {members && SITE.accountsApi && <MemberItems section={members} />}
     <SignupForm interest={interest} />
     <h2>Meanwhile, start free</h2>
     <ul>{meanwhile.map((m) => <li><a href={u(m.href)}>{m.text}</a></li>)}</ul>
