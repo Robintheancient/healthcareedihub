@@ -56,7 +56,7 @@
     var also = warn ? ', and ' + EdiCheck.plural(warn, 'thing') + ' to look at' : '';
     if (bad) say(EdiCheck.plural(bad, 'problem') + ' found' + also + '.', 'is-bad');
     else if (warn) say('No counts or control numbers are wrong. ' + EdiCheck.plural(warn, 'thing') + ' to look at.', 'is-warn');
-    else say('All counts and control numbers match.', 'is-ok');
+    else say('All counts and control numbers match. Charges and required segments were not checked.', 'is-ok');
 
     r.issues.slice(0, MAX_ISSUES).forEach(function (x) {
       var li = node('li', 'is-' + x.sev);

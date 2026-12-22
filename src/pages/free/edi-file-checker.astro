@@ -39,6 +39,10 @@ const ld = [{
       </fieldset>
     </form>
     <p class="search-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">a sample with mistakes</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
+    <div class="edi-scope" id="edi-scope">
+      <p class="yes"><b>Checks the structure</b>Segment and group counts, control numbers, missing or misplaced envelope segments, and the ISA length.</p>
+      <p class="no"><b>Does not check the content</b>Whether line charges add up to the claim total, or whether segments and elements required by the 5010 guides are missing.</p>
+    </div>
     <noscript><p class="notice">The checker needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
 
     <p class="edi-status" id="edi-status" role="status" aria-live="polite"></p>
@@ -66,7 +70,12 @@ const ld = [{
     ]} />
 
     <h2>What it does not check</h2>
-    <p>A clean result means the envelopes add up. It does not mean a health plan will accept the file. This page does not look at required segments, code values, or any plan's own companion guide, and it does not explain what each field means.</p>
+    <p>A clean result means the envelopes add up. It does not mean a health plan will accept the file. These need other tools:</p>
+    <ul>
+      <li><b>Balancing.</b> It does not add up the service line charges and compare them with the claim total, or balance payments in an 835.</li>
+      <li><b>Required segments and elements.</b> Apart from the envelope segments, it does not know what the 5010 guide for each transaction requires, so it will not tell you that one is missing.</li>
+      <li><b>Values.</b> It does not check codes, dates, IDs or a plan's own companion guide rules.</li>
+    </ul>
 
     <h2>How your file stays private</h2>
     <ul>
