@@ -2,7 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { u } from '../../lib/url';
 import { SITE } from '../../config';
-import { quiz } from '../../data/quiz';
+import { quiz, quizTopics } from '../../data/quiz';
 
 const L = ['A', 'B', 'C', 'D'];
 const pageUrl = new URL(u('/free/quiz/'), Astro.site).href;
@@ -18,28 +18,37 @@ const ld = [{
   })),
 }];
 ---
-<Base title="Healthcare EDI Quiz: Test Your Knowledge" description={`A free ${quiz.length}-question healthcare EDI quiz: enrollment (834), acknowledgments (999, 277CA), rejections vs denials and the 835. Answers explained.`}
+<Base title="Healthcare EDI Quiz: Test Your Knowledge" description={`A free ${quiz.length}-question healthcare EDI quiz in ${quizTopics.length} topics: enrollment, acknowledgments, claims, payment and codes. Every answer explained.`}
   crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Quiz', path: '/free/quiz/' }]} jsonLd={ld}>
   <div class="page">
-    <div class="kicker">Free · {quiz.length} questions · about 3 minutes</div>
+    <div class="kicker">Free · {quiz.length} questions · about {Math.round(quiz.length * 0.4)} minutes</div>
     <h1>Healthcare EDI quiz</h1>
-    <p class="lede">Test what you know about the files that move between employers, providers and health plans. Pick a letter for each question to see if you are right and why.</p>
+    <p class="lede">Test what you know about the files that move between employers, providers and health plans. Pick a letter for each question to see if you are right and why. Take them in order, or jump to a topic.</p>
+    <nav class="quiz-topics" aria-label="Quiz topics">
+      <ol>{quizTopics.map((t) => <li><a href={`#${t.id}`}>{t.name} <span class="quiz-topic-n">{t.questions.length}</span></a></li>)}</ol>
+    </nav>
     <form class="quiz" id="quiz" novalidate>
-      {quiz.map((x, qi) => (
-        <fieldset class="quiz-q" id={x.id} data-answer={x.answer}>
-          <legend><span class="quiz-n">Question {qi + 1} of {quiz.length}</span>{x.q}</legend>
-          <ol class="quiz-choices">
-            {x.choices.map((c, ci) => (
-              <li><label><input type="radio" name={x.id} value={ci} /><span class="quiz-letter" aria-hidden="true">{L[ci]}</span><span class="quiz-text"><span class="sr-only">{L[ci]}. </span>{c}</span></label></li>
-            ))}
-          </ol>
-          <div class="quiz-feedback" role="status" aria-live="polite" hidden></div>
-          <details class="quiz-reveal">
-            <summary>Show answer</summary>
-            <p><b>{L[x.answer]}. {x.choices[x.answer]}.</b> {x.explain} <a href={u(x.learn.href)}>{x.learn.text}</a></p>
-          </details>
-          <template class="quiz-explain"><span>{x.explain} <a href={u(x.learn.href)}>{x.learn.text}</a></span></template>
-        </fieldset>
+      {quizTopics.map((t, ti) => (
+        <section class="quiz-topic" id={t.id} aria-labelledby={`${t.id}-h`}>
+          <h2 id={`${t.id}-h`}><span class="quiz-topic-k">Topic {ti + 1} of {quizTopics.length}</span>{t.name}</h2>
+          <p class="quiz-topic-blurb">{t.blurb}</p>
+          {t.questions.map((x) => (
+            <fieldset class="quiz-q" id={x.id} data-answer={x.answer}>
+              <legend><span class="quiz-n">Question {quiz.indexOf(x) + 1} of {quiz.length}</span>{x.q}</legend>
+              <ol class="quiz-choices">
+                {x.choices.map((c, ci) => (
+                  <li><label><input type="radio" name={x.id} value={ci} /><span class="quiz-letter" aria-hidden="true">{L[ci]}</span><span class="quiz-text"><span class="sr-only">{L[ci]}. </span>{c}</span></label></li>
+                ))}
+              </ol>
+              <div class="quiz-feedback" role="status" aria-live="polite" hidden></div>
+              <details class="quiz-reveal">
+                <summary>Show answer</summary>
+                <p><b>{L[x.answer]}. {x.choices[x.answer]}.</b> {x.explain} <a href={u(x.learn.href)}>{x.learn.text}</a></p>
+              </details>
+              <template class="quiz-explain"><span>{x.explain} <a href={u(x.learn.href)}>{x.learn.text}</a></span></template>
+            </fieldset>
+          ))}
+        </section>
       ))}
       <div class="quiz-score" id="quiz-score" role="status" aria-live="polite" hidden></div>
       <button type="reset" class="btn" id="quiz-reset" hidden>Try again</button>
