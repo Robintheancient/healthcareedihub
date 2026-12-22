@@ -301,12 +301,16 @@
   function chip(s) { return chips.querySelector('button[data-set="' + s + '"]'); }
   var NAMES = {};
   SETS.forEach(function (s) { NAMES[s] = chip(s).textContent; });
-  // Mark the filters that results came from when it is not the chosen one: { hcpcs: 5 }.
+  // When results come from other sets than the chosen one, mark theirs with a count and fade the chosen one: { hcpcs: 5 }.
   function mark(counts) {
+    var any = Object.keys(counts).length > 0;
     SETS.forEach(function (s) {
+      var none = any && s === set;
       var b = chip(s), old = b.querySelector('span');
       if (old) b.removeChild(old);
       b.classList.toggle('has-hits', !!counts[s]);
+      b.classList.toggle('no-hits', none);
+      if (none) b.appendChild(el('span', '', ' 0'));
       if (counts[s]) b.appendChild(el('span', '', ' ✓ ' + counts[s].toLocaleString('en-US')));
     });
   }

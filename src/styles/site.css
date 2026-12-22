@@ -716,3 +716,4 @@ ol.code-results summary:hover { background: #f4f6f8; }
 .is-found span { display: block; margin-top: 2px; }
 .search-filters button.has-hits { border-color: var(--ok); background: #eef5f1; }
 .search-filters button.has-hits span { color: var(--ok); font-weight: 700; }
+.search-filters button.no-hits[aria-pressed="true"], .search-filters button.no-hits[aria-pressed="true"] span { background: #e9ecf0; border-color: #b8c0ca; color: #56616e; }
