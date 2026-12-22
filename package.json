@@ -10,7 +10,8 @@
     "dev": "astro dev",
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
-    "check:links": "node scripts/check-dist.mjs"
+    "check:links": "node scripts/check-dist.mjs",
+    "test": "node --test scripts/test-edi-checker.mjs"
   },
   "dependencies": {
     "astro": "7.5.0"

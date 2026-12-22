@@ -17,9 +17,10 @@ interface Props {
   ogImageAlt?: string;
   ogTitle?: string;     // social-card title (can be longer than the <title> tag)
   search?: boolean;     // false = leave this page out of the site search index
+  privatePage?: boolean; // true = no analytics, no account script, and the browser blocks every connection, form post and frame
 }
 
-const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false, ogImage = '/og-default.png', ogImageAlt = 'HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded.', ogTitle, search = true } = Astro.props;
+const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false, ogImage = '/og-default.png', ogImageAlt = 'HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded.', ogTitle, search = true, privatePage = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = title.startsWith(SITE.name) ? title : `${title} | ${SITE.name}`;   // home page leads with the brand
 const path = Astro.url.pathname;
@@ -65,7 +66,16 @@ const ld = [...breadcrumbLd, ...jsonLd];
 
 // GitHub Pages cannot send HTTP security headers, so the policy is set in a meta tag.
 // frame-ancestors and report-uri are ignored in meta; they move to real headers on AWS.
-const csp = [
+const csp = privatePage ? [
+  "default-src 'none'",
+  "script-src 'self'",
+  "style-src 'self' 'unsafe-inline'",
+  "img-src 'self' data:",
+  "connect-src 'none'",
+  "form-action 'none'",
+  "base-uri 'none'",
+  'upgrade-insecure-requests',
+].join('; ') : [
   "default-src 'self'",
   SITE.gaId ? "script-src 'self' 'wasm-unsafe-eval' https://*.googletagmanager.com" : "script-src 'self' 'wasm-unsafe-eval'",   // wasm: Pagefind site search
   "style-src 'self' 'unsafe-inline'",
@@ -95,8 +105,8 @@ const csp = [
   {(SITE.noindex || noindex) && <meta name="robots" content="noindex, nofollow" />}
   <meta name="author" content={author} />
   <meta name="theme-color" content="#0c1b2a" />
-  {SITE.gaId && <script is:inline src={u('/js/ga.js')} data-ga-id={SITE.gaId} async></script>}
-  {SITE.accountsApi && <script is:inline src={u('/js/account.js')} data-api={SITE.accountsApi} defer></script>}
+  {SITE.gaId && !privatePage && <script is:inline src={u('/js/ga.js')} data-ga-id={SITE.gaId} async></script>}
+  {SITE.accountsApi && !privatePage && <script is:inline src={u('/js/account.js')} data-api={SITE.accountsApi} defer></script>}
   <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
   <link rel="sitemap" href={u('/sitemap.xml')} />
   <meta property="og:type" content={ogType} />

@@ -87,6 +87,21 @@ for (const [set, list] of Object.entries(releases)) for (const r of list) {
 // The taxonomy may only be shown with its copyright notice.
 if (releases.taxonomy && !/American Medical Association/.test(readFileSync(join(root, 'free/code-lookup/index.html'), 'utf8'))) errors.push('code lookup: taxonomy copyright notice is missing');
 
+// EDI file checker: pasted files must stay in the browser. No analytics, no connections, no storage, no logging.
+{
+  const f = join(root, 'free/edi-file-checker/index.html');
+  const html = readFileSync(f, 'utf8');
+  const csp = (html.match(/http-equiv="Content-Security-Policy" content="([^"]*)"/) || [, ''])[1].replace(/&#39;|&#x27;/g, "'");
+  for (const rule of ["default-src 'none'", "script-src 'self'", "connect-src 'none'", "form-action 'none'"]) if (!csp.split('; ').includes(rule)) errors.push(`${f}: security policy must have ${rule}`);
+  const scripts = [...html.matchAll(/<script\b(?![^>]*application\/ld\+json)([^>]*)>/g)].map((m) => (m[1].match(/src="[^"]*\/js\/([^"]+)"/) || [, 'inline'])[1]);
+  for (const s of scripts) if (!['edi-check-core.js', 'edi-checker.js'].includes(s)) errors.push(`${f}: script not allowed here: ${s}`);
+  for (const s of ['edi-check-core.js', 'edi-checker.js']) {
+    const code = readFileSync(join(root, 'js', s), 'utf8').replace(/^\s*\/\/.*$/gm, '');
+    const hit = code.match(/\b(fetch|XMLHttpRequest|sendBeacon|WebSocket|EventSource|RTCPeerConnection|localStorage|sessionStorage|indexedDB|caches|cookie|serviceWorker|location|history|console|gtag|dataLayer|Image|innerHTML|import|open)\s*[.(=]|document\.title|window\.name/);
+    if (hit) errors.push(`js/${s}: "${hit[0]}" is not allowed, pasted files must stay in the browser`);
+  }
+}
+
 if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);
