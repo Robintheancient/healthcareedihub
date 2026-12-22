@@ -1,7 +1,7 @@
 ---
 // Click-to-load YouTube player. Nothing from YouTube loads until the reader presses play
 // (no cookies, no requests, fast page). Uses youtube-nocookie.com. Without JavaScript it is a plain link.
-import { embedUrl, watchUrl, type Video } from '../data/videos';
+import { embedUrl, watchUrl, chapterUrl, type Video } from '../data/videos';
 interface Props { video: Video; headingLevel?: 'h2' | 'h3' }
 const { video: v, headingLevel = 'h3' } = Astro.props;
 const H = headingLevel;
@@ -22,6 +22,12 @@ const H = headingLevel;
   <figcaption>
     <H class="video-title">{v.title}</H>
     <p>{v.description}</p>
+    {v.chapters?.length ? (
+      <details class="video-chapters">
+        <summary>Chapters ({v.chapters.length})</summary>
+        <ol>{v.chapters.map(([t, name]) => <li><a href={chapterUrl(v.id, t)} rel="noopener"><span class="vc-time">{t}</span> {name}</a></li>)}</ol>
+      </details>
+    ) : null}
     <p class="video-note">Plays from YouTube when you press play. <a href={watchUrl(v.id)} rel="noopener">Watch on YouTube</a></p>
   </figcaption>
 </figure>

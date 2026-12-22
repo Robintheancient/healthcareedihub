@@ -6,7 +6,7 @@ import { videos, ytChannel, videoLd } from '../../data/videos';
 const pageUrl = new URL(u('/free/videos/'), Astro.site).href;
 const ld = videos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Record<string, unknown>[];
 ---
-<Base title="Free Healthcare EDI Videos" description="Free short videos on U.S. healthcare EDI from the payer's perspective: claims (837), enrollment, eligibility and payment, explained step by step." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Videos', path: '/free/videos/' }]} jsonLd={ld}>
+<Base title="Free Healthcare EDI Videos" description="Free short videos on U.S. healthcare EDI from the payer's perspective: 837 claims, 999 vs. 277CA acknowledgments and claim adjudication, step by step." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Videos', path: '/free/videos/' }]} jsonLd={ld}>
   <div class="page">
     <div class="kicker">Free · YouTube</div>
     <h1>Free videos</h1>
