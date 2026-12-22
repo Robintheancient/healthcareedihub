@@ -91,6 +91,8 @@ export function createApp({ config, store, google, premium, now = () => new Date
       return redirect(signInPage({ error: 'failed' }), [clearLogin]);
     }
     if (!profile.email || profile.email_verified !== true) return redirect(signInPage({ error: 'unverified' }), [clearLogin]);
+    // Only Gmail addresses may join (Mohan, 2026-12-22). Work and other addresses on Google accounts are refused.
+    if (!profile.email.toLowerCase().endsWith('@gmail.com')) return redirect(signInPage({ error: 'gmail_only' }), [clearLogin]);
 
     const at = now();
     const path = safeReturnPath(login.path);

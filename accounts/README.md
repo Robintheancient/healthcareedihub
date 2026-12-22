@@ -1,6 +1,6 @@
 # Member accounts
 
-Google is the only way to register or sign in. The website stays on GitHub Pages; this small service runs on AWS at `api.healthcareedihub.com`.
+Google is the only way to register or sign in, and only `@gmail.com` addresses are accepted (checked in `src/app.mjs`). The website stays on GitHub Pages; this small service runs on AWS at `api.healthcareedihub.com`.
 
 ```text
 Reader > "Continue with Google" > api.healthcareedihub.com (Lambda) > Google > back to the site, signed in

@@ -5,11 +5,11 @@ import GoogleButton from '../components/GoogleButton.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
 ---
-<Base title="Sign in or join" description="Sign in or create a free HealthcareEDIHub account with Google to open the Premium Library and courses." crumbs={[{ name: 'Sign in', path: '/sign-in/' }]} noindex>
+<Base title="Sign in or join" description="Sign in or create a free HealthcareEDIHub account with Gmail to open the Premium Library and courses." crumbs={[{ name: 'Sign in', path: '/sign-in/' }]} noindex>
   <div class="page">
     <h1>Sign in or join</h1>
     {SITE.accountsApi ? <>
-      <p class="lede">Use your Google account to open the Premium Library and courses. New here? The same button creates your free account.</p>
+      <p class="lede">Use your Gmail account (an address ending in @gmail.com) to open the Premium Library and courses. New here? The same button creates your free account.</p>
       <p class="contact-error" id="sign-in-error" role="alert" hidden></p>
       <section class="member">
         <GoogleButton returnTo="/library/" />

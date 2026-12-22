@@ -6,7 +6,7 @@ import { createGoogle } from '../src/google.mjs';
 
 const SITE = 'https://healthcareedihub.com';
 const API = 'https://api.healthcareedihub.com';
-const PROFILE = { sub: 'g-1', email: 'jane@example.com', email_verified: true, name: 'Jane Example' };
+const PROFILE = { sub: 'g-1', email: 'jane.example@gmail.com', email_verified: true, name: 'Jane Example' };
 const CATALOG = [
   { id: 'guide-834', section: 'library', title: '834 guide', summary: 's', format: 'PDF', key: 'library/834.pdf', access: 'member' },
   { id: 'paid-lab', section: 'library', title: 'Paid lab', summary: 's', format: 'ZIP', key: 'library/lab.zip', access: 'paid' },
@@ -61,7 +61,7 @@ test('first sign-in saves the member, sets a safe session cookie and returns to 
   assert.equal(res.statusCode, 302);
   assert.equal(res.headers.location, `${SITE}/courses/`);
   const m = t.members.get('g-1');
-  assert.deepEqual([m.email, m.name, m.signUpPage, m.termsVersion], ['jane@example.com', 'Jane Example', '/courses/', 't1']);
+  assert.deepEqual([m.email, m.name, m.signUpPage, m.termsVersion], ['jane.example@gmail.com', 'Jane Example', '/courses/', 't1']);
   const cookie = res.cookies.find((c) => c.startsWith('__Host-session='));
   for (const flag of ['Secure', 'HttpOnly', 'SameSite=Lax', 'Path=/']) assert.ok(cookie.includes(flag), flag);
   // Only a hash of the session token is stored.
@@ -70,7 +70,7 @@ test('first sign-in saves the member, sets a safe session cookie and returns to 
   // The PKCE challenge sent to Google matches the verifier used in the exchange.
   assert.equal(new URL(start.headers.location).searchParams.get('challenge'), sha256(t.calls[0].verifier));
   const me = await t.send('GET', '/me', { cookies: [session] });
-  assert.deepEqual(JSON.parse(me.body), { name: 'Jane Example', email: 'jane@example.com', memberSince: '2027-01-05T12:00:00.000Z' });
+  assert.deepEqual(JSON.parse(me.body), { name: 'Jane Example', email: 'jane.example@gmail.com', memberSince: '2027-01-05T12:00:00.000Z' });
 });
 
 test('signing in again keeps the original sign-up date', async () => {
@@ -117,6 +117,22 @@ test('cancelled, failed and unverified sign-ins create nothing', async () => {
     assert.match(r.headers.location, new RegExp(`error=${code}$`));
     assert.equal(s.members.size, 0);
   }
+});
+
+test('only gmail.com addresses can join', async () => {
+  const attempt = async (email) => {
+    const t = setup({ profile: { ...PROFILE, email } });
+    const { headers } = await (async () => {
+      const start = await t.send('GET', '/auth/google');
+      const state = new URL(start.headers.location).searchParams.get('state');
+      return t.send('GET', `/auth/callback?code=c&state=${state}`, { cookies: [t.jar(start, '__Host-login')] });
+    })();
+    return { location: headers.location, saved: t.members.size, sessions: t.sessions.size };
+  };
+  for (const email of ['jane@payer.com', 'jane@gmail.com.evil.com', 'jane@notgmail.com', 'gmail.com@payer.com']) {
+    assert.deepEqual(await attempt(email), { location: `${SITE}/sign-in/?error=gmail_only`, saved: 0, sessions: 0 }, email);
+  }
+  assert.deepEqual(await attempt('Jane@Gmail.com'), { location: `${SITE}/library/`, saved: 1, sessions: 1 });
 });
 
 test('return path cannot leave the site', () => {

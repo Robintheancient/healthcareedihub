@@ -37,6 +37,7 @@
       cancelled: 'Sign-in was cancelled. Nothing was saved.',
       expired: 'That sign-in took too long or was opened in another tab. Please try again.',
       unverified: 'Google has not verified the email on that account. Verify it with Google or use another account.',
+      gmail_only: 'Please use a Gmail account (an address ending in @gmail.com). Nothing was saved.',
       failed: 'Sign-in did not work. Please try again in a minute.'
     };
     if (q.has('error')) { err.textContent = messages[q.get('error')] || messages.failed; err.hidden = false; }
