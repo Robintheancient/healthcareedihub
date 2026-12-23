@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import HeroArt from '../components/HeroArt.astro';
 import HubIcon from '../components/HubIcon.astro';
+import SpendingCharts from '../components/SpendingCharts.astro';
 import SignupForm from '../components/SignupForm.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
@@ -45,6 +46,11 @@ const tiles = [
       ))}
     </ul>
 
+  </div>
+
+  <SpendingCharts />
+
+  <div class="page wide">
     <h2>Built for two kinds of reader</h2>
     <div class="cards">
       <div class="card a">

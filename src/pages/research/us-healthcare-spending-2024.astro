@@ -7,19 +7,20 @@ import { articles } from '../../data/research';
 
 const a = articles.find((x) => x.path === '/research/us-healthcare-spending-2024/')!;
 const url = new URL(u(a.path), Astro.site).href;
-const description = 'Medicaid lost 7.9 million enrollees in 2024 yet spent $58 billion more. Where the $353 billion rise in U.S. health spending went, and how much was prices.';
+const description = 'Medicaid lost 8.1 million enrollees in 2024 yet spent $66 billion more. Where the $397 billion rise in U.S. health spending went, and how much was prices.';
 const SRC = {
   hist: 'https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical',
-  tos: 'https://www.cms.gov/files/zip/national-health-expenditures-type-service-source-funds-cy-1960-2024.zip',
-  sum: 'https://www.cms.gov/files/zip/nhe-summary-including-share-gdp-cy-1960-2024.zip',
+  tos: 'https://www.cms.gov/files/zip/national-health-expenditures-type-service-source-funds-cy-1960-2025.zip',
+  sum: 'https://www.cms.gov/files/zip/nhe-summary-including-share-gdp-cy-1960-2025.zip',
   tables: 'https://www.cms.gov/files/zip/nhe-tables.zip',
   hi: 'https://www.cms.gov/files/document/highlights.pdf',
-  ha: 'https://www.healthaffairs.org/doi/10.1377/hlthaff.2025.01683',
+  ha: 'https://www.healthaffairs.org/doi/10.1377/hlthaff.2026.01637',
+  haPrior: 'https://www.healthaffairs.org/doi/10.1377/hlthaff.2025.01683',
   def: 'https://www.cms.gov/files/document/definitions-sources-methods.pdf',
 };
 const ld = [{
   '@context': 'https://schema.org', '@type': 'Article',
-  headline: a.title, description, datePublished: a.date, dateModified: a.date,
+  headline: a.title, description, datePublished: a.date, dateModified: a.updated,
   mainEntityOfPage: url, url, inLanguage: 'en-US',
   image: new URL(u('/og/research/us-healthcare-spending-2024.png'), Astro.site).href,
   author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
@@ -30,18 +31,18 @@ const ld = [{
 
 // CMS NHE historical tables (millions converted to billions). Change 2023 to 2024.
 const fig3 = [
-  { label: 'Hospital care', v: 133.6, c: 'c1' },
-  { label: 'Physician and clinical services', v: 82.8, c: 'c2' },
-  { label: 'Retail prescription drugs', v: 34.0, c: 'c3' },
-  { label: 'Home health care', v: 15.7, c: 'c4' },
-  { label: 'Nursing care facilities¹', v: 14.9, c: 'c5' },
-  { label: 'Dental services', v: 11.7, c: 'c6' },
-  { label: 'All remaining spending', v: 60.4, c: 'c7' },
+  { label: 'Hospital care', v: 155.6, c: 'c1' },
+  { label: 'Physician and clinical services', v: 93.9, c: 'c2' },
+  { label: 'Retail prescription drugs', v: 45.3, c: 'c3' },
+  { label: 'Nursing care facilities¹', v: 15.0, c: 'c4' },
+  { label: 'Home health care', v: 14.4, c: 'c5' },
+  { label: 'Dental services', v: 7.5, c: 'c6' },
+  { label: 'All remaining spending', v: 65.8, c: 'c7' },
 ];
-const f3max = 133.6;
+const f3max = 155.6;
 
 // GDP share, CMS NHE Table 1, 2004–2024.
-const gdp: [number, number][] = [[2004,15.5],[2005,15.5],[2006,15.7],[2007,15.9],[2008,16.3],[2009,17.2],[2010,17.2],[2011,17.2],[2012,17.1],[2013,16.9],[2014,17.1],[2015,17.4],[2016,17.7],[2017,17.7],[2018,17.6],[2019,17.7],[2020,19.7],[2021,18.4],[2022,17.6],[2023,17.7],[2024,18.0]];
+const gdp: [number, number][] = [[2004,15.5],[2005,15.5],[2006,15.7],[2007,15.9],[2008,16.3],[2009,17.2],[2010,17.2],[2011,17.2],[2012,17.1],[2013,16.9],[2014,17.1],[2015,17.4],[2016,17.7],[2017,17.7],[2018,17.6],[2019,17.7],[2020,19.7],[2021,18.4],[2022,17.6],[2023,17.6],[2024,18.1]];
 const X = (y: number) => ((y - 2004) / 20) * 100;
 const Y = (v: number) => ((20 - v) / 5) * 100;
 const linePts = gdp.map(([y, v]) => `${X(y).toFixed(2)},${Y(v).toFixed(2)}`).join(' ');
@@ -51,90 +52,95 @@ const marks = [
   { y: 2009, v: 17.2, t: '17.2% recession', pos: 'r' },
   { y: 2020, v: 19.7, t: '19.7% COVID-19', pos: 'l' },
   { y: 2022, v: 17.6, t: '17.6%', pos: 'b' },
-  { y: 2024, v: 18.0, t: '18.0%', pos: 'l' },
+  { y: 2024, v: 18.1, t: '18.1%', pos: 'l' },
 ];
 
 // Retail prescription drugs by payer, CMS NHE (billions).
 const fig4 = [
-  { label: 'Medicare', v: 18.59 },
-  { label: 'Private insurance', v: 11.85 },
-  { label: 'Medicaid', v: 2.08 },
-  { label: 'Other sources', v: 2.02 },
-  { label: 'Out of pocket', v: -0.52 },
+  { label: 'Medicare', v: 26.71 },
+  { label: 'Private insurance', v: 13.84 },
+  { label: 'Other sources', v: 2.90 },
+  { label: 'Medicaid', v: 1.55 },
+  { label: 'Out of pocket', v: 0.32 },
 ];
 const f4table = [
-  ['Medicare', '$144.18', '$162.77', '+$18.59'],
-  ['Private insurance', '$160.25', '$172.09', '+$11.85'],
-  ['Medicaid', '$51.80', '$53.89', '+$2.08'],
-  ['Other sources combined', '$21.22', '$23.25', '+$2.02'],
-  ['Out of pocket', '$55.49', '$54.97', '−$0.52'],
-  ['Total', '$432.95', '$466.97', '+$34.02'],
+  ['Medicare', '$147.35', '$174.06', '+$26.71'],
+  ['Private insurance', '$154.22', '$168.06', '+$13.84'],
+  ['Other sources combined', '$21.04', '$23.94', '+$2.90'],
+  ['Medicaid', '$51.81', '$53.36', '+$1.55'],
+  ['Out of pocket', '$55.49', '$55.81', '+$0.32'],
+  ['Total', '$429.91', '$475.22', '+$45.31'],
 ];
 
-const years = [['2004', '$1.89T', '$6,481', '15.5%'], ['2014', '$3.01T', '$9,421', '17.1%'], ['2019', '$3.81T', '$11,487', '17.7%'], ['2020', '$4.20T', '$12,637', '19.7%'], ['2024', '$5.28T', '$15,474', '18.0%']];
+const years = [['2004', '$1.89T', '$6,481', '15.5%'], ['2014', '$3.01T', '$9,421', '17.1%'], ['2019', '$3.81T', '$11,491', '17.7%'], ['2020', '$4.21T', '$12,646', '19.7%'], ['2024', '$5.31T', '$15,569', '18.1%']];
 
 // CMS NHE Table 21.
 const fig5 = [
-  { name: 'Private insurance', c: 'c2', e: '+3.5%', p: '+5.2%', t: '+8.8%', down: false },
-  { name: 'Medicare', c: 'c1', e: '+2.2%', p: '+5.4%', t: '+7.8%', down: false },
-  { name: 'Medicaid', c: 'c4', e: '−8.6%', p: '+16.6%', t: '+6.6%', down: true },
+  { name: 'Private insurance', c: 'c2', e: '+4.1%', p: '+5.4%', t: '+9.7%', down: false },
+  { name: 'Medicare', c: 'c1', e: '+2.2%', p: '+6.0%', t: '+8.3%', down: false },
+  { name: 'Medicaid', c: 'c4', e: '−8.8%', p: '+17.9%', t: '+7.5%', down: true },
 ];
 ---
-<Base title="Medicaid Shrank 7.9M, Spending Rose $58B" {description} author={SITE.researchByline} ogType="article" jsonLd={ld} ogTitle={a.title} ogImage="/og/research/us-healthcare-spending-2024.png" ogImageAlt={`Article card: ${a.title}`}
+<Base title="Medicaid Shrank 8.1M, Spending Rose $66B" {description} author={SITE.researchByline} ogType="article" jsonLd={ld} ogTitle={a.title} ogImage="/og/research/us-healthcare-spending-2024.png" ogImageAlt={`Article card: ${a.title}`}
   crumbs={[{ name: 'Research', path: '/research/' }, { name: 'U.S. health spending 2024', path: a.path }]}>
   <article class="page nhe">
     <div class="kicker">{a.kicker}</div>
     <h1>{a.title}</h1>
-    <p class="lede">Medicaid covered 7.9 million fewer people in 2024 and still spent $58 billion more. That puzzle sits inside a bigger one: U.S. health care spending rose by $353 billion, to $5.3 trillion. Where did the extra money go, how much came from higher prices, and what should a health plan take from the national numbers?</p>
-    <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
+    <p class="lede">Medicaid covered 8.1 million fewer people in 2024 and still spent $66 billion more. That puzzle sits inside a bigger one: U.S. health care spending rose by $397 billion, to $5.3 trillion. Where did the extra money go, how much came from higher prices, and what should a health plan take from the national numbers?</p>
+    <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · Updated <time datetime={a.updated}>{a.updatedLabel}</time> · {a.readMins} min read</p>
     <ShareBar title={a.title} path={a.path} summary={description} />
 
+    <div class="rbox check">
+      <div class="box-h">Updated {a.updatedLabel}</div>
+      <p>On December 16, 2026, CMS released its 2025 accounts and revised earlier years. The headline and every 2024 figure here now use the revised data. Medicaid’s 2024 enrollment drop went from 7.9 million to 8.1 million, and its spending increase from $58 billion to $66 billion. One finding changed direction: out-of-pocket spending on retail drugs rose slightly ($0.3 billion). The earlier data showed a $0.5 billion drop.</p>
+    </div>
+
     <ul class="tiles" aria-label="U.S. health spending, 2024">
-      <li class="t1"><b>$5.28T</b><span>Total U.S. health spending</span></li>
-      <li class="t2"><b>$15,474</b><span>Spending per person</span></li>
-      <li class="t3"><b>18.0%</b><span>Share of gross domestic product (GDP)</span></li>
-      <li class="t4"><b>+$353B</b><span>Increase over 2023 (+7.2%)</span></li>
+      <li class="t1"><b>$5.31T</b><span>Total U.S. health spending</span></li>
+      <li class="t2"><b>$15,569</b><span>Spending per person</span></li>
+      <li class="t3"><b>18.1%</b><span>Share of gross domestic product (GDP)</span></li>
+      <li class="t4"><b>+$397B</b><span>Increase over 2023 (+8.1%)</span></li>
     </ul>
-    <p class="stat-note">Calendar year 2024, the latest historical year in the Centers for Medicare &amp; Medicaid Services (CMS) National Health Expenditure (NHE) Accounts. Current dollars. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
+    <p class="stat-note">Calendar year 2024, as revised in December 2026 by the Centers for Medicare &amp; Medicaid Services (CMS) in its National Health Expenditure (NHE) Accounts. Current dollars. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
 
     <div class="rbox takeaways">
       <div class="box-h">Key takeaways</div>
       <ul>
-        <li><b>71 cents of every extra dollar</b> went to three places: hospitals (38¢), physician and clinical services (23¢) and retail prescription drugs (10¢).</li>
-        <li><b>About a third of the growth was prices,</b> and health care prices rose 2.5%, the same as prices across the whole economy.</li>
-        <li><b>Out-of-pocket drug spending fell</b> by $0.5 billion even as total retail drug spending rose $34 billion.</li>
-        <li><b>Medicaid spent $58 billion more</b> with 7.9 million fewer enrollees, because the people who stayed cost more on average. <a href="#medicaid">Jump to the Medicaid puzzle</a></li>
+        <li><b>74 cents of every extra dollar</b> went to three places: hospitals (39¢), physician and clinical services (24¢) and retail prescription drugs (11¢).</li>
+        <li><b>Just under a third of the growth was prices.</b> Health care prices rose 2.5%, about the same as prices across the whole economy (2.6%).</li>
+        <li><b>Out-of-pocket drug spending barely moved,</b> rising $0.3 billion while total retail drug spending rose $45 billion.</li>
+        <li><b>Medicaid spent $66 billion more</b> with 8.1 million fewer enrollees, because the people who stayed cost more on average. <a href="#medicaid">Jump to the Medicaid puzzle</a></li>
       </ul>
     </div>
 
-    <p>For every additional dollar the United States spent on health care in 2024, about 38 cents went to hospitals, 23 cents to physician and clinical services and 10 cents to retail prescription drugs. Together, those three categories accounted for nearly 71 cents of the increase. <a href="#src-1">[1]</a></p>
-    <p>The pharmacy figures show why it pays to look beyond the national total. Retail prescription drug spending climbed by $34 billion, while the amount consumers paid directly for those medicines fell by just over half a billion dollars. Both trends appear in the same set of accounts.</p>
+    <p>For every additional dollar the United States spent on health care in 2024, about 39 cents went to hospitals, 24 cents to physician and clinical services and 11 cents to retail prescription drugs. Together, those three categories accounted for about 74 cents of the increase. <a href="#src-1">[1]</a></p>
+    <p>The pharmacy figures show why it pays to look beyond the national total. Retail prescription drug spending climbed by $45 billion, while the amount consumers paid directly for those medicines rose by only about $0.3 billion. Both trends appear in the same set of accounts.</p>
 
     <h2 id="prices">How much was due to prices?</h2>
     <figure class="rchart" id="fig-1" aria-labelledby="fig-1-t">
       <div class="rchart-num">Figure 1</div>
-      <div class="rchart-title" id="fig-1-t">What drove the 7.2% growth in health spending, 2024</div>
-      <div class="stackbar" role="img" aria-label="Medical prices 2.5 points, population growth 1.0 point, use, intensity and mix of care per person 3.6 points.">
+      <div class="rchart-title" id="fig-1-t">What drove the 8.1% growth in health spending, 2024</div>
+      <div class="stackbar" role="img" aria-label="Medical prices 2.5 points, population growth 0.9 points, use, intensity and mix of care per person 4.5 points.">
         <span class="seg s-price" style="flex:2.5">2.5</span>
-        <span class="seg s-pop" style="flex:1.0">1.0</span>
-        <span class="seg s-use" style="flex:3.6">3.6</span>
+        <span class="seg s-pop" style="flex:0.9">0.9</span>
+        <span class="seg s-use" style="flex:4.5">4.5</span>
       </div>
       <ul class="key3" aria-hidden="true">
         <li><span class="sw s-price"></span><b>2.5 pts</b> Medical prices</li>
-        <li><span class="sw s-pop"></span><b>1.0 pt</b> Population growth</li>
-        <li><span class="sw s-use"></span><b>3.6 pts</b> Use, intensity and mix of care per person</li>
+        <li><span class="sw s-pop"></span><b>0.9 pts</b> Population growth</li>
+        <li><span class="sw s-use"></span><b>4.5 pts</b> Use, intensity and mix of care per person</li>
       </ul>
-      <figcaption>Percentage points of growth. The third segment also includes changes in the age and sex of the population. The factors multiply rather than add, so the rounded parts sum to 7.1, not 7.2. Source: CMS Office of the Actuary, Health Affairs, Exhibit 1 <a href="#src-3">[3]</a>.</figcaption>
+      <figcaption>Percentage points of growth. The third segment also includes changes in the age and sex of the population. It is our calculation: what remains of total growth after prices and population. The factors multiply rather than add, so the parts sum to 7.9, not 8.1. Source: CMS Office of the Actuary, Health Affairs, Exhibit 1 <a href="#src-3">[3]</a>.</figcaption>
       <details class="rchart-data">
         <summary>Show data table</summary>
         <div class="table-wrap"><table>
           <thead><tr><th scope="col">Factor</th><th scope="col">Percentage points</th></tr></thead>
-          <tbody><tr><td>Medical prices</td><td>2.5</td></tr><tr><td>Population growth</td><td>1.0</td></tr><tr><td>Use, intensity and mix per person</td><td>3.6</td></tr><tr><td>Total growth</td><td>7.2%</td></tr></tbody>
+          <tbody><tr><td>Medical prices</td><td>2.5</td></tr><tr><td>Population growth</td><td>0.9</td></tr><tr><td>Use, intensity and mix per person</td><td>4.5</td></tr><tr><td>Total growth</td><td>8.1%</td></tr></tbody>
         </table></div>
       </details>
     </figure>
 
-    <p>Higher medical prices explain roughly one-third of the increase. That price growth was not unusual: CMS’s health care price index rose 2.5% in 2024, the same as the price index for the whole economy. The CMS actuaries describe “excess” medical inflation as close to zero. Most of the growth came from more people, more care per person and more complex care. <a href="#src-3">[3]</a></p>
+    <p>Higher medical prices explain a little under one-third of the increase. That price growth was not unusual: CMS’s health care price index rose 2.5% in 2024, slightly less than the 2.6% rise in the price index for the whole economy. Most of the growth came from more people, more care per person and more complex care. <a href="#src-3">[3]</a></p>
 
     <div class="rbox payer">
       <div class="box-h">From the payer’s perspective</div>
@@ -142,14 +148,14 @@ const fig5 = [
     </div>
 
     <h2 id="gdp">Twenty years of spending: why the share of GDP matters</h2>
-    <p>In 2004, the United States spent $1.89 trillion on health care, or $6,481 per person. By 2024, the total was almost 2.8 times as large. Spending per person grew at a compound annual rate of about 4.4%, compared with 5.3% for the national total. Both rates include inflation. <a href="#src-2">[2]</a></p>
+    <p>In 2004, the United States spent $1.89 trillion on health care, or $6,481 per person. By 2024, the total was about 2.8 times as large. Spending per person grew at a compound annual rate of about 4.5%, compared with 5.3% for the national total. Both rates include inflation. <a href="#src-2">[2]</a></p>
 
     <figure class="rchart" id="fig-2" aria-labelledby="fig-2-t">
       <div class="rchart-num">Figure 2</div>
       <div class="rchart-title" id="fig-2-t">U.S. health spending as a share of GDP, 2004–2024</div>
       <div class="line-wrap">
         <div class="y-lab" aria-hidden="true"><span>20%</span><span>19%</span><span>18%</span><span>17%</span><span>16%</span><span>15%</span></div>
-        <div class="plot" role="img" aria-label="Health spending share of GDP rose from 15.5% in 2004 to 17.2% in 2009, held near 17 to 17.7% through 2019, spiked to 19.7% in 2020, fell to 17.6% in 2022 and reached 18.0% in 2024.">
+        <div class="plot" role="img" aria-label="Health spending share of GDP rose from 15.5% in 2004 to 17.2% in 2009, held near 17 to 17.7% through 2019, spiked to 19.7% in 2020, fell to 17.6% in 2022 and reached 18.1% in 2024.">
           <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true" focusable="false">
             <line x1="0" y1="20" x2="100" y2="20" class="grid" /><line x1="0" y1="40" x2="100" y2="40" class="grid" /><line x1="0" y1="60" x2="100" y2="60" class="grid" /><line x1="0" y1="80" x2="100" y2="80" class="grid" />
             <rect x={X(2019.5)} y="0" width={X(2021.5) - X(2019.5)} height="100" class="band" />
@@ -178,13 +184,13 @@ const fig5 = [
     </table></div>
     <p class="stat-note">Selected years, current dollars. Source: CMS NHE Table 1 <a href="#src-2">[2]</a>.</p>
 
-    <p>The steepest movement came in 2020. Health spending grew from $3.81 trillion to $4.20 trillion while the dollar value of the economy shrank from $21.54 trillion to $21.38 trillion. Both movements pushed health care’s share up, from 17.7% to 19.7% in one year. <a href="#src-2">[2]</a></p>
-    <p>Much of that 2020 jump was not patient care. Government public health activity more than doubled, from $108.6 billion to $243.4 billion, as the federal COVID-19 response ramped up. Spending on personal health care grew 6.3%, while total national health spending grew 10.5%. <a href="#src-2">[2]</a></p>
-    <p>By 2022, health care’s share had fallen to 17.6%, even though spending was nearly $382 billion higher than in 2020. The economy had grown faster. So a falling share can coexist with rising costs for employers and public programs.</p>
-    <p>In 2024, the relationship shifted again. Health spending grew 7.2% while nominal GDP grew 5.3%. The resulting 18.0% share was 2.5 percentage points above its 2004 level. <a href="#src-2">[2]</a></p>
+    <p>The steepest movement came in 2020. Health spending grew from $3.81 trillion to $4.21 trillion while the dollar value of the economy shrank from $21.54 trillion to $21.38 trillion. Both movements pushed health care’s share up, from 17.7% to 19.7% in one year. <a href="#src-2">[2]</a></p>
+    <p>Much of that 2020 jump was not patient care. Government public health activity more than doubled, from $108.7 billion to $243.9 billion, as the federal COVID-19 response ramped up. Spending on personal health care grew 6.3%, while total national health spending grew 10.5%. <a href="#src-2">[2]</a></p>
+    <p>By 2022, health care’s share had fallen to 17.6%, even though spending was about $379 billion higher than in 2020. The economy had grown faster. So a falling share can coexist with rising costs for employers and public programs.</p>
+    <p>In 2024, the relationship shifted again. Health spending grew 8.1% while nominal GDP grew 5.6%. The resulting 18.1% share was 2.6 percentage points above its 2004 level. <a href="#src-2">[2]</a></p>
 
-    <h2 id="services">Where the additional $353 billion went</h2>
-    <p>Hospital spending grew 8.9% in 2024. Home health spending grew faster, at 10.2%. Yet the hospital increase alone was more than eight times the increase in home health spending. The reason is scale: hospitals started the year from a spending base of $1.50 trillion, compared with $154 billion for home health agencies. <a href="#src-1">[1]</a> <a href="#src-4">[4]</a></p>
+    <h2 id="services">Where the additional $397 billion went</h2>
+    <p>Hospital spending grew 10.4% in 2024. Home health spending grew at a similar pace, 9.5%. Yet the hospital increase alone was more than ten times the increase in home health spending. The reason is scale: hospitals started the year from a spending base of $1.50 trillion, compared with $151 billion for home health agencies. <a href="#src-1">[1]</a></p>
 
     <figure class="rchart" id="fig-3" aria-labelledby="fig-3-t">
       <div class="rchart-num">Figure 3</div>
@@ -210,7 +216,7 @@ const fig5 = [
 
     <h3 id="hospital-dollar">What a hospital dollar includes</h3>
     <p>CMS counts all services hospitals provide to patients, inpatient and outpatient, including drugs dispensed in the hospital. Retail prescriptions appear separately. So a drug given during a hospital stay and one filled at a retail pharmacy land in different parts of the national accounts. <a href="#src-5">[5]</a></p>
-    <p>CMS measures hospital spending as net revenue, which also includes some income outside patient billing. In 2024, hospital prices rose 3.4%, the fastest increase since 2007. CMS also pointed to more use and intensity of care, and to 20.5% growth in other private revenues, driven largely by investment income. So subtracting price growth from the 8.9% spending increase would overstate what the accounts can tell us about patient volume alone. <a href="#src-4">[4]</a> <a href="#src-5">[5]</a></p>
+    <p>CMS measures hospital spending as net revenue, which also includes some income outside patient billing. In 2024, hospital prices rose 3.4%, the largest yearly increase in CMS’s price table for 2011 through 2025. CMS also points to more use and intensity of care. Hospitals’ other private revenues, a category that includes investment income, grew 20.1%. So subtracting price growth from the 10.4% spending increase would overstate what the accounts can tell us about patient volume alone. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a> <a href="#src-4">[4]</a> <a href="#src-5">[5]</a></p>
 
     <div class="rbox payer">
       <div class="box-h">From the payer’s perspective</div>
@@ -218,21 +224,21 @@ const fig5 = [
     </div>
 
     <h2 id="drugs">Who paid for the increase in prescriptions?</h2>
-    <p>Retail prescription spending rose from $432.95 billion in 2023 to $466.97 billion in 2024. Medicare accounted for $18.59 billion of the increase, or about 55%. Private insurance added another $11.85 billion. Direct payments by consumers moved the other way. <a href="#src-1">[1]</a></p>
+    <p>Retail prescription spending rose from $429.91 billion in 2023 to $475.22 billion in 2024. Medicare accounted for $26.71 billion of the increase, or about 59%. Private insurance added another $13.84 billion. Direct payments by consumers rose only $0.32 billion. <a href="#src-1">[1]</a></p>
 
     <figure class="rchart" id="fig-4" aria-labelledby="fig-4-t">
       <div class="rchart-num">Figure 4</div>
       <div class="rchart-title" id="fig-4-t">Change in retail prescription drug spending by payer, 2023 to 2024</div>
       <ul class="dbars" role="list">
         {fig4.map((b) => (
-          <li class={b.v < 0 ? 'neg' : 'pos'}>
+          <li class="pos">
             <span class="db-label">{b.label}</span>
-            <span class="db-track" aria-hidden="true"><span class="db-bar" style={`width:${Math.max(1.5, (Math.abs(b.v) / 18.59) * 100).toFixed(2)}%`}></span></span>
-            <span class="db-val">{b.v < 0 ? '▼ −' : '▲ +'}${Math.abs(b.v).toFixed(2)}B</span>
+            <span class="db-track" aria-hidden="true"><span class="db-bar" style={`width:${Math.max(1.5, (b.v / 26.71) * 100).toFixed(2)}%`}></span></span>
+            <span class="db-val">+${b.v.toFixed(2)}B</span>
           </li>
         ))}
       </ul>
-      <figcaption>Billions of current dollars. ▲ increase, ▼ decrease. Each change uses CMS figures in millions before rounding. “Other sources” is the balance after the four named payers. Source [1].</figcaption>
+      <figcaption>Billions of current dollars. Each change uses CMS figures in millions before rounding. “Other sources” is the balance after the four named payers. Source [1].</figcaption>
       <details class="rchart-data">
         <summary>Show 2023 and 2024 amounts</summary>
         <div class="table-wrap"><table class="mini-table ctable">
@@ -242,19 +248,19 @@ const fig5 = [
       </details>
     </figure>
 
-    <p>The out-of-pocket share of retail drug spending fell from 12.8% to 11.8%. In dollars, consumers spent $518 million less directly. This measure covers what people paid at the pharmacy counter, including deductibles, copayments and coinsurance. Insurance premiums are not included. <a href="#src-1">[1]</a> <a href="#src-5">[5]</a></p>
-    <p>The CMS actuaries trace most of the drop to the Inflation Reduction Act’s Medicare Part D changes: lower cost sharing for insulin and vaccines, the end of the 5% coinsurance in the catastrophic phase, and wider eligibility for the low-income subsidy. <a href="#src-3">[3]</a></p>
+    <p>The out-of-pocket share of retail drug spending fell from 12.9% to 11.7%. In dollars, consumers spent $315 million more directly, a rise of 0.6%, while total retail drug spending grew 10.5%. This measure covers what people paid at the pharmacy counter, including deductibles, copayments and coinsurance. Insurance premiums are not included. <a href="#src-1">[1]</a> <a href="#src-5">[5]</a></p>
+    <p>The Inflation Reduction Act’s Medicare Part D changes help explain the gap. The CMS actuaries say the redesign moved costs from beneficiaries to the Medicare program, including by ending the 5% coinsurance in the catastrophic phase and widening eligibility for the low-income subsidy. <a href="#src-3">[3]</a></p>
 
     <div class="rbox alert">
       <div class="box-h">Across all health care services</div>
-      <p>Consumers paid <b>$556.6 billion</b> out of pocket in 2024, up <b>$31.1 billion</b> (5.9%). Out-of-pocket spending on physician and clinical services alone rose <b>$7.0 billion</b>, far more than the $0.5 billion drop for retail medicines. <a href="#src-1">[1]</a></p>
+      <p>Consumers paid <b>$556.0 billion</b> out of pocket in 2024, up <b>$29.0 billion</b> (5.5%). Out-of-pocket spending on physician and clinical services alone rose <b>$8.0 billion</b>, far more than the $0.3 billion rise for retail medicines. <a href="#src-1">[1]</a></p>
     </div>
 
     <p>A household that filled the same prescription every month could have paid more, less or the same. To judge affordability, a benefits team would need to compare the same drug, dose and supply under comparable coverage. The national figures blend people who changed plans, switched medicines or stopped filling prescriptions.</p>
     <p>The payer and service views also overlap. A Medicare payment for a retail drug appears once under Medicare and once under retail prescriptions. Adding the two totals together would count that payment twice.</p>
 
     <h2 id="medicaid">Why spending rose as Medicaid enrollment fell</h2>
-    <p>Medicaid enrollment fell by 7.9 million in 2024, to 84.3 million, as states resumed eligibility reviews after pandemic-era continuous coverage ended. CMS counts average enrollment over the year, so this figure is smaller than the point-in-time disenrollment counts often reported during the “unwinding.” Yet Medicaid spending rose by $58 billion, to $931.7 billion. The explanation lies in spending per enrollee. <a href="#src-2">[2]</a> <a href="#src-4">[4]</a></p>
+    <p>Medicaid enrollment fell by 8.1 million in 2024, to 84.3 million, as states resumed eligibility reviews after pandemic-era continuous coverage ended. CMS counts average enrollment over the year, so this figure is smaller than the point-in-time disenrollment counts often reported during the “unwinding.” Yet Medicaid spending rose by $66 billion, to $939.8 billion. The explanation lies in spending per enrollee. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
 
     <figure class="rchart" id="fig-5" aria-labelledby="fig-5-t">
       <div class="rchart-num">Figure 5</div>
@@ -279,12 +285,13 @@ const fig5 = [
       <div class="eq">
         <div class="eq-a"><span class="eq-y">Year 1</span><b>100</b> enrollees × <b>$100</b> = <b>$10,000</b></div>
         <div class="eq-arrow" aria-hidden="true">→</div>
-        <div class="eq-b"><span class="eq-y">Year 2</span><b>91.4</b> enrollees × <b>$116.60</b> = <b>$10,657</b></div>
+        <div class="eq-b"><span class="eq-y">Year 2</span><b>91.2</b> enrollees × <b>$117.90</b> = <b>$10,752</b></div>
       </div>
-      <p>Apply Medicaid’s published changes (−8.6% enrollment, +16.6% per enrollee) to a program of 100 people. The total rises 6.6%, because the higher average applies to a smaller group. Illustrative only.</p>
+      <p>Apply Medicaid’s published changes (−8.8% enrollment, +17.9% per enrollee) to a program of 100 people. The total rises 7.5%, because the higher average applies to a smaller group. Illustrative only.</p>
     </div>
 
-    <p>CMS names the change in who stayed enrolled as the most significant factor behind the rise in average spending: those who left were mostly younger and healthier children and adults. Rising provider payment rates and continued growth in state-directed payments through managed care also contributed. The average can rise even if care for any one member stays the same. <a href="#src-4">[4]</a></p>
+    <p>The CMS actuaries point first to who stayed enrolled: people who kept coverage through the unwinding tended to be sicker and use more services. Higher provider and managed care rates and continued growth in state-directed payments through managed care also contributed. The average can rise even if care for any one member stays the same. <a href="#src-3">[3]</a> <a href="#src-4">[4]</a></p>
+    <p>The pattern continued in 2025. Medicaid enrollment fell by another 3.2 million, to 81.1 million, while spending rose by $90 billion, to $1.03 trillion. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
 
     <div class="rbox check">
       <div class="box-h">What a budget review should separate</div>
@@ -298,18 +305,19 @@ const fig5 = [
     </div>
 
     <h2 id="methods">Methods</h2>
-    <p>HealthcareEDIHub used the CMS NHE historical data for 1960–2024, released January 14, 2026, and analyzed calendar years 2004–2024. Shares of the increase divide each category’s dollar change by the $353.264 billion national increase. Compound growth uses 20 annual intervals. All comparisons use nominal (current) dollars, and figures exclude CMS projections. The price, population and use split comes from the CMS actuaries’ Health Affairs article. The enrollment example is illustrative. Charts are redrawn from the published numbers. CMS usually publishes the next year’s data in December or January, and we’ll update this article when the 2025 figures are out.</p>
+    <p>HealthcareEDIHub used the CMS NHE historical data for 1960–2025, released December 16, 2026, and analyzed calendar years 2004–2024. The first version of this article used the January 2026 release <a href="#src-6">[6]</a>. Shares of the increase divide each category’s dollar change by the $397.427 billion national increase. Compound growth uses 20 annual intervals. All comparisons use nominal (current) dollars, and figures exclude CMS projections. Price and population growth come from the CMS actuaries’ Health Affairs article; the use, intensity and mix figure is our calculation from those numbers. The enrollment example is illustrative. Charts are redrawn from the published numbers.</p>
 
     <ShareBar title={a.title} path={a.path} summary={description} where="end" />
 
     <section class="sources" aria-labelledby="sources-h">
       <h2 id="sources-h">Sources</h2>
       <ol>
-        <li id="src-1">CMS. <a href={SRC.tos} rel="noopener">National Health Expenditures by Type of Service and Source of Funds, CY 1960–2024</a> (data file), via <a href={SRC.hist} rel="noopener">NHE Historical</a>.</li>
-        <li id="src-2">CMS. <a href={SRC.sum} rel="noopener">NHE Summary, Including Share of GDP, CY 1960–2024</a> and <a href={SRC.tables} rel="noopener">NHE Tables</a> (Table 1; Table 21, enrollment and per-enrollee estimates).</li>
-        <li id="src-3">Hartman M, Martin AB, Lassman D, Catlin A, and the National Health Expenditure Accounts Team. <a href={SRC.ha} rel="noopener">National Health Care Spending Increased 7.2 Percent In 2024 As Utilization Remained Elevated</a>. Health Affairs 45(2), published online January 14, 2026.</li>
-        <li id="src-4">CMS. <a href={SRC.hi} rel="noopener">National Health Expenditures 2024 Highlights</a>.</li>
+        <li id="src-1">CMS. <a href={SRC.tos} rel="noopener">National Health Expenditures by Type of Service and Source of Funds, CY 1960–2025</a> (data file), via <a href={SRC.hist} rel="noopener">NHE Historical</a>.</li>
+        <li id="src-2">CMS. <a href={SRC.sum} rel="noopener">NHE Summary, Including Share of GDP, CY 1960–2025</a> and <a href={SRC.tables} rel="noopener">NHE Tables</a> (Table 1; Table 21, enrollment and per-enrollee estimates; Table 23, prices).</li>
+        <li id="src-3">Martin AB, Hartman M, Washington B, Catlin A, and the National Health Expenditure Accounts Team. <a href={SRC.ha} rel="noopener">Growth In National Health Spending Continued At High Rates, Pushed Share Of GDP Higher In 2025</a>. Health Affairs, published online December 16, 2026.</li>
+        <li id="src-4">CMS. <a href={SRC.hi} rel="noopener">National Health Expenditures 2025 Highlights</a>.</li>
         <li id="src-5">CMS. <a href={SRC.def} rel="noopener">National Health Expenditure Accounts: Definitions, Sources, and Methods</a>.</li>
+        <li id="src-6">Hartman M, Martin AB, Lassman D, Catlin A, and the National Health Expenditure Accounts Team. <a href={SRC.haPrior} rel="noopener">National Health Care Spending Increased 7.2 Percent In 2024 As Utilization Remained Elevated</a>. Health Affairs 45(2), published online January 14, 2026. Source of the original figures.</li>
       </ol>
       <p class="stat-note">Found an error? See <a href={u('/about/#contact')}>Corrections and contact</a>. Corrections are dated on the page they affect.</p>
     </section>
@@ -366,8 +374,7 @@ const fig5 = [
   .cbars li .cb-val { color: var(--ink); } .cbars li.c1 .cb-label, .cbars li.c2 .cb-label, .cbars li.c3 .cb-label { font-weight: 600; }
   /* Fig 4 up/down bars */
   .dbars .pos .db-bar { display: block; height: 100%; background: var(--up); border-radius: 0 5px 5px 0; }
-  .dbars .neg .db-bar { display: block; height: 100%; background: var(--down); border-radius: 0 5px 5px 0; }
-  .dbars .pos .db-val { color: var(--up); } .dbars .neg .db-val { color: var(--down); }
+  .dbars .pos .db-val { color: var(--up); }
   @media (max-width: 560px) {
     .cbars li, .dbars li { grid-template-columns: 1fr auto; grid-template-areas: "l v" "t t"; row-gap: 3px; padding: 6px 0; }
     .cb-label, .db-label { grid-area: l; } .cb-val, .db-val { grid-area: v; } .cb-track, .db-track { grid-area: t; }
