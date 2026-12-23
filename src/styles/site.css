@@ -48,7 +48,7 @@ body.site { margin: 0; background: var(--paper); color: var(--ink); font: 17.5px
 .site-nav.mobile { display: none; }
 @media (max-width: 767px) {
   .site-nav.wide { display: none; }
-  .site-nav.mobile { display: block; position: relative; }
+  .site-nav.mobile { display: flex; align-items: center; gap: 4px; position: relative; }
   .site-nav.mobile summary { list-style: none; cursor: pointer; font: 700 15px var(--font-head); color: #fff; border: 1.5px solid #4b6582; border-radius: 8px; padding: 10px 14px; min-height: 44px; }
   .site-nav.mobile summary::-webkit-details-marker { display: none; }
   .site-nav.mobile summary::after { content: " ▾"; }
@@ -327,7 +327,7 @@ ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; b
 @media (max-width: 360px) { .brand-tagline { font-size: 10px; max-width: 165px; } }
 @media (max-width: 1023px) {
   .site-nav.wide { display: none; }
-  .site-nav.mobile { display: block; position: relative; }
+  .site-nav.mobile { display: flex; align-items: center; gap: 4px; position: relative; }
   .site-nav.mobile summary { list-style: none; cursor: pointer; font: 700 15px var(--font-head); color: #fff; border: 1.5px solid #4b6582; border-radius: 8px; padding: 10px 14px; min-height: 44px; white-space: nowrap; }
   .site-nav.mobile summary::-webkit-details-marker { display: none; }
   .site-nav.mobile summary::after { content: " ▾"; }
@@ -596,6 +596,7 @@ form.contact-form[hidden], .contact-sent[hidden], .contact-error[hidden] { displ
 /* Site search (Pagefind). Header icon + /search/ page. */
 .site-nav a.nav-search { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; padding: 0; border-radius: 8px; }
 .site-nav a.nav-search:hover, .site-nav a.nav-search[aria-current="page"] { background: #1c3550; box-shadow: none; }
+.site-nav.mobile a.nav-search { width: 44px; height: 44px; flex: none; color: #fff; }
 .site-nav.mobile a.nav-search-m { display: flex; align-items: center; gap: 8px; }
 form.site-search { display: flex; gap: 8px; flex-wrap: wrap; margin: 8px 0 6px; }
 form.site-search input[type="search"] { flex: 1 1 280px; min-width: 0; min-height: 48px; font: 17px var(--font-body); padding: 10px 14px; border: 1.5px solid #9ca3af; border-radius: 8px; background: #fff; color: var(--ink); }

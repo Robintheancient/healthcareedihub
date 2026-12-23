@@ -149,6 +149,7 @@ const csp = privatePage ? [
         </ul>
       </nav>
       <nav class="site-nav mobile" aria-label="Main">
+        <a class="nav-search" href={u('/search/')} aria-label="Search the site" title="Search" aria-current={path.startsWith(u('/search/')) ? 'page' : undefined}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
         <details>
           <summary>Menu</summary>
           <ul>
