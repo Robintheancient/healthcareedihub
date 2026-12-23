@@ -4,8 +4,8 @@ import MemberItems from './MemberItems.astro';
 import SignupForm from './SignupForm.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
-interface Props { title: string; path: string; description: string; kicker: string; lede: string; points: string[]; signup?: { interest: string; sends: string }; teaser?: { text: string; href: string; cta: string }; members?: 'library' | 'courses'; meanwhile?: { text: string; href: string }[]; available?: { title: string; text: string; points: string[]; image: string; imageAlt: string; format: string }; parent?: { name: string; path: string } }
-const { title, path, description, kicker, lede, points, signup, teaser, members, available, parent, meanwhile = [
+interface Props { title: string; path: string; description: string; kicker: string; lede: string; points: string[]; signup?: { interest: string; sends: string }; teaser?: { text: string; href: string; cta: string }; members?: 'library' | 'courses'; meanwhile?: { text: string; href: string }[]; available?: { title: string; text: string; points: string[]; image: string; imageAlt: string; format: string }; sample?: { title: string; format: string; text: string; points: string[]; image: string; imageAlt: string; href: string }; parent?: { name: string; path: string } }
+const { title, path, description, kicker, lede, points, signup, teaser, members, available, sample, parent, meanwhile = [
   { text: 'Read the free Prologue', href: '/book/prologue/' },
   { text: 'Try a troubleshooting playbook', href: '/playbooks/' },
 ] } = Astro.props;
@@ -30,6 +30,16 @@ const open = SITE.accountsApi ? available : undefined;
     {open && members && <MemberItems section={members} />}
     <h2>{open ? 'Coming next' : 'What to expect'}</h2>
     <ul>{points.map((p) => <li>{p}</li>)}</ul>
+    {sample && <h2>See a sample worksheet</h2>}
+    {sample && <div class="release">
+      <img src={u(sample.image)} alt={sample.imageAlt} width="816" height="1056" />
+      <div>
+        <h3>{sample.title} <span class="tag a">{sample.format}</span></h3>
+        <p>{sample.text}</p>
+        <ul>{sample.points.map((p) => <li>{p}</li>)}</ul>
+        <p class="release-go"><a class="btn primary" href={u(sample.href)}>Open the sample</a></p>
+      </div>
+    </div>}
     {!open && members && SITE.accountsApi && <MemberItems section={members} />}
     {signup && <SignupForm {...signup} label={open ? 'Get an email when a new title is added' : undefined} />}
     <slot />
