@@ -7,6 +7,7 @@ export interface Transaction {
   lede: string; sender: string; receiver: string; question: string; reply: string;
   proves: string; notProve: string;
   steps: string[]; mixups: [string, string][];
+  check: { q: string; a: string }; // one question a reader can answer from this page
   chapter: number; terms: string[]; playbooks: string[]; videos: string[]; quiz: string[]; checker: string;
   sample?: Sample;
   numbers?: [string, string, string]; // a research page that fits: address, link text, why
@@ -23,6 +24,7 @@ export const transactions: Transaction[] = [
     proves: 'What the sponsor told the plan about each member.', notProve: 'That the member was loaded. A 999 "accepted" only covers the file\'s format.',
     steps: ['The sponsor sends new members, changes and end dates.', 'The plan checks the format, then matches each person to a group, a plan and a subscriber.', 'Records that match are posted. The rest wait in an exception report until someone fixes them.'],
     mixups: [['834 or 820?', 'The 834 says who is covered. The 820 says which premiums were paid.'], ['Change file or full file?', 'In a change file, a missing member means no change. In a full file, it can mean the member has left.']],
+    check: { q: 'A plan gets a full enrollment file, and a member who was in the last one is missing. Should the plan end the coverage?', a: 'Not yet. In a full file, a missing member can mean the person has left, but it can also be a mistake in the sponsor\'s file. Confirm with the sponsor first. In a change file, the same gap would mean no change at all.' },
     chapter: 6, terms: ['834', '820', 'plan-sponsor', 'exception-report', 'retro-termination', 'cobra'], playbooks: ['999-accepted-member-not-loaded', 'retro-termination-after-payment'], videos: [], quiz: ['q-834', 'q-820', 'q-retro-term'], checker: 'an 834',
     numbers: ['/research/data/health-insurance-coverage-by-state/', 'How Americans are insured', 'Compare states on employer plans, Medicaid and the uninsured rate.'],
   },
@@ -35,6 +37,7 @@ export const transactions: Transaction[] = [
     proves: 'What the plan\'s records said when the question was asked.', notProve: 'That a claim will be paid. Coverage, approvals and totals can change before the claim arrives.',
     steps: ['The office sends the member ID, name, birth date and visit date.', 'The plan builds an answer from its member file, benefits and running totals.', 'The office reads status, copay, what is left of the deductible, and any approval needed.'],
     mixups: [['Active or paid?', 'Active means covered today. It says nothing about approvals, contracts or the claim itself.'], ['Subscriber or patient?', 'A child who shares a parent\'s ID is sent as a dependent under the parent.']],
+    check: { q: 'The 271 says a patient is active on May 2. The visit is on May 20. Is the claim safe?', a: 'No. The 271 shows what the plan\'s records said on May 2, and coverage can change before the visit. Check again close to May 20. Even then, active does not mean paid: the service may still need an approval.' },
     chapter: 7, terms: ['270-271', 'deductible', 'copay', 'coinsurance', 'oop-max'], playbooks: ['active-271-claim-denied'], videos: [], quiz: ['q-270', 'q-271-active'], checker: 'a 270 or 271',
     numbers: ['/research/economics-of-healthcare-automation/', 'The coverage check still costing billions', 'Eligibility checks hold most of the savings still possible from automation.'],
   },
@@ -47,6 +50,7 @@ export const transactions: Transaction[] = [
     proves: 'What the plan approved: the service, patient, provider and dates.', notProve: 'That the claim will be paid. The claim has to match the approval, and coverage has to be active.',
     steps: ['The provider sends the request with the service, diagnosis, dates and who will do it.', 'The plan approves, denies or asks for clinical notes.', 'The approval number goes on the claim, and the claim is compared with the approval.'],
     mixups: [['Who is approved?', 'An approval often names the provider. If the service moves to another office, ask for it to be updated first.'], ['278 or FHIR?', 'The 278 is still the HIPAA standard. Many plans must also offer a FHIR prior authorization API from 2027.']],
+    check: { q: 'A plan approves a scan at one imaging center. The patient has it at a different one. Does the approval still work?', a: 'Don\'t count on it. An approval often names the provider, so the claim may not match it and can be denied. Ask the plan to update the approval before the scan is done.' },
     chapter: 8, terms: ['278', 'prior-authorization', 'prior-auth-api', 'medical-necessity', '275'], playbooks: ['authorization-approved-claim-denied'], videos: [], quiz: ['q-278'], checker: 'a 278',
     numbers: ['/research/medicare-advantage-prior-authorization-paradox/', 'Denied, rarely appealed, usually overturned', 'What happened to prior authorization requests in Medicare Advantage in 2024.'],
   },
@@ -59,6 +63,7 @@ export const transactions: Transaction[] = [
     proves: 'What the provider billed.', notProve: 'That the claim got in. Read the 277CA: a claim can be rejected inside a file that was accepted.',
     steps: ['The provider builds the claim and sends it in a batch.', 'The plan checks the file (999), then each claim (277CA).', 'Accepted claims get a payer claim number and go to adjudication.'],
     mixups: [['Rejected or denied?', 'A rejected claim never got in, so fix it and send a new one. A denied claim was reviewed, so correct it or appeal.'], ['New claim or replacement?', 'Once a claim is accepted, change it with a replacement or void that carries the payer\'s claim number.']],
+    check: { q: 'The 999 accepts a file, but the 277CA rejects one claim in it. Do you appeal, send a replacement or send a new claim?', a: 'Send a new claim, after fixing the problem the 277CA names. The rejected claim never got in, so there is no decision to appeal and no payer claim number to replace. The other claims in the file are not affected.' },
     chapter: 11, terms: ['837', '837p', '837i', '837d', '999', '277ca', 'claim-frequency-code', 'timely-filing'], playbooks: ['277ca-rejected-member-not-found', 'active-271-claim-denied', 'authorization-approved-claim-denied'], videos: ['medical-claims-837-step-by-step', 'edi-999-vs-277ca', 'claims-837-adjudication'], quiz: ['q-837i', 'q-reject-deny', 'q-277ca'], checker: 'an 837',
     sample: {
       intro: 'Eight lines from a professional claim (837P): Jane Rivera\'s knee scan on March 3, 2027. A real file has more lines around these, such as addresses and the envelope. Each * starts a new field and each ~ ends a line.',
@@ -84,6 +89,7 @@ export const transactions: Transaction[] = [
     proves: 'Where the claim stood when the question was asked.', notProve: 'Why a claim was paid or denied in detail. The 835 has the full reason.',
     steps: ['Wait until the plan\'s normal processing time has passed.', 'Send the payer\'s claim number if you have it, plus exact dates and charge.', 'Act on the answer: wait, send what is missing, or look for the 835.'],
     mixups: [['277 or 277CA?', 'The 277CA arrives without asking, right after a claim is sent. The 277 answers a 276 at any later time.'], ['Not found?', 'The claim may never have got in, or the details you sent don\'t match. Check the 277CA first.']],
+    check: { q: 'The 277 says a claim was not found. Do you send the claim again right away?', a: 'No. Look at the 277CA first. If the claim was rejected, fix it and send a new one. If it was accepted, ask again with the payer\'s claim number and the exact dates and charge. Sending a second copy of a claim that got in can create a duplicate.' },
     chapter: 15, terms: ['276-277', '277ca', 'pended-claim', 'icn', 'patient-control-number'], playbooks: ['277ca-rejected-member-not-found'], videos: ['edi-999-vs-277ca'], quiz: ['q-pended', 'q-277ca'], checker: 'a 276 or 277',
     numbers: ['/research/economics-of-healthcare-automation/', 'What claim status checks still cost', 'How much the industry could save by automating them, next to other tasks.'],
   },
@@ -96,6 +102,7 @@ export const transactions: Transaction[] = [
     proves: 'The plan\'s decision on each claim, in dollars and codes.', notProve: 'That the money arrived. Match the trace number to the bank deposit.',
     steps: ['The plan sends the 835 and usually pays by electronic transfer, both with the same trace number.', 'The provider matches the two and posts each claim.', 'Only the patient\'s share goes on the patient\'s bill. Contract write-offs do not.'],
     mixups: [['835 or EOB?', 'The 835 goes to the provider. The explanation of benefits goes to the member.'], ['Deposit too small?', 'Look for an adjustment that belongs to no claim in the file, such as an earlier overpayment being taken back.']],
+    check: { q: 'The claims on an 835 add up to $1,000, but the deposit is $900. Where do you look for the other $100?', a: 'Look on the same 835 for an adjustment that belongs to none of its claims, such as an earlier overpayment being taken back. The claim payments minus those adjustments should equal the deposit.' },
     chapter: 16, terms: ['835', 'era', 'eob', 'eft', 'group-code', 'carc', 'rarc', 'provider-level-adjustment'], playbooks: ['835-received-deposit-unmatched', 'retro-termination-after-payment'], videos: ['claims-837-adjudication'], quiz: ['q-835', 'q-group-pr', 'q-carc-rarc', 'q-reassociation'], checker: 'an 835',
     numbers: ['/research/data/marketplace-claim-denials/', 'Claim denial rates by state and insurer', 'How often HealthCare.gov plans denied in-network claims, and the reasons given.'],
   },
