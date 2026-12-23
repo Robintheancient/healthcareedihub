@@ -29,7 +29,7 @@ const ld = [{
   author: { '@type': 'Person', name: SITE.author }, publisher: { '@type': 'Organization', name: SITE.owner },
 }];
 ---
-<Base title={t.tag} description={t.description} crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Transactions', path: '/transactions/' }, { name: t.num, path }]} jsonLd={ld} ogType="article">
+<Base title={t.tag} description={t.description} crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Transactions', path: '/transactions/' }, { name: t.num, path }]} jsonLd={ld} ogType="article">
   <div class="page wide prose tx-page">
     <TransactionFlow current={t.slug} />
     <div class="kicker">{t.stage} · {t.name}</div>

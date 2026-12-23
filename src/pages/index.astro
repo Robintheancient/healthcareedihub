@@ -15,10 +15,10 @@ const ld = [{
 }];
 const popular = ['999-accepted', '277ca-rejected', '835-received'].map((s) => playbooks.find((p) => p.path.includes(s))!);
 const tiles = [
-  { icon: 'free', title: 'Research', href: '/research/', text: 'Articles and interactive charts on U.S. healthcare spending, payment and operations.', link: 'Browse research' },
   { icon: 'tools', title: 'Tools', href: '/tools/', text: 'Free code lookup, EDI file checker and EDI file compare that run in your browser.', link: 'Open the tools' },
-  { icon: 'library', title: 'Premium Library', href: '/library/', text: 'In-depth field guides, lab packs and test scenarios for practitioners.', link: "See what's inside", soon: SITE.accountsApi === '' },
+  { icon: 'free', title: 'Research', href: '/research/', text: 'Articles and interactive charts on U.S. healthcare spending, payment and operations.', link: 'Browse research' },
   { icon: 'book', title: 'The book', href: '/book/', text: 'The complete guide to healthcare EDI, from enrollment to payment.', link: 'Learn about the book' },
+  { icon: 'library', title: 'Premium Library', href: '/library/', text: 'In-depth field guides, lab packs and test scenarios for practitioners.', link: "See what's inside", soon: SITE.accountsApi === '' },
 ] as const;
 ---
 <Base title={`${SITE.name} | X12 Transactions & Payer Operations`} description="Learn healthcare EDI from the payer's perspective: enrollment, eligibility, prior authorization, claims, adjudication and payment, in plain English and X12." jsonLd={ld}>
@@ -29,7 +29,7 @@ const tiles = [
       <h1 id="hero-h">Healthcare EDI,<br /><span>from the inside.</span></h1>
       <p>Follow the data from enrollment to payment, the way the health plan sees it. Free playbooks, tools and charts today; courses and field guides on the way.</p>
       <div class="hero-cta">
-        <a class="btn primary" href={u('/free/')}>Explore free resources</a>
+        <a class="btn primary" href={u('/free/')}>Start learning</a>
         <a class="btn secondary" href={u('/book/prologue/')}>Read the free Prologue</a>
       </div>
     </div>

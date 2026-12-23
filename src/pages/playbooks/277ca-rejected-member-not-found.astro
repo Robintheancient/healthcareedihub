@@ -20,7 +20,7 @@ const steps = [
   { q: 'Did you record the acceptance?', evidence: 'acceptance date, trace and any payer claim number.', no: 'record them now; payment is still open.', unknown: 'check your billing system\'s claim history.' },
 ];
 ---
-<Base fiction title={title} description="A claim came back rejected on the 277CA because the payer couldn't find the member. Why it's a rejection, not a denial, and what to check before you resend." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
+<Base fiction title={title} description="A claim came back rejected on the 277CA because the payer couldn't find the member. Why it's a rejection, not a denial, and what to check before you resend." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
   <article class="page">
     <PlaybookHead title={title} area="Claims front door" chapter="Chapters 5 and 11">
       <p class="lede"><b>A "member not found" on the <Term slug="277ca" /> is a <Term slug="rejection">rejection</Term>: the claim was returned before any review.</b> There is no decision to appeal. Find out exactly what the payer could not match, fix it at the source, and send a new claim, only for the claims that failed.</p>

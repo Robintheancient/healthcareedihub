@@ -21,7 +21,7 @@ const steps = [
   { q: 'Did the claim carry the approval number?', evidence: 'the claim, as sent.', no: 'some payers search by member, service and dates; others ask for a corrected claim. Check the claim\'s status before sending anything again.', unknown: 'ask the payer how it matches approvals to claims.' },
 ];
 ---
-<Base fiction title="Prior Auth Approved, but the Claim Denied" description="The service was approved, yet the claim denied. Why an approval is not a promise to pay, and the field-by-field checks that find the mismatch." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
+<Base fiction title="Prior Auth Approved, but the Claim Denied" description="The service was approved, yet the claim denied. Why an approval is not a promise to pay, and the field-by-field checks that find the mismatch." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
   <article class="page">
     <PlaybookHead title={title} area="Prior authorization (278)" chapter="Chapters 8, 12 and 17">
       <p class="lede"><b>A <Term slug="prior-authorization">prior authorization</Term> approves a specific service, for a specific member, from a specific provider, within specific dates.</b> If the claim differs in any of those, the approval may not apply, and the claim can deny even though "it was approved."</p>

@@ -1,5 +1,5 @@
 // The "Next step" block at the bottom of each page. The first rule whose address matches wins.
-// Not shown on: home, Free resources ("Where do I start?" does this job), the coming-soon pages ("Meanwhile, start free"),
+// Not shown on: home, Learn ("Where do I start?" does this job), the coming-soon pages ("Meanwhile, start free"),
 // search, contact, legal, sign-in and email pages.
 import companions from './companions.json';
 import { transactions } from './transactions';
