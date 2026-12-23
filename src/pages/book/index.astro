@@ -23,7 +23,7 @@ const parts = [
 import AuthorCard from '../../components/AuthorCard.astro';
 ---
 <Base fiction title={SITE.bookTitle} description={`${SITE.bookTitle}: ${SITE.bookSubtitle}. Contents, the free Prologue and chapter companions.`} crumbs={[{ name: 'Book', path: '/book/' }]} jsonLd={ld} ogType="book">
-  <div class="page">
+  <div class="page wide prose">
     <div class="book-hero">
       <div>
         <div class="kicker">The book · in progress</div>
@@ -36,9 +36,9 @@ import AuthorCard from '../../components/AuthorCard.astro';
         <figcaption>Provisional cover. Final design may change.</figcaption>
       </figure>
       <div class="book-cta">
-        <a class="btn primary light" href={u('/book/prologue/')}>Read free sample</a>
+        <a class="btn primary light" href={u('/book/prologue/')}>Read the free Prologue</a>
         <a class="btn outline" href="#contents">See what's inside</a>
-        <p class="cta-note">Free sample: follow one claim through seven hand-offs and two different "no" answers.</p>
+        <p class="cta-note">The Prologue follows one claim through seven hand-offs and two different "no" answers.</p>
       </div>
     </div>
 

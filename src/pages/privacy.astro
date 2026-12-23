@@ -2,11 +2,12 @@
 import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
+import { longDate } from '../lib/date';
 ---
 <Base search={false} title="Privacy policy" description={`How ${SITE.name} handles visitor data: Google Analytics with cookies, optional email sign-ups through Kit, ${SITE.accountsApi ? 'member accounts' : 'no accounts'}, and how to opt out.`} crumbs={[{ name: 'Privacy', path: '/privacy/' }]}>
   <div class="page">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective {SITE.privacyUpdated} · This site is operated by {SITE.owner}.</p>
+    <p class="meta">Effective {longDate(SITE.privacyUpdated)} · This site is operated by {SITE.owner}.</p>
 
     <h2 id="analytics">Analytics and cookies</h2>
     <p>This site uses <b>Google Analytics 4</b> to understand how readers use it: which pages are read, how visitors arrive (for example, from a search engine or a QR code in the book), and roughly where they are (country or city level) and what device and browser they use. Google Analytics sets first-party cookies (such as <code>_ga</code> and <code>_ga_&lt;ID&gt;</code>) that last up to two years, and sends this data to Google.</p>

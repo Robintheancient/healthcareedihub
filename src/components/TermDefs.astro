@@ -1,0 +1,16 @@
+---
+// One definition per term used on the page, opened by the buttons from <TermText>.
+import { bySlug } from '../data/glossary';
+import { u } from '../lib/url';
+interface Props { slugs: string[] }
+const terms = [...new Set(Astro.props.slugs)].map((s) => bySlug[s]);
+---
+<div data-pagefind-ignore>
+  {terms.map((t) => (
+    <div popover id={`def-${t.slug}`} class="term-pop" role="note">
+      <b>{t.term}{t.full ? ` · ${t.full}` : ''}</b>
+      <span class="term-def">{t.def}</span>
+      <a href={u(`/glossary/#${t.slug}`)}>Glossary</a>
+    </div>
+  ))}
+</div>

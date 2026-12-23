@@ -811,3 +811,23 @@ ol.code-results summary:hover { background: #f4f6f8; }
 /* Home sign-up band: half the old gaps above (after the data band) and below (before the footer). */
 .page:has(> .signup-band:last-child) { padding-top: 0; padding-bottom: 28px; }
 .page > .signup-band:last-child { margin: 36px 0 0; }
+
+/* Wide pages that are mostly text (About, Book, Premium Library, Courses, Corporate training):
+   same left edge as the index pages, text kept to a readable line length. */
+.page.wide.prose > :is(ul:not([class]), .timeline, .demo, .author-card, .notice, .release, .member) { max-width: 760px; margin-left: 0 !important; }
+.page.wide.prose > .book-hero { width: auto; margin-left: auto !important; }
+@media (min-width: 1000px) { .page.wide.prose > ul.offer-list { grid-template-columns: 1fr 1fr; } }
+
+/* Trace exercises on the practice page */
+.trace-ex { border: 1px solid var(--line); border-top: 4px solid var(--a); border-radius: 10px; padding: 16px 18px 8px; margin: 18px auto; scroll-margin-top: 16px; }
+.page .trace-ex h3 { margin: 0 0 8px; }
+ul.trace-ev { list-style: none; margin: 12px 0; padding: 0; display: grid; gap: 8px; }
+ul.trace-ev li { background: var(--wash); border-radius: 8px; padding: 10px 12px; font-size: 16px; }
+ul.trace-ev li > span { display: block; }
+ul.trace-ev .ev-k { display: inline-block; min-width: 24px; margin-right: 4px; border-radius: 5px; background: var(--navy); color: #fff; text-align: center; font: 700 14px/24px var(--font-head); }
+ul.trace-ev code { display: block; margin-top: 6px; font-size: 14px; overflow-wrap: anywhere; }
+ul.trace-ev code span { display: block; }
+dl.trace-key { margin: 4px 0 12px; display: grid; grid-template-columns: 104px 1fr; gap: 8px 14px; }
+dl.trace-key dt { font: 700 15px/1.6 var(--font-head); color: var(--a); }
+dl.trace-key dd { margin: 0; }
+@media (max-width: 560px) { dl.trace-key { grid-template-columns: 1fr; gap: 2px; } dl.trace-key dd { margin-bottom: 8px; } }
