@@ -34,7 +34,7 @@ const rules: [string, Next[]][] = [
   ['/research/medicare-advantage-prior-authorization-paradox/', [n('Explore the chart', '/research/data/medicare-advantage-by-state/', 'Medicare Advantage enrollment in your state.'), tx('278')]],
   ['/research/medicaid-fraud-control-units/', [n('Explore the chart', '/research/data/medicaid-spending-by-state/', 'Medicaid spending in your state.'), n('Missing Paperwork, Billions at Stake', '/research/medicare-payment-integrity/', 'Where Medicare\'s improper payments come from.')]],
   ['/research/economics-of-healthcare-automation/', [tx('270-271'), n('Explore the charts', '/research/data/', 'Ten charts on U.S. healthcare.')]],
-  ['/research/data/marketplace-claim-denials/', [n('Denied, Rarely Appealed, Usually Overturned', '/research/medicare-advantage-prior-authorization-paradox/', 'What happens to denials in Medicare Advantage.'), books]],
+  ['/research/data/marketplace-claim-denials/', [n('Denied, Rarely Appealed, Usually Overturned on Appeal', '/research/medicare-advantage-prior-authorization-paradox/', 'What happens to denials in Medicare Advantage.'), books]],
   ['/research/data/', [n('Read the research articles', '/research/#articles', 'What the numbers mean for payers and providers.'), quiz]],
   ['/research/', [n('Explore the charts', '/research/data/', 'Ten charts on U.S. healthcare.'), n('Transactions, one by one', '/transactions/', 'The files behind the numbers.')]],
   ['/b/1/practice/', [quiz, checker]],
