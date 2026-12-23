@@ -32,6 +32,6 @@ export const picks: Pick[] = [
     title: 'Paper claim forms: CMS-1500 and UB-04', text: 'Which form is used when, where each answer goes, and which electronic claim replaces it. From the Chapter 9 companion.' },
   { q: ['retro termination', 'retroactive termination', 'retro term', 'termed member paid', 'recoupment retro termination'], href: '/playbooks/retro-termination-after-payment/',
     title: 'Retroactive termination after payment', text: 'Confirm the end date, then review by date of service, then give notice.' },
-  { q: ['interview questions', 'interview', 'EDI interview questions', 'EDI interview'], href: '/b/',
-    title: 'Interview questions by chapter', text: 'Practice questions with model answers sized for a spoken reply, on every transaction.' },
+  { q: ['interview questions', 'interview', 'EDI interview questions', 'EDI interview', 'EDI analyst interview questions', 'EDI tester interview questions'], href: '/free/interview/',
+    title: 'Interview questions by role', text: 'Five questions each for operations, EDI analyst and testing roles, with model answers sized for a spoken reply.' },
 ];

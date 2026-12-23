@@ -22,6 +22,7 @@ const rules: [string, Next[]][] = [
   ...transactions.map((t, i): [string, Next[]] => [`/transactions/${t.slug}/`, [i + 1 < transactions.length ? tx(transactions[i + 1].slug) : n('Practice on three cases', '/b/1/practice/', 'Put the evidence in order and find what failed.'), quiz]]),
   ['/transactions/', [tx('834'), n('Read the free Prologue', '/book/prologue/', 'Follow one claim through all of them.')]],
   ['/glossary/', [quiz, n('Transactions, one by one', '/transactions/', 'See the terms at work, file by file.')]],
+  ['/free/interview/', [quiz, n('Practice on three cases', '/b/1/practice/', 'Trace a problem from start to finish.')]],
   ['/free/quiz/', [books, n('Transactions, one by one', '/transactions/', 'Brush up on the files you missed.')]],
   ['/free/videos/', [quiz, tx('837')]],
   ['/free/code-lookup/', [checker, tx('837')]],
