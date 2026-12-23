@@ -1,0 +1,97 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import { u } from '../../../lib/url';
+import raw from '../../../data/claim-denials.json';
+import { medicaid } from '../../../data/federal-spending.json';
+
+type Cell = [number, number] | null;   // in-network claims received, denied
+const PUF = 'https://www.cms.gov/marketplace/resources/data/public-use-files';
+const { years, reasons, appeals } = raw;
+const insurers = raw.insurers as [string, string, Cell[]][];
+const end = years.length - 1, last = years[end];
+const names: Record<string, string> = Object.fromEntries(medicaid.states.map((s) => [s[0], s[1]]));
+const sum = (rows: Cell[]) => rows.reduce<[number, number]>((n, v) => v ? [n[0] + v[0], n[1] + v[1]] : n, [0, 0]);
+const rate = ([got, no]: [number, number]) => 100 * no / got;
+const total = years.map((_, y) => sum(insurers.map((i) => i[2][y])));
+const codes = [...new Set(insurers.map((i) => i[0]))].sort((a, b) => names[a].localeCompare(names[b]));
+const states = codes.map((code) => ({ code, name: names[code], v: years.map((_, y) => sum(insurers.filter((i) => i[0] === code).map((i) => i[2][y]))) }));
+const now = states.filter((s) => s.v[end][0]).sort((a, b) => rate(b.v[end]) - rate(a.v[end]));
+const latest = insurers.filter((i) => i[2][end]).map((i) => ({ state: i[0], name: i[1], v: i[2][end]! })).sort((a, b) => rate(b.v) - rate(a.v));
+const pct = (v: number) => `${v.toFixed(1)}%`;
+const mil = (v: number) => `${(v / 1e6).toFixed(1)} million`;
+const top = Math.max(30, rate(now[0].v[end]));
+const allReasons = reasons.reduce((n, r) => n + (r[1] as number), 0);
+const share = (v: number) => 100 * v / allReasons;
+const oon = raw.outOfNetwork[end] as [number, number];
+const appealed = 100 * appeals.filed / (total[end][1] + oon[1]);
+const data = { years, insurers, names: Object.fromEntries(codes.map((c) => [c, names[c]])) };
+---
+<DataPage path="/research/data/marketplace-claim-denials/" citation={[PUF]} stats={[
+  [pct(rate(total[end])), `of in-network claims were denied in ${last}`],
+  [mil(total[end][1]), `denied, out of ${mil(total[end][0])} received`],
+  [pct(rate(oon)), 'of out-of-network claims were denied'],
+  [`${appealed.toFixed(1)}%`, 'of denied claims were appealed to the insurer'],
+]}>
+  <article class="dchart" id="denials" aria-labelledby="den-h">
+    <div class="dc-head">
+      <div><div class="dc-name">In-network claim denials, HealthCare.gov plans, {years[0]} to {last}</div><h2 id="den-h">Insurers denied {rate(total[end]).toFixed(0)}% of in-network claims in {last}, down from {rate(total[end - 1]).toFixed(0)}% in {years[end - 1]}</h2></div>
+      <div class="seg" role="group" aria-label="Year" hidden>{years.map((y, i) => <button type="button" aria-pressed={i === end ? 'true' : 'false'}>{y}</button>)}</div>
+    </div>
+    <div class="den-pick" hidden>
+      <div><label for="den-state">State</label><select id="den-state" autocomplete="off"><option value="">All HealthCare.gov states</option>{states.map((s) => <option value={s.code}>{s.name}</option>)}</select></div>
+      <div><label for="den-find">Find an insurer</label><input id="den-find" type="search" placeholder="Try Oscar or Blue Cross" autocomplete="off" /></div>
+    </div>
+    <div class="den">
+      <div class="yr-read" aria-live="polite">
+        <div class="y" id="den-w">All HealthCare.gov states, {last}</div><div class="v" id="den-v">{pct(rate(total[end]))}</div><div class="u" id="den-u">of in-network claims denied</div>
+        <dl><div><dt>Claims received</dt><dd id="den-r">{total[end][0].toLocaleString('en-US')}</dd></div><div><dt>Claims denied</dt><dd id="den-d">{total[end][1].toLocaleString('en-US')}</dd></div></dl>
+        <ul class="den-yrs" aria-label="Denial rate by year">{years.map((y, i) => <li class={i === end ? 'on' : undefined}><b>{pct(rate(total[i]))}</b><i style={`height:${(rate(total[i]) * 1.6).toFixed(0)}px`}></i><span>{y}</span></li>)}</ul>
+      </div>
+      <div>
+        <h3 class="den-t" id="den-t">{now.length} states, highest denial rate first</h3>
+        <p class="den-key"><i></i><span id="den-k">Average for all HealthCare.gov states: {pct(rate(total[end]))}</span></p>
+        <ol class="den-list" id="den-list" tabindex="0" aria-labelledby="den-t" style={`--avg:${(rate(total[end]) / top).toFixed(4)}`}>
+          {now.map((s) => <li><span class="n">{s.name}</span><span class="t"><i style={`width:${(100 * rate(s.v[end]) / top).toFixed(1)}%`}></i></span><b>{pct(rate(s.v[end]))}</b></li>)}
+        </ol>
+        <p class="den-note" id="den-note" hidden></p>
+      </div>
+    </div>
+    <div class="dsrc">
+      <p><b>Source:</b> CMS, <a href={PUF}>Transparency in Coverage public use files</a>, plan years {years[0] + 2} to {last + 2}. <b>Data:</b> claims from calendar years {years[0]} to {last}. <b>Last updated by CMS:</b> October 22, 2026.</p>
+      <p>Individual medical plans, insurers with more than {raw.minClaims.toLocaleString('en-US')} in-network claims. The rates are our calculation: claims denied divided by claims received.</p>
+    </div>
+    <details class="dtab">
+      <summary>Show the state table</summary>
+      <div class="tw" tabindex="0" role="region" aria-label="Denial rate by state and year"><table>
+        <thead><tr><th scope="col">State</th>{years.map((y) => <th scope="col">{y}</th>)}<th scope="col">Claims in {last}</th></tr></thead>
+        <tbody>{states.map((s) => <tr><th scope="row">{s.name}</th>{s.v.map((v) => <td>{v[0] ? pct(rate(v)) : 'n/a'}</td>)}<td>{s.v[end][0] ? s.v[end][0].toLocaleString('en-US') : 'n/a'}</td></tr>)}</tbody>
+      </table></div>
+    </details>
+    <details class="dtab">
+      <summary>Show the insurer table for {last}</summary>
+      <div class="tw" tabindex="0" role="region" aria-label={`Denial rate by insurer, ${last}`}><table>
+        <thead><tr><th scope="col">Insurer</th><th scope="col">State</th><th scope="col">Received</th><th scope="col">Denied</th><th scope="col">Rate</th></tr></thead>
+        <tbody>{latest.map((r) => <tr><th scope="row">{r.name}{rate(r.v) > 80 && '*'}</th><td>{r.state}</td><td>{r.v[0].toLocaleString('en-US')}</td><td>{r.v[1].toLocaleString('en-US')}</td><td>{pct(rate(r.v))}</td></tr>)}</tbody>
+      </table></div>
+      <p>* Far out of line with this insurer’s earlier years. It may be a reporting error, so check with CMS before quoting it.</p>
+    </details>
+  </article>
+
+  <article class="dchart" aria-labelledby="why-h">
+    <div class="dc-head"><div><div class="dc-name">Reasons for in-network denials, {last}</div><h2 id="why-h">Only {share(reasons.find((r) => r[0] === 'Not medically necessary')![1] as number).toFixed(0)}% of denial reasons were about medical necessity</h2></div></div>
+    <div class="pbars why">{reasons.map(([label, v], i) => <div style={`--c:${i === reasons.length - 1 ? '#8494a6' : label === 'Not medically necessary' ? '#b45a24' : '#22659c'}`}><span>{label}</span><i style={`width:${(100 * (v as number) / (reasons.at(-1)![1] as number)).toFixed(1)}%`}></i><b>{share(v as number) < 1 ? '<1%' : `${share(v as number).toFixed(0)}%`}</b></div>)}</div>
+    <div class="dsrc"><p>Same source, plan-level counts. One claim can have more than one reason, and CMS hides very small counts. The largest group is “other”, so more than a third of the reasons in this data explain nothing.</p></div>
+  </article>
+
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>A high rate doesn’t prove a bad plan.</b> CMS says denials “are not necessarily indicative of issuer strength or plan quality.” Duplicate claims, missing information and coverage that had ended all count as denials.</li>
+    <li><b>Only HealthCare.gov states are here.</b> States that run their own marketplace, such as California and New York, report elsewhere. Employer plans, Medicare and Medicaid aren’t included.</li>
+    <li><b>The list of states and insurers changes.</b> A year covers only insurers still selling on HealthCare.gov two years later, so Georgia, Illinois and Oregon drop out before {last}. Among insurers in both the {years[end - 1]} and {last} files, the rate still fell.</li>
+    <li><b>Insurers report these numbers themselves.</b> They may count claims differently, so treat small gaps between insurers with care.</li>
+    <li><b>Few people appeal.</b> Insurers received {appeals.filed.toLocaleString('en-US')} appeals of denied claims in {last}, and reversed about {(100 * appeals.overturned / appeals.decidedFiled).toFixed(0)}% of them.</li>
+  </ul>
+  <p>For denials in Medicare Advantage, read <a href={u('/research/medicare-advantage-prior-authorization-paradox/')}>Denied, Rarely Appealed, Usually Overturned</a>.</p>
+  <script is:inline type="application/json" id="denials-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script is:inline src={u('/js/data/claim-denials.js')} defer></script>
+</DataPage>

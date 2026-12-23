@@ -21,6 +21,13 @@ export const dataCharts: DataChart[] = [
     lede: 'Slide through the years and watch the bill move from patients to private insurance, Medicare and Medicaid.',
   },
   {
+    path: '/research/data/marketplace-claim-denials/', thumb: 'denials', source: 'CMS', years: '2022 to 2025', updated: 'October 22, 2026',
+    name: 'Marketplace claim denial rates', tag: 'Marketplace Claim Denial Rates by State',
+    blurb: 'Filter by state or insurer to see the share of in-network claims denied on HealthCare.gov plans.',
+    description: 'Interactive chart: how often HealthCare.gov insurers denied in-network claims, by state and insurer, 2022 to 2025, plus the reasons given. CMS data.',
+    lede: 'Pick a state or search for an insurer to see how often in-network claims were denied, and why.',
+  },
+  {
     path: '/research/data/medicare-spending-by-year/', thumb: 'bars', source: 'CMS', years: '1987 to 2025', updated: 'December 16, 2026',
     tag: 'Medicare Spending by Year, 1987–2025',
     description: 'Interactive chart of Medicare spending from 1987 to 2025: total and per enrollee, with the change each year. Official CMS data, with the full table.',
