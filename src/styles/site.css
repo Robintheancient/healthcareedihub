@@ -409,7 +409,9 @@ ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; b
   .hero-copy > * { max-width: 640px; }
   .hero-copy { padding: 36px 20px 22px; }
 }
-@media (max-width: 400px) { .hero-home .hero-art { height: 230px; } .hero-copy h1 { font-size: 34px; } .hero-copy p { font-size: 18px; } }
+.hero-art-phone { display: none; }
+@media (max-width: 520px) { .hero-home .hero-art { display: none; } .hero-art-phone { display: block; width: 100%; height: auto; } }
+@media (max-width: 400px) { .hero-copy h1 { font-size: 34px; } .hero-copy p { font-size: 18px; } }
 
 /* Icon tiles */
 .tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 18px 0 8px; }
