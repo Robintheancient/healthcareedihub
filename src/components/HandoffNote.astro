@@ -1,0 +1,27 @@
+---
+// Blank handoff note at the end of each playbook. Plain text to copy; nothing is typed into or sent from the page.
+import { u } from '../lib/url';
+interface Props { symptom: string; evidence: string; confirm: string }
+const { symptom, evidence, confirm } = Astro.props;
+const note = `Problem: ${symptom}
+File, batch or trace number:
+First seen (date and time):
+How many claims or members are affected:
+
+Evidence checked (${evidence}):
+Where it stopped (the first "no"):
+
+Team that acts next:
+What we need them to do:
+By when:
+
+Fixed when (${confirm}):`;
+---
+<h2 id="handoff">Hand it to the next team</h2>
+<p>Copy this blank note into your email or ticket and fill it in there.</p>
+<div class="handoff" data-pagefind-ignore>
+  <pre id="handoff-text" tabindex="0" aria-label="Blank handoff note">{note}</pre>
+  <div class="handoff-row"><button type="button" class="btn primary" id="handoff-copy" hidden>Copy the note</button><span id="handoff-status" role="status"></span></div>
+</div>
+<p class="handoff-care"><b>Keep patient details out of ordinary email.</b> Use a file, batch or claim number, and follow your organization's rules for anything that identifies a person.</p>
+<script is:inline src={u('/js/handoff.js')} defer></script>

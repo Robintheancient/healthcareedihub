@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
 import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
@@ -56,6 +57,8 @@ const steps = [
       <li>Keep remittance and payment enrollment up to date whenever the clearinghouse or bank account changes.</li>
       <li>Track recovery notices so adjustments can be matched when they arrive.</li>
     </ul>
+
+    <HandoffNote symptom="835 received, deposit doesn't match" evidence="835 total, bank deposit, trace number, adjustments" confirm="the 835, the deposit and the posted amounts agree" />
 
     <div class="notice">Related: <a href={u('/playbooks/retro-termination-after-payment/')}>retroactive termination after payment</a> · <a href={u('/playbooks/authorization-approved-claim-denied/')}>authorization approved, claim denied</a></div>
   </article>

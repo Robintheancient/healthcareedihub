@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
 import { longDate } from '../../lib/date';
+import HandoffNote from '../../components/HandoffNote.astro';
 import PlaybookJump from '../../components/PlaybookJump.astro';
 import Term from '../../components/Term.astro';
 
@@ -73,6 +74,8 @@ const ld = [{
       <li>Review the exception report every day the files arrive, not just the 999s.</li>
       <li>For QA and UAT, test an unmapped plan option: confirm it is held, fix the mapping, and confirm it posts exactly once.</li>
     </ul>
+
+    <HandoffNote symptom="999 accepted, member not loaded" evidence="999, load or exception report, member record" confirm="the member record shows the right plan and dates, and a 271 says active" />
 
     <div class="notice">Payers differ in how they name and route load exceptions. Check your trading-partner agreement and <Term slug="companion-guide">companion guide</Term>. <a href={u('/b/1/06/')}>Chapter 6 companion</a> · <a href={u('/book/prologue/')}>Prologue</a></div>
   </article>

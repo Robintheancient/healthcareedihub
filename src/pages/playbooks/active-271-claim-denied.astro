@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
 import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
@@ -53,6 +54,8 @@ const steps = [
       <li>Read the whole answer, including approval flags and "contact other entity" notes, not just "active."</li>
       <li>Re-check eligibility shortly before high-cost services and on the date of service.</li>
     </ul>
+
+    <HandoffNote symptom="Eligibility said active, claim denied" evidence="271 and its date, 835 reason codes, member record" confirm="the claim is paid, or the denial is confirmed with a reason" />
 
     <div class="notice">Payers differ in how they handle backdated changes and what notice they give. Check the provider contract and the plan's rules. For what coverage checks cost the industry, see <a href={u('/research/economics-of-healthcare-automation/')}>our article on automation savings</a>.</div>
   </article>
