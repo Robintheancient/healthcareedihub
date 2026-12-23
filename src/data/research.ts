@@ -22,7 +22,7 @@ export const articles = [
   },
   {
     path: '/research/medicare-advantage-prior-authorization-paradox/',
-    title: 'Denied, Rarely Appealed, Usually Overturned: The Medicare Advantage Prior Authorization Paradox',
+    title: 'Denied, Rarely Appealed, Usually Overturned on Appeal: The Medicare Advantage Prior Authorization Paradox',
     kicker: 'Industry research',
     date: '2026-12-18',
     dateLabel: 'December 18, 2026',
