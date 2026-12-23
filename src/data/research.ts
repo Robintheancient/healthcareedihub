@@ -2,11 +2,13 @@
 export const articles = [
   {
     path: '/research/us-healthcare-spending-2024/',
-    title: 'Medicaid Lost 7.9 Million Enrollees and Still Spent $58 Billion More',
+    title: 'Medicaid Lost 8.1 Million Enrollees and Still Spent $66 Billion More',
     kicker: 'Industry research',
     date: '2026-12-20',
     dateLabel: 'December 20, 2026',
-    blurb: 'U.S. health spending rose $353 billion to $5.3 trillion in 2024. Where the money went, why only about a third was prices, why out-of-pocket drug costs fell, and how Medicaid spent more with fewer members.',
+    updated: '2026-12-22',
+    updatedLabel: 'December 22, 2026',
+    blurb: 'U.S. health spending rose $397 billion to $5.3 trillion in 2024. Where the money went, why less than a third was prices, why out-of-pocket drug costs barely moved, and how Medicaid spent more with fewer members.',
     readMins: 10,
   },
   {
