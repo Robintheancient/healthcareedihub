@@ -1,6 +1,7 @@
 ---
 // One page per core transaction. Content: src/data/transactions.ts.
 import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
 import TransactionFlow from '../../components/TransactionFlow.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
@@ -52,8 +53,20 @@ const ld = [{
       <div class="no"><b>What it doesn't prove</b><p>{t.notProve}</p></div>
     </div>
 
+    {t.layout && <>
+      <h2 id="layout">{t.layout.title}</h2>
+      <p>{t.layout.intro}</p>
+      <ol class="tx-map">
+        {t.layout.parts.map((p) => <li class={`is-${p.kind} d${p.depth}`}>
+          <b class="tx-loop">{p.id}</b>
+          <div><b>{p.name}</b><code translate="no">{p.segs}</code><p>{p.note}</p></div>
+        </li>)}
+      </ol>
+      <div class="notice"><b>{t.layout.note[0]}</b> {t.layout.note[1]}</div>
+    </>}
+
     {t.sample && <>
-      <h2 id="sample">See it in a file</h2>
+      <h2 id="sample">{t.sample.title ?? 'See it in a file'}</h2>
       <p>{t.sample.intro}</p>
       <ol class="tx-sample">
         {t.sample.lines.map((l) => <li class={`is-${l.kind}`}>
@@ -62,7 +75,17 @@ const ld = [{
           <p>{l.note}</p>
         </li>)}
       </ol>
+      {t.sample.full && <details class="answer tx-full"><summary>{t.sample.full.summary}</summary><pre translate="no" tabindex="0">{t.sample.full.x12.join('\n')}</pre></details>}
       <div class="notice"><b>{t.sample.after.title}</b> {t.sample.after.text} <a href={u(t.sample.after.href)}>{t.sample.after.link}</a>.</div>
+    </>}
+
+    {t.layout && <>
+      <h2 id="full-or-change">{t.layout.modes.title}</h2>
+      <p>{t.layout.modes.intro}</p>
+      <StackTable head={t.layout.modes.head} rows={t.layout.modes.rows} caption={t.layout.modes.title} />
+      <h2 id="companion-guides">{t.layout.partners.title}</h2>
+      <p>{t.layout.partners.intro}</p>
+      <dl class="tx-mix tx-partners">{t.layout.partners.items.map((x) => <div><dt>{x.who}</dt><dd>{x.text} <a href={x.href} rel="noopener">{x.link}</a></dd></div>)}</dl>
     </>}
 
     <h2 id="mixups">Easy to mix up</h2>

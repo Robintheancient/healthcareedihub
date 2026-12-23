@@ -935,9 +935,22 @@ ol.tx-list .tile-text { display: block; }
 .tx-sample mark { background: #eef2f6; color: var(--ink); font-weight: 700; padding: 1px 2px; border-radius: 3px; }
 .tx-sample p { margin: 0; font-size: 16px; line-height: 1.5; }
 @media (max-width: 640px) { .tx-sample li { grid-template-columns: minmax(0, 1fr); } .tx-sample .tx-label { grid-row: auto; } .tx-sample code { font-size: 14px; } }
+/* File layout map: one row per loop, indented when it sits inside the loop above. */
+.tx-map { list-style: none; margin: 14px 0 18px; padding: 0; display: grid; gap: 8px; }
+.tx-map li { --sc: var(--navy); display: grid; grid-template-columns: 104px minmax(0, 1fr); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: #fff; }
+.tx-map .is-who { --sc: var(--a); } .tx-map .is-what { --sc: var(--b); } .tx-map .is-why { --sc: #8a5a12; } .tx-map .is-when { --sc: #3b5b7a; }
+.tx-map .d1 { margin-left: 40px; } .tx-map .d2 { margin-left: 80px; }
+.tx-map .tx-loop { display: grid; place-items: center; background: var(--sc); color: #fff; font: 700 16px/1.2 var(--font-head); }
+.tx-map li > div { padding: 9px 16px; }
+.tx-map code { margin-left: 10px; font: 600 14.5px var(--font-mono); background: none; padding: 0; color: var(--sc); }
+.tx-map p { margin: 2px 0 0; font-size: 16px; line-height: 1.5; }
+@media (max-width: 640px) { .tx-map li { grid-template-columns: 78px minmax(0, 1fr); } .tx-map .d1 { margin-left: 16px; } .tx-map .d2 { margin-left: 32px; } .tx-map .tx-loop { font-size: 14px; } .tx-map li > div { padding: 8px 12px; } .tx-map code { display: block; margin: 0; } }
+.tx-full pre { margin: 8px 0 0; padding: 12px 14px; overflow-x: auto; background: var(--wash); border: 1px solid var(--line); border-radius: 8px; font: 14px/1.6 var(--font-mono); }
 .tx-mix, .tx-terms { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 12px; }
 .tx-mix > div, .tx-terms > div { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
 .tx-mix > div { border-top: 4px solid #8a5a12; }
+.tx-partners { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.tx-partners > div { border-top-color: #3b5b7a; }
 .tx-mix dt, .tx-terms dt { font: 700 17px/1.3 var(--font-head); }
 .tx-terms dt span { font: 500 14.5px var(--font-body); color: var(--soft); }
 .tx-mix dd, .tx-terms dd { margin: 4px 0 0; font-size: 16px; }

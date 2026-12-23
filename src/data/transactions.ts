@@ -9,15 +9,24 @@ export interface Transaction {
   steps: string[]; mixups: [string, string][];
   check: { q: string; a: string }; // one question a reader can answer from this page
   chapter: number; terms: string[]; playbooks: string[]; videos: string[]; quiz: string[]; checker: string;
+  layout?: Layout;
   sample?: Sample;
   numbers?: [string, string, string]; // a research page that fits: address, link text, why
 }
 // A short annotated excerpt. `x12` marks the part each note explains with |bars|. Facts come from the master Jane case file. Own words only.
-export interface Sample { intro: string; lines: { kind: 'who' | 'what' | 'why' | 'when'; label: string; x12: string; note: string }[]; after: { title: string; text: string; href: string; link: string } }
+// The order of a file, loop by loop. `depth` nests a part inside the one above it. Values shown were checked against public companion guides.
+export interface Layout {
+  title: string; intro: string;
+  parts: { kind: 'env' | 'who' | 'what' | 'why' | 'when'; depth: 0 | 1 | 2; id: string; name: string; segs: string; note: string }[];
+  note: [string, string];
+  modes: { title: string; intro: string; head: string[]; rows: string[][] };
+  partners: { title: string; intro: string; items: { who: string; text: string; href: string; link: string }[] };
+}
+export interface Sample { title?: string; full?: { summary: string; x12: string[] }; intro: string; lines: { kind: 'who' | 'what' | 'why' | 'when'; label: string; x12: string; note: string }[]; after: { title: string; text: string; href: string; link: string } }
 export const transactions: Transaction[] = [
   {
     slug: '834', num: '834', name: 'Enrollment', official: 'Benefit Enrollment and Maintenance', version: '005010X220A1', stage: 'Before the visit',
-    tag: 'EDI 834: Enrollment File Explained', description: 'The 834 enrollment file in plain English: who sends it, what comes back, common mix-ups, and the playbook, glossary terms and practice that go with it.',
+    tag: 'EDI 834 File Format and Layout Explained', description: 'See how an 834 enrollment file is laid out: loops and segments in order, a complete annotated example, and how a full file differs from a change file.',
     lede: 'The 834 tells a health plan who is covered, on which plan and from when. A mistake here can surface later as a failed eligibility check or a denied claim.',
     sender: 'A plan sponsor: an employer or its benefits vendor, a union, a state Medicaid agency or a Marketplace', receiver: 'The health plan or its administrator',
     question: 'Who is covered, on which plan, and from when?', reply: 'A 999 for the file. Members that don\'t load usually show up only in the plan\'s own exception report.',
@@ -26,6 +35,70 @@ export const transactions: Transaction[] = [
     mixups: [['834 or 820?', 'The 834 says who is covered. The 820 says which premiums were paid.'], ['Change file or full file?', 'In a change file, a missing member means no change. In a full file, it can mean the member has left.']],
     check: { q: 'A plan gets a full enrollment file, and a member who was in the last one is missing. Should the plan end the coverage?', a: 'Not yet. In a full file, a missing member can mean the person has left, but it can also be a mistake in the sponsor\'s file. Confirm with the sponsor first. In a change file, the same gap would mean no change at all.' },
     chapter: 6, terms: ['834', '820', 'plan-sponsor', 'exception-report', 'retro-termination', 'cobra'], playbooks: ['999-accepted-member-not-loaded', 'retro-termination-after-payment'], videos: [], quiz: ['q-834', 'q-820', 'q-retro-term'], checker: 'an 834',
+    layout: {
+      title: '834 file format: loops and segments in order',
+      intro: 'An 834 file is a list of people. Each person\'s block holds who they are, and inside it sits one coverage block for each benefit they have. A loop is a group of lines that belong together, and a segment is one line. Learn loops 2000 and 2300 first.',
+      parts: [
+        { kind: 'env', depth: 0, id: 'Envelope', name: 'Who sent the file, and to whom', segs: 'ISA, GS', note: 'The outside wrapper. GS08 names the version, 005010X220A1.' },
+        { kind: 'env', depth: 0, id: 'Header', name: 'What kind of file this is', segs: 'ST, BGN, REF, DTP', note: 'BGN08 says whether to apply changes or only compare. REF*38 can carry the group\'s master policy number.' },
+        { kind: 'who', depth: 0, id: '1000A', name: 'The sponsor', segs: 'N1*P5', note: 'The employer, state agency or other sponsor.' },
+        { kind: 'who', depth: 0, id: '1000B', name: 'The health plan', segs: 'N1*IN', note: 'Who receives the enrollments.' },
+        { kind: 'who', depth: 0, id: '1000C', name: 'A broker or administrator', segs: 'N1', note: 'Only when one is involved.' },
+        { kind: 'what', depth: 0, id: '2000', name: 'One person', segs: 'INS, REF, DTP', note: 'Repeats for every person. INS says subscriber or dependent, and add, change or end. REF*0F carries the subscriber ID, which ties a family together.' },
+        { kind: 'who', depth: 1, id: '2100A', name: 'Name and address', segs: 'NM1, PER, N3, N4, DMG', note: 'DMG holds the birth date and gender. The plan uses these to match the person to its records.' },
+        { kind: 'why', depth: 1, id: '2300', name: 'One benefit', segs: 'HD, DTP', note: 'Repeats for each benefit, such as medical and dental. HD names the plan. Each benefit has its own dates.' },
+        { kind: 'when', depth: 2, id: '2310', name: 'Chosen doctor', segs: 'NM1', note: 'Only when the plan needs a primary care provider on file.' },
+        { kind: 'when', depth: 2, id: '2320', name: 'Other insurance', segs: 'COB', note: 'Only when the person has other coverage. It helps decide which plan pays first.' },
+        { kind: 'when', depth: 1, id: '2700', name: 'Extra reporting fields', segs: 'LS, LX, N1, REF, LE', note: 'Only when the sponsor and plan agree on extra data, such as Marketplace premium amounts.' },
+        { kind: 'env', depth: 0, id: 'Trailer', name: 'Counts that close the file', segs: 'SE, GE, IEA', note: 'SE01 counts every line from ST to SE. A wrong count can get the file rejected.' },
+      ],
+      note: ['INS and HD each have their own action code.', 'INS03 acts on the person. HD01 acts on one benefit. When someone drops dental and keeps medical, INS03 is 001 (change) and HD01 on the dental line is 024 (end). A system that ends the person instead would wipe out the medical coverage too.'],
+      modes: {
+        title: 'Full file or change file?',
+        intro: 'Check BGN08 before you load anything. The same missing name means different things.',
+        head: ['BGN08', 'Kind of file', 'What the plan does', 'If a member is missing'],
+        rows: [
+          ['2', 'Change file', 'Applies each add, change or end date.', 'Nothing changes for that member.'],
+          ['4', 'Full file to compare', 'Compares the list with its own records and reports the differences.', 'Ask the sponsor. It is a question, not an end date.'],
+          ['RX', 'Full file to replace', 'Replaces its list with this one, if both sides agreed to work that way.', 'It can end the coverage, but only if the agreement says so.'],
+        ],
+      },
+      partners: {
+        title: 'Same layout, different rules',
+        intro: 'The 834 layout is shared, but a sponsor or plan often has a companion guide with its own rules. Read the guide before you build or test a file.',
+        items: [
+          { who: 'Employer', text: 'Wisconsin\'s public employee plan sends BGN08 as 2 or 4, and uses two coverage levels in HD05: IND and FAM.', href: 'https://etf.wi.gov/sites/default/files/2024-07/Appendix%201%20-%20834%20Companion%20Guide.pdf', link: 'Wisconsin guide (PDF)' },
+          { who: 'Medicaid', text: 'Virginia Medicaid puts its benefit package code in HD04, and the monthly payment to the health plan in an AMT line in loop 2300.', href: 'https://vamedicaid.dmas.virginia.gov/sites/default/files/2024-10/MES-EDI-834-Companion-Guide_SEP2024.pdf', link: 'Virginia guide (PDF)' },
+          { who: 'Marketplace', text: 'HealthCare.gov files carry the premium and tax credit amounts in loop 2750, inside 2700.', href: 'https://ichraconnect.hioscar.com/CMS_X12_834_Companion_Guide_v7.2.pdf', link: 'CMS guide, version 7.2 (PDF copy)' },
+        ],
+      },
+    },
+    sample: {
+      title: 'EDI 834 file format example',
+      intro: 'Cedar Ridge Logistics adds Jane Rivera and her son Leo to its health plan for January 1, 2027. These are the lines that matter most. Each * starts a new field and each ~ ends a line.',
+      lines: [
+        { kind: 'why', label: 'The file', x12: 'BGN*|00|*|CR20261215A|*20261215*1030****|2|~', note: '00 means an original file. CR20261215A is the sender\'s reference number. The 2 at the end makes this a change file.' },
+        { kind: 'who', label: 'The sponsor', x12: 'N1*|P5|*|CEDAR RIDGE LOGISTICS LLC|*FI*070000001~', note: 'P5 marks the plan sponsor. FI means the number is a federal tax ID.' },
+        { kind: 'what', label: 'Person 1: Jane', x12: 'INS*|Y|*|18|*|021|*|28|*A***FT~', note: 'Y and 18 mean Jane is the subscriber herself. 021 adds her. 28 gives the reason: initial enrollment. A means active and FT means full-time.' },
+        { kind: 'who', label: 'Her family\'s ID', x12: 'REF*|0F|*|900000123|~', note: '0F marks the subscriber ID. Leo\'s block repeats the same number, which is how the plan links him to Jane.' },
+        { kind: 'when', label: 'Eligible from', x12: 'DTP*|356|*D8*|20270101|~', note: '356 marks the day the person becomes eligible. 357 would mark the last day.' },
+        { kind: 'who', label: 'Her name', x12: 'NM1*|IL|*1*|RIVERA*JANE|****|34|*999000123~', note: '34 says the last number is a Social Security number. This one is made up: real ones never start with 999.' },
+        { kind: 'what', label: 'Her benefit', x12: 'HD*|021|**|HLT|*|PPO GOLD|*|ECH|~', note: '021 adds this benefit. HLT means health. PPO GOLD is the plan, and ECH means employee and children.' },
+        { kind: 'when', label: 'Benefit starts', x12: 'DTP*|348|*D8*|20270101|~', note: '348 marks the first day of this benefit. 349 would mark the last covered day.' },
+        { kind: 'what', label: 'Person 2: Leo', x12: 'INS*|N|*|19|*|021|*28*A~', note: 'N means a dependent and 19 means a child. Leo gets his own name, benefit and dates below this line.' },
+        { kind: 'why', label: 'The count', x12: 'SE*|28|*0001~', note: '28 lines from ST to SE. The 0001 has to match the number in ST.' },
+      ],
+      full: { summary: 'Show the complete 834 file', x12: [
+        'ISA*00*          *00*          *ZZ*CEDARRIDGE     *ZZ*LONEPEAKHP     *261215*1030*^*00501*000000101*1*T*:~',
+        'GS*BE*CEDARRIDGE*LONEPEAKHP*20261215*1030*101*X*005010X220A1~', 'ST*834*0001*005010X220A1~', 'BGN*00*CR20261215A*20261215*1030****2~',
+        'REF*38*55021~', 'DTP*007*D8*20270101~', 'N1*P5*CEDAR RIDGE LOGISTICS LLC*FI*070000001~', 'N1*IN*LONE PEAK HEALTH PLAN*FI*070000002~',
+        'INS*Y*18*021*28*A***FT~', 'REF*0F*900000123~', 'REF*1L*55021~', 'REF*17*AUS-HRLY~', 'DTP*356*D8*20270101~', 'NM1*IL*1*RIVERA*JANE****34*999000123~',
+        'PER*IP**TE*5125550123~', 'N3*742 SAGEWREN LOOP~', 'N4*AUSTIN*TX*78701~', 'DMG*D8*19880312*F~', 'HD*021**HLT*PPO GOLD*ECH~', 'DTP*348*D8*20270101~',
+        'INS*N*19*021*28*A~', 'REF*0F*900000123~', 'REF*1L*55021~', 'REF*17*AUS-HRLY~', 'DTP*356*D8*20270101~', 'NM1*IL*1*RIVERA*LEO****34*999000456~',
+        'DMG*D8*20180905*M~', 'HD*021**HLT*PPO GOLD~', 'DTP*348*D8*20270101~', 'SE*28*0001~', 'GE*1*101~', 'IEA*1*000000101~',
+      ] },
+      after: { title: 'The file was fine. Jane still didn\'t load.', text: 'The plan accepted the format, but PPO GOLD was not set up for Austin hourly staff (REF*17 AUS-HRLY). Her record and Leo\'s waited in the exception report until the plan fixed its setup.', href: '/playbooks/999-accepted-member-not-loaded/', link: 'See how to trace a member who didn\'t load' },
+    },
     numbers: ['/research/data/health-insurance-coverage-by-state/', 'How Americans are insured', 'Compare states on employer plans, Medicaid and the uninsured rate.'],
   },
   {
