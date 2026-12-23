@@ -1,11 +1,11 @@
-/* Home page charts (SpendingCharts.astro). Uses the tokens in site.css. */
-.data-band [hidden] { display: none !important; }
-.data-band .b0 { background-color: #d5ebe7; fill: #d5ebe7; color: var(--navy); }
-.data-band .b1 { background-color: #93cbc2; fill: #93cbc2; color: var(--navy); }
-.data-band .b2 { background-color: #4f9f95; fill: #4f9f95; color: var(--navy); }
-.data-band .b3 { background-color: #1f6b64; fill: #1f6b64; color: #fff; }
-.data-band .b4 { background-color: #0c2f38; fill: #0c2f38; color: #fff; }
-.data-band .ka { background-color: #b45a24; } .data-band .kb { background-color: #22659c; }   /* first and second state */
+/* Spending charts (SpendingCharts.astro) and the card style shared by every page under /research/data/. */
+:is(.data-band, .data-one) [hidden] { display: none !important; }
+:is(.data-band, .data-one) .b0 { background-color: #d5ebe7; fill: #d5ebe7; color: var(--navy); }
+:is(.data-band, .data-one) .b1 { background-color: #93cbc2; fill: #93cbc2; color: var(--navy); }
+:is(.data-band, .data-one) .b2 { background-color: #4f9f95; fill: #4f9f95; color: var(--navy); }
+:is(.data-band, .data-one) .b3 { background-color: #1f6b64; fill: #1f6b64; color: #fff; }
+:is(.data-band, .data-one) .b4 { background-color: #0c2f38; fill: #0c2f38; color: #fff; }
+:is(.data-band, .data-one) .ka { background-color: #b45a24; } :is(.data-band, .data-one) .kb { background-color: #22659c; }   /* first and second state */
 .data-band { background: #f1f5f7; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .data-in { max-width: 1140px; margin: 0 auto; padding: 48px 20px 52px; }
 .data-in > h2 { font-size: 32px; margin: 6px 0 8px; }

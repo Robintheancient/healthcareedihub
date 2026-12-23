@@ -1,0 +1,38 @@
+---
+// One interactive chart per page, under /research/data/. The chart goes in the default slot.
+import Base from './Base.astro';
+import ShareBar from '../components/ShareBar.astro';
+import DataTiles from '../components/DataTiles.astro';
+import '../styles/spending-charts.css';
+import '../styles/data-pages.css';
+import { SITE } from '../config';
+import { dataCharts } from '../data/data-charts';
+import { u } from '../lib/url';
+
+interface Props { path: string; stats: [string, string][]; citation: string[] }
+const { path, stats, citation } = Astro.props;
+const c = dataCharts.find((x) => x.path === path)!;
+const url = new URL(u(path), Astro.site).href;
+const og = `/og/research/data-${path.split('/').at(-2)}.png`;
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebPage', name: c.name, description: c.description, url, inLanguage: 'en-US',
+  image: new URL(u(og), Astro.site).href, citation,
+  author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+---
+<Base title={c.tag} description={c.description} author={SITE.researchByline} jsonLd={ld} ogTitle={c.name} ogImage={og} ogImageAlt={`Chart card: ${c.name}`}
+  crumbs={[{ name: 'Research', path: '/research/' }, { name: 'Interactive data', path: '/research/data/' }, { name: c.name, path }]}>
+  <div class="page wide data-page">
+    <div class="kicker">Interactive data</div>
+    <h1>{c.name}</h1>
+    <p class="lede">{c.lede}</p>
+    <p class="article-meta">Source: {c.source} · Data: {c.years} · Last updated by {c.source}: {c.updated}</p>
+    <ul class="stat-row" aria-label="Key figures">{stats.map(([b, s]) => <li><b>{b}</b><span>{s}</span></li>)}</ul>
+    <slot />
+    <ShareBar title={c.name} path={path} summary={c.description} where="end" />
+    <h2>More interactive data</h2>
+    <DataTiles charts={dataCharts.filter((x) => x.path !== path).slice(0, 3)} level={3} />
+    <p><a href={u('/research/data/')}>See all interactive data</a></p>
+  </div>
+</Base>

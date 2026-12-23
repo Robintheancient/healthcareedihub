@@ -1,0 +1,21 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import SpendingCharts from '../../../components/SpendingCharts.astro';
+import { medicare } from '../../../data/spending';
+const [total, per] = medicare.views;
+const n = total.values.length - 1;
+---
+<DataPage path="/research/data/medicare-spending-by-year/" citation={['https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical']} stats={[
+  [`$${(total.values[n] / 1000).toFixed(2)}T`, `total Medicare spending in ${medicare.last}`],
+  [`+${total.growth[n]!.toFixed(1)}%`, 'change from the year before'],
+  [`$${per.values[n].toLocaleString('en-US')}`, 'spent per person enrolled'],
+  [`${(total.values[n] / total.values[0]).toFixed(1)}×`, `the ${medicare.first} total, before inflation`],
+]}>
+  <SpendingCharts only="medicare" />
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>Total spending rises for two reasons.</b> More people enroll, and more is spent on each of them. Switch to “Per enrollee” to take enrollment growth out.</li>
+    <li><b>2006 is a break in the series.</b> Part D added drug coverage that year, so part of the jump is a new benefit.</li>
+    <li><b>The figures are not adjusted for inflation.</b> A 1987 dollar bought more than a dollar does now.</li>
+  </ul>
+</DataPage>
