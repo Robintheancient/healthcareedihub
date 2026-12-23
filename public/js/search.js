@@ -26,6 +26,18 @@
     var k = w.filter(function (x) { return STOP.indexOf(' ' + x + ' ') === -1; });
     return (k.length ? k : w).join(' ');
   }
+  // Hand-picked first results (src/data/search-picks.ts), printed hidden in the page. Word order, plurals and hyphens don't matter.
+  function key(q) {
+    return clean(q.replace(/[-\/]/g, ' ')).split(' ').map(function (w) { return w.length > 3 && !/\d/.test(w) ? w.replace(/s$/, '') : w; }).sort().join(' ');
+  }
+  var picks = {};
+  Array.prototype.forEach.call(document.querySelectorAll('#search-picks > li'), function (li) {
+    var a = li.querySelector('a'), p = { url: a.getAttribute('href'), title: a.textContent, text: li.querySelector('p').textContent };
+    li.getAttribute('data-q').split('|').forEach(function (q) { picks[key(q)] = p; });
+  });
+  function pickCard(p) {
+    return p ? '<li class="sr-pick"><div class="sr-sec">Best match</div><a class="sr-title" href="' + esc(p.url) + '">' + esc(p.title) + '</a><p class="sr-ex">' + esc(p.text) + '</p></li>' : '';
+  }
   // The excerpt repeats the heading ("277CA Claim acknowledgment. The reply..."); drop that echo.
   function defText(s) {
     var plain = s.excerpt.replace(/<\/?mark>/g, '');
@@ -37,8 +49,11 @@
     var g = docs.filter(function (d) { return d.filters && d.filters.section && d.filters.section[0] === 'Glossary'; })[0];
     if (!g || !toks.length) return '';
     var hits = (g.sub_results || []).filter(function (s) {
-      var t = s.title.toLowerCase();
-      return s.url.indexOf('#') !== -1 && toks.some(function (k) { return t === k || t.indexOf(k + ' ') === 0 || t.indexOf(k + '(') === 0; });
+      var t = s.title.toLowerCase(), slug = s.url.split('#')[1];
+      if (!slug) return false;
+      // In a longer search a single word must be the term itself: "claim rejected" is not about "Claim frequency code".
+      if (toks.length > 1) return t.indexOf(q) === 0 || toks.indexOf(slug) !== -1;
+      return t === toks[0] || t.indexOf(toks[0] + ' ') === 0 || t.indexOf(toks[0] + '(') === 0;
     }).slice(0, 2);
     return hits.map(function (s) {
       return '<li class="sr-def"><div class="sr-sec">Definition</div><a class="sr-title" href="' + esc(s.url) + '">' + esc(s.title) + '</a><p class="sr-ex">' + defText(s) + '</p></li>';
@@ -67,13 +82,14 @@
       var all = r[0], shown = r[1] || r[0], gl = r[2];
       var counts = (all.filters && all.filters.section) || {};
       chipBar(counts, all.results.length);
-      if (!shown.results.length) { list.innerHTML = ''; status.textContent = 'No results for “' + q + '”. Try a transaction number such as 835, or a plain word such as denied.'; return; }
+      var pick = section === '' ? picks[key(q)] : null;
+      if (!shown.results.length && !pick) { list.innerHTML = ''; status.textContent = 'No results for “' + q + '”. Try a transaction number such as 835, or a plain word such as denied.'; return; }
       var glP = (section === '' || section === 'Glossary') && gl.results[0] ? gl.results[0].data() : Promise.resolve(null);
       return Promise.all([glP].concat(shown.results.slice(0, 20).map(function (x) { return x.data(); }))).then(function (all2) {
         var gdoc = all2.shift(), docs = all2;
         if (my !== seq) return;
-        status.textContent = shown.results.length + (shown.results.length === 1 ? ' result' : ' results') + (section ? ' in ' + section : '') + ' for “' + q + '”' + (shown.results.length > 20 ? ', top 20 shown' : '') + '.';
-        list.innerHTML = (gdoc ? defCards([gdoc], qs) : '') + docs.map(function (d) {
+        status.textContent = !shown.results.length ? 'Best match for “' + q + '”.' : shown.results.length + (shown.results.length === 1 ? ' result' : ' results') + (section ? ' in ' + section : '') + ' for “' + q + '”' + (shown.results.length > 20 ? ', top 20 shown' : '') + '.';
+        list.innerHTML = pickCard(pick) + (gdoc ? defCards([gdoc], qs) : '') + docs.filter(function (d) { return !pick || d.url.split('#')[0] !== pick.url.split('#')[0]; }).map(function (d) {
           var sec = (d.filters && d.filters.section && d.filters.section[0]) || '';
           var subs = (d.sub_results || []).filter(function (s) { return s.url !== d.url && s.title !== d.meta.title; }).slice(0, 3);
           return '<li><div class="sr-sec">' + esc(sec) + '</div><a class="sr-title" href="' + esc(d.url) + '">' + esc(d.meta.title || d.url) + '</a>' +
