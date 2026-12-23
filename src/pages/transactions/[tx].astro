@@ -29,7 +29,7 @@ const ld = [{
   author: { '@type': 'Person', name: SITE.author }, publisher: { '@type': 'Organization', name: SITE.owner },
 }];
 ---
-<Base title={t.tag} description={t.description} crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Transactions', path: '/transactions/' }, { name: t.num, path }]} jsonLd={ld} ogType="article">
+<Base fiction={!!t.sample} title={t.tag} description={t.description} crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Transactions', path: '/transactions/' }, { name: t.num, path }]} jsonLd={ld} ogType="article">
   <div class="page wide prose tx-page">
     <TransactionFlow current={t.slug} />
     <div class="kicker">{t.stage} · {t.name}</div>
@@ -51,6 +51,19 @@ const ld = [{
       <div class="yes"><b>What it proves</b><p>{t.proves}</p></div>
       <div class="no"><b>What it doesn't prove</b><p>{t.notProve}</p></div>
     </div>
+
+    {t.sample && <>
+      <h2 id="sample">See it in a file</h2>
+      <p>{t.sample.intro}</p>
+      <ol class="tx-sample">
+        {t.sample.lines.map((l) => <li class={`is-${l.kind}`}>
+          <b class="tx-label">{l.label}</b>
+          <code translate="no">{l.x12.split('|').map((s, i) => i % 2 ? <mark>{s}</mark> : <>{s}{s.endsWith('*') && <wbr />}</>)}</code>
+          <p>{l.note}</p>
+        </li>)}
+      </ol>
+      <div class="notice"><b>{t.sample.after.title}</b> {t.sample.after.text} <a href={u(t.sample.after.href)}>{t.sample.after.link}</a>.</div>
+    </>}
 
     <h2 id="mixups">Easy to mix up</h2>
     <dl class="tx-mix">{t.mixups.map(([q, a]) => <div><dt>{q}</dt><dd>{a}</dd></div>)}</dl>

@@ -8,8 +8,11 @@ export interface Transaction {
   proves: string; notProve: string;
   steps: string[]; mixups: [string, string][];
   chapter: number; terms: string[]; playbooks: string[]; videos: string[]; quiz: string[]; checker: string;
+  sample?: Sample;
   numbers?: [string, string, string]; // a research page that fits: address, link text, why
 }
+// A short annotated excerpt. `x12` marks the part each note explains with |bars|. Facts come from the master Jane case file. Own words only.
+export interface Sample { intro: string; lines: { kind: 'who' | 'what' | 'why' | 'when'; label: string; x12: string; note: string }[]; after: { title: string; text: string; href: string; link: string } }
 export const transactions: Transaction[] = [
   {
     slug: '834', num: '834', name: 'Enrollment', official: 'Benefit Enrollment and Maintenance', version: '005010X220A1', stage: 'Before the visit',
@@ -57,6 +60,20 @@ export const transactions: Transaction[] = [
     steps: ['The provider builds the claim and sends it in a batch.', 'The plan checks the file (999), then each claim (277CA).', 'Accepted claims get a payer claim number and go to adjudication.'],
     mixups: [['Rejected or denied?', 'A rejected claim never got in, so fix it and send a new one. A denied claim was reviewed, so correct it or appeal.'], ['New claim or replacement?', 'Once a claim is accepted, change it with a replacement or void that carries the payer\'s claim number.']],
     chapter: 11, terms: ['837', '837p', '837i', '837d', '999', '277ca', 'claim-frequency-code', 'timely-filing'], playbooks: ['277ca-rejected-member-not-found', 'active-271-claim-denied', 'authorization-approved-claim-denied'], videos: ['medical-claims-837-step-by-step', 'edi-999-vs-277ca', 'claims-837-adjudication'], quiz: ['q-837i', 'q-reject-deny', 'q-277ca'], checker: 'an 837',
+    sample: {
+      intro: 'Eight lines from a professional claim (837P): Jane Rivera\'s knee scan on March 3, 2027. A real file has more lines around these, such as addresses and the envelope. Each * starts a new field and each ~ ends a line.',
+      lines: [
+        { kind: 'who', label: 'Who is billing', x12: 'NM1*|85|*2*|CAPITOL IMAGING CENTER LLC|*****XX*|1234567836|~', note: '85 marks the billing provider. The number at the end is its National Provider Identifier (NPI).' },
+        { kind: 'who', label: 'Whose coverage', x12: 'SBR*|P|*|18|*|55021|******CI~', note: 'P means this plan pays first. 18 means the patient is the subscriber. 55021 is the employer\'s group number.' },
+        { kind: 'who', label: 'The member', x12: 'NM1*|IL|*1*|RIVERA*JANE|****MI*|900000123|~', note: 'IL marks the subscriber. The member ID has to match the plan\'s records. A first try left out one zero, and the claim was rejected.' },
+        { kind: 'who', label: 'The health plan', x12: 'NM1*|PR|*2*|LONE PEAK HEALTH PLAN|*****PI*|LPHP1|~', note: 'PR marks the payer. LPHP1 is the ID the plan uses for electronic claims.' },
+        { kind: 'what', label: 'The claim', x12: 'CLM*|CIC2703030081|*|1850|***|11:B:1|*Y*A*Y*Y~', note: 'The provider\'s own claim number, then the total charge of $1,850. In 11:B:1, 11 is the place of service (an office) and the last 1 means an original claim.' },
+        { kind: 'why', label: 'The diagnosis', x12: 'HI*|ABK|:|M25562|~', note: 'ABK marks the main diagnosis: M25.562, left knee pain. The decimal point is left out in the file.' },
+        { kind: 'what', label: 'The service', x12: 'SV1*HC:|73721|*|1850|*UN*|1|***|1|~', note: 'The procedure code for the scan, the $1,850 charge and one unit. The final 1 points back to the first diagnosis.' },
+        { kind: 'when', label: 'The date', x12: 'DTP*|472|*D8*|20270303|~', note: '472 marks the date of service: March 3, 2027, written year, month, day.' },
+      ],
+      after: { title: 'What is missing?', text: 'The plan had approved this scan, but the approval number (REF*G1) was left off. The plan accepted the claim and later denied it, because the approval on file named a different provider.', href: '/playbooks/authorization-approved-claim-denied/', link: 'See how to trace that denial' },
+    },
   },
   {
     slug: '276-277', num: '276/277', name: 'Claim status', official: 'Health Care Claim Status Request and Response', version: '005010X212', stage: 'After the visit',
