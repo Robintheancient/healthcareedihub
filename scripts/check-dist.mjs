@@ -114,8 +114,8 @@ for (const [page, own] of [['edi-file-checker', ['edi-check-core.js', 'edi-check
     else if (/^(dis)?allow$/i.test(key)) g.rules.push(`${key.toLowerCase()}:${value}`);
   }
   const blocked = (bot) => (groups.find((x) => x.agents.includes(bot.toLowerCase())) ?? groups.find((x) => x.agents.includes('*')))?.rules.includes('disallow:/');
-  for (const bot of ['Googlebot', 'Googlebot-Image', 'Bingbot', 'DuckDuckBot', 'Applebot', 'OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'LinkedInBot', 'facebookexternalhit', 'Slackbot']) if (blocked(bot)) errors.push(`robots.txt: ${bot} must not be blocked`);
-  for (const bot of ['__usage_ai-training', 'GPTBot', 'ClaudeBot', 'Google-Extended', 'CCBot']) if (!blocked(bot)) errors.push(`robots.txt: ${bot} should be blocked`);
+  for (const bot of ['Googlebot', 'Googlebot-Image', 'Bingbot', 'DuckDuckBot', 'Applebot', 'OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'ChatGPT-User', 'Claude-User', 'Perplexity-User', 'Meta-WebIndexer', 'Amzn-SearchBot', 'MistralAI-Index', 'LinkedInBot', 'facebookexternalhit', 'Slackbot']) if (blocked(bot)) errors.push(`robots.txt: ${bot} must not be blocked`);
+  for (const bot of ['__usage_ai-training', 'GPTBot', 'ClaudeBot', 'CCBot']) if (!blocked(bot)) errors.push(`robots.txt: ${bot} should be blocked`);
   if (!/^Sitemap: https:\/\/\S+\/sitemap\.xml$/m.test(robots) && !/content="noindex, nofollow"/.test(readFileSync(join(root, 'index.html'), 'utf8'))) errors.push('robots.txt: sitemap line is missing');
 }
 
