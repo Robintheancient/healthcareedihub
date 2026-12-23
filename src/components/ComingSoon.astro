@@ -31,6 +31,7 @@ const open = SITE.accountsApi ? available : undefined;
     <h2>{open ? 'Coming next' : 'What to expect'}</h2>
     <ul>{points.map((p) => <li>{p}</li>)}</ul>
     {!open && members && SITE.accountsApi && <MemberItems section={members} />}
+    <slot name="before-signup" />
     <SignupForm interest={interest} sends={sends} label={open ? 'Get an email when a new title is added' : undefined} />
     <slot />
     <h2>{open ? 'More to read free' : 'Meanwhile, start free'}</h2>

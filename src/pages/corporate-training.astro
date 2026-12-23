@@ -15,7 +15,9 @@ import { u } from '../lib/url';
     { text: 'See what the book covers', href: '/book/' },
     { text: 'Start with the free Learn section', href: '/free/' },
   ]}>
-  <h2>Talk to us</h2>
-  <p>Tell us about your team and the transactions you work with. It helps us plan the first sessions.</p>
-  <p><a class="btn primary" href={u('/contact/?topic=corporate-training')}>Talk to us</a></p>
+  <Fragment slot="before-signup">
+    <h2>Planning a team session?</h2>
+    <p>Tell us about your team and the transactions you work with. It helps us plan the first sessions.</p>
+    <p><a class="btn primary" href={u('/contact/?topic=corporate-training')}>Describe your training needs</a></p>
+  </Fragment>
 </ComingSoon>
