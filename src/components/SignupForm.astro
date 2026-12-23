@@ -2,8 +2,9 @@
 // Email sign-up box. Posts straight to Kit (no script, no third-party JS on our pages).
 import { SITE } from '../config';
 import { u } from '../lib/url';
-interface Props { interest: string; label?: string; button?: string; id?: string; dark?: boolean }
-const { interest, label = 'Get an email when it opens', button = 'Notify me', id = 'signup', dark = false } = Astro.props;
+// `sends` finishes the sentence "One email to confirm, then only ...", so each box says exactly what will arrive.
+interface Props { interest: string; sends: string; label?: string; button?: string; id?: string; dark?: boolean }
+const { interest, sends, label = 'Get an email when it opens', button = 'Notify me', id = 'signup', dark = false } = Astro.props;
 const live = SITE.signup.formId !== '';
 const action = live ? `https://app.kit.com/forms/${SITE.signup.formId}/subscriptions` : undefined;
 ---
@@ -15,6 +16,6 @@ const action = live ? `https://app.kit.com/forms/${SITE.signup.formId}/subscript
     <button type="submit" class="btn primary" disabled={!live}>{button}</button>
   </div>
   <p id={`${id}-note`} class="signup-note">{live
-    ? <>One email to confirm, then only updates on this topic. Unsubscribe any time. See the <a href={u('/privacy/#email')}>privacy policy</a>.</>
+    ? <>One email to confirm, then only {sends}. Unsubscribe any time. See the <a href={u('/privacy/#email')}>privacy policy</a>.</>
     : <>Sign-ups open shortly.</>}</p>
 </form>
