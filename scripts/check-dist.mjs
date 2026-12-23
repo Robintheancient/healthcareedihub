@@ -102,6 +102,23 @@ for (const [page, own] of [['edi-file-checker', ['edi-check-core.js', 'edi-check
   }
 }
 
+// robots.txt: AI training crawlers are asked to stay out; search engines, AI search and link previews must stay welcome.
+{
+  const groups = [];
+  let g = null;
+  const robots = readFileSync(join(root, 'robots.txt'), 'utf8');
+  for (const line of robots.split('\n')) {
+    const [, key, value] = line.replace(/#.*/, '').match(/^\s*([\w-]+)\s*:\s*(.*?)\s*$/) || [];
+    if (!key) continue;
+    if (/^user-agent$/i.test(key)) { if (!g || g.rules.length) groups.push(g = { agents: [], rules: [] }); g.agents.push(value.toLowerCase()); }
+    else if (/^(dis)?allow$/i.test(key)) g.rules.push(`${key.toLowerCase()}:${value}`);
+  }
+  const blocked = (bot) => (groups.find((x) => x.agents.includes(bot.toLowerCase())) ?? groups.find((x) => x.agents.includes('*')))?.rules.includes('disallow:/');
+  for (const bot of ['Googlebot', 'Googlebot-Image', 'Bingbot', 'DuckDuckBot', 'Applebot', 'OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'LinkedInBot', 'facebookexternalhit', 'Slackbot']) if (blocked(bot)) errors.push(`robots.txt: ${bot} must not be blocked`);
+  for (const bot of ['__usage_ai-training', 'GPTBot', 'ClaudeBot', 'Google-Extended', 'CCBot']) if (!blocked(bot)) errors.push(`robots.txt: ${bot} should be blocked`);
+  if (!/^Sitemap: https:\/\/\S+\/sitemap\.xml$/m.test(robots) && !/content="noindex, nofollow"/.test(readFileSync(join(root, 'index.html'), 'utf8'))) errors.push('robots.txt: sitemap line is missing');
+}
+
 if (errors.length) {
   console.error(errors.join('\n'));
   process.exit(1);
