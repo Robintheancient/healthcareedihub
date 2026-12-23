@@ -1,0 +1,61 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import { u } from '../../../lib/url';
+import { dollars, end, first, last, payers, share, total, years } from '../../../data/national';
+
+const HIST = 'https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical';
+const pct = (v: number) => `${v.toFixed(1)}%`;
+const of = (key: string, i = end) => share(payers.find((p) => p.key === key)!.values, i);
+const at = (y: number) => `${((y - first) / years.length * 100).toFixed(2)}%`;
+const biggest = Math.max(...payers.map((p) => share(p.values, end)));
+const steps = years.filter((y) => y % 10 === 0 || y === last);
+const data = { first, total, payers: payers.map((p) => p.values) };
+---
+<DataPage path="/research/data/who-pays-for-healthcare/" citation={[HIST]} stats={[
+  [pct(of('private')), `of the bill was paid by private insurance in ${last}`],
+  [pct(of('medicare')), 'was paid by Medicare'],
+  [pct(of('medicaid')), 'was paid by Medicaid'],
+  [pct(of('patients')), `was paid by patients directly, down from ${pct(of('patients', 0))} in ${first}`],
+]}>
+  <article class="dchart" id="payers" aria-labelledby="pay-h">
+    <div class="dc-head">
+      <div><div class="dc-name">U.S. health spending by payer, {first} to {last}</div><h2 id="pay-h">Patients paid {of('patients', 0).toFixed(0)}% of the bill directly in {first} and {of('patients').toFixed(0)}% in {last}</h2></div>
+      <div class="seg" role="group" aria-label="Chart scale" hidden><button type="button" aria-pressed="true">Share of the bill</button><button type="button" aria-pressed="false">Dollars</button></div>
+    </div>
+    <div class="stack" aria-hidden="true">
+      {[0, 25, 50, 75, 100].map((v) => <div class="gl" style={`bottom:${v}%`}><span>{v}%</span></div>)}
+      <div class="cols">{years.map((_, i) => <div class:list={['sc', { on: i === end }]}>{payers.map((p) => <i style={`--c:${p.color};height:${share(p.values, i).toFixed(2)}%`}></i>)}</div>)}</div>
+      <div class="since" style={`left:${at(1966)}`}><span>1966: Medicare and<br />Medicaid begin</span></div>
+    </div>
+    <div class="xax" aria-hidden="true">{[first, 1980, 2000, last].map((y) => <span style={`left:${((y - first + 0.5) / years.length * 100).toFixed(2)}%`}>{y}</span>)}</div>
+    <div class="slide" hidden><label for="pay-year">Slide to pick a year</label><input id="pay-year" type="range" min={first} max={last} step="1" value={last} autocomplete="off" /></div>
+    <div class="pay-now" aria-live="polite">
+      <div class="yr-read"><div class="y" id="pay-y">{last}</div><div class="v" id="pay-t">{dollars(total[end]).replace(' trillion', 'T')}</div><div class="u">total U.S. health spending</div></div>
+      <ul class="pay-list">{payers.map((p) => (
+        <li style={`--c:${p.color}`}><span><i class="swatch"></i>{p.name}</span><em style={`width:${(100 * share(p.values, end) / biggest).toFixed(1)}%`}></em><b>{pct(share(p.values, end))}</b><small>{dollars(p.values[end]).replace(' trillion', 'T').replace(' billion', 'B')}</small></li>
+      ))}</ul>
+    </div>
+    <div class="dsrc">
+      <p><b>Source:</b> CMS Office of the Actuary, <a href={HIST}>National Health Expenditure Accounts</a>, spending by type of service and source of funds. <b>Data:</b> calendar years {first} to {last}. <b>Last updated by CMS:</b> December 16, 2026.</p>
+      <p>Medicare and Medicaid began paying in July 1966, so that year is partial. Not adjusted for inflation.</p>
+    </div>
+    <details class="dtab">
+      <summary>Show the data table</summary>
+      <div class="tw" tabindex="0" role="region" aria-label="Share of U.S. health spending by payer"><table>
+        <thead><tr><th scope="col">Share of the bill (%)</th>{steps.map((y) => <th scope="col">{y}</th>)}</tr></thead>
+        <tbody>{payers.map((p) => <tr><th scope="row">{p.name}</th>{steps.map((y) => <td>{share(p.values, y - first).toFixed(1)}</td>)}</tr>)}
+          <tr><th scope="row">Total spending ($ billions)</th>{steps.map((y) => <td>{(total[y - first] / 1000).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</td>)}</tr></tbody>
+      </table></div>
+    </details>
+  </article>
+
+  <h2>What each payer includes</h2>
+  <dl class="defs">{payers.map((p) => <><dt><i class="swatch" style={`--c:${p.color}`}></i>{p.name}</dt><dd>{p.about}</dd></>)}</dl>
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>This shows who pays the provider, not who bears the cost.</b> Workers and employers fund private insurance through premiums, and taxes fund most of Medicare and Medicaid.</li>
+    <li><b>A smaller out-of-pocket share doesn’t mean smaller bills.</b> Patients paid {dollars(payers[0].values[0])} directly in {first} and {dollars(payers[0].values[end])} in {last}, before adjusting for inflation or population.</li>
+  </ul>
+  <script is:inline type="application/json" id="payers-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script is:inline src={u('/js/data/who-pays.js')} defer></script>
+</DataPage>

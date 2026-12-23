@@ -1,0 +1,21 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import SpendingCharts from '../../../components/SpendingCharts.astro';
+import { measures, states, us } from '../../../data/spending';
+const by = (i: number) => [...states].sort((a, b) => b.values[i] - a.values[i])[0];
+const total = by(0), per = by(1);
+---
+<DataPage path="/research/data/medicaid-spending-by-state/" citation={['https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes']} stats={[
+  [measures[0].show(total.values[0]), `spent in ${total.name}, the most of any state`],
+  [measures[1].show(us.perResident), 'spent per U.S. resident'],
+  [measures[1].show(per.values[1]), `per resident in ${per.name}, the highest`],
+  [measures[2].show(us.federalShare), 'of the bill was paid by the federal government'],
+]}>
+  <SpendingCharts only="medicaid" />
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>Big states spend more in total.</b> Use “Per resident” for a fairer comparison between states of different sizes.</li>
+    <li><b>Per resident is not per member.</b> We divide by everyone who lives in the state. A high figure can mean more people are covered, more is spent on each member, or both.</li>
+    <li><b>The federal share varies by design.</b> States with lower average incomes get a higher federal match, and some groups and services have their own rates.</li>
+  </ul>
+</DataPage>

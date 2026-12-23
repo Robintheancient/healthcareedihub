@@ -1,0 +1,139 @@
+---
+// Medicare by year and Medicaid by state: both on the home page, one each (`only`) on their pages under /research/data/.
+// Everything is drawn here at build time, so the charts and
+// tables show without JavaScript; /js/spending-charts.js then switches on the controls (hidden until it runs).
+import '../styles/spending-charts.css';
+import { band, measures, medicare, rank, smallStates, states, us } from '../data/spending';
+import { u } from '../lib/url';
+
+interface Props { only?: 'medicare' | 'medicaid' }
+const { only } = Astro.props;
+const H = only ? 'h2' : 'h3';
+const Wrap = only ? 'div' : 'section';
+
+const [view] = medicare.views;
+const years = view.values.map((_, i) => medicare.first + i);
+const pct = (v: number, top: number) => `${(100 * v / top).toFixed(2)}%`;
+const at = (y: number) => `${((y - medicare.first + 0.5) / years.length * 100).toFixed(2)}%`;
+const money = (v: number) => `$${v.toLocaleString('en-US')}`;
+const latest = view.values.length - 1;
+const start = ['CA', 'TX'].map((c) => states.find((s) => s.code === c)!);
+const others = [`U.S. figure: ${measures[1].show(us.perResident)}. `, `U.S. figure: ${measures[2].show(us.federalShare)}. The state pays the rest.`];
+const ranks = (i: number) => `${start[0].name} ranks ${rank(start[0].code, i)} of ${states.length}, ${start[1].name} ${rank(start[1].code, i)}.`;
+const notes = [ranks(0), others[0] + ranks(1), others[1]];
+const width = (v: number, i: number) => `${(100 * v / (i === 2 ? 100 : Math.max(start[0].values[i], start[1].values[i]))).toFixed(1)}%`;
+
+// What the script needs, from the same source as the markup.
+const data = {
+  first: medicare.first,
+  views: medicare.views,
+  us: others,
+  measures: measures.map(({ title }) => ({ title })),
+  states: Object.fromEntries(states.map((s) => [s.code, {
+    name: s.name, x: s.x, y: s.y,
+    v: s.values.map((v) => +v.toFixed(3)), t: s.values.map((v, i) => measures[i].show(v)), b: s.values.map(band), r: s.values.map((_, i) => rank(s.code, i)),
+  }])),
+};
+---
+<Wrap class={only ? 'data-one' : 'data-band'} id="data" aria-labelledby={only ? undefined : 'data-h'}>
+  <div class={only ? undefined : 'data-in'}>
+    {!only && <h2 id="data-h">U.S. healthcare by the numbers</h2>}
+    {!only && <p>Official federal figures you can explore. <a href={u('/research/data/')}>See all interactive data</a></p>}
+
+    {only !== 'medicaid' && (
+      <article class="dchart mcare" id="mcare" aria-labelledby="mcare-h">
+        <div class="dc-head">
+          <div><div class="dc-name">Medicare spending by year, {medicare.first} to {medicare.last}</div><H id="mcare-h">{view.title}</H></div>
+          <div class="seg" role="group" aria-label="Medicare measure" hidden>
+            {medicare.views.map((v, i) => <button type="button" data-view={i} aria-pressed={i === 0 ? 'true' : 'false'}>{v.label}</button>)}
+          </div>
+        </div>
+        <div class="yr">
+          <div class="yr-read">
+            <div class="y" id="yr-y">{medicare.last}</div><div class="v" id="yr-v">${(view.values[latest] / 1000).toFixed(2)}T</div><div class="u" id="yr-u">{view.unit}</div>
+            <dl>
+              <div><dt>Change from the year before</dt><dd id="yr-c">+{view.growth[latest]!.toFixed(1)}%</dd></div>
+              <div><dt>Compared with {medicare.first}</dt><dd id="yr-x">{(view.values[latest] / view.values[0]).toFixed(1)} times as much</dd></div>
+            </dl>
+          </div>
+          <div>
+            <div class="plot" aria-hidden="true">
+              {view.grid.map(([v, t]) => <div class="gl" style={`bottom:${pct(v, view.top)}`}><span>{t}</span></div>)}
+              <div class="cols">{view.values.map((v, i) => <div class:list={['col', { on: i === latest, mark: years[i] === 2006 }]}><i style={`height:${pct(v, view.top)}`}></i></div>)}</div>
+              <div class="partd" style={`left:${at(2006)};bottom:calc(${pct(view.values[2006 - medicare.first], view.top)} + 4px)`}>2006: Part D drug<br />coverage begins</div>
+            </div>
+            <div class="xax" aria-hidden="true">{[medicare.first, 1995, 2005, 2015, medicare.last].map((y) => <span style={`left:${at(y)}`}>{y}</span>)}</div>
+            <div class="slide" hidden><label for="mcare-year">Slide to pick a year</label><input id="mcare-year" type="range" min={medicare.first} max={medicare.last} step="1" value={medicare.last} autocomplete="off" /></div>
+          </div>
+        </div>
+        <div class="dsrc">
+          <p><b>Source:</b> CMS Office of the Actuary, <a href="https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical">National Health Expenditure Accounts</a>, Table 21. <b>Data:</b> calendar years {medicare.first} to {medicare.last}. <b>Last updated by CMS:</b> December 16, 2026.</p>
+          <p>All Medicare spending, including Medicare Advantage, Part D and administration. Not adjusted for inflation.</p>
+        </div>
+        <details class="dtab">
+          <summary>Show the data table</summary>
+          <div class="tw" tabindex="0" role="region" aria-label="Medicare spending by year"><table>
+            <thead><tr><th scope="col">Year</th><th scope="col">Total ($ billions)</th><th scope="col">Per enrollee</th></tr></thead>
+            <tbody>{years.map((y, i) => <tr><th scope="row">{y}</th><td>{medicare.views[0].values[i].toLocaleString('en-US', { minimumFractionDigits: 1 })}</td><td>{money(medicare.views[1].values[i])}</td></tr>).reverse()}</tbody>
+          </table></div>
+        </details>
+      </article>
+    )}
+
+    {only !== 'medicare' && (
+      <article class="dchart mcaid" id="mcaid" aria-labelledby="mcaid-h">
+        <div class="dc-head">
+          <div><div class="dc-name">Medicaid spending by state, fiscal year 2025</div><H id="mcaid-h">{measures[0].title}</H></div>
+          <div class="seg" role="group" aria-label="Medicaid measure" hidden>
+            {measures.map((k, i) => <button type="button" data-measure={i} aria-pressed={i === 0 ? 'true' : 'false'}>{k.label}</button>)}
+          </div>
+        </div>
+        <div class="map-grid">
+          <div>
+            <div class="map-box">
+              <svg viewBox="0 0 975 610" role="img" aria-label="Map of the United States shaded by Medicaid spending. The data table below lists every state.">
+                <g class="st">{states.map((s) => <path id={`st-${s.code}`} data-st={s.code} class={`b${band(s.values[0], 0)}`} d={s.d} />)}</g>
+                <g class="rings"><path id="ring-b" class="ring-b" d={start[1].d} /><path id="ring-a" class="ring-a" d={start[0].d} /></g>
+              </svg>
+              <div class="map-tip" hidden><b></b><span></span></div>
+            </div>
+            {measures.map((k, i) => <ul class="scale" data-scale={i} aria-label="Color scale" hidden={i > 0}>{k.bands.map((t, j) => <li><i class={`b${j}`}></i>{t}</li>)}</ul>)}
+            <div class="small-st" hidden><span>Small on the map:</span>{smallStates.map((c) => {
+              const s = states.find((x) => x.code === c)!;
+              return <button type="button" data-st={c} class={`b${band(s.values[0], 0)}`} aria-label={`Compare ${s.name}`}>{c}</button>;
+            })}</div>
+          </div>
+          <div>
+            <p class="pick-hint" hidden>Pick two states here, or click them on the map.</p>
+            <div class="cmp-pick" hidden>
+              {start.map((own, i) => (
+                <div><label for={`pick-${'ab'[i]}`}><i class={`k${'ab'[i]}`}></i>{['First state', 'Second state'][i]}</label>
+                  <select id={`pick-${'ab'[i]}`} autocomplete="off">{states.map((s) => <option value={s.code} selected={s.code === own.code}>{s.name}</option>)}</select></div>
+              ))}
+            </div>
+            <div class="cmp-two" aria-live="polite">
+              {measures.map((k, i) => (
+                <div data-cmp={i}><h4>{k.heading}</h4>
+                  {start.map((s, j) => <div class="r"><em>{s.code}</em><span class={`k${'ab'[j]}`} style={`width:${width(s.values[i], i)}`}></span><b>{k.show(s.values[i])}</b></div>)}
+                  <small>{notes[i]}</small></div>
+              ))}
+            </div>
+          </div>
+        </div>
+        <div class="dsrc">
+          <p><b>Source:</b> CMS, <a href="https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes">Medicaid Financial Management Report</a> (Form CMS-64). <b>Data:</b> federal fiscal year 2025, October 2024 to September 2025. <b>Last updated by CMS:</b> October 26, 2026.</p>
+          <p>Federal and state dollars, for services and administration. Territories and the Children's Health Insurance Program (CHIP) are left out. Per resident is our calculation: spending divided by everyone living in the state, not only Medicaid enrollees, using the <a href="https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html">Census Bureau's July 1, 2025 population estimate</a>.</p>
+        </div>
+        <details class="dtab">
+          <summary>Show the data table</summary>
+          <div class="tw" tabindex="0" role="region" aria-label="Medicaid spending by state"><table>
+            <thead><tr><th scope="col">State</th><th scope="col">Total ($ billions)</th><th scope="col">Per resident</th><th scope="col">Federal share</th></tr></thead>
+            <tbody>{states.map((s) => <tr><th scope="row">{s.name}</th><td>{s.values[0].toFixed(1)}</td><td>{measures[1].show(s.values[1])}</td><td>{measures[2].show(s.values[2])}</td></tr>)}</tbody>
+          </table></div>
+        </details>
+      </article>
+    )}
+  </div>
+  <script is:inline type="application/json" id="spending-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+</Wrap>
+<script is:inline src={u('/js/spending-charts.js')} defer></script>

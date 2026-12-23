@@ -1,4 +1,4 @@
-// EDI file checker, part 1: reads the file and checks its envelopes. Pure functions: text in, findings out.
+// EDI file checker, part 1: reads the file and checks its envelopes. Pure functions: text in, findings out. The file compare tool reads files with it too.
 // No page access, no network, no storage. Tested by scripts/test-edi-checker.mjs.
 (function (root) {
   var ISA_WIDTH = [2, 10, 2, 10, 2, 15, 2, 15, 6, 4, 1, 5, 9, 1, 1, 1];
@@ -37,7 +37,7 @@
   // Splits the text into segments. Each ISA sets its own separators.
   function split(text, issues) {
     var segs = [], pos = 0, d = null, wrapped = 0, empty = 0;
-    function add(raw, line) { segs.push({ raw: raw, els: line || raw.split(d.sep), id: (line || raw.split(d.sep))[0] }); }
+    function add(raw, line) { segs.push({ raw: raw, els: line || raw.split(d.sep), id: (line || raw.split(d.sep))[0], d: d }); }
     while (pos < text.length) {
       while (text[pos] === '\n' || (/\s/.test(text[pos] || '') && !text.slice(pos).trim())) pos++;
       if (pos >= text.length) break;

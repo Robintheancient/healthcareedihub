@@ -28,6 +28,11 @@ npm run build && npm run check:links
 | `scripts/build_codes.py` | Builds the `/free/code-lookup/` tables (`public/data/codes/`, `src/data/code-releases.json`) from the official CMS files. `.github/workflows/code-tables.yml` runs it weekly and opens an issue when CMS posts a new file |
 | `public/data/codes/everyday-terms.json` | Everyday words and the medical wording they search for (ours; add more any time) |
 | `public/js/edi-check-core.js` + `edi-checker.js` | `/free/edi-file-checker/`. Pasted files must never leave the browser: the page uses `privatePage` in Base.astro (no analytics, all connections blocked) and `check-dist.mjs` enforces it. Tests: `npm test` |
+| `public/js/edi-compare-core.js` + `edi-compare.js` | `/free/edi-file-compare/`. Reads files with `edi-check-core.js`, lines the segments up and lists what differs. Same privacy rules and build checks as the file checker |
+| `src/data/federal-spending.json` + `src/data/spending.ts` | Figures behind the home page charts (`SpendingCharts.astro`, `public/js/spending-charts.js`). CMS posts new Medicare figures each December and new Medicaid state figures each year: update the JSON, then the titles and dates. `npm test` checks the totals and titles. `scripts/build_us_map.cjs` redraws the state outlines |
+| `src/data/data-charts.ts` + `src/layouts/DataPage.astro` | The interactive data pages under `/research/data/`: one entry and one page per chart. For a new page, run `npm run build`, then `node scripts/make-og-research.mjs data-<slug>` for its share image. When the data changes, update `years` and `updated` here |
+| `scripts/build_national_spending.py` | Rebuilds `src/data/national-spending.json` (where the dollar goes, who pays) from the CMS file posted each December |
+| `scripts/build_claim_denials.py` | Rebuilds `src/data/claim-denials.json` from the CMS Transparency in Coverage files, posted each fall |
 | `scripts/check-dist.mjs` | CI gate: one H1, title, description, canonical, no editorial tags, no third-party scripts, every internal link and #anchor resolves |
 | `accounts/` | Member accounts service (Google sign-in, member table, private premium files) on AWS. Setup steps in `accounts/README.md` |
 | `scripts/requirements.txt` | Python deps for the local chapter import (`pip install -r scripts/requirements.txt`) |

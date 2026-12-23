@@ -4,6 +4,7 @@ import { createApp } from './app.mjs';
 import { createGoogle } from './google.mjs';
 import { createPremium } from './premium.mjs';
 import { createStore } from './store.mjs';
+import { TERMS_VERSION } from './terms.mjs';
 
 const env = process.env;
 const ssm = new SSMClient({});
@@ -14,7 +15,7 @@ async function getClientSecret() {
 }
 
 export const handler = createApp({
-  config: { siteOrigin: env.SITE_ORIGIN, apiOrigin: env.API_ORIGIN, cookieDomain: env.COOKIE_DOMAIN, termsVersion: env.TERMS_VERSION },
+  config: { siteOrigin: env.SITE_ORIGIN, apiOrigin: env.API_ORIGIN, cookieDomain: env.COOKIE_DOMAIN, termsVersion: TERMS_VERSION },
   store: createStore({ membersTable: env.MEMBERS_TABLE, sessionsTable: env.SESSIONS_TABLE }),
   google: createGoogle({ clientId: env.GOOGLE_CLIENT_ID, getClientSecret }),
   premium: createPremium({ bucket: env.PREMIUM_BUCKET }),

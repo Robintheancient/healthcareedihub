@@ -2,6 +2,7 @@
 import Base from '../layouts/Base.astro';
 import HeroArt from '../components/HeroArt.astro';
 import HubIcon from '../components/HubIcon.astro';
+import SpendingCharts from '../components/SpendingCharts.astro';
 import SignupForm from '../components/SignupForm.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
@@ -13,7 +14,7 @@ const ld = [{
 }];
 const tiles = [
   { icon: 'free', title: 'Research', href: '/research/', text: 'Free articles on U.S. healthcare EDI, operations and the revenue cycle.', link: 'Browse research' },
-  { icon: 'tools', title: 'Tools', href: '/tools/', text: 'Free code lookup and EDI file checker that run in your browser.', link: 'Open the tools' },
+  { icon: 'tools', title: 'Tools', href: '/tools/', text: 'Free code lookup, EDI file checker and EDI file compare that run in your browser.', link: 'Open the tools' },
   { icon: 'library', title: 'Premium Library', href: '/library/', text: 'In-depth field guides, lab packs and test scenarios for practitioners.', link: "See what's inside", soon: SITE.accountsApi === '' },
   { icon: 'book', title: 'The book', href: '/book/', text: 'The complete guide to healthcare EDI, from enrollment to payment.', link: 'Learn about the book' },
 ] as const;
@@ -45,20 +46,11 @@ const tiles = [
       ))}
     </ul>
 
-    <h2>Built for two kinds of reader</h2>
-    <div class="cards">
-      <div class="card a">
-        <span class="tag a">Operations</span>
-        <h3>Understand the business</h3>
-        <p>For nurses, billers, claims staff, analysts and anyone new: who does what, which dates matter, and why a claim stops.</p>
-      </div>
-      <div class="card b">
-        <span class="tag b">X12 &amp; troubleshooting</span>
-        <h3>Understand the transaction</h3>
-        <p>For EDI analysts, QA and UAT testers and IT staff: the files, the acknowledgments and how to troubleshoot them.</p>
-      </div>
-    </div>
+  </div>
 
+  <SpendingCharts />
+
+  <div class="page wide">
     <section class="signup-band" aria-labelledby="updates-h">
       <div>
         <h2 id="updates-h">Get the updates</h2>

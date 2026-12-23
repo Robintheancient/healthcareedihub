@@ -1,0 +1,17 @@
+---
+import Base from '../../../layouts/Base.astro';
+import DataTiles from '../../../components/DataTiles.astro';
+import '../../../styles/data-pages.css';
+import { SITE } from '../../../config';
+import { dataCharts } from '../../../data/data-charts';
+import { u } from '../../../lib/url';
+---
+<Base title="Interactive U.S. Healthcare Data" author={SITE.researchByline} description="Free interactive charts on U.S. healthcare: where each dollar goes, who pays, Medicare by year and Medicaid by state. Official federal data, sources shown."
+  crumbs={[{ name: 'Research', path: '/research/' }, { name: 'Interactive data', path: '/research/data/' }]}>
+  <div class="page wide">
+    <div class="kicker">Research</div>
+    <h1>Interactive data</h1>
+    <p class="lede">Official federal figures on U.S. healthcare that you can explore, filter and share. For written analysis, see the <a href={`${u('/research/')}#articles`}>research articles</a>.</p>
+    <DataTiles charts={dataCharts} />
+  </div>
+</Base>

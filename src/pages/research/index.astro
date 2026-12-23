@@ -3,18 +3,26 @@ import Base from '../../layouts/Base.astro';
 import SignupForm from '../../components/SignupForm.astro';
 import { u } from '../../lib/url';
 import { SITE } from '../../config';
+import DataTiles from '../../components/DataTiles.astro';
+import '../../styles/data-pages.css';
 import { articles } from '../../data/research';
+import { dataCharts } from '../../data/data-charts';
 ---
-<Base title="Healthcare EDI & Payer Research" author={SITE.researchByline} description="Free articles on U.S. healthcare EDI and payer operations: transaction trends, automation economics and rule changes, checked against primary sources." crumbs={[{ name: 'Research', path: '/research/' }]}>
+<Base title="Healthcare EDI & Payer Research" author={SITE.researchByline} description="Free research on U.S. healthcare and payer operations: articles checked against primary sources, and interactive charts built on official federal data." crumbs={[{ name: 'Research', path: '/research/' }]}>
   <div class="page wide">
-    <div class="kicker">Free articles</div>
+    <div class="kicker">Free articles and data</div>
     <h1>Research</h1>
     <p class="lede">Free, dated analysis of what is changing in payer EDI and why it matters to the people who run it. Every number links to its primary source.</p>
+    <h2 id="data">Interactive data</h2>
+    <p>Charts you can explore, filter and share.</p>
+    <DataTiles charts={dataCharts.slice(0, 3)} level={3} />
+    <p><a href={u('/research/data/')}>See all {dataCharts.length} interactive charts <span aria-hidden="true">→</span></a></p>
+    <h2 id="articles">Articles</h2>
     <ul class="article-list">
       {articles.map((a) => (
         <li>
           <div class="kicker">{a.kicker} · <time datetime={a.date}>{a.dateLabel}</time></div>
-          <h2><a href={u(a.path)}>{a.title}</a></h2>
+          <h3><a href={u(a.path)}>{a.title}</a></h3>
           <p>{a.blurb}</p>
           <a href={u(a.path)}>Read the article <span aria-hidden="true">→</span></a>
         </li>

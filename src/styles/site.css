@@ -478,7 +478,7 @@ a.hub-link:hover span { transform: translateX(3px); }
 .sources ol { padding-left: 22px; } .sources li { margin: 6px 0; font-size: 15.5px; overflow-wrap: anywhere; }
 .article-list { list-style: none; padding: 0; }
 .article-list li { border-top: 1px solid var(--line); padding: 18px 0; }
-.article-list h2 { font-size: 23px; margin: 6px 0 6px; }
+.article-list :is(h2, h3) { font-size: 23px; margin: 6px 0 6px; }
 @media (max-width: 560px) {
   .hbars li { grid-template-columns: 1fr auto; grid-template-areas: "l v" "t t"; row-gap: 3px; padding: 6px 0; }
   .hb-label { grid-area: l; } .hb-val { grid-area: v; } .hb-track { grid-area: t; }
@@ -768,3 +768,43 @@ ol.code-results summary:hover { background: #f4f6f8; }
 .edi-scope li::before { content: "✓"; position: absolute; left: 0; font-weight: 700; color: var(--ok); }
 .edi-scope .no li::before { content: "✕"; color: var(--bad); }
 @media (max-width: 600px) { .edi-scope { grid-template-columns: 1fr; } }
+
+/* EDI file compare (/free/edi-file-compare/), on top of the file checker styles above */
+.page > .cmp-form { max-width: 1100px; }
+.cmp-boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.cmp-boxes > div { min-width: 0; }
+.cmp-hint { font: 400 14px var(--font-body, inherit); color: var(--soft); }
+.cmp-info { font-size: 14.5px; color: var(--soft); }
+.cmp-check { display: flex; gap: 10px; align-items: flex-start; margin: 14px 0 4px; font-size: 15.5px; line-height: 1.4; cursor: pointer; }
+.cmp-check input { flex: none; width: 18px; height: 18px; margin: 2px 0 0; accent-color: var(--a); }
+.cmp-notes { margin: 12px 0 0; padding-left: 20px; font-size: 15.5px; }
+.cmp-notes[hidden], .cmp-more[hidden], #cmp-list[hidden], #cmp-title[hidden] { display: none; }
+.page h3.cmp-place { margin: 20px 0 6px; font: 700 15px var(--font-head); overflow-wrap: anywhere; }
+.cmp-rows { list-style: none; margin: 0; padding: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.cmp-row { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); margin: 0; }
+.cmp-row:first-child { border-top: 0; }
+.cmp-what { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 8px 12px; font-size: 15px; }
+.cmp-what .edi-sev { margin: 0; background: var(--warn); }
+.cmp-diff { font-family: var(--font-mono); font-size: 14px; overflow-wrap: anywhere; white-space: pre-wrap; }
+.cmp-diff b { color: var(--navy); } .cmp-to { font-weight: 700; }
+.cmp-row.is-change { box-shadow: inset 4px 0 0 var(--warn); background: #fbf7ef; }
+.cmp-row.is-a { box-shadow: inset 4px 0 0 var(--bad); background: #fbf1f1; } .is-a .edi-sev { background: var(--bad); }
+.cmp-row.is-b { box-shadow: inset 4px 0 0 var(--ok); background: #f1f7f3; } .is-b .edi-sev { background: var(--ok); }
+.cmp-cell { display: flex; gap: 10px; min-width: 0; padding: 4px 12px; font: 13.5px/1.6 var(--font-mono); }
+.cmp-cell + .cmp-cell { border-left: 1px solid var(--line); }
+.cmp-cell.is-none { color: var(--soft); font-family: inherit; }
+.cmp-no { flex: none; min-width: 2.2em; text-align: right; color: var(--soft); font-size: 12px; line-height: 1.8; user-select: none; }
+.cmp-cell code { font: inherit; padding: 0; background: none; border: 0; white-space: pre-wrap; overflow-wrap: anywhere; min-width: 0; }
+.cmp-cell code b { color: var(--a); }
+.cmp-cell mark { background: #f1d9a6; color: inherit; font-weight: 700; border-radius: 3px; padding: 0 2px; }
+.cmp-same { margin: 10px 0; }
+.cmp-same summary { cursor: pointer; font-size: 14.5px; color: var(--soft); padding: 6px 0; }
+.cmp-more { cursor: pointer; background: #fff; margin-top: 16px; }
+@media (max-width: 700px) {
+  .cmp-boxes, .cmp-row { grid-template-columns: 1fr; }
+  .cmp-cell + .cmp-cell { border-left: 0; }
+  .cmp-cell::before { flex: none; font-weight: 700; color: var(--soft); content: "A"; }
+  .cmp-cell + .cmp-cell::before { content: "B"; }
+  .cmp-row:not([class*="is-"]) .cmp-cell + .cmp-cell { display: none; }
+  .cmp-row:not([class*="is-"]) .cmp-cell::before { content: ""; }
+}

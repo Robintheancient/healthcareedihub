@@ -30,7 +30,8 @@ export const SITE = {
   // Google Analytics 4 measurement ID ('' turns analytics off site-wide).
   gaId: 'G-K5Q6R3XDTB',
   privacyUpdated: '2026-12-22',
-  termsUpdated: '2026-12-22',
+  // Also change TERMS_VERSION in accounts/src/terms.mjs to the same date (check-dist fails if they differ).
+  termsUpdated: '2026-12-23',
   // Email sign-ups (Kit free plan). Paste the form's number from Kit, e.g. '1234567'.
   // While empty, sign-up boxes show but the button is off with "opens soon".
   signup: { provider: 'Kit', formId: '10334928' },

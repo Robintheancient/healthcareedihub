@@ -155,7 +155,6 @@ Resources:
           MEMBERS_TABLE: !Ref MembersTable
           SESSIONS_TABLE: !Ref SessionsTable
           PREMIUM_BUCKET: !Ref PremiumBucket
-          TERMS_VERSION: "2026-12-22"
       Code:   # placeholder until the first GitHub Actions deploy
         ZipFile: "exports.handler = async () => ({ statusCode: 503, body: 'Not deployed yet' });"
 
