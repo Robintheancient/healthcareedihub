@@ -478,7 +478,7 @@ a.hub-link:hover span { transform: translateX(3px); }
 .sources ol { padding-left: 22px; } .sources li { margin: 6px 0; font-size: 15.5px; overflow-wrap: anywhere; }
 .article-list { list-style: none; padding: 0; }
 .article-list li { border-top: 1px solid var(--line); padding: 18px 0; }
-.article-list h2 { font-size: 23px; margin: 6px 0 6px; }
+.article-list :is(h2, h3) { font-size: 23px; margin: 6px 0 6px; }
 @media (max-width: 560px) {
   .hbars li { grid-template-columns: 1fr auto; grid-template-areas: "l v" "t t"; row-gap: 3px; padding: 6px 0; }
   .hb-label { grid-area: l; } .hb-val { grid-area: v; } .hb-track { grid-area: t; }

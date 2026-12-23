@@ -1,7 +1,9 @@
 // Builds one 1200x630 social card per research article: public/og/research/<slug>.png
 // Title from src/data/research.ts; the three figures come from the article's first stat row (or tiles row),
 // so the card can only show numbers the article already states.
-// Run locally (needs Playwright): node scripts/make-og-research.mjs
+// Interactive data pages (src/data/data-charts.ts) work the same way, but their figures are worked out at build time,
+// so they are read from dist/: run `npm run build` first. Their cards are public/og/research/data-<slug>.png.
+// Run locally (needs Playwright): node scripts/make-og-research.mjs [part of a slug, to make only those]
 import { readFileSync, writeFileSync } from 'node:fs';
 import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
@@ -9,15 +11,19 @@ let pw; try { pw = require('playwright'); } catch { pw = require('/opt/node22/li
 
 const data = readFileSync('src/data/research.ts', 'utf8');
 const items = [...data.matchAll(/path: '\/research\/([^']+)\/',\s*title: '([^']+)',\s*kicker: '([^']+)'/g)]
-  .map(([, slug, title, kicker]) => ({ slug, title, kicker }));
+  .map(([, slug, title, kicker]) => ({ slug, title, kicker, file: `src/pages/research/${slug}.astro` }));
+const charts = readFileSync('src/data/data-charts.ts', 'utf8');
+for (const [, slug, title] of charts.matchAll(/path: '\/research\/data\/([^']+)\/'[\s\S]*?name: '([^']+)'/g))
+  items.push({ slug: `data-${slug}`, title, kicker: 'Interactive data', file: `dist/research/data/${slug}/index.html` });
+const only = process.argv[2] ?? '';
 const logo = readFileSync('public/favicon.svg', 'utf8');
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 const strip = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&nbsp;/g, ' ').trim();
 
 const browser = await pw.chromium.launch();
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
-for (const it of items) {
-  const src = readFileSync(`src/pages/research/${it.slug}.astro`, 'utf8');
+for (const it of items.filter((x) => x.slug.includes(only))) {
+  const src = readFileSync(it.file, 'utf8');
   const row = src.match(/<ul class="(?:stat-row|tiles)"[\s\S]*?<\/ul>/);
   const stats = row ? [...row[0].matchAll(/<b>([\s\S]*?)<\/b>\s*<span>([\s\S]*?)<\/span>/g)].slice(0, 3).map(([, b, s]) => [strip(b), strip(s)]) : [];
   const size = it.title.length > 80 ? 46 : it.title.length > 60 ? 52 : 58;

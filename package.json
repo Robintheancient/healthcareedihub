@@ -11,7 +11,7 @@
     "build": "astro build && pagefind --site dist",
     "preview": "astro preview",
     "check:links": "node scripts/check-dist.mjs",
-    "test": "node --test scripts/test-edi-checker.mjs scripts/test-edi-compare.mjs scripts/test-spending-data.mjs"
+    "test": "node --test scripts/test-edi-checker.mjs scripts/test-edi-compare.mjs scripts/test-spending-data.mjs scripts/test-research-data.mjs"
   },
   "dependencies": {
     "astro": "7.5.0"

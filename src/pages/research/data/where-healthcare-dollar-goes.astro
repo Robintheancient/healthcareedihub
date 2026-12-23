@@ -1,0 +1,69 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import { u } from '../../../lib/url';
+import { dollars, end, families, first, groups, last, paidByNames, share, total, years } from '../../../data/national';
+
+const HIST = 'https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical';
+const cents = (v: number) => `${v < 0.95 ? v.toFixed(1) : Math.round(v)}¢`;
+const now = groups.map((g) => share(g.values, end));
+const top = Math.max(...now);
+const one = groups[0];
+const growth = (v: number[], i: number) => 100 * (v[i] / v[i - 1] - 1);
+const by = (key: string) => share(groups.find((g) => g.key === key)!.values, end);
+const steps = years.filter((y) => y % 10 === 0 || y === last);
+const data = { first, total, groups: groups.map((g) => ({ name: g.name, about: g.about, v: g.values, p: g.paidBy })) };
+---
+<DataPage path="/research/data/where-healthcare-dollar-goes/" citation={[HIST]} stats={[
+  [cents(by('hospital')), `of each dollar goes to hospitals (${last})`],
+  [cents(by('physician')), 'goes to doctors and clinics'],
+  [cents(by('drugs')), 'goes to retail prescription drugs'],
+  [cents(by('admin')), 'goes to running insurance and public programs'],
+]}>
+  <article class="dchart" id="dollar" aria-labelledby="dol-h">
+    <div class="dc-head"><div><div class="dc-name">U.S. health spending by type, {first} to {last}</div><h2 id="dol-h">{one.name}: {cents(now[0])} of every healthcare dollar in {last}</h2></div></div>
+    <div class="slide" hidden><label for="dol-year">Year</label><output for="dol-year" id="dol-out">{last}</output><input id="dol-year" type="range" min={first} max={last} step="1" value={last} autocomplete="off" /></div>
+    <div class="strip" aria-hidden="true">{groups.map((g, i) => <i class:list={[{ on: i === 0 }]} style={`--c:${g.color};flex:${now[i].toFixed(2)} 1 0`}></i>)}</div>
+    <ul class="fam">{families.map((f) => <li><span class="swatch" style={`--c:${f.color}`}></span>{f.name}</li>)}</ul>
+    <div class="dol">
+      <ul class="dol-list">{groups.map((g, i) => (
+        <li><button type="button" aria-pressed={i === 0 ? 'true' : 'false'} style={`--c:${g.color}`}><span>{g.name}</span><i style={`width:${(100 * now[i] / top).toFixed(1)}%`}></i><b>{cents(now[i])}</b></button></li>
+      ))}</ul>
+      <div class="dol-one" aria-live="polite">
+        <div class="yr-read">
+          <div class="y" id="dol-n">{one.name}</div><div class="v" id="dol-v">{cents(now[0])}</div><div class="u">of each healthcare dollar</div>
+          <dl>
+            <div><dt>Total spent</dt><dd id="dol-t">{dollars(one.values[end])}</dd></div>
+            <div><dt>Change from the year before</dt><dd id="dol-c">+{growth(one.values, end).toFixed(1)}%</dd></div>
+          </dl>
+        </div>
+        <p class="about" id="dol-a">{one.about}</p>
+        <div id="dol-p"><h3>Who pays for it</h3>
+          <div class="pbars">{paidByNames.map((n, k) => { const v = 100 * one.paidBy![k][end] / one.values[end]; return <div style="--c:#5b7f9f"><span>{n}</span><i style={`width:${v.toFixed(1)}%`}></i><b>{v.toFixed(0)}%</b></div>; })}</div>
+        </div>
+        <p class="about" id="dol-np" hidden>CMS doesn’t split this part by payer.</p>
+      </div>
+    </div>
+    <div class="dsrc">
+      <p><b>Source:</b> CMS Office of the Actuary, <a href={HIST}>National Health Expenditure Accounts</a>, spending by type of service and source of funds. <b>Data:</b> calendar years {first} to {last}. <b>Last updated by CMS:</b> December 16, 2026.</p>
+      <p>The ten groups are ours: we combined some smaller CMS categories, and they add up to the CMS total. Cents are rounded, so they may not add to 100. Not adjusted for inflation.</p>
+    </div>
+    <details class="dtab">
+      <summary>Show the data table</summary>
+      <div class="tw" tabindex="0" role="region" aria-label="Cents of each healthcare dollar by type"><table>
+        <thead><tr><th scope="col">Cents of each dollar</th>{steps.map((y) => <th scope="col">{y}</th>)}</tr></thead>
+        <tbody>{groups.map((g) => <tr><th scope="row">{g.name}</th>{steps.map((y) => <td>{share(g.values, y - first).toFixed(1)}</td>)}</tr>)}
+          <tr><th scope="row">Total spending ($ billions)</th>{steps.map((y) => <td>{(total[y - first] / 1000).toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}</td>)}</tr></tbody>
+      </table></div>
+    </details>
+  </article>
+
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>Drugs are bigger than they look.</b> Only pharmacy and mail-order prescriptions count here. Drugs given in a hospital or a doctor’s office are inside those two groups.</li>
+    <li><b>Administration isn’t all paperwork.</b> CMS counts the part of premiums that insurers don’t pay out in benefits, so it also holds taxes and profit. Providers’ own billing costs are inside the hospital and doctor groups.</li>
+    <li><b>A falling share can still mean rising spending.</b> Total U.S. health spending has gone up every year since {first}.</li>
+  </ul>
+  <p>For the story behind the recent growth, read <a href={u('/research/us-healthcare-spending-2024/')}>our article on 2024 health spending</a>.</p>
+  <script is:inline type="application/json" id="dollar-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script is:inline src={u('/js/data/healthcare-dollar.js')} defer></script>
+</DataPage>
