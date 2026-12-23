@@ -8,6 +8,7 @@ export interface Next { text: string; href: string; why: string }
 const n = (text: string, href: string, why: string): Next => ({ text, href, why });
 const quiz = n('Take the quiz', '/free/quiz/', 'See what stuck. Every answer is explained.');
 const books = n('Troubleshooting playbooks', '/playbooks/', 'Start from the problem you can see.');
+const exercise = n('Find and fix a claim file', '/free/edi-file-exercise/', 'Practice with the checker and the compare on one sample.');
 const checker = n('EDI file checker', '/free/edi-file-checker/', 'Find wrong counts and totals in a test file.');
 const tx = (slug: string): Next => { const t = transactions.find((x) => x.slug === slug)!; return n(`The ${t.num} explained`, `/transactions/${slug}/`, t.question); };
 
@@ -26,8 +27,9 @@ const rules: [string, Next[]][] = [
   ['/free/quiz/', [books, n('Transactions, one by one', '/transactions/', 'Brush up on the files you missed.')]],
   ['/free/videos/', [quiz, tx('837')]],
   ['/free/code-lookup/', [checker, tx('837')]],
-  ['/free/edi-file-checker/', [n('EDI file compare', '/free/edi-file-compare/', 'See what changed between two test files.'), books]],
-  ['/free/edi-file-compare/', [checker, books]],
+  ['/free/edi-file-checker/', [n('EDI file compare', '/free/edi-file-compare/', 'See what changed between two test files.'), exercise]],
+  ['/free/edi-file-compare/', [checker, exercise]],
+  ['/free/edi-file-exercise/', [n('Trace a rejected claim', '/playbooks/277ca-rejected-member-not-found/', 'What to do when the 277CA says no.'), quiz]],
   ['/tools/', [books, n('Transactions, one by one', '/transactions/', 'Know what the file should say before you check it.')]],
   ['/research/medicare-payment-integrity/', [n('Explore the chart', '/research/data/improper-medicare-payments/', 'Improper Medicare payments by year and cause.'), n('One Case, $650 Million', '/research/medicaid-fraud-control-units/', 'What is behind Medicaid fraud recoveries.')]],
   ['/research/us-healthcare-spending-2025/', [n('Who pays for healthcare', '/research/data/who-pays-for-healthcare/', 'Watch the bill move since 1960.'), n('The year before', '/research/us-healthcare-spending-2024/', 'Where the extra $397 billion went in 2024.')]],
