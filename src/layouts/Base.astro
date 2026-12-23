@@ -106,7 +106,7 @@ const csp = privatePage ? [
   <title>{fullTitle}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
-  {(SITE.noindex || noindex) && <meta name="robots" content="noindex, nofollow" />}
+  <meta name="robots" content={SITE.noindex || noindex ? 'noindex, nofollow' : 'max-image-preview:large'} />
   <meta name="author" content={author} />
   <meta name="theme-color" content="#0c1b2a" />
   {SITE.gaId && !privatePage && <script is:inline src={u('/js/ga.js')} data-ga-id={SITE.gaId} async></script>}

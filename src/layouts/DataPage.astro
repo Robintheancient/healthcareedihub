@@ -15,11 +15,17 @@ const c = dataCharts.find((x) => x.path === path)!;
 const related = c.related.map((s) => dataCharts.find((x) => x.path === `/research/data/${s}/`)!);
 const url = new URL(u(path), Astro.site).href;
 const og = `/og/research/data-${path.split('/').at(-2)}.png`;
+const team = { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href };
 const ld = [{
   '@context': 'https://schema.org', '@type': 'WebPage', name: c.name, description: c.description, url, inLanguage: 'en-US',
   image: new URL(u(og), Astro.site).href, citation,
-  author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
-  publisher: { '@type': 'Organization', name: SITE.owner },
+  author: team, publisher: { '@type': 'Organization', name: SITE.owner }, mainEntity: { '@id': `${url}#dataset` },
+}, {
+  // For Google Dataset Search. isBasedOn = the agency files these tables were built from. Add `distribution` only if the page gets a file to download.
+  '@context': 'https://schema.org', '@type': 'Dataset', '@id': `${url}#dataset`, name: c.dataset.name, description: c.description, url, inLanguage: 'en-US',
+  creator: team, isBasedOn: citation, isAccessibleForFree: true, license: new URL(u('/terms/'), Astro.site).href,
+  temporalCoverage: c.dataset.covers, spatialCoverage: 'United States', variableMeasured: c.dataset.measures,
+  includedInDataCatalog: { '@type': 'DataCatalog', name: 'HealthcareEDIHub interactive data', url: new URL(u('/research/data/'), Astro.site).href },
 }];
 ---
 <Base title={c.tag} description={c.description} author={SITE.researchByline} jsonLd={ld} ogTitle={c.name} ogImage={og} ogImageAlt={`Chart card: ${c.name}`}

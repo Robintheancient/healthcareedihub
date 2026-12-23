@@ -7,6 +7,8 @@ import { SITE } from '../../config';
 const pageUrl = new URL(u('/free/edi-file-compare/'), Astro.site).href;
 const ld = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'EDI file compare', url: pageUrl,
+  description: 'Paste two X12 files, such as before and after a fix, to see which segments and elements changed. The files stay in your browser.',
+  featureList: ['Elements with a different value', 'Segments that are only in one file', 'The claim or member each change is in'],
   applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
   isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   publisher: { '@type': 'Organization', name: SITE.owner },

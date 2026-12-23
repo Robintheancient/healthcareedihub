@@ -7,6 +7,8 @@ import { SITE } from '../../config';
 const pageUrl = new URL(u('/free/edi-file-checker/'), Astro.site).href;
 const ld = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'EDI file checker', url: pageUrl,
+  description: 'Paste an X12 file to see it one segment per line, with wrong counts, control numbers that do not match and claim totals that do not add up pointed out. The file stays in your browser.',
+  featureList: ['Segment and group counts', 'Control numbers and envelopes', '837: claim total against line charges', '835: billed, adjusted and paid amounts'],
   applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
   isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   publisher: { '@type': 'Organization', name: SITE.owner },
