@@ -20,11 +20,6 @@ const ld = [{
     <p class="lede">Paste an X12 file to see it one segment per line, with wrong counts, control numbers that don't match and claim totals that don't add up pointed out.</p>
 
     <div class="notice warn" id="edi-rule"><b>Use test data only.</b> Don't paste real patient, member or claim data, even though this page keeps the file on your device.</div>
-    <ul class="edi-promise">
-      <li><b>Not sent.</b> The check runs in your browser, and this page is blocked from sending data.</li>
-      <li><b>Not saved.</b> The file is gone when you press Clear or leave the page.</li>
-      <li><b>Not tracked.</b> Google Analytics is not loaded on this page.</li>
-    </ul>
 
     <div class="edi-scope" id="edi-scope">
       <p class="lead"><b>This is a quick first check. It won't catch everything.</b> A file can pass here and still be rejected by a payer.</p>
@@ -86,6 +81,7 @@ const ld = [{
 
     <h2>How your file stays private</h2>
     <ul>
+      <li><b>Not sent, saved or tracked.</b> The check runs in your browser, and this page is blocked from sending data. The file is gone when you press Clear or leave the page. Google Analytics is not loaded here.</li>
       <li><b>You can test it.</b> Load this page, turn off your internet connection, then check a file. It still works.</li>
       <li><b>What we can't control:</b> browser extensions, clipboard history and screen-sharing tools on your device can still see what you paste. That is one more reason to use test data.</li>
       <li><b>Your employer's rules still apply.</b> Many companies don't allow work files in outside websites, even ones that send nothing.</li>
