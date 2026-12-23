@@ -808,3 +808,6 @@ ol.code-results summary:hover { background: #f4f6f8; }
   .cmp-row:not([class*="is-"]) .cmp-cell + .cmp-cell { display: none; }
   .cmp-row:not([class*="is-"]) .cmp-cell::before { content: ""; }
 }
+/* Home sign-up band: half the old gaps above (after the data band) and below (before the footer). */
+.page:has(> .signup-band:last-child) { padding-top: 0; padding-bottom: 28px; }
+.page > .signup-band:last-child { margin: 36px 0 0; }

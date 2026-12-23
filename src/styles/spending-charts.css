@@ -97,3 +97,5 @@
 }
 @media (prefers-reduced-motion: no-preference) { .col i { transition: height .25s, background-color .12s; } .cmp-two .r span { transition: width .25s; } .map-box path { transition: fill .2s; } }
 .pick-hint { margin: 0 0 10px; font-size: 15px; line-height: 1.4; color: var(--soft); }
+/* Tighter bottom of the home page (Mohan, 2026-12-23): about half the old gaps. */
+.data-in { padding-bottom: 12px; }
