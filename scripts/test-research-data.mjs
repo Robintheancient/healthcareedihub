@@ -21,6 +21,14 @@ test('national spending: the parts add up to the total, every year', () => {
   });
 });
 
+test('claim denials: states without current figures are the ones CMS lists as running their own marketplace', () => {
+  // https://www.cms.gov/cciio/resources/fact-sheets-and-faqs/state-marketplaces, plan year 2027, updated November 6, 2026
+  const own = 'CA CO CT DC GA ID IL KY ME MD MA MN NV NJ NM NY OR PA RI VT VA WA'.split(' ');
+  const states = JSON.parse(file('src/data/federal-spending.json')).medicaid.states.map((s) => s[0]);
+  const end = denials.years.length - 1, now = new Set(denials.insurers.filter((r) => r[2][end]).map((r) => r[0]));
+  assert.deepEqual(states.filter((s) => !now.has(s)).sort(), own.sort());
+});
+
 test('claim denials: every row is usable and matches the published 2024 totals', () => {
   const end = denials.years.length - 1;
   for (const [st, name, v] of denials.insurers) {

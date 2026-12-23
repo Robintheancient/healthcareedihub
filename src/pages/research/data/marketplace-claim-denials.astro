@@ -16,6 +16,10 @@ const total = years.map((_, y) => sum(insurers.map((i) => i[2][y])));
 const codes = [...new Set(insurers.map((i) => i[0]))].sort((a, b) => names[a].localeCompare(names[b]));
 const states = codes.map((code) => ({ code, name: names[code], v: years.map((_, y) => sum(insurers.filter((i) => i[0] === code).map((i) => i[2][y]))) }));
 const now = states.filter((s) => s.v[end][0]).sort((a, b) => rate(b.v[end]) - rate(a.v[end]));
+// States with no figures at all, then those whose figures stop early. All run their own marketplace: scripts/test-research-data.mjs checks both against CMS's list.
+const list = (a: string[]) => `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`;
+const missing = medicaid.states.filter((s) => !codes.includes(s[0] as string)).map((s) => s[1] as string).sort();
+const stopped = states.filter((s) => !s.v[end][0]).map((s) => `${years[s.v.findLastIndex((v) => v[0])]} for ${s.name}`);
 const latest = insurers.filter((i) => i[2][end]).map((i) => ({ state: i[0], name: i[1], v: i[2][end]! })).sort((a, b) => rate(b.v) - rate(a.v));
 const pct = (v: number) => `${v.toFixed(1)}%`;
 const mil = (v: number) => `${(v / 1e6).toFixed(1)} million`;
@@ -41,6 +45,7 @@ const data = { years, insurers, names: Object.fromEntries(codes.map((c) => [c, n
       <div><label for="den-state">State</label><select id="den-state" autocomplete="off"><option value="">All HealthCare.gov states</option>{states.map((s) => <option value={s.code}>{s.name}</option>)}</select></div>
       <div><label for="den-find">Find an insurer</label><input id="den-find" type="search" placeholder="Try Oscar or Blue Cross" autocomplete="off" /></div>
     </div>
+    <p class="den-miss"><b>Don’t see your state?</b> It runs its own marketplace, so its claims aren’t in this federal data: {list(missing)}. The figures stop after {list(stopped)}, because those states moved to their own marketplaces.</p>
     <div class="den">
       <div class="yr-read" aria-live="polite">
         <div class="y" id="den-w">All HealthCare.gov states, {last}</div><div class="v" id="den-v">{pct(rate(total[end]))}</div><div class="u" id="den-u">of in-network claims denied</div>
