@@ -68,6 +68,12 @@ const ld = [{
     <h2 id="mixups">Easy to mix up</h2>
     <dl class="tx-mix">{t.mixups.map(([q, a]) => <div><dt>{q}</dt><dd>{a}</dd></div>)}</dl>
 
+    <div class="tx-check">
+      <h2 id="check">Quick check</h2>
+      <p>{t.check.q}</p>
+      <details class="answer"><summary>Show the answer</summary><p>{t.check.a}</p></details>
+    </div>
+
     <h2 id="fix">Fix a problem</h2>
     <ul class="tx-links">
       {books.map((b) => <li><a href={u(b.path)}>{b.title}</a><span>{b.blurb}</span></li>)}
