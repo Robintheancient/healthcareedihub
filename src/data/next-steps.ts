@@ -29,6 +29,7 @@ const rules: [string, Next[]][] = [
   ['/free/edi-file-compare/', [checker, books]],
   ['/tools/', [books, n('Transactions, one by one', '/transactions/', 'Know what the file should say before you check it.')]],
   ['/research/medicare-payment-integrity/', [n('Explore the chart', '/research/data/improper-medicare-payments/', 'Improper Medicare payments by year and cause.'), n('One Case, $650 Million', '/research/medicaid-fraud-control-units/', 'What is behind Medicaid fraud recoveries.')]],
+  ['/research/us-healthcare-spending-2025/', [n('Who pays for healthcare', '/research/data/who-pays-for-healthcare/', 'Watch the bill move since 1960.'), n('The year before', '/research/us-healthcare-spending-2024/', 'Where the extra $397 billion went in 2024.')]],
   ['/research/us-healthcare-spending-2024/', [n('Explore the chart', '/research/data/where-healthcare-dollar-goes/', 'Where each healthcare dollar goes.'), n('Who pays for healthcare', '/research/data/who-pays-for-healthcare/', 'Watch the bill move since 1960.')]],
   ['/research/medicare-advantage-prior-authorization-paradox/', [n('Explore the chart', '/research/data/medicare-advantage-by-state/', 'Medicare Advantage enrollment in your state.'), tx('278')]],
   ['/research/medicaid-fraud-control-units/', [n('Explore the chart', '/research/data/medicaid-spending-by-state/', 'Medicaid spending in your state.'), n('Missing Paperwork, Billions at Stake', '/research/medicare-payment-integrity/', 'Where Medicare\'s improper payments come from.')]],
