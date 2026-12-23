@@ -1,6 +1,15 @@
 // Research articles: one entry per published article (newest first).
 export const articles = [
   {
+    path: '/research/us-healthcare-spending-2025/',
+    title: 'Medicaid Passed $1 Trillion in 2025. Private Plans Kept Less of Each Premium Dollar',
+    kicker: 'Industry research',
+    date: '2026-12-23',
+    dateLabel: 'December 23, 2026',
+    blurb: 'U.S. health spending rose 7.6% to $5.7 trillion in 2025. Why prices explain less than a third of it, how private plans ended up with less after paying for care, and how Medicaid spent more on fewer members.',
+    readMins: 9,
+  },
+  {
     path: '/research/us-healthcare-spending-2024/',
     title: 'Medicaid Lost 8.1 Million Enrollees and Still Spent $66 Billion More',
     kicker: 'Industry research',
