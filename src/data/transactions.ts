@@ -8,6 +8,7 @@ export interface Transaction {
   proves: string; notProve: string;
   steps: string[]; mixups: [string, string][];
   chapter: number; terms: string[]; playbooks: string[]; videos: string[]; quiz: string[]; checker: string;
+  numbers?: [string, string, string]; // a research page that fits: address, link text, why
 }
 export const transactions: Transaction[] = [
   {
@@ -20,6 +21,7 @@ export const transactions: Transaction[] = [
     steps: ['The sponsor sends new members, changes and end dates.', 'The plan checks the format, then matches each person to a group, a plan and a subscriber.', 'Records that match are posted. The rest wait in an exception report until someone fixes them.'],
     mixups: [['834 or 820?', 'The 834 says who is covered. The 820 says which premiums were paid.'], ['Change file or full file?', 'In a change file, a missing member means no change. In a full file, it can mean the member has left.']],
     chapter: 6, terms: ['834', '820', 'plan-sponsor', 'exception-report', 'retro-termination', 'cobra'], playbooks: ['999-accepted-member-not-loaded', 'retro-termination-after-payment'], videos: [], quiz: ['q-834', 'q-820', 'q-retro-term'], checker: 'an 834',
+    numbers: ['/research/data/health-insurance-coverage-by-state/', 'How Americans are insured', 'Compare states on employer plans, Medicaid and the uninsured rate.'],
   },
   {
     slug: '270-271', num: '270/271', name: 'Eligibility', official: 'Health Care Eligibility Benefit Inquiry and Response', version: '005010X279A1', stage: 'Before the visit',
@@ -31,6 +33,7 @@ export const transactions: Transaction[] = [
     steps: ['The office sends the member ID, name, birth date and visit date.', 'The plan builds an answer from its member file, benefits and running totals.', 'The office reads status, copay, what is left of the deductible, and any approval needed.'],
     mixups: [['Active or paid?', 'Active means covered today. It says nothing about approvals, contracts or the claim itself.'], ['Subscriber or patient?', 'A child who shares a parent\'s ID is sent as a dependent under the parent.']],
     chapter: 7, terms: ['270-271', 'deductible', 'copay', 'coinsurance', 'oop-max'], playbooks: ['active-271-claim-denied'], videos: [], quiz: ['q-270', 'q-271-active'], checker: 'a 270 or 271',
+    numbers: ['/research/economics-of-healthcare-automation/', 'The coverage check still costing billions', 'Eligibility checks hold most of the savings still possible from automation.'],
   },
   {
     slug: '278', num: '278', name: 'Prior authorization', official: 'Health Care Services Review: Request for Review and Response', version: '005010X217', stage: 'Before the visit',
@@ -42,6 +45,7 @@ export const transactions: Transaction[] = [
     steps: ['The provider sends the request with the service, diagnosis, dates and who will do it.', 'The plan approves, denies or asks for clinical notes.', 'The approval number goes on the claim, and the claim is compared with the approval.'],
     mixups: [['Who is approved?', 'An approval often names the provider. If the service moves to another office, ask for it to be updated first.'], ['278 or FHIR?', 'The 278 is still the HIPAA standard. Many plans must also offer a FHIR prior authorization API from 2027.']],
     chapter: 8, terms: ['278', 'prior-authorization', 'prior-auth-api', 'medical-necessity', '275'], playbooks: ['authorization-approved-claim-denied'], videos: [], quiz: ['q-278'], checker: 'a 278',
+    numbers: ['/research/medicare-advantage-prior-authorization-paradox/', 'Denied, rarely appealed, usually overturned', 'What happened to prior authorization requests in Medicare Advantage in 2024.'],
   },
   {
     slug: '837', num: '837', name: 'Claim', official: 'Health Care Claim: Professional, Institutional and Dental', version: '005010X222A1 (837P), X223A2 (837I), X224A2 (837D)', stage: 'After the visit',
@@ -64,6 +68,7 @@ export const transactions: Transaction[] = [
     steps: ['Wait until the plan\'s normal processing time has passed.', 'Send the payer\'s claim number if you have it, plus exact dates and charge.', 'Act on the answer: wait, send what is missing, or look for the 835.'],
     mixups: [['277 or 277CA?', 'The 277CA arrives without asking, right after a claim is sent. The 277 answers a 276 at any later time.'], ['Not found?', 'The claim may never have got in, or the details you sent don\'t match. Check the 277CA first.']],
     chapter: 15, terms: ['276-277', '277ca', 'pended-claim', 'icn', 'patient-control-number'], playbooks: ['277ca-rejected-member-not-found'], videos: ['edi-999-vs-277ca'], quiz: ['q-pended', 'q-277ca'], checker: 'a 276 or 277',
+    numbers: ['/research/economics-of-healthcare-automation/', 'What claim status checks still cost', 'How much the industry could save by automating them, next to other tasks.'],
   },
   {
     slug: '835', num: '835', name: 'Payment', official: 'Health Care Claim Payment/Advice', version: '005010X221A1', stage: 'After the visit',
@@ -75,5 +80,6 @@ export const transactions: Transaction[] = [
     steps: ['The plan sends the 835 and usually pays by electronic transfer, both with the same trace number.', 'The provider matches the two and posts each claim.', 'Only the patient\'s share goes on the patient\'s bill. Contract write-offs do not.'],
     mixups: [['835 or EOB?', 'The 835 goes to the provider. The explanation of benefits goes to the member.'], ['Deposit too small?', 'Look for an adjustment that belongs to no claim in the file, such as an earlier overpayment being taken back.']],
     chapter: 16, terms: ['835', 'era', 'eob', 'eft', 'group-code', 'carc', 'rarc', 'provider-level-adjustment'], playbooks: ['835-received-deposit-unmatched', 'retro-termination-after-payment'], videos: ['claims-837-adjudication'], quiz: ['q-835', 'q-group-pr', 'q-carc-rarc', 'q-reassociation'], checker: 'an 835',
+    numbers: ['/research/data/marketplace-claim-denials/', 'Claim denial rates by state and insurer', 'How often HealthCare.gov plans denied in-network claims, and the reasons given.'],
   },
 ];

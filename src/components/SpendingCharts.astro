@@ -11,6 +11,7 @@ interface Props { only?: 'medicare' | 'medicaid' }
 const { only } = Astro.props;
 const home = !only;
 const H = home ? 'h3' : 'h2';
+const Sub = home ? 'h4' : 'h3';
 const Wrap = home ? 'section' : 'div';
 
 const [view] = medicare.views;
@@ -115,7 +116,7 @@ const data = {
             </div>
             <div class="cmp-two" aria-live="polite">
               {measures.map((k, i) => (
-                <div data-cmp={i}><h4>{k.heading}</h4>
+                <div data-cmp={i}><Sub>{k.heading}</Sub>
                   {start.map((s, j) => <div class="r"><em>{s.code}</em><span class={`k${'ab'[j]}`} style={`width:${width(s.values[i], i)}`}></span><b>{k.show(s.values[i])}</b></div>)}
                   <small>{notes[i]}</small></div>
               ))}

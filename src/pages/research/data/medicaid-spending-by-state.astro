@@ -1,11 +1,12 @@
 ---
+import { u } from '../../../lib/url';
 import DataPage from '../../../layouts/DataPage.astro';
 import SpendingCharts from '../../../components/SpendingCharts.astro';
 import { measures, states, us } from '../../../data/spending';
 const by = (i: number) => [...states].sort((a, b) => b.values[i] - a.values[i])[0];
 const total = by(0), per = by(1);
 ---
-<DataPage path="/research/data/medicaid-spending-by-state/" citation={['https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes']} stats={[
+<DataPage path="/research/data/medicaid-spending-by-state/" citation={['https://www.medicaid.gov/medicaid/financial-management/state-budget-expenditure-reporting-for-medicaid-and-chip/expenditure-reports-mbes/cbes', 'https://www.census.gov/data/datasets/time-series/demo/popest/2020s-state-total.html']} stats={[
   [measures[0].show(total.values[0]), `spent in ${total.name}, the most of any state`],
   [measures[1].show(us.perResident), 'spent per U.S. resident'],
   [measures[1].show(per.values[1]), `per resident in ${per.name}, the highest`],
@@ -18,4 +19,5 @@ const total = by(0), per = by(1);
     <li><b>Per resident is not per member.</b> We divide by everyone who lives in the state. A high figure can mean more people are covered, more is spent on each member, or both.</li>
     <li><b>The federal share varies by design.</b> States with lower average incomes get a higher federal match, and some groups and services have their own rates.</li>
   </ul>
+  <p>For why Medicaid spent more on fewer members in 2024, read <a href={u('/research/us-healthcare-spending-2024/')}>our article on 2024 health spending</a>.</p>
 </DataPage>
