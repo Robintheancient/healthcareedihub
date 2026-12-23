@@ -20,7 +20,7 @@ const ld = [{
   publisher: { '@type': 'Organization', name: SITE.owner },
   about: ['Medicare fee-for-service', 'Improper payments', 'Comprehensive Error Rate Testing', 'Medical record documentation'],
   citation: [
-    'https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments-fact-sheet',
+    'https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments',
     'https://www.cms.gov/files/document/2026-medicare-fee-service-supplemental-improper-payment-data.pdf',
     'https://www.cms.gov/files/document/nov-2025-medicare-ffs-supplemental-improper-payment-data-2025922.pdf',
     'https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/CERT/AdditionalData',
@@ -147,7 +147,7 @@ const fig4 = [
         <thead><tr><th scope="col">Group</th><th scope="col">Improper</th><th scope="col">Rate</th></tr></thead>
         <tbody>{fig4.map((r) => <tr>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
       </table></div>
-      <figcaption>CMS defines these groups separately from Figure 3. BETOS is the Berenson-Eggers Type of Service classification; T1H covers lab tests not paid on a Medicare fee schedule, and the 28.6% rate applies only to that subset. Source [2], pp. 4–7.</figcaption>
+      <figcaption>CMS defines these groups separately from Figure 3. BETOS is the Berenson-Eggers Type of Service classification; T1H covers lab tests not paid on a Medicare fee schedule, and the 28.6% rate applies only to that subset. Source [2], pp. 4–7. Hospital outpatient here means claims with bill types 12x to 19x; CMS’s table by setting groups claims differently and shows $7.5 billion for hospital outpatient departments, the figure on our <a href={u('/research/data/improper-medicare-payments/')}>interactive chart</a>.</figcaption>
     </figure>
 
     <p>Hospital outpatient services illustrate the choice at a finer level. Their estimated improper dollars were more than three times those of the selected lab group, even though the lab rate was five times as high. A hospital deciding where to start needs its own payment mix and evidence about which errors it can realistically prevent.</p>
@@ -174,7 +174,7 @@ const fig4 = [
     <section class="sources" aria-labelledby="sources-h">
       <h2 id="sources-h">Sources</h2>
       <ol>
-        <li id="src-1">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments-fact-sheet" rel="noopener">Fiscal Year 2026 Improper Payments Fact Sheet</a> (page dated December 11, 2026).</li>
+        <li id="src-1">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/newsroom/fact-sheets/fiscal-year-2026-improper-payments" rel="noopener">Fiscal Year 2026 Improper Payments Fact Sheet</a> (November 16, 2026).</li>
         <li id="src-2">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/files/document/2026-medicare-fee-service-supplemental-improper-payment-data.pdf" rel="noopener">2026 Medicare Fee-for-Service Supplemental Improper Payment Data</a>, November 2026, pp. 1–7 and Appendix A, Tables A1–A6.</li>
         <li id="src-3">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/files/document/nov-2025-medicare-ffs-supplemental-improper-payment-data-2025922.pdf" rel="noopener">2025 Medicare Fee-for-Service Supplemental Improper Payment Data</a>, Appendix A, Tables A1 and A5.</li>
         <li id="src-4">Centers for Medicare &amp; Medicaid Services. <a href="https://www.cms.gov/Research-Statistics-Data-and-Systems/Monitoring-Programs/Medicare-FFS-Compliance-Programs/CERT/AdditionalData" rel="noopener">CERT Improper Payment Rates and Additional Data</a> (national rates, payments and confidence intervals, 2016–2026).</li>

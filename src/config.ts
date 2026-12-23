@@ -26,7 +26,7 @@ export const SITE = {
   contactFormId: 'maejjbrz',
   // false = search engines may index (HTTPS enforced on healthcareedihub.com, 2026-12-11).
   noindex: false,
-  lastReviewed: '2026-12-10',
+  lastReviewed: '2026-12-23',
   // Google Analytics 4 measurement ID ('' turns analytics off site-wide).
   gaId: 'G-K5Q6R3XDTB',
   privacyUpdated: '2026-12-22',
