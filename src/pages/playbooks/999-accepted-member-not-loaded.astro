@@ -2,6 +2,10 @@
 import Base from '../../layouts/Base.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
+import { longDate } from '../../lib/date';
+import HandoffNote from '../../components/HandoffNote.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
+import Term from '../../components/Term.astro';
 
 const ld = [{
   '@context': 'https://schema.org', '@type': 'TechArticle',
@@ -11,15 +15,17 @@ const ld = [{
   about: 'Benefit enrollment (834) troubleshooting',
 }];
 ---
-<Base fiction title="999 accepted, member not loaded" description="An 834 enrollment file got a 999 'accepted', but the member never posted. Why the 999 can't prove a member loaded, and the six checks to walk in order." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: '999 accepted, member not loaded', path: '/playbooks/999-accepted-member-not-loaded/' }]} jsonLd={ld} ogType="article">
+<Base fiction title="999 accepted, member not loaded" description="An 834 enrollment file got a 999 'accepted', but the member never posted. Why the 999 can't prove a member loaded, and the six checks to walk in order." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: '999 accepted, member not loaded', path: '/playbooks/999-accepted-member-not-loaded/' }]} jsonLd={ld} ogType="article">
   <article class="page">
     <div class="kicker">Playbook · Enrollment (834)</div>
     <h1>999 accepted, but the member never loaded</h1>
-    <p class="lede"><b>The 999 says the transaction passed format checks. It does not say any member was added.</b> Start with the payer's enrollment load and exception reports. If the member posted successfully, verify the coverage details, file sequence, source election and the eligibility response a provider receives.</p>
-    <p class="meta">Last reviewed {SITE.lastReviewed} · Based on Chapter 6 of the book · All names and data are fictional.</p>
+    <p class="lede"><b>The <Term slug="999" /> says the transaction passed format checks. It does not say any member was added.</b> Start with the payer's enrollment load and exception reports. If the member posted successfully, verify the coverage details, file sequence, source election and the eligibility response a provider receives.</p>
+    <p class="meta">Last reviewed {longDate(SITE.lastReviewed)} · Based on Chapter 6 of the book · All names and data are fictional.</p>
+
+    <PlaybookJump know="The record is held: see likely causes" />
 
     <h2>The symptom</h2>
-    <p>An employer (the plan sponsor) sends the health plan an enrollment file, the 834 Benefit Enrollment and Maintenance transaction. The plan sends back a 999, the implementation acknowledgment, marked accepted. Days later a provider's eligibility check says the member is not covered, or a claim is rejected because the member can't be found.</p>
+    <p>An employer (the <Term slug="plan-sponsor">plan sponsor</Term>) sends the health plan an enrollment file, the <Term slug="834" /> Benefit Enrollment and Maintenance transaction. The plan sends back a 999, the implementation acknowledgment, marked accepted. Days later a provider's eligibility check says the member is not covered, or a claim is rejected because the member can't be found.</p>
 
     <h2>Why "accepted" is not "loaded"</h2>
     <div class="table-wrap"><table class="stack">
@@ -32,9 +38,9 @@ const ld = [{
         <tr><td data-label="What you have">A 271 eligibility response for the date of service</td><td data-label="What it proves">What a provider will see</td><td data-label="What it does not prove">Why it looks that way</td></tr>
       </tbody>
     </table></div>
-    <p>Enrollment has no claim-level acknowledgment like the 277CA used for claims. Load errors usually come back as the payer's own reports or a call from enrollment operations, so the evidence you need lives inside the payer.</p>
+    <p>Enrollment has no claim-level acknowledgment like the <Term slug="277ca" /> used for claims. Load errors usually come back as the payer's own reports or a call from enrollment operations, so the evidence you need lives inside the payer.</p>
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <p>A yes moves you to the next check. A no tells you who acts. If you don't know, the "If unknown" line says where to look.</p>
     <ol class="triage">
       <li><b class="q">Did the file arrive?</b><span class="ev">Evidence: delivery logs, TA1.</span><span class="who">If no: trading-partner support; the sender resends.</span><span class="unk">If unknown: check the transport logs for that file name and date with the trading partner.</span></li>
@@ -46,7 +52,9 @@ const ld = [{
     </ol>
     <p>If every answer is yes, check the eligibility feed and the 271 the provider received.</p>
 
-    <h2>The usual causes at step 3</h2>
+    <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> shows one segment per line and finds wrong counts and control numbers. It runs in your browser, so nothing is sent or saved.</p>
+
+    <h2 id="causes">The usual causes at step 3</h2>
     <div class="table-wrap"><table class="stack">
       <thead><tr><th scope="col">Cause</th><th scope="col">What you see</th><th scope="col">Usual fix</th></tr></thead>
       <tbody>
@@ -58,7 +66,7 @@ const ld = [{
     </table></div>
 
     <h2>Jane's near miss</h2>
-    <p>On December 15, Cedar Ridge Logistics sent Lone Peak Health Plan an enrollment file with Jane Rivera's new PPO GOLD election. Lone Peak's 999 said accepted. On December 16, Jane was still not in the member file. Lone Peak's enrollment exception report showed why: PPO GOLD had not been set up for Jane's subgroup for 2027, so the record was held. Enrollment operations confirmed the election with Cedar Ridge, configuration mapped the plan, and the held record was reprocessed. Proof that it was fixed: the member file showed coverage from January 1, and an eligibility check returned active.</p>
+    <p>On December 15, Cedar Ridge Logistics sent Lone Peak Health Plan an enrollment file with Jane Rivera's new PPO GOLD election. Lone Peak's 999 said accepted. On December 16, Jane was still not in the member file. Lone Peak's enrollment <Term slug="exception-report">exception report</Term> showed why: PPO GOLD had not been set up for Jane's subgroup for 2027, so the record was held. Enrollment operations confirmed the election with Cedar Ridge, configuration mapped the plan, and the held record was reprocessed. Proof that it was fixed: the member file showed coverage from January 1, and an eligibility check returned active.</p>
 
     <h2>Prevent it next time</h2>
     <ul>
@@ -67,6 +75,8 @@ const ld = [{
       <li>For QA and UAT, test an unmapped plan option: confirm it is held, fix the mapping, and confirm it posts exactly once.</li>
     </ul>
 
-    <div class="notice">Payers differ in how they name and route load exceptions. Check your trading-partner agreement and companion guide. <a href={u('/b/1/06/')}>Chapter 6 companion</a> · <a href={u('/book/prologue/')}>Prologue</a></div>
+    <HandoffNote symptom="999 accepted, member not loaded" evidence="999, load or exception report, member record" confirm="the member record shows the right plan and dates, and a 271 says active" />
+
+    <div class="notice">Payers differ in how they name and route load exceptions. Check your trading-partner agreement and <Term slug="companion-guide">companion guide</Term>. <a href={u('/b/1/06/')}>Chapter 6 companion</a> · <a href={u('/book/prologue/')}>Prologue</a></div>
   </article>
 </Base>

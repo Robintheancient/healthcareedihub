@@ -1,0 +1,12 @@
+---
+import { nextFor } from '../data/next-steps';
+import { u } from '../lib/url';
+interface Props { path: string }
+const steps = nextFor(Astro.props.path);
+---
+{steps.length > 0 && (
+  <aside class="next-step" aria-labelledby="next-h" data-pagefind-ignore>
+    <h2 id="next-h">Next step</h2>
+    <ul>{steps.map((s) => <li><a href={u(s.href)}><b>{s.text} <span aria-hidden="true">→</span></b><span>{s.why}</span></a></li>)}</ul>
+  </aside>
+)}

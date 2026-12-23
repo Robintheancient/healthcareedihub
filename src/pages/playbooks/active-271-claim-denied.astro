@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
 import { SITE } from '../../config';
@@ -13,22 +15,24 @@ const ld = [{ '@context': 'https://schema.org', '@type': 'TechArticle', headline
 const steps = [
   { q: 'Was the member covered on the date of service?', evidence: 'the coverage span in the payer\'s member record today, not the old eligibility answer.', no: 'enrollment: check for a backdated end date or a late change.', unknown: 'run a new eligibility check for the date of service, and ask the payer for the coverage history.' },
   { q: 'Was the provider matched to its contract?', evidence: 'the billing provider\'s NPI, tax ID and location against the payer\'s provider record.', no: 'provider data team fixes the record; the claim is reprocessed.', unknown: 'ask provider relations what record the claim matched.' },
-  { q: 'Was it not a duplicate?', evidence: 'other claims for the same member, date, service and charge.', no: 'check whether an earlier claim or a replacement already covers it.', unknown: 'request claim status for the member and date.' },
-  { q: 'Was an approval needed, and does it match?', evidence: 'the approval\'s member, service, dates and provider against the claim.', no: 'utilization management updates the approval, or the provider appeals.', unknown: 'ask the payer whether the service needed approval on that date.' },
+  { q: 'Is this the only claim for the service?', evidence: 'other claims for the same member, date, service and charge.', no: 'it may have denied as a duplicate. Check whether an earlier claim or a replacement already covers it.', unknown: 'request claim status for the member and date.' },
+  { q: 'Does the approval match the claim, or was none needed?', evidence: 'the approval\'s member, service, dates and provider against the claim.', no: 'utilization management updates the approval, or the provider appeals.', unknown: 'ask the payer whether the service needed approval on that date.' },
   { q: 'Is the service a covered benefit?', evidence: 'the plan\'s benefit for that service.', no: 'benefit configuration, or a true non-covered service.', unknown: 'read the member\'s plan documents or ask the payer.' },
-  { q: 'Does another plan pay first?', evidence: 'other coverage on file (coordination of benefits).', no: 'bill the primary plan first, then send this plan the other payer\'s results.', unknown: 'ask the member about other coverage; check the eligibility answer for other payers.' },
+  { q: 'Is this plan the first to pay?', evidence: 'other coverage on file (coordination of benefits).', no: 'bill the primary plan first, then send this plan the other payer\'s results.', unknown: 'ask the member about other coverage; check the eligibility answer for other payers.' },
 ];
 ---
-<Base fiction title="Eligibility Active, but the Claim Denied" description="The eligibility check said active, yet the claim denied. Why an eligibility answer is only a snapshot, and the checks that find what changed or failed." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
+<Base fiction title="Eligibility Active, but the Claim Denied" description="The eligibility check said active, yet the claim denied. Why an eligibility answer is only a snapshot, and the checks that find what changed or failed." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
   <article class="page">
     <PlaybookHead title={title} area="Eligibility and adjudication" chapter="Chapters 7 and 12">
       <p class="lede"><b>An eligibility answer (<Term slug="270-271" />) describes the payer's records at one moment. The claim is judged against the records on the day it is processed.</b> When they differ, the claim usually follows the later facts. And "active" says nothing about approvals, provider contracts or benefits.</p>
     </PlaybookHead>
 
+    <PlaybookJump know="See what may have changed" />
+
     <h2>The symptom</h2>
     <p>The front desk checked eligibility before the visit and saw "active." Weeks later the <Term slug="835" /> shows the claim <Term slug="denial">denied</Term>, and the office says, "But we checked."</p>
 
-    <h2>What may have changed after the check</h2>
+    <h2 id="causes">What may have changed after the check</h2>
     <StackTable caption="What changed after the check" head={['What happened', 'What the check said', 'What the claim meets']} rows={[
       ['Coverage ended retroactively', 'Active', 'Not covered on that date; payment may be reviewed later'],
       ['Other insurance found later', 'This plan only', 'The other plan may need to pay first'],
@@ -37,7 +41,7 @@ const steps = [
       ['Approval missing or not matching', '"Prior authorization required"', 'Denied if the approval is missing or names another provider'],
     ]} />
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, compare the claim's codes, units and modifiers, then ask the payer which edit or policy applied." />
 
     <h2>Example</h2>
@@ -51,6 +55,8 @@ const steps = [
       <li>Re-check eligibility shortly before high-cost services and on the date of service.</li>
     </ul>
 
-    <div class="notice">Payers differ in how they handle backdated changes and what notice they give. Check the provider contract and the plan's rules.</div>
+    <HandoffNote symptom="Eligibility said active, claim denied" evidence="271 and its date, 835 reason codes, member record" confirm="the claim is paid, or the denial is confirmed with a reason" />
+
+    <div class="notice">Payers differ in how they handle backdated changes and what notice they give. Check the provider contract and the plan's rules. For what coverage checks cost the industry, see <a href={u('/research/economics-of-healthcare-automation/')}>our article on automation savings</a>.</div>
   </article>
 </Base>

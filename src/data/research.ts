@@ -1,6 +1,15 @@
 // Research articles: one entry per published article (newest first).
 export const articles = [
   {
+    path: '/research/us-healthcare-spending-2025/',
+    title: 'Medicaid Passed $1 Trillion in 2025. Private Plans Kept Less of Each Premium Dollar',
+    kicker: 'Industry research',
+    date: '2026-12-23',
+    dateLabel: 'December 23, 2026',
+    blurb: 'U.S. health spending rose 7.6% to $5.7 trillion in 2025. Why prices explain less than a third of it, how private plans ended up with less after paying for care, and how Medicaid spent more on fewer members.',
+    readMins: 9,
+  },
+  {
     path: '/research/us-healthcare-spending-2024/',
     title: 'Medicaid Lost 8.1 Million Enrollees and Still Spent $66 Billion More',
     kicker: 'Industry research',
@@ -13,7 +22,7 @@ export const articles = [
   },
   {
     path: '/research/medicare-advantage-prior-authorization-paradox/',
-    title: 'Denied, Rarely Appealed, Usually Overturned: The Medicare Advantage Prior Authorization Paradox',
+    title: 'Denied, Rarely Appealed, Usually Overturned on Appeal: The Medicare Advantage Prior Authorization Paradox',
     kicker: 'Industry research',
     date: '2026-12-18',
     dateLabel: 'December 18, 2026',
@@ -41,7 +50,7 @@ export const articles = [
   {
     path: '/research/economics-of-healthcare-automation/',
     title: 'The $258 Billion Paperwork Win, and the Coverage Check Still Costing Billions',
-    kicker: 'Industry analysis',
+    kicker: 'Industry research',
     date: '2026-12-12',
     dateLabel: 'December 12, 2026',
     blurb: 'Electronic transactions helped U.S. healthcare avoid an estimated $258 billion in administrative costs in 2024. Why checking a patient’s coverage still holds the biggest remaining opportunity, and who keeps the savings.',

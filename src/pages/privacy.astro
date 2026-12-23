@@ -2,11 +2,12 @@
 import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
+import { longDate } from '../lib/date';
 ---
 <Base search={false} title="Privacy policy" description={`How ${SITE.name} handles visitor data: Google Analytics with cookies, optional email sign-ups through Kit, ${SITE.accountsApi ? 'member accounts' : 'no accounts'}, and how to opt out.`} crumbs={[{ name: 'Privacy', path: '/privacy/' }]}>
   <div class="page">
     <h1>Privacy policy</h1>
-    <p class="meta">Effective {SITE.privacyUpdated} · This site is operated by {SITE.owner}.</p>
+    <p class="meta">Effective {longDate(SITE.privacyUpdated)} · This site is operated by {SITE.owner}.</p>
 
     <h2 id="analytics">Analytics and cookies</h2>
     <p>This site uses <b>Google Analytics 4</b> to understand how readers use it: which pages are read, how visitors arrive (for example, from a search engine or a QR code in the book), and roughly where they are (country or city level) and what device and browser they use. Google Analytics sets first-party cookies (such as <code>_ga</code> and <code>_ga_&lt;ID&gt;</code>) that last up to two years, and sends this data to Google.</p>
@@ -14,6 +15,7 @@ import { u } from '../lib/url';
       <li>Google Analytics 4 does not log or store IP addresses.</li>
       <li>What you type into the <a href={u('/free/code-lookup/')}>code lookup</a> stays in your browser. We don't send it to our server or to Google Analytics.</li>
       <li>Google Analytics is not loaded on the <a href={u('/free/edi-file-checker/')}>EDI file checker</a> or <a href={u('/free/edi-file-compare/')}>EDI file compare</a> pages. A file you use there is read in your browser. We don't receive it or save it.</li>
+      <li>On our other pages, Google Analytics counts clicks on links to those two tools, so we know how often they are opened. The count ends at the click. It says nothing about what you do or paste there.</li>
       <li>Google signals and ad personalization are turned off for this site. The data is not used for advertising.</li>
       <li>We use the reports only to improve the site and the book. We do not sell visitor data.</li>
     </ul>
@@ -28,7 +30,7 @@ import { u } from '../lib/url';
     <div class="notice"><p id="ga-status" class="meta">Turn on JavaScript to see your analytics setting. Without JavaScript, analytics does not run.</p><button type="button" id="ga-toggle" class="btn outline" hidden>Turn analytics off</button></div>
 
     <h2 id="email">Email sign-ups</h2>
-    <p>Some pages offer an optional email sign-up for updates (new playbooks, research articles, course launches) or for a "coming soon" area such as Courses or Corporate training. If you sign up:</p>
+    <p>Some pages offer an optional email sign-up for updates (new playbooks, research articles, course launches) or for a "coming soon" area such as Courses or the Premium Library. If you sign up:</p>
     <ul>
       <li><b>What we collect:</b> your email address and which sign-up box you used (for example, "courses"), so we only send what you asked for.</li>
       <li><b>Who processes it:</b> the list is kept by <b>Kit</b> (Kit.com, formerly ConvertKit), our email service provider. Your address goes straight from the form to Kit; this site does not store it. See the <a href="https://kit.com/privacy" rel="noopener">Kit privacy policy</a>.</li>

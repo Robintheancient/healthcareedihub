@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
 import { SITE } from '../../config';
@@ -12,23 +14,25 @@ const path = '/playbooks/retro-termination-after-payment/';
 const ld = [{ '@context': 'https://schema.org', '@type': 'TechArticle', headline: title, author: { '@type': 'Person', name: SITE.author }, dateModified: SITE.lastReviewed, about: 'Enrollment and overpayment troubleshooting' }];
 const steps = [
   { q: 'Is the backdated end date authorized and allowed?', evidence: 'the sponsor\'s instruction, the date it was sent, and the plan\'s rules on retroactive changes.', no: 'enrollment holds the change and confirms with the sponsor. A retroactive cancellation can be a prohibited rescission.', unknown: 'ask enrollment for the source record and who approved it.' },
-  { q: 'Does the member have continuation coverage?', evidence: 'COBRA or state continuation elections and their dates.', no: 'continue to the claims review.', unknown: 'ask the sponsor or its benefits administrator before treating the gap as real.' },
-  { q: 'Which paid claims fall after the new end date?', evidence: 'paid claims by date of service, not by payment date.', no: 'nothing to recover: services before the end date stay covered.', unknown: 'run a claims report by date of service for the member.' },
+  { q: 'Is the member without continuation coverage after that date?', evidence: 'COBRA or state continuation elections and their dates.', no: 'enrollment updates the coverage dates. Claims inside the continuation period stay covered, so review only what falls outside it.', unknown: 'ask the sponsor or its benefits administrator before treating the gap as real.' },
+  { q: 'Do any paid claims fall after the new end date?', evidence: 'paid claims by date of service, not by payment date.', no: 'nothing to recover: services on or before the end date stay covered.', unknown: 'run a claims report by date of service for the member.' },
   { q: 'Is recovery allowed, and on what terms?', evidence: 'the provider contract, state law and plan rules on overpayment notice and timing.', no: 'do not recover; document why.', unknown: 'ask the payer\'s recovery or legal team which rules apply.' },
   { q: 'Did the provider get written notice before any offset?', evidence: 'the overpayment notice with the reason, amount and dispute rights.', no: 'send notice first; recovery waits.', unknown: 'check the provider correspondence log.' },
   { q: 'Is the recovery traceable on the remittance?', evidence: 'a provider-level adjustment on the 835 that names the original claim.', no: 'add the reference so the provider can post it.', unknown: 'compare the remittance to the notice.' },
 ];
 ---
-<Base fiction title={title} description="Coverage was ended in the past after claims were already paid. What to confirm before any recovery, and how the provider will see it." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
+<Base fiction title={title} description="Coverage was ended in the past after claims were already paid. What to confirm before any recovery, and how the provider will see it." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
   <article class="page">
     <PlaybookHead title={title} area="Enrollment (834) and payment" chapter="Chapters 6, 16 and 17">
       <p class="lede"><b>A <Term slug="retro-termination" /> does not automatically take money back.</b> First confirm the end date is authorized and allowed, then review claims by date of service, then follow the notice rules before any recovery.</p>
     </PlaybookHead>
 
+    <PlaybookJump know="See who acts" />
+
     <h2>The symptom</h2>
     <p>An enrollment file arrives with an end date in the past. Claims for services after that date were already paid. The plan wants to know whether to recover, and the provider later sees a smaller payment it can't match.</p>
 
-    <h2>Who acts</h2>
+    <h2 id="causes">Who acts</h2>
     <StackTable caption="Who acts" head={['Team', 'Question', 'Evidence']} rows={[
       ['Enrollment', 'Is the end date authorized and allowed?', 'Sponsor instruction; plan rules; continuation elections'],
       ['Claims', 'Which payments fall after the end date?', 'Paid claims by date of service'],
@@ -36,7 +40,7 @@ const steps = [
       ['Provider billing', 'How does the recovery show up?', 'The notice, then an adjustment on the 835'],
     ]} />
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, the recovery follows the stated terms, and the provider posts it against the original claim." />
 
     <h2>Example</h2>
@@ -48,6 +52,8 @@ const steps = [
       <li>Route every paid claim inside a backdated gap to review; never recover automatically.</li>
       <li>Always link a recovery to the original claim so the provider can post it.</li>
     </ul>
+
+    <HandoffNote symptom="Coverage ended retroactively after claims were paid" evidence="end date and who authorized it, paid claims, notice rules" confirm="each affected payment is recovered or kept, with the reason recorded" />
 
     <div class="notice warn">Retroactive cancellation of coverage is restricted by federal and state rules, and overpayment recovery from providers is governed by contracts and state law. This page is general education, not legal advice. Related: <a href={u('/playbooks/835-received-deposit-unmatched/')}>835 received, deposit doesn't match</a></div>
   </article>

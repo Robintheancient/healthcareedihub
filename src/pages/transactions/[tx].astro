@@ -1,0 +1,97 @@
+---
+// One page per core transaction. Content: src/data/transactions.ts.
+import Base from '../../layouts/Base.astro';
+import TransactionFlow from '../../components/TransactionFlow.astro';
+import { SITE } from '../../config';
+import { u } from '../../lib/url';
+import { transactions, type Transaction } from '../../data/transactions';
+import { bySlug } from '../../data/glossary';
+import { playbooks } from '../../data/playbooks';
+import { videos } from '../../data/videos';
+import { quiz } from '../../data/quiz';
+
+export function getStaticPaths() {
+  return transactions.map((t) => ({ params: { tx: t.slug }, props: { t } }));
+}
+const { t } = Astro.props as { t: Transaction };
+if (t.tag.length > 41) throw new Error(`Title over 60 characters with suffix: ${t.tag}`);
+const path = `/transactions/${t.slug}/`;
+// A wrong slug in the data file should stop the build, not drop a link.
+const need = <T,>(x: T | undefined, what: string): T => { if (!x) throw new Error(`${path}: unknown ${what}`); return x; };
+const terms = t.terms.map((s) => need(bySlug[s], s));
+const books = t.playbooks.map((s) => need(playbooks.find((p) => p.path === `/playbooks/${s}/`), s));
+const vids = t.videos.map((s) => need(videos.find((v) => v.slug === s), s));
+const questions = t.quiz.map((s) => need(quiz.find((q) => q.id === s), s));
+const ch = String(t.chapter).padStart(2, '0');
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'TechArticle', headline: `EDI ${t.num}: ${t.official}`, description: t.description, inLanguage: 'en-US',
+  url: new URL(u(path), Astro.site).href, dateModified: SITE.lastReviewed, about: `X12 ${t.num}`,
+  author: { '@type': 'Person', name: SITE.author }, publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+---
+<Base fiction={!!t.sample} title={t.tag} description={t.description} crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Transactions', path: '/transactions/' }, { name: t.num, path }]} jsonLd={ld} ogType="article">
+  <div class="page wide prose tx-page">
+    <TransactionFlow current={t.slug} />
+    <div class="kicker">{t.stage} · {t.name}</div>
+    <h1>EDI {t.num}: {t.official}</h1>
+    <p class="lede">{t.lede}</p>
+
+    <dl class="tx-facts">
+      <div><dt>It answers</dt><dd>{t.question}</dd></div>
+      <div><dt>Who sends it</dt><dd>{t.sender}</dd></div>
+      <div><dt>Who gets it</dt><dd>{t.receiver}</dd></div>
+      <div><dt>What comes back</dt><dd>{t.reply}</dd></div>
+      <div><dt>HIPAA version</dt><dd>{t.version}</dd></div>
+    </dl>
+
+    <h2 id="how">How it works</h2>
+    <ol class="tx-steps">{t.steps.map((s) => <li>{s}</li>)}</ol>
+
+    <div class="tx-proof">
+      <div class="yes"><b>What it proves</b><p>{t.proves}</p></div>
+      <div class="no"><b>What it doesn't prove</b><p>{t.notProve}</p></div>
+    </div>
+
+    {t.sample && <>
+      <h2 id="sample">See it in a file</h2>
+      <p>{t.sample.intro}</p>
+      <ol class="tx-sample">
+        {t.sample.lines.map((l) => <li class={`is-${l.kind}`}>
+          <b class="tx-label">{l.label}</b>
+          <code translate="no">{l.x12.split('|').map((s, i) => i % 2 ? <mark>{s}</mark> : <>{s}{s.endsWith('*') && <wbr />}</>)}</code>
+          <p>{l.note}</p>
+        </li>)}
+      </ol>
+      <div class="notice"><b>{t.sample.after.title}</b> {t.sample.after.text} <a href={u(t.sample.after.href)}>{t.sample.after.link}</a>.</div>
+    </>}
+
+    <h2 id="mixups">Easy to mix up</h2>
+    <dl class="tx-mix">{t.mixups.map(([q, a]) => <div><dt>{q}</dt><dd>{a}</dd></div>)}</dl>
+
+    <div class="tx-check">
+      <h2 id="check">Quick check</h2>
+      <p>{t.check.q}</p>
+      <details class="answer"><summary>Show the answer</summary><p>{t.check.a}</p></details>
+    </div>
+
+    <h2 id="fix">Fix a problem</h2>
+    <ul class="tx-links">
+      {books.map((b) => <li><a href={u(b.path)}>{b.title}</a><span>{b.blurb}</span></li>)}
+      <li><a href={u('/free/edi-file-checker/')}>Check a test file</a><span>Paste {t.checker} test file into the EDI file checker to find wrong counts and mismatched control numbers. Nothing is sent or saved.</span></li>
+      <li><a href={u('/free/edi-file-compare/')}>Compare two test files</a><span>See which segments and elements changed, such as before and after a fix.</span></li>
+      {t.slug === '837' && <li><a href={u('/free/code-lookup/')}>Look up a code on the claim</a><span>Search diagnosis, procedure, supply, place of service and taxonomy codes, and see where each one goes in the 837.</span></li>}
+    </ul>
+
+    <h2 id="learn">Learn and practice</h2>
+    <ul class="tx-links">
+      {vids.map((v) => <li><a href={u(`/free/videos/#${v.slug}`)}>Watch: {v.title}</a><span>{v.durationLabel} minutes</span></li>)}
+      <li><a href={u(`/b/1/${ch}/`)}>Chapter {t.chapter} companion</a><span>Practice questions with answers, from the book.</span></li>
+      <li><a href={u(`/b/1/${ch}/#interview`)}>Interview questions on the {t.num}</a><span>With model answers sized for a spoken reply.</span></li>
+      {questions.map((q) => <li><a href={u(`/free/quiz/#${q.id}`)}>{q.q}</a><span>Quiz question</span></li>)}
+      {t.numbers && <li><a href={u(t.numbers[0])}>{t.numbers[1]}</a><span>{t.numbers[2]}</span></li>}
+    </ul>
+
+    <h2 id="terms">Terms to know</h2>
+    <dl class="tx-terms">{terms.map((g) => <div><dt><a href={u(`/glossary/#${g.slug}`)}>{g.term}</a>{g.full && <span> {g.full}</span>}</dt><dd>{g.def}</dd></div>)}</dl>
+  </div>
+</Base>

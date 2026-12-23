@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import BarChart from '../../components/BarChart.astro';
 import StackTable from '../../components/StackTable.astro';
 import Callout from '../../components/Callout.astro';
@@ -67,7 +68,7 @@ const fig5 = [
     <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
     <ShareBar title={a.title} path={a.path} summary={description} />
 
-    <p>A hospital asks a Medicare Advantage (MA) plan to authorize inpatient rehabilitation for a patient who is ready for discharge. The plan declines. The team could appeal, arrange care in another setting or submit new clinical information. Each path begins with the same entry in the insurer’s data, a denial. Only a formal appeal enters the reconsideration count.</p>
+    <p>A hospital asks a Medicare Advantage (MA) plan to authorize inpatient rehabilitation for a patient who is ready for discharge. The plan declines. The team could appeal, arrange care in another setting or submit new clinical information. Each path begins with the same entry in the insurer’s data, a denial. Only a formal appeal enters the reconsideration count. Sent electronically, that request is an <a href={u('/transactions/278/')}>X12 278</a>, and so is the plan’s answer.</p>
     <p>That gap matters when reading the 52.8 million prior authorization decisions reported in KFF’s analysis of 2024 MA data. Insurers approved 48.7 million requests in full and denied 4.1 million in whole or in part. The record becomes less complete after that first decision. <a href="#src-1">[1]</a></p>
 
     <ul class="stat-row" aria-label="2024 Medicare Advantage prior authorization rates">
@@ -85,6 +86,8 @@ const fig5 = [
         <li><b>A denial rate alone can mislead</b> without request volume, and the authorization number is what links a decision to the care that followed.</li>
       </ul>
     </Callout>
+
+    <ArticleToc path={a.path} />
 
     <h2 id="what-counts">What counts as a denial?</h2>
     <p>Consider a request for eight therapy visits. If the insurer authorizes five, the practice can schedule those visits while deciding whether to challenge the limit. The initial decision counts as a partial denial. KFF reports that 73% of 2024 denials were full denials, which leaves about 27% partial. <a href="#src-1">[1]</a></p>
@@ -187,7 +190,7 @@ const fig5 = [
         <li id="src-3">KFF. <a href="https://www.kff.org/patient-consumer-protections/prior-authorization-metrics-provide-new-insights-into-insurer-practices-but-gaps-remain/" rel="noopener">Prior Authorization Metrics Provide New Insights into Insurer Practices, but Gaps Remain</a>, August 13, 2026.</li>
         <li id="src-4">42 CFR 422.122, <a href="https://www.law.cornell.edu/cfr/text/42/422.122" rel="noopener">Prior authorization</a> (added by CMS-0057-F, the CMS Interoperability and Prior Authorization Final Rule, 2024).</li>
       </ol>
-      <p class="stat-note">Found an error? See <a href={u('/about/#contact')}>Corrections and contact</a>. Corrections are dated on the page they affect.</p>
+      <p class="stat-note">Found an error? <a href={u('/contact/')}>Tell us</a>. Corrections are dated on the page they affect.</p>
     </section>
   </article>
 </Base>

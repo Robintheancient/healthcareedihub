@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import BarChart from '../../components/BarChart.astro';
 import Callout from '../../components/Callout.astro';
 import { SITE } from '../../config';
@@ -72,6 +73,8 @@ const fig4 = [
         <li><b>Providers hold roughly 98%</b> of the potential eligibility savings, which matters in contract discussions.</li>
       </ul>
     </Callout>
+
+    <ArticleToc path={a.path} />
 
     <h2 id="what-258b-measures">What does $258 billion measure?</h2>
     <p>CAQH (now DataSpring) estimates what it would cost to process the same volume of transactions if every exchange required manual work. It then subtracts estimated spending under the actual mix of manual, partially electronic and fully electronic transactions. The difference is the cost avoided. <a href="#src-4">[4]</a></p>
@@ -158,7 +161,7 @@ const fig4 = [
         <li id="src-7">45 CFR 162.1203. <a href="https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-162/subpart-L/section-162.1203" rel="noopener">Operating rules for the eligibility for a health plan transaction</a> (CAQH CORE Phase I and II rules, including the eligibility data content rule).</li>
         <li id="src-8">Becker’s Payer Issues. <a href="https://www.beckerspayer.com/leadership/insurer-owned-caqh-rebrands-to-dataspring/" rel="noopener">Insurer-owned CAQH rebrands to DataSpring</a>, 2026.</li>
       </ol>
-      <p class="stat-note">Found an error? See <a href={u('/about/#contact')}>Corrections and contact</a>. Corrections are dated on the page they affect.</p>
+      <p class="stat-note">Found an error? <a href={u('/contact/')}>Tell us</a>. Corrections are dated on the page they affect.</p>
     </section>
   </article>
 </Base>

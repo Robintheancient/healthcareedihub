@@ -6,7 +6,7 @@ interface Props { video: Video; headingLevel?: 'h2' | 'h3' }
 const { video: v, headingLevel = 'h3' } = Astro.props;
 const H = headingLevel;
 ---
-<figure class="video">
+<figure class="video" id={v.slug}>
   {v.id ? (
     <div class="video-frame" data-yt-src={embedUrl(v.id)} data-yt-title={v.title}>
       <a class="video-poster" href={watchUrl(v.id)} rel="noopener">

@@ -1,11 +1,10 @@
 ---
 import ComingSoon from '../components/ComingSoon.astro';
 import { SITE } from '../config';
-import SignupForm from '../components/SignupForm.astro';
 import { u } from '../lib/url';
 const open = SITE.accountsApi !== '';
 ---
-<ComingSoon title="Premium Library" path="/library/" interest="library" members="library"
+<ComingSoon title="Premium Library" path="/library/" signup={{ interest: 'library', sends: 'news about new Premium Library titles' }} members="library"
   kicker="Field guides and lab packs"
   description={open
     ? 'Field guides, lab packs and test scenarios for healthcare EDI analysts, testers and payer operations teams. First title: the 834 Field Guide.'
@@ -28,17 +27,6 @@ const open = SITE.accountsApi !== '';
     image: '/834-field-guide-preview.webp', imageAlt: 'Small preview of side 1 of the 834 Field Guide',
   }}>
   {SITE.coursesInLibrary && (
-    <section class="lib-courses" id="courses" aria-labelledby="courses-h">
-      <h2 id="courses-h">Courses <span class="tag soon">Coming soon</span></h2>
-      <p>Short, practical video courses that follow the same payer-side path as the book, from enrollment to payment.</p>
-      <ul>
-        <li>Self-paced lessons built around one running case, the same way the book teaches.</li>
-        <li>Two paths: operations (the business) and technical (X12 and troubleshooting).</li>
-        <li>Hands-on exercises with synthetic files and answer keys.</li>
-      </ul>
-      <div class="notice"><b>Free now:</b> short videos on our YouTube channel covering claims, the 999 and 277CA, and how a claim is adjudicated. <a href={u('/free/videos/')}>Watch free videos <span aria-hidden="true">→</span></a></div>
-      <SignupForm interest="courses" id="signup-courses" label="Get an email when courses open" />
-      <p><a href={u('/courses/')}>More about courses <span aria-hidden="true">→</span></a></p>
-    </section>
+    <p id="courses"><b>Video courses are on the way too.</b> They follow the same path as the book, from enrollment to payment. <a href={u('/courses/')}>See what the courses will cover <span aria-hidden="true">→</span></a></p>
   )}
 </ComingSoon>

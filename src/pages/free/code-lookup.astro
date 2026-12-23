@@ -16,6 +16,8 @@ const pageUrl = new URL(u('/free/code-lookup/'), Astro.site).href;
 const examples = ['heart attack', 'J45.909', 'knee replacement', 'wheelchair', '0DTJ4ZZ'];
 const ld = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Medical code lookup: ICD-10-CM, ICD-10-PCS, HCPCS, place of service and provider taxonomy', url: pageUrl,
+  description: 'Search ICD-10-CM, ICD-10-PCS, HCPCS, place of service and provider taxonomy codes by code or plain words, and see where each code goes in an electronic claim (the 837).',
+  featureList: ['ICD-10-CM diagnosis codes', 'ICD-10-PCS inpatient procedure codes', 'HCPCS Level II codes', 'Place of service codes', 'Provider taxonomy codes'],
   applicationCategory: 'ReferenceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
   isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   publisher: { '@type': 'Organization', name: SITE.owner },
@@ -24,7 +26,7 @@ const ld = [{
 <Base title="ICD-10, HCPCS & Taxonomy Code Lookup" description="Free lookup for ICD-10-CM, ICD-10-PCS, HCPCS, place of service and taxonomy codes. Search by code or plain words, and see where each goes in an 837."
   crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'Code lookup', path: '/free/code-lookup/' }]} jsonLd={ld}>
   <div class="page">
-    <div class="kicker">Free · no sign-in</div>
+    <div class="kicker">Free · no sign-up needed</div>
     <h1>Medical code lookup</h1>
     <p class="lede">Search ICD-10-CM, ICD-10-PCS, HCPCS, place of service and provider taxonomy codes in one place. Type a code to see what it means, or type a few words to find the code. Open any result to see where that code goes in an electronic claim (the 837).</p>
 

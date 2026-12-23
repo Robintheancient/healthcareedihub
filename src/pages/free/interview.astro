@@ -1,0 +1,42 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/url';
+import companions from '../../data/companions.json';
+import { roleSets } from '../../data/interview-sets';
+
+const sets = roleSets.map((s) => ({ ...s, picks: s.picks.map((p) => {
+  const c = companions.find((x) => x.ch === p.ch);
+  const qa = c?.interview[p.n - 1] as { q: string; a?: string } | undefined;
+  if (!c || !qa?.a || !qa.q.startsWith(p.q)) throw new Error(`interview-sets.ts: chapter ${p.ch} question ${p.n} is not "${p.q}"`);
+  return { ...p, question: qa.q, answer: qa.a, title: c.title };
+}) }));
+const total = companions.reduce((n, c) => n + c.interview.length, 0);
+---
+<Base fiction title="EDI Interview Questions by Role" description="Healthcare EDI interview questions with model answers: five each for operations, EDI analyst and testing roles, and what a good answer should mention."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Interview questions', path: '/free/interview/' }]}>
+  <div class="page">
+    <div class="kicker">Free · 15 questions · no sign-up needed</div>
+    <h1>Interview questions by role</h1>
+    <p class="lede">Start with the five questions that fit your job. Answer out loud first, then open the model answer. You don't need to have read the book.</p>
+    <nav class="quiz-topics" aria-label="Roles">
+      <ol>{sets.map((s) => <li><a href={`#${s.id}`}>{s.name} <span class="quiz-topic-n">{s.picks.length}</span></a></li>)}</ol>
+    </nav>
+    {sets.map((s) => (
+      <section class={`role-set is-${s.id}`} id={s.id} aria-labelledby={`${s.id}-h`}>
+        <h2 id={`${s.id}-h`}>{s.name}</h2>
+        <p class="role-who">{s.who}</p>
+        <ol>
+          {s.picks.map((p) => (
+            <li>
+              <h3>{p.question}</h3>
+              <details class="answer"><summary>Show model answer</summary><p>{p.answer}</p><p class="role-ev"><b>A strong answer also does this:</b> {p.evidence}</p></details>
+              <p class="role-src"><a href={u(`/b/1/${p.ch}/#q${p.n}`)}>Chapter {Number(p.ch)} companion: {p.title}</a></p>
+            </li>
+          ))}
+        </ol>
+      </section>
+    ))}
+    <h2>Want more?</h2>
+    <p>These 15 come from the {total} interview questions in the <a href={u('/b/')}>chapter companions</a>. You can also <a href={u('/b/1/practice/')}>trace three cases</a> from start to finish.</p>
+  </div>
+</Base>

@@ -1,0 +1,42 @@
+---
+// One research preview for the home page: Marketplace claim denials, from the same data as its page under /research/data/.
+import '../styles/spending-charts.css';
+import '../styles/data-pages.css';
+import raw from '../data/claim-denials.json';
+import { dataCharts } from '../data/data-charts';
+import { u } from '../lib/url';
+type Cell = [number, number] | null;
+const { years, reasons } = raw;
+const total = years.map((_, y) => (raw.insurers as [string, string, Cell[]][]).reduce((n, i) => { const c = i[2][y]; return c ? [n[0] + c[0], n[1] + c[1]] : n; }, [0, 0]));
+const rate = (y: number) => 100 * total[y][1] / total[y][0];
+const end = years.length - 1;
+const mil = (v: number) => `${(v / 1e6).toFixed(1)} million`;
+const all = reasons.reduce((n, r) => n + (r[1] as number), 0);
+const share = (v: number) => 100 * v / all;
+const shown = reasons.filter((r) => share(r[1] as number) >= 1);
+const top = Math.max(...shown.map((r) => r[1] as number));
+const page = '/research/data/marketplace-claim-denials/';
+---
+<section class="data-band" id="data" aria-labelledby="data-h">
+  <div class="data-in">
+    <h2 id="data-h">From our research</h2>
+    <p>Why do health plans say no? Start with this one, or <a href={u('/research/')}>browse all our articles and {dataCharts.length} interactive charts</a>.</p>
+    <article class="dchart" aria-labelledby="rp-h">
+      <div class="dc-head"><div><div class="dc-name">In-network claims, HealthCare.gov plans, {years[0]} to {years[end]}</div><h3 id="rp-h">Insurers denied {rate(end).toFixed(0)}% of claims in {years[end]}</h3></div></div>
+      <div class="den">
+        <div class="yr-read">
+          <div class="y">All HealthCare.gov states, {years[end]}</div><div class="v">{rate(end).toFixed(1)}%</div><div class="u">of in-network claims denied</div>
+          <dl><div><dt>Claims received</dt><dd>{mil(total[end][0])}</dd></div><div><dt>Claims denied</dt><dd>{mil(total[end][1])}</dd></div></dl>
+          <ul class="den-yrs" aria-label="Denial rate by year">{years.map((y, i) => <li class={i === end ? 'on' : undefined}><b>{rate(i).toFixed(1)}%</b><i style={`height:${(rate(i) * 1.6).toFixed(0)}px`}></i><span>{y}</span></li>)}</ul>
+        </div>
+        <div>
+          <h4 class="den-t">Reasons the insurers gave, share of all reasons</h4>
+          <div class="pbars why">{shown.map(([label, v], i) => <div style={`--c:${i === shown.length - 1 ? '#8494a6' : '#22659c'}`}><span>{label}</span><i style={`width:${(100 * (v as number) / top).toFixed(1)}%`}></i><b>{share(v as number).toFixed(0)}%</b></div>)}</div>
+          <p class="den-note"><b>Denied is not rejected.</b> These claims got in and the plan then said no. A claim rejected on a 277CA never got that far.</p>
+          <p><a class="btn primary" href={u(page)}>Look up your state or insurer</a></p>
+        </div>
+      </div>
+      <div class="dsrc"><p><b>Source:</b> CMS, Transparency in Coverage public use files. The rates are our calculation, from insurers with more than {raw.minClaims.toLocaleString('en-US')} claims. One insurer’s {years[end]} figure was left out, from the totals too, as a likely reporting error. One claim can have more than one reason, and reasons under 1% are left out.</p></div>
+    </article>
+  </div>
+</section>

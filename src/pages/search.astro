@@ -1,6 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
 import { u } from '../lib/url';
+import { picks } from '../data/search-picks';
 const examples = ['277CA', '999 vs 277CA', 'eligible member denied', '835 reconcile'];
 ---
 <Base title="Search" description="Search HealthcareEDIHub: glossary terms, troubleshooting playbooks, research articles and book companions on U.S. healthcare EDI and payer operations." search={false}
@@ -16,6 +17,10 @@ const examples = ['277CA', '999 vs 277CA', 'eligible member denied', '835 reconc
     <div class="search-filters" id="search-filters" role="group" aria-label="Filter by section" hidden></div>
     <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
     <ol class="search-results" id="search-results"></ol>
+    <button type="button" class="btn outline search-more" id="search-more" hidden>Show more results</button>
+    <ul id="search-picks" hidden>
+      {picks.map((p) => <li data-q={p.q.join('|')}><a href={u(p.href)}>{p.title}</a><p>{p.text}</p></li>)}
+    </ul>
     <noscript><p>Search needs JavaScript. Browse <a href={u('/glossary/')}>the glossary</a>, <a href={u('/playbooks/')}>playbooks</a> or <a href={u('/research/')}>research</a> instead.</p></noscript>
   </div>
   <script src={u('/js/search.js')} defer></script>

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
+import TransactionFlow from '../../components/TransactionFlow.astro';
 import { u } from '../../lib/url';
 import { playbooks } from '../../data/playbooks';
 import { quiz } from '../../data/quiz';
@@ -11,15 +12,28 @@ const items = [
   { icon: 'az', title: 'Glossary', href: '/glossary/', tag: `${glossary.length} terms`, text: 'Short, plain-English definitions of the EDI and payer terms used across the site.' },
   { icon: 'play', title: 'Videos', href: '/free/videos/', tag: `${videos.length} videos`, text: 'Short videos that explain one EDI topic at a time: claims, the 999 and 277CA acknowledgments, and adjudication.' },
   { icon: 'quiz', title: 'Quiz', href: '/free/quiz/', tag: `${quiz.length} questions`, text: 'Test what you know about EDI transactions, acknowledgments and claim outcomes, with every answer explained.' },
+  { icon: 'file-check', title: 'Fix a claim file', href: '/free/edi-file-exercise/', tag: 'Hands-on, 10 minutes', text: 'Find two errors in a made-up 837 claim file, fix them, and show exactly what changed.' },
   { icon: 'wrench', title: 'Troubleshooting playbooks', href: '/playbooks/', tag: `${playbooks.length} playbooks`, text: 'Start from the symptom you can see, walk the checks in order, and find who acts next.' },
-  { icon: 'open-book', title: 'From the book', href: '/book/#readers', tag: 'Free sample + companions', text: 'The free Prologue, chapter companions with full answer keys, and trace exercises now live under Book.' },
+  { icon: 'open-book', title: 'From the book', href: '/book/#readers', tag: 'Prologue + companions', text: 'The free Prologue, chapter companions with full answer keys, and trace exercises.' },
+] as const;
+const start = [
+  { who: 'I\'m new to this', steps: [['Read the free Prologue', '/book/prologue/'], ['See the six transactions in order', '/transactions/'], ['Take the quiz', '/free/quiz/']] },
+  { who: 'I have a problem now', steps: [['Find your symptom in the playbooks', '/playbooks/'], ['Check a test file', '/free/edi-file-checker/'], ['Look up a code', '/free/code-lookup/']] },
+  { who: 'I have an interview', steps: [['Practice five questions for your role', '/free/interview/'], ['Take the quiz', '/free/quiz/'], ['Trace three cases', '/b/1/practice/']] },
 ] as const;
 ---
-<Base title="Free Healthcare EDI Resources" description="Free healthcare EDI resources from the payer\'s perspective: glossary, short videos, a quiz and troubleshooting playbooks. No email needed." crumbs={[{ name: 'Free resources', path: '/free/' }]}>
+<Base title="Learn Healthcare EDI for Free" description="Learn healthcare EDI for free, from the payer's perspective: X12 transactions one by one, playbooks, short videos, a glossary and a quiz. No sign-up needed." crumbs={[{ name: 'Learn', path: '/free/' }]}>
   <div class="page wide">
-    <div class="kicker">Free · no email needed</div>
-    <h1>Free resources</h1>
-    <p class="lede">Everything here is free to use. Look up a term, watch a short video, test yourself with the quiz, or jump to a playbook when you have a problem in front of you. The code lookup, EDI file checker and EDI file compare are under <a href={u('/tools/')}>Tools</a>. Readers of the book will find the Prologue and chapter companions under <a href={u('/book/#readers')}>Book</a>.</p>
+    <div class="kicker">Free · no sign-up needed</div>
+    <h1>Learn</h1>
+    <p class="lede">Choose a goal or pick a transaction. Everything here is free. EDI (electronic data interchange) is how health plans, providers and employers send each other standard files, such as claims and payments. To check a file or look up a code, go to <a href={u('/tools/')}>Tools</a>.</p>
+    <h2 id="start">Where do I start?</h2>
+    <ul class="start-row">
+      {start.map((s) => <li><h3>{s.who}</h3><ol>{s.steps.map(([text, href]) => <li><a href={u(href)}>{text}</a></li>)}</ol></li>)}
+    </ul>
+    <h2 id="tx">Browse by transaction</h2>
+    <TransactionFlow />
+    <h2 id="all">All the ways to learn</h2>
     <div class="tiles tiles-3">
       {items.map((i) => (
         <a class="tile" href={u(i.href)}>

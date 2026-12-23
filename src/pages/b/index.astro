@@ -4,7 +4,7 @@ import { u } from '../../lib/url';
 import { SITE } from '../../config';
 import companions from '../../data/companions.json';
 ---
-<Base title="Book Chapter Companions" description={`Companions for ${SITE.bookTitle}: answer keys, interview questions and extra exercises for every chapter. Free, no email needed.`} crumbs={[{ name: 'Book', path: '/book/' }, { name: 'Companions', path: '/b/' }]}>
+<Base title="Book Chapter Companions" description={`Companions for ${SITE.bookTitle}: answer keys, interview questions and extra exercises for every chapter. Free, no sign-up needed.`} crumbs={[{ name: 'Book', path: '/book/' }, { name: 'Companions', path: '/b/' }]}>
   <div class="page wide">
     <div class="comp-hero">
       <div>
@@ -13,7 +13,7 @@ import companions from '../../data/companions.json';
       </div>
       <a class="comp-cover" href={u('/book/')}><img src={u('/cover-provisional.webp')} width="720" height="571" alt={`Cover of ${SITE.bookTitle}`} loading="eager" decoding="async" /></a>
     </div>
-    <p class="lede">Each chapter of the book ends with practice questions and a QR code that leads here. Every companion page has the full answer key, interview-style questions and extra exercises that follow the book's running case. They're free to use, with no email needed.</p>
+    <p class="lede">Each chapter of the book ends with practice questions and a QR code that leads here. Every companion page has the full answer key, interview-style questions and extra exercises that follow the book's running case. They're free to use, with no sign-up needed.</p>
     <p>Haven't read the book? You can still use these pages, because every answer explains its reasoning. Start with the <a href={u('/book/prologue/')}>free Prologue</a>, or <a href={u('/book/')}>learn about the book</a>.</p>
     <p class="meta">Answers cover both tracks where each applies: <b>Track A</b> (plain English, for operations readers) and <b>Track B</b> (X12, for technical readers).</p>
     <ol class="comp-list">
@@ -21,7 +21,6 @@ import companions from '../../data/companions.json';
         <li><a href={u(`/b/1/${c.ch}/`)}><span class="num">{Number(c.ch)}</span> {c.title}</a></li>
       ))}
     </ol>
-    <p>After the capstone: <a href={u('/b/1/practice/')}>more practice</a>, with trace exercises and every chapter's answer key.</p>
-    <p class="meta">Addresses follow the pattern <code>/b/1/NN/</code> (edition 1, chapter NN) and will not change. Answers are rebuilt when the book's chapters are final.</p>
+    <p>After the capstone: <a href={u('/b/1/practice/')}>more practice</a>, with three trace exercises and every chapter's answer key.</p>
   </div>
 </Base>

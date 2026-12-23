@@ -7,6 +7,10 @@ import { u } from '../../../lib/url';
 import companions from '../../../data/companions.json';
 import { playbooks } from '../../../data/playbooks';
 import VideoEmbed from '../../../components/VideoEmbed.astro';
+import TermText from '../../../components/TermText.astro';
+import TermDefs from '../../../components/TermDefs.astro';
+import { splitTerms } from '../../../lib/terms';
+import { longDate } from '../../../lib/date';
 import { videos, videoLd } from '../../../data/videos';
 
 type QA = { q: string; a?: string; track?: string; held?: boolean };
@@ -34,7 +38,7 @@ const topics: Record<string, string> = {
 };
 const title = `Ch ${n} Companion: ${topics[c.ch] ?? c.title}`;
 if (title.length > 41) throw new Error(`Companion title over 60 characters with suffix: ${title}`);
-const description = `Practice answer key and interview questions for Chapter ${n}: ${c.title}. Free, no email needed.`;
+const description = `Practice answer key and interview questions for Chapter ${n}: ${c.title}. Free, no sign-up needed.`;
 const hasA = c.practice.some((p) => p.track === 'A');
 const hasB = c.practice.some((p) => p.track === 'B');
 const showFilter = hasA && hasB;
@@ -51,6 +55,11 @@ const related: Record<string, string[]> = {
   '17': ['/playbooks/authorization-approved-claim-denied/', '/playbooks/retro-termination-after-payment/'],
 };
 const rel = (related[c.ch] ?? []).map((p) => playbooks.find((b) => b.path === p)).filter(Boolean) as typeof playbooks;
+// Answers with their glossary terms marked, and every term used on the page.
+const practice = c.practice.map((p) => ({ ...p, parts: splitTerms(p.a ?? '') }));
+const interview = c.interview.map((p) => ({ ...p, parts: splitTerms(p.a ?? '') }));
+const summary = splitTerms(c.summary ?? '');
+const used = [summary, ...practice.map((p) => p.parts), ...interview.map((p) => p.parts)].flat().flatMap((p) => p.slug ?? []);
 const heldText = 'Answer coming soon: it is being checked against its source.';
 
 const chVideos = videos.filter((v) => v.chapter === c.ch);
@@ -67,15 +76,14 @@ const ld = [...(chVideos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Reco
     <div class="kicker">Online companion · Chapter {n}</div>
     <h1>{c.title}</h1>
     <p class="lede">The practice answer key and interview questions for Chapter {n}. Try each question first, then open the answer.</p>
-    <p class="meta">Last reviewed {SITE.lastReviewed} · (A) questions suit every reader; (B) questions use Track B. Each question has its own link, for example <code>#p2</code> or <code>#q7</code>.</p>
+    <p class="meta">Last reviewed {longDate(SITE.lastReviewed)} · A questions suit every reader; B questions use X12. Tap an underlined term for its definition.</p>
 
     {c.summary && (
       <>
         <h2 id="summary">Chapter summary</h2>
-        <div class="comp-summary"><p>{c.summary}</p></div>
+        <div class="comp-summary"><p><TermText parts={summary} /></p></div>
       </>
     )}
-    <p class="meta">Color figures for this chapter will be added when the chapter is final. Terms: see the <a href={u('/glossary/')}>glossary</a>.</p>
 
     {chVideos.length > 0 && (
       <>
@@ -83,6 +91,8 @@ const ld = [...(chVideos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Reco
         {chVideos.map((v) => <VideoEmbed video={v} />)}
       </>
     )}
+
+    {['04', '05'].includes(c.ch) && <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> shows the envelopes one segment per line and finds wrong counts and control numbers. It runs in your browser, so nothing is sent or saved.</p>}
 
     <section class="practice" aria-labelledby="practice-key">
       <h2 id="practice-key">Practice answer key</h2>
@@ -97,12 +107,12 @@ const ld = [...(chVideos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Reco
         )}
         <button type="button" id="toggle-all" aria-pressed="false" hidden>Expand all</button>
       </div>
-      {c.practice.map((p, i) => (
+      {practice.map((p, i) => (
         <div class={p.held ? 'qa held' : 'qa'} id={`p${i + 1}`} data-track={p.track}>
           <h3><a class="anchor" href={`#p${i + 1}`} aria-label={`Link to practice question ${i + 1}`}>{i + 1}.</a> {p.track && <span class={`tag ${p.track === 'A' ? 'a' : 'b'}`}>{p.track}</span>} {p.q}</h3>
           {p.held
             ? <p class="meta">{heldText}</p>
-            : <details class="answer"><summary>Show answer</summary><p>{p.a}</p></details>}
+            : <details class="answer"><summary>Show answer</summary><p><TermText parts={p.parts} /></p></details>}
         </div>
       ))}
     </section>
@@ -111,12 +121,12 @@ const ld = [...(chVideos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Reco
       <>
         <h2 id="interview">Interview-ready questions</h2>
         <p>Answers are sized for a spoken reply. Say the official term first, then the business reason, then one example.</p>
-        {c.interview.map((p, i) => (
+        {interview.map((p, i) => (
           <div class={p.held ? 'qa held' : 'qa'} id={`q${i + 1}`}>
             <h3><a class="anchor" href={`#q${i + 1}`} aria-label={`Link to interview question ${i + 1}`}>Q{i + 1}.</a> {p.q}</h3>
             {p.held
               ? <p class="meta">{heldText}</p>
-              : <details class="answer"><summary>Show model answer</summary><p>{p.a}</p></details>}
+              : <details class="answer"><summary>Show model answer</summary><p><TermText parts={p.parts} /></p></details>}
           </div>
         ))}
       </>
@@ -126,6 +136,7 @@ const ld = [...(chVideos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Reco
       <div class="notice">Related playbooks: {rel.map((b, i) => (<>{i > 0 && ' · '}<a href={u(b.path)}>{b.title}</a></>))}</div>
     )}
 
+    <TermDefs slugs={used} />
     <nav class="comp-nav" aria-label="Chapter companions">
       {prev ? <a rel="prev" href={u(`/b/1/${prev.ch}/`)}>← Chapter {Number(prev.ch)}</a> : <span></span>}
       <a href={u('/b/')}>All companions</a>

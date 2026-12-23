@@ -1,0 +1,354 @@
+---
+import Base from '../../layouts/Base.astro';
+import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
+import Callout from '../../components/Callout.astro';
+import BarChart from '../../components/BarChart.astro';
+import PairBars from '../../components/PairBars.astro';
+import { SITE } from '../../config';
+import { u } from '../../lib/url';
+import { articles } from '../../data/research';
+
+const a = articles.find((x) => x.path === '/research/us-healthcare-spending-2025/')!;
+const url = new URL(u(a.path), Astro.site).href;
+const description = 'U.S. health spending hit $5.7 trillion in 2025. Why Medicaid passed $1 trillion with fewer members, and why private plans kept less of each premium dollar.';
+const SRC = {
+  hist: 'https://www.cms.gov/data-research/statistics-trends-and-reports/national-health-expenditure-data/historical',
+  tos: 'https://www.cms.gov/files/zip/national-health-expenditures-type-service-source-funds-cy-1960-2025.zip',
+  tables: 'https://www.cms.gov/files/zip/nhe-tables.zip',
+  hi: 'https://www.cms.gov/files/document/highlights.pdf',
+  def: 'https://www.cms.gov/files/document/definitions-sources-methods.pdf',
+  mlr: 'https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-B/part-158/subpart-B/section-158.221',
+  wftc: 'https://www.medicaid.gov/medicaid/downloads/wftc-legsltn-overview-slide.pdf',
+  sdp: 'https://www.cms.gov/newsroom/fact-sheets/medicaid-managed-care-state-directed-payments-medicaid-fee-service-targeted-medicaid-practitioner',
+  kff: 'https://www.kff.org/quick-insights/aca-marketplace-enrollment-is-down-by-3-million-after-big-jump-in-premium-payments/',
+};
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'Article',
+  headline: a.title, description, datePublished: a.date, dateModified: a.date,
+  mainEntityOfPage: url, url, inLanguage: 'en-US',
+  image: new URL(u('/og/research/us-healthcare-spending-2025.png'), Astro.site).href,
+  author: { '@type': 'Organization', name: SITE.researchByline, url: new URL(u('/research/'), Astro.site).href },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+  about: ['National health expenditures', 'Medicaid', 'Private health insurance', 'Medical loss ratio', 'Hospital spending'],
+  citation: [SRC.hist, SRC.tables, SRC.hi, SRC.def],
+}];
+
+// All amounts: CMS National Health Expenditure Accounts, December 16, 2026 release. Billions of current dollars unless noted.
+// Tables 1 and 23. Price = NHE price index; use and mix = what is left after prices and population (our calculation).
+const drivers = [
+  { year: '2024', total: '8.1%', price: 2.5, pop: 0.9, use: 4.5 },
+  { year: '2025', total: '7.6%', price: 2.3, pop: 0.5, use: 4.7 },
+];
+// Table 1.
+const growth = [['2022', 4.7, 9.7], ['2023', 7.1, 6.8], ['2024', 8.1, 5.6], ['2025', 7.6, 5.0]] as const;
+// Type of service and source of funds file, change 2024 to 2025. Rows sum to 404.0.
+const services = [
+  { label: 'Hospital care', v: 160.9, g: '9.7%' },
+  { label: 'Physician and clinical services', v: 81.1, g: '7.2%' },
+  { label: 'Retail prescription drugs', v: 48.6, g: '10.2%' },
+  { label: 'Other health, residential and personal care', v: 27.7, g: '8.5%' },
+  { label: 'Home health care', v: 18.3, g: '11.1%' },
+  { label: 'Administration and non-medical insurance costs', v: 17.1, g: '4.5%' },
+  { label: 'Nursing care facilities¹', v: 13.9, g: '6.3%' },
+  { label: 'All remaining spending', v: 36.3, g: '3.8%' },
+];
+// Table 20, change 2024 to 2025. Rows sum to 133.7.
+const priv = [
+  { label: 'Hospital care', v: 66.8, g: '+12.0%' },
+  { label: 'Physician and clinical services', v: 39.7, g: '+7.8%' },
+  { label: 'Retail prescription drugs', v: 22.0, g: '+13.1%' },
+  { label: 'All other care', v: 14.0, g: '+6.2%' },
+  { label: 'Non-medical costs', v: -8.8, g: '−5.0%' },
+];
+// Table 25: share of spending that did not go to medical care, private health insurance.
+const nonMed = [[2016, 11.1], [2017, 11.5], [2018, 12.9], [2019, 11.5], [2020, 13.8], [2021, 11.3], [2022, 11.4], [2023, 11.3], [2024, 10.7], [2025, 9.4]] as const;
+// Table 25: medical ratios.
+const ratios = [
+  { name: 'Private health insurance', c: 'gold', from: 89.3, to: 90.6, spend: '$1,766.0B', note: 'Non-medical costs fell $8.8 billion' },
+  { name: 'Medicaid managed care', c: 'teal', from: 91.1, to: 91.3, spend: '$586.7B', note: 'Non-medical costs rose $4.8 billion' },
+  { name: 'Medicare private plans²', c: 'slate', from: 91.4, to: 90.3, spend: '$717.2B', note: 'Non-medical costs rose $12.3 billion' },
+];
+// Table 21.
+const medicaid = [[2019, 72.9, 615.4], [2020, 76.2, 672.5], [2021, 84.4, 738.5], [2022, 91.0, 810.4], [2023, 92.4, 874.2], [2024, 84.3, 939.8], [2025, 81.1, 1030.2]] as const;
+const money = (b: number) => (b >= 1000 ? `$${(b / 1000).toFixed(2)}T` : `$${Math.round(b)}B`);
+// Table 16.
+const rx = [
+  ['Private insurance', '$168.1', '$190.1', '+$22.0', '+13.1%'],
+  ['Medicare', '$174.1', '$191.9', '+$17.9', '+10.3%'],
+  ['Medicaid', '$53.4', '$57.8', '+$4.4', '+8.3%'],
+  ['Out of pocket', '$55.8', '$58.4', '+$2.6', '+4.7%'],
+  ['All other sources', '$23.9', '$25.6', '+$1.6', '+6.7%'],
+  ['Total', '$475.2', '$523.8', '+$48.6', '+10.2%'],
+];
+---
+<Base title="2025 U.S. Health Spending: $5.7 Trillion" {description} author={SITE.researchByline} ogType="article" jsonLd={ld} ogTitle={a.title} ogImage="/og/research/us-healthcare-spending-2025.png" ogImageAlt={`Article card: ${a.title}`}
+  crumbs={[{ name: 'Research', path: '/research/' }, { name: 'U.S. health spending 2025', path: a.path }]}>
+  <article class="page nhe25">
+    <div class="kicker">{a.kicker}</div>
+    <h1>{a.title}</h1>
+    <p class="lede">The United States spent $5.7 trillion on health care in 2025, 7.6% more than the year before. Medicaid crossed $1 trillion for the first time, with 11 million fewer members than in 2023. Private health plans paid 9.8% more for care, while the part of the premium left for everything else shrank.</p>
+    <p class="article-meta">By <a href={u('/about/')}>{SITE.researchByline}</a> · <time datetime={a.date}>{a.dateLabel}</time> · {a.readMins} min read</p>
+    <ShareBar title={a.title} path={a.path} summary={description} />
+
+    <ul class="stat-row" aria-label="U.S. health spending, 2025">
+      <li><b>$5.71T</b><span>Total U.S. health spending, up 7.6%</span></li>
+      <li class="key"><b>$1.03T</b><span>Medicaid spending, up 9.6%</span></li>
+      <li><b>9.4%</b><span>Share of private insurance spending left after medical care</span></li>
+      <li><b>18.5%</b><span>Share of gross domestic product (GDP)</span></li>
+    </ul>
+    <p class="stat-note">Calendar year 2025, from the National Health Expenditure (NHE) Accounts released December 16, 2026 by the Centers for Medicare &amp; Medicaid Services (CMS). Current dollars. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
+
+    <Callout variant="takeaways" title="Key takeaways">
+      <ul>
+        <li><b>More care, not higher prices, drove most of the growth.</b> Prices explain less than a third of the 7.6% increase.</li>
+        <li><b>Private plans had less left over.</b> For every $100 of private insurance spending, $9.40 went to something other than medical care, down from $10.70 in 2024.</li>
+        <li><b>Medicaid spent $90 billion more on 3.2 million fewer people.</b> Average spending reached $12,703 per enrollee.</li>
+        <li><b>Hospitals took 40 cents of each added dollar,</b> and almost half of the increase in what private plans paid for care.</li>
+      </ul>
+    </Callout>
+
+    <ArticleToc path={a.path} />
+
+    <p>This article covers what changed in 2025. For the year before, including why Medicaid costs rose as enrollment fell, see <a href={u('/research/us-healthcare-spending-2024/')}>our article on 2024 health spending</a>.</p>
+
+    <h2 id="drivers">A third year of fast growth, mostly from use of care</h2>
+    <p>Health spending grew 7.1% in 2023, 8.1% in 2024 and 7.6% in 2025. The economy grew more slowly each year, so health care’s share of GDP rose from 17.6% in 2023 to 18.5% in 2025. Spending averaged $16,667 per person. <a href="#src-2">[2]</a></p>
+
+    <figure class="rchart" id="fig-1" aria-labelledby="fig-1-t">
+      <div class="rchart-num">Figure 1</div>
+      <div class="rchart-title" id="fig-1-t">Health spending has outgrown the economy since 2023</div>
+      <PairBars aName="Health spending growth" bName="GDP growth" aMax={10} bMax={10}
+        rows={growth.map(([y, h, g]) => ({ label: y, a: h, aDisp: `${h.toFixed(1)}%`, b: g, bDisp: `${g.toFixed(1)}%` }))} />
+      <figcaption>Annual growth in current dollars. Source: CMS NHE Table 1 <a href="#src-2">[2]</a>.</figcaption>
+    </figure>
+
+    <p>Prices were not the main reason. CMS’s price index for all health spending rose 2.3% in 2025, a little less than in 2024. The population grew about 0.5%. Most of the rest came from people using more care, or more complex and costly care. <a href="#src-2">[2]</a></p>
+
+    <figure class="rchart" id="fig-2" aria-labelledby="fig-2-t">
+      <div class="rchart-num">Figure 2</div>
+      <div class="rchart-title" id="fig-2-t">What drove spending growth, 2024 and 2025</div>
+      <ul class="legend" aria-hidden="true">
+        <li><span class="sw d-price"></span>Prices</li><li><span class="sw d-pop"></span>Population</li><li><span class="sw d-use"></span>Use and mix of care per person</li>
+      </ul>
+      <ul class="drv" role="list">
+        {drivers.map((d) => (
+          <li>
+            <span class="drv-y"><b>{d.year}</b> {d.total}</span>
+            <span class="drv-bar" style={`width:${((d.price + d.pop + d.use) / 7.9) * 100}%`}>
+              <span class="d-price" style={`flex:${d.price}`}><span class="sr-only">Prices </span>{d.price.toFixed(1)}</span>
+              <span class="d-pop" style={`flex:${d.pop}`}><span class="sr-only">Population </span>{d.pop.toFixed(1)}</span>
+              <span class="d-use" style={`flex:${d.use}`}><span class="sr-only">Use and mix of care per person </span>{d.use.toFixed(1)}</span>
+            </span>
+          </li>
+        ))}
+      </ul>
+      <figcaption>Percentage points of growth. “Use and mix” is our calculation: what remains after prices and population, including changes in age and in the kinds of care people receive. The factors multiply rather than add, so the parts come to slightly less than the total. Source: CMS NHE Tables 1 and 23 <a href="#src-2">[2]</a>.</figcaption>
+    </figure>
+
+    <h2 id="services">Where the extra $404 billion went</h2>
+    <p>Hospitals received $161 billion of the increase, about 40 cents of every added dollar. Physician and clinical services took 20 cents and retail prescription drugs 12 cents. Home health grew fastest of all, at 11.1%, but from a much smaller base. <a href="#src-1">[1]</a></p>
+
+    <figure class="rchart" id="fig-3" aria-labelledby="fig-3-t">
+      <div class="rchart-num">Figure 3</div>
+      <div class="rchart-title" id="fig-3-t">Increase in annual spending by service, 2024 to 2025</div>
+      <ul class="hbars" role="list">
+        {services.map((b, i) => (
+          <li class={i < 3 ? 'hi' : undefined}>
+            <span class="hb-label">{b.label}</span>
+            <span class="hb-track" aria-hidden="true"><span class="hb-bar" style={`width:${((b.v / 160.9) * 100).toFixed(2)}%`}></span></span>
+            <span class="hb-val">${b.v.toFixed(1)}B <small>+{b.g}</small></span>
+          </li>
+        ))}
+      </ul>
+      <figcaption>Billions of current dollars, with growth in each category. ¹ Includes continuing care retirement communities. Source <a href="#src-1">[1]</a>.</figcaption>
+    </figure>
+
+    <h2 id="private">Private plans: care costs outran premiums</h2>
+    <p>Private health insurance spending rose 8.2% to $1.77 trillion. Inside that total, two lines moved in opposite directions. Payments for medical care grew 9.8%, or $142.5 billion. Everything else fell 5.0%, or $8.8 billion. CMS calls that second line non-medical insurance expenditures. It covers administration, taxes and fees, changes in reserves, and underwriting gains or losses. <a href="#src-2">[2]</a> <a href="#src-4">[4]</a></p>
+    <p>CMS says the drop was likely the result of medical spending growing faster than plans expected, which cut into profits at some insurers. <a href="#src-3">[3]</a></p>
+
+    <figure class="rchart" id="fig-4" aria-labelledby="fig-4-t">
+      <div class="rchart-num">Figure 4</div>
+      <div class="rchart-title" id="fig-4-t">What changed in private insurance spending, 2024 to 2025</div>
+      <ul class="divb" role="list">
+        {priv.map((b) => (
+          <li class={b.v < 0 ? 'neg' : 'pos'}>
+            <span class="hb-label">{b.label}</span>
+            <span class="dv-track" aria-hidden="true"><span class="dv-bar" style={b.v < 0 ? `right:85%;width:${((-b.v / 66.8) * 85).toFixed(2)}%` : `left:15%;width:${((b.v / 66.8) * 85).toFixed(2)}%`}></span></span>
+            <span class="hb-val">{b.v < 0 ? '−' : '+'}${Math.abs(b.v).toFixed(1)}B <small>{b.g}</small></span>
+          </li>
+        ))}
+        <li class="sum"><span class="hb-label">Net change</span><span class="hb-val">+$133.7B <small>+8.2%</small></span></li>
+      </ul>
+      <figcaption>Billions of current dollars. CMS counts employer plans, Marketplace, Medigap and other private coverage. For self-insured employers, the premium is an estimated equivalent. Medicare Advantage is counted under Medicare. Source: CMS NHE Table 20 <a href="#src-2">[2]</a>.</figcaption>
+    </figure>
+
+    <p>Hospitals accounted for 47% of the added medical cost. Private insurance payments to hospitals have now grown about 12% a year for three years. Enrollment does not explain it: private coverage grew just 0.6% in 2025, while spending per enrollee rose 7.5%, to $8,143. <a href="#src-2">[2]</a></p>
+
+    <BarChart id="fig-5" num="5" orient="v" title="Share of private insurance spending that did not go to medical care (%)"
+      bars={nonMed.map(([y, v]) => ({ label: String(y), value: v, display: v.toFixed(1), highlight: y === 2025 }))}
+      unit="Non-medical share (%)" labelHead="Year" max={16.5}
+      caption="Non-medical costs as a share of private health insurance spending. In CMS’s tables, 2025 is the lowest year since at least 2000. The 2020 peak reflects care that was put off early in the pandemic. Source: CMS NHE Tables 20 and 25 [2]." />
+
+    <Callout variant="calc" title="Worked example: what 1.3 points means">
+      <p>Take a plan that collects <b>$500 million</b> a year in premiums. At the 2024 national average, 10.7% ($53.5 million) is left after paying for care. At the 2025 average, 9.4% ($47.0 million) is left. That is <b>$6.5 million less</b> to cover staff, systems, taxes and any margin. Illustrative only.</p>
+    </Callout>
+
+    <h3 id="plan-types">The squeeze was not the same everywhere</h3>
+    <p>CMS publishes the share of spending that went to medical care for each type of plan. It rose sharply for private insurance, edged up in Medicaid managed care and fell for Medicare private plans.</p>
+
+    <figure class="rchart" id="fig-6" aria-labelledby="fig-6-t">
+      <div class="rchart-num">Figure 6</div>
+      <div class="rchart-title" id="fig-6-t">Medical care as a share of plan spending, 2024 to 2025</div>
+      <ul class="rcards" role="list">
+        {ratios.map((r) => (
+          <li class={r.c}>
+            <div class="rc-h">{r.name}</div>
+            <div class="rc-n"><span>{r.from.toFixed(1)}%</span> <span aria-hidden="true">→</span><span class="sr-only"> to </span> <b>{r.to.toFixed(1)}%</b></div>
+            <div class="rc-d">{r.to > r.from ? '▲ up' : '▼ down'} {Math.abs(r.to - r.from).toFixed(1)} points</div>
+            <div class="rc-s"><b>{r.spend}</b> total 2025 spending</div>
+            <div class="rc-s">{r.note}</div>
+          </li>
+        ))}
+      </ul>
+      <figcaption>² Medicare Advantage and Part D plans. Source: CMS NHE Table 25 <a href="#src-2">[2]</a>.</figcaption>
+    </figure>
+
+    <Callout variant="check" title="Not the same as the medical loss ratio">
+      <p>These are national averages from economic accounts. The medical loss ratio that insurers report under the Affordable Care Act uses a different formula. It adds spending on quality improvement to claims, and subtracts certain taxes and fees from premiums. Do not compare the two directly. <a href="#src-5">[5]</a></p>
+    </Callout>
+
+    <h2 id="medicaid">Medicaid: past $1 trillion with fewer members</h2>
+    <p>Medicaid spending rose 9.6% to $1.03 trillion, while average enrollment fell by 3.2 million, to 81.1 million. Compared with the 2023 enrollment peak, the program covered 11.3 million fewer people and spent $156 billion more. <a href="#src-2">[2]</a> <a href="#src-3">[3]</a></p>
+
+    <figure class="rchart" id="fig-7" aria-labelledby="fig-7-t">
+      <div class="rchart-num">Figure 7</div>
+      <div class="rchart-title" id="fig-7-t">Medicaid enrollment and spending, 2019 to 2025</div>
+      <div class="two">
+        <div>
+          <div class="two-h" id="fig-7-a">Average enrollment (millions)</div>
+          <ul class="vbars en" role="list" aria-labelledby="fig-7-a">
+            {medicaid.map(([y, e]) => <li class={y === 2023 ? 'pk' : undefined}><span class="vb-col"><span class="vb-val">{e.toFixed(1)}</span><span class="vb-bar" style={`height:${((e / 110) * 100).toFixed(1)}%`}></span></span><span class="vb-label">{y}</span></li>)}
+          </ul>
+        </div>
+        <div>
+          <div class="two-h" id="fig-7-b">Total spending</div>
+          <ul class="vbars sp" role="list" aria-labelledby="fig-7-b">
+            {medicaid.map(([y, , s]) => <li class={y === 2025 ? 'pk' : undefined}><span class="vb-col"><span class="vb-val">{money(s)}</span><span class="vb-bar" style={`height:${((s / 1226) * 100).toFixed(1)}%`}></span></span><span class="vb-label">{y}</span></li>)}
+          </ul>
+        </div>
+      </div>
+      <figcaption>Gold marks the enrollment peak (2023) and the first year above $1 trillion (2025). Source: CMS NHE Table 21 <a href="#src-2">[2]</a>.</figcaption>
+    </figure>
+
+    <p>CMS gives three reasons for the 13.9% rise in spending per enrollee: <a href="#src-3">[3]</a></p>
+    <ul>
+      <li><b>Who is enrolled.</b> The members who remain need more care on average than those who left.</li>
+      <li><b>State-directed payments.</b> States tell Medicaid managed care plans to pay certain providers, often hospitals, in a set way or at higher rates. These payments grew an average of 34.8% a year from 2023 through 2025.</li>
+      <li><b>Higher rates</b> paid to providers and to managed care plans.</li>
+    </ul>
+    <p>Two figures show where the money moved. Medicaid payments to hospitals rose $38 billion, which is 42% of the program’s increase. Spending through Medicaid managed care plans rose 13.1%, to $587 billion. The federal government and the states each paid nearly 10% more. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
+    <p>To see your state, use our <a href={u('/research/data/medicaid-spending-by-state/')}>interactive Medicaid map</a>. It uses federal fiscal years, so its totals differ from the calendar-year figures here.</p>
+
+    <h2 id="drugs">Drug prices slipped, drug spending jumped</h2>
+    <p>Retail prescription drug spending grew 10.2% to $523.8 billion, even though CMS’s price index for those drugs fell 0.5%. CMS attributes almost all of the growth to use and to the mix of drugs, and names GLP-1 medicines for diabetes and obesity as part of the reason for fast growth since 2023. <a href="#src-2">[2]</a> <a href="#src-3">[3]</a></p>
+    <p>The payer picture changed too. In 2024, Medicare accounted for most of the increase. In 2025, private insurance added the most.</p>
+    <div class="table-wrap"><table class="mini-table rx">
+      <caption class="sr-only">Retail prescription drug spending by payer, 2024 and 2025, billions of dollars</caption>
+      <thead><tr><th scope="col">Payer</th><th scope="col">2024</th><th scope="col">2025</th><th scope="col">Change</th><th scope="col">Growth</th></tr></thead>
+      <tbody>{rx.map((r, i) => <tr class={i === 0 ? 'hl' : i === rx.length - 1 ? 'tot' : undefined}>{r.map((c) => <td>{c}</td>)}</tr>)}</tbody>
+    </table></div>
+    <p class="stat-note">Billions of current dollars. Changes are calculated before rounding. CMS counts drug spending after manufacturer rebates; drugs given in hospitals and doctors’ offices are counted there instead. Sources <a href="#src-1">[1]</a> <a href="#src-4">[4]</a>.</p>
+
+    <Callout variant="payer" title="From the payer’s perspective">
+      <p>A plan can check whether its own year looked like the national one, using files it already has:</p>
+      <ul>
+        <li><b>Member months</b> from <a href={u('/transactions/834/')}>834 enrollment files</a> show whether membership or cost per member moved.</li>
+        <li><b>Services and mix</b> from <a href={u('/transactions/837/')}>837 claims</a> show whether members used more care or more complex care.</li>
+        <li><b>Paid amounts</b> from <a href={u('/transactions/835/')}>835 remittances</a> show whether the price per service changed.</li>
+      </ul>
+      <p>In Medicaid, separate state-directed payments first. Left in, they can look like a jump in hospital prices or use.</p>
+    </Callout>
+
+    <h2 id="next">What the 2025 numbers do not show yet</h2>
+    <p>Three policy changes will show up mainly in later years’ accounts.</p>
+    <ol class="tl">
+      <li><span class="tl-d">2026</span><div><b>Enhanced Marketplace tax credits ended after 2025.</b> KFF, citing federal data, reports 19.2 million people with paid-up Marketplace coverage in February 2026, down from 22.1 million in 2025. <a href="#src-6">[6]</a></div></li>
+      <li><span class="tl-d">January 2027</span><div><b>Medicaid work and community engagement rules begin.</b> Many adults aged 19 to 64 in the expansion group will need to show 80 hours a month of work or other qualifying activity, unless they are exempt. States may start earlier. <a href="#src-7">[7]</a></div></li>
+      <li><span class="tl-d">2028 onward</span><div><b>Older state-directed payments start to shrink.</b> Under a 2025 law, those above the new limits must come down by 10 percentage points a year, starting with rating periods that begin on or after January 1, 2028. CMS proposed the detailed rules in May 2026. <a href="#src-8">[8]</a></div></li>
+    </ol>
+
+    <h2 id="methods">Methods</h2>
+    <p>We used the CMS NHE historical data for 1960–2025, released December 16, 2026. Dollar changes and shares of the increase are our calculations from CMS’s published amounts. The use and mix figure divides growth in price-adjusted spending by population growth. All growth rates use current dollars, and no projections are included. CMS revises earlier years with each release, so these figures may change. Enrollment is an average for the year. Charts are our own, drawn from the published numbers.</p>
+
+    <ShareBar title={a.title} path={a.path} summary={description} where="end" />
+
+    <section class="sources" aria-labelledby="sources-h">
+      <h2 id="sources-h">Sources</h2>
+      <ol>
+        <li id="src-1">CMS. <a href={SRC.tos} rel="noopener">National Health Expenditures by Type of Service and Source of Funds, CY 1960–2025</a> (data file), via <a href={SRC.hist} rel="noopener">NHE Historical</a>.</li>
+        <li id="src-2">CMS. <a href={SRC.tables} rel="noopener">NHE Tables</a> (Table 1, totals and GDP; Table 3, sources of funds; Table 20, private insurance; Table 21, enrollment; Table 23, prices; Table 25, insurer ratios).</li>
+        <li id="src-3">CMS. <a href={SRC.hi} rel="noopener">National Health Expenditures 2025 Highlights</a>.</li>
+        <li id="src-4">CMS. <a href={SRC.def} rel="noopener">National Health Expenditure Accounts: Methodology Paper, 2025</a>.</li>
+        <li id="src-5">Electronic Code of Federal Regulations. <a href={SRC.mlr} rel="noopener">45 CFR 158.221, Formula for calculating an issuer’s medical loss ratio</a>.</li>
+        <li id="src-6">KFF. <a href={SRC.kff} rel="noopener">ACA Marketplace Enrollment Is Down By 3 Million After Big Jump in Premium Payments</a>. June 29, 2026.</li>
+        <li id="src-7">CMS. <a href={SRC.wftc} rel="noopener">Overview of Medicaid provisions in Public Law 119-21</a> (section 71119).</li>
+        <li id="src-8">CMS. <a href={SRC.sdp} rel="noopener">Medicaid Managed Care State Directed Payments proposed rule (CMS-2449-P)</a>, fact sheet. May 20, 2026.</li>
+      </ol>
+      <p class="stat-note">Found an error? <a href={u('/contact/')}>Tell us</a>. Corrections are dated on the page they affect.</p>
+    </section>
+  </article>
+</Base>
+
+<style>
+  .hb-val { min-width: 8.4em; }
+  .hb-val small { display: inline-block; min-width: 4em; font-weight: 400; color: var(--soft); font-size: 13px; }
+
+  /* Fig 2: growth drivers */
+  .d-price { background: var(--r-gold); } .d-use { background: var(--r-teal); }
+  .d-pop { background: var(--r-slate) repeating-linear-gradient(135deg, rgba(255,255,255,.18) 0 6px, transparent 6px 12px); }
+  .drv { list-style: none; padding: 0; margin: 0 0 10px; }
+  .drv li { display: grid; grid-template-columns: 96px 1fr; align-items: center; gap: 10px; padding: 5px 0; }
+  .drv-bar { display: flex; gap: 3px; height: 40px; border-radius: 4px; overflow: hidden; }
+  .drv-bar > span { display: flex; align-items: center; justify-content: center; min-width: 32px; color: #fff; font: 700 15px var(--font-head); }
+  @media (max-width: 560px) { .drv li { grid-template-columns: 1fr; gap: 3px; } }
+
+  /* Fig 4: bars either side of a zero line */
+  .divb { list-style: none; padding: 0; margin: 0 0 10px; }
+  .divb li { display: grid; grid-template-columns: minmax(96px, 30%) 1fr auto; align-items: center; gap: 10px; padding: 5px 0; font-size: 15px; }
+  .dv-track { position: relative; height: 20px; background: linear-gradient(90deg, transparent calc(15% - 1px), #6b7280 calc(15% - 1px) calc(15% + 1px), transparent calc(15% + 1px)); }
+  .dv-bar { position: absolute; top: 0; height: 100%; background: var(--r-teal); }
+  .divb .neg .dv-bar { background: var(--r-down); } .divb .neg .hb-val { color: var(--r-down); }
+  .divb .sum { border-top: 2px solid var(--ink); margin-top: 4px; grid-template-columns: 1fr auto; font-weight: 700; }
+
+  /* Fig 6: ratio cards */
+  .rcards { list-style: none; padding: 0; margin: 0 0 10px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .rcards li { --c: var(--r-teal); border: 1px solid var(--line); border-top: 4px solid var(--c); border-radius: 0 0 8px 8px; padding: 12px 14px; }
+  .rcards .gold { --c: var(--r-gold); } .rcards .slate { --c: var(--r-slate); }
+  .rc-h { font: 700 16px var(--font-head); color: var(--navy); }
+  .rc-n { font: 400 20px/1.3 var(--font-head); color: var(--soft); margin: 6px 0 2px; } .rc-n b { font-size: 30px; color: var(--c); }
+  .rc-d { font-weight: 700; font-size: 15px; color: var(--c); margin-bottom: 8px; }
+  .rc-s { font-size: 14px; color: var(--soft); border-top: 1px solid var(--line); padding: 6px 0; } .rc-s b { color: var(--ink); }
+
+  /* Fig 7: enrollment beside spending */
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; }
+  .two-h { font: 700 14.5px var(--font-head); color: var(--navy); margin-bottom: 6px; }
+  .en .vb-bar { background: var(--r-slate); } .sp .vb-bar { background: var(--r-teal); }
+  .vbars li.pk .vb-bar { background: var(--r-gold); } .vbars li.pk .vb-val { font-weight: 700; color: var(--r-gold); }
+
+  .rx .hl td { background: #faf6ef; font-weight: 600; } .rx .tot td { font-weight: 800; border-top: 2px solid var(--ink); }
+
+  /* Policy timeline */
+  .tl { list-style: none; padding: 0; margin: 14px 0; }
+  .tl li { display: grid; grid-template-columns: 128px 1fr; gap: 16px; padding: 12px 0 12px 16px; border-left: 4px solid var(--r-slate); }
+  .tl li + li { border-top: 1px solid var(--line); }
+  .tl-d { font: 700 16px/1.5 var(--font-head); color: var(--r-gold); }
+
+  @media (max-width: 640px) { .rcards, .two { grid-template-columns: 1fr; } .tl li { grid-template-columns: 1fr; gap: 2px; } }
+  @media (max-width: 560px) {
+    .divb li { grid-template-columns: 1fr auto; grid-template-areas: "l v" "t t"; row-gap: 3px; } .dv-track { grid-area: t; }
+    .hb-val, .hb-val small { min-width: 0; }
+    .rx { font-size: 13.5px; } .rx :is(th, td) { padding: 6px 5px; }
+  }
+</style>

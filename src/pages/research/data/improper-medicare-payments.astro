@@ -55,6 +55,7 @@ const data = { rows };
   <article class="dchart" aria-labelledby="set-h">
     <div class="dc-head"><div><div class="dc-name">Improper payments by setting, {now.year}</div><h2 id="set-h">Physician services and hospital outpatient departments account for {(100 * (raw.settings2026[0][1] as number + (raw.settings2026[1][1] as number)) / raw.total2026).toFixed(0)}% of improper dollars</h2></div></div>
     <div class="pbars why">{raw.settings2026.map(([name, v], i) => <div style={`--c:${i < 2 ? '#b45a24' : '#22659c'}`}><span>{name}</span><i style={`width:${(100 * (v as number) / (raw.settings2026[0][1] as number)).toFixed(1)}%`}></i><b>${(v as number).toFixed(1)}B</b></div>)}</div>
+    <div class="dsrc"><p>These are the settings in CMS’s own table. CMS also reports hospital outpatient claims by bill type, which gives $5.5 billion, the figure in our <a href={u('/research/medicare-payment-integrity/')}>article</a>.</p></div>
   </article>
 
   <h2>What each cause means</h2>

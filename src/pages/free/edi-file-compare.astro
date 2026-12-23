@@ -7,6 +7,8 @@ import { SITE } from '../../config';
 const pageUrl = new URL(u('/free/edi-file-compare/'), Astro.site).href;
 const ld = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'EDI file compare', url: pageUrl,
+  description: 'Paste two X12 files, such as before and after a fix, to see which segments and elements changed. The files stay in your browser.',
+  featureList: ['Elements with a different value', 'Segments that are only in one file', 'The claim or member each change is in'],
   applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
   isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   publisher: { '@type': 'Organization', name: SITE.owner },
@@ -16,7 +18,7 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
 <Base fiction privatePage title="EDI File Compare for X12 Files" description="Free EDI file compare. Paste two X12 files and see which segments and elements changed, claim by claim. Nothing leaves your browser."
   crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'EDI file compare', path: '/free/edi-file-compare/' }]} jsonLd={ld}>
   <div class="page">
-    <div class="kicker">Free · no sign-in</div>
+    <div class="kicker">Free · no sign-up needed</div>
     <h1>EDI file compare</h1>
     <p class="lede">Paste two X12 files, such as before and after a fix, to see which segments and elements changed.</p>
 
@@ -28,6 +30,7 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
       <div class="no"><b>It does not</b><ul><li>Check either file for errors</li><li>Match up claims listed in a different order</li><li>Explain what a segment or code means</li></ul></div>
     </div>
 
+    <p class="search-try edi-try">No files handy? Try <button type="button" class="code-eg" data-sample="fix">before and after a fix</button> or <button type="button" class="code-eg" data-sample="rerun">the same claims sent twice</button>.</p>
     <form id="cmp-form" class="edi-form cmp-form" autocomplete="off" translate="no">
       <fieldset id="cmp-controls" disabled>
         <legend class="sr-only">Your two test files</legend>
@@ -47,7 +50,6 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
         </div>
       </fieldset>
     </form>
-    <p class="search-try">No files handy? Try <button type="button" class="code-eg" data-sample="fix">before and after a fix</button> or <button type="button" class="code-eg" data-sample="rerun">the same claims sent twice</button>.</p>
     <noscript><p class="notice">The compare needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
 
     <p class="edi-status" id="cmp-status" role="status" aria-live="polite"></p>

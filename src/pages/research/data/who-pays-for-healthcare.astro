@@ -56,6 +56,7 @@ const data = { first, total, payers: payers.map((p) => p.values) };
     <li><b>This shows who pays the provider, not who bears the cost.</b> Workers and employers fund private insurance through premiums, and taxes fund most of Medicare and Medicaid.</li>
     <li><b>A smaller out-of-pocket share doesn’t mean smaller bills.</b> Patients paid {dollars(payers[0].values[0])} directly in {first} and {dollars(payers[0].values[end])} in {last}, before adjusting for inflation or population.</li>
   </ul>
+  <p>For the story behind the recent growth, read our articles on <a href={u('/research/us-healthcare-spending-2025/')}>2025</a> and <a href={u('/research/us-healthcare-spending-2024/')}>2024</a> health spending.</p>
   <script is:inline type="application/json" id="payers-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
   <script is:inline src={u('/js/data/who-pays.js')} defer></script>
 </DataPage>

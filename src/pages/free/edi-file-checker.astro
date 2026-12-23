@@ -7,6 +7,8 @@ import { SITE } from '../../config';
 const pageUrl = new URL(u('/free/edi-file-checker/'), Astro.site).href;
 const ld = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'EDI file checker', url: pageUrl,
+  description: 'Paste an X12 file to see it one segment per line, with wrong counts, control numbers that do not match and claim totals that do not add up pointed out. The file stays in your browser.',
+  featureList: ['Segment and group counts', 'Control numbers and envelopes', '837: claim total against line charges', '835: billed, adjusted and paid amounts'],
   applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
   isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   publisher: { '@type': 'Organization', name: SITE.owner },
@@ -15,7 +17,7 @@ const ld = [{
 <Base fiction privatePage title="EDI File Checker for X12 Files" description="Free EDI file checker. Paste an X12 file to see one segment per line and find wrong counts, control numbers and claim totals. Nothing leaves your browser."
   crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'EDI file checker', path: '/free/edi-file-checker/' }]} jsonLd={ld}>
   <div class="page">
-    <div class="kicker">Free · no sign-in</div>
+    <div class="kicker">Free · no sign-up needed</div>
     <h1>EDI file checker</h1>
     <p class="lede">Paste an X12 file to see it one segment per line, with wrong counts, control numbers that don't match and claim totals that don't add up pointed out.</p>
 
@@ -27,6 +29,7 @@ const ld = [{
       <div class="no"><b>It does not check</b><ul><li>Required segments or elements that are missing</li><li>Wrong codes, dates or IDs</li><li>A payer's own companion guide rules</li><li>Amounts another insurer paid on an 837</li></ul></div>
     </div>
 
+    <p class="search-try edi-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">wrong counts</button>, <button type="button" class="code-eg" data-sample="claim">a claim that doesn't add up</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
     <form id="edi-form" class="edi-form" autocomplete="off" translate="no">
       <fieldset id="edi-controls" disabled>
         <legend class="sr-only">Your test file</legend>
@@ -39,7 +42,6 @@ const ld = [{
         </div>
       </fieldset>
     </form>
-    <p class="search-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">wrong counts</button>, <button type="button" class="code-eg" data-sample="claim">a claim that doesn't add up</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
     <noscript><p class="notice">The checker needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
 
     <p class="edi-status" id="edi-status" role="status" aria-live="polite"></p>

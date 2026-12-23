@@ -90,7 +90,7 @@ const data = { years, insurers, names: Object.fromEntries(codes.map((c) => [c, n
     <li><b>Insurers report these numbers themselves.</b> They may count claims differently, so treat small gaps between insurers with care.</li>
     <li><b>Few people appeal.</b> Insurers received {appeals.filed.toLocaleString('en-US')} appeals of denied claims in {last}, and reversed about {(100 * appeals.overturned / appeals.decidedFiled).toFixed(0)}% of them.</li>
   </ul>
-  <p>For denials in Medicare Advantage, read <a href={u('/research/medicare-advantage-prior-authorization-paradox/')}>Denied, Rarely Appealed, Usually Overturned</a>.</p>
+  <p>For denials in Medicare Advantage, read <a href={u('/research/medicare-advantage-prior-authorization-paradox/')}>Denied, Rarely Appealed, Usually Overturned on Appeal</a>.</p>
   <script is:inline type="application/json" id="denials-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
   <script is:inline src={u('/js/data/claim-denials.js')} defer></script>
 </DataPage>

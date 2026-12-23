@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
 import { articles } from '../../data/research';
@@ -112,6 +113,8 @@ const fig5 = [
         <li><b>Medicaid spent $66 billion more</b> with 8.1 million fewer enrollees, because the people who stayed cost more on average. <a href="#medicaid">Jump to the Medicaid puzzle</a></li>
       </ul>
     </div>
+
+    <ArticleToc path={a.path} />
 
     <p>For every additional dollar the United States spent on health care in 2024, about 39 cents went to hospitals, 24 cents to physician and clinical services and 11 cents to retail prescription drugs. Together, those three categories accounted for about 74 cents of the increase. <a href="#src-1">[1]</a></p>
     <p>The pharmacy figures show why it pays to look beyond the national total. Retail prescription drug spending climbed by $45 billion, while the amount consumers paid directly for those medicines rose by only about $0.3 billion. Both trends appear in the same set of accounts.</p>
@@ -291,7 +294,7 @@ const fig5 = [
     </div>
 
     <p>The CMS actuaries point first to who stayed enrolled: people who kept coverage through the unwinding tended to be sicker and use more services. Higher provider and managed care rates and continued growth in state-directed payments through managed care also contributed. The average can rise even if care for any one member stays the same. <a href="#src-3">[3]</a> <a href="#src-4">[4]</a></p>
-    <p>The pattern continued in 2025. Medicaid enrollment fell by another 3.2 million, to 81.1 million, while spending rose by $90 billion, to $1.03 trillion. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>
+    <p>The pattern continued in 2025. Medicaid enrollment fell by another 3.2 million, to 81.1 million, while spending rose by $90 billion, to $1.03 trillion. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a> See <a href={u('/research/us-healthcare-spending-2025/')}>our article on 2025 health spending</a>.</p>
     <p>To see what your state spends, use our <a href={u('/research/data/medicaid-spending-by-state/')}>interactive Medicaid map</a>.</p>
 
     <div class="rbox check">
@@ -320,7 +323,7 @@ const fig5 = [
         <li id="src-5">CMS. <a href={SRC.def} rel="noopener">National Health Expenditure Accounts: Definitions, Sources, and Methods</a>.</li>
         <li id="src-6">Hartman M, Martin AB, Lassman D, Catlin A, and the National Health Expenditure Accounts Team. <a href={SRC.haPrior} rel="noopener">National Health Care Spending Increased 7.2 Percent In 2024 As Utilization Remained Elevated</a>. Health Affairs 45(2), published online January 14, 2026. Source of the original figures.</li>
       </ol>
-      <p class="stat-note">Found an error? See <a href={u('/about/#contact')}>Corrections and contact</a>. Corrections are dated on the page they affect.</p>
+      <p class="stat-note">Found an error? <a href={u('/contact/')}>Tell us</a>. Corrections are dated on the page they affect.</p>
     </section>
   </article>
 </Base>

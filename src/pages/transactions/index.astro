@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import { transactions } from '../../data/transactions';
+import { u } from '../../lib/url';
+---
+<Base title="EDI Transactions Explained: 834 to 835" description="The six core healthcare EDI transactions in plain English and in order: 834, 270/271, 278, 837, 276/277 and 835. What each one asks, proves and leaves open." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Transactions', path: '/transactions/' }]}>
+  <div class="page wide">
+    <div class="kicker">Free · no sign-up needed</div>
+    <h1>Transactions, one by one</h1>
+    <p class="lede">Six transactions carry most of the work between employers, providers and health plans. Here they are in order, from enrollment to payment. Each page gathers our playbooks, definitions, videos and practice for that one.</p>
+    <ol class="tx-list">
+      {transactions.map((t) => (
+        <li><a href={u(`/transactions/${t.slug}/`)}>
+          <span class="tx-num">{t.num}</span>
+          <span><span class="tag a">{t.stage}</span><h2 class="tile-title">{t.name}</h2><span class="tile-text">{t.question}</span></span>
+        </a></li>
+      ))}
+    </ol>
+  </div>
+</Base>

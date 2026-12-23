@@ -1,0 +1,7 @@
+---
+// Text with tap-to-open definitions. The page renders one <TermDefs> with the definitions themselves.
+import type { Part } from '../lib/terms';
+interface Props { parts: Part[] }
+const { parts } = Astro.props;
+---
+{parts.map((p) => p.slug ? <button type="button" class="term" popovertarget={`def-${p.slug}`}>{p.text}</button> : <>{p.text}</>)}

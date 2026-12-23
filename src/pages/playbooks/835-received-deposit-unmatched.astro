@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
 import { SITE } from '../../config';
@@ -21,16 +23,18 @@ const steps = [
   { q: 'Is only the patient\'s share billed to the patient?', evidence: 'which adjustments are the patient\'s responsibility.', no: 'fix the posting map; refund the patient.', unknown: 'review how each adjustment group is posted.' },
 ];
 ---
-<Base fiction title={title} description="The 835 arrived but the bank deposit is a different amount. How to find the provider-level adjustment, reversal or split payment that explains the gap." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
+<Base fiction title={title} description="The 835 arrived but the bank deposit is a different amount. How to find the provider-level adjustment, reversal or split payment that explains the gap." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
   <article class="page">
     <PlaybookHead title={title} area="Remittance (835) and payment" chapter="Chapter 16">
       <p class="lede"><b>One deposit can pay many claims, and it can also take money back.</b> When the <Term slug="eft">deposit</Term> and the claim you expected don't match, start from the deposit, find its <Term slug="835" />, and walk down until the first number that disagrees.</p>
     </PlaybookHead>
 
+    <PlaybookJump know="See the common gaps" />
+
     <h2>The symptom</h2>
     <p>The biller expected one amount for a claim and found a different deposit. Or a deposit arrived with no remittance, or a remittance arrived with no deposit.</p>
 
-    <h2>Common gaps</h2>
+    <h2 id="causes">Common gaps</h2>
     <StackTable caption="Common gaps" head={['What you see', 'Usual cause', 'Usual fix']} rows={[
       ['Deposit, no 835', 'The 835 went to an old clearinghouse or mailbox', 'Request the 835; update remittance enrollment'],
       ['835, no deposit', 'Payment returned after a bank change, or paid by check', 'Update payment enrollment; ask for a reissue'],
@@ -39,8 +43,10 @@ const steps = [
       ['Patient billed too much', 'Every adjustment treated as patient balance', 'Map contractual write-offs correctly; refund'],
     ]} />
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, the posting is right." />
+
+    <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> checks that an 835's lines, claims and payment total add up. It runs in your browser, so nothing is sent or saved.</p>
 
     <h2>Jane's claim</h2>
     <p>Dana expected {money(jane.paid)} from Lone Peak for Jane's MRI on April 23 and found a deposit of {money(jane.deposit)}. The deposit and the 835 carried the same trace number. The 835 showed the reversal of the denied claim, the new paid claim for {money(jane.paid)}, and a <Term slug="provider-level-adjustment" /> taking back {money(jane.recovery)} for an earlier overpayment on another Capitol patient's claim, which Lone Peak had notified Capitol about in writing on March 2. {money(jane.paid)} minus {money(jane.recovery)} is {money(jane.deposit)}. Dana posted the {money(jane.paid)} to Jane's claim and the {money(jane.recovery)} recovery to the other patient's claim.</p>
@@ -51,6 +57,8 @@ const steps = [
       <li>Keep remittance and payment enrollment up to date whenever the clearinghouse or bank account changes.</li>
       <li>Track recovery notices so adjustments can be matched when they arrive.</li>
     </ul>
+
+    <HandoffNote symptom="835 received, deposit doesn't match" evidence="835 total, bank deposit, trace number, adjustments" confirm="the 835, the deposit and the posted amounts agree" />
 
     <div class="notice">Related: <a href={u('/playbooks/retro-termination-after-payment/')}>retroactive termination after payment</a> · <a href={u('/playbooks/authorization-approved-claim-denied/')}>authorization approved, claim denied</a></div>
   </article>

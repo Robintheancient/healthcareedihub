@@ -2,7 +2,7 @@
  {
   "ch": "01",
   "title": "U.S. Health Insurance and Payment Models",
-  "summary": null,
+  "summary": "Where a person's coverage comes from, and how the plan pays for care, changes what a claim means and who carries the cost. Chapter 1 follows Jane Rivera as she picks a plan at open enrollment, then compares HMOs, PPOs, Medicare, Medicaid, fully insured and self-funded plans.",
   "sources": {
    "chapter": "ch01-insurance-payment-models-v0.5.html",
    "extras": "ch01-online-extras-v0.1.html"
@@ -95,7 +95,7 @@
  {
   "ch": "02",
   "title": "Stakeholders, Provider Data and Payer Architecture",
-  "summary": null,
+  "summary": "A claim passes through many hands, and the payer has to recognize every one of them. Chapter 2 explains who is who, what sits in a payer's provider record, and how two correct records can still disagree and stop Jane's MRI claim.",
   "sources": {
    "chapter": "ch02-stakeholders-provider-data-v0.4.html",
    "extras": "ch02-online-extras-v0.1.html"
@@ -188,7 +188,7 @@
  {
   "ch": "03",
   "title": "HIPAA and the Layers of \"Standard\"",
-  "summary": null,
+  "summary": "\"Standard\" means several layers, from federal law down to one payer's system limits. Chapter 3 separates them, shows who owns a fix when a test file passes one check and fails the next, and covers how to handle files that hold health information.",
   "sources": {
    "chapter": "ch03-hipaa-layers-of-standard-v0.5.html",
    "extras": "ch03-online-extras-v0.1.html"
@@ -207,7 +207,7 @@
    {
     "track": "A",
     "q": "Is the employer, Cedar Ridge Logistics, a HIPAA covered entity because it sponsors the plan?",
-    "held": true
+    "a": "No. The group health plan is the covered entity; the employer that sponsors it is not. The plan may share members' health information with the employer only for certain plan administration work, and the employer must certify that it won't use it for employment decisions (45 CFR 164.504(f))."
    },
    {
     "track": "A",
@@ -217,7 +217,7 @@
    {
     "track": "B",
     "q": "A payer's companion guide says \"send the approval number only in the line-level REF*G1.\" Is that allowed?",
-    "held": true
+    "a": "Not if it changes what the implementation guide requires. A trading partner's rules may not change how the standard uses a data element (45 CFR 162.915). Check where the guide puts an approval that covers the whole claim and one that covers a single line, then ask the payer to correct its rule."
    },
    {
     "track": "B",
@@ -281,7 +281,7 @@
  {
   "ch": "04",
   "title": "Anatomy of an X12 File & Connectivity",
-  "summary": null,
+  "summary": "An X12 file is one long line of text wrapped in three envelopes. Chapter 4 opens Jane's claim file piece by piece, then covers how trading partners connect, test and send files safely.",
   "sources": {
    "chapter": "ch04-x12-anatomy-connectivity-v0.5.html",
    "extras": "ch04-online-extras-v0.1.html"
@@ -324,7 +324,7 @@
    },
    {
     "track": "B",
-    "q": "In NM1* IL* 1* RIVERA* JANE**** MI* 900000123, why are there four * between JANE and MI?",
+    "q": "In NM1*IL*1*RIVERA*JANE****MI*900000123, why are there four * between JANE and MI?",
     "a": "Elements are identified by position. In JANE****MI the four separators surround three empty fields (NM105 to NM107), which keeps MI in NM108 and the ID in NM109. Leave the delimiters in place; only trailing empty elements are dropped."
    }
   ],
@@ -374,7 +374,7 @@
  {
   "ch": "05",
   "title": "Front-End Gatekeepers: TA1, 999 and 277CA",
-  "summary": null,
+  "summary": "Three replies can answer a claim file, and \"accepted\" on one says nothing about the next. Chapter 5 follows Jane's claim through the TA1, the 999 and the 277CA, which rejects it because one digit of her member ID is missing.",
   "sources": {
    "chapter": "ch05-front-end-gatekeepers-v0.5.html",
    "extras": "ch05-online-extras-v0.1.html"
@@ -565,7 +565,7 @@
  {
   "ch": "07",
   "title": "Eligibility & Benefits (270/271)",
-  "summary": null,
+  "summary": "An eligibility answer is a snapshot of the payer's records, not a promise to pay. Chapter 7 starts at a pediatric front desk, where a check on Jane's son Leo first fails and then works, and shows how to read what comes back.",
   "sources": {
    "chapter": "ch07-eligibility-270-271-v0.7.html",
    "extras": "ch07-online-extras-v0.1.html"
@@ -658,7 +658,7 @@
  {
   "ch": "08",
   "title": "Prior Authorization (278 and FHIR)",
-  "summary": null,
+  "summary": "An approval covers a specific service, for a specific patient, from a specific provider, on specific dates. Chapter 8 follows the approval for Jane's MRI, including the change of imaging center that later gets the claim denied, and explains the new federal deadlines and APIs.",
   "sources": {
    "chapter": "ch08-prior-authorization-278-v0.6.html",
    "extras": "ch08-online-extras-v0.1.html"
@@ -687,7 +687,7 @@
    {
     "track": "B",
     "q": "A 278 response carries HCR*A3. What does it mean, and what must the plan also give under CMS-0057-F if the member is in Medicaid managed care?",
-    "held": true
+    "a": "A3 means not certified: the request was denied. Since 2026, CMS-0057-F also requires the plan to give the provider a specific reason for the denial, however the request was sent. The member gets a denial notice with appeal rights."
    },
    {
     "track": "B",
@@ -751,7 +751,7 @@
  {
   "ch": "09",
   "title": "Paper First: What a Claim Carries, and the Codes Inside",
-  "summary": null,
+  "summary": "Every claim answers the same questions: who was treated, by whom, for what, why, where, when and for how much. Chapter 9 uses the two main paper forms to show where each answer goes, and what the codes on them mean.",
   "sources": {
    "chapter": "ch09-paper-first-v0.6.html",
    "extras": "ch09-online-extras-v0.1.html"
@@ -765,7 +765,7 @@
    {
     "track": "A",
     "q": "The scan was done at a hospital outpatient department. Which form does the hospital use for its part of the bill, and who bills the radiologist's reading?",
-    "held": true
+    "a": "The hospital bills the facility part on the UB-04 (837I electronically). The radiologist's reading is billed separately on a CMS-1500 (837P), by the radiologist or the radiology group."
    },
    {
     "track": "A",
@@ -800,7 +800,7 @@
    {
     "track": "A",
     "q": "A left knee MRI claim lists a right knee diagnosis. Is that a front-end rejection or something else?",
-    "held": true
+    "a": "Usually something else. Both codes are valid, so the claim can pass the front-end checks. The mismatch is more likely to be caught in adjudication, by an edit on side or medical necessity, or in a later review. Payers' edits differ, so read the denial reason, compare the codes with the record, and correct the claim."
    },
    {
     "track": "B",
@@ -846,15 +846,23 @@
     "a": "Item 23 on the CMS-1500, the treatment authorization area on the UB-04, and REF*G1 in loop 2300 of the 837."
    },
    {
-    "q": "How would you test claim forms and mapping?",
-    "a": "Send the same claim on paper and electronically and compare the stored records; test each required area missing, wrong pointers, unbalanced totals, wrong claim type and missing approvals."
+    "q": "How would you test claim forms, codes and mapping?",
+    "a": "Send the same claim on paper and electronically and compare the stored records. Then test each required area missing, wrong pointers, unbalanced totals, the wrong claim type and missing approvals. For codes, test ones that are valid and invalid on the date of service, wrong qualifiers, and diagnoses that don't fit the procedure."
+   },
+   {
+    "q": "Which code sets does HIPAA require on claims?",
+    "a": "ICD-10-CM for diagnoses, ICD-10-PCS for inpatient hospital procedures, HCPCS including CPT for services, supplies and drugs given in clinics, CDT for dental, and NDC for retail pharmacy drugs."
+   },
+   {
+    "q": "What is the difference between CPT and HCPCS Level II?",
+    "a": "CPT, owned and licensed by the American Medical Association, is HCPCS Level I and covers professional services. HCPCS Level II, maintained by CMS, covers supplies, equipment, drugs given in clinics and some services."
    }
   ]
  },
  {
   "ch": "10",
   "title": "Pharmacy vs. Medical Claims",
-  "summary": null,
+  "summary": "A pharmacy claim is decided at the counter in seconds, by different companies and in a different format from a medical claim. Chapter 10 follows Leo's antibiotic, first rejected and then paid, and shows how the money and the running totals catch up later.",
   "sources": {
    "chapter": "ch10-pharmacy-vs-medical-v0.6.html",
    "extras": "ch10-online-extras-v0.1.html"
@@ -863,7 +871,7 @@
    {
     "track": "A",
     "q": "Why does a pharmacy reject usually not need an appeal?",
-    "held": true
+    "a": "Because most rejects are data problems: nothing was paid or denied for good, and the pharmacy can fix the claim and resend it in seconds. If the drug itself isn't covered or needs approval, the next step is to ask the plan for a coverage decision or an exception. An appeal comes after the plan says no to that request."
    },
    {
     "track": "A",
@@ -893,12 +901,12 @@
   ],
   "interview": [
    {
-    "q": "Which code sets does HIPAA require on claims?",
-    "a": "ICD-10-CM for diagnoses, ICD-10-PCS for inpatient hospital procedures, HCPCS including CPT for services, supplies and drugs given in clinics, CDT for dental, and NDC for retail pharmacy drugs."
+    "q": "How is a pharmacy claim different from a medical claim?",
+    "a": "A pharmacy claim is sent in the NCPDP format before the patient pays, and the PBM decides it in seconds. A medical claim is sent on an X12 837 after the service, and the health plan usually takes days or weeks to decide it."
    },
    {
-    "q": "What is the difference between CPT and HCPCS Level II?",
-    "a": "CPT, owned and licensed by the American Medical Association, is HCPCS Level I and covers professional services. HCPCS Level II, maintained by CMS, covers supplies, equipment, drugs given in clinics and some services."
+    "q": "What is a claim reversal, and when does a pharmacy send one?",
+    "a": "A reversal cancels a claim the PBM already paid. In NCPDP it is transaction B2. The usual case is a prescription the patient never picks up: without the reversal, the plan pays for medicine that went back on the shelf. A rejected claim needs no reversal, because nothing was paid."
    },
    {
     "q": "What standard do pharmacy claims use?",
@@ -929,15 +937,15 @@
     "a": "Usually on an 837P to the medical plan, with a HCPCS drug code and units on SV1, and the NDC and quantity in loop 2410 LIN and CTP."
    },
    {
-    "q": "How would you test coding and pharmacy claims?",
-    "a": "Codes valid and invalid on the date of service, wrong qualifiers, diagnosis-procedure mismatches, drug units; for pharmacy, person codes, formulary and prior authorization rejects, price below copay, reversals and accumulator updates both ways."
+    "q": "How would you test pharmacy claims?",
+    "a": "Send each main case and check both the answer and the stored record: right and wrong person codes, a drug off the formulary, a missing prior authorization, a price below the copay, a refill too soon, and a reversal. Then confirm that accumulators update in both directions between the PBM and the plan. For drugs given in a clinic, test the drug code, units and NDC on the medical claim."
    }
   ]
  },
  {
   "ch": "11",
   "title": "Electronic Claims (837P, 837I, 837D)",
-  "summary": null,
+  "summary": "The 837 is the electronic claim, with one version each for professional, institutional and dental care. Chapter 11 follows Dana, the biller, as Jane's first claim is rejected and the second is accepted, and shows when to send a new claim, a replacement or a void.",
   "sources": {
    "chapter": "ch11-electronic-claims-837-v0.6.html",
    "extras": "ch11-online-extras-v0.1.html"
@@ -961,7 +969,7 @@
    {
     "track": "A",
     "q": "Capitol's contract has a 180-day filing deadline. If Dana had never noticed the rejection, by when would the claim have had to be filed?",
-    "held": true
+    "a": "By August 30, 2027, which is 180 days after the March 3 date of service, if the contract counts from the date of service. Timely filing clauses differ, so check which date starts the clock."
    },
    {
     "track": "B",
@@ -1030,7 +1038,7 @@
  {
   "ch": "12",
   "title": "The Adjudication Engine",
-  "summary": null,
+  "summary": "Adjudication is a series of checkpoints that ends in a decision to pay or deny. Chapter 12 follows Jane's MRI claim through them until it stops at the approval check, and explains why a pended claim is not a denied one.",
   "sources": {
    "chapter": "ch12-adjudication-engine-v0.7.html",
    "extras": "ch12-online-extras-v0.1.html"
@@ -1064,7 +1072,7 @@
    {
     "track": "B",
     "q": "Which 837 segment would have carried the approval number, and would it have prevented the pend?",
-    "held": true
+    "a": "REF*G1, in loop 2300 for the whole claim or 2400 for one line. It would have pointed the engine straight at approval LPA270417. It would not have prevented the pend under Lone Peak's policy in this example, because the provider on the approval still didn't match the claim."
    },
    {
     "track": "B",
@@ -1123,7 +1131,7 @@
  {
   "ch": "13",
   "title": "Pricing, Reimbursement & the No Surprises Act",
-  "summary": null,
+  "summary": "Jane's MRI has a list price of $1,850 and a contract price of $612.40, and only one of them drives the payment. Chapter 13 explains how payers price services, how to check the math on a remittance, and what the No Surprises Act protects.",
   "sources": {
    "chapter": "ch13-pricing-reimbursement-nsa-v0.6.html",
    "extras": "ch13-online-extras-v0.1.html"
@@ -1147,7 +1155,7 @@
    {
     "track": "A",
     "q": "Omar gets a bill from Hilltop for $944. What is wrong, and what can he do?",
-    "held": true
+    "a": "Hilltop may bill only his in-network share, $64. Billing him for the rest of its charge is what the No Surprises Act bans here. He can ask the plan to confirm his share, and report the bill to the federal No Surprises Help Desk at 1-800-985-3059."
    },
    {
     "track": "A",
@@ -1216,7 +1224,7 @@
  {
   "ch": "14",
   "title": "Coordination of Benefits & Crossovers",
-  "summary": null,
+  "summary": "When a person has two plans, rules decide which one pays first. Chapter 14 follows a claim for Jane's husband Marcus that was paid in the wrong order and then fixed, and explains how Medicare passes claims on to other payers.",
   "sources": {
    "chapter": "ch14-cob-crossovers-v0.6.html",
    "extras": "ch14-online-extras-v0.1.html"
@@ -1240,12 +1248,12 @@
    {
     "track": "A",
     "q": "A 67-year-old still working at a company with 300 employees has employer coverage and Medicare. Who pays first?",
-    "held": true
+    "a": "The employer plan. When someone 65 or older has coverage through current work at an employer with 20 or more employees, the group health plan pays first and Medicare pays second."
    },
    {
     "track": "A",
     "q": "Lone Peak finds other coverage for a member with 40 paid claims over 18 months. What limits what it can recover?",
-    "held": true
+    "a": "The provider contract and state law. Both can limit how far back the plan may look and what notice it must give. In Texas, for example, an insurer has to send a preferred provider written notice, with its reasons, within 180 days after the provider was paid, and must offer an appeal (Insurance Code 1301.132)."
    },
    {
     "track": "B",
@@ -1260,7 +1268,7 @@
    {
     "track": "B",
     "q": "What does CLP02 19 on a Medicare remittance tell a provider?",
-    "held": true
+    "a": "Medicare processed the claim as primary and forwarded it to another payer, which is a crossover. The provider should wait for that payer's remittance before billing it. A remark code such as MA18 can say the same thing in words."
    }
   ],
   "interview": [
@@ -1309,7 +1317,7 @@
  {
   "ch": "15",
   "title": "Claim Status (276/277)",
-  "summary": null,
+  "summary": "A claim status check works like a tracking number: it says where the claim is, not always why. Chapter 15 shows when to ask, which numbers to send, and what \"pending\", \"finalized\" and \"not found\" each tell you to do next.",
   "sources": {
    "chapter": "ch15-claim-status-276-277-v0.6.html",
    "extras": "ch15-online-extras-v0.1.html"
@@ -1402,7 +1410,7 @@
  {
   "ch": "16",
   "title": "EOB vs ERA (835) & Reconciliation",
-  "summary": null,
+  "summary": "The member's explanation, the provider's remittance and the bank deposit describe the same payment in three ways. Chapter 16 reconciles all three for Jane's MRI, including a deposit that comes in $25 short for a reason that has nothing to do with her.",
   "sources": {
    "chapter": "ch16-eob-era-835-v0.7.html",
    "extras": "ch16-online-extras-v0.1.html"
@@ -1431,7 +1439,7 @@
    {
     "track": "A",
     "q": "A deposit with trace EFT2704230031 posts on April 23 (a Friday), and by April 29, four business days after the effective date, no 835 has arrived. What next?",
-    "held": true
+    "a": "Hold the money as unapplied, then report the missing 835 to Lone Peak. The CAQH CORE reassociation rule treats an 835 as late or missing once four business days have passed since the payment arrived, and that point is April 29."
    },
    {
     "track": "B",
@@ -1480,7 +1488,7 @@
    },
    {
     "q": "What are CARCs and RARCs?",
-    "a": "Claim adjustment reason codes say why an amount was adjusted; remittance advice remark codes add detail. Both are external code lists maintained by X12 and updated several times a year."
+    "a": "Claim adjustment reason codes (CARCs) say why an amount was adjusted; remittance advice remark codes (RARCs) add detail. Both are external code lists published on X12's site and updated several times a year. A committee under X12 maintains the CARCs, and CMS maintains the RARCs."
    },
    {
     "q": "What is BPR01 H?",
@@ -1495,7 +1503,7 @@
  {
   "ch": "17",
   "title": "Corrections, Appeals, Grievances & Audits",
-  "summary": null,
+  "summary": "Some problems need a corrected claim, some an appeal, and some a grievance. Chapter 17 shows how to choose, and follows the appeal that overturns Jane's MRI denial with three documents.",
   "sources": {
    "chapter": "ch17-corrections-appeals-grievances-audits-v0.7.html",
    "extras": "ch17-online-extras-v0.1.html"
@@ -1519,7 +1527,7 @@
    {
     "track": "A",
     "q": "A Medicare provider disputes a $150 denial and loses at reconsideration. Can it go to an ALJ in 2027?",
-    "held": true
+    "a": "Not on that claim alone: the 2027 minimum for an ALJ hearing is $200. The provider may be able to combine it with other claims for similar or related services that were also reconsidered, if it asks for that within 60 days of receiving the reconsideration decisions (42 CFR 405.1006)."
    },
    {
     "track": "A",
@@ -1529,7 +1537,7 @@
    {
     "track": "B",
     "q": "A replacement claim has CLM05-3 = 7 but REF*F8 holds Capitol's own claim ID. What happens?",
-    "held": true
+    "a": "Lone Peak can't find the original, because REF*F8 should carry the payer's claim number, not the provider's own. Depending on the payer, the replacement is rejected or treated as a duplicate. Resend it with Lone Peak's claim number from the 835 or 277CA."
    },
    {
     "track": "B",
@@ -1588,7 +1596,7 @@
  {
   "ch": "18",
   "title": "Medicare Advantage Encounters and the Plan's Reports from Medicare",
-  "summary": null,
+  "summary": "Medicare Advantage plans report the care they paid for to Medicare, which uses those records to set later payments. Chapter 18 follows one visit by Walter Haines, a member with diabetes, from paid claim to Medicare's reports.",
   "sources": {
    "chapter": "ch18-ma-encounters-mao-v0.6.html",
    "extras": "ch18-online-extras-v0.1.html"
@@ -1627,12 +1635,12 @@
    {
     "track": "B",
     "q": "An encounter is rejected because 2010BB has no contract ID. Which segment is missing?",
-    "held": true
+    "a": "REF*2U, with the plan's CMS contract number in REF02. CMS's encounter data companion guide puts it in the payer name loop, 2010BB."
    },
    {
     "track": "B",
     "q": "The plan voids an encounter before its MAO-002 arrives. What can go wrong?",
-    "held": true
+    "a": "The void has to point to a record CMS has accepted and stored. If the original isn't there, the void can be rejected with edit 00265 (the control number isn't in the encounter data system), and the plan's records no longer match CMS's. Wait for the MAO-002 to show the original was accepted, then void it."
    }
   ],
   "interview": [
@@ -1681,7 +1689,7 @@
  {
   "ch": "19",
   "title": "Medicaid Encounters and the State's Report to Washington",
-  "summary": null,
+  "summary": "Medicaid plans send the state a record of every visit, even when the visit itself earns no payment. Chapter 19 follows a checkup for six-year-old Maya Torres from her pediatrician to the state and on to Washington.",
   "sources": {
    "chapter": "ch19-medicaid-encounters-tmsis-v0.6.html",
    "extras": "ch19-online-extras-v0.1.html"
@@ -1710,7 +1718,7 @@
    {
     "track": "B",
     "q": "A capitated encounter shows AMT*D*0 and CAS*CO*24*210 but no HCP segment. What will the state likely say?",
-    "held": true
+    "a": "That depends on the state's encounter guide. Some states want an HCP segment even when nothing was paid. Washington's guide, for example, has plans send HCP01 = 07 with a zero amount on capitated services. In a state with that kind of rule, expect the encounter to be rejected or flagged until HCP is added."
    },
    {
     "track": "B",
@@ -1774,7 +1782,7 @@
  {
   "ch": "20",
   "title": "The Interoperability Picture: Files, APIs and What Comes Next",
-  "summary": null,
+  "summary": "X12 files still carry most claims and payments, while newer FHIR interfaces give members, providers and plans direct access to the same facts. Chapter 20 starts with Jane opening an app to see her denied claim, then sorts out which rules apply, to whom and when.",
   "sources": {
    "chapter": "ch20-interoperability-v0.7.html",
    "extras": "ch20-online-extras-v0.1.html"
@@ -1808,7 +1816,7 @@
    {
     "track": "B",
     "q": "A provider uses a FHIR prior authorization process and never sends a 278. Is that a HIPAA violation?",
-    "held": true
+    "a": "HHS says it won't take HIPAA enforcement action against a covered entity that uses a FHIR prior authorization process meeting CMS-0057-F instead of the X12 278. That is enforcement discretion, not a change to the standard, and HHS expects a future rule to replace it. A plan can't require providers to use FHIR in place of the 278."
    },
    {
     "track": "B",

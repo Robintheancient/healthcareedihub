@@ -5,6 +5,9 @@ import { SITE } from '../../../../config';
 import { u } from '../../../../lib/url';
 import companions from '../../../../data/companions.json';
 import { playbooks } from '../../../../data/playbooks';
+import { traceExercises } from '../../../../data/trace-exercises';
+import { longDate } from '../../../../lib/date';
+const moves = [['order', 'Order'], ['locate', 'Locate'], ['route', 'Route'], ['reconcile', 'Reconcile']] as const;
 const pageUrl = new URL(u('/b/1/practice/'), Astro.site).href;
 const ld = [{
   '@context': 'https://schema.org', '@type': 'LearningResource', name: 'More practice: claim trace exercises', url: pageUrl,
@@ -13,21 +16,38 @@ const ld = [{
   publisher: { '@type': 'Organization', name: SITE.owner },
 }];
 ---
-<Base fiction title="More Practice: Claim Trace Exercises" jsonLd={ld} description="More practice for readers of the book: trace exercises, troubleshooting playbooks and every chapter's practice answer key. Free, no email needed." crumbs={[{ name: 'Book', path: '/book/' }, { name: 'Companions', path: '/b/' }, { name: 'More practice', path: '/b/1/practice/' }]}>
+<Base fiction title="More Practice: Claim Trace Exercises" jsonLd={ld} description="More practice for readers of the book: trace exercises, troubleshooting playbooks and every chapter's practice answer key. Free, no sign-up needed." crumbs={[{ name: 'Book', path: '/book/' }, { name: 'Companions', path: '/b/' }, { name: 'More practice', path: '/b/1/practice/' }]}>
   <div class="page">
     <div class="kicker">Online companion · Trace the Claim</div>
     <h1>More practice</h1>
     <p class="lede">You finished the capstone. Keep using the same four moves on new problems: <b>order</b> the evidence, <b>locate</b> where processing stopped, <b>route</b> it to the team that acts next, and <b>reconcile</b> the money.</p>
-    <p class="meta">Last reviewed {SITE.lastReviewed} · Free, and no email needed.</p>
+    <p class="meta">Last reviewed {longDate(SITE.lastReviewed)} · Free, no sign-up needed.</p>
 
     <h2 id="trace">Trace exercises</h2>
-    <p>Each playbook is a short trace: one symptom, the evidence to pull, and who acts next. Try to name the stopping point before you read the steps.</p>
+    <p>Three new cases, separate from Jane's story. The evidence is shuffled. Write down your four answers, then open the key.</p>
+    {traceExercises.map((x, i) => (
+      <section class="trace-ex" id={`trace-${x.id}`} aria-labelledby={`trace-${x.id}-h`}>
+        <h3 id={`trace-${x.id}-h`}>{i + 1}. {x.title}</h3>
+        <p>{x.story}</p>
+        <ul class="trace-ev">
+          {x.evidence.map((e, k) => (
+            <li><b><span class="ev-k">{'ABCDEFGH'[k]}</span> {e.name}</b><span>{e.shows}</span>{e.x12 && <code>{e.x12.map((s) => <span>{s}</span>)}</code>}</li>
+          ))}
+        </ul>
+        <details class="answer"><summary>Show the answer key</summary>
+          <dl class="trace-key">{moves.map(([k, name]) => <><dt>{name}</dt><dd>{x.answer[k]}</dd></>)}</dl>
+        </details>
+      </section>
+    ))}
+
+    <h2 id="playbooks">Shorter traces: the playbooks</h2>
+    <p>Each playbook starts from one symptom and lists the evidence to pull and who acts next. Try to name the stopping point before you read the steps.</p>
     <ul>
       {playbooks.map((b) => (
         <li><a href={u(b.path)}>{b.title}</a> <span class="meta">· {b.area}</span></li>
       ))}
     </ul>
-    <p class="meta">More trace exercises and practice files will be added here as the book is finalized. This address will not change.</p>
+    <p class="meta">We add new exercises here over time.</p>
 
     <h2 id="chapters">Chapter practice answer keys</h2>
     <ol class="comp-list">

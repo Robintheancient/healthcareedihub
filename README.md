@@ -19,6 +19,8 @@ npm run build && npm run check:links
 | `src/config.ts` | Site name and header brand, author, book title, `noindex` and `preview` switches. Change names here only. |
 | `src/layouts/Base.astro` | Head (SEO, canonical, CSP meta, JSON-LD), header, footer notices |
 | `src/pages/` | One file per page. `b/1/[ch].astro` renders every chapter companion at the permanent `/b/1/NN/` addresses used by the book's QR codes |
+| `src/data/transactions.ts` | The six pages under `/transactions/` (one per core transaction) |
+| `src/data/next-steps.ts` | The "Next step" links at the bottom of each page |
 | `scripts/build_companions.py` | Generates `src/data/companions.json` (all chapter companions) from the newest chapter + online-extras drafts, merged with `src/data/companion-overrides.json`. Holds any answer with `[VERIFY]` or a question/answer count mismatch; see `scripts/companions-report.txt` |
 | `src/pages/robots.txt.ts` | Asks AI training and bulk-data crawlers to stay out; search engines, AI search and link previews stay allowed. The list is at the top of the file, and `check-dist.mjs` fails the build if Google, Bing or a link preview bot gets blocked |
 | `src/data/jane.ts` | Single source for Jane's claim facts (timeline, playbooks). Update from the master case file |
@@ -31,7 +33,7 @@ npm run build && npm run check:links
 | `public/js/edi-check-core.js` + `edi-checker.js` | `/free/edi-file-checker/`. Pasted files must never leave the browser: the page uses `privatePage` in Base.astro (no analytics, all connections blocked) and `check-dist.mjs` enforces it. Tests: `npm test` |
 | `public/js/edi-compare-core.js` + `edi-compare.js` | `/free/edi-file-compare/`. Reads files with `edi-check-core.js`, lines the segments up and lists what differs. Same privacy rules and build checks as the file checker |
 | `src/data/federal-spending.json` + `src/data/spending.ts` | Figures behind the home page charts (`SpendingCharts.astro`, `public/js/spending-charts.js`). CMS posts new Medicare figures each December and new Medicaid state figures each year: update the JSON, then the titles and dates. `npm test` checks the totals and titles. `scripts/build_us_map.cjs` redraws the state outlines |
-| `src/data/data-charts.ts` + `src/layouts/DataPage.astro` | The interactive data pages under `/research/data/`: one entry and one page per chart. For a new page, run `npm run build`, then `node scripts/make-og-research.mjs data-<slug>` for its share image. When the data changes, update `years` and `updated` here |
+| `src/data/data-charts.ts` + `src/layouts/DataPage.astro` | The interactive data pages under `/research/data/`: one entry and one page per chart. For a new page, run `npm run build`, then `node scripts/make-og-research.mjs data-<slug>` for its share image. When the data changes, update `years`, `updated` and `dataset` (the label for Google Dataset Search) here |
 | `scripts/build_national_spending.py` | Rebuilds `src/data/national-spending.json` (where the dollar goes, who pays) from the CMS file posted each December |
 | `scripts/build_claim_denials.py` | Rebuilds `src/data/claim-denials.json` from the CMS Transparency in Coverage files, posted each fall |
 | `scripts/build_research_data.py` | Rebuilds the Medicare enrollment, health coverage and Medicare drug files. Download links are at the top of the script |

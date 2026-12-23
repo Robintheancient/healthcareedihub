@@ -2,7 +2,7 @@
 import ComingSoon from '../components/ComingSoon.astro';
 import { SITE } from '../config';
 ---
-<ComingSoon title="Courses" path="/courses/" interest="courses" members="courses"
+<ComingSoon title="Courses" path="/courses/" signup={{ interest: 'courses', sends: 'news about new courses' }} members="courses"
   parent={SITE.coursesInLibrary ? { name: 'Premium Library', path: '/library/' } : undefined}
   teaser={{ text: 'short videos on our YouTube channel covering claims, the 999 and 277CA, and how a claim is adjudicated.', href: '/free/videos/', cta: 'Watch free videos' }}
   kicker="Self-paced video"

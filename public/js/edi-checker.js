@@ -136,7 +136,7 @@
   $('edi-prev').addEventListener('click', function () { page--; drawLines(); });
   $('edi-next').addEventListener('click', function () { page++; drawLines(); });
   Array.prototype.forEach.call(document.querySelectorAll('[data-sample]'), function (b) {
-    b.addEventListener('click', function () { run++; var kind = b.getAttribute('data-sample'); box.value = kind === 'claim' ? claimSample() : sample(kind === 'bad'); runCheck(box.value); });
+    b.addEventListener('click', function () { run++; var kind = b.getAttribute('data-sample'); box.value = kind === 'claim' ? claimSample() : sample(kind === 'bad'); runCheck(box.value); $('edi-status').scrollIntoView({ block: 'start' }); });
   });
   // A file dropped anywhere on the page is read here. Without this, the browser would open it and show its path.
   window.addEventListener('dragover', function (e) { e.preventDefault(); });

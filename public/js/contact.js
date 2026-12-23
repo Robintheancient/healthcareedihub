@@ -1,6 +1,11 @@
 // Contact form: send to Formspree in the background and show the thank-you on this page.
 // Without JavaScript the form still posts normally (Formspree's own page).
 (function () {
+  // /contact/?topic=corporate-training opens with that topic picked.
+  var topic = new URLSearchParams(location.search).get('topic'), pick = document.getElementById('c-topic');
+  if (topic && pick) Array.prototype.forEach.call(pick.options, function (o) {
+    if (o.text.toLowerCase().replace(/ /g, '-') === topic) pick.value = o.value;
+  });
   var form = document.getElementById('contact-form');
   var sent = document.getElementById('contact-sent');
   var err = document.getElementById('contact-error');

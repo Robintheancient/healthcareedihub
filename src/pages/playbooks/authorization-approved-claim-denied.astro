@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
 import { SITE } from '../../config';
@@ -21,16 +23,18 @@ const steps = [
   { q: 'Did the claim carry the approval number?', evidence: 'the claim, as sent.', no: 'some payers search by member, service and dates; others ask for a corrected claim. Check the claim\'s status before sending anything again.', unknown: 'ask the payer how it matches approvals to claims.' },
 ];
 ---
-<Base fiction title="Prior Auth Approved, but the Claim Denied" description="The service was approved, yet the claim denied. Why an approval is not a promise to pay, and the field-by-field checks that find the mismatch." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
+<Base fiction title="Prior Auth Approved, but the Claim Denied" description="The service was approved, yet the claim denied. Why an approval is not a promise to pay, and the field-by-field checks that find the mismatch." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
   <article class="page">
     <PlaybookHead title={title} area="Prior authorization (278)" chapter="Chapters 8, 12 and 17">
       <p class="lede"><b>A <Term slug="prior-authorization">prior authorization</Term> approves a specific service, for a specific member, from a specific provider, within specific dates.</b> If the claim differs in any of those, the approval may not apply, and the claim can deny even though "it was approved."</p>
     </PlaybookHead>
 
+    <PlaybookJump know="Compare approval and claim" />
+
     <h2>The symptom</h2>
     <p>The office has an approval number. The claim is accepted, reviewed and <Term slug="denial">denied</Term>, and the remittance's reason points to authorization.</p>
 
-    <h2>Compare field by field</h2>
+    <h2 id="causes">Compare field by field</h2>
     <StackTable caption="Approval versus claim" head={['Field', 'On the approval', 'On the claim']} rows={[
       ['Member', 'Who was approved', 'Who received the service'],
       ['Service and units', 'What was approved, and how many', 'What was billed'],
@@ -39,7 +43,7 @@ const steps = [
       ['Approval number', 'The number issued', 'Carried on the claim, or not'],
     ]} />
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, ask the payer to review how it matched the approval to the claim." />
 
     <h2>Jane's claim</h2>
@@ -52,6 +56,8 @@ const steps = [
       <li>Read a denial's reason before choosing a route: a decision problem needs an appeal, not a corrected claim.</li>
     </ul>
 
-    <div class="notice">"An approval covers only the provider named on it" is the fictional Lone Peak's rule. Real plans differ; check the plan's authorization policy. Related: <a href={u('/playbooks/active-271-claim-denied/')}>eligibility said active, but the claim denied</a></div>
+    <HandoffNote symptom="Authorization approved, claim denied" evidence="approval, claim, 835 reason codes" confirm="the claim is paid, or the denial is confirmed with a reason" />
+
+    <div class="notice">"An approval covers only the provider named on it" is the fictional Lone Peak's rule. Real plans differ; check the plan's authorization policy. Related: <a href={u('/playbooks/active-271-claim-denied/')}>eligibility said active, but the claim denied</a>. For how often denied requests are overturned, see our <a href={u('/research/medicare-advantage-prior-authorization-paradox/')}>Medicare Advantage prior authorization article</a>.</div>
   </article>
 </Base>

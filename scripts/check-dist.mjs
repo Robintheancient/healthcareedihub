@@ -67,6 +67,27 @@ for (const f of files) {
   }
 }
 
+// Labels for Google: every chart page carries one complete Dataset, every tool page one WebApplication. No made-up ratings.
+const labels = (f) => [...readFileSync(f, 'utf8').matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)].map((m) => JSON.parse(m[1]));
+const setNames = new Set();
+for (const slug of readdirSync(join(root, 'research/data'), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name)) {
+  const f = join(root, 'research/data', slug, 'index.html');
+  const sets = labels(f).filter((x) => x['@type'] === 'Dataset');
+  if (sets.length !== 1) { errors.push(`${f}: expected one Dataset label, found ${sets.length}`); continue; }
+  const [d] = sets;
+  if (!d.name || setNames.has(d.name)) errors.push(`${f}: Dataset name missing or used twice`);
+  setNames.add(d.name);
+  if (!(d.description?.length >= 50 && d.description.length <= 5000)) errors.push(`${f}: Dataset description must be 50 to 5000 characters`);
+  if (!/^\d{4}(-\d\d){0,2}\/\d{4}(-\d\d){0,2}$/.test(d.temporalCoverage)) errors.push(`${f}: Dataset dates are not ISO 8601: ${d.temporalCoverage}`);
+  if (!d.isBasedOn?.length || !d.variableMeasured?.length) errors.push(`${f}: Dataset needs its sources and measures`);
+}
+for (const tool of ['code-lookup', 'edi-file-checker', 'edi-file-compare']) {
+  const f = join(root, 'free', tool, 'index.html');
+  const apps = labels(f).filter((x) => x['@type'] === 'WebApplication');
+  if (apps.length !== 1 || !apps[0].description) errors.push(`${f}: expected one WebApplication label with a description`);
+  else if (apps[0].aggregateRating || apps[0].review) errors.push(`${f}: no ratings or reviews unless real ones show on the page`);
+}
+
 // Code lookup tables: every listed file is there, and no CPT (all digits) or CDT (D + 4 digits) code slipped in.
 const releases = JSON.parse(readFileSync('src/data/code-releases.json', 'utf8'));
 for (const [set, list] of Object.entries(releases)) for (const r of list) {
@@ -119,8 +140,8 @@ if (!termsUpdated || termsUpdated !== termsVersion) errors.push(`terms dates dif
     else if (/^(dis)?allow$/i.test(key)) g.rules.push(`${key.toLowerCase()}:${value}`);
   }
   const blocked = (bot) => (groups.find((x) => x.agents.includes(bot.toLowerCase())) ?? groups.find((x) => x.agents.includes('*')))?.rules.includes('disallow:/');
-  for (const bot of ['Googlebot', 'Googlebot-Image', 'Bingbot', 'DuckDuckBot', 'Applebot', 'OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'LinkedInBot', 'facebookexternalhit', 'Slackbot']) if (blocked(bot)) errors.push(`robots.txt: ${bot} must not be blocked`);
-  for (const bot of ['__usage_ai-training', 'GPTBot', 'ClaudeBot', 'Google-Extended', 'CCBot']) if (!blocked(bot)) errors.push(`robots.txt: ${bot} should be blocked`);
+  for (const bot of ['Googlebot', 'Googlebot-Image', 'Bingbot', 'DuckDuckBot', 'Applebot', 'OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'Google-Extended', 'ChatGPT-User', 'Claude-User', 'Perplexity-User', 'Meta-WebIndexer', 'Amzn-SearchBot', 'MistralAI-Index', 'LinkedInBot', 'facebookexternalhit', 'Slackbot']) if (blocked(bot)) errors.push(`robots.txt: ${bot} must not be blocked`);
+  for (const bot of ['__usage_ai-training', 'GPTBot', 'ClaudeBot', 'CCBot']) if (!blocked(bot)) errors.push(`robots.txt: ${bot} should be blocked`);
   if (!/^Sitemap: https:\/\/\S+\/sitemap\.xml$/m.test(robots) && !/content="noindex, nofollow"/.test(readFileSync(join(root, 'index.html'), 'utf8'))) errors.push('robots.txt: sitemap line is missing');
 }
 

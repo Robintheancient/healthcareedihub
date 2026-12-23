@@ -8,10 +8,10 @@
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && pagefind --site dist",
+    "build": "astro build && pagefind --site dist --exclude-selectors summary",
     "preview": "astro preview",
     "check:links": "node scripts/check-dist.mjs",
-    "test": "node --test scripts/test-edi-checker.mjs scripts/test-edi-compare.mjs scripts/test-spending-data.mjs scripts/test-research-data.mjs"
+    "test": "node --test scripts/test-edi-checker.mjs scripts/test-edi-compare.mjs scripts/test-edi-exercise.mjs scripts/test-spending-data.mjs scripts/test-research-data.mjs scripts/test-ga.mjs"
   },
   "dependencies": {
     "astro": "7.5.0"

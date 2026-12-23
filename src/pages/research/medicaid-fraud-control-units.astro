@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import BarChart from '../../components/BarChart.astro';
 import StackedBars from '../../components/StackedBars.astro';
 import TileMap from '../../components/TileMap.astro';
@@ -104,6 +105,8 @@ const fig4 = [
       </ul>
     </Callout>
 
+    <ArticleToc path={a.path} />
+
     <h2 id="what-figures-capture">What the figures capture</h2>
     <p>Medicaid Fraud Control Units, or MFCUs, investigate and prosecute Medicaid provider fraud. They also investigate patient abuse or neglect. Every state has a unit, as do the District of Columbia, Puerto Rico and the U.S. Virgin Islands. The U.S. Department of Health and Human Services Office of Inspector General (OIG) certifies the units and oversees the program. <a href="#src-1">[1]</a></p>
     <p>In OIG’s files, a recovery is the amount a defendant is required to pay under a criminal judgment, a civil settlement or a civil judgment. It may not match what is actually collected. Civil amounts are reported once the agreement is final. A recovery can include money owed to other programs or agencies, or to a whistleblower, and other agencies may have worked on the same matter. <a href="#src-2">[2]</a> <a href="#src-4">[4]</a></p>
@@ -190,7 +193,7 @@ const fig4 = [
         <li id="src-4">HHS Office of Inspector General. <a href="https://oig.hhs.gov/documents/medicaid-fraud-control-units/10414/ASR-Definitions-Instructions.pdf" rel="noopener">Annual Statistical Report: Definitions and Instructions for State MFCUs</a>, effective October 1, 2022.</li>
         <li id="src-5">42 CFR 438.608(a)(7). <a href="https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-C/part-438/subpart-H/section-438.608" rel="noopener">Program integrity requirements under the contract</a> (managed care referral of potential fraud).</li>
       </ol>
-      <p class="stat-note">Found an error? See <a href={u('/about/#contact')}>Corrections and contact</a>. Corrections are dated on the page they affect.</p>
+      <p class="stat-note">Found an error? <a href={u('/contact/')}>Tell us</a>. Corrections are dated on the page they affect.</p>
     </section>
   </article>
 </Base>

@@ -1,0 +1,87 @@
+---
+import Base from '../../layouts/Base.astro';
+import { u } from '../../lib/url';
+import { broken, fixed } from '../../data/edi-exercise.mjs';
+// Tool links open a new tab: both tools empty themselves when you leave them, and this page keeps your place.
+const tab = { target: '_blank', rel: 'noopener' };
+---
+<Base fiction title="Practice: Find and Fix an 837 File" description="Hands-on EDI practice with a made-up 837 claim file: find two errors, fix them, compare both versions and see what a clean check does and doesn't prove."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Fix a claim file', path: '/free/edi-file-exercise/' }]}>
+  <div class="page">
+    <div class="kicker">Free · about 10 minutes · no sign-up needed</div>
+    <h1>Find and fix a broken claim file</h1>
+    <p class="lede">A made-up clinic sent one professional claim (837P). The file has two errors. Find them, fix them, then show exactly what you changed.</p>
+
+    <section class="lab-step" aria-labelledby="find">
+      <h2 id="find"><span class="lab-n">Step 1</span> Find two errors</h2>
+      <ol>
+        <li>Copy the broken file below.</li>
+        <li>Open the <a href={u('/free/edi-file-checker/')} {...tab}>EDI file checker</a> (new tab), paste the file and press <b>Check file</b>.</li>
+        <li>Write down the two problems it reports, and the line each one points to.</li>
+      </ol>
+      <div class="lab-file">
+        <div class="lab-bar"><b>Broken file</b><button type="button" class="btn primary" data-copy="lab-broken" hidden>Copy the broken file</button><span role="status"></span></div>
+        <pre id="lab-broken" tabindex="0" aria-label="Broken 837P file" translate="no" data-pagefind-ignore>{broken}</pre>
+      </div>
+      <details class="answer"><summary>Show the two errors</summary>
+        <ul>
+          <li><b>Line 20, claim total.</b> CLM02 says 250, but the two service lines add up to 240 (200 + 40).</li>
+          <li><b>Line 28, segment count.</b> SE01 says 25, but there are 26 segments from ST to SE, counting both.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="lab-step is-b" aria-labelledby="fix">
+      <h2 id="fix"><span class="lab-n">Step 2</span> Decide what to fix</h2>
+      <p>The checker knows the total and the lines disagree. It can't know which one is wrong, so you go back to the source. Here is what the clinic's billing record shows:</p>
+      <div class="table-wrap"><table class="lab-rec">
+        <thead><tr><th scope="col">Service line</th><th scope="col">Code</th><th scope="col">Charge</th></tr></thead>
+        <tbody><tr><td>1</td><td>G0438</td><td>$200.00</td></tr><tr><td>2</td><td>G0442</td><td>$50.00</td></tr><tr><td colspan="2"><b>Total</b></td><td><b>$250.00</b></td></tr></tbody>
+      </table></div>
+      <p>Which element do you change, and to what? Fix both errors in the checker, then check the file again.</p>
+      <details class="answer"><summary>Show the fix</summary>
+        <ul>
+          <li><b>Line 26:</b> change SV102 from 40 to 50. The total was right and the second line was wrong.</li>
+          <li><b>Line 28:</b> change SE01 from 25 to 26.</li>
+        </ul>
+        <p>Changing CLM02 to 240 would also clear the first error, but the clinic would then bill $10 less than its own record shows. A file can balance and still be wrong.</p>
+      </details>
+    </section>
+
+    <section class="lab-step is-c" aria-labelledby="compare">
+      <h2 id="compare"><span class="lab-n">Step 3</span> Show what changed</h2>
+      <p>The clinic created the corrected file the next day. Before anyone sends it, prove that only the two fixes changed.</p>
+      <ol>
+        <li>Open <a href={u('/free/edi-file-compare/')} {...tab}>EDI file compare</a> (new tab).</li>
+        <li>Paste the broken file into File A and the corrected file into File B, then press <b>Compare files</b>.</li>
+        <li>Count the segments that are different. Then look at what was skipped, and work out why.</li>
+      </ol>
+      <div class="lab-file">
+        <div class="lab-bar"><b>Corrected file</b><button type="button" class="btn primary" data-copy="lab-fixed" hidden>Copy the corrected file</button><button type="button" class="btn outline" data-copy="lab-broken" hidden>Copy the broken file again</button><span role="status"></span></div>
+        <details class="answer"><summary>Show the corrected file</summary><pre id="lab-fixed" tabindex="0" aria-label="Corrected 837P file" translate="no" data-pagefind-ignore>{fixed}</pre></details>
+      </div>
+      <details class="answer"><summary>Show what the compare finds</summary>
+        <ul>
+          <li><b>Two segments are different:</b> SV1 on the second service line (40 to 50) and SE (25 to 26). Those are your two fixes, and nothing else.</li>
+          <li><b>Eleven values are skipped:</b> control numbers, dates and times. They change every time a file is created, so a difference there is expected.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section class="lab-step is-d" aria-labelledby="proves">
+      <h2 id="proves"><span class="lab-n">Step 4</span> Say what a clean result proves</h2>
+      <p>The corrected file passes the checker. Your manager asks, "So the payer will accept it?" What do you say?</p>
+      <details class="answer"><summary>Show a good answer</summary>
+        <p><b>"Not yet. The counts, control numbers and dollar amounts agree, but that's all this check covers."</b> It didn't look at whether:</p>
+        <ul>
+          <li>every required segment and element is there</li>
+          <li>the member is on file with the payer</li>
+          <li>the codes, dates and provider numbers are right</li>
+          <li>the payer's own companion guide rules are met</li>
+        </ul>
+        <p>The replies tell you the rest: the 999 for the file's structure, then the 277CA for whether each claim was accepted. See <a href={u('/playbooks/277ca-rejected-member-not-found/')}>what a 277CA rejection looks like</a>.</p>
+      </details>
+    </section>
+  </div>
+  <script is:inline src={u('/js/copy-file.js')} defer></script>
+</Base>

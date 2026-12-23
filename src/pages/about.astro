@@ -5,46 +5,51 @@ import { SITE } from '../config';
 import { u } from '../lib/url';
 import { articles } from '../data/research';
 import { playbooks } from '../data/playbooks';
+import { quiz } from '../data/quiz';
 
 const ld = [{
   '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, legalName: SITE.owner,
   url: new URL(u('/'), Astro.site).href, logo: new URL(u('/favicon.svg'), Astro.site).href,
-  description: 'Payer-side training and reference content on U.S. healthcare EDI: research, free resources, courses, a premium library, corporate training and a book.',
+  description: 'Payer-side training and reference content on U.S. healthcare EDI: free tools and guides, research, a book, a premium library and corporate training.',
   founder: { '@type': 'Person', name: SITE.author, url: new URL(u('/book/#author'), Astro.site).href },
 }];
 
 const offers = [
-  { id: 'research', icon: 'research', name: 'Research', href: '/research/', status: articles.length ? 'Live' : 'Coming soon',
-    what: 'Free, dated articles on what is changing in payer EDI and what it costs or saves: federal rule changes, transaction volumes, automation economics and recurring failure patterns.',
-    who: 'Leaders, analysts and anyone who needs the numbers behind a decision.',
-    how: 'Every figure links to its primary source (federal rules, CMS data, published industry indexes), and every article carries its date.' },
-  { id: 'free', icon: 'gift', name: 'Free resources', href: '/free/', status: 'Live',
-    what: `${playbooks.length} troubleshooting playbooks, short videos and a plain-English glossary. Book readers also get a free sample chapter and online companions for all 20 chapters on the book page.`,
+  { id: 'tools', icon: 'wrench', name: 'Tools', href: '/tools/', status: 'Live',
+    what: 'A code lookup, an EDI file checker and an EDI file compare, all free.',
+    who: 'Analysts, testers and billers who need a quick answer while they work.',
+    how: 'The file checker and file compare run in your browser: the test files you open are never sent or saved. Use test data only.' },
+  { id: 'free', icon: 'gift', name: 'Learn', href: '/free/', status: 'Live',
+    what: `Each core transaction explained on its own page, ${playbooks.length} troubleshooting playbooks, short videos, a ${quiz.length}-question quiz and a plain-English glossary. Book readers also get the free Prologue and online companions for all 20 chapters on the book page.`,
     who: 'Anyone starting out, and anyone with a live problem to solve today.',
-    how: 'No email needed. Playbooks start from the symptom you can see and walk the checks in order until you find who acts next.' },
-  { id: 'courses', icon: 'play', name: 'Courses', href: '/courses/', status: 'Coming soon',
+    how: 'All free, no sign-up needed. Playbooks start from the symptom you can see and walk the checks in order until you find who acts next.' },
+  { id: 'research', icon: 'research', name: 'Research', href: '/research/', status: articles.length ? 'Live' : 'Coming soon',
+    what: 'Free, dated articles and interactive charts on how U.S. healthcare is paid for and run: spending, payment accuracy, prior authorization and claim denials, with the EDI behind them where it applies.',
+    who: 'Leaders, analysts and anyone who needs the numbers behind a decision.',
+    how: 'Every figure is sourced (federal rules, CMS data, published industry indexes), and every article carries its date.' },
+  { id: 'book', icon: 'book', name: 'The book', href: '/book/', status: 'In progress',
+    what: `${SITE.bookTitle}: ${SITE.bookSubtitle}.`,
+    who: 'Readers who want the whole lifecycle in one place, in print or eBook.',
+    how: 'Contents, the free Prologue and the author are on the book page. Publication is planned for 2027.' },
+  ...(SITE.coursesInLibrary ? [] : [{ id: 'courses', icon: 'play', name: 'Courses', href: '/courses/', status: 'Coming soon',
     what: 'Self-paced video courses that follow the same path as the book, from enrollment to payment, with hands-on exercises on synthetic files.',
     who: 'Two paths: operations staff (nurses, billers, claims and enrollment teams) and technical staff (EDI analysts, BAs, QA/UAT testers, IT).',
-    how: 'Short lessons around one running case, so each new transaction connects to the last one.' },
+    how: 'Short lessons around one running case, so each new transaction connects to the last one.' }] as const),
   { id: 'library', icon: 'library', name: 'Premium Library', href: '/library/', status: SITE.accountsApi ? 'Live' : 'Coming soon',
-    what: 'Field guides for each core transaction, lab packs with synthetic files and defects to find, and QA/UAT test scenarios you can adapt.',
+    what: 'Field guides for each core transaction, lab packs with synthetic files and defects to find, and QA/UAT test scenarios you can adapt.' + (SITE.coursesInLibrary ? ' Self-paced video courses that follow the same path as the book are part of it too.' : ''),
     who: 'Practitioners who want ready-to-use reference and test material.',
     how: 'Built from the same checked content as the book and courses; all data is synthetic.' },
   { id: 'corporate', icon: 'building', name: 'Corporate training', href: '/corporate-training/', status: 'Coming soon',
     what: 'Team licenses for courses and the library, and live sessions shaped around your transactions and roles.',
     who: 'Health plans, provider organizations, clearinghouses and vendors onboarding or upskilling teams.',
     how: 'One shared picture of the process, so operations and technical staff use the same words for the same problem.' },
-  { id: 'book', icon: 'book', name: 'The book', href: '/book/', status: 'In progress',
-    what: `${SITE.bookTitle}: ${SITE.bookSubtitle}.`,
-    who: 'Readers who want the whole lifecycle in one place, in print or eBook.',
-    how: 'Contents, a free sample and the author are on the book page. Publication is planned for 2027.' },
 ] as const;
 const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b' : 'soon');
 ---
-<Base jsonLd={ld} title="About" description={`${SITE.name} is a learning platform for U.S. healthcare EDI from the payer's perspective: research, free resources, a book, courses and corporate training.`} crumbs={[{ name: 'About', path: '/about/' }]}>
-  <div class="page">
+<Base jsonLd={ld} title="About" description={`${SITE.name} is a learning platform for U.S. healthcare EDI from the payer's perspective: free tools and guides, research, a book, courses and training.`} crumbs={[{ name: 'About', path: '/about/' }]}>
+  <div class="page wide prose">
     <h1>About {SITE.name}</h1>
-    <p class="lede">{SITE.name} is a learning platform for U.S. healthcare EDI, explained from the payer's perspective. Through research, free resources, a reference book, and upcoming courses and corporate training, we decode how enrollment, eligibility, prior authorization, claims, payment and encounter reporting work, and how the X12 transactions carry them.</p>
+    <p class="lede">{SITE.name} is a learning platform for U.S. healthcare EDI, explained from the payer's perspective. Through free tools and guides, research, a reference book, and upcoming courses and corporate training, we decode how enrollment, eligibility, prior authorization, claims, payment and encounter reporting work, and how the X12 transactions carry them.</p>
 
     <h2 id="offer">What we offer</h2>
     <ul class="offer-list">
@@ -71,7 +76,7 @@ const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b'
       <li><b>Plain English first, then X12.</b> Each topic explains the business process before the transaction that carries it.</li>
       <li><b>One running case.</b> A fictional family is followed from enrollment to payment, so each step connects to the last.</li>
       <li><b>Vendor-neutral.</b> Standards and rules, not any one company's screens, systems or data.</li>
-      <li><b>Synthetic data only.</b> Every member, provider, ID and file on the site is made up for teaching.</li>
+      <li><b>Synthetic data only.</b> Every member, provider, ID and file in our teaching examples is made up.</li>
     </ul>
 
     <h2 id="contact">Corrections and contact</h2>

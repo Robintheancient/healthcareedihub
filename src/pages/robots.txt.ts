@@ -11,7 +11,6 @@ const BLOCKED = [
   '__usage_ai-training', // shared "no AI training" signal (IETF draft). Bing applies it from February 1, 2027; Google and OpenAI plan to
   'GPTBot',              // OpenAI
   'ClaudeBot',           // Anthropic
-  'Google-Extended',     // Google: Gemini training, and Gemini answers outside Google Search. No effect on Google Search
   'Applebot-Extended',   // Apple: training only. Applebot (Siri and Spotlight search) is separate
   'Meta-ExternalAgent',  // Meta
   'Amazonbot',           // Amazon
@@ -23,6 +22,11 @@ const BLOCKED = [
   'Webzio-extended',     // Webz.io: web data feeds for AI
 ];
 
+// Google has one switch for Gemini training and for Gemini answers. Mohan wants AI answers to be able to recommend
+// the site (2026-12-22), so it stays open. It needs its own group: without one, Google plans to read the shared
+// __usage_ai-training signal as a Google-Extended block.
+const ALLOWED = ['Google-Extended'];
+
 export const GET: APIRoute = ({ site }) => {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const sitemap = new URL(`${base}/sitemap.xml`, site).href;
@@ -30,7 +34,7 @@ export const GET: APIRoute = ({ site }) => {
   // While noindex is on, pages carry a robots noindex meta tag. Crawling stays
   // allowed so search engines can see that tag (a Disallow would hide it).
   const body = [
-    `# Search engines and link previews are welcome.`,
+    `# Search engines, AI search and assistants that answer questions, and link previews are welcome.`,
     `# Collecting this site for AI training or bulk datasets is not allowed: ${terms}#automated-access`,
     '',
     'User-agent: *',
@@ -38,6 +42,9 @@ export const GET: APIRoute = ({ site }) => {
     '',
     ...BLOCKED.map((name) => `User-agent: ${name}`),
     'Disallow: /',
+    '',
+    ...ALLOWED.map((name) => `User-agent: ${name}`),
+    'Allow: /',
     ...(SITE.noindex ? [] : ['', `Sitemap: ${sitemap}`]),
     '',
   ].join('\n');
