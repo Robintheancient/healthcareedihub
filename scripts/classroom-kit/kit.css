@@ -1,0 +1,32 @@
+/* Shared by the two printable files of the classroom kit. US Letter, front and back. */
+@page { size: letter; margin: 0; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 13px/1.42 Inter, "Liberation Sans", Arial, sans-serif; color: #1b2733; -webkit-print-color-adjust: exact; }
+.sheet { width: 816px; height: 1056px; display: flex; flex-direction: column; break-after: page; overflow: hidden; }
+.sheet:last-child { break-after: auto; }
+header { background: #0c1b2a; color: #fff; padding: 18px 40px 15px; border-bottom: 5px solid #5fb3a8; display: flex; justify-content: space-between; align-items: flex-end; }
+header small { color: #5fb3a8; font-weight: 700; letter-spacing: .08em; font-size: 12px; }
+h1, header p.t { margin: 4px 0 0; font-size: 25px; font-weight: 700; line-height: 1.15; }
+.tag { border: 1.5px solid #d08a5c; color: #e8b08a; border-radius: 6px; padding: 5px 11px; font-weight: 700; font-size: 12.5px; white-space: nowrap; }
+main { padding: 15px 40px 0; flex: 1; display: flex; flex-direction: column; gap: 13px; }
+h2 { font-size: 15.5px; margin: 0 0 6px; color: #0c1b2a; }
+h3 { font-size: 13.5px; margin: 0 0 4px; color: #0c1b2a; }
+p { margin: 0 0 6px; } p:last-child { margin-bottom: 0; }
+ul, ol { margin: 0; padding-left: 19px; } li { margin: 3px 0; }
+.f { display: grid; grid-template-columns: 1.4fr 1.4fr .8fr; gap: 16px; }
+.f div { border-bottom: 1.5px solid #3b5b7a; font-size: 12px; color: #51606f; height: 28px; }
+.step { border-top: 4px solid var(--c); padding-top: 9px; }
+.step h2 span { color: var(--c); margin-right: 7px; }
+.a { --c: #0f5f5a; } .b { --c: #9a4a1c; } .c { --c: #3b5b7a; } .d { --c: #8a5a12; }
+.box { background: #f1f5f8; border-left: 4px solid var(--c, #0f5f5a); padding: 10px 14px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+table { width: 100%; border-collapse: collapse; }
+th { background: #e3eaf0; text-align: left; font-size: 12px; padding: 5px 8px; border: 1px solid #b9c5d0; }
+td { border: 1px solid #b9c5d0; padding: 6px 8px; vertical-align: top; font-size: 12.5px; }
+table.write td { height: var(--h, 46px); }
+.n { font-weight: 800; color: var(--c, #0f5f5a); }
+.lines { height: calc(var(--l, 3) * 27px); background: repeating-linear-gradient(#fff 0 26px, #b9c5d0 26px 27px); }
+.q { margin: 9px 0 0; font-weight: 700; }
+.blank { display: inline-block; width: 60px; border-bottom: 1.5px solid #3b5b7a; }
+footer { padding: 9px 40px 13px; font-size: 11px; color: #51606f; border-top: 1px solid #b9c5d0; margin-top: 10px; display: flex; justify-content: space-between; gap: 20px; }
+footer span:last-child { white-space: nowrap; text-align: right; }

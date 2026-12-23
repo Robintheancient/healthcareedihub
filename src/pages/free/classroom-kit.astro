@@ -1,0 +1,102 @@
+---
+// Free classroom kit for instructors, built on /free/edi-file-exercise/. The two PDFs come from scripts/make-classroom-kit.mjs;
+// keep the lesson plan, points and answers here the same as in scripts/classroom-kit/instructor-guide.html.
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { SITE } from '../../config';
+import { u } from '../../lib/url';
+const path = '/free/classroom-kit/';
+const description = 'A free 50-minute lesson on fixing an 837 claim file: student worksheet, lesson plan, answer key and scoring. Made-up data, no sign-up needed.';
+const goals = [
+  'Find a wrong claim total and a wrong segment count in an 837P file.',
+  'Use a source record to decide which value is wrong.',
+  'Compare two versions of a file and explain each difference.',
+  'Explain why a clean check is not the same as an accepted claim.',
+];
+const plan = [
+  ['0 to 5', 'Set the scene', 'Read the story aloud. Ask: "If a claim\'s total doesn\'t match its lines, which one is wrong?"'],
+  ['5 to 15', 'Step 1: find two errors', 'Pairs run the broken file through the checker and describe both errors.'],
+  ['15 to 25', 'Step 2: decide the fix', 'Pairs use the clinic\'s billing record to decide which value to change.'],
+  ['25 to 35', 'Step 3: show what changed', 'Pairs compare the two files and explain the skipped values.'],
+  ['35 to 45', 'Step 4: what it proves', 'Students write alone, then two or three read their answer aloud.'],
+  ['45 to 50', 'Before you leave', 'Students answer the last question and hand in the worksheet.'],
+];
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'LearningResource', name: 'Classroom kit: find and fix a broken claim file',
+  description, url: new URL(u(path), Astro.site).href, inLanguage: 'en', isAccessibleForFree: true,
+  learningResourceType: ['Lesson plan', 'Worksheet', 'Answer key'], educationalUse: 'Classroom activity', educationalLevel: 'Beginner', timeRequired: 'PT50M',
+  teaches: goals, audience: { '@type': 'EducationalAudience', educationalRole: 'teacher' },
+  publisher: { '@type': 'Organization', name: SITE.name, url: new URL(u('/'), Astro.site).href },
+}];
+---
+<Base fiction title="Free Classroom Kit: Fix an 837 Claim File" description={description} jsonLd={jsonLd}
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Classroom kit', path }]}>
+  <div class="page">
+    <div class="kicker">Free for teachers · no sign-up needed</div>
+    <h1>Classroom kit: find and fix a broken claim file</h1>
+    <p class="lede">One ready-to-teach lesson for medical billing, coding and health information classes. Students fix a made-up professional claim file (837P), then explain what their fix does and doesn't prove.</p>
+    <ul class="stat-row">
+      <li><b>50 min</b><span>One class, or split it with homework</span></li>
+      <li><b>Beginner</b><span>Students should know what a claim is</span></li>
+      <li><b>1 computer</b><span>For each student or pair, with a web browser</span></li>
+      <li class="key"><b>20 points</b><span>With an answer key and scoring</span></li>
+    </ul>
+
+    <h2 id="files">Get the files</h2>
+    <div class="kit-files">
+      <div class="release">
+        <img src={u('/classroom-kit/worksheet.png')} alt="Small preview of the first page of the student worksheet" width="490" height="634" />
+        <div><h3>Student worksheet <span class="tag a">2-page PDF</span></h3>
+          <p>Print one per student, front and back. It has room for every answer.</p>
+          <p class="release-go"><a class="btn primary" href={u('/classroom-kit/worksheet.pdf')}>Open the worksheet</a></p></div>
+      </div>
+      <div class="release">
+        <img src={u('/classroom-kit/instructor-guide.png')} alt="Small preview of the first page of the instructor guide" width="490" height="634" />
+        <div><h3>Instructor guide <span class="tag a">2-page PDF</span></h3>
+          <p>Lesson plan, answer key, scoring and where students get stuck.</p>
+          <p class="release-go"><a class="btn primary" href={u('/classroom-kit/instructor-guide.pdf')}>Open the guide</a></p></div>
+      </div>
+    </div>
+    <p>Students work on <a href={u('/free/edi-file-exercise/')}>the exercise page</a>, which has both claim files to copy and links to the two free tools they need.</p>
+
+    <h2 id="goals">What students will be able to do</h2>
+    <ol>{goals.map((g) => <li>{g}</li>)}</ol>
+
+    <h2 id="plan">The lesson, minute by minute</h2>
+    <StackTable head={['Minutes', 'Part', 'What happens']} rows={plan} caption="Suggested 50-minute lesson plan" />
+    <p><b>Short on time?</b> Do steps 1 and 2 in class and set steps 3 and 4 as homework.</p>
+
+    <h2 id="answers">Answers and scoring</h2>
+    <p>The exercise page shows its answers so people can teach themselves. That's why most of the points here are for the reasons students write.</p>
+    <details class="answer"><summary>Show the answer key</summary>
+      <ul>
+        <li><b>Step 1 (4 points).</b> Line 20: CLM02 says 250, but the two service lines add up to 240. Line 28: SE01 says 25, but there are 26 segments from ST to SE, counting both. For each error, 1 point for the line and 1 for a clear explanation.</li>
+        <li><b>Step 2 (8 points).</b> Line 26: change SV102 from 40 to 50. Line 28: change SE01 from 25 to 26. Changing the total to 240 is not a good fix, because the clinic would bill $10 less than its own record shows. 2 points for each fix and 4 for a reason that uses the billing record.</li>
+        <li><b>Step 3 (4 points).</b> Two segments are different: SV1 on the second service line and SE. Eleven values are skipped: control numbers, dates and times, which change every time a file is created. 2 points for the segments and 2 for the reason.</li>
+        <li><b>Step 4 (4 points).</b> "Not yet. The counts, control numbers and dollar amounts agree, but that's all this check covers." 1 point for "not yet" and 1 for each of three things the check didn't look at. <a href={u('/free/edi-file-exercise/#proves')}>See the full list</a>.</li>
+      </ul>
+    </details>
+
+    <h2 id="reuse">Using the kit in your class</h2>
+    <div class="table-wrap"><table class="kit-terms">
+      <thead><tr><th scope="col">You may, for free</th><th scope="col">Please ask first</th></tr></thead>
+      <tbody><tr>
+        <td><ul>
+          <li>Print it, copy it and share it with students and other teachers</li>
+          <li>Post the PDFs in your school's course system</li>
+          <li>Shorten or change it to fit your class</li>
+          <li>Use it in a course that charges tuition</li>
+        </ul></td>
+        <td><ul>
+          <li>Selling it, or putting it in something you sell</li>
+          <li>Using it to train a company's staff or clients</li>
+          <li>Posting the files on a public website (a link to this page is always fine)</li>
+          <li>Using it to train an AI model</li>
+        </ul></td>
+      </tr></tbody>
+    </table></div>
+    <p>Keep this credit on every copy: <b>"HealthcareEDIHub, healthcareedihub.com. © 2026 {SITE.owner}. Used with permission."</b> If you change something, say so.</p>
+    <p>This permission covers the worksheet, the instructor guide and the text of this page. It doesn't cover the rest of the site, the book, or standards owned by others, such as X12. Using the kit doesn't mean we endorse your school or course. Our <a href={u('/terms/')}>terms of use</a> cover everything else.</p>
+    <p>Used it with a class, found a mistake, or need another kind of permission? <a href={u('/contact/')}>Tell us</a>.</p>
+  </div>
+</Base>
