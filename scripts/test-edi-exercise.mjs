@@ -18,6 +18,12 @@ test('the corrected file is clean, and so are the two fixes made by hand', () =>
   assert.deepEqual(check(fixed).issues, []);
   assert.deepEqual(check(broken.replace('G0442*40*', 'G0442*50*').replace('SE*25*', 'SE*26*')).issues, []);
 });
+test('classroom kit: a 240 total also passes the checker, and a hand-fixed copy has no skipped values', () => {
+  assert.deepEqual(check(broken.replace('*250***', '*240***').replace('SE*25*', 'SE*26*')).issues, []);
+  const own = broken.replace('G0442*40*', 'G0442*50*').replace('SE*25*', 'SE*26*');
+  const diffs = globalThis.EdiCompare.compare(broken, own).rows.flatMap((x) => x.diffs ?? []);
+  assert.deepEqual(diffs.map((d) => Boolean(d.skip)), [false, false]);
+});
 test('the compare shows two changed segments and eleven skipped values', () => {
   const rows = globalThis.EdiCompare.compare(broken, fixed).rows.filter((x) => x.t !== 'same');
   const diffs = rows.flatMap((x) => x.diffs);

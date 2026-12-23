@@ -29,6 +29,7 @@ const rules: [string, Next[]][] = [
   ['/free/code-lookup/', [checker, tx('837')]],
   ['/free/edi-file-checker/', [n('EDI file compare', '/free/edi-file-compare/', 'See what changed between two test files.'), exercise]],
   ['/free/edi-file-compare/', [checker, exercise]],
+  ['/free/classroom-kit/', [n('Open the exercise', '/free/edi-file-exercise/', 'Try the four steps yourself before class.'), n('Glossary', '/glossary/', 'Short definitions your students can look up.')]],
   ['/free/edi-file-exercise/', [n('Trace a rejected claim', '/playbooks/277ca-rejected-member-not-found/', 'What to do when the 277CA says no.'), quiz]],
   ['/tools/', [books, n('Transactions, one by one', '/transactions/', 'Know what the file should say before you check it.')]],
   ['/research/medicare-payment-integrity/', [n('Explore the chart', '/research/data/improper-medicare-payments/', 'Improper Medicare payments by year and cause.'), n('One Case, $650 Million', '/research/medicaid-fraud-control-units/', 'What is behind Medicaid fraud recoveries.')]],
