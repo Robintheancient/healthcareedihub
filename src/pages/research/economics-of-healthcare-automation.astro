@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import BarChart from '../../components/BarChart.astro';
 import Callout from '../../components/Callout.astro';
 import { SITE } from '../../config';
@@ -72,6 +73,8 @@ const fig4 = [
         <li><b>Providers hold roughly 98%</b> of the potential eligibility savings, which matters in contract discussions.</li>
       </ul>
     </Callout>
+
+    <ArticleToc path={a.path} />
 
     <h2 id="what-258b-measures">What does $258 billion measure?</h2>
     <p>CAQH (now DataSpring) estimates what it would cost to process the same volume of transactions if every exchange required manual work. It then subtracts estimated spending under the actual mix of manual, partially electronic and fully electronic transactions. The difference is the cost avoided. <a href="#src-4">[4]</a></p>

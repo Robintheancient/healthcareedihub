@@ -1,0 +1,14 @@
+---
+// "In this article": links to every section of a research article. The headings are read from the article's own
+// source file, so the list can't drift from the page. Each section heading must be written <h2 id="...">text</h2>.
+interface Props { path: string }
+const { path } = Astro.props;
+const pages = import.meta.glob<string>('../pages/research/*.astro', { query: '?raw', import: 'default', eager: true });
+const source = pages[`../pages${path.replace(/\/$/, '')}.astro`];
+const sections = [...(source ?? '').matchAll(/<h2 id="([^"]+)">([^<{]+)<\/h2>/g)].map(([, id, text]) => ({ id, text }));
+if (sections.length < 3) throw new Error(`ArticleToc: no sections found for ${path}`);
+---
+<nav class="article-toc" aria-labelledby="toc-h" data-pagefind-ignore>
+  <p id="toc-h">In this article</p>
+  <ol>{sections.map((s) => <li><a href={`#${s.id}`} set:html={s.text} /></li>)}</ol>
+</nav>

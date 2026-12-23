@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import BarChart from '../../components/BarChart.astro';
 import StackedBars from '../../components/StackedBars.astro';
 import TileMap from '../../components/TileMap.astro';
@@ -103,6 +104,8 @@ const fig4 = [
         <li><b>Managed care fraud referrals more than doubled</b> from FY 2021 to FY 2025, while cases opened from them rose about 47%.</li>
       </ul>
     </Callout>
+
+    <ArticleToc path={a.path} />
 
     <h2 id="what-figures-capture">What the figures capture</h2>
     <p>Medicaid Fraud Control Units, or MFCUs, investigate and prosecute Medicaid provider fraud. They also investigate patient abuse or neglect. Every state has a unit, as do the District of Columbia, Puerto Rico and the U.S. Virgin Islands. The U.S. Department of Health and Human Services Office of Inspector General (OIG) certifies the units and oversees the program. <a href="#src-1">[1]</a></p>

@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import BarChart from '../../components/BarChart.astro';
 import Callout from '../../components/Callout.astro';
 import PairBars from '../../components/PairBars.astro';
@@ -80,6 +81,8 @@ const fig4 = [
         <li><b>Rate and dollars point to different groups:</b> equipment and supplies lead by rate ($16.70 per $100 paid), Part A by dollars.</li>
       </ul>
     </Callout>
+
+    <ArticleToc path={a.path} />
 
     <h2 id="what-counts">What counts as an improper payment?</h2>
     <p>A payment can be too high, too low or lack enough evidence to verify that it met Medicare rules. CMS includes the value of both overpayments and underpayments in its gross measure. The agency estimated $32.7 billion in overpayments and $1.3 billion in underpayments, rounded to the nearest $100 million. <a href="#src-1">[1]</a> <a href="#src-2">[2]</a></p>

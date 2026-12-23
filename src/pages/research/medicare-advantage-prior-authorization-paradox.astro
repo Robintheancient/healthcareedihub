@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import BarChart from '../../components/BarChart.astro';
 import StackTable from '../../components/StackTable.astro';
 import Callout from '../../components/Callout.astro';
@@ -85,6 +86,8 @@ const fig5 = [
         <li><b>A denial rate alone can mislead</b> without request volume, and the authorization number is what links a decision to the care that followed.</li>
       </ul>
     </Callout>
+
+    <ArticleToc path={a.path} />
 
     <h2 id="what-counts">What counts as a denial?</h2>
     <p>Consider a request for eight therapy visits. If the insurer authorizes five, the practice can schedule those visits while deciding whether to challenge the limit. The initial decision counts as a partial denial. KFF reports that 73% of 2024 denials were full denials, which leaves about 27% partial. <a href="#src-1">[1]</a></p>
