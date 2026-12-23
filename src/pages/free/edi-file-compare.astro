@@ -1,0 +1,85 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { u } from '../../lib/url';
+import { SITE } from '../../config';
+
+const pageUrl = new URL(u('/free/edi-file-compare/'), Astro.site).href;
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'EDI file compare', url: pageUrl,
+  applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 'b', name: 'File B', hint: 'such as after the fix' }];
+---
+<Base privatePage title="EDI File Compare for X12 Files" description="Free EDI file compare. Paste two X12 files and see which segments and elements changed, claim by claim. Nothing leaves your browser."
+  crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'EDI file compare', path: '/free/edi-file-compare/' }]} jsonLd={ld}>
+  <div class="page">
+    <div class="kicker">Free · no sign-in</div>
+    <h1>EDI file compare</h1>
+    <p class="lede">Paste two X12 files, such as before and after a fix, to see which segments and elements changed.</p>
+
+    <div class="notice warn" id="cmp-rule"><b>Use test data only.</b> Don't paste real patient, member or claim data, even though this page keeps the files on your device.</div>
+
+    <div class="edi-scope">
+      <p class="lead"><b>This shows what changed. It doesn't tell you whether the change is right.</b></p>
+      <div class="yes"><b>It shows</b><ul><li>Elements with a different value</li><li>Segments that are only in one file</li><li>The claim or member each change is in</li></ul></div>
+      <div class="no"><b>It does not</b><ul><li>Check either file for errors</li><li>Match up claims listed in a different order</li><li>Explain what a segment or code means</li></ul></div>
+    </div>
+
+    <form id="cmp-form" class="edi-form cmp-form" autocomplete="off" translate="no">
+      <fieldset id="cmp-controls" disabled>
+        <legend class="sr-only">Your two test files</legend>
+        <div class="cmp-boxes">
+          {boxes.map((b) => (
+            <div>
+              <label for={`cmp-${b.k}`}>{b.name} <span class="cmp-hint">{b.hint}</span></label>
+              <textarea id={`cmp-${b.k}`} rows="9" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" data-lt-active="false" aria-describedby="cmp-rule" placeholder="ISA*00*          *00*          *ZZ*…"></textarea>
+              <div class="edi-actions"><label class="btn outline edi-open">Open {b.name}<input id={`cmp-file-${b.k}`} type="file" class="sr-only" /></label><span class="cmp-info" id={`cmp-info-${b.k}`} role="status"></span></div>
+            </div>
+          ))}
+        </div>
+        <label class="cmp-check"><input type="checkbox" id="cmp-skip" checked /> <span>Skip control numbers, run dates and run times, which change every time a file is created</span></label>
+        <div class="edi-actions">
+          <button type="submit" class="btn primary">Compare files</button>
+          <button type="button" class="btn outline" id="cmp-clear">Clear both</button>
+        </div>
+      </fieldset>
+    </form>
+    <p class="search-try">No files handy? Try <button type="button" class="code-eg" data-sample="fix">before and after a fix</button> or <button type="button" class="code-eg" data-sample="rerun">the same claims sent twice</button>.</p>
+    <noscript><p class="notice">The compare needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
+
+    <p class="edi-status" id="cmp-status" role="status" aria-live="polite"></p>
+    <div id="cmp-prod" class="notice warn" hidden><b>At least one file is marked as production (ISA15 is P).</b> If it holds real patient data, press Clear both now and use test files.</div>
+    <div id="cmp-out" class="edi-out" translate="no" hidden>
+      <dl class="edi-facts" id="cmp-facts"></dl>
+      <ul class="cmp-notes" id="cmp-notes"></ul>
+      <h2 id="cmp-title">What changed</h2>
+      <div id="cmp-list"></div>
+      <button type="button" class="btn outline cmp-more" id="cmp-more" hidden></button>
+    </div>
+
+    <h2>How it compares</h2>
+    <StackTable head={['Situation', 'What you see']} rows={[
+      ['Line breaks or separators differ', 'Counts as matching. One file can use * and ~ while the other uses different characters.'],
+      ['Extra empty elements at the end of a segment', 'Counts as matching, with a note that says how many.'],
+      ['Control numbers, run dates and run times', 'Skipped while the box above is ticked, and the result says how many were different. These are ISA09, ISA10, ISA13, IEA02, GS04 to GS06, GE02, ST02, SE02, BHT03 to BHT05 and BGN02 to BGN04.'],
+      ['A claim or member was added or removed', 'Listed as only in one file. Claims are matched by claim number (CLM01 or CLP01) and members by member ID (REF*0F). Later HL numbers and the SE01 count change too, so they are listed as well.'],
+      ['Same content in a different order', 'Listed as only in File A and again as only in File B, with a note that it is in both.'],
+      ['Same amount written two ways', 'Listed as changed. 250 and 250.00 are different text, even though the amount is the same.'],
+    ]} />
+
+    <h2>How your files stay private</h2>
+    <ul>
+      <li><b>Not sent, saved or tracked.</b> The files are compared in your browser, and this page is blocked from sending data. They are gone when you press Clear both or leave the page. Google Analytics is not loaded here.</li>
+      <li><b>You can test it.</b> Load this page, turn off your internet connection, then compare two files. It still works.</li>
+      <li><b>What we can't control:</b> browser extensions, clipboard history and screen-sharing tools on your device can still see what you paste.</li>
+      <li><b>Your employer's rules still apply.</b> Many companies don't allow work files in outside websites, even ones that send nothing.</li>
+    </ul>
+    <p class="meta">For education and testing. See the <a href={u('/privacy/')}>privacy policy</a>. Next: look for wrong counts and totals in one file with the <a href={u('/free/edi-file-checker/')}>EDI file checker</a>, or work a rejected file with the <a href={u('/playbooks/')}>playbooks</a>.</p>
+  </div>
+  <script is:inline src={u('/js/edi-check-core.js')} defer></script>
+  <script is:inline src={u('/js/edi-compare-core.js')} defer></script>
+  <script is:inline src={u('/js/edi-compare.js')} defer></script>
+</Base>

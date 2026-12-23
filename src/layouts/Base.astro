@@ -28,7 +28,7 @@ const path = Astro.url.pathname;
 // `match` = extra sections that light up the same menu item.
 const nav = [
   { name: 'Free resources', path: '/free/', match: ['/playbooks/', '/glossary/'] },
-  { name: 'Tools', path: '/tools/', match: ['/free/code-lookup/', '/free/edi-file-checker/'] },
+  { name: 'Tools', path: '/tools/', match: ['/free/code-lookup/', '/free/edi-file-checker/', '/free/edi-file-compare/'] },
   { name: 'Research', path: '/research/' },
   ...(SITE.coursesInLibrary ? [] : [{ name: 'Courses', path: '/courses/' }]),
   { name: 'Premium Library', path: '/library/', match: SITE.coursesInLibrary ? ['/courses/'] : [] },
@@ -45,7 +45,7 @@ const section = p0.startsWith(u('/glossary/')) ? 'Glossary'
   : p0.startsWith(u('/research/')) ? 'Research'
   : p0.startsWith(u('/b/')) || p0.startsWith(u('/book/')) ? 'Book'
   : p0.startsWith(u('/free/videos/')) ? 'Videos'
-  : p0.startsWith(u('/tools/')) || p0.startsWith(u('/free/code-lookup/')) || p0.startsWith(u('/free/edi-file-checker/')) ? 'Tools'
+  : p0.startsWith(u('/tools/')) || p0.startsWith(u('/free/code-lookup/')) || p0.startsWith(u('/free/edi-file-checker/')) || p0.startsWith(u('/free/edi-file-compare/')) ? 'Tools'
   : 'Site';
 
 // Highlight only the most specific nav item that matches this page.
