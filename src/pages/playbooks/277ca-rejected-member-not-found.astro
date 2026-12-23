@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
 import { SITE } from '../../config';
@@ -26,6 +27,8 @@ const steps = [
       <p class="lede"><b>A "member not found" on the <Term slug="277ca" /> is a <Term slug="rejection">rejection</Term>: the claim was returned before any review.</b> There is no decision to appeal. Find out exactly what the payer could not match, fix it at the source, and send a new claim, only for the claims that failed.</p>
     </PlaybookHead>
 
+    <PlaybookJump know="I have the rejection: see likely causes" unsure="Not sure? Trace the replies" />
+
     <h2>The symptom</h2>
     <p>The provider's billing system shows a claim as rejected. The claim acknowledgment from the payer says it could not identify the patient as a member. The <Term slug="999" /> for the same file may have said accepted.</p>
 
@@ -37,12 +40,12 @@ const steps = [
       ['277CA: rejected', 'The claim was returned before review', 'Anything about coverage or payment'],
     ]} />
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, the claim is in adjudication: track it to a decision with claim status (276/277)." />
 
     <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> lays out an 837 one segment per line, so you can compare the member ID with the card. It runs in your browser, so nothing is sent or saved.</p>
 
-    <h2>The usual causes of "member not found"</h2>
+    <h2 id="causes">The usual causes of "member not found"</h2>
     <StackTable caption="Causes" head={['Cause', 'What you see', 'Usual fix']} rows={[
       ['ID keyed wrong at registration', 'The claim ID differs from the card by a digit or a prefix', 'Correct the ID from the card; fix front-desk capture'],
       ['A dependent sent as the subscriber', 'The child\'s name with the parent\'s ID', 'Send the subscriber and the patient correctly'],

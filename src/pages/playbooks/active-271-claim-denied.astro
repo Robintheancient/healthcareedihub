@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
 import { SITE } from '../../config';
@@ -25,10 +26,12 @@ const steps = [
       <p class="lede"><b>An eligibility answer (<Term slug="270-271" />) describes the payer's records at one moment. The claim is judged against the records on the day it is processed.</b> When they differ, the claim usually follows the later facts. And "active" says nothing about approvals, provider contracts or benefits.</p>
     </PlaybookHead>
 
+    <PlaybookJump know="See what may have changed" />
+
     <h2>The symptom</h2>
     <p>The front desk checked eligibility before the visit and saw "active." Weeks later the <Term slug="835" /> shows the claim <Term slug="denial">denied</Term>, and the office says, "But we checked."</p>
 
-    <h2>What may have changed after the check</h2>
+    <h2 id="causes">What may have changed after the check</h2>
     <StackTable caption="What changed after the check" head={['What happened', 'What the check said', 'What the claim meets']} rows={[
       ['Coverage ended retroactively', 'Active', 'Not covered on that date; payment may be reviewed later'],
       ['Other insurance found later', 'This plan only', 'The other plan may need to pay first'],
@@ -37,7 +40,7 @@ const steps = [
       ['Approval missing or not matching', '"Prior authorization required"', 'Denied if the approval is missing or names another provider'],
     ]} />
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, compare the claim's codes, units and modifiers, then ask the payer which edit or policy applied." />
 
     <h2>Example</h2>

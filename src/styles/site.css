@@ -151,6 +151,11 @@ code { font: 600 .92em var(--font-mono); }
 .notice { border-left: 5px solid var(--navy); background: var(--wash); padding: 12px 16px; border-radius: 0 8px 8px 0; font-size: 15px; margin: 18px 0; }
 .notice.warn { border-left-color: var(--warn); background: #f8f3ea; }
 
+.pb-jump { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px auto 6px; }
+.pb-jump .btn { margin: 0; font-size: 15px; padding: 10px 16px; background: #fff; }
+.pb-jump .btn:hover { background: #eef3f8; }
+@media (max-width: 560px) { .pb-jump .btn { flex: 1 1 100%; } }
+#causes, #check { scroll-margin-top: 16px; }
 /* Triage steps (playbook) */
 ol.triage { list-style: none; counter-reset: t; padding: 0; margin: 16px 0 20px; display: grid; gap: 10px; }
 ol.triage > li { counter-increment: t; border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px 10px 58px; position: relative; }

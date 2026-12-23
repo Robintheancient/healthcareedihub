@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
 import { SITE } from '../../config';
@@ -27,10 +28,12 @@ const steps = [
       <p class="lede"><b>One deposit can pay many claims, and it can also take money back.</b> When the <Term slug="eft">deposit</Term> and the claim you expected don't match, start from the deposit, find its <Term slug="835" />, and walk down until the first number that disagrees.</p>
     </PlaybookHead>
 
+    <PlaybookJump know="See the common gaps" />
+
     <h2>The symptom</h2>
     <p>The biller expected one amount for a claim and found a different deposit. Or a deposit arrived with no remittance, or a remittance arrived with no deposit.</p>
 
-    <h2>Common gaps</h2>
+    <h2 id="causes">Common gaps</h2>
     <StackTable caption="Common gaps" head={['What you see', 'Usual cause', 'Usual fix']} rows={[
       ['Deposit, no 835', 'The 835 went to an old clearinghouse or mailbox', 'Request the 835; update remittance enrollment'],
       ['835, no deposit', 'Payment returned after a bank change, or paid by check', 'Update payment enrollment; ask for a reissue'],
@@ -39,7 +42,7 @@ const steps = [
       ['Patient billed too much', 'Every adjustment treated as patient balance', 'Map contractual write-offs correctly; refund'],
     ]} />
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, the posting is right." />
 
     <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> checks that an 835's lines, claims and payment total add up. It runs in your browser, so nothing is sent or saved.</p>
