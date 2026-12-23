@@ -4,15 +4,15 @@ import MemberItems from './MemberItems.astro';
 import SignupForm from './SignupForm.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
-interface Props { title: string; path: string; description: string; kicker: string; lede: string; points: string[]; interest: string; teaser?: { text: string; href: string; cta: string }; members?: 'library' | 'courses'; meanwhile?: { text: string; href: string }[]; available?: { title: string; text: string; points: string[]; image: string; imageAlt: string; format: string } }
-const { title, path, description, kicker, lede, points, interest, teaser, members, available, meanwhile = [
+interface Props { title: string; path: string; description: string; kicker: string; lede: string; points: string[]; interest: string; teaser?: { text: string; href: string; cta: string }; members?: 'library' | 'courses'; meanwhile?: { text: string; href: string }[]; available?: { title: string; text: string; points: string[]; image: string; imageAlt: string; format: string }; parent?: { name: string; path: string } }
+const { title, path, description, kicker, lede, points, interest, teaser, members, available, parent, meanwhile = [
   { text: 'Read the free Prologue', href: '/book/prologue/' },
   { text: 'Try a troubleshooting playbook', href: '/playbooks/' },
 ] } = Astro.props;
 // A released title shows only while member sign-in is on; until then the page stays "Coming soon".
 const open = SITE.accountsApi ? available : undefined;
 ---
-<Base title={title} description={description} crumbs={[{ name: title, path }]}>
+<Base title={title} description={description} crumbs={[...(parent ? [parent] : []), { name: title, path }]}>
   <div class="page">
     <div class="kicker">{kicker}{!open && <> <span class="tag soon">Coming soon</span></>}</div>
     <h1>{title}</h1>
@@ -32,6 +32,7 @@ const open = SITE.accountsApi ? available : undefined;
     <ul>{points.map((p) => <li>{p}</li>)}</ul>
     {!open && members && SITE.accountsApi && <MemberItems section={members} />}
     <SignupForm interest={interest} label={open ? 'Get an email when a new title is added' : undefined} />
+    <slot />
     <h2>{open ? 'More to read free' : 'Meanwhile, start free'}</h2>
     <ul>{meanwhile.map((m) => <li><a href={u(m.href)}>{m.text}</a></li>)}</ul>
   </div>
