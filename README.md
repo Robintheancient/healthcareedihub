@@ -42,6 +42,14 @@ npm run build && npm run check:links
 | `accounts/` | Member accounts service (Google sign-in, member table, private premium files) on AWS. Setup steps in `accounts/README.md` |
 | `scripts/requirements.txt` | Python deps for the local chapter import (`pip install -r scripts/requirements.txt`) |
 
+## Secret scan
+
+Every build looks for passwords, keys and tokens in the commits behind it and in the finished site (`.github/workflows/deploy.yml`, using Betterleaks). A hit fails the `build` check, so the change can't be merged or go live. The log names the file and commit but hides the value.
+
+- **It's a real secret:** cancel it at the service that issued it and create a new one first. Deleting it from the file isn't enough, because it stays in git history. Then move the work to a fresh branch without that commit.
+- **It's a false alarm:** add its fingerprint to `.github/secret-scan-ignore`, with a comment saying what it is.
+- **Updating the scanner:** Dependabot doesn't cover it. Every few months, change the version and digest in `deploy.yml`.
+
 ## Content rules (this repo is public)
 
 1. **Never commit manuscripts, drafts, course files or lab packs.** Anything pushed stays in git history even if deleted later.
