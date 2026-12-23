@@ -25,7 +25,7 @@ test('claim denials: every row is usable and matches the published 2024 totals',
   const end = denials.years.length - 1;
   for (const [st, name, v] of denials.insurers) {
     assert.ok(map[st] && name && v.length === end + 1, name);
-    for (const c of v) if (c) assert.ok(c[0] > denials.minClaims && c[1] >= 0 && c[1] <= c[0], name);
+    for (const c of v) if (c) assert.ok(c[0] > denials.minClaims && c[1] >= 0 && c[1] <= 0.8 * c[0], name);   // higher rates are left out as likely errors
   }
   assert.equal(new Set(denials.insurers.map(([st, name]) => st + name)).size, denials.insurers.length);
   const sum = (y, rows = denials.insurers) => rows.reduce((n, r) => (r[2][y] ? [n[0] + r[2][y][0], n[1] + r[2][y][1]] : n), [0, 0]);
@@ -33,6 +33,7 @@ test('claim denials: every row is usable and matches the published 2024 totals',
   const y = denials.years.indexOf(2024), [got, no] = sum(y);
   assert.equal(denials.insurers.filter((r) => r[2][y]).length, 157);
   assert.deepEqual([Math.round(got / 1e6), Math.round(no / 1e6), Math.round(100 * no / got)], [451, 85, 19]);
+  assert.deepEqual(denials.leftOut, [0, 0, 0, 1]);   // the page says "one insurer's 2025 figure"
   // "Among insurers in both files, the rate still fell", and the states that drop out.
   const both = denials.insurers.filter((r) => r[2][end] && r[2][end - 1]), rate = (y) => { const [a, b] = sum(y, both); return b / a; };
   assert.ok(rate(end) < rate(end - 1));

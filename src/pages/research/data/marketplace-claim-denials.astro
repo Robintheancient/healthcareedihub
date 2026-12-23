@@ -53,12 +53,12 @@ const data = { years, insurers, names: Object.fromEntries(codes.map((c) => [c, n
         <ol class="den-list" id="den-list" tabindex="0" aria-labelledby="den-t" style={`--avg:${(rate(total[end]) / top).toFixed(4)}`}>
           {now.map((s) => <li><span class="n">{s.name}</span><span class="t"><i style={`width:${(100 * rate(s.v[end]) / top).toFixed(1)}%`}></i></span><b>{pct(rate(s.v[end]))}</b></li>)}
         </ol>
-        <p class="den-note" id="den-note" hidden></p>
+        <p class="den-note" id="den-note" hidden>No figure to show for this choice. Try another year, or a shorter name.</p>
       </div>
     </div>
     <div class="dsrc">
       <p><b>Source:</b> CMS, <a href={PUF}>Transparency in Coverage public use files</a>, plan years {years[0] + 2} to {last + 2}. <b>Data:</b> claims from calendar years {years[0]} to {last}. <b>Last updated by CMS:</b> October 22, 2026.</p>
-      <p>Individual medical plans, insurers with more than {raw.minClaims.toLocaleString('en-US')} in-network claims. The rates are our calculation: claims denied divided by claims received.</p>
+      <p>Individual medical plans, insurers with more than {raw.minClaims.toLocaleString('en-US')} in-network claims. The rates are our calculation: claims denied divided by claims received. One insurer’s {last} in-network figure was left out, from the totals too, as a likely reporting error.</p>
     </div>
     <details class="dtab">
       <summary>Show the state table</summary>
@@ -71,9 +71,8 @@ const data = { years, insurers, names: Object.fromEntries(codes.map((c) => [c, n
       <summary>Show the insurer table for {last}</summary>
       <div class="tw" tabindex="0" role="region" aria-label={`Denial rate by insurer, ${last}`}><table>
         <thead><tr><th scope="col">Insurer</th><th scope="col">State</th><th scope="col">Received</th><th scope="col">Denied</th><th scope="col">Rate</th></tr></thead>
-        <tbody>{latest.map((r) => <tr><th scope="row">{r.name}{rate(r.v) > 80 && '*'}</th><td>{r.state}</td><td>{r.v[0].toLocaleString('en-US')}</td><td>{r.v[1].toLocaleString('en-US')}</td><td>{pct(rate(r.v))}</td></tr>)}</tbody>
+        <tbody>{latest.map((r) => <tr><th scope="row">{r.name}</th><td>{r.state}</td><td>{r.v[0].toLocaleString('en-US')}</td><td>{r.v[1].toLocaleString('en-US')}</td><td>{pct(rate(r.v))}</td></tr>)}</tbody>
       </table></div>
-      <p>* Far out of line with this insurer’s earlier years. It may be a reporting error, so check with CMS before quoting it.</p>
     </details>
   </article>
 

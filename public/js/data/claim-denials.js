@@ -6,7 +6,7 @@
   var $ = function (id) { return document.getElementById(id); };
   var all = function (sel) { return Array.prototype.slice.call(root.querySelectorAll(sel)); };
   var seg = all('.seg button'), bars = all('.den-yrs li'), list = $('den-list'), pick = $('den-state'), find = $('den-find');
-  var year = D.years.length - 1, ODD = 80;   // a rate above this is shown, but flagged as a likely reporting error
+  var year = D.years.length - 1;
   function rate(v) { return 100 * v[1] / v[0]; }
   function pct(v) { return v.toFixed(1) + '%'; }
   function sum(rows, y) {
@@ -25,16 +25,15 @@
       }).filter(function (s) { return s.v[0]; });
     }
     items.sort(function (a, b) { return rate(b.v) - rate(a.v); });
-    var top = items.reduce(function (n, s) { var r = rate(s.v); return r > ODD ? n : Math.max(n, r); }, 30), odd = false;
+    var top = items.reduce(function (n, s) { return Math.max(n, rate(s.v)); }, 30);
     list.textContent = '';
     items.forEach(function (s) {
       var li = el('li'), name = el(s.code ? 'button' : 'span', 'n', s.name), track = el('span', 't'), bar = el('i'), r = rate(s.v);
       if (s.code) { name.type = 'button'; name.addEventListener('click', function () { pick.value = s.code; draw(); pick.focus(); }); }
       if (s.sub) name.appendChild(el('small', '', s.sub));
-      if (r > ODD) { odd = true; li.className = 'odd'; }
-      bar.style.width = Math.min(100, 100 * r / top).toFixed(1) + '%';
+      bar.style.width = (100 * r / top).toFixed(1) + '%';
       track.appendChild(bar); li.appendChild(name); li.appendChild(track);
-      li.appendChild(el('b', '', pct(r) + (r > ODD ? '*' : '')));
+      li.appendChild(el('b', '', pct(r)));
       list.appendChild(li);
     });
     list.style.setProperty('--avg', (avg / top).toFixed(4));
@@ -54,10 +53,7 @@
     });
     $('den-t').textContent = items.length + (st || q ? ' insurer' : ' state') + (items.length === 1 ? '' : 's, highest denial rate first');
     $('den-k').textContent = 'Average for all HealthCare.gov states: ' + pct(avg);
-    var note = $('den-note');
-    note.hidden = !odd && !none;
-    note.textContent = none ? 'No insurer here reported more than 1,000 in-network claims for ' + y + '. Try another year, or a shorter name.'
-      : '* Shown as CMS published it, with the bar cut short. It is far out of line with this insurer’s earlier years and may be a reporting error.';
+    $('den-note').hidden = !none;
   }
   seg.forEach(function (b, n) {
     b.addEventListener('click', function () {

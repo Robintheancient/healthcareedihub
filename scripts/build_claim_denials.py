@@ -11,6 +11,7 @@ import json
 import pathlib
 import sys
 
+MAX_RATE = 0.8      # a higher rate is left out, totals included, as a likely reporting error; the page says how many
 MIN_CLAIMS = 1000   # insurers need more than this many in-network claims, the same cut-off KFF uses
 REASONS = [         # latest file only: in-network denials by the reason the insurer gave
     ("Administrative reason", "Administrative_Reason"),
@@ -47,19 +48,22 @@ def col(head, *words):
 def main(args):
     files = dict(a.split("=", 1) for a in args)
     years = sorted(int(y) for y in files)
-    insurers, out = {}, {}
+    insurers, out, left_out = {}, {}, [0] * len(years)
     for n, year in enumerate(years):
         head, rows = read(files[str(year)])
         st, name, iid = head.index("State"), head.index("Issuer_Name"), head.index("Issuer_ID")
         got, no, ogot, ono = (col(head, w) for w in ("Issuer_Claims_Received_In", "Issuer_Claims_Denied_In", "Issuer_Claims_Received_Out", "Issuer_Claims_Denied_Out"))
-        seen = {}
+        seen, dropped = {}, set()
         for r in rows:   # insurer totals repeat on every plan row
             key, v = (r[st], str(r[iid])), tuple(number(r[i]) for i in (got, no, ogot, ono))
             assert seen.setdefault(key, v) == v, (year, key)
             label = " ".join(str(r[name]).split())
-            if v[0] and v[0] > MIN_CLAIMS and v[1] is not None:
+            if v[0] and v[0] > MIN_CLAIMS and v[1] is not None and v[1] / v[0] > MAX_RATE:
+                dropped.add(key)
+            elif v[0] and v[0] > MIN_CLAIMS and v[1] is not None:
                 insurers.setdefault(key, {"v": [None] * len(years)}).update(name=label.title() if label.isupper() else label)
                 insurers[key]["v"][n] = [v[0], v[1]]
+        left_out[n] = len(dropped)
         oon = [v for v in seen.values() if v[2] and v[3] is not None]
         out[year] = [sum(v[2] for v in oon), sum(v[3] for v in oon)]
     # Reasons and appeals, latest year.
@@ -72,7 +76,7 @@ def main(args):
     per = {(r[st], r[iid]): (number(r[filed]), number(r[won])) for r in rows}.values()
     both = [p for p in per if None not in p]
     data = {
-        "years": years, "minClaims": MIN_CLAIMS,
+        "years": years, "minClaims": MIN_CLAIMS, "leftOut": left_out,
         "insurers": [[k[0], v["name"], v["v"]] for k, v in sorted(insurers.items(), key=lambda x: (x[0][0], x[1]["name"]))],
         "outOfNetwork": [out[y] for y in years], "reasons": reasons,
         "appeals": {"filed": sum(p[0] or 0 for p in per), "decidedFiled": sum(p[0] for p in both), "overturned": sum(p[1] for p in both)},
