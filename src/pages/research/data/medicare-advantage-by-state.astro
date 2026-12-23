@@ -1,0 +1,44 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import StateCompare from '../../../components/StateCompare.astro';
+import raw from '../../../data/medicare-enrollment.json';
+import { u } from '../../../lib/url';
+
+type Pair = number[];   // everyone in Medicare, people in Medicare Advantage or other health plans
+const SRC = 'https://data.cms.gov/summary-statistics-on-beneficiary-enrollment/medicare-and-medicaid-reports/medicare-monthly-enrollment';
+const series = (rows: Pair[]) => [rows.map(([t, m]) => +(100 * m / t).toFixed(2)), rows.map(([, m]) => m), rows.map(([t, m]) => t - m)];
+const states = Object.fromEntries(Object.entries(raw.states as Record<string, Pair[]>).map(([c, rows]) => [c, series(rows)]));
+const us = series(raw.us);
+const end = raw.periods.length - 1, last = raw.periods[end];
+const over = Object.values(states).filter((s) => s[0][end] > 50).length;
+const mil = (v: number) => `${(v / 1e6).toFixed(1)} million`;
+---
+<DataPage path="/research/data/medicare-advantage-by-state/" citation={[SRC]} stats={[
+  [`${us[0][end].toFixed(1)}%`, `of people with Medicare were in a private plan in ${last}`],
+  [mil(us[1][end]), 'people in Medicare Advantage and other health plans'],
+  [mil(us[2][end]), 'people in Original Medicare'],
+  [`${over}`, `of 51 states (with Washington, D.C.) have more than half in private plans`],
+]}>
+  <StateCompare label={`Medicare enrollment by state, ${raw.periods[0]} to ${last}`} title={`Just over half of people with Medicare are now in a private plan, up from ${us[0][0].toFixed(0)}% in ${raw.periods[0]}`}
+    mapLabel="Share in Medicare Advantage" periods={raw.periods} us={us} states={states} start={['MI', 'MD']}
+    measures={[{ name: 'In Medicare Advantage', unit: '%' }, { name: 'People in Medicare Advantage', unit: 'people' }, { name: 'People in Original Medicare', unit: 'people' }]}
+    cuts={[20, 35, 45, 55]} bands={['Under 20%', '20% to 34.9%', '35% to 44.9%', '45% to 54.9%', '55% or more']} top={70} grid={[0, 20, 40, 60]} trend="Share in Medicare Advantage over time">
+    <Fragment slot="source">
+      <p><b>Source:</b> CMS, <a href={SRC}>Medicare Monthly Enrollment</a>. <b>Data:</b> yearly averages for {raw.periods[0]} to {raw.periods[end - 1]}, then {last}. <b>Last updated by CMS:</b> November 24, 2026.</p>
+      <p>CMS groups “other health plans”, such as cost plans, with Medicare Advantage. The U.S. figures include the territories. Shares are our calculation.</p>
+    </Fragment>
+  </StateCompare>
+
+  <h2>Two ways to get Medicare</h2>
+  <dl class="defs">
+    <dt><i class="swatch" style="--c:#8494a6"></i>Original Medicare</dt><dd>The federal program pays doctors and hospitals directly. Members can add a drug plan and a Medigap policy.</dd>
+    <dt><i class="swatch" style="--c:#1f6b64"></i>Medicare Advantage</dt><dd>A private insurer runs the coverage and Medicare pays the insurer. Most plans use a provider network and prior authorization.</dd>
+  </dl>
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>The last point isn’t a full year.</b> {last} is one month. The other points are yearly averages.</li>
+    <li><b>A share can rise while both groups change size.</b> Look at the two people counts as well as the percentage.</li>
+    <li><b>This matters for claims teams.</b> Original Medicare claims go to Medicare contractors. Medicare Advantage claims go to the private plan, under its own network and approval rules.</li>
+  </ul>
+  <p>Read more in <a href={u('/research/medicare-advantage-prior-authorization-paradox/')}>Denied, Rarely Appealed, Usually Overturned: The Medicare Advantage Prior Authorization Paradox</a>.</p>
+</DataPage>

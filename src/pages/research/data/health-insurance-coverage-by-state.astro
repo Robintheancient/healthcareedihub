@@ -1,0 +1,43 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import StateCompare from '../../../components/StateCompare.astro';
+import raw from '../../../data/health-coverage.json';
+import { medicaid } from '../../../data/federal-spending.json';
+import { u } from '../../../lib/url';
+
+const SRC = 'https://www.census.gov/data/tables/time-series/demo/health-insurance/historical-series/hic.html';
+const NOTE = 'https://www.census.gov/programs-surveys/acs/technical-documentation/user-notes/2026-01.html';
+const { years, us } = raw;
+const states = raw.states as Record<string, (number | null)[][]>;
+const end = years.length - 1, last = years[end];
+const names: Record<string, string> = Object.fromEntries(medicaid.states.map((r) => [r[0], r[1]]));
+const order = Object.keys(states).sort((a, b) => states[a][0][end]! - states[b][0][end]!);
+const low = order[0], high = order.at(-1)!;
+const pct = (v: number | null) => `${v!.toFixed(1)}%`;
+const peak = Math.max(...us[0].map((v) => v ?? 0));
+---
+<DataPage path="/research/data/health-insurance-coverage-by-state/" citation={[SRC, NOTE]} stats={[
+  [pct(us[0][end]), `of people had no health insurance in ${last}`],
+  [pct(us[1][end]), 'had insurance through an employer'],
+  [pct(us[3][end]), 'had Medicaid'],
+  [pct(us[4][end]), 'had Medicare'],
+]}>
+  <StateCompare label={`Health insurance coverage by state, ${years[0]} to ${last}`} title={`The uninsured rate runs from ${pct(states[low][0][end])} in ${names[low]} to ${pct(states[high][0][end])} in ${names[high]}`}
+    mapLabel="Uninsured rate" periods={years.map(String)} us={us} states={states} start={['TX', 'MA']}
+    measures={['Uninsured', 'Employer plan', 'Bought directly', 'Medicaid', 'Medicare', 'TRICARE (military)', 'VA care'].map((name) => ({ name, unit: '%' as const }))}
+    cuts={[5, 7.5, 10, 15]} bands={['Under 5%', '5% to 7.4%', '7.5% to 9.9%', '10% to 14.9%', '15% or more']} top={26} grid={[0, 5, 10, 15, 20, 25]} trend="Uninsured rate over time" mark={{ at: '2025', text: 'Survey changed' }}>
+    <Fragment slot="source">
+      <p><b>Source:</b> U.S. Census Bureau, <a href={SRC}>American Community Survey, Table HIC-4</a>. <b>Data:</b> {years[0]} to {last}, one-year estimates. <b>Last updated by Census:</b> October 29, 2026.</p>
+      <p>People can have more than one type of coverage in a year, so the types add up to more than 100%. The Census Bureau didn’t publish standard figures for 2020. Survey estimates carry a margin of error: 0.1 point for the U.S. rate, and more in small states.</p>
+    </Fragment>
+  </StateCompare>
+
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>Be careful comparing {last} with earlier years.</b> The Census Bureau <a href={NOTE}>changed the insurance question and how it processes the answers</a> in 2025. Direct purchase fell from {pct(us[2][end - 1])} to {pct(us[2][end])} and Medicaid from {pct(us[3][end - 1])} to {pct(us[3][end])}, and part of that may be the new question rather than real change.</li>
+    <li><b>The long trend is clearer.</b> The uninsured rate peaked at {pct(peak)} in {years[us[0].indexOf(peak)]} and fell after the Affordable Care Act’s main coverage rules began in 2014.</li>
+    <li><b>“Bought directly” means a person bought the plan.</b> That includes HealthCare.gov plans and other individual policies.</li>
+    <li><b>These figures cover everyone not in the military or an institution.</b> People in nursing homes and prisons aren’t counted.</li>
+  </ul>
+  <p>See also <a href={u('/research/data/medicaid-spending-by-state/')}>Medicaid spending by state</a> and <a href={u('/research/data/marketplace-claim-denials/')}>Marketplace claim denial rates</a>.</p>
+</DataPage>

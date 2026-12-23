@@ -33,6 +33,8 @@ npm run build && npm run check:links
 | `src/data/data-charts.ts` + `src/layouts/DataPage.astro` | The interactive data pages under `/research/data/`: one entry and one page per chart. For a new page, run `npm run build`, then `node scripts/make-og-research.mjs data-<slug>` for its share image. When the data changes, update `years` and `updated` here |
 | `scripts/build_national_spending.py` | Rebuilds `src/data/national-spending.json` (where the dollar goes, who pays) from the CMS file posted each December |
 | `scripts/build_claim_denials.py` | Rebuilds `src/data/claim-denials.json` from the CMS Transparency in Coverage files, posted each fall |
+| `scripts/build_research_data.py` | Rebuilds the Medicare enrollment, health coverage and Medicare drug files. Download links are at the top of the script |
+| `src/data/improper-payments.json` + `src/data/leading-causes.json` | Typed in from the CMS CERT report (December) and the CDC data brief (each year). `npm test` checks that they add up |
 | `scripts/check-dist.mjs` | CI gate: one H1, title, description, canonical, no editorial tags, no third-party scripts, every internal link and #anchor resolves |
 | `accounts/` | Member accounts service (Google sign-in, member table, private premium files) on AWS. Setup steps in `accounts/README.md` |
 | `scripts/requirements.txt` | Python deps for the local chapter import (`pip install -r scripts/requirements.txt`) |

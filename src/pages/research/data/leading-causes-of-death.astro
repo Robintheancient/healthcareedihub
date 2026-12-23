@@ -1,0 +1,85 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import raw from '../../../data/leading-causes.json';
+import { u } from '../../../lib/url';
+
+type Row = [string, number, number];   // cause, deaths, age-adjusted rate per 100,000
+const NCHS = 'https://www.cdc.gov/nchs/products/databriefs/';
+const FAST = 'https://www.cdc.gov/nchs/fastats/leading-causes-of-death.htm';
+const HEART = 'https://meps.ahrq.gov/data_files/publications/st562/stat562.shtml';
+const DIET = 'https://meps.ahrq.gov/data_files/publications/st561/stat561.shtml';
+const causes = raw.causes as Record<string, string>;
+const years = raw.years.map((y) => ({ ...y, top: [...y.top].sort((a, b) => (b[1] as number) - (a[1] as number)) as Row[] }));
+const end = years.length - 1, now = years[end], first = years[0];
+const n = (v: number) => v.toLocaleString('en-US');
+const of = (key: string, y = now) => y.top.find((r) => r[0] === key)!;
+const top = now.top[0];
+const briefs = [...new Set(years.map((y) => y.brief))];
+const data = { causes, years: years.map((y) => ({ y: y.year, all: y.deaths, top: y.top })) };
+---
+<DataPage path="/research/data/leading-causes-of-death/" citation={[FAST, `${NCHS}db${now.brief}.htm`, HEART, DIET]} stats={[
+  [n(now.deaths), `deaths in the United States in ${now.year}`],
+  [`${(100 * (top[1] + now.top[1][1]) / now.deaths).toFixed(0)}%`, 'were from heart disease or cancer'],
+  [n(of('acc')[1]), `deaths from accidents, down from ${n(of('acc', years[end - 1])[1])} in ${now.year - 1}`],
+  [n(of('covid', years.find((y) => y.year === 2021))[1]), 'deaths from COVID-19 at its 2021 peak'],
+]}>
+  <article class="dchart" id="lcd" aria-labelledby="lcd-h">
+    <div class="dc-head">
+      <div><div class="dc-name">Ten leading causes of death, United States, {first.year} to {now.year}</div><h2 id="lcd-h">Heart disease has been the leading cause every year, and COVID-19 left the top ten in {now.year}</h2></div>
+      <div class="seg" role="group" aria-label="Measure" hidden><button type="button" aria-pressed="true">Deaths</button><button type="button" aria-pressed="false">Death rate</button></div>
+    </div>
+    <div class="slide" hidden><label for="lcd-year">Slide to pick a year: <output id="lcd-out" for="lcd-year">{now.year}</output></label><input id="lcd-year" type="range" min={first.year} max={now.year} step="1" value={now.year} autocomplete="off" /></div>
+    <div class="lcd">
+      <div>
+        <h3 class="den-t" id="lcd-t">Deaths by cause, {now.year}</h3>
+        <p class="den-key pick-tip" hidden>Pick a cause to see its trend.</p>
+        <ol class="lcd-list" id="lcd-list">
+          {now.top.map((r, i) => <li class:list={{ covid: r[0] === 'covid' }}><span class="rk">{i + 1}</span><span class="n">{causes[r[0]]}</span><span class="t"><i style={`width:${(100 * r[1] / top[1]).toFixed(1)}%`}></i></span><b>{n(r[1])}</b></li>)}
+        </ol>
+      </div>
+      <div class="yr-read" aria-live="polite">
+        <div class="y" id="lcd-c">{causes[top[0]]}, {now.year}</div><div class="v" id="lcd-v">{n(top[1])}</div><div class="u" id="lcd-u">deaths, {(100 * top[1] / now.deaths).toFixed(1)}% of all deaths</div>
+        <div class="lcd-bars" id="lcd-bars" aria-hidden="true">{years.map((y, i) => <i class={i === end ? 'on' : undefined} style={`height:${(100 * of(top[0], y)[1] / 750000).toFixed(1)}%`}></i>)}</div>
+        <div class="lcd-ax" aria-hidden="true"><span>{first.year}</span><span>{now.year}</span></div>
+        <p class="u" id="lcd-n">In the top ten in all {years.length} years.</p>
+      </div>
+    </div>
+    <div class="dsrc">
+      <p><b>Source:</b> CDC National Center for Health Statistics, <a href={FAST}>Leading Causes of Death</a> and the yearly “Mortality in the United States” data briefs ({briefs.map((b, i) => <>{i > 0 && ', '}<a href={`${NCHS}db${b}.htm`}>{b}</a></>)}). <b>Data:</b> final death counts, {first.year} to {now.year}. <b>Last updated by CDC:</b> September 29, 2026.</p>
+      <p>The death rate is deaths per 100,000 people, adjusted for age, so years can be compared as the population gets older. Causes are ranked by number of deaths.</p>
+    </div>
+    <details class="dtab">
+      <summary>Show the data table</summary>
+      <div class="tw" tabindex="0" role="region" aria-label="Deaths by leading cause and year"><table>
+        <thead><tr><th scope="col">Deaths</th>{years.map((y) => <th scope="col">{y.year}</th>)}</tr></thead>
+        <tbody>
+          <tr><th scope="row">All causes</th>{years.map((y) => <td>{n(y.deaths)}</td>)}</tr>
+          {Object.entries(causes).map(([k, name]) => <tr><th scope="row">{name}</th>{years.map((y) => { const r = y.top.find((t) => t[0] === k); return <td>{r ? n(r[1]) : '–'}</td>; })}</tr>)}
+        </tbody>
+      </table></div>
+      <p>A dash means the cause wasn’t in the top ten that year.</p>
+    </details>
+  </article>
+
+  <article class="dchart" aria-labelledby="cost-h">
+    <div class="dc-head"><div><div class="dc-name">What treatment costs, adults living in the community</div><h2 id="cost-h">Diabetes costs more to treat than heart disease, though heart disease causes about seven times as many deaths</h2></div></div>
+    <div class="pbars why">
+      <div style="--c:#b45a24"><span>Diabetes, yearly average 2021 to 2022</span><i style="width:100%"></i><b>$151B</b></div>
+      <div style="--c:#22659c"><span>Heart disease, 2022</span><i style={`width:${(10000 / 151).toFixed(1)}%`}></i><b>$100B</b></div>
+    </div>
+    <div class="dsrc">
+      <p><b>Source:</b> Agency for Healthcare Research and Quality, Medical Expenditure Panel Survey, <a href={DIET}>Statistical Brief 561</a> (diabetes) and <a href={HEART}>Statistical Brief 562</a> (heart disease).</p>
+      <p>These cover adults outside nursing homes and other institutions, and are before drug rebates. We found no official cost figure that matches CDC’s definition for the other causes, so we left them out.</p>
+    </div>
+  </article>
+
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>Each death is counted once.</b> CDC uses the underlying cause on the death certificate. Someone with diabetes who dies of a heart attack usually counts under heart disease.</li>
+    <li><b>More deaths doesn’t always mean more risk.</b> Heart disease deaths rose from {n(of('heart', first)[1])} to {n(of('heart')[1])}, but the age-adjusted rate fell from {of('heart', first)[2].toFixed(1)} to {of('heart')[2].toFixed(1)} per 100,000. The population grew and got older.</li>
+    <li><b>“Accidents” is a wide group.</b> It includes drug overdoses, falls and car crashes.</li>
+  </ul>
+  <p>If you or someone you know is struggling, call or text 988, the Suicide &amp; Crisis Lifeline, at any time.</p>
+  <script is:inline type="application/json" id="lcd-data" set:html={JSON.stringify(data)} />
+  <script is:inline src={u('/js/data/leading-causes.js')} defer></script>
+</DataPage>

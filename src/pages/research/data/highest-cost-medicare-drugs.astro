@@ -1,0 +1,63 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import raw from '../../../data/medicare-drugs.json';
+import { u } from '../../../lib/url';
+
+type Cell = number[] | null;   // total spending, patients
+type Drug = [string, string, Cell[]];
+const SRC = 'https://data.cms.gov/summary-statistics-on-use-and-payments/medicare-medicaid-spending-by-drug';
+const { years, minPatients } = raw;
+const D = raw.D as Drug[], B = raw.B as Drug[];
+const end = years.length - 1, last = years[end];
+const bil = (v: number) => `$${(v / 1e9).toFixed(1)}B`;
+const per = (c: number[]) => c[0] / c[1];
+const usd = (v: number) => `$${Math.round(v).toLocaleString('en-US')}`;
+const byTotal = (l: Drug[], y = end) => l.filter((d) => d[2][y]).sort((a, b) => b[2][y]![0] - a[2][y]![0]).slice(0, 15);
+const byPatient = (l: Drug[], y = end) => l.filter((d) => d[2][y] && d[2][y]![1] >= minPatients).sort((a, b) => per(b[2][y]!) - per(a[2][y]!)).slice(0, 15);
+const top = byTotal(D), first = top[0], most = byPatient(D)[0], partB = byTotal(B)[0];
+const table = [...top.map((d) => ['D', d] as const), ...byTotal(B).map((d) => ['B', d] as const)];
+---
+<DataPage path="/research/data/highest-cost-medicare-drugs/" citation={[SRC]} stats={[
+  [bil(first[2][end]![0]), `spent on ${first[0]}, the costliest Part D drug in ${last}`],
+  [`${(first[2][end]![1] / 1e6).toFixed(1)} million`, `people with Part D filled a prescription for ${first[0]}`],
+  [bil(partB[2][end]![0]), `spent on ${partB[0]}, the costliest Part B drug`],
+  [usd(per(most[2][end]!)), `per patient for ${most[0]}, the highest in Part D*`],
+]}>
+  <article class="dchart" id="drugs" aria-labelledby="drug-h">
+    <div class="dc-head">
+      <div><div class="dc-name">Medicare spending by drug, {years[0]} to {last}</div><h2 id="drug-h">{first[0]} cost Medicare’s drug plans and patients {bil(first[2][end]![0]).replace('B', ' billion')} in {last}, more than any other drug</h2></div>
+      <div class="seg" id="drug-by" role="group" aria-label="Sort by" hidden><button type="button" aria-pressed="true">Total cost</button><button type="button" aria-pressed="false">Cost per patient</button></div>
+    </div>
+    <div class="drug-pick" hidden>
+      <div class="seg" id="drug-part" role="group" aria-label="Medicare part"><button type="button" aria-pressed="true">Part D: pharmacy</button><button type="button" aria-pressed="false">Part B: doctor’s office</button></div>
+      <div class="seg" id="drug-year" role="group" aria-label="Year">{years.map((y, i) => <button type="button" aria-pressed={i === end ? 'true' : 'false'}>{y}</button>)}</div>
+    </div>
+    <h3 class="den-t" id="drug-t">Top 15 Part D drugs by total cost, {last}</h3>
+    <ol class="drug-list" id="drug-list" aria-live="polite">
+      {top.map((d) => { const c = d[2][end]!; return <li><span class="n">{d[0]}<small>{d[1]}</small></span><span class="t"><i style={`width:${(100 * c[0] / first[2][end]![0]).toFixed(1)}%`}></i></span><b>{bil(c[0])}</b><small class="x">{usd(per(c))} each for {c[1].toLocaleString('en-US')} patients</small></li>; })}
+    </ol>
+    <div class="dsrc">
+      <p><b>Source:</b> CMS, <a href={SRC}>Medicare Part B and Part D Spending by Drug</a>. <b>Data:</b> calendar years {years[0]} to {last}. <b>Last updated by CMS:</b> June 25, 2026.</p>
+      <p>* Per-patient rankings count only drugs with at least {minPatients.toLocaleString('en-US')} patients. A few drugs used by very small groups cost more. Per patient is total spending divided by patients. Drugs are listed the way CMS lists them, so versions of one brand can appear separately. Part B skin substitutes are left out because they aren’t drugs.</p>
+    </div>
+    <details class="dtab">
+      <summary>Show the data table for {last}</summary>
+      <div class="tw" tabindex="0" role="region" aria-label={`Highest-cost Medicare drugs, ${last}`}><table>
+        <thead><tr><th scope="col">Drug</th><th scope="col">Part</th><th scope="col">Total ($ billions)</th><th scope="col">Patients</th><th scope="col">Per patient</th></tr></thead>
+        <tbody>{table.map(([part, d]) => <tr><th scope="row">{d[0]}</th><td>{part}</td><td>{(d[2][end]![0] / 1e9).toFixed(2)}</td><td>{d[2][end]![1].toLocaleString('en-US')}</td><td>{usd(per(d[2][end]!))}</td></tr>)}</tbody>
+      </table></div>
+    </details>
+  </article>
+
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>These prices are before rebates.</b> Drug makers often pay part of the price back after the sale. CMS isn’t allowed to publish those rebates by drug, so the real net cost is lower for many brands.</li>
+    <li><b>The total includes what patients pay.</b> It adds up the Medicare, plan and patient shares.</li>
+    <li><b>High total and high price are different problems.</b> {first[0]} tops the total because millions of people take it. {most[0]} tops the per-patient list with only {most[2][end]![1].toLocaleString('en-US')} patients.</li>
+    <li><b>Part B covers Original Medicare only.</b> These are drugs given in a doctor’s office or outpatient clinic. Drugs given to Medicare Advantage members this way aren’t in the Part B figures.</li>
+    <li><b>These years come before negotiated prices.</b> The first Medicare-negotiated prices started on January 1, 2026, and covered {first[0]}, Jardiance and Xarelto among others.</li>
+  </ul>
+  <p>See where drugs fit in the whole bill: <a href={u('/research/data/where-healthcare-dollar-goes/')}>Where each healthcare dollar goes</a>.</p>
+  <script is:inline type="application/json" id="drugs-data" set:html={JSON.stringify(raw).replace(/</g, '\\u003c')} />
+  <script is:inline src={u('/js/data/medicare-drugs.js')} defer></script>
+</DataPage>
