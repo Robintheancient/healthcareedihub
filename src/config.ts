@@ -37,4 +37,7 @@ export const SITE = {
   // Member accounts (Google sign-in, see accounts/README.md). Live since 2026-12-22. Set to '' to switch sign-in off:
   // then there are no sign-in links anywhere, and the Privacy page says the site has no accounts.
   accountsApi: 'https://api.healthcareedihub.com',
+  // true = Courses sits inside Premium Library (no top-menu item; /courses/ still works, under Premium Library).
+  // false = Courses is its own top-menu item again (Mohan, 2026-12-23: "for now").
+  coursesInLibrary: true,
 };

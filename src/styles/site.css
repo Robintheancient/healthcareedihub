@@ -719,10 +719,6 @@ ol.code-results summary:hover { background: #f4f6f8; }
 .search-filters button.no-hits[aria-pressed="true"], .search-filters button.no-hits[aria-pressed="true"] span { background: #e9ecf0; border-color: #b8c0ca; color: #56616e; }
 
 /* EDI file checker (/free/edi-file-checker/) */
-.edi-promise { list-style: none; padding: 0; margin: 14px 0 20px; display: grid; gap: 10px; grid-template-columns: repeat(3, 1fr); }
-.edi-promise li { border: 1px solid var(--line); border-top: 4px solid var(--ok); border-radius: 8px; padding: 10px 12px; font-size: 14.5px; line-height: 1.45; }
-.edi-promise b { display: block; color: var(--ok); font-family: var(--font-head); font-size: 16px; }
-@media (max-width: 600px) { .edi-promise { grid-template-columns: 1fr; gap: 8px; } }
 .edi-form fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .edi-form label[for] { display: block; font: 700 15px var(--font-head); margin-bottom: 6px; }
 .edi-form textarea { display: block; width: 100%; min-height: 180px; resize: vertical; font: 14px/1.5 var(--font-mono); padding: 12px 14px; border: 1.5px solid #9ca3af; border-radius: 8px; background: #fff; color: var(--ink); }

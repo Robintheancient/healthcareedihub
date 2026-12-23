@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { u } from '../lib/url';
+
+// The tools keep their original addresses under /free/ so shared links and search results still work.
+const tools = [
+  { icon: 'codes', title: 'Code lookup', href: '/free/code-lookup/', tag: 'ICD-10, HCPCS, POS, taxonomy', text: 'Look up diagnosis, inpatient procedure, supply, place of service and provider taxonomy codes in plain words, and see where each one goes in the claim.' },
+  { icon: 'file-check', title: 'EDI file checker', href: '/free/edi-file-checker/', tag: 'Runs in your browser', text: 'Paste a test X12 file to see one segment per line and find wrong counts, mismatched control numbers and claim totals that do not add up. Nothing is sent or saved.' },
+] as const;
+---
+<Base title="Free Healthcare EDI Tools" description="Free healthcare EDI tools that run in your browser: a medical code lookup (ICD-10, HCPCS, POS, taxonomy) and an X12 EDI file checker. No email needed." crumbs={[{ name: 'Tools', path: '/tools/' }]}>
+  <div class="page wide">
+    <div class="kicker">Free · no email needed</div>
+    <h1>Tools</h1>
+    <p class="lede">Free tools for everyday EDI work. Both run in your browser, so what you type or paste stays on your device.</p>
+    <div class="tiles tiles-3">
+      {tools.map((i) => (
+        <a class="tile" href={u(i.href)}>
+          <span class="tile-icon"><Icon name={i.icon} /></span>
+          <span class="tile-body"><h2 class="tile-title">{i.title}</h2><span class="tile-text">{i.text}</span><span class="tag a">{i.tag}</span></span>
+        </a>
+      ))}
+    </div>
+    <p class="meta">Use synthetic or test data only, never real patient information. Looking for guides and practice? See <a href={u('/free/')}>Free resources</a>.</p>
+  </div>
+</Base>
