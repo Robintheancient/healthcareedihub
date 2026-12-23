@@ -1,0 +1,9 @@
+---
+// Two shortcuts under a playbook's intro: straight to its key table (#causes), or to the step-by-step check (#check).
+interface Props { know: string; unsure?: string }
+const { know, unsure = 'Not sure? Check step by step' } = Astro.props;
+---
+<nav class="pb-jump" aria-label="Jump to" data-pagefind-ignore>
+  <a class="btn outline" href="#causes">{know}</a>
+  <a class="btn outline" href="#check">{unsure}</a>
+</nav>

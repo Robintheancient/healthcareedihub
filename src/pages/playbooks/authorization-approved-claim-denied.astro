@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
 import { SITE } from '../../config';
@@ -27,10 +28,12 @@ const steps = [
       <p class="lede"><b>A <Term slug="prior-authorization">prior authorization</Term> approves a specific service, for a specific member, from a specific provider, within specific dates.</b> If the claim differs in any of those, the approval may not apply, and the claim can deny even though "it was approved."</p>
     </PlaybookHead>
 
+    <PlaybookJump know="Compare approval and claim" />
+
     <h2>The symptom</h2>
     <p>The office has an approval number. The claim is accepted, reviewed and <Term slug="denial">denied</Term>, and the remittance's reason points to authorization.</p>
 
-    <h2>Compare field by field</h2>
+    <h2 id="causes">Compare field by field</h2>
     <StackTable caption="Approval versus claim" head={['Field', 'On the approval', 'On the claim']} rows={[
       ['Member', 'Who was approved', 'Who received the service'],
       ['Service and units', 'What was approved, and how many', 'What was billed'],
@@ -39,7 +42,7 @@ const steps = [
       ['Approval number', 'The number issued', 'Carried on the claim, or not'],
     ]} />
 
-    <h2>Walk down until the first "no"</h2>
+    <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, ask the payer to review how it matched the approval to the claim." />
 
     <h2>Jane's claim</h2>
