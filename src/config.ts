@@ -37,4 +37,7 @@ export const SITE = {
   // Member accounts (Google sign-in, see accounts/README.md). Set to 'https://api.healthcareedihub.com' once the AWS
   // stack is live. While empty: no sign-in links anywhere, and the Privacy page says the site has no accounts.
   accountsApi: '',
+  // true = Courses sits inside Premium Library (no top-menu item; /courses/ still works, under Premium Library).
+  // false = Courses is its own top-menu item again (Mohan, 2026-12-23: "for now").
+  coursesInLibrary: true,
 };

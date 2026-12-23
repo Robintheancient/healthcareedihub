@@ -8,7 +8,7 @@
   var chips = document.getElementById('search-filters');
   var base = form.getAttribute('data-pagefind-base') || '/pagefind/';
   var pf = null, section = '', timer = 0, seq = 0;
-  var order = ['Glossary', 'Playbooks', 'Research', 'Book', 'Videos', 'Site'];
+  var order = ['Glossary', 'Playbooks', 'Research', 'Book', 'Videos', 'Tools', 'Site'];
 
   function load() {
     if (!pf) pf = import(base + 'pagefind.js').then(function (m) { return m.options({ excerptLength: 26 }).then(function () { return m.filters(); }).then(function () { return m; }); });
