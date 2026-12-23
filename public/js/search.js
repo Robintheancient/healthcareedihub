@@ -6,6 +6,7 @@
   var list = document.getElementById('search-results');
   var status = document.getElementById('search-status');
   var chips = document.getElementById('search-filters');
+  var more = document.getElementById('search-more'), STEP = 20; // results shown at a time
   var base = form.getAttribute('data-pagefind-base') || '/pagefind/';
   var pf = null, section = '', timer = 0, seq = 0;
   var order = ['Glossary', 'Playbooks', 'Transactions', 'Research', 'Book', 'Videos', 'Tools', 'Site'];
@@ -68,8 +69,37 @@
       .concat(names.map(function (n) { return '<button type="button" data-sec="' + n + '" aria-pressed="' + (section === n) + '">' + n + ' <span>' + counts[n] + '</span></button>'; })).join('');
   }
 
+  function cards(docs, pick) {
+    return docs.filter(function (d) { return !pick || d.url.split('#')[0] !== pick.url.split('#')[0]; }).map(function (d) {
+      var sec = (d.filters && d.filters.section && d.filters.section[0]) || '';
+      var subs = (d.sub_results || []).filter(function (s) { return s.url !== d.url && s.title !== d.meta.title; }).slice(0, 3);
+      return '<li><div class="sr-sec">' + esc(sec) + '</div><a class="sr-title" href="' + esc(d.url) + '">' + esc(d.meta.title || d.url) + '</a>' +
+        '<p class="sr-ex">' + safe(d.excerpt) + '</p>' +
+        (subs.length ? '<ul class="sr-subs">' + subs.map(function (s) { return '<li><a href="' + esc(s.url) + '">' + esc(s.title) + '</a> <span>' + safe(s.excerpt) + '</span></li>'; }).join('') + '</ul>' : '') + '</li>';
+    }).join('');
+  }
+
+  // "Show more results": adds the next STEP to the list and moves focus to the first new one.
+  function offerMore(results, from, pick, q, my) {
+    more.hidden = results.length <= from;
+    more.disabled = false;
+    more.onclick = function () {
+      more.disabled = true;
+      Promise.all(results.slice(from, from + STEP).map(function (x) { return x.data(); })).then(function (docs) {
+        if (my !== seq) return;
+        var had = list.children.length, to = Math.min(from + STEP, results.length);
+        list.insertAdjacentHTML('beforeend', cards(docs, pick));
+        status.textContent = results.length + ' results' + (section ? ' in ' + section : '') + ' for “' + q + '”, ' + (to < results.length ? 'first ' + to : 'all') + ' shown.';
+        offerMore(results, to, pick, q, my);
+        var next = list.children[had], link = next && next.querySelector('a');
+        if (link) link.focus();
+      }).catch(function () { if (my === seq) { more.disabled = false; status.textContent = 'Could not load more results. Try again.'; } });
+    };
+  }
+
   function run(q, push) {
     var my = ++seq;
+    more.hidden = true;
     q = q.trim();
     var qs = clean(q);
     if (push) { var url = new URL(location.href); if (q) url.searchParams.set('q', q); else url.searchParams.delete('q'); history.replaceState(null, '', url); }
@@ -85,17 +115,12 @@
       var pick = section === '' ? picks[key(q)] : null;
       if (!shown.results.length && !pick) { list.innerHTML = ''; status.textContent = 'No results for “' + q + '”. Try a transaction number such as 835, or a plain word such as denied.'; return; }
       var glP = (section === '' || section === 'Glossary') && gl.results[0] ? gl.results[0].data() : Promise.resolve(null);
-      return Promise.all([glP].concat(shown.results.slice(0, 20).map(function (x) { return x.data(); }))).then(function (all2) {
+      return Promise.all([glP].concat(shown.results.slice(0, STEP).map(function (x) { return x.data(); }))).then(function (all2) {
         var gdoc = all2.shift(), docs = all2;
         if (my !== seq) return;
-        status.textContent = !shown.results.length ? 'Best match for “' + q + '”.' : shown.results.length + (shown.results.length === 1 ? ' result' : ' results') + (section ? ' in ' + section : '') + ' for “' + q + '”' + (shown.results.length > 20 ? ', top 20 shown' : '') + '.';
-        list.innerHTML = pickCard(pick) + (gdoc ? defCards([gdoc], qs) : '') + docs.filter(function (d) { return !pick || d.url.split('#')[0] !== pick.url.split('#')[0]; }).map(function (d) {
-          var sec = (d.filters && d.filters.section && d.filters.section[0]) || '';
-          var subs = (d.sub_results || []).filter(function (s) { return s.url !== d.url && s.title !== d.meta.title; }).slice(0, 3);
-          return '<li><div class="sr-sec">' + esc(sec) + '</div><a class="sr-title" href="' + esc(d.url) + '">' + esc(d.meta.title || d.url) + '</a>' +
-            '<p class="sr-ex">' + safe(d.excerpt) + '</p>' +
-            (subs.length ? '<ul class="sr-subs">' + subs.map(function (s) { return '<li><a href="' + esc(s.url) + '">' + esc(s.title) + '</a> <span>' + safe(s.excerpt) + '</span></li>'; }).join('') + '</ul>' : '') + '</li>';
-        }).join('');
+        status.textContent = !shown.results.length ? 'Best match for “' + q + '”.' : shown.results.length + (shown.results.length === 1 ? ' result' : ' results') + (section ? ' in ' + section : '') + ' for “' + q + '”' + (shown.results.length > STEP ? ', first ' + STEP + ' shown' : '') + '.';
+        list.innerHTML = pickCard(pick) + (gdoc ? defCards([gdoc], qs) : '') + cards(docs, pick);
+        offerMore(shown.results, STEP, pick, q, my);
       });
     }).catch(function () { if (my === seq) status.textContent = 'Search could not load. Refresh the page and try again.'; });
   }

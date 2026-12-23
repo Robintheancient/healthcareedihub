@@ -17,6 +17,7 @@ const examples = ['277CA', '999 vs 277CA', 'eligible member denied', '835 reconc
     <div class="search-filters" id="search-filters" role="group" aria-label="Filter by section" hidden></div>
     <p class="search-status" id="search-status" role="status" aria-live="polite"></p>
     <ol class="search-results" id="search-results"></ol>
+    <button type="button" class="btn outline search-more" id="search-more" hidden>Show more results</button>
     <ul id="search-picks" hidden>
       {picks.map((p) => <li data-q={p.q.join('|')}><a href={u(p.href)}>{p.title}</a><p>{p.text}</p></li>)}
     </ul>
