@@ -1,0 +1,99 @@
+/* Home page charts (SpendingCharts.astro). Uses the tokens in site.css. */
+.data-band [hidden] { display: none !important; }
+.data-band .b0 { background-color: #d5ebe7; fill: #d5ebe7; color: var(--navy); }
+.data-band .b1 { background-color: #93cbc2; fill: #93cbc2; color: var(--navy); }
+.data-band .b2 { background-color: #4f9f95; fill: #4f9f95; color: var(--navy); }
+.data-band .b3 { background-color: #1f6b64; fill: #1f6b64; color: #fff; }
+.data-band .b4 { background-color: #0c2f38; fill: #0c2f38; color: #fff; }
+.data-band .ka { background-color: #b45a24; } .data-band .kb { background-color: #22659c; }   /* first and second state */
+.data-band { background: #f1f5f7; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.data-in { max-width: 1140px; margin: 0 auto; padding: 48px 20px 52px; }
+.data-in > h2 { font-size: 32px; margin: 6px 0 8px; }
+.data-in > p { margin: 0 0 26px; max-width: 700px; color: var(--soft); }
+.data-band + .page { padding-top: 8px; }
+.dchart { background: #fff; border: 1px solid var(--line); border-top: 5px solid var(--navy); border-radius: 0 0 14px 14px; padding: 26px 28px 20px; margin: 0 0 26px; }
+.dchart.mcaid { border-top-color: var(--a); }
+.dc-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 14px 28px; margin-bottom: 18px; }
+.dc-head > div:first-child { flex: 1 1 380px; }
+.dc-name { font: 700 14px/1.3 var(--font-head); color: #3b5b7a; }
+.mcaid .dc-name { color: var(--a); }
+.dchart h3 { margin: 4px 0 0; font-size: 25px; line-height: 1.2; text-wrap: balance; }
+.seg { display: inline-flex; border: 1.5px solid var(--navy); border-radius: 9px; overflow: hidden; flex: none; max-width: 100%; }
+.seg button { font: 600 15px/1.2 var(--font-head); min-height: 44px; padding: 8px 16px; border: 0; background: #fff; color: var(--navy); cursor: pointer; }
+.seg button + button { border-left: 1.5px solid var(--navy); }
+.seg button[aria-pressed="true"] { background: var(--navy); color: #fff; }
+.site .seg button:focus-visible { outline-offset: -4px; }
+
+/* Medicare by year */
+.yr { display: grid; grid-template-columns: 236px minmax(0, 1fr); gap: 30px; align-items: stretch; }
+.yr-read { background: var(--navy); color: #e5edf5; border-radius: 12px; padding: 20px 22px; display: flex; flex-direction: column; justify-content: center; }
+.yr-read .y { font: 700 19px/1.2 var(--font-head); color: #a9c6e0; }
+.yr-read .v { font: 800 42px/1.1 var(--font-head); color: #fff; letter-spacing: -.02em; margin: 4px 0 2px; }
+.yr-read .u { font-size: 15px; line-height: 1.4; color: #c3d0dd; }
+.yr-read dl { margin: 16px 0 0; display: grid; gap: 10px; }
+.yr-read dl div { border-top: 1px solid #2b4560; padding-top: 9px; }
+.yr-read dt { font-size: 14px; line-height: 1.3; color: #c3d0dd; }
+.yr-read dd { margin: 0; font: 700 20px/1.3 var(--font-head); color: #fff; }
+.plot { position: relative; height: 270px; margin: 24px 0 0 50px; }
+.plot .gl { position: absolute; left: 0; right: 0; border-top: 1px solid #dfe5ea; }
+.plot .gl span { position: absolute; right: 100%; margin-right: 8px; top: -9px; font-size: 13px; line-height: 18px; color: var(--soft); white-space: nowrap; }
+.cols { position: absolute; inset: 0; display: flex; }
+.col { flex: 1 1 0; min-width: 0; height: 100%; display: flex; align-items: flex-end; justify-content: center; padding: 0 1px; }
+.col i { display: block; background-color: #7f9cb8; width: 100%; max-width: 20px; border-radius: 3px 3px 0 0; }
+.col.mark i { background-color: #c08a3a; }
+.col.on i { background-color: var(--navy); }
+.partd { height: 64px; position: absolute; font-size: 13px; line-height: 1.3; color: #6b4409; border-right: 1.5px solid var(--warn); padding: 0 8px 0 0; text-align: right; white-space: nowrap; transform: translateX(-100%); pointer-events: none; }
+.xax { position: relative; height: 24px; margin-left: 50px; font-size: 13px; color: var(--soft); }
+.xax span { position: absolute; top: 5px; transform: translateX(-50%); line-height: 16px; }
+.slide { margin: 6px 0 0 50px; }
+.slide label { font: 600 15px/1.3 var(--font-head); color: var(--ink); }
+.slide input { display: block; width: 100%; height: 44px; margin: 0; accent-color: var(--navy); cursor: pointer; }
+
+/* Medicaid by state */
+.map-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(300px, 1fr); gap: 30px; align-items: start; }
+.map-box { position: relative; }
+.map-box svg { display: block; width: 100%; height: auto; overflow: visible; }
+.js .col, .js .map-box path { cursor: pointer; }
+.map-box .st { stroke: #fff; stroke-width: 1.2; stroke-linejoin: round; }
+.map-box .rings { stroke-width: 4; stroke-linejoin: round; pointer-events: none; }
+.map-box .ring-a { fill: none; stroke: #b45a24; } .map-box .ring-b { fill: none; stroke: #22659c; }
+.map-tip { position: absolute; transform: translate(-50%, -130%); background: var(--navy); color: #fff; border-radius: 7px; padding: 6px 11px; pointer-events: none; white-space: nowrap; font-size: 14px; line-height: 1.35; z-index: 3; }
+.map-tip b { display: block; font: 700 16px/1.25 var(--font-head); }
+.scale { list-style: none; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; margin: 14px 0 0; padding: 0; font-size: 13px; line-height: 1.3; color: var(--soft); }
+.scale i { display: block; height: 12px; margin-bottom: 5px; }
+.small-st { margin: 14px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 14px; color: var(--soft); }
+.small-st button { font: 700 14px/1 var(--font-head); min-width: 44px; min-height: 44px; border: 1px solid #9ca3af; border-radius: 8px; cursor: pointer; }
+.cmp-pick { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.cmp-pick label { display: block; font: 600 14px/1.3 var(--font-head); margin-bottom: 5px; }
+.cmp-pick label i { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; }
+.cmp-pick select { width: 100%; min-height: 46px; font: 16px var(--font-body); color: var(--ink); background: #fff; border: 1.5px solid #6b7280; border-radius: 8px; padding: 6px 8px; }
+.cmp-two { margin-top: 18px; display: grid; gap: 16px; }
+.cmp-two > div { border-top: 1px solid var(--line); padding-top: 12px; }
+.cmp-two h4 { margin: 0 0 8px; font: 700 15px/1.3 var(--font-head); color: var(--ink); }
+.cmp-two .r { display: grid; grid-template-columns: 26px minmax(0, 1fr) 72px; gap: 8px; align-items: center; margin: 5px 0; }
+.cmp-two .r em { font: 700 14px/1 var(--font-head); color: var(--soft); }
+.cmp-two .r span { display: block; height: 18px; border-radius: 0 4px 4px 0; min-width: 3px; }
+.cmp-two .r b { font: 700 16px/1.2 var(--font-head); text-align: right; }
+.cmp-two small { display: block; font-size: 14px; line-height: 1.4; color: var(--soft); margin-top: 6px; }
+
+/* Source line and table */
+.dsrc { margin: 20px 0 0; border-top: 1px solid var(--line); padding-top: 12px; font-size: 14px; line-height: 1.5; color: var(--soft); }
+.dsrc p { margin: 0 0 4px; }
+.dsrc b { color: var(--ink); }
+.dtab summary { cursor: pointer; font: 600 15px var(--font-head); color: var(--a); padding: 10px 0; min-height: 44px; }
+.dtab .tw { max-height: 340px; overflow: auto; border: 1px solid var(--line); border-radius: 8px; }
+.dtab table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14.5px; }
+.dtab th, .dtab td { padding: 7px 12px; text-align: right; border-bottom: 1px solid #e5e7eb; font-variant-numeric: tabular-nums; }
+.dtab th { font-weight: 700; } .dtab thead th { position: sticky; top: 0; background: #eef1f4; }
+.dtab th:first-child { text-align: left; } .dtab tbody th { font-weight: 600; }
+
+@media (max-width: 900px) { .map-grid { grid-template-columns: minmax(0, 1fr); } .yr { grid-template-columns: minmax(0, 1fr); gap: 14px; } .yr-read dl { grid-template-columns: 1fr 1fr; gap: 14px; } }
+@media (max-width: 600px) {
+  .data-in { padding: 34px 14px 36px; } .data-in > h2 { font-size: 27px; }
+  .dchart { padding: 18px 14px 14px; } .dchart h3 { font-size: 22px; } .dc-head > div:first-child { flex-basis: 100%; }
+  .seg { display: flex; width: 100%; } .seg button { flex: 1 1 auto; padding: 8px 6px; font-size: 14px; }
+  .yr-read { padding: 15px 16px; } .yr-read .v { font-size: 36px; } .plot { height: 210px; margin-left: 46px; } .xax, .slide { margin-left: 46px; }
+  .scale { font-size: 12.5px; } .dtab th, .dtab td { padding: 7px 7px; font-size: 13.5px; }
+}
+@media (prefers-reduced-motion: no-preference) { .col i { transition: height .25s, background-color .12s; } .cmp-two .r span { transition: width .25s; } .map-box path { transition: fill .2s; } }
+.pick-hint { margin: 0 0 10px; font-size: 15px; line-height: 1.4; color: var(--soft); }
