@@ -4,9 +4,8 @@
   var me = document.currentScript;
   var id = me && me.getAttribute('data-ga-id');
   if (!id) return;
-  var optedOut = false;
-  try { optedOut = localStorage.getItem('ga-optout') === '1'; } catch (e) {}
-  if (optedOut || navigator.globalPrivacyControl === true) { window['ga-disable-' + id] = true; return; }
+  function optedOut() { try { return localStorage.getItem('ga-optout') === '1'; } catch (e) { return false; } }
+  if (optedOut() || navigator.globalPrivacyControl === true) { window['ga-disable-' + id] = true; return; }
   window.dataLayer = window.dataLayer || [];
   window.gtag = function () { window.dataLayer.push(arguments); };
   window.gtag('js', new Date());
@@ -15,4 +14,15 @@
   s.async = true;
   s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
   document.head.appendChild(s);
+
+  // Count clicks on links to the two EDI file tools. Those pages never load this file, so the count ends at the click.
+  // One event name per tool, so the totals show in the Analytics Events report with no setup.
+  function count(e) {
+    if (e.type === 'auxclick' && e.button !== 1) return; // auxclick: the middle button opens a new tab
+    var a = e.target.closest && e.target.closest('a[href]');
+    var tool = a && a.origin === location.origin && a.pathname.match(/\/free\/edi-file-(checker|compare)\/$/);
+    if (tool && !optedOut()) window.gtag('event', 'open_file_' + tool[1]);
+  }
+  document.addEventListener('click', count);
+  document.addEventListener('auxclick', count);
 })();
