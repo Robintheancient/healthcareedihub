@@ -1,0 +1,97 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { u } from '../../lib/url';
+import { SITE } from '../../config';
+
+const pageUrl = new URL(u('/free/edi-file-checker/'), Astro.site).href;
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'EDI file checker', url: pageUrl,
+  applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+---
+<Base privatePage title="EDI File Checker for X12 Files" description="Free EDI file checker. Paste an X12 file to see one segment per line and find wrong counts, control numbers and claim totals. Nothing leaves your browser."
+  crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'EDI file checker', path: '/free/edi-file-checker/' }]} jsonLd={ld}>
+  <div class="page">
+    <div class="kicker">Free · no sign-in</div>
+    <h1>EDI file checker</h1>
+    <p class="lede">Paste an X12 file to see it one segment per line, with wrong counts, control numbers that don't match and claim totals that don't add up pointed out.</p>
+
+    <div class="notice warn" id="edi-rule"><b>Use test data only.</b> Don't paste real patient, member or claim data, even though this page keeps the file on your device.</div>
+    <ul class="edi-promise">
+      <li><b>Not sent.</b> The check runs in your browser, and this page is blocked from sending data.</li>
+      <li><b>Not saved.</b> The file is gone when you press Clear or leave the page.</li>
+      <li><b>Not tracked.</b> Google Analytics is not loaded on this page.</li>
+    </ul>
+
+    <div class="edi-scope" id="edi-scope">
+      <p class="lead"><b>This is a quick first check. It won't catch everything.</b> A file can pass here and still be rejected by a payer.</p>
+      <div class="yes"><b>It checks</b><ul><li>Segment and group counts</li><li>Control numbers and envelopes</li><li>837: claim total against line charges</li><li>835: billed, adjusted and paid amounts</li></ul></div>
+      <div class="no"><b>It does not check</b><ul><li>Required segments or elements that are missing</li><li>Wrong codes, dates or IDs</li><li>A payer's own companion guide rules</li><li>Amounts another insurer paid on an 837</li></ul></div>
+    </div>
+
+    <form id="edi-form" class="edi-form" autocomplete="off" translate="no">
+      <fieldset id="edi-controls" disabled>
+        <legend class="sr-only">Your test file</legend>
+        <label for="edi-in">Paste your test file</label>
+        <textarea id="edi-in" rows="9" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" data-lt-active="false" aria-describedby="edi-rule" placeholder="ISA*00*          *00*          *ZZ*…"></textarea>
+        <div class="edi-actions">
+          <button type="submit" class="btn primary">Check file</button>
+          <label class="btn outline edi-open">Open a file<input id="edi-file" type="file" class="sr-only" /></label>
+          <button type="button" class="btn outline" id="edi-clear">Clear</button>
+        </div>
+      </fieldset>
+    </form>
+    <p class="search-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">wrong counts</button>, <button type="button" class="code-eg" data-sample="claim">a claim that doesn't add up</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
+    <noscript><p class="notice">The checker needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
+
+    <p class="edi-status" id="edi-status" role="status" aria-live="polite"></p>
+    <div id="edi-prod" class="notice warn" hidden><b>This file is marked as production (ISA15 is P).</b> If it holds real patient data, press Clear now and use a test file.</div>
+    <div id="edi-out" class="edi-out" translate="no" hidden>
+      <ol class="edi-issues" id="edi-issues"></ol>
+      <dl class="edi-facts" id="edi-facts"></dl>
+      <h2>Your file, one segment per line</h2>
+      <div class="edi-pager" id="edi-pager" hidden>
+        <button type="button" class="btn outline" id="edi-prev">Previous</button>
+        <span id="edi-range"></span>
+        <button type="button" class="btn outline" id="edi-next">Next</button>
+      </div>
+      <div class="edi-scroll" tabindex="0" role="region" aria-label="Segments"><ol class="edi-lines" id="edi-lines"></ol></div>
+    </div>
+
+    <h2>What it checks</h2>
+    <StackTable head={['Check', 'What has to be true']} rows={[
+      ['Segment count', 'SE01 equals the number of segments from ST to SE, counting both.'],
+      ['Transaction count', 'GE01 equals the number of ST transactions in the group.'],
+      ['Group count', 'IEA01 equals the number of GS groups in the interchange.'],
+      ['Control numbers', 'SE02 matches ST02, GE02 matches GS06, and IEA02 matches ISA13. Repeated numbers are pointed out too.'],
+      ['Envelopes', 'Every ISA, GS and ST has its closing IEA, GE and SE, in the right order.'],
+      ['ISA length', 'The ISA segment is exactly 106 characters. Copying from an email often drops its padding spaces.'],
+      ['Claim total (837)', 'The claim total (CLM02) equals the sum of its service line charges. Works for professional, institutional and dental claims.'],
+      ['Line and claim payment (835)', 'Billed minus adjustments (CAS) equals paid, for each service line and each claim. Claims paid without service lines are checked at claim level only.'],
+      ['Payment total (835)', 'The payment (BPR02) equals all claim payments minus the provider-level adjustments (PLB).'],
+    ]} />
+
+    <h2>What it does not check</h2>
+    <p>A clean result means the envelopes and dollar amounts add up. It does not mean a health plan will accept the file. These need other tools:</p>
+    <ul>
+      <li><b>Other insurance on an 837.</b> It does not balance what another plan already paid.</li>
+      <li><b>Required segments and elements.</b> Apart from the envelope segments, it does not know what the 5010 guide for each transaction requires, so it will not tell you that one is missing.</li>
+      <li><b>Values.</b> It does not check codes, dates, IDs or a plan's own companion guide rules.</li>
+    </ul>
+
+    <p class="meta">Balancing sources: CMS, <a href="https://cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c22_remit_phase3_apr24-03_r2.pdf">Medicare Claims Processing Manual, Chapter 22 (remittance advice)</a>; CGS Medicare, <a href="https://cgsmedicare.com/pdf/edi/277CA_999_dental.pdf">claim rejection edits</a>.</p>
+
+    <h2>How your file stays private</h2>
+    <ul>
+      <li><b>You can test it.</b> Load this page, turn off your internet connection, then check a file. It still works.</li>
+      <li><b>What we can't control:</b> browser extensions, clipboard history and screen-sharing tools on your device can still see what you paste. That is one more reason to use test data.</li>
+      <li><b>Your employer's rules still apply.</b> Many companies don't allow work files in outside websites, even ones that send nothing.</li>
+    </ul>
+    <p class="meta">For education and testing, not a compliance certification. See the <a href={u('/privacy/')}>privacy policy</a>. Next: see how the envelopes fit together in the <a href={u('/b/1/04/')}>Chapter 4 companion</a>, or work a rejected file with the <a href={u('/playbooks/')}>playbooks</a>.</p>
+  </div>
+  <script is:inline src={u('/js/edi-check-core.js')} defer></script>
+  <script is:inline src={u('/js/edi-checker.js')} defer></script>
+</Base>

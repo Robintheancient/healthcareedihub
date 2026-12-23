@@ -25,6 +25,9 @@ npm run build && npm run check:links
 | `src/data/playbooks.ts` | Playbook list for the index page |
 | `src/content/*.html` + `src/styles/chapters/*.css` | Imported book chapters (generated, see below) |
 | `scripts/import_chapter.py` | Imports a reviewed chapter HTML and strips editorial notes, `[VERIFY]` tags and draft sections |
+| `scripts/build_codes.py` | Builds the `/free/code-lookup/` tables (`public/data/codes/`, `src/data/code-releases.json`) from the official CMS files. `.github/workflows/code-tables.yml` runs it weekly and opens an issue when CMS posts a new file |
+| `public/data/codes/everyday-terms.json` | Everyday words and the medical wording they search for (ours; add more any time) |
+| `public/js/edi-check-core.js` + `edi-checker.js` | `/free/edi-file-checker/`. Pasted files must never leave the browser: the page uses `privatePage` in Base.astro (no analytics, all connections blocked) and `check-dist.mjs` enforces it. Tests: `npm test` |
 | `scripts/check-dist.mjs` | CI gate: one H1, title, description, canonical, no editorial tags, no third-party scripts, every internal link and #anchor resolves |
 | `accounts/` | Member accounts service (Google sign-in, member table, private premium files) on AWS. Setup steps in `accounts/README.md` |
 | `scripts/requirements.txt` | Python deps for the local chapter import (`pip install -r scripts/requirements.txt`) |
@@ -35,7 +38,8 @@ npm run build && npm run check:links
 2. **No X12 implementation-guide text.** Element IDs and code values may appear when explained in our own words (decision 2026-12-10, same rule as the print book). Never copy guide wording, tables or descriptions.
 3. **No CPT/CDT descriptors.** Code numbers only, used for illustration.
 4. **Synthetic data only.** Every person, organization, ID and file is fictional.
-5. No open-source licence is granted: all content is © Indusvector LLC (`SITE.owner`), all rights reserved. The author byline stays Mohan Bhupathiraju.
+5. **Provider Taxonomy** is © American Medical Association, used under NUCC's permission accepted 2026-12-22. It ends 2029-12-22: renew or remove it. Keep the notices, never edit the text.
+6. No open-source licence is granted: all content is © Indusvector LLC (`SITE.owner`), all rights reserved. The author byline stays Mohan Bhupathiraju.
 
 ## Decisions
 

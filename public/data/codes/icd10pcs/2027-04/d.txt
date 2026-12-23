@@ -1,0 +1,2114 @@
+D00	0	Radiation Therapy, Central and Peripheral Nervous System, Beam Radiation
+D0000ZZ	1	Beam Radiation of Brain using Photons <1 MeV
+D0001ZZ	1	Beam Radiation of Brain using Photons 1 - 10 MeV
+D0002ZZ	1	Beam Radiation of Brain using Photons >10 MeV
+D0003Z0	1	Beam Radiation of Brain using Electrons, Intraoperative
+D0003ZZ	1	Beam Radiation of Brain using Electrons
+D0004ZZ	1	Beam Radiation of Brain using Heavy Particles (Protons,Ions)
+D0005ZZ	1	Beam Radiation of Brain using Neutrons
+D0006ZZ	1	Beam Radiation of Brain using Neutron Capture
+D0010ZZ	1	Beam Radiation of Brain Stem using Photons <1 MeV
+D0011ZZ	1	Beam Radiation of Brain Stem using Photons 1 - 10 MeV
+D0012ZZ	1	Beam Radiation of Brain Stem using Photons >10 MeV
+D0013Z0	1	Beam Radiation of Brain Stem using Electrons, Intraoperative
+D0013ZZ	1	Beam Radiation of Brain Stem using Electrons
+D0014ZZ	1	Beam Radiation of Brain Stem using Heavy Particles (Protons,Ions)
+D0015ZZ	1	Beam Radiation of Brain Stem using Neutrons
+D0016ZZ	1	Beam Radiation of Brain Stem using Neutron Capture
+D0060ZZ	1	Beam Radiation of Spinal Cord using Photons <1 MeV
+D0061ZZ	1	Beam Radiation of Spinal Cord using Photons 1 - 10 MeV
+D0062ZZ	1	Beam Radiation of Spinal Cord using Photons >10 MeV
+D0063Z0	1	Beam Radiation of Spinal Cord using Electrons, Intraoperative
+D0063ZZ	1	Beam Radiation of Spinal Cord using Electrons
+D0064ZZ	1	Beam Radiation of Spinal Cord using Heavy Particles (Protons,Ions)
+D0065ZZ	1	Beam Radiation of Spinal Cord using Neutrons
+D0066ZZ	1	Beam Radiation of Spinal Cord using Neutron Capture
+D0070ZZ	1	Beam Radiation of Peripheral Nerve using Photons <1 MeV
+D0071ZZ	1	Beam Radiation of Peripheral Nerve using Photons 1 - 10 MeV
+D0072ZZ	1	Beam Radiation of Peripheral Nerve using Photons >10 MeV
+D0073Z0	1	Beam Radiation of Peripheral Nerve using Electrons, Intraoperative
+D0073ZZ	1	Beam Radiation of Peripheral Nerve using Electrons
+D0074ZZ	1	Beam Radiation of Peripheral Nerve using Heavy Particles (Protons,Ions)
+D0075ZZ	1	Beam Radiation of Peripheral Nerve using Neutrons
+D0076ZZ	1	Beam Radiation of Peripheral Nerve using Neutron Capture
+D01	0	Radiation Therapy, Central and Peripheral Nervous System, Brachytherapy
+D01097Z	1	High Dose Rate (HDR) Brachytherapy of Brain using Cesium 137 (Cs-137)
+D01098Z	1	High Dose Rate (HDR) Brachytherapy of Brain using Iridium 192 (Ir-192)
+D01099Z	1	High Dose Rate (HDR) Brachytherapy of Brain using Iodine 125 (I-125)
+D0109BZ	1	High Dose Rate (HDR) Brachytherapy of Brain using Palladium 103 (Pd-103)
+D0109CZ	1	High Dose Rate (HDR) Brachytherapy of Brain using Californium 252 (Cf-252)
+D0109YZ	1	High Dose Rate (HDR) Brachytherapy of Brain using Other Isotope
+D010B6Z	1	Low Dose Rate (LDR) Brachytherapy of Brain using Cesium 131 (Cs-131)
+D010B7Z	1	Low Dose Rate (LDR) Brachytherapy of Brain using Cesium 137 (Cs-137)
+D010B8Z	1	Low Dose Rate (LDR) Brachytherapy of Brain using Iridium 192 (Ir-192)
+D010B9Z	1	Low Dose Rate (LDR) Brachytherapy of Brain using Iodine 125 (I-125)
+D010BB1	1	Low Dose Rate (LDR) Brachytherapy of Brain using Palladium 103 (Pd-103), Unidirectional Source
+D010BBZ	1	Low Dose Rate (LDR) Brachytherapy of Brain using Palladium 103 (Pd-103)
+D010BCZ	1	Low Dose Rate (LDR) Brachytherapy of Brain using Californium 252 (Cf-252)
+D010BYZ	1	Low Dose Rate (LDR) Brachytherapy of Brain using Other Isotope
+D01197Z	1	High Dose Rate (HDR) Brachytherapy of Brain Stem using Cesium 137 (Cs-137)
+D01198Z	1	High Dose Rate (HDR) Brachytherapy of Brain Stem using Iridium 192 (Ir-192)
+D01199Z	1	High Dose Rate (HDR) Brachytherapy of Brain Stem using Iodine 125 (I-125)
+D0119BZ	1	High Dose Rate (HDR) Brachytherapy of Brain Stem using Palladium 103 (Pd-103)
+D0119CZ	1	High Dose Rate (HDR) Brachytherapy of Brain Stem using Californium 252 (Cf-252)
+D0119YZ	1	High Dose Rate (HDR) Brachytherapy of Brain Stem using Other Isotope
+D011B6Z	1	Low Dose Rate (LDR) Brachytherapy of Brain Stem using Cesium 131 (Cs-131)
+D011B7Z	1	Low Dose Rate (LDR) Brachytherapy of Brain Stem using Cesium 137 (Cs-137)
+D011B8Z	1	Low Dose Rate (LDR) Brachytherapy of Brain Stem using Iridium 192 (Ir-192)
+D011B9Z	1	Low Dose Rate (LDR) Brachytherapy of Brain Stem using Iodine 125 (I-125)
+D011BB1	1	Low Dose Rate (LDR) Brachytherapy of Brain Stem using Palladium 103 (Pd-103), Unidirectional Source
+D011BBZ	1	Low Dose Rate (LDR) Brachytherapy of Brain Stem using Palladium 103 (Pd-103)
+D011BCZ	1	Low Dose Rate (LDR) Brachytherapy of Brain Stem using Californium 252 (Cf-252)
+D011BYZ	1	Low Dose Rate (LDR) Brachytherapy of Brain Stem using Other Isotope
+D01697Z	1	High Dose Rate (HDR) Brachytherapy of Spinal Cord using Cesium 137 (Cs-137)
+D01698Z	1	High Dose Rate (HDR) Brachytherapy of Spinal Cord using Iridium 192 (Ir-192)
+D01699Z	1	High Dose Rate (HDR) Brachytherapy of Spinal Cord using Iodine 125 (I-125)
+D0169BZ	1	High Dose Rate (HDR) Brachytherapy of Spinal Cord using Palladium 103 (Pd-103)
+D0169CZ	1	High Dose Rate (HDR) Brachytherapy of Spinal Cord using Californium 252 (Cf-252)
+D0169YZ	1	High Dose Rate (HDR) Brachytherapy of Spinal Cord using Other Isotope
+D016B6Z	1	Low Dose Rate (LDR) Brachytherapy of Spinal Cord using Cesium 131 (Cs-131)
+D016B7Z	1	Low Dose Rate (LDR) Brachytherapy of Spinal Cord using Cesium 137 (Cs-137)
+D016B8Z	1	Low Dose Rate (LDR) Brachytherapy of Spinal Cord using Iridium 192 (Ir-192)
+D016B9Z	1	Low Dose Rate (LDR) Brachytherapy of Spinal Cord using Iodine 125 (I-125)
+D016BB1	1	Low Dose Rate (LDR) Brachytherapy of Spinal Cord using Palladium 103 (Pd-103), Unidirectional Source
+D016BBZ	1	Low Dose Rate (LDR) Brachytherapy of Spinal Cord using Palladium 103 (Pd-103)
+D016BCZ	1	Low Dose Rate (LDR) Brachytherapy of Spinal Cord using Californium 252 (Cf-252)
+D016BYZ	1	Low Dose Rate (LDR) Brachytherapy of Spinal Cord using Other Isotope
+D01797Z	1	High Dose Rate (HDR) Brachytherapy of Peripheral Nerve using Cesium 137 (Cs-137)
+D01798Z	1	High Dose Rate (HDR) Brachytherapy of Peripheral Nerve using Iridium 192 (Ir-192)
+D01799Z	1	High Dose Rate (HDR) Brachytherapy of Peripheral Nerve using Iodine 125 (I-125)
+D0179BZ	1	High Dose Rate (HDR) Brachytherapy of Peripheral Nerve using Palladium 103 (Pd-103)
+D0179CZ	1	High Dose Rate (HDR) Brachytherapy of Peripheral Nerve using Californium 252 (Cf-252)
+D0179YZ	1	High Dose Rate (HDR) Brachytherapy of Peripheral Nerve using Other Isotope
+D017B6Z	1	Low Dose Rate (LDR) Brachytherapy of Peripheral Nerve using Cesium 131 (Cs-131)
+D017B7Z	1	Low Dose Rate (LDR) Brachytherapy of Peripheral Nerve using Cesium 137 (Cs-137)
+D017B8Z	1	Low Dose Rate (LDR) Brachytherapy of Peripheral Nerve using Iridium 192 (Ir-192)
+D017B9Z	1	Low Dose Rate (LDR) Brachytherapy of Peripheral Nerve using Iodine 125 (I-125)
+D017BB1	1	Low Dose Rate (LDR) Brachytherapy of Peripheral Nerve using Palladium 103 (Pd-103), Unidirectional Source
+D017BBZ	1	Low Dose Rate (LDR) Brachytherapy of Peripheral Nerve using Palladium 103 (Pd-103)
+D017BCZ	1	Low Dose Rate (LDR) Brachytherapy of Peripheral Nerve using Californium 252 (Cf-252)
+D017BYZ	1	Low Dose Rate (LDR) Brachytherapy of Peripheral Nerve using Other Isotope
+D02	0	Radiation Therapy, Central and Peripheral Nervous System, Stereotactic Radiosurgery
+D020DZZ	1	Stereotactic Other Photon Radiosurgery of Brain
+D020HZZ	1	Stereotactic Particulate Radiosurgery of Brain
+D020JZZ	1	Stereotactic Gamma Beam Radiosurgery of Brain
+D021DZZ	1	Stereotactic Other Photon Radiosurgery of Brain Stem
+D021HZZ	1	Stereotactic Particulate Radiosurgery of Brain Stem
+D021JZZ	1	Stereotactic Gamma Beam Radiosurgery of Brain Stem
+D026DZZ	1	Stereotactic Other Photon Radiosurgery of Spinal Cord
+D026HZZ	1	Stereotactic Particulate Radiosurgery of Spinal Cord
+D026JZZ	1	Stereotactic Gamma Beam Radiosurgery of Spinal Cord
+D027DZZ	1	Stereotactic Other Photon Radiosurgery of Peripheral Nerve
+D027HZZ	1	Stereotactic Particulate Radiosurgery of Peripheral Nerve
+D027JZZ	1	Stereotactic Gamma Beam Radiosurgery of Peripheral Nerve
+D0Y	0	Radiation Therapy, Central and Peripheral Nervous System, Other Radiation
+D0Y07ZZ	1	Contact Radiation of Brain
+D0Y08ZZ	1	Hyperthermia of Brain
+D0Y0CZZ	1	Intraoperative Radiation Therapy (IORT) of Brain
+D0Y0FZZ	1	Plaque Radiation of Brain
+D0Y17ZZ	1	Contact Radiation of Brain Stem
+D0Y18ZZ	1	Hyperthermia of Brain Stem
+D0Y1CZZ	1	Intraoperative Radiation Therapy (IORT) of Brain Stem
+D0Y1FZZ	1	Plaque Radiation of Brain Stem
+D0Y67ZZ	1	Contact Radiation of Spinal Cord
+D0Y68ZZ	1	Hyperthermia of Spinal Cord
+D0Y6CZZ	1	Intraoperative Radiation Therapy (IORT) of Spinal Cord
+D0Y6FZZ	1	Plaque Radiation of Spinal Cord
+D0Y77ZZ	1	Contact Radiation of Peripheral Nerve
+D0Y78ZZ	1	Hyperthermia of Peripheral Nerve
+D0Y7CZZ	1	Intraoperative Radiation Therapy (IORT) of Peripheral Nerve
+D0Y7FZZ	1	Plaque Radiation of Peripheral Nerve
+D22	0	Radiation Therapy, Heart and Great Vessels, Stereotactic Radiosurgery
+D228DZZ	1	Stereotactic Other Photon Radiosurgery of Conduction Mechanism
+D70	0	Radiation Therapy, Lymphatic and Hematologic System, Beam Radiation
+D7000ZZ	1	Beam Radiation of Bone Marrow using Photons <1 MeV
+D7001ZZ	1	Beam Radiation of Bone Marrow using Photons 1 - 10 MeV
+D7002ZZ	1	Beam Radiation of Bone Marrow using Photons >10 MeV
+D7003Z0	1	Beam Radiation of Bone Marrow using Electrons, Intraoperative
+D7003ZZ	1	Beam Radiation of Bone Marrow using Electrons
+D7004ZZ	1	Beam Radiation of Bone Marrow using Heavy Particles (Protons,Ions)
+D7005ZZ	1	Beam Radiation of Bone Marrow using Neutrons
+D7006ZZ	1	Beam Radiation of Bone Marrow using Neutron Capture
+D7010ZZ	1	Beam Radiation of Thymus using Photons <1 MeV
+D7011ZZ	1	Beam Radiation of Thymus using Photons 1 - 10 MeV
+D7012ZZ	1	Beam Radiation of Thymus using Photons >10 MeV
+D7013Z0	1	Beam Radiation of Thymus using Electrons, Intraoperative
+D7013ZZ	1	Beam Radiation of Thymus using Electrons
+D7014ZZ	1	Beam Radiation of Thymus using Heavy Particles (Protons,Ions)
+D7015ZZ	1	Beam Radiation of Thymus using Neutrons
+D7016ZZ	1	Beam Radiation of Thymus using Neutron Capture
+D7020ZZ	1	Beam Radiation of Spleen using Photons <1 MeV
+D7021ZZ	1	Beam Radiation of Spleen using Photons 1 - 10 MeV
+D7022ZZ	1	Beam Radiation of Spleen using Photons >10 MeV
+D7023Z0	1	Beam Radiation of Spleen using Electrons, Intraoperative
+D7023ZZ	1	Beam Radiation of Spleen using Electrons
+D7024ZZ	1	Beam Radiation of Spleen using Heavy Particles (Protons,Ions)
+D7025ZZ	1	Beam Radiation of Spleen using Neutrons
+D7026ZZ	1	Beam Radiation of Spleen using Neutron Capture
+D7030ZZ	1	Beam Radiation of Neck Lymphatics using Photons <1 MeV
+D7031ZZ	1	Beam Radiation of Neck Lymphatics using Photons 1 - 10 MeV
+D7032ZZ	1	Beam Radiation of Neck Lymphatics using Photons >10 MeV
+D7033Z0	1	Beam Radiation of Neck Lymphatics using Electrons, Intraoperative
+D7033ZZ	1	Beam Radiation of Neck Lymphatics using Electrons
+D7034ZZ	1	Beam Radiation of Neck Lymphatics using Heavy Particles (Protons,Ions)
+D7035ZZ	1	Beam Radiation of Neck Lymphatics using Neutrons
+D7036ZZ	1	Beam Radiation of Neck Lymphatics using Neutron Capture
+D7040ZZ	1	Beam Radiation of Axillary Lymphatics using Photons <1 MeV
+D7041ZZ	1	Beam Radiation of Axillary Lymphatics using Photons 1 - 10 MeV
+D7042ZZ	1	Beam Radiation of Axillary Lymphatics using Photons >10 MeV
+D7043Z0	1	Beam Radiation of Axillary Lymphatics using Electrons, Intraoperative
+D7043ZZ	1	Beam Radiation of Axillary Lymphatics using Electrons
+D7044ZZ	1	Beam Radiation of Axillary Lymphatics using Heavy Particles (Protons,Ions)
+D7045ZZ	1	Beam Radiation of Axillary Lymphatics using Neutrons
+D7046ZZ	1	Beam Radiation of Axillary Lymphatics using Neutron Capture
+D7050ZZ	1	Beam Radiation of Thorax Lymphatics using Photons <1 MeV
+D7051ZZ	1	Beam Radiation of Thorax Lymphatics using Photons 1 - 10 MeV
+D7052ZZ	1	Beam Radiation of Thorax Lymphatics using Photons >10 MeV
+D7053Z0	1	Beam Radiation of Thorax Lymphatics using Electrons, Intraoperative
+D7053ZZ	1	Beam Radiation of Thorax Lymphatics using Electrons
+D7054ZZ	1	Beam Radiation of Thorax Lymphatics using Heavy Particles (Protons,Ions)
+D7055ZZ	1	Beam Radiation of Thorax Lymphatics using Neutrons
+D7056ZZ	1	Beam Radiation of Thorax Lymphatics using Neutron Capture
+D7060ZZ	1	Beam Radiation of Abdomen Lymphatics using Photons <1 MeV
+D7061ZZ	1	Beam Radiation of Abdomen Lymphatics using Photons 1 - 10 MeV
+D7062ZZ	1	Beam Radiation of Abdomen Lymphatics using Photons >10 MeV
+D7063Z0	1	Beam Radiation of Abdomen Lymphatics using Electrons, Intraoperative
+D7063ZZ	1	Beam Radiation of Abdomen Lymphatics using Electrons
+D7064ZZ	1	Beam Radiation of Abdomen Lymphatics using Heavy Particles (Protons,Ions)
+D7065ZZ	1	Beam Radiation of Abdomen Lymphatics using Neutrons
+D7066ZZ	1	Beam Radiation of Abdomen Lymphatics using Neutron Capture
+D7070ZZ	1	Beam Radiation of Pelvis Lymphatics using Photons <1 MeV
+D7071ZZ	1	Beam Radiation of Pelvis Lymphatics using Photons 1 - 10 MeV
+D7072ZZ	1	Beam Radiation of Pelvis Lymphatics using Photons >10 MeV
+D7073Z0	1	Beam Radiation of Pelvis Lymphatics using Electrons, Intraoperative
+D7073ZZ	1	Beam Radiation of Pelvis Lymphatics using Electrons
+D7074ZZ	1	Beam Radiation of Pelvis Lymphatics using Heavy Particles (Protons,Ions)
+D7075ZZ	1	Beam Radiation of Pelvis Lymphatics using Neutrons
+D7076ZZ	1	Beam Radiation of Pelvis Lymphatics using Neutron Capture
+D7080ZZ	1	Beam Radiation of Inguinal Lymphatics using Photons <1 MeV
+D7081ZZ	1	Beam Radiation of Inguinal Lymphatics using Photons 1 - 10 MeV
+D7082ZZ	1	Beam Radiation of Inguinal Lymphatics using Photons >10 MeV
+D7083Z0	1	Beam Radiation of Inguinal Lymphatics using Electrons, Intraoperative
+D7083ZZ	1	Beam Radiation of Inguinal Lymphatics using Electrons
+D7084ZZ	1	Beam Radiation of Inguinal Lymphatics using Heavy Particles (Protons,Ions)
+D7085ZZ	1	Beam Radiation of Inguinal Lymphatics using Neutrons
+D7086ZZ	1	Beam Radiation of Inguinal Lymphatics using Neutron Capture
+D71	0	Radiation Therapy, Lymphatic and Hematologic System, Brachytherapy
+D71097Z	1	High Dose Rate (HDR) Brachytherapy of Bone Marrow using Cesium 137 (Cs-137)
+D71098Z	1	High Dose Rate (HDR) Brachytherapy of Bone Marrow using Iridium 192 (Ir-192)
+D71099Z	1	High Dose Rate (HDR) Brachytherapy of Bone Marrow using Iodine 125 (I-125)
+D7109BZ	1	High Dose Rate (HDR) Brachytherapy of Bone Marrow using Palladium 103 (Pd-103)
+D7109CZ	1	High Dose Rate (HDR) Brachytherapy of Bone Marrow using Californium 252 (Cf-252)
+D7109YZ	1	High Dose Rate (HDR) Brachytherapy of Bone Marrow using Other Isotope
+D710B6Z	1	Low Dose Rate (LDR) Brachytherapy of Bone Marrow using Cesium 131 (Cs-131)
+D710B7Z	1	Low Dose Rate (LDR) Brachytherapy of Bone Marrow using Cesium 137 (Cs-137)
+D710B8Z	1	Low Dose Rate (LDR) Brachytherapy of Bone Marrow using Iridium 192 (Ir-192)
+D710B9Z	1	Low Dose Rate (LDR) Brachytherapy of Bone Marrow using Iodine 125 (I-125)
+D710BB1	1	Low Dose Rate (LDR) Brachytherapy of Bone Marrow using Palladium 103 (Pd-103), Unidirectional Source
+D710BBZ	1	Low Dose Rate (LDR) Brachytherapy of Bone Marrow using Palladium 103 (Pd-103)
+D710BCZ	1	Low Dose Rate (LDR) Brachytherapy of Bone Marrow using Californium 252 (Cf-252)
+D710BYZ	1	Low Dose Rate (LDR) Brachytherapy of Bone Marrow using Other Isotope
+D71197Z	1	High Dose Rate (HDR) Brachytherapy of Thymus using Cesium 137 (Cs-137)
+D71198Z	1	High Dose Rate (HDR) Brachytherapy of Thymus using Iridium 192 (Ir-192)
+D71199Z	1	High Dose Rate (HDR) Brachytherapy of Thymus using Iodine 125 (I-125)
+D7119BZ	1	High Dose Rate (HDR) Brachytherapy of Thymus using Palladium 103 (Pd-103)
+D7119CZ	1	High Dose Rate (HDR) Brachytherapy of Thymus using Californium 252 (Cf-252)
+D7119YZ	1	High Dose Rate (HDR) Brachytherapy of Thymus using Other Isotope
+D711B6Z	1	Low Dose Rate (LDR) Brachytherapy of Thymus using Cesium 131 (Cs-131)
+D711B7Z	1	Low Dose Rate (LDR) Brachytherapy of Thymus using Cesium 137 (Cs-137)
+D711B8Z	1	Low Dose Rate (LDR) Brachytherapy of Thymus using Iridium 192 (Ir-192)
+D711B9Z	1	Low Dose Rate (LDR) Brachytherapy of Thymus using Iodine 125 (I-125)
+D711BB1	1	Low Dose Rate (LDR) Brachytherapy of Thymus using Palladium 103 (Pd-103), Unidirectional Source
+D711BBZ	1	Low Dose Rate (LDR) Brachytherapy of Thymus using Palladium 103 (Pd-103)
+D711BCZ	1	Low Dose Rate (LDR) Brachytherapy of Thymus using Californium 252 (Cf-252)
+D711BYZ	1	Low Dose Rate (LDR) Brachytherapy of Thymus using Other Isotope
+D71297Z	1	High Dose Rate (HDR) Brachytherapy of Spleen using Cesium 137 (Cs-137)
+D71298Z	1	High Dose Rate (HDR) Brachytherapy of Spleen using Iridium 192 (Ir-192)
+D71299Z	1	High Dose Rate (HDR) Brachytherapy of Spleen using Iodine 125 (I-125)
+D7129BZ	1	High Dose Rate (HDR) Brachytherapy of Spleen using Palladium 103 (Pd-103)
+D7129CZ	1	High Dose Rate (HDR) Brachytherapy of Spleen using Californium 252 (Cf-252)
+D7129YZ	1	High Dose Rate (HDR) Brachytherapy of Spleen using Other Isotope
+D712B6Z	1	Low Dose Rate (LDR) Brachytherapy of Spleen using Cesium 131 (Cs-131)
+D712B7Z	1	Low Dose Rate (LDR) Brachytherapy of Spleen using Cesium 137 (Cs-137)
+D712B8Z	1	Low Dose Rate (LDR) Brachytherapy of Spleen using Iridium 192 (Ir-192)
+D712B9Z	1	Low Dose Rate (LDR) Brachytherapy of Spleen using Iodine 125 (I-125)
+D712BB1	1	Low Dose Rate (LDR) Brachytherapy of Spleen using Palladium 103 (Pd-103), Unidirectional Source
+D712BBZ	1	Low Dose Rate (LDR) Brachytherapy of Spleen using Palladium 103 (Pd-103)
+D712BCZ	1	Low Dose Rate (LDR) Brachytherapy of Spleen using Californium 252 (Cf-252)
+D712BYZ	1	Low Dose Rate (LDR) Brachytherapy of Spleen using Other Isotope
+D71397Z	1	High Dose Rate (HDR) Brachytherapy of Neck Lymphatics using Cesium 137 (Cs-137)
+D71398Z	1	High Dose Rate (HDR) Brachytherapy of Neck Lymphatics using Iridium 192 (Ir-192)
+D71399Z	1	High Dose Rate (HDR) Brachytherapy of Neck Lymphatics using Iodine 125 (I-125)
+D7139BZ	1	High Dose Rate (HDR) Brachytherapy of Neck Lymphatics using Palladium 103 (Pd-103)
+D7139CZ	1	High Dose Rate (HDR) Brachytherapy of Neck Lymphatics using Californium 252 (Cf-252)
+D7139YZ	1	High Dose Rate (HDR) Brachytherapy of Neck Lymphatics using Other Isotope
+D713B6Z	1	Low Dose Rate (LDR) Brachytherapy of Neck Lymphatics using Cesium 131 (Cs-131)
+D713B7Z	1	Low Dose Rate (LDR) Brachytherapy of Neck Lymphatics using Cesium 137 (Cs-137)
+D713B8Z	1	Low Dose Rate (LDR) Brachytherapy of Neck Lymphatics using Iridium 192 (Ir-192)
+D713B9Z	1	Low Dose Rate (LDR) Brachytherapy of Neck Lymphatics using Iodine 125 (I-125)
+D713BB1	1	Low Dose Rate (LDR) Brachytherapy of Neck Lymphatics using Palladium 103 (Pd-103), Unidirectional Source
+D713BBZ	1	Low Dose Rate (LDR) Brachytherapy of Neck Lymphatics using Palladium 103 (Pd-103)
+D713BCZ	1	Low Dose Rate (LDR) Brachytherapy of Neck Lymphatics using Californium 252 (Cf-252)
+D713BYZ	1	Low Dose Rate (LDR) Brachytherapy of Neck Lymphatics using Other Isotope
+D71497Z	1	High Dose Rate (HDR) Brachytherapy of Axillary Lymphatics using Cesium 137 (Cs-137)
+D71498Z	1	High Dose Rate (HDR) Brachytherapy of Axillary Lymphatics using Iridium 192 (Ir-192)
+D71499Z	1	High Dose Rate (HDR) Brachytherapy of Axillary Lymphatics using Iodine 125 (I-125)
+D7149BZ	1	High Dose Rate (HDR) Brachytherapy of Axillary Lymphatics using Palladium 103 (Pd-103)
+D7149CZ	1	High Dose Rate (HDR) Brachytherapy of Axillary Lymphatics using Californium 252 (Cf-252)
+D7149YZ	1	High Dose Rate (HDR) Brachytherapy of Axillary Lymphatics using Other Isotope
+D714B6Z	1	Low Dose Rate (LDR) Brachytherapy of Axillary Lymphatics using Cesium 131 (Cs-131)
+D714B7Z	1	Low Dose Rate (LDR) Brachytherapy of Axillary Lymphatics using Cesium 137 (Cs-137)
+D714B8Z	1	Low Dose Rate (LDR) Brachytherapy of Axillary Lymphatics using Iridium 192 (Ir-192)
+D714B9Z	1	Low Dose Rate (LDR) Brachytherapy of Axillary Lymphatics using Iodine 125 (I-125)
+D714BB1	1	Low Dose Rate (LDR) Brachytherapy of Axillary Lymphatics using Palladium 103 (Pd-103), Unidirectional Source
+D714BBZ	1	Low Dose Rate (LDR) Brachytherapy of Axillary Lymphatics using Palladium 103 (Pd-103)
+D714BCZ	1	Low Dose Rate (LDR) Brachytherapy of Axillary Lymphatics using Californium 252 (Cf-252)
+D714BYZ	1	Low Dose Rate (LDR) Brachytherapy of Axillary Lymphatics using Other Isotope
+D71597Z	1	High Dose Rate (HDR) Brachytherapy of Thorax Lymphatics using Cesium 137 (Cs-137)
+D71598Z	1	High Dose Rate (HDR) Brachytherapy of Thorax Lymphatics using Iridium 192 (Ir-192)
+D71599Z	1	High Dose Rate (HDR) Brachytherapy of Thorax Lymphatics using Iodine 125 (I-125)
+D7159BZ	1	High Dose Rate (HDR) Brachytherapy of Thorax Lymphatics using Palladium 103 (Pd-103)
+D7159CZ	1	High Dose Rate (HDR) Brachytherapy of Thorax Lymphatics using Californium 252 (Cf-252)
+D7159YZ	1	High Dose Rate (HDR) Brachytherapy of Thorax Lymphatics using Other Isotope
+D715B6Z	1	Low Dose Rate (LDR) Brachytherapy of Thorax Lymphatics using Cesium 131 (Cs-131)
+D715B7Z	1	Low Dose Rate (LDR) Brachytherapy of Thorax Lymphatics using Cesium 137 (Cs-137)
+D715B8Z	1	Low Dose Rate (LDR) Brachytherapy of Thorax Lymphatics using Iridium 192 (Ir-192)
+D715B9Z	1	Low Dose Rate (LDR) Brachytherapy of Thorax Lymphatics using Iodine 125 (I-125)
+D715BB1	1	Low Dose Rate (LDR) Brachytherapy of Thorax Lymphatics using Palladium 103 (Pd-103), Unidirectional Source
+D715BBZ	1	Low Dose Rate (LDR) Brachytherapy of Thorax Lymphatics using Palladium 103 (Pd-103)
+D715BCZ	1	Low Dose Rate (LDR) Brachytherapy of Thorax Lymphatics using Californium 252 (Cf-252)
+D715BYZ	1	Low Dose Rate (LDR) Brachytherapy of Thorax Lymphatics using Other Isotope
+D71697Z	1	High Dose Rate (HDR) Brachytherapy of Abdomen Lymphatics using Cesium 137 (Cs-137)
+D71698Z	1	High Dose Rate (HDR) Brachytherapy of Abdomen Lymphatics using Iridium 192 (Ir-192)
+D71699Z	1	High Dose Rate (HDR) Brachytherapy of Abdomen Lymphatics using Iodine 125 (I-125)
+D7169BZ	1	High Dose Rate (HDR) Brachytherapy of Abdomen Lymphatics using Palladium 103 (Pd-103)
+D7169CZ	1	High Dose Rate (HDR) Brachytherapy of Abdomen Lymphatics using Californium 252 (Cf-252)
+D7169YZ	1	High Dose Rate (HDR) Brachytherapy of Abdomen Lymphatics using Other Isotope
+D716B6Z	1	Low Dose Rate (LDR) Brachytherapy of Abdomen Lymphatics using Cesium 131 (Cs-131)
+D716B7Z	1	Low Dose Rate (LDR) Brachytherapy of Abdomen Lymphatics using Cesium 137 (Cs-137)
+D716B8Z	1	Low Dose Rate (LDR) Brachytherapy of Abdomen Lymphatics using Iridium 192 (Ir-192)
+D716B9Z	1	Low Dose Rate (LDR) Brachytherapy of Abdomen Lymphatics using Iodine 125 (I-125)
+D716BB1	1	Low Dose Rate (LDR) Brachytherapy of Abdomen Lymphatics using Palladium 103 (Pd-103), Unidirectional Source
+D716BBZ	1	Low Dose Rate (LDR) Brachytherapy of Abdomen Lymphatics using Palladium 103 (Pd-103)
+D716BCZ	1	Low Dose Rate (LDR) Brachytherapy of Abdomen Lymphatics using Californium 252 (Cf-252)
+D716BYZ	1	Low Dose Rate (LDR) Brachytherapy of Abdomen Lymphatics using Other Isotope
+D71797Z	1	High Dose Rate (HDR) Brachytherapy of Pelvis Lymphatics using Cesium 137 (Cs-137)
+D71798Z	1	High Dose Rate (HDR) Brachytherapy of Pelvis Lymphatics using Iridium 192 (Ir-192)
+D71799Z	1	High Dose Rate (HDR) Brachytherapy of Pelvis Lymphatics using Iodine 125 (I-125)
+D7179BZ	1	High Dose Rate (HDR) Brachytherapy of Pelvis Lymphatics using Palladium 103 (Pd-103)
+D7179CZ	1	High Dose Rate (HDR) Brachytherapy of Pelvis Lymphatics using Californium 252 (Cf-252)
+D7179YZ	1	High Dose Rate (HDR) Brachytherapy of Pelvis Lymphatics using Other Isotope
+D717B6Z	1	Low Dose Rate (LDR) Brachytherapy of Pelvis Lymphatics using Cesium 131 (Cs-131)
+D717B7Z	1	Low Dose Rate (LDR) Brachytherapy of Pelvis Lymphatics using Cesium 137 (Cs-137)
+D717B8Z	1	Low Dose Rate (LDR) Brachytherapy of Pelvis Lymphatics using Iridium 192 (Ir-192)
+D717B9Z	1	Low Dose Rate (LDR) Brachytherapy of Pelvis Lymphatics using Iodine 125 (I-125)
+D717BB1	1	Low Dose Rate (LDR) Brachytherapy of Pelvis Lymphatics using Palladium 103 (Pd-103), Unidirectional Source
+D717BBZ	1	Low Dose Rate (LDR) Brachytherapy of Pelvis Lymphatics using Palladium 103 (Pd-103)
+D717BCZ	1	Low Dose Rate (LDR) Brachytherapy of Pelvis Lymphatics using Californium 252 (Cf-252)
+D717BYZ	1	Low Dose Rate (LDR) Brachytherapy of Pelvis Lymphatics using Other Isotope
+D71897Z	1	High Dose Rate (HDR) Brachytherapy of Inguinal Lymphatics using Cesium 137 (Cs-137)
+D71898Z	1	High Dose Rate (HDR) Brachytherapy of Inguinal Lymphatics using Iridium 192 (Ir-192)
+D71899Z	1	High Dose Rate (HDR) Brachytherapy of Inguinal Lymphatics using Iodine 125 (I-125)
+D7189BZ	1	High Dose Rate (HDR) Brachytherapy of Inguinal Lymphatics using Palladium 103 (Pd-103)
+D7189CZ	1	High Dose Rate (HDR) Brachytherapy of Inguinal Lymphatics using Californium 252 (Cf-252)
+D7189YZ	1	High Dose Rate (HDR) Brachytherapy of Inguinal Lymphatics using Other Isotope
+D718B6Z	1	Low Dose Rate (LDR) Brachytherapy of Inguinal Lymphatics using Cesium 131 (Cs-131)
+D718B7Z	1	Low Dose Rate (LDR) Brachytherapy of Inguinal Lymphatics using Cesium 137 (Cs-137)
+D718B8Z	1	Low Dose Rate (LDR) Brachytherapy of Inguinal Lymphatics using Iridium 192 (Ir-192)
+D718B9Z	1	Low Dose Rate (LDR) Brachytherapy of Inguinal Lymphatics using Iodine 125 (I-125)
+D718BB1	1	Low Dose Rate (LDR) Brachytherapy of Inguinal Lymphatics using Palladium 103 (Pd-103), Unidirectional Source
+D718BBZ	1	Low Dose Rate (LDR) Brachytherapy of Inguinal Lymphatics using Palladium 103 (Pd-103)
+D718BCZ	1	Low Dose Rate (LDR) Brachytherapy of Inguinal Lymphatics using Californium 252 (Cf-252)
+D718BYZ	1	Low Dose Rate (LDR) Brachytherapy of Inguinal Lymphatics using Other Isotope
+D72	0	Radiation Therapy, Lymphatic and Hematologic System, Stereotactic Radiosurgery
+D720DZZ	1	Stereotactic Other Photon Radiosurgery of Bone Marrow
+D720HZZ	1	Stereotactic Particulate Radiosurgery of Bone Marrow
+D720JZZ	1	Stereotactic Gamma Beam Radiosurgery of Bone Marrow
+D721DZZ	1	Stereotactic Other Photon Radiosurgery of Thymus
+D721HZZ	1	Stereotactic Particulate Radiosurgery of Thymus
+D721JZZ	1	Stereotactic Gamma Beam Radiosurgery of Thymus
+D722DZZ	1	Stereotactic Other Photon Radiosurgery of Spleen
+D722HZZ	1	Stereotactic Particulate Radiosurgery of Spleen
+D722JZZ	1	Stereotactic Gamma Beam Radiosurgery of Spleen
+D723DZZ	1	Stereotactic Other Photon Radiosurgery of Neck Lymphatics
+D723HZZ	1	Stereotactic Particulate Radiosurgery of Neck Lymphatics
+D723JZZ	1	Stereotactic Gamma Beam Radiosurgery of Neck Lymphatics
+D724DZZ	1	Stereotactic Other Photon Radiosurgery of Axillary Lymphatics
+D724HZZ	1	Stereotactic Particulate Radiosurgery of Axillary Lymphatics
+D724JZZ	1	Stereotactic Gamma Beam Radiosurgery of Axillary Lymphatics
+D725DZZ	1	Stereotactic Other Photon Radiosurgery of Thorax Lymphatics
+D725HZZ	1	Stereotactic Particulate Radiosurgery of Thorax Lymphatics
+D725JZZ	1	Stereotactic Gamma Beam Radiosurgery of Thorax Lymphatics
+D726DZZ	1	Stereotactic Other Photon Radiosurgery of Abdomen Lymphatics
+D726HZZ	1	Stereotactic Particulate Radiosurgery of Abdomen Lymphatics
+D726JZZ	1	Stereotactic Gamma Beam Radiosurgery of Abdomen Lymphatics
+D727DZZ	1	Stereotactic Other Photon Radiosurgery of Pelvis Lymphatics
+D727HZZ	1	Stereotactic Particulate Radiosurgery of Pelvis Lymphatics
+D727JZZ	1	Stereotactic Gamma Beam Radiosurgery of Pelvis Lymphatics
+D728DZZ	1	Stereotactic Other Photon Radiosurgery of Inguinal Lymphatics
+D728HZZ	1	Stereotactic Particulate Radiosurgery of Inguinal Lymphatics
+D728JZZ	1	Stereotactic Gamma Beam Radiosurgery of Inguinal Lymphatics
+D7Y	0	Radiation Therapy, Lymphatic and Hematologic System, Other Radiation
+D7Y08ZZ	1	Hyperthermia of Bone Marrow
+D7Y0FZZ	1	Plaque Radiation of Bone Marrow
+D7Y18ZZ	1	Hyperthermia of Thymus
+D7Y1FZZ	1	Plaque Radiation of Thymus
+D7Y28ZZ	1	Hyperthermia of Spleen
+D7Y2FZZ	1	Plaque Radiation of Spleen
+D7Y38ZZ	1	Hyperthermia of Neck Lymphatics
+D7Y3FZZ	1	Plaque Radiation of Neck Lymphatics
+D7Y48ZZ	1	Hyperthermia of Axillary Lymphatics
+D7Y4FZZ	1	Plaque Radiation of Axillary Lymphatics
+D7Y58ZZ	1	Hyperthermia of Thorax Lymphatics
+D7Y5FZZ	1	Plaque Radiation of Thorax Lymphatics
+D7Y68ZZ	1	Hyperthermia of Abdomen Lymphatics
+D7Y6FZZ	1	Plaque Radiation of Abdomen Lymphatics
+D7Y78ZZ	1	Hyperthermia of Pelvis Lymphatics
+D7Y7FZZ	1	Plaque Radiation of Pelvis Lymphatics
+D7Y88ZZ	1	Hyperthermia of Inguinal Lymphatics
+D7Y8FZZ	1	Plaque Radiation of Inguinal Lymphatics
+D80	0	Radiation Therapy, Eye, Beam Radiation
+D8000ZZ	1	Beam Radiation of Eye using Photons <1 MeV
+D8001ZZ	1	Beam Radiation of Eye using Photons 1 - 10 MeV
+D8002ZZ	1	Beam Radiation of Eye using Photons >10 MeV
+D8003Z0	1	Beam Radiation of Eye using Electrons, Intraoperative
+D8003ZZ	1	Beam Radiation of Eye using Electrons
+D8004ZZ	1	Beam Radiation of Eye using Heavy Particles (Protons,Ions)
+D8005ZZ	1	Beam Radiation of Eye using Neutrons
+D8006ZZ	1	Beam Radiation of Eye using Neutron Capture
+D81	0	Radiation Therapy, Eye, Brachytherapy
+D81097Z	1	High Dose Rate (HDR) Brachytherapy of Eye using Cesium 137 (Cs-137)
+D81098Z	1	High Dose Rate (HDR) Brachytherapy of Eye using Iridium 192 (Ir-192)
+D81099Z	1	High Dose Rate (HDR) Brachytherapy of Eye using Iodine 125 (I-125)
+D8109BZ	1	High Dose Rate (HDR) Brachytherapy of Eye using Palladium 103 (Pd-103)
+D8109CZ	1	High Dose Rate (HDR) Brachytherapy of Eye using Californium 252 (Cf-252)
+D8109YZ	1	High Dose Rate (HDR) Brachytherapy of Eye using Other Isotope
+D810B6Z	1	Low Dose Rate (LDR) Brachytherapy of Eye using Cesium 131 (Cs-131)
+D810B7Z	1	Low Dose Rate (LDR) Brachytherapy of Eye using Cesium 137 (Cs-137)
+D810B8Z	1	Low Dose Rate (LDR) Brachytherapy of Eye using Iridium 192 (Ir-192)
+D810B9Z	1	Low Dose Rate (LDR) Brachytherapy of Eye using Iodine 125 (I-125)
+D810BB1	1	Low Dose Rate (LDR) Brachytherapy of Eye using Palladium 103 (Pd-103), Unidirectional Source
+D810BBZ	1	Low Dose Rate (LDR) Brachytherapy of Eye using Palladium 103 (Pd-103)
+D810BCZ	1	Low Dose Rate (LDR) Brachytherapy of Eye using Californium 252 (Cf-252)
+D810BYZ	1	Low Dose Rate (LDR) Brachytherapy of Eye using Other Isotope
+D82	0	Radiation Therapy, Eye, Stereotactic Radiosurgery
+D820DZZ	1	Stereotactic Other Photon Radiosurgery of Eye
+D820HZZ	1	Stereotactic Particulate Radiosurgery of Eye
+D820JZZ	1	Stereotactic Gamma Beam Radiosurgery of Eye
+D8Y	0	Radiation Therapy, Eye, Other Radiation
+D8Y07ZZ	1	Contact Radiation of Eye
+D8Y08ZZ	1	Hyperthermia of Eye
+D8Y0FZZ	1	Plaque Radiation of Eye
+D90	0	Radiation Therapy, Ear, Nose, Mouth and Throat, Beam Radiation
+D9000ZZ	1	Beam Radiation of Ear using Photons <1 MeV
+D9001ZZ	1	Beam Radiation of Ear using Photons 1 - 10 MeV
+D9002ZZ	1	Beam Radiation of Ear using Photons >10 MeV
+D9003Z0	1	Beam Radiation of Ear using Electrons, Intraoperative
+D9003ZZ	1	Beam Radiation of Ear using Electrons
+D9004ZZ	1	Beam Radiation of Ear using Heavy Particles (Protons,Ions)
+D9005ZZ	1	Beam Radiation of Ear using Neutrons
+D9006ZZ	1	Beam Radiation of Ear using Neutron Capture
+D9010ZZ	1	Beam Radiation of Nose using Photons <1 MeV
+D9011ZZ	1	Beam Radiation of Nose using Photons 1 - 10 MeV
+D9012ZZ	1	Beam Radiation of Nose using Photons >10 MeV
+D9013Z0	1	Beam Radiation of Nose using Electrons, Intraoperative
+D9013ZZ	1	Beam Radiation of Nose using Electrons
+D9014ZZ	1	Beam Radiation of Nose using Heavy Particles (Protons,Ions)
+D9015ZZ	1	Beam Radiation of Nose using Neutrons
+D9016ZZ	1	Beam Radiation of Nose using Neutron Capture
+D9030ZZ	1	Beam Radiation of Hypopharynx using Photons <1 MeV
+D9031ZZ	1	Beam Radiation of Hypopharynx using Photons 1 - 10 MeV
+D9032ZZ	1	Beam Radiation of Hypopharynx using Photons >10 MeV
+D9033Z0	1	Beam Radiation of Hypopharynx using Electrons, Intraoperative
+D9033ZZ	1	Beam Radiation of Hypopharynx using Electrons
+D9034ZZ	1	Beam Radiation of Hypopharynx using Heavy Particles (Protons,Ions)
+D9035ZZ	1	Beam Radiation of Hypopharynx using Neutrons
+D9036ZZ	1	Beam Radiation of Hypopharynx using Neutron Capture
+D9040ZZ	1	Beam Radiation of Mouth using Photons <1 MeV
+D9041ZZ	1	Beam Radiation of Mouth using Photons 1 - 10 MeV
+D9042ZZ	1	Beam Radiation of Mouth using Photons >10 MeV
+D9043Z0	1	Beam Radiation of Mouth using Electrons, Intraoperative
+D9043ZZ	1	Beam Radiation of Mouth using Electrons
+D9044ZZ	1	Beam Radiation of Mouth using Heavy Particles (Protons,Ions)
+D9045ZZ	1	Beam Radiation of Mouth using Neutrons
+D9046ZZ	1	Beam Radiation of Mouth using Neutron Capture
+D9050ZZ	1	Beam Radiation of Tongue using Photons <1 MeV
+D9051ZZ	1	Beam Radiation of Tongue using Photons 1 - 10 MeV
+D9052ZZ	1	Beam Radiation of Tongue using Photons >10 MeV
+D9053Z0	1	Beam Radiation of Tongue using Electrons, Intraoperative
+D9053ZZ	1	Beam Radiation of Tongue using Electrons
+D9054ZZ	1	Beam Radiation of Tongue using Heavy Particles (Protons,Ions)
+D9055ZZ	1	Beam Radiation of Tongue using Neutrons
+D9056ZZ	1	Beam Radiation of Tongue using Neutron Capture
+D9060ZZ	1	Beam Radiation of Salivary Glands using Photons <1 MeV
+D9061ZZ	1	Beam Radiation of Salivary Glands using Photons 1 - 10 MeV
+D9062ZZ	1	Beam Radiation of Salivary Glands using Photons >10 MeV
+D9063Z0	1	Beam Radiation of Salivary Glands using Electrons, Intraoperative
+D9063ZZ	1	Beam Radiation of Salivary Glands using Electrons
+D9064ZZ	1	Beam Radiation of Salivary Glands using Heavy Particles (Protons,Ions)
+D9065ZZ	1	Beam Radiation of Salivary Glands using Neutrons
+D9066ZZ	1	Beam Radiation of Salivary Glands using Neutron Capture
+D9070ZZ	1	Beam Radiation of Sinuses using Photons <1 MeV
+D9071ZZ	1	Beam Radiation of Sinuses using Photons 1 - 10 MeV
+D9072ZZ	1	Beam Radiation of Sinuses using Photons >10 MeV
+D9073Z0	1	Beam Radiation of Sinuses using Electrons, Intraoperative
+D9073ZZ	1	Beam Radiation of Sinuses using Electrons
+D9074ZZ	1	Beam Radiation of Sinuses using Heavy Particles (Protons,Ions)
+D9075ZZ	1	Beam Radiation of Sinuses using Neutrons
+D9076ZZ	1	Beam Radiation of Sinuses using Neutron Capture
+D9080ZZ	1	Beam Radiation of Hard Palate using Photons <1 MeV
+D9081ZZ	1	Beam Radiation of Hard Palate using Photons 1 - 10 MeV
+D9082ZZ	1	Beam Radiation of Hard Palate using Photons >10 MeV
+D9083Z0	1	Beam Radiation of Hard Palate using Electrons, Intraoperative
+D9083ZZ	1	Beam Radiation of Hard Palate using Electrons
+D9084ZZ	1	Beam Radiation of Hard Palate using Heavy Particles (Protons,Ions)
+D9085ZZ	1	Beam Radiation of Hard Palate using Neutrons
+D9086ZZ	1	Beam Radiation of Hard Palate using Neutron Capture
+D9090ZZ	1	Beam Radiation of Soft Palate using Photons <1 MeV
+D9091ZZ	1	Beam Radiation of Soft Palate using Photons 1 - 10 MeV
+D9092ZZ	1	Beam Radiation of Soft Palate using Photons >10 MeV
+D9093Z0	1	Beam Radiation of Soft Palate using Electrons, Intraoperative
+D9093ZZ	1	Beam Radiation of Soft Palate using Electrons
+D9094ZZ	1	Beam Radiation of Soft Palate using Heavy Particles (Protons,Ions)
+D9095ZZ	1	Beam Radiation of Soft Palate using Neutrons
+D9096ZZ	1	Beam Radiation of Soft Palate using Neutron Capture
+D90B0ZZ	1	Beam Radiation of Larynx using Photons <1 MeV
+D90B1ZZ	1	Beam Radiation of Larynx using Photons 1 - 10 MeV
+D90B2ZZ	1	Beam Radiation of Larynx using Photons >10 MeV
+D90B3Z0	1	Beam Radiation of Larynx using Electrons, Intraoperative
+D90B3ZZ	1	Beam Radiation of Larynx using Electrons
+D90B4ZZ	1	Beam Radiation of Larynx using Heavy Particles (Protons,Ions)
+D90B5ZZ	1	Beam Radiation of Larynx using Neutrons
+D90B6ZZ	1	Beam Radiation of Larynx using Neutron Capture
+D90D0ZZ	1	Beam Radiation of Nasopharynx using Photons <1 MeV
+D90D1ZZ	1	Beam Radiation of Nasopharynx using Photons 1 - 10 MeV
+D90D2ZZ	1	Beam Radiation of Nasopharynx using Photons >10 MeV
+D90D3Z0	1	Beam Radiation of Nasopharynx using Electrons, Intraoperative
+D90D3ZZ	1	Beam Radiation of Nasopharynx using Electrons
+D90D4ZZ	1	Beam Radiation of Nasopharynx using Heavy Particles (Protons,Ions)
+D90D5ZZ	1	Beam Radiation of Nasopharynx using Neutrons
+D90D6ZZ	1	Beam Radiation of Nasopharynx using Neutron Capture
+D90F0ZZ	1	Beam Radiation of Oropharynx using Photons <1 MeV
+D90F1ZZ	1	Beam Radiation of Oropharynx using Photons 1 - 10 MeV
+D90F2ZZ	1	Beam Radiation of Oropharynx using Photons >10 MeV
+D90F3Z0	1	Beam Radiation of Oropharynx using Electrons, Intraoperative
+D90F3ZZ	1	Beam Radiation of Oropharynx using Electrons
+D90F4ZZ	1	Beam Radiation of Oropharynx using Heavy Particles (Protons,Ions)
+D90F5ZZ	1	Beam Radiation of Oropharynx using Neutrons
+D90F6ZZ	1	Beam Radiation of Oropharynx using Neutron Capture
+D91	0	Radiation Therapy, Ear, Nose, Mouth and Throat, Brachytherapy
+D91097Z	1	High Dose Rate (HDR) Brachytherapy of Ear using Cesium 137 (Cs-137)
+D91098Z	1	High Dose Rate (HDR) Brachytherapy of Ear using Iridium 192 (Ir-192)
+D91099Z	1	High Dose Rate (HDR) Brachytherapy of Ear using Iodine 125 (I-125)
+D9109BZ	1	High Dose Rate (HDR) Brachytherapy of Ear using Palladium 103 (Pd-103)
+D9109CZ	1	High Dose Rate (HDR) Brachytherapy of Ear using Californium 252 (Cf-252)
+D9109YZ	1	High Dose Rate (HDR) Brachytherapy of Ear using Other Isotope
+D910B6Z	1	Low Dose Rate (LDR) Brachytherapy of Ear using Cesium 131 (Cs-131)
+D910B7Z	1	Low Dose Rate (LDR) Brachytherapy of Ear using Cesium 137 (Cs-137)
+D910B8Z	1	Low Dose Rate (LDR) Brachytherapy of Ear using Iridium 192 (Ir-192)
+D910B9Z	1	Low Dose Rate (LDR) Brachytherapy of Ear using Iodine 125 (I-125)
+D910BB1	1	Low Dose Rate (LDR) Brachytherapy of Ear using Palladium 103 (Pd-103), Unidirectional Source
+D910BBZ	1	Low Dose Rate (LDR) Brachytherapy of Ear using Palladium 103 (Pd-103)
+D910BCZ	1	Low Dose Rate (LDR) Brachytherapy of Ear using Californium 252 (Cf-252)
+D910BYZ	1	Low Dose Rate (LDR) Brachytherapy of Ear using Other Isotope
+D91197Z	1	High Dose Rate (HDR) Brachytherapy of Nose using Cesium 137 (Cs-137)
+D91198Z	1	High Dose Rate (HDR) Brachytherapy of Nose using Iridium 192 (Ir-192)
+D91199Z	1	High Dose Rate (HDR) Brachytherapy of Nose using Iodine 125 (I-125)
+D9119BZ	1	High Dose Rate (HDR) Brachytherapy of Nose using Palladium 103 (Pd-103)
+D9119CZ	1	High Dose Rate (HDR) Brachytherapy of Nose using Californium 252 (Cf-252)
+D9119YZ	1	High Dose Rate (HDR) Brachytherapy of Nose using Other Isotope
+D911B6Z	1	Low Dose Rate (LDR) Brachytherapy of Nose using Cesium 131 (Cs-131)
+D911B7Z	1	Low Dose Rate (LDR) Brachytherapy of Nose using Cesium 137 (Cs-137)
+D911B8Z	1	Low Dose Rate (LDR) Brachytherapy of Nose using Iridium 192 (Ir-192)
+D911B9Z	1	Low Dose Rate (LDR) Brachytherapy of Nose using Iodine 125 (I-125)
+D911BB1	1	Low Dose Rate (LDR) Brachytherapy of Nose using Palladium 103 (Pd-103), Unidirectional Source
+D911BBZ	1	Low Dose Rate (LDR) Brachytherapy of Nose using Palladium 103 (Pd-103)
+D911BCZ	1	Low Dose Rate (LDR) Brachytherapy of Nose using Californium 252 (Cf-252)
+D911BYZ	1	Low Dose Rate (LDR) Brachytherapy of Nose using Other Isotope
+D91397Z	1	High Dose Rate (HDR) Brachytherapy of Hypopharynx using Cesium 137 (Cs-137)
+D91398Z	1	High Dose Rate (HDR) Brachytherapy of Hypopharynx using Iridium 192 (Ir-192)
+D91399Z	1	High Dose Rate (HDR) Brachytherapy of Hypopharynx using Iodine 125 (I-125)
+D9139BZ	1	High Dose Rate (HDR) Brachytherapy of Hypopharynx using Palladium 103 (Pd-103)
+D9139CZ	1	High Dose Rate (HDR) Brachytherapy of Hypopharynx using Californium 252 (Cf-252)
+D9139YZ	1	High Dose Rate (HDR) Brachytherapy of Hypopharynx using Other Isotope
+D913B6Z	1	Low Dose Rate (LDR) Brachytherapy of Hypopharynx using Cesium 131 (Cs-131)
+D913B7Z	1	Low Dose Rate (LDR) Brachytherapy of Hypopharynx using Cesium 137 (Cs-137)
+D913B8Z	1	Low Dose Rate (LDR) Brachytherapy of Hypopharynx using Iridium 192 (Ir-192)
+D913B9Z	1	Low Dose Rate (LDR) Brachytherapy of Hypopharynx using Iodine 125 (I-125)
+D913BB1	1	Low Dose Rate (LDR) Brachytherapy of Hypopharynx using Palladium 103 (Pd-103), Unidirectional Source
+D913BBZ	1	Low Dose Rate (LDR) Brachytherapy of Hypopharynx using Palladium 103 (Pd-103)
+D913BCZ	1	Low Dose Rate (LDR) Brachytherapy of Hypopharynx using Californium 252 (Cf-252)
+D913BYZ	1	Low Dose Rate (LDR) Brachytherapy of Hypopharynx using Other Isotope
+D91497Z	1	High Dose Rate (HDR) Brachytherapy of Mouth using Cesium 137 (Cs-137)
+D91498Z	1	High Dose Rate (HDR) Brachytherapy of Mouth using Iridium 192 (Ir-192)
+D91499Z	1	High Dose Rate (HDR) Brachytherapy of Mouth using Iodine 125 (I-125)
+D9149BZ	1	High Dose Rate (HDR) Brachytherapy of Mouth using Palladium 103 (Pd-103)
+D9149CZ	1	High Dose Rate (HDR) Brachytherapy of Mouth using Californium 252 (Cf-252)
+D9149YZ	1	High Dose Rate (HDR) Brachytherapy of Mouth using Other Isotope
+D914B6Z	1	Low Dose Rate (LDR) Brachytherapy of Mouth using Cesium 131 (Cs-131)
+D914B7Z	1	Low Dose Rate (LDR) Brachytherapy of Mouth using Cesium 137 (Cs-137)
+D914B8Z	1	Low Dose Rate (LDR) Brachytherapy of Mouth using Iridium 192 (Ir-192)
+D914B9Z	1	Low Dose Rate (LDR) Brachytherapy of Mouth using Iodine 125 (I-125)
+D914BB1	1	Low Dose Rate (LDR) Brachytherapy of Mouth using Palladium 103 (Pd-103), Unidirectional Source
+D914BBZ	1	Low Dose Rate (LDR) Brachytherapy of Mouth using Palladium 103 (Pd-103)
+D914BCZ	1	Low Dose Rate (LDR) Brachytherapy of Mouth using Californium 252 (Cf-252)
+D914BYZ	1	Low Dose Rate (LDR) Brachytherapy of Mouth using Other Isotope
+D91597Z	1	High Dose Rate (HDR) Brachytherapy of Tongue using Cesium 137 (Cs-137)
+D91598Z	1	High Dose Rate (HDR) Brachytherapy of Tongue using Iridium 192 (Ir-192)
+D91599Z	1	High Dose Rate (HDR) Brachytherapy of Tongue using Iodine 125 (I-125)
+D9159BZ	1	High Dose Rate (HDR) Brachytherapy of Tongue using Palladium 103 (Pd-103)
+D9159CZ	1	High Dose Rate (HDR) Brachytherapy of Tongue using Californium 252 (Cf-252)
+D9159YZ	1	High Dose Rate (HDR) Brachytherapy of Tongue using Other Isotope
+D915B6Z	1	Low Dose Rate (LDR) Brachytherapy of Tongue using Cesium 131 (Cs-131)
+D915B7Z	1	Low Dose Rate (LDR) Brachytherapy of Tongue using Cesium 137 (Cs-137)
+D915B8Z	1	Low Dose Rate (LDR) Brachytherapy of Tongue using Iridium 192 (Ir-192)
+D915B9Z	1	Low Dose Rate (LDR) Brachytherapy of Tongue using Iodine 125 (I-125)
+D915BB1	1	Low Dose Rate (LDR) Brachytherapy of Tongue using Palladium 103 (Pd-103), Unidirectional Source
+D915BBZ	1	Low Dose Rate (LDR) Brachytherapy of Tongue using Palladium 103 (Pd-103)
+D915BCZ	1	Low Dose Rate (LDR) Brachytherapy of Tongue using Californium 252 (Cf-252)
+D915BYZ	1	Low Dose Rate (LDR) Brachytherapy of Tongue using Other Isotope
+D91697Z	1	High Dose Rate (HDR) Brachytherapy of Salivary Glands using Cesium 137 (Cs-137)
+D91698Z	1	High Dose Rate (HDR) Brachytherapy of Salivary Glands using Iridium 192 (Ir-192)
+D91699Z	1	High Dose Rate (HDR) Brachytherapy of Salivary Glands using Iodine 125 (I-125)
+D9169BZ	1	High Dose Rate (HDR) Brachytherapy of Salivary Glands using Palladium 103 (Pd-103)
+D9169CZ	1	High Dose Rate (HDR) Brachytherapy of Salivary Glands using Californium 252 (Cf-252)
+D9169YZ	1	High Dose Rate (HDR) Brachytherapy of Salivary Glands using Other Isotope
+D916B6Z	1	Low Dose Rate (LDR) Brachytherapy of Salivary Glands using Cesium 131 (Cs-131)
+D916B7Z	1	Low Dose Rate (LDR) Brachytherapy of Salivary Glands using Cesium 137 (Cs-137)
+D916B8Z	1	Low Dose Rate (LDR) Brachytherapy of Salivary Glands using Iridium 192 (Ir-192)
+D916B9Z	1	Low Dose Rate (LDR) Brachytherapy of Salivary Glands using Iodine 125 (I-125)
+D916BB1	1	Low Dose Rate (LDR) Brachytherapy of Salivary Glands using Palladium 103 (Pd-103), Unidirectional Source
+D916BBZ	1	Low Dose Rate (LDR) Brachytherapy of Salivary Glands using Palladium 103 (Pd-103)
+D916BCZ	1	Low Dose Rate (LDR) Brachytherapy of Salivary Glands using Californium 252 (Cf-252)
+D916BYZ	1	Low Dose Rate (LDR) Brachytherapy of Salivary Glands using Other Isotope
+D91797Z	1	High Dose Rate (HDR) Brachytherapy of Sinuses using Cesium 137 (Cs-137)
+D91798Z	1	High Dose Rate (HDR) Brachytherapy of Sinuses using Iridium 192 (Ir-192)
+D91799Z	1	High Dose Rate (HDR) Brachytherapy of Sinuses using Iodine 125 (I-125)
+D9179BZ	1	High Dose Rate (HDR) Brachytherapy of Sinuses using Palladium 103 (Pd-103)
+D9179CZ	1	High Dose Rate (HDR) Brachytherapy of Sinuses using Californium 252 (Cf-252)
+D9179YZ	1	High Dose Rate (HDR) Brachytherapy of Sinuses using Other Isotope
+D917B6Z	1	Low Dose Rate (LDR) Brachytherapy of Sinuses using Cesium 131 (Cs-131)
+D917B7Z	1	Low Dose Rate (LDR) Brachytherapy of Sinuses using Cesium 137 (Cs-137)
+D917B8Z	1	Low Dose Rate (LDR) Brachytherapy of Sinuses using Iridium 192 (Ir-192)
+D917B9Z	1	Low Dose Rate (LDR) Brachytherapy of Sinuses using Iodine 125 (I-125)
+D917BB1	1	Low Dose Rate (LDR) Brachytherapy of Sinuses using Palladium 103 (Pd-103), Unidirectional Source
+D917BBZ	1	Low Dose Rate (LDR) Brachytherapy of Sinuses using Palladium 103 (Pd-103)
+D917BCZ	1	Low Dose Rate (LDR) Brachytherapy of Sinuses using Californium 252 (Cf-252)
+D917BYZ	1	Low Dose Rate (LDR) Brachytherapy of Sinuses using Other Isotope
+D91897Z	1	High Dose Rate (HDR) Brachytherapy of Hard Palate using Cesium 137 (Cs-137)
+D91898Z	1	High Dose Rate (HDR) Brachytherapy of Hard Palate using Iridium 192 (Ir-192)
+D91899Z	1	High Dose Rate (HDR) Brachytherapy of Hard Palate using Iodine 125 (I-125)
+D9189BZ	1	High Dose Rate (HDR) Brachytherapy of Hard Palate using Palladium 103 (Pd-103)
+D9189CZ	1	High Dose Rate (HDR) Brachytherapy of Hard Palate using Californium 252 (Cf-252)
+D9189YZ	1	High Dose Rate (HDR) Brachytherapy of Hard Palate using Other Isotope
+D918B6Z	1	Low Dose Rate (LDR) Brachytherapy of Hard Palate using Cesium 131 (Cs-131)
+D918B7Z	1	Low Dose Rate (LDR) Brachytherapy of Hard Palate using Cesium 137 (Cs-137)
+D918B8Z	1	Low Dose Rate (LDR) Brachytherapy of Hard Palate using Iridium 192 (Ir-192)
+D918B9Z	1	Low Dose Rate (LDR) Brachytherapy of Hard Palate using Iodine 125 (I-125)
+D918BB1	1	Low Dose Rate (LDR) Brachytherapy of Hard Palate using Palladium 103 (Pd-103), Unidirectional Source
+D918BBZ	1	Low Dose Rate (LDR) Brachytherapy of Hard Palate using Palladium 103 (Pd-103)
+D918BCZ	1	Low Dose Rate (LDR) Brachytherapy of Hard Palate using Californium 252 (Cf-252)
+D918BYZ	1	Low Dose Rate (LDR) Brachytherapy of Hard Palate using Other Isotope
+D91997Z	1	High Dose Rate (HDR) Brachytherapy of Soft Palate using Cesium 137 (Cs-137)
+D91998Z	1	High Dose Rate (HDR) Brachytherapy of Soft Palate using Iridium 192 (Ir-192)
+D91999Z	1	High Dose Rate (HDR) Brachytherapy of Soft Palate using Iodine 125 (I-125)
+D9199BZ	1	High Dose Rate (HDR) Brachytherapy of Soft Palate using Palladium 103 (Pd-103)
+D9199CZ	1	High Dose Rate (HDR) Brachytherapy of Soft Palate using Californium 252 (Cf-252)
+D9199YZ	1	High Dose Rate (HDR) Brachytherapy of Soft Palate using Other Isotope
+D919B6Z	1	Low Dose Rate (LDR) Brachytherapy of Soft Palate using Cesium 131 (Cs-131)
+D919B7Z	1	Low Dose Rate (LDR) Brachytherapy of Soft Palate using Cesium 137 (Cs-137)
+D919B8Z	1	Low Dose Rate (LDR) Brachytherapy of Soft Palate using Iridium 192 (Ir-192)
+D919B9Z	1	Low Dose Rate (LDR) Brachytherapy of Soft Palate using Iodine 125 (I-125)
+D919BB1	1	Low Dose Rate (LDR) Brachytherapy of Soft Palate using Palladium 103 (Pd-103), Unidirectional Source
+D919BBZ	1	Low Dose Rate (LDR) Brachytherapy of Soft Palate using Palladium 103 (Pd-103)
+D919BCZ	1	Low Dose Rate (LDR) Brachytherapy of Soft Palate using Californium 252 (Cf-252)
+D919BYZ	1	Low Dose Rate (LDR) Brachytherapy of Soft Palate using Other Isotope
+D91B97Z	1	High Dose Rate (HDR) Brachytherapy of Larynx using Cesium 137 (Cs-137)
+D91B98Z	1	High Dose Rate (HDR) Brachytherapy of Larynx using Iridium 192 (Ir-192)
+D91B99Z	1	High Dose Rate (HDR) Brachytherapy of Larynx using Iodine 125 (I-125)
+D91B9BZ	1	High Dose Rate (HDR) Brachytherapy of Larynx using Palladium 103 (Pd-103)
+D91B9CZ	1	High Dose Rate (HDR) Brachytherapy of Larynx using Californium 252 (Cf-252)
+D91B9YZ	1	High Dose Rate (HDR) Brachytherapy of Larynx using Other Isotope
+D91BB6Z	1	Low Dose Rate (LDR) Brachytherapy of Larynx using Cesium 131 (Cs-131)
+D91BB7Z	1	Low Dose Rate (LDR) Brachytherapy of Larynx using Cesium 137 (Cs-137)
+D91BB8Z	1	Low Dose Rate (LDR) Brachytherapy of Larynx using Iridium 192 (Ir-192)
+D91BB9Z	1	Low Dose Rate (LDR) Brachytherapy of Larynx using Iodine 125 (I-125)
+D91BBB1	1	Low Dose Rate (LDR) Brachytherapy of Larynx using Palladium 103 (Pd-103), Unidirectional Source
+D91BBBZ	1	Low Dose Rate (LDR) Brachytherapy of Larynx using Palladium 103 (Pd-103)
+D91BBCZ	1	Low Dose Rate (LDR) Brachytherapy of Larynx using Californium 252 (Cf-252)
+D91BBYZ	1	Low Dose Rate (LDR) Brachytherapy of Larynx using Other Isotope
+D91D97Z	1	High Dose Rate (HDR) Brachytherapy of Nasopharynx using Cesium 137 (Cs-137)
+D91D98Z	1	High Dose Rate (HDR) Brachytherapy of Nasopharynx using Iridium 192 (Ir-192)
+D91D99Z	1	High Dose Rate (HDR) Brachytherapy of Nasopharynx using Iodine 125 (I-125)
+D91D9BZ	1	High Dose Rate (HDR) Brachytherapy of Nasopharynx using Palladium 103 (Pd-103)
+D91D9CZ	1	High Dose Rate (HDR) Brachytherapy of Nasopharynx using Californium 252 (Cf-252)
+D91D9YZ	1	High Dose Rate (HDR) Brachytherapy of Nasopharynx using Other Isotope
+D91DB6Z	1	Low Dose Rate (LDR) Brachytherapy of Nasopharynx using Cesium 131 (Cs-131)
+D91DB7Z	1	Low Dose Rate (LDR) Brachytherapy of Nasopharynx using Cesium 137 (Cs-137)
+D91DB8Z	1	Low Dose Rate (LDR) Brachytherapy of Nasopharynx using Iridium 192 (Ir-192)
+D91DB9Z	1	Low Dose Rate (LDR) Brachytherapy of Nasopharynx using Iodine 125 (I-125)
+D91DBB1	1	Low Dose Rate (LDR) Brachytherapy of Nasopharynx using Palladium 103 (Pd-103), Unidirectional Source
+D91DBBZ	1	Low Dose Rate (LDR) Brachytherapy of Nasopharynx using Palladium 103 (Pd-103)
+D91DBCZ	1	Low Dose Rate (LDR) Brachytherapy of Nasopharynx using Californium 252 (Cf-252)
+D91DBYZ	1	Low Dose Rate (LDR) Brachytherapy of Nasopharynx using Other Isotope
+D91F97Z	1	High Dose Rate (HDR) Brachytherapy of Oropharynx using Cesium 137 (Cs-137)
+D91F98Z	1	High Dose Rate (HDR) Brachytherapy of Oropharynx using Iridium 192 (Ir-192)
+D91F99Z	1	High Dose Rate (HDR) Brachytherapy of Oropharynx using Iodine 125 (I-125)
+D91F9BZ	1	High Dose Rate (HDR) Brachytherapy of Oropharynx using Palladium 103 (Pd-103)
+D91F9CZ	1	High Dose Rate (HDR) Brachytherapy of Oropharynx using Californium 252 (Cf-252)
+D91F9YZ	1	High Dose Rate (HDR) Brachytherapy of Oropharynx using Other Isotope
+D91FB6Z	1	Low Dose Rate (LDR) Brachytherapy of Oropharynx using Cesium 131 (Cs-131)
+D91FB7Z	1	Low Dose Rate (LDR) Brachytherapy of Oropharynx using Cesium 137 (Cs-137)
+D91FB8Z	1	Low Dose Rate (LDR) Brachytherapy of Oropharynx using Iridium 192 (Ir-192)
+D91FB9Z	1	Low Dose Rate (LDR) Brachytherapy of Oropharynx using Iodine 125 (I-125)
+D91FBB1	1	Low Dose Rate (LDR) Brachytherapy of Oropharynx using Palladium 103 (Pd-103), Unidirectional Source
+D91FBBZ	1	Low Dose Rate (LDR) Brachytherapy of Oropharynx using Palladium 103 (Pd-103)
+D91FBCZ	1	Low Dose Rate (LDR) Brachytherapy of Oropharynx using Californium 252 (Cf-252)
+D91FBYZ	1	Low Dose Rate (LDR) Brachytherapy of Oropharynx using Other Isotope
+D92	0	Radiation Therapy, Ear, Nose, Mouth and Throat, Stereotactic Radiosurgery
+D920DZZ	1	Stereotactic Other Photon Radiosurgery of Ear
+D920HZZ	1	Stereotactic Particulate Radiosurgery of Ear
+D920JZZ	1	Stereotactic Gamma Beam Radiosurgery of Ear
+D921DZZ	1	Stereotactic Other Photon Radiosurgery of Nose
+D921HZZ	1	Stereotactic Particulate Radiosurgery of Nose
+D921JZZ	1	Stereotactic Gamma Beam Radiosurgery of Nose
+D924DZZ	1	Stereotactic Other Photon Radiosurgery of Mouth
+D924HZZ	1	Stereotactic Particulate Radiosurgery of Mouth
+D924JZZ	1	Stereotactic Gamma Beam Radiosurgery of Mouth
+D925DZZ	1	Stereotactic Other Photon Radiosurgery of Tongue
+D925HZZ	1	Stereotactic Particulate Radiosurgery of Tongue
+D925JZZ	1	Stereotactic Gamma Beam Radiosurgery of Tongue
+D926DZZ	1	Stereotactic Other Photon Radiosurgery of Salivary Glands
+D926HZZ	1	Stereotactic Particulate Radiosurgery of Salivary Glands
+D926JZZ	1	Stereotactic Gamma Beam Radiosurgery of Salivary Glands
+D927DZZ	1	Stereotactic Other Photon Radiosurgery of Sinuses
+D927HZZ	1	Stereotactic Particulate Radiosurgery of Sinuses
+D927JZZ	1	Stereotactic Gamma Beam Radiosurgery of Sinuses
+D928DZZ	1	Stereotactic Other Photon Radiosurgery of Hard Palate
+D928HZZ	1	Stereotactic Particulate Radiosurgery of Hard Palate
+D928JZZ	1	Stereotactic Gamma Beam Radiosurgery of Hard Palate
+D929DZZ	1	Stereotactic Other Photon Radiosurgery of Soft Palate
+D929HZZ	1	Stereotactic Particulate Radiosurgery of Soft Palate
+D929JZZ	1	Stereotactic Gamma Beam Radiosurgery of Soft Palate
+D92BDZZ	1	Stereotactic Other Photon Radiosurgery of Larynx
+D92BHZZ	1	Stereotactic Particulate Radiosurgery of Larynx
+D92BJZZ	1	Stereotactic Gamma Beam Radiosurgery of Larynx
+D92CDZZ	1	Stereotactic Other Photon Radiosurgery of Pharynx
+D92CHZZ	1	Stereotactic Particulate Radiosurgery of Pharynx
+D92CJZZ	1	Stereotactic Gamma Beam Radiosurgery of Pharynx
+D92DDZZ	1	Stereotactic Other Photon Radiosurgery of Nasopharynx
+D92DHZZ	1	Stereotactic Particulate Radiosurgery of Nasopharynx
+D92DJZZ	1	Stereotactic Gamma Beam Radiosurgery of Nasopharynx
+D9Y	0	Radiation Therapy, Ear, Nose, Mouth and Throat, Other Radiation
+D9Y07ZZ	1	Contact Radiation of Ear
+D9Y08ZZ	1	Hyperthermia of Ear
+D9Y0FZZ	1	Plaque Radiation of Ear
+D9Y17ZZ	1	Contact Radiation of Nose
+D9Y18ZZ	1	Hyperthermia of Nose
+D9Y1FZZ	1	Plaque Radiation of Nose
+D9Y37ZZ	1	Contact Radiation of Hypopharynx
+D9Y38ZZ	1	Hyperthermia of Hypopharynx
+D9Y47ZZ	1	Contact Radiation of Mouth
+D9Y48ZZ	1	Hyperthermia of Mouth
+D9Y4CZZ	1	Intraoperative Radiation Therapy (IORT) of Mouth
+D9Y4FZZ	1	Plaque Radiation of Mouth
+D9Y57ZZ	1	Contact Radiation of Tongue
+D9Y58ZZ	1	Hyperthermia of Tongue
+D9Y5FZZ	1	Plaque Radiation of Tongue
+D9Y67ZZ	1	Contact Radiation of Salivary Glands
+D9Y68ZZ	1	Hyperthermia of Salivary Glands
+D9Y6FZZ	1	Plaque Radiation of Salivary Glands
+D9Y77ZZ	1	Contact Radiation of Sinuses
+D9Y78ZZ	1	Hyperthermia of Sinuses
+D9Y7FZZ	1	Plaque Radiation of Sinuses
+D9Y87ZZ	1	Contact Radiation of Hard Palate
+D9Y88ZZ	1	Hyperthermia of Hard Palate
+D9Y8FZZ	1	Plaque Radiation of Hard Palate
+D9Y97ZZ	1	Contact Radiation of Soft Palate
+D9Y98ZZ	1	Hyperthermia of Soft Palate
+D9Y9FZZ	1	Plaque Radiation of Soft Palate
+D9YB7ZZ	1	Contact Radiation of Larynx
+D9YB8ZZ	1	Hyperthermia of Larynx
+D9YBCZZ	1	Intraoperative Radiation Therapy (IORT) of Larynx
+D9YBFZZ	1	Plaque Radiation of Larynx
+D9YCCZZ	1	Intraoperative Radiation Therapy (IORT) of Pharynx
+D9YCFZZ	1	Plaque Radiation of Pharynx
+D9YD7ZZ	1	Contact Radiation of Nasopharynx
+D9YD8ZZ	1	Hyperthermia of Nasopharynx
+D9YDCZZ	1	Intraoperative Radiation Therapy (IORT) of Nasopharynx
+D9YDFZZ	1	Plaque Radiation of Nasopharynx
+D9YF7ZZ	1	Contact Radiation of Oropharynx
+D9YF8ZZ	1	Hyperthermia of Oropharynx
+DB0	0	Radiation Therapy, Respiratory System, Beam Radiation
+DB000ZZ	1	Beam Radiation of Trachea using Photons <1 MeV
+DB001ZZ	1	Beam Radiation of Trachea using Photons 1 - 10 MeV
+DB002ZZ	1	Beam Radiation of Trachea using Photons >10 MeV
+DB003Z0	1	Beam Radiation of Trachea using Electrons, Intraoperative
+DB003ZZ	1	Beam Radiation of Trachea using Electrons
+DB004ZZ	1	Beam Radiation of Trachea using Heavy Particles (Protons,Ions)
+DB005ZZ	1	Beam Radiation of Trachea using Neutrons
+DB006ZZ	1	Beam Radiation of Trachea using Neutron Capture
+DB010ZZ	1	Beam Radiation of Bronchus using Photons <1 MeV
+DB011ZZ	1	Beam Radiation of Bronchus using Photons 1 - 10 MeV
+DB012ZZ	1	Beam Radiation of Bronchus using Photons >10 MeV
+DB013Z0	1	Beam Radiation of Bronchus using Electrons, Intraoperative
+DB013ZZ	1	Beam Radiation of Bronchus using Electrons
+DB014ZZ	1	Beam Radiation of Bronchus using Heavy Particles (Protons,Ions)
+DB015ZZ	1	Beam Radiation of Bronchus using Neutrons
+DB016ZZ	1	Beam Radiation of Bronchus using Neutron Capture
+DB020ZZ	1	Beam Radiation of Lung using Photons <1 MeV
+DB021ZZ	1	Beam Radiation of Lung using Photons 1 - 10 MeV
+DB022ZZ	1	Beam Radiation of Lung using Photons >10 MeV
+DB023Z0	1	Beam Radiation of Lung using Electrons, Intraoperative
+DB023ZZ	1	Beam Radiation of Lung using Electrons
+DB024ZZ	1	Beam Radiation of Lung using Heavy Particles (Protons,Ions)
+DB025ZZ	1	Beam Radiation of Lung using Neutrons
+DB026ZZ	1	Beam Radiation of Lung using Neutron Capture
+DB050ZZ	1	Beam Radiation of Pleura using Photons <1 MeV
+DB051ZZ	1	Beam Radiation of Pleura using Photons 1 - 10 MeV
+DB052ZZ	1	Beam Radiation of Pleura using Photons >10 MeV
+DB053Z0	1	Beam Radiation of Pleura using Electrons, Intraoperative
+DB053ZZ	1	Beam Radiation of Pleura using Electrons
+DB054ZZ	1	Beam Radiation of Pleura using Heavy Particles (Protons,Ions)
+DB055ZZ	1	Beam Radiation of Pleura using Neutrons
+DB056ZZ	1	Beam Radiation of Pleura using Neutron Capture
+DB060ZZ	1	Beam Radiation of Mediastinum using Photons <1 MeV
+DB061ZZ	1	Beam Radiation of Mediastinum using Photons 1 - 10 MeV
+DB062ZZ	1	Beam Radiation of Mediastinum using Photons >10 MeV
+DB063Z0	1	Beam Radiation of Mediastinum using Electrons, Intraoperative
+DB063ZZ	1	Beam Radiation of Mediastinum using Electrons
+DB064ZZ	1	Beam Radiation of Mediastinum using Heavy Particles (Protons,Ions)
+DB065ZZ	1	Beam Radiation of Mediastinum using Neutrons
+DB066ZZ	1	Beam Radiation of Mediastinum using Neutron Capture
+DB070ZZ	1	Beam Radiation of Chest Wall using Photons <1 MeV
+DB071ZZ	1	Beam Radiation of Chest Wall using Photons 1 - 10 MeV
+DB072ZZ	1	Beam Radiation of Chest Wall using Photons >10 MeV
+DB073Z0	1	Beam Radiation of Chest Wall using Electrons, Intraoperative
+DB073ZZ	1	Beam Radiation of Chest Wall using Electrons
+DB074ZZ	1	Beam Radiation of Chest Wall using Heavy Particles (Protons,Ions)
+DB075ZZ	1	Beam Radiation of Chest Wall using Neutrons
+DB076ZZ	1	Beam Radiation of Chest Wall using Neutron Capture
+DB080ZZ	1	Beam Radiation of Diaphragm using Photons <1 MeV
+DB081ZZ	1	Beam Radiation of Diaphragm using Photons 1 - 10 MeV
+DB082ZZ	1	Beam Radiation of Diaphragm using Photons >10 MeV
+DB083Z0	1	Beam Radiation of Diaphragm using Electrons, Intraoperative
+DB083ZZ	1	Beam Radiation of Diaphragm using Electrons
+DB084ZZ	1	Beam Radiation of Diaphragm using Heavy Particles (Protons,Ions)
+DB085ZZ	1	Beam Radiation of Diaphragm using Neutrons
+DB086ZZ	1	Beam Radiation of Diaphragm using Neutron Capture
+DB1	0	Radiation Therapy, Respiratory System, Brachytherapy
+DB1097Z	1	High Dose Rate (HDR) Brachytherapy of Trachea using Cesium 137 (Cs-137)
+DB1098Z	1	High Dose Rate (HDR) Brachytherapy of Trachea using Iridium 192 (Ir-192)
+DB1099Z	1	High Dose Rate (HDR) Brachytherapy of Trachea using Iodine 125 (I-125)
+DB109BZ	1	High Dose Rate (HDR) Brachytherapy of Trachea using Palladium 103 (Pd-103)
+DB109CZ	1	High Dose Rate (HDR) Brachytherapy of Trachea using Californium 252 (Cf-252)
+DB109YZ	1	High Dose Rate (HDR) Brachytherapy of Trachea using Other Isotope
+DB10B6Z	1	Low Dose Rate (LDR) Brachytherapy of Trachea using Cesium 131 (Cs-131)
+DB10B7Z	1	Low Dose Rate (LDR) Brachytherapy of Trachea using Cesium 137 (Cs-137)
+DB10B8Z	1	Low Dose Rate (LDR) Brachytherapy of Trachea using Iridium 192 (Ir-192)
+DB10B9Z	1	Low Dose Rate (LDR) Brachytherapy of Trachea using Iodine 125 (I-125)
+DB10BB1	1	Low Dose Rate (LDR) Brachytherapy of Trachea using Palladium 103 (Pd-103), Unidirectional Source
+DB10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Trachea using Palladium 103 (Pd-103)
+DB10BCZ	1	Low Dose Rate (LDR) Brachytherapy of Trachea using Californium 252 (Cf-252)
+DB10BYZ	1	Low Dose Rate (LDR) Brachytherapy of Trachea using Other Isotope
+DB1197Z	1	High Dose Rate (HDR) Brachytherapy of Bronchus using Cesium 137 (Cs-137)
+DB1198Z	1	High Dose Rate (HDR) Brachytherapy of Bronchus using Iridium 192 (Ir-192)
+DB1199Z	1	High Dose Rate (HDR) Brachytherapy of Bronchus using Iodine 125 (I-125)
+DB119BZ	1	High Dose Rate (HDR) Brachytherapy of Bronchus using Palladium 103 (Pd-103)
+DB119CZ	1	High Dose Rate (HDR) Brachytherapy of Bronchus using Californium 252 (Cf-252)
+DB119YZ	1	High Dose Rate (HDR) Brachytherapy of Bronchus using Other Isotope
+DB11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Bronchus using Cesium 131 (Cs-131)
+DB11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Bronchus using Cesium 137 (Cs-137)
+DB11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Bronchus using Iridium 192 (Ir-192)
+DB11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Bronchus using Iodine 125 (I-125)
+DB11BB1	1	Low Dose Rate (LDR) Brachytherapy of Bronchus using Palladium 103 (Pd-103), Unidirectional Source
+DB11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Bronchus using Palladium 103 (Pd-103)
+DB11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Bronchus using Californium 252 (Cf-252)
+DB11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Bronchus using Other Isotope
+DB1297Z	1	High Dose Rate (HDR) Brachytherapy of Lung using Cesium 137 (Cs-137)
+DB1298Z	1	High Dose Rate (HDR) Brachytherapy of Lung using Iridium 192 (Ir-192)
+DB1299Z	1	High Dose Rate (HDR) Brachytherapy of Lung using Iodine 125 (I-125)
+DB129BZ	1	High Dose Rate (HDR) Brachytherapy of Lung using Palladium 103 (Pd-103)
+DB129CZ	1	High Dose Rate (HDR) Brachytherapy of Lung using Californium 252 (Cf-252)
+DB129YZ	1	High Dose Rate (HDR) Brachytherapy of Lung using Other Isotope
+DB12B6Z	1	Low Dose Rate (LDR) Brachytherapy of Lung using Cesium 131 (Cs-131)
+DB12B7Z	1	Low Dose Rate (LDR) Brachytherapy of Lung using Cesium 137 (Cs-137)
+DB12B8Z	1	Low Dose Rate (LDR) Brachytherapy of Lung using Iridium 192 (Ir-192)
+DB12B9Z	1	Low Dose Rate (LDR) Brachytherapy of Lung using Iodine 125 (I-125)
+DB12BB1	1	Low Dose Rate (LDR) Brachytherapy of Lung using Palladium 103 (Pd-103), Unidirectional Source
+DB12BBZ	1	Low Dose Rate (LDR) Brachytherapy of Lung using Palladium 103 (Pd-103)
+DB12BCZ	1	Low Dose Rate (LDR) Brachytherapy of Lung using Californium 252 (Cf-252)
+DB12BYZ	1	Low Dose Rate (LDR) Brachytherapy of Lung using Other Isotope
+DB1597Z	1	High Dose Rate (HDR) Brachytherapy of Pleura using Cesium 137 (Cs-137)
+DB1598Z	1	High Dose Rate (HDR) Brachytherapy of Pleura using Iridium 192 (Ir-192)
+DB1599Z	1	High Dose Rate (HDR) Brachytherapy of Pleura using Iodine 125 (I-125)
+DB159BZ	1	High Dose Rate (HDR) Brachytherapy of Pleura using Palladium 103 (Pd-103)
+DB159CZ	1	High Dose Rate (HDR) Brachytherapy of Pleura using Californium 252 (Cf-252)
+DB159YZ	1	High Dose Rate (HDR) Brachytherapy of Pleura using Other Isotope
+DB15B6Z	1	Low Dose Rate (LDR) Brachytherapy of Pleura using Cesium 131 (Cs-131)
+DB15B7Z	1	Low Dose Rate (LDR) Brachytherapy of Pleura using Cesium 137 (Cs-137)
+DB15B8Z	1	Low Dose Rate (LDR) Brachytherapy of Pleura using Iridium 192 (Ir-192)
+DB15B9Z	1	Low Dose Rate (LDR) Brachytherapy of Pleura using Iodine 125 (I-125)
+DB15BB1	1	Low Dose Rate (LDR) Brachytherapy of Pleura using Palladium 103 (Pd-103), Unidirectional Source
+DB15BBZ	1	Low Dose Rate (LDR) Brachytherapy of Pleura using Palladium 103 (Pd-103)
+DB15BCZ	1	Low Dose Rate (LDR) Brachytherapy of Pleura using Californium 252 (Cf-252)
+DB15BYZ	1	Low Dose Rate (LDR) Brachytherapy of Pleura using Other Isotope
+DB1697Z	1	High Dose Rate (HDR) Brachytherapy of Mediastinum using Cesium 137 (Cs-137)
+DB1698Z	1	High Dose Rate (HDR) Brachytherapy of Mediastinum using Iridium 192 (Ir-192)
+DB1699Z	1	High Dose Rate (HDR) Brachytherapy of Mediastinum using Iodine 125 (I-125)
+DB169BZ	1	High Dose Rate (HDR) Brachytherapy of Mediastinum using Palladium 103 (Pd-103)
+DB169CZ	1	High Dose Rate (HDR) Brachytherapy of Mediastinum using Californium 252 (Cf-252)
+DB169YZ	1	High Dose Rate (HDR) Brachytherapy of Mediastinum using Other Isotope
+DB16B6Z	1	Low Dose Rate (LDR) Brachytherapy of Mediastinum using Cesium 131 (Cs-131)
+DB16B7Z	1	Low Dose Rate (LDR) Brachytherapy of Mediastinum using Cesium 137 (Cs-137)
+DB16B8Z	1	Low Dose Rate (LDR) Brachytherapy of Mediastinum using Iridium 192 (Ir-192)
+DB16B9Z	1	Low Dose Rate (LDR) Brachytherapy of Mediastinum using Iodine 125 (I-125)
+DB16BB1	1	Low Dose Rate (LDR) Brachytherapy of Mediastinum using Palladium 103 (Pd-103), Unidirectional Source
+DB16BBZ	1	Low Dose Rate (LDR) Brachytherapy of Mediastinum using Palladium 103 (Pd-103)
+DB16BCZ	1	Low Dose Rate (LDR) Brachytherapy of Mediastinum using Californium 252 (Cf-252)
+DB16BYZ	1	Low Dose Rate (LDR) Brachytherapy of Mediastinum using Other Isotope
+DB1797Z	1	High Dose Rate (HDR) Brachytherapy of Chest Wall using Cesium 137 (Cs-137)
+DB1798Z	1	High Dose Rate (HDR) Brachytherapy of Chest Wall using Iridium 192 (Ir-192)
+DB1799Z	1	High Dose Rate (HDR) Brachytherapy of Chest Wall using Iodine 125 (I-125)
+DB179BZ	1	High Dose Rate (HDR) Brachytherapy of Chest Wall using Palladium 103 (Pd-103)
+DB179CZ	1	High Dose Rate (HDR) Brachytherapy of Chest Wall using Californium 252 (Cf-252)
+DB179YZ	1	High Dose Rate (HDR) Brachytherapy of Chest Wall using Other Isotope
+DB17B6Z	1	Low Dose Rate (LDR) Brachytherapy of Chest Wall using Cesium 131 (Cs-131)
+DB17B7Z	1	Low Dose Rate (LDR) Brachytherapy of Chest Wall using Cesium 137 (Cs-137)
+DB17B8Z	1	Low Dose Rate (LDR) Brachytherapy of Chest Wall using Iridium 192 (Ir-192)
+DB17B9Z	1	Low Dose Rate (LDR) Brachytherapy of Chest Wall using Iodine 125 (I-125)
+DB17BB1	1	Low Dose Rate (LDR) Brachytherapy of Chest Wall using Palladium 103 (Pd-103), Unidirectional Source
+DB17BBZ	1	Low Dose Rate (LDR) Brachytherapy of Chest Wall using Palladium 103 (Pd-103)
+DB17BCZ	1	Low Dose Rate (LDR) Brachytherapy of Chest Wall using Californium 252 (Cf-252)
+DB17BYZ	1	Low Dose Rate (LDR) Brachytherapy of Chest Wall using Other Isotope
+DB1897Z	1	High Dose Rate (HDR) Brachytherapy of Diaphragm using Cesium 137 (Cs-137)
+DB1898Z	1	High Dose Rate (HDR) Brachytherapy of Diaphragm using Iridium 192 (Ir-192)
+DB1899Z	1	High Dose Rate (HDR) Brachytherapy of Diaphragm using Iodine 125 (I-125)
+DB189BZ	1	High Dose Rate (HDR) Brachytherapy of Diaphragm using Palladium 103 (Pd-103)
+DB189CZ	1	High Dose Rate (HDR) Brachytherapy of Diaphragm using Californium 252 (Cf-252)
+DB189YZ	1	High Dose Rate (HDR) Brachytherapy of Diaphragm using Other Isotope
+DB18B6Z	1	Low Dose Rate (LDR) Brachytherapy of Diaphragm using Cesium 131 (Cs-131)
+DB18B7Z	1	Low Dose Rate (LDR) Brachytherapy of Diaphragm using Cesium 137 (Cs-137)
+DB18B8Z	1	Low Dose Rate (LDR) Brachytherapy of Diaphragm using Iridium 192 (Ir-192)
+DB18B9Z	1	Low Dose Rate (LDR) Brachytherapy of Diaphragm using Iodine 125 (I-125)
+DB18BB1	1	Low Dose Rate (LDR) Brachytherapy of Diaphragm using Palladium 103 (Pd-103), Unidirectional Source
+DB18BBZ	1	Low Dose Rate (LDR) Brachytherapy of Diaphragm using Palladium 103 (Pd-103)
+DB18BCZ	1	Low Dose Rate (LDR) Brachytherapy of Diaphragm using Californium 252 (Cf-252)
+DB18BYZ	1	Low Dose Rate (LDR) Brachytherapy of Diaphragm using Other Isotope
+DB2	0	Radiation Therapy, Respiratory System, Stereotactic Radiosurgery
+DB20DZZ	1	Stereotactic Other Photon Radiosurgery of Trachea
+DB20HZZ	1	Stereotactic Particulate Radiosurgery of Trachea
+DB20JZZ	1	Stereotactic Gamma Beam Radiosurgery of Trachea
+DB21DZZ	1	Stereotactic Other Photon Radiosurgery of Bronchus
+DB21HZZ	1	Stereotactic Particulate Radiosurgery of Bronchus
+DB21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Bronchus
+DB22DZZ	1	Stereotactic Other Photon Radiosurgery of Lung
+DB22HZZ	1	Stereotactic Particulate Radiosurgery of Lung
+DB22JZZ	1	Stereotactic Gamma Beam Radiosurgery of Lung
+DB25DZZ	1	Stereotactic Other Photon Radiosurgery of Pleura
+DB25HZZ	1	Stereotactic Particulate Radiosurgery of Pleura
+DB25JZZ	1	Stereotactic Gamma Beam Radiosurgery of Pleura
+DB26DZZ	1	Stereotactic Other Photon Radiosurgery of Mediastinum
+DB26HZZ	1	Stereotactic Particulate Radiosurgery of Mediastinum
+DB26JZZ	1	Stereotactic Gamma Beam Radiosurgery of Mediastinum
+DB27DZZ	1	Stereotactic Other Photon Radiosurgery of Chest Wall
+DB27HZZ	1	Stereotactic Particulate Radiosurgery of Chest Wall
+DB27JZZ	1	Stereotactic Gamma Beam Radiosurgery of Chest Wall
+DB28DZZ	1	Stereotactic Other Photon Radiosurgery of Diaphragm
+DB28HZZ	1	Stereotactic Particulate Radiosurgery of Diaphragm
+DB28JZZ	1	Stereotactic Gamma Beam Radiosurgery of Diaphragm
+DBY	0	Radiation Therapy, Respiratory System, Other Radiation
+DBY07ZZ	1	Contact Radiation of Trachea
+DBY08ZZ	1	Hyperthermia of Trachea
+DBY0FZZ	1	Plaque Radiation of Trachea
+DBY17ZZ	1	Contact Radiation of Bronchus
+DBY18ZZ	1	Hyperthermia of Bronchus
+DBY1FZZ	1	Plaque Radiation of Bronchus
+DBY27ZZ	1	Contact Radiation of Lung
+DBY28ZZ	1	Hyperthermia of Lung
+DBY2FZZ	1	Plaque Radiation of Lung
+DBY57ZZ	1	Contact Radiation of Pleura
+DBY58ZZ	1	Hyperthermia of Pleura
+DBY5FZZ	1	Plaque Radiation of Pleura
+DBY67ZZ	1	Contact Radiation of Mediastinum
+DBY68ZZ	1	Hyperthermia of Mediastinum
+DBY6FZZ	1	Plaque Radiation of Mediastinum
+DBY77ZZ	1	Contact Radiation of Chest Wall
+DBY78ZZ	1	Hyperthermia of Chest Wall
+DBY7FZZ	1	Plaque Radiation of Chest Wall
+DBY87ZZ	1	Contact Radiation of Diaphragm
+DBY88ZZ	1	Hyperthermia of Diaphragm
+DBY8FZZ	1	Plaque Radiation of Diaphragm
+DD0	0	Radiation Therapy, Gastrointestinal System, Beam Radiation
+DD000ZZ	1	Beam Radiation of Esophagus using Photons <1 MeV
+DD001ZZ	1	Beam Radiation of Esophagus using Photons 1 - 10 MeV
+DD002ZZ	1	Beam Radiation of Esophagus using Photons >10 MeV
+DD003Z0	1	Beam Radiation of Esophagus using Electrons, Intraoperative
+DD003ZZ	1	Beam Radiation of Esophagus using Electrons
+DD004ZZ	1	Beam Radiation of Esophagus using Heavy Particles (Protons,Ions)
+DD005ZZ	1	Beam Radiation of Esophagus using Neutrons
+DD006ZZ	1	Beam Radiation of Esophagus using Neutron Capture
+DD010ZZ	1	Beam Radiation of Stomach using Photons <1 MeV
+DD011ZZ	1	Beam Radiation of Stomach using Photons 1 - 10 MeV
+DD012ZZ	1	Beam Radiation of Stomach using Photons >10 MeV
+DD013Z0	1	Beam Radiation of Stomach using Electrons, Intraoperative
+DD013ZZ	1	Beam Radiation of Stomach using Electrons
+DD014ZZ	1	Beam Radiation of Stomach using Heavy Particles (Protons,Ions)
+DD015ZZ	1	Beam Radiation of Stomach using Neutrons
+DD016ZZ	1	Beam Radiation of Stomach using Neutron Capture
+DD020ZZ	1	Beam Radiation of Duodenum using Photons <1 MeV
+DD021ZZ	1	Beam Radiation of Duodenum using Photons 1 - 10 MeV
+DD022ZZ	1	Beam Radiation of Duodenum using Photons >10 MeV
+DD023Z0	1	Beam Radiation of Duodenum using Electrons, Intraoperative
+DD023ZZ	1	Beam Radiation of Duodenum using Electrons
+DD024ZZ	1	Beam Radiation of Duodenum using Heavy Particles (Protons,Ions)
+DD025ZZ	1	Beam Radiation of Duodenum using Neutrons
+DD026ZZ	1	Beam Radiation of Duodenum using Neutron Capture
+DD030ZZ	1	Beam Radiation of Jejunum using Photons <1 MeV
+DD031ZZ	1	Beam Radiation of Jejunum using Photons 1 - 10 MeV
+DD032ZZ	1	Beam Radiation of Jejunum using Photons >10 MeV
+DD033Z0	1	Beam Radiation of Jejunum using Electrons, Intraoperative
+DD033ZZ	1	Beam Radiation of Jejunum using Electrons
+DD034ZZ	1	Beam Radiation of Jejunum using Heavy Particles (Protons,Ions)
+DD035ZZ	1	Beam Radiation of Jejunum using Neutrons
+DD036ZZ	1	Beam Radiation of Jejunum using Neutron Capture
+DD040ZZ	1	Beam Radiation of Ileum using Photons <1 MeV
+DD041ZZ	1	Beam Radiation of Ileum using Photons 1 - 10 MeV
+DD042ZZ	1	Beam Radiation of Ileum using Photons >10 MeV
+DD043Z0	1	Beam Radiation of Ileum using Electrons, Intraoperative
+DD043ZZ	1	Beam Radiation of Ileum using Electrons
+DD044ZZ	1	Beam Radiation of Ileum using Heavy Particles (Protons,Ions)
+DD045ZZ	1	Beam Radiation of Ileum using Neutrons
+DD046ZZ	1	Beam Radiation of Ileum using Neutron Capture
+DD050ZZ	1	Beam Radiation of Colon using Photons <1 MeV
+DD051ZZ	1	Beam Radiation of Colon using Photons 1 - 10 MeV
+DD052ZZ	1	Beam Radiation of Colon using Photons >10 MeV
+DD053Z0	1	Beam Radiation of Colon using Electrons, Intraoperative
+DD053ZZ	1	Beam Radiation of Colon using Electrons
+DD054ZZ	1	Beam Radiation of Colon using Heavy Particles (Protons,Ions)
+DD055ZZ	1	Beam Radiation of Colon using Neutrons
+DD056ZZ	1	Beam Radiation of Colon using Neutron Capture
+DD070ZZ	1	Beam Radiation of Rectum using Photons <1 MeV
+DD071ZZ	1	Beam Radiation of Rectum using Photons 1 - 10 MeV
+DD072ZZ	1	Beam Radiation of Rectum using Photons >10 MeV
+DD073Z0	1	Beam Radiation of Rectum using Electrons, Intraoperative
+DD073ZZ	1	Beam Radiation of Rectum using Electrons
+DD074ZZ	1	Beam Radiation of Rectum using Heavy Particles (Protons,Ions)
+DD075ZZ	1	Beam Radiation of Rectum using Neutrons
+DD076ZZ	1	Beam Radiation of Rectum using Neutron Capture
+DD1	0	Radiation Therapy, Gastrointestinal System, Brachytherapy
+DD1097Z	1	High Dose Rate (HDR) Brachytherapy of Esophagus using Cesium 137 (Cs-137)
+DD1098Z	1	High Dose Rate (HDR) Brachytherapy of Esophagus using Iridium 192 (Ir-192)
+DD1099Z	1	High Dose Rate (HDR) Brachytherapy of Esophagus using Iodine 125 (I-125)
+DD109BZ	1	High Dose Rate (HDR) Brachytherapy of Esophagus using Palladium 103 (Pd-103)
+DD109CZ	1	High Dose Rate (HDR) Brachytherapy of Esophagus using Californium 252 (Cf-252)
+DD109YZ	1	High Dose Rate (HDR) Brachytherapy of Esophagus using Other Isotope
+DD10B6Z	1	Low Dose Rate (LDR) Brachytherapy of Esophagus using Cesium 131 (Cs-131)
+DD10B7Z	1	Low Dose Rate (LDR) Brachytherapy of Esophagus using Cesium 137 (Cs-137)
+DD10B8Z	1	Low Dose Rate (LDR) Brachytherapy of Esophagus using Iridium 192 (Ir-192)
+DD10B9Z	1	Low Dose Rate (LDR) Brachytherapy of Esophagus using Iodine 125 (I-125)
+DD10BB1	1	Low Dose Rate (LDR) Brachytherapy of Esophagus using Palladium 103 (Pd-103), Unidirectional Source
+DD10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Esophagus using Palladium 103 (Pd-103)
+DD10BCZ	1	Low Dose Rate (LDR) Brachytherapy of Esophagus using Californium 252 (Cf-252)
+DD10BYZ	1	Low Dose Rate (LDR) Brachytherapy of Esophagus using Other Isotope
+DD1197Z	1	High Dose Rate (HDR) Brachytherapy of Stomach using Cesium 137 (Cs-137)
+DD1198Z	1	High Dose Rate (HDR) Brachytherapy of Stomach using Iridium 192 (Ir-192)
+DD1199Z	1	High Dose Rate (HDR) Brachytherapy of Stomach using Iodine 125 (I-125)
+DD119BZ	1	High Dose Rate (HDR) Brachytherapy of Stomach using Palladium 103 (Pd-103)
+DD119CZ	1	High Dose Rate (HDR) Brachytherapy of Stomach using Californium 252 (Cf-252)
+DD119YZ	1	High Dose Rate (HDR) Brachytherapy of Stomach using Other Isotope
+DD11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Stomach using Cesium 131 (Cs-131)
+DD11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Stomach using Cesium 137 (Cs-137)
+DD11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Stomach using Iridium 192 (Ir-192)
+DD11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Stomach using Iodine 125 (I-125)
+DD11BB1	1	Low Dose Rate (LDR) Brachytherapy of Stomach using Palladium 103 (Pd-103), Unidirectional Source
+DD11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Stomach using Palladium 103 (Pd-103)
+DD11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Stomach using Californium 252 (Cf-252)
+DD11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Stomach using Other Isotope
+DD1297Z	1	High Dose Rate (HDR) Brachytherapy of Duodenum using Cesium 137 (Cs-137)
+DD1298Z	1	High Dose Rate (HDR) Brachytherapy of Duodenum using Iridium 192 (Ir-192)
+DD1299Z	1	High Dose Rate (HDR) Brachytherapy of Duodenum using Iodine 125 (I-125)
+DD129BZ	1	High Dose Rate (HDR) Brachytherapy of Duodenum using Palladium 103 (Pd-103)
+DD129CZ	1	High Dose Rate (HDR) Brachytherapy of Duodenum using Californium 252 (Cf-252)
+DD129YZ	1	High Dose Rate (HDR) Brachytherapy of Duodenum using Other Isotope
+DD12B6Z	1	Low Dose Rate (LDR) Brachytherapy of Duodenum using Cesium 131 (Cs-131)
+DD12B7Z	1	Low Dose Rate (LDR) Brachytherapy of Duodenum using Cesium 137 (Cs-137)
+DD12B8Z	1	Low Dose Rate (LDR) Brachytherapy of Duodenum using Iridium 192 (Ir-192)
+DD12B9Z	1	Low Dose Rate (LDR) Brachytherapy of Duodenum using Iodine 125 (I-125)
+DD12BB1	1	Low Dose Rate (LDR) Brachytherapy of Duodenum using Palladium 103 (Pd-103), Unidirectional Source
+DD12BBZ	1	Low Dose Rate (LDR) Brachytherapy of Duodenum using Palladium 103 (Pd-103)
+DD12BCZ	1	Low Dose Rate (LDR) Brachytherapy of Duodenum using Californium 252 (Cf-252)
+DD12BYZ	1	Low Dose Rate (LDR) Brachytherapy of Duodenum using Other Isotope
+DD1397Z	1	High Dose Rate (HDR) Brachytherapy of Jejunum using Cesium 137 (Cs-137)
+DD1398Z	1	High Dose Rate (HDR) Brachytherapy of Jejunum using Iridium 192 (Ir-192)
+DD1399Z	1	High Dose Rate (HDR) Brachytherapy of Jejunum using Iodine 125 (I-125)
+DD139BZ	1	High Dose Rate (HDR) Brachytherapy of Jejunum using Palladium 103 (Pd-103)
+DD139CZ	1	High Dose Rate (HDR) Brachytherapy of Jejunum using Californium 252 (Cf-252)
+DD139YZ	1	High Dose Rate (HDR) Brachytherapy of Jejunum using Other Isotope
+DD13B6Z	1	Low Dose Rate (LDR) Brachytherapy of Jejunum using Cesium 131 (Cs-131)
+DD13B7Z	1	Low Dose Rate (LDR) Brachytherapy of Jejunum using Cesium 137 (Cs-137)
+DD13B8Z	1	Low Dose Rate (LDR) Brachytherapy of Jejunum using Iridium 192 (Ir-192)
+DD13B9Z	1	Low Dose Rate (LDR) Brachytherapy of Jejunum using Iodine 125 (I-125)
+DD13BB1	1	Low Dose Rate (LDR) Brachytherapy of Jejunum using Palladium 103 (Pd-103), Unidirectional Source
+DD13BBZ	1	Low Dose Rate (LDR) Brachytherapy of Jejunum using Palladium 103 (Pd-103)
+DD13BCZ	1	Low Dose Rate (LDR) Brachytherapy of Jejunum using Californium 252 (Cf-252)
+DD13BYZ	1	Low Dose Rate (LDR) Brachytherapy of Jejunum using Other Isotope
+DD1497Z	1	High Dose Rate (HDR) Brachytherapy of Ileum using Cesium 137 (Cs-137)
+DD1498Z	1	High Dose Rate (HDR) Brachytherapy of Ileum using Iridium 192 (Ir-192)
+DD1499Z	1	High Dose Rate (HDR) Brachytherapy of Ileum using Iodine 125 (I-125)
+DD149BZ	1	High Dose Rate (HDR) Brachytherapy of Ileum using Palladium 103 (Pd-103)
+DD149CZ	1	High Dose Rate (HDR) Brachytherapy of Ileum using Californium 252 (Cf-252)
+DD149YZ	1	High Dose Rate (HDR) Brachytherapy of Ileum using Other Isotope
+DD14B6Z	1	Low Dose Rate (LDR) Brachytherapy of Ileum using Cesium 131 (Cs-131)
+DD14B7Z	1	Low Dose Rate (LDR) Brachytherapy of Ileum using Cesium 137 (Cs-137)
+DD14B8Z	1	Low Dose Rate (LDR) Brachytherapy of Ileum using Iridium 192 (Ir-192)
+DD14B9Z	1	Low Dose Rate (LDR) Brachytherapy of Ileum using Iodine 125 (I-125)
+DD14BB1	1	Low Dose Rate (LDR) Brachytherapy of Ileum using Palladium 103 (Pd-103), Unidirectional Source
+DD14BBZ	1	Low Dose Rate (LDR) Brachytherapy of Ileum using Palladium 103 (Pd-103)
+DD14BCZ	1	Low Dose Rate (LDR) Brachytherapy of Ileum using Californium 252 (Cf-252)
+DD14BYZ	1	Low Dose Rate (LDR) Brachytherapy of Ileum using Other Isotope
+DD1597Z	1	High Dose Rate (HDR) Brachytherapy of Colon using Cesium 137 (Cs-137)
+DD1598Z	1	High Dose Rate (HDR) Brachytherapy of Colon using Iridium 192 (Ir-192)
+DD1599Z	1	High Dose Rate (HDR) Brachytherapy of Colon using Iodine 125 (I-125)
+DD159BZ	1	High Dose Rate (HDR) Brachytherapy of Colon using Palladium 103 (Pd-103)
+DD159CZ	1	High Dose Rate (HDR) Brachytherapy of Colon using Californium 252 (Cf-252)
+DD159YZ	1	High Dose Rate (HDR) Brachytherapy of Colon using Other Isotope
+DD15B6Z	1	Low Dose Rate (LDR) Brachytherapy of Colon using Cesium 131 (Cs-131)
+DD15B7Z	1	Low Dose Rate (LDR) Brachytherapy of Colon using Cesium 137 (Cs-137)
+DD15B8Z	1	Low Dose Rate (LDR) Brachytherapy of Colon using Iridium 192 (Ir-192)
+DD15B9Z	1	Low Dose Rate (LDR) Brachytherapy of Colon using Iodine 125 (I-125)
+DD15BB1	1	Low Dose Rate (LDR) Brachytherapy of Colon using Palladium 103 (Pd-103), Unidirectional Source
+DD15BBZ	1	Low Dose Rate (LDR) Brachytherapy of Colon using Palladium 103 (Pd-103)
+DD15BCZ	1	Low Dose Rate (LDR) Brachytherapy of Colon using Californium 252 (Cf-252)
+DD15BYZ	1	Low Dose Rate (LDR) Brachytherapy of Colon using Other Isotope
+DD1797Z	1	High Dose Rate (HDR) Brachytherapy of Rectum using Cesium 137 (Cs-137)
+DD1798Z	1	High Dose Rate (HDR) Brachytherapy of Rectum using Iridium 192 (Ir-192)
+DD1799Z	1	High Dose Rate (HDR) Brachytherapy of Rectum using Iodine 125 (I-125)
+DD179BZ	1	High Dose Rate (HDR) Brachytherapy of Rectum using Palladium 103 (Pd-103)
+DD179CZ	1	High Dose Rate (HDR) Brachytherapy of Rectum using Californium 252 (Cf-252)
+DD179YZ	1	High Dose Rate (HDR) Brachytherapy of Rectum using Other Isotope
+DD17B6Z	1	Low Dose Rate (LDR) Brachytherapy of Rectum using Cesium 131 (Cs-131)
+DD17B7Z	1	Low Dose Rate (LDR) Brachytherapy of Rectum using Cesium 137 (Cs-137)
+DD17B8Z	1	Low Dose Rate (LDR) Brachytherapy of Rectum using Iridium 192 (Ir-192)
+DD17B9Z	1	Low Dose Rate (LDR) Brachytherapy of Rectum using Iodine 125 (I-125)
+DD17BB1	1	Low Dose Rate (LDR) Brachytherapy of Rectum using Palladium 103 (Pd-103), Unidirectional Source
+DD17BBZ	1	Low Dose Rate (LDR) Brachytherapy of Rectum using Palladium 103 (Pd-103)
+DD17BCZ	1	Low Dose Rate (LDR) Brachytherapy of Rectum using Californium 252 (Cf-252)
+DD17BYZ	1	Low Dose Rate (LDR) Brachytherapy of Rectum using Other Isotope
+DD2	0	Radiation Therapy, Gastrointestinal System, Stereotactic Radiosurgery
+DD20DZZ	1	Stereotactic Other Photon Radiosurgery of Esophagus
+DD20HZZ	1	Stereotactic Particulate Radiosurgery of Esophagus
+DD20JZZ	1	Stereotactic Gamma Beam Radiosurgery of Esophagus
+DD21DZZ	1	Stereotactic Other Photon Radiosurgery of Stomach
+DD21HZZ	1	Stereotactic Particulate Radiosurgery of Stomach
+DD21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Stomach
+DD22DZZ	1	Stereotactic Other Photon Radiosurgery of Duodenum
+DD22HZZ	1	Stereotactic Particulate Radiosurgery of Duodenum
+DD22JZZ	1	Stereotactic Gamma Beam Radiosurgery of Duodenum
+DD23DZZ	1	Stereotactic Other Photon Radiosurgery of Jejunum
+DD23HZZ	1	Stereotactic Particulate Radiosurgery of Jejunum
+DD23JZZ	1	Stereotactic Gamma Beam Radiosurgery of Jejunum
+DD24DZZ	1	Stereotactic Other Photon Radiosurgery of Ileum
+DD24HZZ	1	Stereotactic Particulate Radiosurgery of Ileum
+DD24JZZ	1	Stereotactic Gamma Beam Radiosurgery of Ileum
+DD25DZZ	1	Stereotactic Other Photon Radiosurgery of Colon
+DD25HZZ	1	Stereotactic Particulate Radiosurgery of Colon
+DD25JZZ	1	Stereotactic Gamma Beam Radiosurgery of Colon
+DD27DZZ	1	Stereotactic Other Photon Radiosurgery of Rectum
+DD27HZZ	1	Stereotactic Particulate Radiosurgery of Rectum
+DD27JZZ	1	Stereotactic Gamma Beam Radiosurgery of Rectum
+DDY	0	Radiation Therapy, Gastrointestinal System, Other Radiation
+DDY07ZZ	1	Contact Radiation of Esophagus
+DDY08ZZ	1	Hyperthermia of Esophagus
+DDY0FZZ	1	Plaque Radiation of Esophagus
+DDY17ZZ	1	Contact Radiation of Stomach
+DDY18ZZ	1	Hyperthermia of Stomach
+DDY1CZZ	1	Intraoperative Radiation Therapy (IORT) of Stomach
+DDY1FZZ	1	Plaque Radiation of Stomach
+DDY27ZZ	1	Contact Radiation of Duodenum
+DDY28ZZ	1	Hyperthermia of Duodenum
+DDY2CZZ	1	Intraoperative Radiation Therapy (IORT) of Duodenum
+DDY2FZZ	1	Plaque Radiation of Duodenum
+DDY37ZZ	1	Contact Radiation of Jejunum
+DDY38ZZ	1	Hyperthermia of Jejunum
+DDY3CZZ	1	Intraoperative Radiation Therapy (IORT) of Jejunum
+DDY3FZZ	1	Plaque Radiation of Jejunum
+DDY47ZZ	1	Contact Radiation of Ileum
+DDY48ZZ	1	Hyperthermia of Ileum
+DDY4CZZ	1	Intraoperative Radiation Therapy (IORT) of Ileum
+DDY4FZZ	1	Plaque Radiation of Ileum
+DDY57ZZ	1	Contact Radiation of Colon
+DDY58ZZ	1	Hyperthermia of Colon
+DDY5CZZ	1	Intraoperative Radiation Therapy (IORT) of Colon
+DDY5FZZ	1	Plaque Radiation of Colon
+DDY77ZZ	1	Contact Radiation of Rectum
+DDY78ZZ	1	Hyperthermia of Rectum
+DDY7CZZ	1	Intraoperative Radiation Therapy (IORT) of Rectum
+DDY7FZZ	1	Plaque Radiation of Rectum
+DDY8CZZ	1	Intraoperative Radiation Therapy (IORT) of Anus
+DDY8FZZ	1	Plaque Radiation of Anus
+DF0	0	Radiation Therapy, Hepatobiliary System and Pancreas, Beam Radiation
+DF000ZZ	1	Beam Radiation of Liver using Photons <1 MeV
+DF001ZZ	1	Beam Radiation of Liver using Photons 1 - 10 MeV
+DF002ZZ	1	Beam Radiation of Liver using Photons >10 MeV
+DF003Z0	1	Beam Radiation of Liver using Electrons, Intraoperative
+DF003ZZ	1	Beam Radiation of Liver using Electrons
+DF004ZZ	1	Beam Radiation of Liver using Heavy Particles (Protons,Ions)
+DF005ZZ	1	Beam Radiation of Liver using Neutrons
+DF006ZZ	1	Beam Radiation of Liver using Neutron Capture
+DF010ZZ	1	Beam Radiation of Gallbladder using Photons <1 MeV
+DF011ZZ	1	Beam Radiation of Gallbladder using Photons 1 - 10 MeV
+DF012ZZ	1	Beam Radiation of Gallbladder using Photons >10 MeV
+DF013Z0	1	Beam Radiation of Gallbladder using Electrons, Intraoperative
+DF013ZZ	1	Beam Radiation of Gallbladder using Electrons
+DF014ZZ	1	Beam Radiation of Gallbladder using Heavy Particles (Protons,Ions)
+DF015ZZ	1	Beam Radiation of Gallbladder using Neutrons
+DF016ZZ	1	Beam Radiation of Gallbladder using Neutron Capture
+DF020ZZ	1	Beam Radiation of Bile Ducts using Photons <1 MeV
+DF021ZZ	1	Beam Radiation of Bile Ducts using Photons 1 - 10 MeV
+DF022ZZ	1	Beam Radiation of Bile Ducts using Photons >10 MeV
+DF023Z0	1	Beam Radiation of Bile Ducts using Electrons, Intraoperative
+DF023ZZ	1	Beam Radiation of Bile Ducts using Electrons
+DF024ZZ	1	Beam Radiation of Bile Ducts using Heavy Particles (Protons,Ions)
+DF025ZZ	1	Beam Radiation of Bile Ducts using Neutrons
+DF026ZZ	1	Beam Radiation of Bile Ducts using Neutron Capture
+DF030ZZ	1	Beam Radiation of Pancreas using Photons <1 MeV
+DF031ZZ	1	Beam Radiation of Pancreas using Photons 1 - 10 MeV
+DF032ZZ	1	Beam Radiation of Pancreas using Photons >10 MeV
+DF033Z0	1	Beam Radiation of Pancreas using Electrons, Intraoperative
+DF033ZZ	1	Beam Radiation of Pancreas using Electrons
+DF034ZZ	1	Beam Radiation of Pancreas using Heavy Particles (Protons,Ions)
+DF035ZZ	1	Beam Radiation of Pancreas using Neutrons
+DF036ZZ	1	Beam Radiation of Pancreas using Neutron Capture
+DF1	0	Radiation Therapy, Hepatobiliary System and Pancreas, Brachytherapy
+DF1097Z	1	High Dose Rate (HDR) Brachytherapy of Liver using Cesium 137 (Cs-137)
+DF1098Z	1	High Dose Rate (HDR) Brachytherapy of Liver using Iridium 192 (Ir-192)
+DF1099Z	1	High Dose Rate (HDR) Brachytherapy of Liver using Iodine 125 (I-125)
+DF109BZ	1	High Dose Rate (HDR) Brachytherapy of Liver using Palladium 103 (Pd-103)
+DF109CZ	1	High Dose Rate (HDR) Brachytherapy of Liver using Californium 252 (Cf-252)
+DF109YZ	1	High Dose Rate (HDR) Brachytherapy of Liver using Other Isotope
+DF10B6Z	1	Low Dose Rate (LDR) Brachytherapy of Liver using Cesium 131 (Cs-131)
+DF10B7Z	1	Low Dose Rate (LDR) Brachytherapy of Liver using Cesium 137 (Cs-137)
+DF10B8Z	1	Low Dose Rate (LDR) Brachytherapy of Liver using Iridium 192 (Ir-192)
+DF10B9Z	1	Low Dose Rate (LDR) Brachytherapy of Liver using Iodine 125 (I-125)
+DF10BB1	1	Low Dose Rate (LDR) Brachytherapy of Liver using Palladium 103 (Pd-103), Unidirectional Source
+DF10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Liver using Palladium 103 (Pd-103)
+DF10BCZ	1	Low Dose Rate (LDR) Brachytherapy of Liver using Californium 252 (Cf-252)
+DF10BYZ	1	Low Dose Rate (LDR) Brachytherapy of Liver using Other Isotope
+DF1197Z	1	High Dose Rate (HDR) Brachytherapy of Gallbladder using Cesium 137 (Cs-137)
+DF1198Z	1	High Dose Rate (HDR) Brachytherapy of Gallbladder using Iridium 192 (Ir-192)
+DF1199Z	1	High Dose Rate (HDR) Brachytherapy of Gallbladder using Iodine 125 (I-125)
+DF119BZ	1	High Dose Rate (HDR) Brachytherapy of Gallbladder using Palladium 103 (Pd-103)
+DF119CZ	1	High Dose Rate (HDR) Brachytherapy of Gallbladder using Californium 252 (Cf-252)
+DF119YZ	1	High Dose Rate (HDR) Brachytherapy of Gallbladder using Other Isotope
+DF11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Gallbladder using Cesium 131 (Cs-131)
+DF11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Gallbladder using Cesium 137 (Cs-137)
+DF11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Gallbladder using Iridium 192 (Ir-192)
+DF11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Gallbladder using Iodine 125 (I-125)
+DF11BB1	1	Low Dose Rate (LDR) Brachytherapy of Gallbladder using Palladium 103 (Pd-103), Unidirectional Source
+DF11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Gallbladder using Palladium 103 (Pd-103)
+DF11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Gallbladder using Californium 252 (Cf-252)
+DF11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Gallbladder using Other Isotope
+DF1297Z	1	High Dose Rate (HDR) Brachytherapy of Bile Ducts using Cesium 137 (Cs-137)
+DF1298Z	1	High Dose Rate (HDR) Brachytherapy of Bile Ducts using Iridium 192 (Ir-192)
+DF1299Z	1	High Dose Rate (HDR) Brachytherapy of Bile Ducts using Iodine 125 (I-125)
+DF129BZ	1	High Dose Rate (HDR) Brachytherapy of Bile Ducts using Palladium 103 (Pd-103)
+DF129CZ	1	High Dose Rate (HDR) Brachytherapy of Bile Ducts using Californium 252 (Cf-252)
+DF129YZ	1	High Dose Rate (HDR) Brachytherapy of Bile Ducts using Other Isotope
+DF12B6Z	1	Low Dose Rate (LDR) Brachytherapy of Bile Ducts using Cesium 131 (Cs-131)
+DF12B7Z	1	Low Dose Rate (LDR) Brachytherapy of Bile Ducts using Cesium 137 (Cs-137)
+DF12B8Z	1	Low Dose Rate (LDR) Brachytherapy of Bile Ducts using Iridium 192 (Ir-192)
+DF12B9Z	1	Low Dose Rate (LDR) Brachytherapy of Bile Ducts using Iodine 125 (I-125)
+DF12BB1	1	Low Dose Rate (LDR) Brachytherapy of Bile Ducts using Palladium 103 (Pd-103), Unidirectional Source
+DF12BBZ	1	Low Dose Rate (LDR) Brachytherapy of Bile Ducts using Palladium 103 (Pd-103)
+DF12BCZ	1	Low Dose Rate (LDR) Brachytherapy of Bile Ducts using Californium 252 (Cf-252)
+DF12BYZ	1	Low Dose Rate (LDR) Brachytherapy of Bile Ducts using Other Isotope
+DF1397Z	1	High Dose Rate (HDR) Brachytherapy of Pancreas using Cesium 137 (Cs-137)
+DF1398Z	1	High Dose Rate (HDR) Brachytherapy of Pancreas using Iridium 192 (Ir-192)
+DF1399Z	1	High Dose Rate (HDR) Brachytherapy of Pancreas using Iodine 125 (I-125)
+DF139BZ	1	High Dose Rate (HDR) Brachytherapy of Pancreas using Palladium 103 (Pd-103)
+DF139CZ	1	High Dose Rate (HDR) Brachytherapy of Pancreas using Californium 252 (Cf-252)
+DF139YZ	1	High Dose Rate (HDR) Brachytherapy of Pancreas using Other Isotope
+DF13B6Z	1	Low Dose Rate (LDR) Brachytherapy of Pancreas using Cesium 131 (Cs-131)
+DF13B7Z	1	Low Dose Rate (LDR) Brachytherapy of Pancreas using Cesium 137 (Cs-137)
+DF13B8Z	1	Low Dose Rate (LDR) Brachytherapy of Pancreas using Iridium 192 (Ir-192)
+DF13B9Z	1	Low Dose Rate (LDR) Brachytherapy of Pancreas using Iodine 125 (I-125)
+DF13BB1	1	Low Dose Rate (LDR) Brachytherapy of Pancreas using Palladium 103 (Pd-103), Unidirectional Source
+DF13BBZ	1	Low Dose Rate (LDR) Brachytherapy of Pancreas using Palladium 103 (Pd-103)
+DF13BCZ	1	Low Dose Rate (LDR) Brachytherapy of Pancreas using Californium 252 (Cf-252)
+DF13BYZ	1	Low Dose Rate (LDR) Brachytherapy of Pancreas using Other Isotope
+DF2	0	Radiation Therapy, Hepatobiliary System and Pancreas, Stereotactic Radiosurgery
+DF20DZZ	1	Stereotactic Other Photon Radiosurgery of Liver
+DF20HZZ	1	Stereotactic Particulate Radiosurgery of Liver
+DF20JZZ	1	Stereotactic Gamma Beam Radiosurgery of Liver
+DF21DZZ	1	Stereotactic Other Photon Radiosurgery of Gallbladder
+DF21HZZ	1	Stereotactic Particulate Radiosurgery of Gallbladder
+DF21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Gallbladder
+DF22DZZ	1	Stereotactic Other Photon Radiosurgery of Bile Ducts
+DF22HZZ	1	Stereotactic Particulate Radiosurgery of Bile Ducts
+DF22JZZ	1	Stereotactic Gamma Beam Radiosurgery of Bile Ducts
+DF23DZZ	1	Stereotactic Other Photon Radiosurgery of Pancreas
+DF23HZZ	1	Stereotactic Particulate Radiosurgery of Pancreas
+DF23JZZ	1	Stereotactic Gamma Beam Radiosurgery of Pancreas
+DFY	0	Radiation Therapy, Hepatobiliary System and Pancreas, Other Radiation
+DFY07ZZ	1	Contact Radiation of Liver
+DFY08ZZ	1	Hyperthermia of Liver
+DFY0CZZ	1	Intraoperative Radiation Therapy (IORT) of Liver
+DFY0FZZ	1	Plaque Radiation of Liver
+DFY17ZZ	1	Contact Radiation of Gallbladder
+DFY18ZZ	1	Hyperthermia of Gallbladder
+DFY1CZZ	1	Intraoperative Radiation Therapy (IORT) of Gallbladder
+DFY1FZZ	1	Plaque Radiation of Gallbladder
+DFY27ZZ	1	Contact Radiation of Bile Ducts
+DFY28ZZ	1	Hyperthermia of Bile Ducts
+DFY2CZZ	1	Intraoperative Radiation Therapy (IORT) of Bile Ducts
+DFY2FZZ	1	Plaque Radiation of Bile Ducts
+DFY37ZZ	1	Contact Radiation of Pancreas
+DFY38ZZ	1	Hyperthermia of Pancreas
+DFY3CZZ	1	Intraoperative Radiation Therapy (IORT) of Pancreas
+DFY3FZZ	1	Plaque Radiation of Pancreas
+DG0	0	Radiation Therapy, Endocrine System, Beam Radiation
+DG000ZZ	1	Beam Radiation of Pituitary Gland using Photons <1 MeV
+DG001ZZ	1	Beam Radiation of Pituitary Gland using Photons 1 - 10 MeV
+DG002ZZ	1	Beam Radiation of Pituitary Gland using Photons >10 MeV
+DG003Z0	1	Beam Radiation of Pituitary Gland using Electrons, Intraoperative
+DG003ZZ	1	Beam Radiation of Pituitary Gland using Electrons
+DG005ZZ	1	Beam Radiation of Pituitary Gland using Neutrons
+DG006ZZ	1	Beam Radiation of Pituitary Gland using Neutron Capture
+DG010ZZ	1	Beam Radiation of Pineal Body using Photons <1 MeV
+DG011ZZ	1	Beam Radiation of Pineal Body using Photons 1 - 10 MeV
+DG012ZZ	1	Beam Radiation of Pineal Body using Photons >10 MeV
+DG013Z0	1	Beam Radiation of Pineal Body using Electrons, Intraoperative
+DG013ZZ	1	Beam Radiation of Pineal Body using Electrons
+DG015ZZ	1	Beam Radiation of Pineal Body using Neutrons
+DG016ZZ	1	Beam Radiation of Pineal Body using Neutron Capture
+DG020ZZ	1	Beam Radiation of Adrenal Glands using Photons <1 MeV
+DG021ZZ	1	Beam Radiation of Adrenal Glands using Photons 1 - 10 MeV
+DG022ZZ	1	Beam Radiation of Adrenal Glands using Photons >10 MeV
+DG023Z0	1	Beam Radiation of Adrenal Glands using Electrons, Intraoperative
+DG023ZZ	1	Beam Radiation of Adrenal Glands using Electrons
+DG025ZZ	1	Beam Radiation of Adrenal Glands using Neutrons
+DG026ZZ	1	Beam Radiation of Adrenal Glands using Neutron Capture
+DG040ZZ	1	Beam Radiation of Parathyroid Glands using Photons <1 MeV
+DG041ZZ	1	Beam Radiation of Parathyroid Glands using Photons 1 - 10 MeV
+DG042ZZ	1	Beam Radiation of Parathyroid Glands using Photons >10 MeV
+DG043Z0	1	Beam Radiation of Parathyroid Glands using Electrons, Intraoperative
+DG043ZZ	1	Beam Radiation of Parathyroid Glands using Electrons
+DG045ZZ	1	Beam Radiation of Parathyroid Glands using Neutrons
+DG046ZZ	1	Beam Radiation of Parathyroid Glands using Neutron Capture
+DG050ZZ	1	Beam Radiation of Thyroid using Photons <1 MeV
+DG051ZZ	1	Beam Radiation of Thyroid using Photons 1 - 10 MeV
+DG052ZZ	1	Beam Radiation of Thyroid using Photons >10 MeV
+DG053Z0	1	Beam Radiation of Thyroid using Electrons, Intraoperative
+DG053ZZ	1	Beam Radiation of Thyroid using Electrons
+DG055ZZ	1	Beam Radiation of Thyroid using Neutrons
+DG056ZZ	1	Beam Radiation of Thyroid using Neutron Capture
+DG1	0	Radiation Therapy, Endocrine System, Brachytherapy
+DG1097Z	1	High Dose Rate (HDR) Brachytherapy of Pituitary Gland using Cesium 137 (Cs-137)
+DG1098Z	1	High Dose Rate (HDR) Brachytherapy of Pituitary Gland using Iridium 192 (Ir-192)
+DG1099Z	1	High Dose Rate (HDR) Brachytherapy of Pituitary Gland using Iodine 125 (I-125)
+DG109BZ	1	High Dose Rate (HDR) Brachytherapy of Pituitary Gland using Palladium 103 (Pd-103)
+DG109CZ	1	High Dose Rate (HDR) Brachytherapy of Pituitary Gland using Californium 252 (Cf-252)
+DG109YZ	1	High Dose Rate (HDR) Brachytherapy of Pituitary Gland using Other Isotope
+DG10B6Z	1	Low Dose Rate (LDR) Brachytherapy of Pituitary Gland using Cesium 131 (Cs-131)
+DG10B7Z	1	Low Dose Rate (LDR) Brachytherapy of Pituitary Gland using Cesium 137 (Cs-137)
+DG10B8Z	1	Low Dose Rate (LDR) Brachytherapy of Pituitary Gland using Iridium 192 (Ir-192)
+DG10B9Z	1	Low Dose Rate (LDR) Brachytherapy of Pituitary Gland using Iodine 125 (I-125)
+DG10BB1	1	Low Dose Rate (LDR) Brachytherapy of Pituitary Gland using Palladium 103 (Pd-103), Unidirectional Source
+DG10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Pituitary Gland using Palladium 103 (Pd-103)
+DG10BCZ	1	Low Dose Rate (LDR) Brachytherapy of Pituitary Gland using Californium 252 (Cf-252)
+DG10BYZ	1	Low Dose Rate (LDR) Brachytherapy of Pituitary Gland using Other Isotope
+DG1197Z	1	High Dose Rate (HDR) Brachytherapy of Pineal Body using Cesium 137 (Cs-137)
+DG1198Z	1	High Dose Rate (HDR) Brachytherapy of Pineal Body using Iridium 192 (Ir-192)
+DG1199Z	1	High Dose Rate (HDR) Brachytherapy of Pineal Body using Iodine 125 (I-125)
+DG119BZ	1	High Dose Rate (HDR) Brachytherapy of Pineal Body using Palladium 103 (Pd-103)
+DG119CZ	1	High Dose Rate (HDR) Brachytherapy of Pineal Body using Californium 252 (Cf-252)
+DG119YZ	1	High Dose Rate (HDR) Brachytherapy of Pineal Body using Other Isotope
+DG11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Pineal Body using Cesium 131 (Cs-131)
+DG11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Pineal Body using Cesium 137 (Cs-137)
+DG11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Pineal Body using Iridium 192 (Ir-192)
+DG11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Pineal Body using Iodine 125 (I-125)
+DG11BB1	1	Low Dose Rate (LDR) Brachytherapy of Pineal Body using Palladium 103 (Pd-103), Unidirectional Source
+DG11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Pineal Body using Palladium 103 (Pd-103)
+DG11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Pineal Body using Californium 252 (Cf-252)
+DG11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Pineal Body using Other Isotope
+DG1297Z	1	High Dose Rate (HDR) Brachytherapy of Adrenal Glands using Cesium 137 (Cs-137)
+DG1298Z	1	High Dose Rate (HDR) Brachytherapy of Adrenal Glands using Iridium 192 (Ir-192)
+DG1299Z	1	High Dose Rate (HDR) Brachytherapy of Adrenal Glands using Iodine 125 (I-125)
+DG129BZ	1	High Dose Rate (HDR) Brachytherapy of Adrenal Glands using Palladium 103 (Pd-103)
+DG129CZ	1	High Dose Rate (HDR) Brachytherapy of Adrenal Glands using Californium 252 (Cf-252)
+DG129YZ	1	High Dose Rate (HDR) Brachytherapy of Adrenal Glands using Other Isotope
+DG12B6Z	1	Low Dose Rate (LDR) Brachytherapy of Adrenal Glands using Cesium 131 (Cs-131)
+DG12B7Z	1	Low Dose Rate (LDR) Brachytherapy of Adrenal Glands using Cesium 137 (Cs-137)
+DG12B8Z	1	Low Dose Rate (LDR) Brachytherapy of Adrenal Glands using Iridium 192 (Ir-192)
+DG12B9Z	1	Low Dose Rate (LDR) Brachytherapy of Adrenal Glands using Iodine 125 (I-125)
+DG12BB1	1	Low Dose Rate (LDR) Brachytherapy of Adrenal Glands using Palladium 103 (Pd-103), Unidirectional Source
+DG12BBZ	1	Low Dose Rate (LDR) Brachytherapy of Adrenal Glands using Palladium 103 (Pd-103)
+DG12BCZ	1	Low Dose Rate (LDR) Brachytherapy of Adrenal Glands using Californium 252 (Cf-252)
+DG12BYZ	1	Low Dose Rate (LDR) Brachytherapy of Adrenal Glands using Other Isotope
+DG1497Z	1	High Dose Rate (HDR) Brachytherapy of Parathyroid Glands using Cesium 137 (Cs-137)
+DG1498Z	1	High Dose Rate (HDR) Brachytherapy of Parathyroid Glands using Iridium 192 (Ir-192)
+DG1499Z	1	High Dose Rate (HDR) Brachytherapy of Parathyroid Glands using Iodine 125 (I-125)
+DG149BZ	1	High Dose Rate (HDR) Brachytherapy of Parathyroid Glands using Palladium 103 (Pd-103)
+DG149CZ	1	High Dose Rate (HDR) Brachytherapy of Parathyroid Glands using Californium 252 (Cf-252)
+DG149YZ	1	High Dose Rate (HDR) Brachytherapy of Parathyroid Glands using Other Isotope
+DG14B6Z	1	Low Dose Rate (LDR) Brachytherapy of Parathyroid Glands using Cesium 131 (Cs-131)
+DG14B7Z	1	Low Dose Rate (LDR) Brachytherapy of Parathyroid Glands using Cesium 137 (Cs-137)
+DG14B8Z	1	Low Dose Rate (LDR) Brachytherapy of Parathyroid Glands using Iridium 192 (Ir-192)
+DG14B9Z	1	Low Dose Rate (LDR) Brachytherapy of Parathyroid Glands using Iodine 125 (I-125)
+DG14BB1	1	Low Dose Rate (LDR) Brachytherapy of Parathyroid Glands using Palladium 103 (Pd-103), Unidirectional Source
+DG14BBZ	1	Low Dose Rate (LDR) Brachytherapy of Parathyroid Glands using Palladium 103 (Pd-103)
+DG14BCZ	1	Low Dose Rate (LDR) Brachytherapy of Parathyroid Glands using Californium 252 (Cf-252)
+DG14BYZ	1	Low Dose Rate (LDR) Brachytherapy of Parathyroid Glands using Other Isotope
+DG1597Z	1	High Dose Rate (HDR) Brachytherapy of Thyroid using Cesium 137 (Cs-137)
+DG1598Z	1	High Dose Rate (HDR) Brachytherapy of Thyroid using Iridium 192 (Ir-192)
+DG1599Z	1	High Dose Rate (HDR) Brachytherapy of Thyroid using Iodine 125 (I-125)
+DG159BZ	1	High Dose Rate (HDR) Brachytherapy of Thyroid using Palladium 103 (Pd-103)
+DG159CZ	1	High Dose Rate (HDR) Brachytherapy of Thyroid using Californium 252 (Cf-252)
+DG159YZ	1	High Dose Rate (HDR) Brachytherapy of Thyroid using Other Isotope
+DG15B6Z	1	Low Dose Rate (LDR) Brachytherapy of Thyroid using Cesium 131 (Cs-131)
+DG15B7Z	1	Low Dose Rate (LDR) Brachytherapy of Thyroid using Cesium 137 (Cs-137)
+DG15B8Z	1	Low Dose Rate (LDR) Brachytherapy of Thyroid using Iridium 192 (Ir-192)
+DG15B9Z	1	Low Dose Rate (LDR) Brachytherapy of Thyroid using Iodine 125 (I-125)
+DG15BB1	1	Low Dose Rate (LDR) Brachytherapy of Thyroid using Palladium 103 (Pd-103), Unidirectional Source
+DG15BBZ	1	Low Dose Rate (LDR) Brachytherapy of Thyroid using Palladium 103 (Pd-103)
+DG15BCZ	1	Low Dose Rate (LDR) Brachytherapy of Thyroid using Californium 252 (Cf-252)
+DG15BYZ	1	Low Dose Rate (LDR) Brachytherapy of Thyroid using Other Isotope
+DG2	0	Radiation Therapy, Endocrine System, Stereotactic Radiosurgery
+DG20DZZ	1	Stereotactic Other Photon Radiosurgery of Pituitary Gland
+DG20HZZ	1	Stereotactic Particulate Radiosurgery of Pituitary Gland
+DG20JZZ	1	Stereotactic Gamma Beam Radiosurgery of Pituitary Gland
+DG21DZZ	1	Stereotactic Other Photon Radiosurgery of Pineal Body
+DG21HZZ	1	Stereotactic Particulate Radiosurgery of Pineal Body
+DG21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Pineal Body
+DG22DZZ	1	Stereotactic Other Photon Radiosurgery of Adrenal Glands
+DG22HZZ	1	Stereotactic Particulate Radiosurgery of Adrenal Glands
+DG22JZZ	1	Stereotactic Gamma Beam Radiosurgery of Adrenal Glands
+DG24DZZ	1	Stereotactic Other Photon Radiosurgery of Parathyroid Glands
+DG24HZZ	1	Stereotactic Particulate Radiosurgery of Parathyroid Glands
+DG24JZZ	1	Stereotactic Gamma Beam Radiosurgery of Parathyroid Glands
+DG25DZZ	1	Stereotactic Other Photon Radiosurgery of Thyroid
+DG25HZZ	1	Stereotactic Particulate Radiosurgery of Thyroid
+DG25JZZ	1	Stereotactic Gamma Beam Radiosurgery of Thyroid
+DGY	0	Radiation Therapy, Endocrine System, Other Radiation
+DGY07ZZ	1	Contact Radiation of Pituitary Gland
+DGY08ZZ	1	Hyperthermia of Pituitary Gland
+DGY0FZZ	1	Plaque Radiation of Pituitary Gland
+DGY17ZZ	1	Contact Radiation of Pineal Body
+DGY18ZZ	1	Hyperthermia of Pineal Body
+DGY1FZZ	1	Plaque Radiation of Pineal Body
+DGY27ZZ	1	Contact Radiation of Adrenal Glands
+DGY28ZZ	1	Hyperthermia of Adrenal Glands
+DGY2FZZ	1	Plaque Radiation of Adrenal Glands
+DGY47ZZ	1	Contact Radiation of Parathyroid Glands
+DGY48ZZ	1	Hyperthermia of Parathyroid Glands
+DGY4FZZ	1	Plaque Radiation of Parathyroid Glands
+DGY57ZZ	1	Contact Radiation of Thyroid
+DGY58ZZ	1	Hyperthermia of Thyroid
+DGY5FZZ	1	Plaque Radiation of Thyroid
+DH0	0	Radiation Therapy, Skin, Beam Radiation
+DH020ZZ	1	Beam Radiation of Face Skin using Photons <1 MeV
+DH021ZZ	1	Beam Radiation of Face Skin using Photons 1 - 10 MeV
+DH022ZZ	1	Beam Radiation of Face Skin using Photons >10 MeV
+DH023Z0	1	Beam Radiation of Face Skin using Electrons, Intraoperative
+DH023ZZ	1	Beam Radiation of Face Skin using Electrons
+DH024ZZ	1	Beam Radiation of Face Skin using Heavy Particles (Protons,Ions)
+DH025ZZ	1	Beam Radiation of Face Skin using Neutrons
+DH026ZZ	1	Beam Radiation of Face Skin using Neutron Capture
+DH030ZZ	1	Beam Radiation of Neck Skin using Photons <1 MeV
+DH031ZZ	1	Beam Radiation of Neck Skin using Photons 1 - 10 MeV
+DH032ZZ	1	Beam Radiation of Neck Skin using Photons >10 MeV
+DH033Z0	1	Beam Radiation of Neck Skin using Electrons, Intraoperative
+DH033ZZ	1	Beam Radiation of Neck Skin using Electrons
+DH034ZZ	1	Beam Radiation of Neck Skin using Heavy Particles (Protons,Ions)
+DH035ZZ	1	Beam Radiation of Neck Skin using Neutrons
+DH036ZZ	1	Beam Radiation of Neck Skin using Neutron Capture
+DH040ZZ	1	Beam Radiation of Arm Skin using Photons <1 MeV
+DH041ZZ	1	Beam Radiation of Arm Skin using Photons 1 - 10 MeV
+DH042ZZ	1	Beam Radiation of Arm Skin using Photons >10 MeV
+DH043Z0	1	Beam Radiation of Arm Skin using Electrons, Intraoperative
+DH043ZZ	1	Beam Radiation of Arm Skin using Electrons
+DH044ZZ	1	Beam Radiation of Arm Skin using Heavy Particles (Protons,Ions)
+DH045ZZ	1	Beam Radiation of Arm Skin using Neutrons
+DH046ZZ	1	Beam Radiation of Arm Skin using Neutron Capture
+DH060ZZ	1	Beam Radiation of Chest Skin using Photons <1 MeV
+DH061ZZ	1	Beam Radiation of Chest Skin using Photons 1 - 10 MeV
+DH062ZZ	1	Beam Radiation of Chest Skin using Photons >10 MeV
+DH063Z0	1	Beam Radiation of Chest Skin using Electrons, Intraoperative
+DH063ZZ	1	Beam Radiation of Chest Skin using Electrons
+DH064ZZ	1	Beam Radiation of Chest Skin using Heavy Particles (Protons,Ions)
+DH065ZZ	1	Beam Radiation of Chest Skin using Neutrons
+DH066ZZ	1	Beam Radiation of Chest Skin using Neutron Capture
+DH070ZZ	1	Beam Radiation of Back Skin using Photons <1 MeV
+DH071ZZ	1	Beam Radiation of Back Skin using Photons 1 - 10 MeV
+DH072ZZ	1	Beam Radiation of Back Skin using Photons >10 MeV
+DH073Z0	1	Beam Radiation of Back Skin using Electrons, Intraoperative
+DH073ZZ	1	Beam Radiation of Back Skin using Electrons
+DH074ZZ	1	Beam Radiation of Back Skin using Heavy Particles (Protons,Ions)
+DH075ZZ	1	Beam Radiation of Back Skin using Neutrons
+DH076ZZ	1	Beam Radiation of Back Skin using Neutron Capture
+DH080ZZ	1	Beam Radiation of Abdomen Skin using Photons <1 MeV
+DH081ZZ	1	Beam Radiation of Abdomen Skin using Photons 1 - 10 MeV
+DH082ZZ	1	Beam Radiation of Abdomen Skin using Photons >10 MeV
+DH083Z0	1	Beam Radiation of Abdomen Skin using Electrons, Intraoperative
+DH083ZZ	1	Beam Radiation of Abdomen Skin using Electrons
+DH084ZZ	1	Beam Radiation of Abdomen Skin using Heavy Particles (Protons,Ions)
+DH085ZZ	1	Beam Radiation of Abdomen Skin using Neutrons
+DH086ZZ	1	Beam Radiation of Abdomen Skin using Neutron Capture
+DH090ZZ	1	Beam Radiation of Buttock Skin using Photons <1 MeV
+DH091ZZ	1	Beam Radiation of Buttock Skin using Photons 1 - 10 MeV
+DH092ZZ	1	Beam Radiation of Buttock Skin using Photons >10 MeV
+DH093Z0	1	Beam Radiation of Buttock Skin using Electrons, Intraoperative
+DH093ZZ	1	Beam Radiation of Buttock Skin using Electrons
+DH094ZZ	1	Beam Radiation of Buttock Skin using Heavy Particles (Protons,Ions)
+DH095ZZ	1	Beam Radiation of Buttock Skin using Neutrons
+DH096ZZ	1	Beam Radiation of Buttock Skin using Neutron Capture
+DH0B0ZZ	1	Beam Radiation of Leg Skin using Photons <1 MeV
+DH0B1ZZ	1	Beam Radiation of Leg Skin using Photons 1 - 10 MeV
+DH0B2ZZ	1	Beam Radiation of Leg Skin using Photons >10 MeV
+DH0B3Z0	1	Beam Radiation of Leg Skin using Electrons, Intraoperative
+DH0B3ZZ	1	Beam Radiation of Leg Skin using Electrons
+DH0B4ZZ	1	Beam Radiation of Leg Skin using Heavy Particles (Protons,Ions)
+DH0B5ZZ	1	Beam Radiation of Leg Skin using Neutrons
+DH0B6ZZ	1	Beam Radiation of Leg Skin using Neutron Capture
+DHY	0	Radiation Therapy, Skin, Other Radiation
+DHY27ZZ	1	Contact Radiation of Face Skin
+DHY28ZZ	1	Hyperthermia of Face Skin
+DHY2FZZ	1	Plaque Radiation of Face Skin
+DHY37ZZ	1	Contact Radiation of Neck Skin
+DHY38ZZ	1	Hyperthermia of Neck Skin
+DHY3FZZ	1	Plaque Radiation of Neck Skin
+DHY47ZZ	1	Contact Radiation of Arm Skin
+DHY48ZZ	1	Hyperthermia of Arm Skin
+DHY4FZZ	1	Plaque Radiation of Arm Skin
+DHY5FZZ	1	Plaque Radiation of Hand Skin
+DHY67ZZ	1	Contact Radiation of Chest Skin
+DHY68ZZ	1	Hyperthermia of Chest Skin
+DHY6FZZ	1	Plaque Radiation of Chest Skin
+DHY77ZZ	1	Contact Radiation of Back Skin
+DHY78ZZ	1	Hyperthermia of Back Skin
+DHY7FZZ	1	Plaque Radiation of Back Skin
+DHY87ZZ	1	Contact Radiation of Abdomen Skin
+DHY88ZZ	1	Hyperthermia of Abdomen Skin
+DHY8FZZ	1	Plaque Radiation of Abdomen Skin
+DHY97ZZ	1	Contact Radiation of Buttock Skin
+DHY98ZZ	1	Hyperthermia of Buttock Skin
+DHY9FZZ	1	Plaque Radiation of Buttock Skin
+DHYB7ZZ	1	Contact Radiation of Leg Skin
+DHYB8ZZ	1	Hyperthermia of Leg Skin
+DHYBFZZ	1	Plaque Radiation of Leg Skin
+DHYCFZZ	1	Plaque Radiation of Foot Skin
+DM0	0	Radiation Therapy, Breast, Beam Radiation
+DM000ZZ	1	Beam Radiation of Left Breast using Photons <1 MeV
+DM001ZZ	1	Beam Radiation of Left Breast using Photons 1 - 10 MeV
+DM002ZZ	1	Beam Radiation of Left Breast using Photons >10 MeV
+DM003Z0	1	Beam Radiation of Left Breast using Electrons, Intraoperative
+DM003ZZ	1	Beam Radiation of Left Breast using Electrons
+DM004ZZ	1	Beam Radiation of Left Breast using Heavy Particles (Protons,Ions)
+DM005ZZ	1	Beam Radiation of Left Breast using Neutrons
+DM006ZZ	1	Beam Radiation of Left Breast using Neutron Capture
+DM010ZZ	1	Beam Radiation of Right Breast using Photons <1 MeV
+DM011ZZ	1	Beam Radiation of Right Breast using Photons 1 - 10 MeV
+DM012ZZ	1	Beam Radiation of Right Breast using Photons >10 MeV
+DM013Z0	1	Beam Radiation of Right Breast using Electrons, Intraoperative
+DM013ZZ	1	Beam Radiation of Right Breast using Electrons
+DM014ZZ	1	Beam Radiation of Right Breast using Heavy Particles (Protons,Ions)
+DM015ZZ	1	Beam Radiation of Right Breast using Neutrons
+DM016ZZ	1	Beam Radiation of Right Breast using Neutron Capture
+DM1	0	Radiation Therapy, Breast, Brachytherapy
+DM1097Z	1	High Dose Rate (HDR) Brachytherapy of Left Breast using Cesium 137 (Cs-137)
+DM1098Z	1	High Dose Rate (HDR) Brachytherapy of Left Breast using Iridium 192 (Ir-192)
+DM1099Z	1	High Dose Rate (HDR) Brachytherapy of Left Breast using Iodine 125 (I-125)
+DM109BZ	1	High Dose Rate (HDR) Brachytherapy of Left Breast using Palladium 103 (Pd-103)
+DM109CZ	1	High Dose Rate (HDR) Brachytherapy of Left Breast using Californium 252 (Cf-252)
+DM109YZ	1	High Dose Rate (HDR) Brachytherapy of Left Breast using Other Isotope
+DM10B6Z	1	Low Dose Rate (LDR) Brachytherapy of Left Breast using Cesium 131 (Cs-131)
+DM10B7Z	1	Low Dose Rate (LDR) Brachytherapy of Left Breast using Cesium 137 (Cs-137)
+DM10B8Z	1	Low Dose Rate (LDR) Brachytherapy of Left Breast using Iridium 192 (Ir-192)
+DM10B9Z	1	Low Dose Rate (LDR) Brachytherapy of Left Breast using Iodine 125 (I-125)
+DM10BB1	1	Low Dose Rate (LDR) Brachytherapy of Left Breast using Palladium 103 (Pd-103), Unidirectional Source
+DM10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Left Breast using Palladium 103 (Pd-103)
+DM10BCZ	1	Low Dose Rate (LDR) Brachytherapy of Left Breast using Californium 252 (Cf-252)
+DM10BYZ	1	Low Dose Rate (LDR) Brachytherapy of Left Breast using Other Isotope
+DM1197Z	1	High Dose Rate (HDR) Brachytherapy of Right Breast using Cesium 137 (Cs-137)
+DM1198Z	1	High Dose Rate (HDR) Brachytherapy of Right Breast using Iridium 192 (Ir-192)
+DM1199Z	1	High Dose Rate (HDR) Brachytherapy of Right Breast using Iodine 125 (I-125)
+DM119BZ	1	High Dose Rate (HDR) Brachytherapy of Right Breast using Palladium 103 (Pd-103)
+DM119CZ	1	High Dose Rate (HDR) Brachytherapy of Right Breast using Californium 252 (Cf-252)
+DM119YZ	1	High Dose Rate (HDR) Brachytherapy of Right Breast using Other Isotope
+DM11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Right Breast using Cesium 131 (Cs-131)
+DM11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Right Breast using Cesium 137 (Cs-137)
+DM11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Right Breast using Iridium 192 (Ir-192)
+DM11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Right Breast using Iodine 125 (I-125)
+DM11BB1	1	Low Dose Rate (LDR) Brachytherapy of Right Breast using Palladium 103 (Pd-103), Unidirectional Source
+DM11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Right Breast using Palladium 103 (Pd-103)
+DM11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Right Breast using Californium 252 (Cf-252)
+DM11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Right Breast using Other Isotope
+DM2	0	Radiation Therapy, Breast, Stereotactic Radiosurgery
+DM20DZZ	1	Stereotactic Other Photon Radiosurgery of Left Breast
+DM20HZZ	1	Stereotactic Particulate Radiosurgery of Left Breast
+DM20JZZ	1	Stereotactic Gamma Beam Radiosurgery of Left Breast
+DM21DZZ	1	Stereotactic Other Photon Radiosurgery of Right Breast
+DM21HZZ	1	Stereotactic Particulate Radiosurgery of Right Breast
+DM21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Right Breast
+DMY	0	Radiation Therapy, Breast, Other Radiation
+DMY07ZZ	1	Contact Radiation of Left Breast
+DMY08ZZ	1	Hyperthermia of Left Breast
+DMY0FZZ	1	Plaque Radiation of Left Breast
+DMY17ZZ	1	Contact Radiation of Right Breast
+DMY18ZZ	1	Hyperthermia of Right Breast
+DMY1FZZ	1	Plaque Radiation of Right Breast
+DP0	0	Radiation Therapy, Musculoskeletal System, Beam Radiation
+DP000ZZ	1	Beam Radiation of Skull using Photons <1 MeV
+DP001ZZ	1	Beam Radiation of Skull using Photons 1 - 10 MeV
+DP002ZZ	1	Beam Radiation of Skull using Photons >10 MeV
+DP003Z0	1	Beam Radiation of Skull using Electrons, Intraoperative
+DP003ZZ	1	Beam Radiation of Skull using Electrons
+DP004ZZ	1	Beam Radiation of Skull using Heavy Particles (Protons,Ions)
+DP005ZZ	1	Beam Radiation of Skull using Neutrons
+DP006ZZ	1	Beam Radiation of Skull using Neutron Capture
+DP020ZZ	1	Beam Radiation of Maxilla using Photons <1 MeV
+DP021ZZ	1	Beam Radiation of Maxilla using Photons 1 - 10 MeV
+DP022ZZ	1	Beam Radiation of Maxilla using Photons >10 MeV
+DP023Z0	1	Beam Radiation of Maxilla using Electrons, Intraoperative
+DP023ZZ	1	Beam Radiation of Maxilla using Electrons
+DP024ZZ	1	Beam Radiation of Maxilla using Heavy Particles (Protons,Ions)
+DP025ZZ	1	Beam Radiation of Maxilla using Neutrons
+DP026ZZ	1	Beam Radiation of Maxilla using Neutron Capture
+DP030ZZ	1	Beam Radiation of Mandible using Photons <1 MeV
+DP031ZZ	1	Beam Radiation of Mandible using Photons 1 - 10 MeV
+DP032ZZ	1	Beam Radiation of Mandible using Photons >10 MeV
+DP033Z0	1	Beam Radiation of Mandible using Electrons, Intraoperative
+DP033ZZ	1	Beam Radiation of Mandible using Electrons
+DP034ZZ	1	Beam Radiation of Mandible using Heavy Particles (Protons,Ions)
+DP035ZZ	1	Beam Radiation of Mandible using Neutrons
+DP036ZZ	1	Beam Radiation of Mandible using Neutron Capture
+DP040ZZ	1	Beam Radiation of Sternum using Photons <1 MeV
+DP041ZZ	1	Beam Radiation of Sternum using Photons 1 - 10 MeV
+DP042ZZ	1	Beam Radiation of Sternum using Photons >10 MeV
+DP043Z0	1	Beam Radiation of Sternum using Electrons, Intraoperative
+DP043ZZ	1	Beam Radiation of Sternum using Electrons
+DP044ZZ	1	Beam Radiation of Sternum using Heavy Particles (Protons,Ions)
+DP045ZZ	1	Beam Radiation of Sternum using Neutrons
+DP046ZZ	1	Beam Radiation of Sternum using Neutron Capture
+DP050ZZ	1	Beam Radiation of Rib(s) using Photons <1 MeV
+DP051ZZ	1	Beam Radiation of Rib(s) using Photons 1 - 10 MeV
+DP052ZZ	1	Beam Radiation of Rib(s) using Photons >10 MeV
+DP053Z0	1	Beam Radiation of Rib(s) using Electrons, Intraoperative
+DP053ZZ	1	Beam Radiation of Rib(s) using Electrons
+DP054ZZ	1	Beam Radiation of Rib(s) using Heavy Particles (Protons,Ions)
+DP055ZZ	1	Beam Radiation of Rib(s) using Neutrons
+DP056ZZ	1	Beam Radiation of Rib(s) using Neutron Capture
+DP060ZZ	1	Beam Radiation of Humerus using Photons <1 MeV
+DP061ZZ	1	Beam Radiation of Humerus using Photons 1 - 10 MeV
+DP062ZZ	1	Beam Radiation of Humerus using Photons >10 MeV
+DP063Z0	1	Beam Radiation of Humerus using Electrons, Intraoperative
+DP063ZZ	1	Beam Radiation of Humerus using Electrons
+DP064ZZ	1	Beam Radiation of Humerus using Heavy Particles (Protons,Ions)
+DP065ZZ	1	Beam Radiation of Humerus using Neutrons
+DP066ZZ	1	Beam Radiation of Humerus using Neutron Capture
+DP070ZZ	1	Beam Radiation of Radius/Ulna using Photons <1 MeV
+DP071ZZ	1	Beam Radiation of Radius/Ulna using Photons 1 - 10 MeV
+DP072ZZ	1	Beam Radiation of Radius/Ulna using Photons >10 MeV
+DP073Z0	1	Beam Radiation of Radius/Ulna using Electrons, Intraoperative
+DP073ZZ	1	Beam Radiation of Radius/Ulna using Electrons
+DP074ZZ	1	Beam Radiation of Radius/Ulna using Heavy Particles (Protons,Ions)
+DP075ZZ	1	Beam Radiation of Radius/Ulna using Neutrons
+DP076ZZ	1	Beam Radiation of Radius/Ulna using Neutron Capture
+DP080ZZ	1	Beam Radiation of Pelvic Bones using Photons <1 MeV
+DP081ZZ	1	Beam Radiation of Pelvic Bones using Photons 1 - 10 MeV
+DP082ZZ	1	Beam Radiation of Pelvic Bones using Photons >10 MeV
+DP083Z0	1	Beam Radiation of Pelvic Bones using Electrons, Intraoperative
+DP083ZZ	1	Beam Radiation of Pelvic Bones using Electrons
+DP084ZZ	1	Beam Radiation of Pelvic Bones using Heavy Particles (Protons,Ions)
+DP085ZZ	1	Beam Radiation of Pelvic Bones using Neutrons
+DP086ZZ	1	Beam Radiation of Pelvic Bones using Neutron Capture
+DP090ZZ	1	Beam Radiation of Femur using Photons <1 MeV
+DP091ZZ	1	Beam Radiation of Femur using Photons 1 - 10 MeV
+DP092ZZ	1	Beam Radiation of Femur using Photons >10 MeV
+DP093Z0	1	Beam Radiation of Femur using Electrons, Intraoperative
+DP093ZZ	1	Beam Radiation of Femur using Electrons
+DP094ZZ	1	Beam Radiation of Femur using Heavy Particles (Protons,Ions)
+DP095ZZ	1	Beam Radiation of Femur using Neutrons
+DP096ZZ	1	Beam Radiation of Femur using Neutron Capture
+DP0B0ZZ	1	Beam Radiation of Tibia/Fibula using Photons <1 MeV
+DP0B1ZZ	1	Beam Radiation of Tibia/Fibula using Photons 1 - 10 MeV
+DP0B2ZZ	1	Beam Radiation of Tibia/Fibula using Photons >10 MeV
+DP0B3Z0	1	Beam Radiation of Tibia/Fibula using Electrons, Intraoperative
+DP0B3ZZ	1	Beam Radiation of Tibia/Fibula using Electrons
+DP0B4ZZ	1	Beam Radiation of Tibia/Fibula using Heavy Particles (Protons,Ions)
+DP0B5ZZ	1	Beam Radiation of Tibia/Fibula using Neutrons
+DP0B6ZZ	1	Beam Radiation of Tibia/Fibula using Neutron Capture
+DP0C0ZZ	1	Beam Radiation of Other Bone using Photons <1 MeV
+DP0C1ZZ	1	Beam Radiation of Other Bone using Photons 1 - 10 MeV
+DP0C2ZZ	1	Beam Radiation of Other Bone using Photons >10 MeV
+DP0C3Z0	1	Beam Radiation of Other Bone using Electrons, Intraoperative
+DP0C3ZZ	1	Beam Radiation of Other Bone using Electrons
+DP0C4ZZ	1	Beam Radiation of Other Bone using Heavy Particles (Protons,Ions)
+DP0C5ZZ	1	Beam Radiation of Other Bone using Neutrons
+DP0C6ZZ	1	Beam Radiation of Other Bone using Neutron Capture
+DPY	0	Radiation Therapy, Musculoskeletal System, Other Radiation
+DPY07ZZ	1	Contact Radiation of Skull
+DPY08ZZ	1	Hyperthermia of Skull
+DPY0FZZ	1	Plaque Radiation of Skull
+DPY27ZZ	1	Contact Radiation of Maxilla
+DPY28ZZ	1	Hyperthermia of Maxilla
+DPY2FZZ	1	Plaque Radiation of Maxilla
+DPY37ZZ	1	Contact Radiation of Mandible
+DPY38ZZ	1	Hyperthermia of Mandible
+DPY3FZZ	1	Plaque Radiation of Mandible
+DPY47ZZ	1	Contact Radiation of Sternum
+DPY48ZZ	1	Hyperthermia of Sternum
+DPY4FZZ	1	Plaque Radiation of Sternum
+DPY57ZZ	1	Contact Radiation of Rib(s)
+DPY58ZZ	1	Hyperthermia of Rib(s)
+DPY5FZZ	1	Plaque Radiation of Rib(s)
+DPY67ZZ	1	Contact Radiation of Humerus
+DPY68ZZ	1	Hyperthermia of Humerus
+DPY6FZZ	1	Plaque Radiation of Humerus
+DPY77ZZ	1	Contact Radiation of Radius/Ulna
+DPY78ZZ	1	Hyperthermia of Radius/Ulna
+DPY7FZZ	1	Plaque Radiation of Radius/Ulna
+DPY87ZZ	1	Contact Radiation of Pelvic Bones
+DPY88ZZ	1	Hyperthermia of Pelvic Bones
+DPY8FZZ	1	Plaque Radiation of Pelvic Bones
+DPY97ZZ	1	Contact Radiation of Femur
+DPY98ZZ	1	Hyperthermia of Femur
+DPY9FZZ	1	Plaque Radiation of Femur
+DPYB7ZZ	1	Contact Radiation of Tibia/Fibula
+DPYB8ZZ	1	Hyperthermia of Tibia/Fibula
+DPYBFZZ	1	Plaque Radiation of Tibia/Fibula
+DPYC7ZZ	1	Contact Radiation of Other Bone
+DPYC8ZZ	1	Hyperthermia of Other Bone
+DPYCFZZ	1	Plaque Radiation of Other Bone
+DT0	0	Radiation Therapy, Urinary System, Beam Radiation
+DT000ZZ	1	Beam Radiation of Kidney using Photons <1 MeV
+DT001ZZ	1	Beam Radiation of Kidney using Photons 1 - 10 MeV
+DT002ZZ	1	Beam Radiation of Kidney using Photons >10 MeV
+DT003Z0	1	Beam Radiation of Kidney using Electrons, Intraoperative
+DT003ZZ	1	Beam Radiation of Kidney using Electrons
+DT004ZZ	1	Beam Radiation of Kidney using Heavy Particles (Protons,Ions)
+DT005ZZ	1	Beam Radiation of Kidney using Neutrons
+DT006ZZ	1	Beam Radiation of Kidney using Neutron Capture
+DT010ZZ	1	Beam Radiation of Ureter using Photons <1 MeV
+DT011ZZ	1	Beam Radiation of Ureter using Photons 1 - 10 MeV
+DT012ZZ	1	Beam Radiation of Ureter using Photons >10 MeV
+DT013Z0	1	Beam Radiation of Ureter using Electrons, Intraoperative
+DT013ZZ	1	Beam Radiation of Ureter using Electrons
+DT014ZZ	1	Beam Radiation of Ureter using Heavy Particles (Protons,Ions)
+DT015ZZ	1	Beam Radiation of Ureter using Neutrons
+DT016ZZ	1	Beam Radiation of Ureter using Neutron Capture
+DT020ZZ	1	Beam Radiation of Bladder using Photons <1 MeV
+DT021ZZ	1	Beam Radiation of Bladder using Photons 1 - 10 MeV
+DT022ZZ	1	Beam Radiation of Bladder using Photons >10 MeV
+DT023Z0	1	Beam Radiation of Bladder using Electrons, Intraoperative
+DT023ZZ	1	Beam Radiation of Bladder using Electrons
+DT024ZZ	1	Beam Radiation of Bladder using Heavy Particles (Protons,Ions)
+DT025ZZ	1	Beam Radiation of Bladder using Neutrons
+DT026ZZ	1	Beam Radiation of Bladder using Neutron Capture
+DT030ZZ	1	Beam Radiation of Urethra using Photons <1 MeV
+DT031ZZ	1	Beam Radiation of Urethra using Photons 1 - 10 MeV
+DT032ZZ	1	Beam Radiation of Urethra using Photons >10 MeV
+DT033Z0	1	Beam Radiation of Urethra using Electrons, Intraoperative
+DT033ZZ	1	Beam Radiation of Urethra using Electrons
+DT034ZZ	1	Beam Radiation of Urethra using Heavy Particles (Protons,Ions)
+DT035ZZ	1	Beam Radiation of Urethra using Neutrons
+DT036ZZ	1	Beam Radiation of Urethra using Neutron Capture
+DT1	0	Radiation Therapy, Urinary System, Brachytherapy
+DT1097Z	1	High Dose Rate (HDR) Brachytherapy of Kidney using Cesium 137 (Cs-137)
+DT1098Z	1	High Dose Rate (HDR) Brachytherapy of Kidney using Iridium 192 (Ir-192)
+DT1099Z	1	High Dose Rate (HDR) Brachytherapy of Kidney using Iodine 125 (I-125)
+DT109BZ	1	High Dose Rate (HDR) Brachytherapy of Kidney using Palladium 103 (Pd-103)
+DT109CZ	1	High Dose Rate (HDR) Brachytherapy of Kidney using Californium 252 (Cf-252)
+DT109YZ	1	High Dose Rate (HDR) Brachytherapy of Kidney using Other Isotope
+DT10B6Z	1	Low Dose Rate (LDR) Brachytherapy of Kidney using Cesium 131 (Cs-131)
+DT10B7Z	1	Low Dose Rate (LDR) Brachytherapy of Kidney using Cesium 137 (Cs-137)
+DT10B8Z	1	Low Dose Rate (LDR) Brachytherapy of Kidney using Iridium 192 (Ir-192)
+DT10B9Z	1	Low Dose Rate (LDR) Brachytherapy of Kidney using Iodine 125 (I-125)
+DT10BB1	1	Low Dose Rate (LDR) Brachytherapy of Kidney using Palladium 103 (Pd-103), Unidirectional Source
+DT10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Kidney using Palladium 103 (Pd-103)
+DT10BCZ	1	Low Dose Rate (LDR) Brachytherapy of Kidney using Californium 252 (Cf-252)
+DT10BYZ	1	Low Dose Rate (LDR) Brachytherapy of Kidney using Other Isotope
+DT1197Z	1	High Dose Rate (HDR) Brachytherapy of Ureter using Cesium 137 (Cs-137)
+DT1198Z	1	High Dose Rate (HDR) Brachytherapy of Ureter using Iridium 192 (Ir-192)
+DT1199Z	1	High Dose Rate (HDR) Brachytherapy of Ureter using Iodine 125 (I-125)
+DT119BZ	1	High Dose Rate (HDR) Brachytherapy of Ureter using Palladium 103 (Pd-103)
+DT119CZ	1	High Dose Rate (HDR) Brachytherapy of Ureter using Californium 252 (Cf-252)
+DT119YZ	1	High Dose Rate (HDR) Brachytherapy of Ureter using Other Isotope
+DT11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Ureter using Cesium 131 (Cs-131)
+DT11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Ureter using Cesium 137 (Cs-137)
+DT11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Ureter using Iridium 192 (Ir-192)
+DT11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Ureter using Iodine 125 (I-125)
+DT11BB1	1	Low Dose Rate (LDR) Brachytherapy of Ureter using Palladium 103 (Pd-103), Unidirectional Source
+DT11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Ureter using Palladium 103 (Pd-103)
+DT11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Ureter using Californium 252 (Cf-252)
+DT11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Ureter using Other Isotope
+DT1297Z	1	High Dose Rate (HDR) Brachytherapy of Bladder using Cesium 137 (Cs-137)
+DT1298Z	1	High Dose Rate (HDR) Brachytherapy of Bladder using Iridium 192 (Ir-192)
+DT1299Z	1	High Dose Rate (HDR) Brachytherapy of Bladder using Iodine 125 (I-125)
+DT129BZ	1	High Dose Rate (HDR) Brachytherapy of Bladder using Palladium 103 (Pd-103)
+DT129CZ	1	High Dose Rate (HDR) Brachytherapy of Bladder using Californium 252 (Cf-252)
+DT129YZ	1	High Dose Rate (HDR) Brachytherapy of Bladder using Other Isotope
+DT12B6Z	1	Low Dose Rate (LDR) Brachytherapy of Bladder using Cesium 131 (Cs-131)
+DT12B7Z	1	Low Dose Rate (LDR) Brachytherapy of Bladder using Cesium 137 (Cs-137)
+DT12B8Z	1	Low Dose Rate (LDR) Brachytherapy of Bladder using Iridium 192 (Ir-192)
+DT12B9Z	1	Low Dose Rate (LDR) Brachytherapy of Bladder using Iodine 125 (I-125)
+DT12BB1	1	Low Dose Rate (LDR) Brachytherapy of Bladder using Palladium 103 (Pd-103), Unidirectional Source
+DT12BBZ	1	Low Dose Rate (LDR) Brachytherapy of Bladder using Palladium 103 (Pd-103)
+DT12BCZ	1	Low Dose Rate (LDR) Brachytherapy of Bladder using Californium 252 (Cf-252)
+DT12BYZ	1	Low Dose Rate (LDR) Brachytherapy of Bladder using Other Isotope
+DT1397Z	1	High Dose Rate (HDR) Brachytherapy of Urethra using Cesium 137 (Cs-137)
+DT1398Z	1	High Dose Rate (HDR) Brachytherapy of Urethra using Iridium 192 (Ir-192)
+DT1399Z	1	High Dose Rate (HDR) Brachytherapy of Urethra using Iodine 125 (I-125)
+DT139BZ	1	High Dose Rate (HDR) Brachytherapy of Urethra using Palladium 103 (Pd-103)
+DT139CZ	1	High Dose Rate (HDR) Brachytherapy of Urethra using Californium 252 (Cf-252)
+DT139YZ	1	High Dose Rate (HDR) Brachytherapy of Urethra using Other Isotope
+DT13B6Z	1	Low Dose Rate (LDR) Brachytherapy of Urethra using Cesium 131 (Cs-131)
+DT13B7Z	1	Low Dose Rate (LDR) Brachytherapy of Urethra using Cesium 137 (Cs-137)
+DT13B8Z	1	Low Dose Rate (LDR) Brachytherapy of Urethra using Iridium 192 (Ir-192)
+DT13B9Z	1	Low Dose Rate (LDR) Brachytherapy of Urethra using Iodine 125 (I-125)
+DT13BB1	1	Low Dose Rate (LDR) Brachytherapy of Urethra using Palladium 103 (Pd-103), Unidirectional Source
+DT13BBZ	1	Low Dose Rate (LDR) Brachytherapy of Urethra using Palladium 103 (Pd-103)
+DT13BCZ	1	Low Dose Rate (LDR) Brachytherapy of Urethra using Californium 252 (Cf-252)
+DT13BYZ	1	Low Dose Rate (LDR) Brachytherapy of Urethra using Other Isotope
+DT2	0	Radiation Therapy, Urinary System, Stereotactic Radiosurgery
+DT20DZZ	1	Stereotactic Other Photon Radiosurgery of Kidney
+DT20HZZ	1	Stereotactic Particulate Radiosurgery of Kidney
+DT20JZZ	1	Stereotactic Gamma Beam Radiosurgery of Kidney
+DT21DZZ	1	Stereotactic Other Photon Radiosurgery of Ureter
+DT21HZZ	1	Stereotactic Particulate Radiosurgery of Ureter
+DT21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Ureter
+DT22DZZ	1	Stereotactic Other Photon Radiosurgery of Bladder
+DT22HZZ	1	Stereotactic Particulate Radiosurgery of Bladder
+DT22JZZ	1	Stereotactic Gamma Beam Radiosurgery of Bladder
+DT23DZZ	1	Stereotactic Other Photon Radiosurgery of Urethra
+DT23HZZ	1	Stereotactic Particulate Radiosurgery of Urethra
+DT23JZZ	1	Stereotactic Gamma Beam Radiosurgery of Urethra
+DTY	0	Radiation Therapy, Urinary System, Other Radiation
+DTY07ZZ	1	Contact Radiation of Kidney
+DTY08ZZ	1	Hyperthermia of Kidney
+DTY0CZZ	1	Intraoperative Radiation Therapy (IORT) of Kidney
+DTY0FZZ	1	Plaque Radiation of Kidney
+DTY17ZZ	1	Contact Radiation of Ureter
+DTY18ZZ	1	Hyperthermia of Ureter
+DTY1CZZ	1	Intraoperative Radiation Therapy (IORT) of Ureter
+DTY1FZZ	1	Plaque Radiation of Ureter
+DTY27ZZ	1	Contact Radiation of Bladder
+DTY28ZZ	1	Hyperthermia of Bladder
+DTY2CZZ	1	Intraoperative Radiation Therapy (IORT) of Bladder
+DTY2FZZ	1	Plaque Radiation of Bladder
+DTY37ZZ	1	Contact Radiation of Urethra
+DTY38ZZ	1	Hyperthermia of Urethra
+DTY3CZZ	1	Intraoperative Radiation Therapy (IORT) of Urethra
+DTY3FZZ	1	Plaque Radiation of Urethra
+DU0	0	Radiation Therapy, Female Reproductive System, Beam Radiation
+DU000ZZ	1	Beam Radiation of Ovary using Photons <1 MeV
+DU001ZZ	1	Beam Radiation of Ovary using Photons 1 - 10 MeV
+DU002ZZ	1	Beam Radiation of Ovary using Photons >10 MeV
+DU003Z0	1	Beam Radiation of Ovary using Electrons, Intraoperative
+DU003ZZ	1	Beam Radiation of Ovary using Electrons
+DU004ZZ	1	Beam Radiation of Ovary using Heavy Particles (Protons,Ions)
+DU005ZZ	1	Beam Radiation of Ovary using Neutrons
+DU006ZZ	1	Beam Radiation of Ovary using Neutron Capture
+DU010ZZ	1	Beam Radiation of Cervix using Photons <1 MeV
+DU011ZZ	1	Beam Radiation of Cervix using Photons 1 - 10 MeV
+DU012ZZ	1	Beam Radiation of Cervix using Photons >10 MeV
+DU013Z0	1	Beam Radiation of Cervix using Electrons, Intraoperative
+DU013ZZ	1	Beam Radiation of Cervix using Electrons
+DU014ZZ	1	Beam Radiation of Cervix using Heavy Particles (Protons,Ions)
+DU015ZZ	1	Beam Radiation of Cervix using Neutrons
+DU016ZZ	1	Beam Radiation of Cervix using Neutron Capture
+DU020ZZ	1	Beam Radiation of Uterus using Photons <1 MeV
+DU021ZZ	1	Beam Radiation of Uterus using Photons 1 - 10 MeV
+DU022ZZ	1	Beam Radiation of Uterus using Photons >10 MeV
+DU023Z0	1	Beam Radiation of Uterus using Electrons, Intraoperative
+DU023ZZ	1	Beam Radiation of Uterus using Electrons
+DU024ZZ	1	Beam Radiation of Uterus using Heavy Particles (Protons,Ions)
+DU025ZZ	1	Beam Radiation of Uterus using Neutrons
+DU026ZZ	1	Beam Radiation of Uterus using Neutron Capture
+DU1	0	Radiation Therapy, Female Reproductive System, Brachytherapy
+DU1097Z	1	High Dose Rate (HDR) Brachytherapy of Ovary using Cesium 137 (Cs-137)
+DU1098Z	1	High Dose Rate (HDR) Brachytherapy of Ovary using Iridium 192 (Ir-192)
+DU1099Z	1	High Dose Rate (HDR) Brachytherapy of Ovary using Iodine 125 (I-125)
+DU109BZ	1	High Dose Rate (HDR) Brachytherapy of Ovary using Palladium 103 (Pd-103)
+DU109CZ	1	High Dose Rate (HDR) Brachytherapy of Ovary using Californium 252 (Cf-252)
+DU109YZ	1	High Dose Rate (HDR) Brachytherapy of Ovary using Other Isotope
+DU10B6Z	1	Low Dose Rate (LDR) Brachytherapy of Ovary using Cesium 131 (Cs-131)
+DU10B7Z	1	Low Dose Rate (LDR) Brachytherapy of Ovary using Cesium 137 (Cs-137)
+DU10B8Z	1	Low Dose Rate (LDR) Brachytherapy of Ovary using Iridium 192 (Ir-192)
+DU10B9Z	1	Low Dose Rate (LDR) Brachytherapy of Ovary using Iodine 125 (I-125)
+DU10BB1	1	Low Dose Rate (LDR) Brachytherapy of Ovary using Palladium 103 (Pd-103), Unidirectional Source
+DU10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Ovary using Palladium 103 (Pd-103)
+DU10BCZ	1	Low Dose Rate (LDR) Brachytherapy of Ovary using Californium 252 (Cf-252)
+DU10BYZ	1	Low Dose Rate (LDR) Brachytherapy of Ovary using Other Isotope
+DU1197Z	1	High Dose Rate (HDR) Brachytherapy of Cervix using Cesium 137 (Cs-137)
+DU1198Z	1	High Dose Rate (HDR) Brachytherapy of Cervix using Iridium 192 (Ir-192)
+DU1199Z	1	High Dose Rate (HDR) Brachytherapy of Cervix using Iodine 125 (I-125)
+DU119BZ	1	High Dose Rate (HDR) Brachytherapy of Cervix using Palladium 103 (Pd-103)
+DU119CZ	1	High Dose Rate (HDR) Brachytherapy of Cervix using Californium 252 (Cf-252)
+DU119YZ	1	High Dose Rate (HDR) Brachytherapy of Cervix using Other Isotope
+DU11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Cervix using Cesium 131 (Cs-131)
+DU11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Cervix using Cesium 137 (Cs-137)
+DU11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Cervix using Iridium 192 (Ir-192)
+DU11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Cervix using Iodine 125 (I-125)
+DU11BB1	1	Low Dose Rate (LDR) Brachytherapy of Cervix using Palladium 103 (Pd-103), Unidirectional Source
+DU11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Cervix using Palladium 103 (Pd-103)
+DU11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Cervix using Californium 252 (Cf-252)
+DU11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Cervix using Other Isotope
+DU1297Z	1	High Dose Rate (HDR) Brachytherapy of Uterus using Cesium 137 (Cs-137)
+DU1298Z	1	High Dose Rate (HDR) Brachytherapy of Uterus using Iridium 192 (Ir-192)
+DU1299Z	1	High Dose Rate (HDR) Brachytherapy of Uterus using Iodine 125 (I-125)
+DU129BZ	1	High Dose Rate (HDR) Brachytherapy of Uterus using Palladium 103 (Pd-103)
+DU129CZ	1	High Dose Rate (HDR) Brachytherapy of Uterus using Californium 252 (Cf-252)
+DU129YZ	1	High Dose Rate (HDR) Brachytherapy of Uterus using Other Isotope
+DU12B6Z	1	Low Dose Rate (LDR) Brachytherapy of Uterus using Cesium 131 (Cs-131)
+DU12B7Z	1	Low Dose Rate (LDR) Brachytherapy of Uterus using Cesium 137 (Cs-137)
+DU12B8Z	1	Low Dose Rate (LDR) Brachytherapy of Uterus using Iridium 192 (Ir-192)
+DU12B9Z	1	Low Dose Rate (LDR) Brachytherapy of Uterus using Iodine 125 (I-125)
+DU12BB1	1	Low Dose Rate (LDR) Brachytherapy of Uterus using Palladium 103 (Pd-103), Unidirectional Source
+DU12BBZ	1	Low Dose Rate (LDR) Brachytherapy of Uterus using Palladium 103 (Pd-103)
+DU12BCZ	1	Low Dose Rate (LDR) Brachytherapy of Uterus using Californium 252 (Cf-252)
+DU12BYZ	1	Low Dose Rate (LDR) Brachytherapy of Uterus using Other Isotope
+DU2	0	Radiation Therapy, Female Reproductive System, Stereotactic Radiosurgery
+DU20DZZ	1	Stereotactic Other Photon Radiosurgery of Ovary
+DU20HZZ	1	Stereotactic Particulate Radiosurgery of Ovary
+DU20JZZ	1	Stereotactic Gamma Beam Radiosurgery of Ovary
+DU21DZZ	1	Stereotactic Other Photon Radiosurgery of Cervix
+DU21HZZ	1	Stereotactic Particulate Radiosurgery of Cervix
+DU21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Cervix
+DU22DZZ	1	Stereotactic Other Photon Radiosurgery of Uterus
+DU22HZZ	1	Stereotactic Particulate Radiosurgery of Uterus
+DU22JZZ	1	Stereotactic Gamma Beam Radiosurgery of Uterus
+DUY	0	Radiation Therapy, Female Reproductive System, Other Radiation
+DUY07ZZ	1	Contact Radiation of Ovary
+DUY08ZZ	1	Hyperthermia of Ovary
+DUY0CZZ	1	Intraoperative Radiation Therapy (IORT) of Ovary
+DUY0FZZ	1	Plaque Radiation of Ovary
+DUY17ZZ	1	Contact Radiation of Cervix
+DUY18ZZ	1	Hyperthermia of Cervix
+DUY1CZZ	1	Intraoperative Radiation Therapy (IORT) of Cervix
+DUY1FZZ	1	Plaque Radiation of Cervix
+DUY27ZZ	1	Contact Radiation of Uterus
+DUY28ZZ	1	Hyperthermia of Uterus
+DUY2CZZ	1	Intraoperative Radiation Therapy (IORT) of Uterus
+DUY2FZZ	1	Plaque Radiation of Uterus
+DV0	0	Radiation Therapy, Male Reproductive System, Beam Radiation
+DV000ZZ	1	Beam Radiation of Prostate using Photons <1 MeV
+DV001ZZ	1	Beam Radiation of Prostate using Photons 1 - 10 MeV
+DV002ZZ	1	Beam Radiation of Prostate using Photons >10 MeV
+DV003Z0	1	Beam Radiation of Prostate using Electrons, Intraoperative
+DV003ZZ	1	Beam Radiation of Prostate using Electrons
+DV004ZZ	1	Beam Radiation of Prostate using Heavy Particles (Protons,Ions)
+DV005ZZ	1	Beam Radiation of Prostate using Neutrons
+DV006ZZ	1	Beam Radiation of Prostate using Neutron Capture
+DV010ZZ	1	Beam Radiation of Testis using Photons <1 MeV
+DV011ZZ	1	Beam Radiation of Testis using Photons 1 - 10 MeV
+DV012ZZ	1	Beam Radiation of Testis using Photons >10 MeV
+DV013Z0	1	Beam Radiation of Testis using Electrons, Intraoperative
+DV013ZZ	1	Beam Radiation of Testis using Electrons
+DV014ZZ	1	Beam Radiation of Testis using Heavy Particles (Protons,Ions)
+DV015ZZ	1	Beam Radiation of Testis using Neutrons
+DV016ZZ	1	Beam Radiation of Testis using Neutron Capture
+DV1	0	Radiation Therapy, Male Reproductive System, Brachytherapy
+DV1097Z	1	High Dose Rate (HDR) Brachytherapy of Prostate using Cesium 137 (Cs-137)
+DV1098Z	1	High Dose Rate (HDR) Brachytherapy of Prostate using Iridium 192 (Ir-192)
+DV1099Z	1	High Dose Rate (HDR) Brachytherapy of Prostate using Iodine 125 (I-125)
+DV109BZ	1	High Dose Rate (HDR) Brachytherapy of Prostate using Palladium 103 (Pd-103)
+DV109CZ	1	High Dose Rate (HDR) Brachytherapy of Prostate using Californium 252 (Cf-252)
+DV109YZ	1	High Dose Rate (HDR) Brachytherapy of Prostate using Other Isotope
+DV10B6Z	1	Low Dose Rate (LDR) Brachytherapy of Prostate using Cesium 131 (Cs-131)
+DV10B7Z	1	Low Dose Rate (LDR) Brachytherapy of Prostate using Cesium 137 (Cs-137)
+DV10B8Z	1	Low Dose Rate (LDR) Brachytherapy of Prostate using Iridium 192 (Ir-192)
+DV10B9Z	1	Low Dose Rate (LDR) Brachytherapy of Prostate using Iodine 125 (I-125)
+DV10BB1	1	Low Dose Rate (LDR) Brachytherapy of Prostate using Palladium 103 (Pd-103), Unidirectional Source
+DV10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Prostate using Palladium 103 (Pd-103)
+DV10BCZ	1	Low Dose Rate (LDR) Brachytherapy of Prostate using Californium 252 (Cf-252)
+DV10BYZ	1	Low Dose Rate (LDR) Brachytherapy of Prostate using Other Isotope
+DV1197Z	1	High Dose Rate (HDR) Brachytherapy of Testis using Cesium 137 (Cs-137)
+DV1198Z	1	High Dose Rate (HDR) Brachytherapy of Testis using Iridium 192 (Ir-192)
+DV1199Z	1	High Dose Rate (HDR) Brachytherapy of Testis using Iodine 125 (I-125)
+DV119BZ	1	High Dose Rate (HDR) Brachytherapy of Testis using Palladium 103 (Pd-103)
+DV119CZ	1	High Dose Rate (HDR) Brachytherapy of Testis using Californium 252 (Cf-252)
+DV119YZ	1	High Dose Rate (HDR) Brachytherapy of Testis using Other Isotope
+DV11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Testis using Cesium 131 (Cs-131)
+DV11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Testis using Cesium 137 (Cs-137)
+DV11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Testis using Iridium 192 (Ir-192)
+DV11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Testis using Iodine 125 (I-125)
+DV11BB1	1	Low Dose Rate (LDR) Brachytherapy of Testis using Palladium 103 (Pd-103), Unidirectional Source
+DV11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Testis using Palladium 103 (Pd-103)
+DV11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Testis using Californium 252 (Cf-252)
+DV11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Testis using Other Isotope
+DV2	0	Radiation Therapy, Male Reproductive System, Stereotactic Radiosurgery
+DV20DZZ	1	Stereotactic Other Photon Radiosurgery of Prostate
+DV20HZZ	1	Stereotactic Particulate Radiosurgery of Prostate
+DV20JZZ	1	Stereotactic Gamma Beam Radiosurgery of Prostate
+DV21DZZ	1	Stereotactic Other Photon Radiosurgery of Testis
+DV21HZZ	1	Stereotactic Particulate Radiosurgery of Testis
+DV21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Testis
+DVY	0	Radiation Therapy, Male Reproductive System, Other Radiation
+DVY07ZZ	1	Contact Radiation of Prostate
+DVY08ZZ	1	Hyperthermia of Prostate
+DVY0CZZ	1	Intraoperative Radiation Therapy (IORT) of Prostate
+DVY0FZZ	1	Plaque Radiation of Prostate
+DVY17ZZ	1	Contact Radiation of Testis
+DVY18ZZ	1	Hyperthermia of Testis
+DVY1FZZ	1	Plaque Radiation of Testis
+DW0	0	Radiation Therapy, Anatomical Regions, Beam Radiation
+DW010ZZ	1	Beam Radiation of Head and Neck using Photons <1 MeV
+DW011ZZ	1	Beam Radiation of Head and Neck using Photons 1 - 10 MeV
+DW012ZZ	1	Beam Radiation of Head and Neck using Photons >10 MeV
+DW013Z0	1	Beam Radiation of Head and Neck using Electrons, Intraoperative
+DW013ZZ	1	Beam Radiation of Head and Neck using Electrons
+DW014ZZ	1	Beam Radiation of Head and Neck using Heavy Particles (Protons,Ions)
+DW015ZZ	1	Beam Radiation of Head and Neck using Neutrons
+DW016ZZ	1	Beam Radiation of Head and Neck using Neutron Capture
+DW020ZZ	1	Beam Radiation of Chest using Photons <1 MeV
+DW021ZZ	1	Beam Radiation of Chest using Photons 1 - 10 MeV
+DW022ZZ	1	Beam Radiation of Chest using Photons >10 MeV
+DW023Z0	1	Beam Radiation of Chest using Electrons, Intraoperative
+DW023ZZ	1	Beam Radiation of Chest using Electrons
+DW024ZZ	1	Beam Radiation of Chest using Heavy Particles (Protons,Ions)
+DW025ZZ	1	Beam Radiation of Chest using Neutrons
+DW026ZZ	1	Beam Radiation of Chest using Neutron Capture
+DW030ZZ	1	Beam Radiation of Abdomen using Photons <1 MeV
+DW031ZZ	1	Beam Radiation of Abdomen using Photons 1 - 10 MeV
+DW032ZZ	1	Beam Radiation of Abdomen using Photons >10 MeV
+DW033Z0	1	Beam Radiation of Abdomen using Electrons, Intraoperative
+DW033ZZ	1	Beam Radiation of Abdomen using Electrons
+DW034ZZ	1	Beam Radiation of Abdomen using Heavy Particles (Protons,Ions)
+DW035ZZ	1	Beam Radiation of Abdomen using Neutrons
+DW036ZZ	1	Beam Radiation of Abdomen using Neutron Capture
+DW040ZZ	1	Beam Radiation of Hemibody using Photons <1 MeV
+DW041ZZ	1	Beam Radiation of Hemibody using Photons 1 - 10 MeV
+DW042ZZ	1	Beam Radiation of Hemibody using Photons >10 MeV
+DW043Z0	1	Beam Radiation of Hemibody using Electrons, Intraoperative
+DW043ZZ	1	Beam Radiation of Hemibody using Electrons
+DW044ZZ	1	Beam Radiation of Hemibody using Heavy Particles (Protons,Ions)
+DW045ZZ	1	Beam Radiation of Hemibody using Neutrons
+DW046ZZ	1	Beam Radiation of Hemibody using Neutron Capture
+DW050ZZ	1	Beam Radiation of Whole Body using Photons <1 MeV
+DW051ZZ	1	Beam Radiation of Whole Body using Photons 1 - 10 MeV
+DW052ZZ	1	Beam Radiation of Whole Body using Photons >10 MeV
+DW053Z0	1	Beam Radiation of Whole Body using Electrons, Intraoperative
+DW053ZZ	1	Beam Radiation of Whole Body using Electrons
+DW054ZZ	1	Beam Radiation of Whole Body using Heavy Particles (Protons,Ions)
+DW055ZZ	1	Beam Radiation of Whole Body using Neutrons
+DW056ZZ	1	Beam Radiation of Whole Body using Neutron Capture
+DW060ZZ	1	Beam Radiation of Pelvic Region using Photons <1 MeV
+DW061ZZ	1	Beam Radiation of Pelvic Region using Photons 1 - 10 MeV
+DW062ZZ	1	Beam Radiation of Pelvic Region using Photons >10 MeV
+DW063Z0	1	Beam Radiation of Pelvic Region using Electrons, Intraoperative
+DW063ZZ	1	Beam Radiation of Pelvic Region using Electrons
+DW064ZZ	1	Beam Radiation of Pelvic Region using Heavy Particles (Protons,Ions)
+DW065ZZ	1	Beam Radiation of Pelvic Region using Neutrons
+DW066ZZ	1	Beam Radiation of Pelvic Region using Neutron Capture
+DW1	0	Radiation Therapy, Anatomical Regions, Brachytherapy
+DW10BB1	1	Low Dose Rate (LDR) Brachytherapy of Cranial Cavity using Palladium 103 (Pd-103), Unidirectional Source
+DW10BBZ	1	Low Dose Rate (LDR) Brachytherapy of Cranial Cavity using Palladium 103 (Pd-103)
+DW1197Z	1	High Dose Rate (HDR) Brachytherapy of Head and Neck using Cesium 137 (Cs-137)
+DW1198Z	1	High Dose Rate (HDR) Brachytherapy of Head and Neck using Iridium 192 (Ir-192)
+DW1199Z	1	High Dose Rate (HDR) Brachytherapy of Head and Neck using Iodine 125 (I-125)
+DW119BZ	1	High Dose Rate (HDR) Brachytherapy of Head and Neck using Palladium 103 (Pd-103)
+DW119CZ	1	High Dose Rate (HDR) Brachytherapy of Head and Neck using Californium 252 (Cf-252)
+DW119YZ	1	High Dose Rate (HDR) Brachytherapy of Head and Neck using Other Isotope
+DW11B6Z	1	Low Dose Rate (LDR) Brachytherapy of Head and Neck using Cesium 131 (Cs-131)
+DW11B7Z	1	Low Dose Rate (LDR) Brachytherapy of Head and Neck using Cesium 137 (Cs-137)
+DW11B8Z	1	Low Dose Rate (LDR) Brachytherapy of Head and Neck using Iridium 192 (Ir-192)
+DW11B9Z	1	Low Dose Rate (LDR) Brachytherapy of Head and Neck using Iodine 125 (I-125)
+DW11BB1	1	Low Dose Rate (LDR) Brachytherapy of Head and Neck using Palladium 103 (Pd-103), Unidirectional Source
+DW11BBZ	1	Low Dose Rate (LDR) Brachytherapy of Head and Neck using Palladium 103 (Pd-103)
+DW11BCZ	1	Low Dose Rate (LDR) Brachytherapy of Head and Neck using Californium 252 (Cf-252)
+DW11BYZ	1	Low Dose Rate (LDR) Brachytherapy of Head and Neck using Other Isotope
+DW1297Z	1	High Dose Rate (HDR) Brachytherapy of Chest using Cesium 137 (Cs-137)
+DW1298Z	1	High Dose Rate (HDR) Brachytherapy of Chest using Iridium 192 (Ir-192)
+DW1299Z	1	High Dose Rate (HDR) Brachytherapy of Chest using Iodine 125 (I-125)
+DW129BZ	1	High Dose Rate (HDR) Brachytherapy of Chest using Palladium 103 (Pd-103)
+DW129CZ	1	High Dose Rate (HDR) Brachytherapy of Chest using Californium 252 (Cf-252)
+DW129YZ	1	High Dose Rate (HDR) Brachytherapy of Chest using Other Isotope
+DW12B6Z	1	Low Dose Rate (LDR) Brachytherapy of Chest using Cesium 131 (Cs-131)
+DW12B7Z	1	Low Dose Rate (LDR) Brachytherapy of Chest using Cesium 137 (Cs-137)
+DW12B8Z	1	Low Dose Rate (LDR) Brachytherapy of Chest using Iridium 192 (Ir-192)
+DW12B9Z	1	Low Dose Rate (LDR) Brachytherapy of Chest using Iodine 125 (I-125)
+DW12BB1	1	Low Dose Rate (LDR) Brachytherapy of Chest using Palladium 103 (Pd-103), Unidirectional Source
+DW12BBZ	1	Low Dose Rate (LDR) Brachytherapy of Chest using Palladium 103 (Pd-103)
+DW12BCZ	1	Low Dose Rate (LDR) Brachytherapy of Chest using Californium 252 (Cf-252)
+DW12BYZ	1	Low Dose Rate (LDR) Brachytherapy of Chest using Other Isotope
+DW1397Z	1	High Dose Rate (HDR) Brachytherapy of Abdomen using Cesium 137 (Cs-137)
+DW1398Z	1	High Dose Rate (HDR) Brachytherapy of Abdomen using Iridium 192 (Ir-192)
+DW1399Z	1	High Dose Rate (HDR) Brachytherapy of Abdomen using Iodine 125 (I-125)
+DW139BZ	1	High Dose Rate (HDR) Brachytherapy of Abdomen using Palladium 103 (Pd-103)
+DW139CZ	1	High Dose Rate (HDR) Brachytherapy of Abdomen using Californium 252 (Cf-252)
+DW139YZ	1	High Dose Rate (HDR) Brachytherapy of Abdomen using Other Isotope
+DW13B6Z	1	Low Dose Rate (LDR) Brachytherapy of Abdomen using Cesium 131 (Cs-131)
+DW13B7Z	1	Low Dose Rate (LDR) Brachytherapy of Abdomen using Cesium 137 (Cs-137)
+DW13B8Z	1	Low Dose Rate (LDR) Brachytherapy of Abdomen using Iridium 192 (Ir-192)
+DW13B9Z	1	Low Dose Rate (LDR) Brachytherapy of Abdomen using Iodine 125 (I-125)
+DW13BB1	1	Low Dose Rate (LDR) Brachytherapy of Abdomen using Palladium 103 (Pd-103), Unidirectional Source
+DW13BBZ	1	Low Dose Rate (LDR) Brachytherapy of Abdomen using Palladium 103 (Pd-103)
+DW13BCZ	1	Low Dose Rate (LDR) Brachytherapy of Abdomen using Californium 252 (Cf-252)
+DW13BYZ	1	Low Dose Rate (LDR) Brachytherapy of Abdomen using Other Isotope
+DW1697Z	1	High Dose Rate (HDR) Brachytherapy of Pelvic Region using Cesium 137 (Cs-137)
+DW1698Z	1	High Dose Rate (HDR) Brachytherapy of Pelvic Region using Iridium 192 (Ir-192)
+DW1699Z	1	High Dose Rate (HDR) Brachytherapy of Pelvic Region using Iodine 125 (I-125)
+DW169BZ	1	High Dose Rate (HDR) Brachytherapy of Pelvic Region using Palladium 103 (Pd-103)
+DW169CZ	1	High Dose Rate (HDR) Brachytherapy of Pelvic Region using Californium 252 (Cf-252)
+DW169YZ	1	High Dose Rate (HDR) Brachytherapy of Pelvic Region using Other Isotope
+DW16B6Z	1	Low Dose Rate (LDR) Brachytherapy of Pelvic Region using Cesium 131 (Cs-131)
+DW16B7Z	1	Low Dose Rate (LDR) Brachytherapy of Pelvic Region using Cesium 137 (Cs-137)
+DW16B8Z	1	Low Dose Rate (LDR) Brachytherapy of Pelvic Region using Iridium 192 (Ir-192)
+DW16B9Z	1	Low Dose Rate (LDR) Brachytherapy of Pelvic Region using Iodine 125 (I-125)
+DW16BB1	1	Low Dose Rate (LDR) Brachytherapy of Pelvic Region using Palladium 103 (Pd-103), Unidirectional Source
+DW16BBZ	1	Low Dose Rate (LDR) Brachytherapy of Pelvic Region using Palladium 103 (Pd-103)
+DW16BCZ	1	Low Dose Rate (LDR) Brachytherapy of Pelvic Region using Californium 252 (Cf-252)
+DW16BYZ	1	Low Dose Rate (LDR) Brachytherapy of Pelvic Region using Other Isotope
+DW1KBB1	1	Low Dose Rate (LDR) Brachytherapy of Upper Back using Palladium 103 (Pd-103), Unidirectional Source
+DW1KBBZ	1	Low Dose Rate (LDR) Brachytherapy of Upper Back using Palladium 103 (Pd-103)
+DW1LBB1	1	Low Dose Rate (LDR) Brachytherapy of Lower Back using Palladium 103 (Pd-103), Unidirectional Source
+DW1LBBZ	1	Low Dose Rate (LDR) Brachytherapy of Lower Back using Palladium 103 (Pd-103)
+DW1PBB1	1	Low Dose Rate (LDR) Brachytherapy of Gastrointestinal Tract using Palladium 103 (Pd-103), Unidirectional Source
+DW1PBBZ	1	Low Dose Rate (LDR) Brachytherapy of Gastrointestinal Tract using Palladium 103 (Pd-103)
+DW1QBB1	1	Low Dose Rate (LDR) Brachytherapy of Respiratory Tract using Palladium 103 (Pd-103), Unidirectional Source
+DW1QBBZ	1	Low Dose Rate (LDR) Brachytherapy of Respiratory Tract using Palladium 103 (Pd-103)
+DW1RBB1	1	Low Dose Rate (LDR) Brachytherapy of Genitourinary Tract using Palladium 103 (Pd-103), Unidirectional Source
+DW1RBBZ	1	Low Dose Rate (LDR) Brachytherapy of Genitourinary Tract using Palladium 103 (Pd-103)
+DW1XBB1	1	Low Dose Rate (LDR) Brachytherapy of Upper Extremity using Palladium 103 (Pd-103), Unidirectional Source
+DW1XBBZ	1	Low Dose Rate (LDR) Brachytherapy of Upper Extremity using Palladium 103 (Pd-103)
+DW1YBB1	1	Low Dose Rate (LDR) Brachytherapy of Lower Extremity using Palladium 103 (Pd-103), Unidirectional Source
+DW1YBBZ	1	Low Dose Rate (LDR) Brachytherapy of Lower Extremity using Palladium 103 (Pd-103)
+DW2	0	Radiation Therapy, Anatomical Regions, Stereotactic Radiosurgery
+DW21DZZ	1	Stereotactic Other Photon Radiosurgery of Head and Neck
+DW21HZZ	1	Stereotactic Particulate Radiosurgery of Head and Neck
+DW21JZZ	1	Stereotactic Gamma Beam Radiosurgery of Head and Neck
+DW22DZZ	1	Stereotactic Other Photon Radiosurgery of Chest
+DW22HZZ	1	Stereotactic Particulate Radiosurgery of Chest
+DW22JZZ	1	Stereotactic Gamma Beam Radiosurgery of Chest
+DW23DZZ	1	Stereotactic Other Photon Radiosurgery of Abdomen
+DW23HZZ	1	Stereotactic Particulate Radiosurgery of Abdomen
+DW23JZZ	1	Stereotactic Gamma Beam Radiosurgery of Abdomen
+DW26DZZ	1	Stereotactic Other Photon Radiosurgery of Pelvic Region
+DW26HZZ	1	Stereotactic Particulate Radiosurgery of Pelvic Region
+DW26JZZ	1	Stereotactic Gamma Beam Radiosurgery of Pelvic Region
+DWY	0	Radiation Therapy, Anatomical Regions, Other Radiation
+DWY17ZZ	1	Contact Radiation of Head and Neck
+DWY18ZZ	1	Hyperthermia of Head and Neck
+DWY1FZZ	1	Plaque Radiation of Head and Neck
+DWY27ZZ	1	Contact Radiation of Chest
+DWY28ZZ	1	Hyperthermia of Chest
+DWY2FZZ	1	Plaque Radiation of Chest
+DWY37ZZ	1	Contact Radiation of Abdomen
+DWY38ZZ	1	Hyperthermia of Abdomen
+DWY3FZZ	1	Plaque Radiation of Abdomen
+DWY47ZZ	1	Contact Radiation of Hemibody
+DWY48ZZ	1	Hyperthermia of Hemibody
+DWY4FZZ	1	Plaque Radiation of Hemibody
+DWY57ZZ	1	Contact Radiation of Whole Body
+DWY58ZZ	1	Hyperthermia of Whole Body
+DWY5FZZ	1	Plaque Radiation of Whole Body
+DWY5GDZ	1	Isotope Administration to Whole Body using Iodine 131 (I-131)
+DWY5GFZ	1	Isotope Administration to Whole Body using Phosphorus 32 (P-32)
+DWY5GGZ	1	Isotope Administration to Whole Body using Strontium 89 (Sr-89)
+DWY5GHZ	1	Isotope Administration to Whole Body using Strontium 90 (Sr-90)
+DWY5GYZ	1	Isotope Administration to Whole Body using Other Isotope
+DWY67ZZ	1	Contact Radiation of Pelvic Region
+DWY68ZZ	1	Hyperthermia of Pelvic Region
+DWY6FZZ	1	Plaque Radiation of Pelvic Region

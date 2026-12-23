@@ -1,0 +1,1533 @@
+0C0	0	Mouth and Throat, Alteration
+0C00X7Z	1	Alteration of Upper Lip with Autologous Tissue Substitute, External Approach
+0C00XJZ	1	Alteration of Upper Lip with Synthetic Substitute, External Approach
+0C00XKZ	1	Alteration of Upper Lip with Nonautologous Tissue Substitute, External Approach
+0C00XZZ	1	Alteration of Upper Lip, External Approach
+0C01X7Z	1	Alteration of Lower Lip with Autologous Tissue Substitute, External Approach
+0C01XJZ	1	Alteration of Lower Lip with Synthetic Substitute, External Approach
+0C01XKZ	1	Alteration of Lower Lip with Nonautologous Tissue Substitute, External Approach
+0C01XZZ	1	Alteration of Lower Lip, External Approach
+0C1	0	Mouth and Throat, Bypass
+0C1S0E4	1	Bypass Larynx to Cutaneous with Endotracheal Airway, Open Approach
+0C1S0F4	1	Bypass Larynx to Cutaneous with Tracheostomy Device, Open Approach
+0C1S0Z4	1	Bypass Larynx to Cutaneous, Open Approach
+0C1S3E4	1	Bypass Larynx to Cutaneous with Endotracheal Airway, Percutaneous Approach
+0C1S3F4	1	Bypass Larynx to Cutaneous with Tracheostomy Device, Percutaneous Approach
+0C1S3Z4	1	Bypass Larynx to Cutaneous, Percutaneous Approach
+0C2	0	Mouth and Throat, Change
+0C2AX0Z	1	Change Drainage Device in Salivary Gland, External Approach
+0C2AXYZ	1	Change Other Device in Salivary Gland, External Approach
+0C2SX0Z	1	Change Drainage Device in Larynx, External Approach
+0C2SXYZ	1	Change Other Device in Larynx, External Approach
+0C2YX0Z	1	Change Drainage Device in Mouth and Throat, External Approach
+0C2YXYZ	1	Change Other Device in Mouth and Throat, External Approach
+0C5	0	Mouth and Throat, Destruction
+0C500ZZ	1	Destruction of Upper Lip, Open Approach
+0C503ZZ	1	Destruction of Upper Lip, Percutaneous Approach
+0C50XZZ	1	Destruction of Upper Lip, External Approach
+0C510ZZ	1	Destruction of Lower Lip, Open Approach
+0C513ZZ	1	Destruction of Lower Lip, Percutaneous Approach
+0C51XZZ	1	Destruction of Lower Lip, External Approach
+0C520ZZ	1	Destruction of Hard Palate, Open Approach
+0C523ZZ	1	Destruction of Hard Palate, Percutaneous Approach
+0C52XZZ	1	Destruction of Hard Palate, External Approach
+0C530ZZ	1	Destruction of Soft Palate, Open Approach
+0C533ZZ	1	Destruction of Soft Palate, Percutaneous Approach
+0C53XZZ	1	Destruction of Soft Palate, External Approach
+0C540ZZ	1	Destruction of Buccal Mucosa, Open Approach
+0C543ZZ	1	Destruction of Buccal Mucosa, Percutaneous Approach
+0C54XZZ	1	Destruction of Buccal Mucosa, External Approach
+0C550ZZ	1	Destruction of Upper Gingiva, Open Approach
+0C553ZZ	1	Destruction of Upper Gingiva, Percutaneous Approach
+0C55XZZ	1	Destruction of Upper Gingiva, External Approach
+0C560ZZ	1	Destruction of Lower Gingiva, Open Approach
+0C563ZZ	1	Destruction of Lower Gingiva, Percutaneous Approach
+0C56XZZ	1	Destruction of Lower Gingiva, External Approach
+0C570ZZ	1	Destruction of Tongue, Open Approach
+0C573ZZ	1	Destruction of Tongue, Percutaneous Approach
+0C57XZZ	1	Destruction of Tongue, External Approach
+0C580ZZ	1	Destruction of Right Parotid Gland, Open Approach
+0C583ZZ	1	Destruction of Right Parotid Gland, Percutaneous Approach
+0C590ZZ	1	Destruction of Left Parotid Gland, Open Approach
+0C593ZZ	1	Destruction of Left Parotid Gland, Percutaneous Approach
+0C5B0ZZ	1	Destruction of Right Parotid Duct, Open Approach
+0C5B3ZZ	1	Destruction of Right Parotid Duct, Percutaneous Approach
+0C5C0ZZ	1	Destruction of Left Parotid Duct, Open Approach
+0C5C3ZZ	1	Destruction of Left Parotid Duct, Percutaneous Approach
+0C5D0ZZ	1	Destruction of Right Sublingual Gland, Open Approach
+0C5D3ZZ	1	Destruction of Right Sublingual Gland, Percutaneous Approach
+0C5F0ZZ	1	Destruction of Left Sublingual Gland, Open Approach
+0C5F3ZZ	1	Destruction of Left Sublingual Gland, Percutaneous Approach
+0C5G0ZZ	1	Destruction of Right Submaxillary Gland, Open Approach
+0C5G3ZZ	1	Destruction of Right Submaxillary Gland, Percutaneous Approach
+0C5H0ZZ	1	Destruction of Left Submaxillary Gland, Open Approach
+0C5H3ZZ	1	Destruction of Left Submaxillary Gland, Percutaneous Approach
+0C5J0ZZ	1	Destruction of Minor Salivary Gland, Open Approach
+0C5J3ZZ	1	Destruction of Minor Salivary Gland, Percutaneous Approach
+0C5M0ZZ	1	Destruction of Pharynx, Open Approach
+0C5M3ZZ	1	Destruction of Pharynx, Percutaneous Approach
+0C5M4ZZ	1	Destruction of Pharynx, Percutaneous Endoscopic Approach
+0C5M7ZZ	1	Destruction of Pharynx, Via Natural or Artificial Opening
+0C5M8ZZ	1	Destruction of Pharynx, Via Natural or Artificial Opening Endoscopic
+0C5N0ZZ	1	Destruction of Uvula, Open Approach
+0C5N3ZZ	1	Destruction of Uvula, Percutaneous Approach
+0C5NXZZ	1	Destruction of Uvula, External Approach
+0C5P0ZZ	1	Destruction of Tonsils, Open Approach
+0C5P3ZZ	1	Destruction of Tonsils, Percutaneous Approach
+0C5PXZZ	1	Destruction of Tonsils, External Approach
+0C5Q0ZZ	1	Destruction of Adenoids, Open Approach
+0C5Q3ZZ	1	Destruction of Adenoids, Percutaneous Approach
+0C5QXZZ	1	Destruction of Adenoids, External Approach
+0C5R0ZZ	1	Destruction of Epiglottis, Open Approach
+0C5R3ZZ	1	Destruction of Epiglottis, Percutaneous Approach
+0C5R4ZZ	1	Destruction of Epiglottis, Percutaneous Endoscopic Approach
+0C5R7ZZ	1	Destruction of Epiglottis, Via Natural or Artificial Opening
+0C5R8ZZ	1	Destruction of Epiglottis, Via Natural or Artificial Opening Endoscopic
+0C5S0ZZ	1	Destruction of Larynx, Open Approach
+0C5S3ZZ	1	Destruction of Larynx, Percutaneous Approach
+0C5S4ZZ	1	Destruction of Larynx, Percutaneous Endoscopic Approach
+0C5S7ZZ	1	Destruction of Larynx, Via Natural or Artificial Opening
+0C5S8ZZ	1	Destruction of Larynx, Via Natural or Artificial Opening Endoscopic
+0C5T0ZZ	1	Destruction of Right Vocal Cord, Open Approach
+0C5T3ZZ	1	Destruction of Right Vocal Cord, Percutaneous Approach
+0C5T4ZZ	1	Destruction of Right Vocal Cord, Percutaneous Endoscopic Approach
+0C5T7ZZ	1	Destruction of Right Vocal Cord, Via Natural or Artificial Opening
+0C5T8ZZ	1	Destruction of Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0C5V0ZZ	1	Destruction of Left Vocal Cord, Open Approach
+0C5V3ZZ	1	Destruction of Left Vocal Cord, Percutaneous Approach
+0C5V4ZZ	1	Destruction of Left Vocal Cord, Percutaneous Endoscopic Approach
+0C5V7ZZ	1	Destruction of Left Vocal Cord, Via Natural or Artificial Opening
+0C5V8ZZ	1	Destruction of Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0C5W0Z0	1	Destruction of Upper Tooth, Single, Open Approach
+0C5W0Z1	1	Destruction of Upper Tooth, Multiple, Open Approach
+0C5W0Z2	1	Destruction of Upper Tooth, All, Open Approach
+0C5WXZ0	1	Destruction of Upper Tooth, Single, External Approach
+0C5WXZ1	1	Destruction of Upper Tooth, Multiple, External Approach
+0C5WXZ2	1	Destruction of Upper Tooth, All, External Approach
+0C5X0Z0	1	Destruction of Lower Tooth, Single, Open Approach
+0C5X0Z1	1	Destruction of Lower Tooth, Multiple, Open Approach
+0C5X0Z2	1	Destruction of Lower Tooth, All, Open Approach
+0C5XXZ0	1	Destruction of Lower Tooth, Single, External Approach
+0C5XXZ1	1	Destruction of Lower Tooth, Multiple, External Approach
+0C5XXZ2	1	Destruction of Lower Tooth, All, External Approach
+0C7	0	Mouth and Throat, Dilation
+0C7B0DZ	1	Dilation of Right Parotid Duct with Intraluminal Device, Open Approach
+0C7B0ZZ	1	Dilation of Right Parotid Duct, Open Approach
+0C7B3DZ	1	Dilation of Right Parotid Duct with Intraluminal Device, Percutaneous Approach
+0C7B3ZZ	1	Dilation of Right Parotid Duct, Percutaneous Approach
+0C7B7DZ	1	Dilation of Right Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening
+0C7B7ZZ	1	Dilation of Right Parotid Duct, Via Natural or Artificial Opening
+0C7C0DZ	1	Dilation of Left Parotid Duct with Intraluminal Device, Open Approach
+0C7C0ZZ	1	Dilation of Left Parotid Duct, Open Approach
+0C7C3DZ	1	Dilation of Left Parotid Duct with Intraluminal Device, Percutaneous Approach
+0C7C3ZZ	1	Dilation of Left Parotid Duct, Percutaneous Approach
+0C7C7DZ	1	Dilation of Left Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening
+0C7C7ZZ	1	Dilation of Left Parotid Duct, Via Natural or Artificial Opening
+0C7M7DZ	1	Dilation of Pharynx with Intraluminal Device, Via Natural or Artificial Opening
+0C7M7ZZ	1	Dilation of Pharynx, Via Natural or Artificial Opening
+0C7M8DZ	1	Dilation of Pharynx with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0C7M8ZZ	1	Dilation of Pharynx, Via Natural or Artificial Opening Endoscopic
+0C7S0DZ	1	Dilation of Larynx with Intraluminal Device, Open Approach
+0C7S0ZZ	1	Dilation of Larynx, Open Approach
+0C7S3DZ	1	Dilation of Larynx with Intraluminal Device, Percutaneous Approach
+0C7S3ZZ	1	Dilation of Larynx, Percutaneous Approach
+0C7S4DZ	1	Dilation of Larynx with Intraluminal Device, Percutaneous Endoscopic Approach
+0C7S4ZZ	1	Dilation of Larynx, Percutaneous Endoscopic Approach
+0C7S7DZ	1	Dilation of Larynx with Intraluminal Device, Via Natural or Artificial Opening
+0C7S7ZZ	1	Dilation of Larynx, Via Natural or Artificial Opening
+0C7S8DZ	1	Dilation of Larynx with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0C7S8ZZ	1	Dilation of Larynx, Via Natural or Artificial Opening Endoscopic
+0C9	0	Mouth and Throat, Drainage
+0C9000Z	1	Drainage of Upper Lip with Drainage Device, Open Approach
+0C900ZX	1	Drainage of Upper Lip, Open Approach, Diagnostic
+0C900ZZ	1	Drainage of Upper Lip, Open Approach
+0C9030Z	1	Drainage of Upper Lip with Drainage Device, Percutaneous Approach
+0C903ZX	1	Drainage of Upper Lip, Percutaneous Approach, Diagnostic
+0C903ZZ	1	Drainage of Upper Lip, Percutaneous Approach
+0C90X0Z	1	Drainage of Upper Lip with Drainage Device, External Approach
+0C90XZX	1	Drainage of Upper Lip, External Approach, Diagnostic
+0C90XZZ	1	Drainage of Upper Lip, External Approach
+0C9100Z	1	Drainage of Lower Lip with Drainage Device, Open Approach
+0C910ZX	1	Drainage of Lower Lip, Open Approach, Diagnostic
+0C910ZZ	1	Drainage of Lower Lip, Open Approach
+0C9130Z	1	Drainage of Lower Lip with Drainage Device, Percutaneous Approach
+0C913ZX	1	Drainage of Lower Lip, Percutaneous Approach, Diagnostic
+0C913ZZ	1	Drainage of Lower Lip, Percutaneous Approach
+0C91X0Z	1	Drainage of Lower Lip with Drainage Device, External Approach
+0C91XZX	1	Drainage of Lower Lip, External Approach, Diagnostic
+0C91XZZ	1	Drainage of Lower Lip, External Approach
+0C9200Z	1	Drainage of Hard Palate with Drainage Device, Open Approach
+0C920ZX	1	Drainage of Hard Palate, Open Approach, Diagnostic
+0C920ZZ	1	Drainage of Hard Palate, Open Approach
+0C9230Z	1	Drainage of Hard Palate with Drainage Device, Percutaneous Approach
+0C923ZX	1	Drainage of Hard Palate, Percutaneous Approach, Diagnostic
+0C923ZZ	1	Drainage of Hard Palate, Percutaneous Approach
+0C92X0Z	1	Drainage of Hard Palate with Drainage Device, External Approach
+0C92XZX	1	Drainage of Hard Palate, External Approach, Diagnostic
+0C92XZZ	1	Drainage of Hard Palate, External Approach
+0C9300Z	1	Drainage of Soft Palate with Drainage Device, Open Approach
+0C930ZX	1	Drainage of Soft Palate, Open Approach, Diagnostic
+0C930ZZ	1	Drainage of Soft Palate, Open Approach
+0C9330Z	1	Drainage of Soft Palate with Drainage Device, Percutaneous Approach
+0C933ZX	1	Drainage of Soft Palate, Percutaneous Approach, Diagnostic
+0C933ZZ	1	Drainage of Soft Palate, Percutaneous Approach
+0C93X0Z	1	Drainage of Soft Palate with Drainage Device, External Approach
+0C93XZX	1	Drainage of Soft Palate, External Approach, Diagnostic
+0C93XZZ	1	Drainage of Soft Palate, External Approach
+0C9400Z	1	Drainage of Buccal Mucosa with Drainage Device, Open Approach
+0C940ZX	1	Drainage of Buccal Mucosa, Open Approach, Diagnostic
+0C940ZZ	1	Drainage of Buccal Mucosa, Open Approach
+0C9430Z	1	Drainage of Buccal Mucosa with Drainage Device, Percutaneous Approach
+0C943ZX	1	Drainage of Buccal Mucosa, Percutaneous Approach, Diagnostic
+0C943ZZ	1	Drainage of Buccal Mucosa, Percutaneous Approach
+0C94X0Z	1	Drainage of Buccal Mucosa with Drainage Device, External Approach
+0C94XZX	1	Drainage of Buccal Mucosa, External Approach, Diagnostic
+0C94XZZ	1	Drainage of Buccal Mucosa, External Approach
+0C9500Z	1	Drainage of Upper Gingiva with Drainage Device, Open Approach
+0C950ZX	1	Drainage of Upper Gingiva, Open Approach, Diagnostic
+0C950ZZ	1	Drainage of Upper Gingiva, Open Approach
+0C9530Z	1	Drainage of Upper Gingiva with Drainage Device, Percutaneous Approach
+0C953ZX	1	Drainage of Upper Gingiva, Percutaneous Approach, Diagnostic
+0C953ZZ	1	Drainage of Upper Gingiva, Percutaneous Approach
+0C95X0Z	1	Drainage of Upper Gingiva with Drainage Device, External Approach
+0C95XZX	1	Drainage of Upper Gingiva, External Approach, Diagnostic
+0C95XZZ	1	Drainage of Upper Gingiva, External Approach
+0C9600Z	1	Drainage of Lower Gingiva with Drainage Device, Open Approach
+0C960ZX	1	Drainage of Lower Gingiva, Open Approach, Diagnostic
+0C960ZZ	1	Drainage of Lower Gingiva, Open Approach
+0C9630Z	1	Drainage of Lower Gingiva with Drainage Device, Percutaneous Approach
+0C963ZX	1	Drainage of Lower Gingiva, Percutaneous Approach, Diagnostic
+0C963ZZ	1	Drainage of Lower Gingiva, Percutaneous Approach
+0C96X0Z	1	Drainage of Lower Gingiva with Drainage Device, External Approach
+0C96XZX	1	Drainage of Lower Gingiva, External Approach, Diagnostic
+0C96XZZ	1	Drainage of Lower Gingiva, External Approach
+0C9700Z	1	Drainage of Tongue with Drainage Device, Open Approach
+0C970ZX	1	Drainage of Tongue, Open Approach, Diagnostic
+0C970ZZ	1	Drainage of Tongue, Open Approach
+0C9730Z	1	Drainage of Tongue with Drainage Device, Percutaneous Approach
+0C973ZX	1	Drainage of Tongue, Percutaneous Approach, Diagnostic
+0C973ZZ	1	Drainage of Tongue, Percutaneous Approach
+0C97X0Z	1	Drainage of Tongue with Drainage Device, External Approach
+0C97XZX	1	Drainage of Tongue, External Approach, Diagnostic
+0C97XZZ	1	Drainage of Tongue, External Approach
+0C9800Z	1	Drainage of Right Parotid Gland with Drainage Device, Open Approach
+0C980ZX	1	Drainage of Right Parotid Gland, Open Approach, Diagnostic
+0C980ZZ	1	Drainage of Right Parotid Gland, Open Approach
+0C9830Z	1	Drainage of Right Parotid Gland with Drainage Device, Percutaneous Approach
+0C983ZX	1	Drainage of Right Parotid Gland, Percutaneous Approach, Diagnostic
+0C983ZZ	1	Drainage of Right Parotid Gland, Percutaneous Approach
+0C9900Z	1	Drainage of Left Parotid Gland with Drainage Device, Open Approach
+0C990ZX	1	Drainage of Left Parotid Gland, Open Approach, Diagnostic
+0C990ZZ	1	Drainage of Left Parotid Gland, Open Approach
+0C9930Z	1	Drainage of Left Parotid Gland with Drainage Device, Percutaneous Approach
+0C993ZX	1	Drainage of Left Parotid Gland, Percutaneous Approach, Diagnostic
+0C993ZZ	1	Drainage of Left Parotid Gland, Percutaneous Approach
+0C9B00Z	1	Drainage of Right Parotid Duct with Drainage Device, Open Approach
+0C9B0ZX	1	Drainage of Right Parotid Duct, Open Approach, Diagnostic
+0C9B0ZZ	1	Drainage of Right Parotid Duct, Open Approach
+0C9B30Z	1	Drainage of Right Parotid Duct with Drainage Device, Percutaneous Approach
+0C9B3ZX	1	Drainage of Right Parotid Duct, Percutaneous Approach, Diagnostic
+0C9B3ZZ	1	Drainage of Right Parotid Duct, Percutaneous Approach
+0C9C00Z	1	Drainage of Left Parotid Duct with Drainage Device, Open Approach
+0C9C0ZX	1	Drainage of Left Parotid Duct, Open Approach, Diagnostic
+0C9C0ZZ	1	Drainage of Left Parotid Duct, Open Approach
+0C9C30Z	1	Drainage of Left Parotid Duct with Drainage Device, Percutaneous Approach
+0C9C3ZX	1	Drainage of Left Parotid Duct, Percutaneous Approach, Diagnostic
+0C9C3ZZ	1	Drainage of Left Parotid Duct, Percutaneous Approach
+0C9D00Z	1	Drainage of Right Sublingual Gland with Drainage Device, Open Approach
+0C9D0ZX	1	Drainage of Right Sublingual Gland, Open Approach, Diagnostic
+0C9D0ZZ	1	Drainage of Right Sublingual Gland, Open Approach
+0C9D30Z	1	Drainage of Right Sublingual Gland with Drainage Device, Percutaneous Approach
+0C9D3ZX	1	Drainage of Right Sublingual Gland, Percutaneous Approach, Diagnostic
+0C9D3ZZ	1	Drainage of Right Sublingual Gland, Percutaneous Approach
+0C9F00Z	1	Drainage of Left Sublingual Gland with Drainage Device, Open Approach
+0C9F0ZX	1	Drainage of Left Sublingual Gland, Open Approach, Diagnostic
+0C9F0ZZ	1	Drainage of Left Sublingual Gland, Open Approach
+0C9F30Z	1	Drainage of Left Sublingual Gland with Drainage Device, Percutaneous Approach
+0C9F3ZX	1	Drainage of Left Sublingual Gland, Percutaneous Approach, Diagnostic
+0C9F3ZZ	1	Drainage of Left Sublingual Gland, Percutaneous Approach
+0C9G00Z	1	Drainage of Right Submaxillary Gland with Drainage Device, Open Approach
+0C9G0ZX	1	Drainage of Right Submaxillary Gland, Open Approach, Diagnostic
+0C9G0ZZ	1	Drainage of Right Submaxillary Gland, Open Approach
+0C9G30Z	1	Drainage of Right Submaxillary Gland with Drainage Device, Percutaneous Approach
+0C9G3ZX	1	Drainage of Right Submaxillary Gland, Percutaneous Approach, Diagnostic
+0C9G3ZZ	1	Drainage of Right Submaxillary Gland, Percutaneous Approach
+0C9H00Z	1	Drainage of Left Submaxillary Gland with Drainage Device, Open Approach
+0C9H0ZX	1	Drainage of Left Submaxillary Gland, Open Approach, Diagnostic
+0C9H0ZZ	1	Drainage of Left Submaxillary Gland, Open Approach
+0C9H30Z	1	Drainage of Left Submaxillary Gland with Drainage Device, Percutaneous Approach
+0C9H3ZX	1	Drainage of Left Submaxillary Gland, Percutaneous Approach, Diagnostic
+0C9H3ZZ	1	Drainage of Left Submaxillary Gland, Percutaneous Approach
+0C9J00Z	1	Drainage of Minor Salivary Gland with Drainage Device, Open Approach
+0C9J0ZX	1	Drainage of Minor Salivary Gland, Open Approach, Diagnostic
+0C9J0ZZ	1	Drainage of Minor Salivary Gland, Open Approach
+0C9J30Z	1	Drainage of Minor Salivary Gland with Drainage Device, Percutaneous Approach
+0C9J3ZX	1	Drainage of Minor Salivary Gland, Percutaneous Approach, Diagnostic
+0C9J3ZZ	1	Drainage of Minor Salivary Gland, Percutaneous Approach
+0C9M00Z	1	Drainage of Pharynx with Drainage Device, Open Approach
+0C9M0ZX	1	Drainage of Pharynx, Open Approach, Diagnostic
+0C9M0ZZ	1	Drainage of Pharynx, Open Approach
+0C9M30Z	1	Drainage of Pharynx with Drainage Device, Percutaneous Approach
+0C9M3ZX	1	Drainage of Pharynx, Percutaneous Approach, Diagnostic
+0C9M3ZZ	1	Drainage of Pharynx, Percutaneous Approach
+0C9M40Z	1	Drainage of Pharynx with Drainage Device, Percutaneous Endoscopic Approach
+0C9M4ZX	1	Drainage of Pharynx, Percutaneous Endoscopic Approach, Diagnostic
+0C9M4ZZ	1	Drainage of Pharynx, Percutaneous Endoscopic Approach
+0C9M70Z	1	Drainage of Pharynx with Drainage Device, Via Natural or Artificial Opening
+0C9M7ZX	1	Drainage of Pharynx, Via Natural or Artificial Opening, Diagnostic
+0C9M7ZZ	1	Drainage of Pharynx, Via Natural or Artificial Opening
+0C9M80Z	1	Drainage of Pharynx with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0C9M8ZX	1	Drainage of Pharynx, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0C9M8ZZ	1	Drainage of Pharynx, Via Natural or Artificial Opening Endoscopic
+0C9N00Z	1	Drainage of Uvula with Drainage Device, Open Approach
+0C9N0ZX	1	Drainage of Uvula, Open Approach, Diagnostic
+0C9N0ZZ	1	Drainage of Uvula, Open Approach
+0C9N30Z	1	Drainage of Uvula with Drainage Device, Percutaneous Approach
+0C9N3ZX	1	Drainage of Uvula, Percutaneous Approach, Diagnostic
+0C9N3ZZ	1	Drainage of Uvula, Percutaneous Approach
+0C9NX0Z	1	Drainage of Uvula with Drainage Device, External Approach
+0C9NXZX	1	Drainage of Uvula, External Approach, Diagnostic
+0C9NXZZ	1	Drainage of Uvula, External Approach
+0C9P00Z	1	Drainage of Tonsils with Drainage Device, Open Approach
+0C9P0ZX	1	Drainage of Tonsils, Open Approach, Diagnostic
+0C9P0ZZ	1	Drainage of Tonsils, Open Approach
+0C9P30Z	1	Drainage of Tonsils with Drainage Device, Percutaneous Approach
+0C9P3ZX	1	Drainage of Tonsils, Percutaneous Approach, Diagnostic
+0C9P3ZZ	1	Drainage of Tonsils, Percutaneous Approach
+0C9PX0Z	1	Drainage of Tonsils with Drainage Device, External Approach
+0C9PXZX	1	Drainage of Tonsils, External Approach, Diagnostic
+0C9PXZZ	1	Drainage of Tonsils, External Approach
+0C9Q00Z	1	Drainage of Adenoids with Drainage Device, Open Approach
+0C9Q0ZX	1	Drainage of Adenoids, Open Approach, Diagnostic
+0C9Q0ZZ	1	Drainage of Adenoids, Open Approach
+0C9Q30Z	1	Drainage of Adenoids with Drainage Device, Percutaneous Approach
+0C9Q3ZX	1	Drainage of Adenoids, Percutaneous Approach, Diagnostic
+0C9Q3ZZ	1	Drainage of Adenoids, Percutaneous Approach
+0C9QX0Z	1	Drainage of Adenoids with Drainage Device, External Approach
+0C9QXZX	1	Drainage of Adenoids, External Approach, Diagnostic
+0C9QXZZ	1	Drainage of Adenoids, External Approach
+0C9R00Z	1	Drainage of Epiglottis with Drainage Device, Open Approach
+0C9R0ZX	1	Drainage of Epiglottis, Open Approach, Diagnostic
+0C9R0ZZ	1	Drainage of Epiglottis, Open Approach
+0C9R30Z	1	Drainage of Epiglottis with Drainage Device, Percutaneous Approach
+0C9R3ZX	1	Drainage of Epiglottis, Percutaneous Approach, Diagnostic
+0C9R3ZZ	1	Drainage of Epiglottis, Percutaneous Approach
+0C9R40Z	1	Drainage of Epiglottis with Drainage Device, Percutaneous Endoscopic Approach
+0C9R4ZX	1	Drainage of Epiglottis, Percutaneous Endoscopic Approach, Diagnostic
+0C9R4ZZ	1	Drainage of Epiglottis, Percutaneous Endoscopic Approach
+0C9R70Z	1	Drainage of Epiglottis with Drainage Device, Via Natural or Artificial Opening
+0C9R7ZX	1	Drainage of Epiglottis, Via Natural or Artificial Opening, Diagnostic
+0C9R7ZZ	1	Drainage of Epiglottis, Via Natural or Artificial Opening
+0C9R80Z	1	Drainage of Epiglottis with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0C9R8ZX	1	Drainage of Epiglottis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0C9R8ZZ	1	Drainage of Epiglottis, Via Natural or Artificial Opening Endoscopic
+0C9S00Z	1	Drainage of Larynx with Drainage Device, Open Approach
+0C9S0ZX	1	Drainage of Larynx, Open Approach, Diagnostic
+0C9S0ZZ	1	Drainage of Larynx, Open Approach
+0C9S30Z	1	Drainage of Larynx with Drainage Device, Percutaneous Approach
+0C9S3ZX	1	Drainage of Larynx, Percutaneous Approach, Diagnostic
+0C9S3ZZ	1	Drainage of Larynx, Percutaneous Approach
+0C9S40Z	1	Drainage of Larynx with Drainage Device, Percutaneous Endoscopic Approach
+0C9S4ZX	1	Drainage of Larynx, Percutaneous Endoscopic Approach, Diagnostic
+0C9S4ZZ	1	Drainage of Larynx, Percutaneous Endoscopic Approach
+0C9S70Z	1	Drainage of Larynx with Drainage Device, Via Natural or Artificial Opening
+0C9S7ZX	1	Drainage of Larynx, Via Natural or Artificial Opening, Diagnostic
+0C9S7ZZ	1	Drainage of Larynx, Via Natural or Artificial Opening
+0C9S80Z	1	Drainage of Larynx with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0C9S8ZX	1	Drainage of Larynx, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0C9S8ZZ	1	Drainage of Larynx, Via Natural or Artificial Opening Endoscopic
+0C9T00Z	1	Drainage of Right Vocal Cord with Drainage Device, Open Approach
+0C9T0ZX	1	Drainage of Right Vocal Cord, Open Approach, Diagnostic
+0C9T0ZZ	1	Drainage of Right Vocal Cord, Open Approach
+0C9T30Z	1	Drainage of Right Vocal Cord with Drainage Device, Percutaneous Approach
+0C9T3ZX	1	Drainage of Right Vocal Cord, Percutaneous Approach, Diagnostic
+0C9T3ZZ	1	Drainage of Right Vocal Cord, Percutaneous Approach
+0C9T40Z	1	Drainage of Right Vocal Cord with Drainage Device, Percutaneous Endoscopic Approach
+0C9T4ZX	1	Drainage of Right Vocal Cord, Percutaneous Endoscopic Approach, Diagnostic
+0C9T4ZZ	1	Drainage of Right Vocal Cord, Percutaneous Endoscopic Approach
+0C9T70Z	1	Drainage of Right Vocal Cord with Drainage Device, Via Natural or Artificial Opening
+0C9T7ZX	1	Drainage of Right Vocal Cord, Via Natural or Artificial Opening, Diagnostic
+0C9T7ZZ	1	Drainage of Right Vocal Cord, Via Natural or Artificial Opening
+0C9T80Z	1	Drainage of Right Vocal Cord with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0C9T8ZX	1	Drainage of Right Vocal Cord, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0C9T8ZZ	1	Drainage of Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0C9V00Z	1	Drainage of Left Vocal Cord with Drainage Device, Open Approach
+0C9V0ZX	1	Drainage of Left Vocal Cord, Open Approach, Diagnostic
+0C9V0ZZ	1	Drainage of Left Vocal Cord, Open Approach
+0C9V30Z	1	Drainage of Left Vocal Cord with Drainage Device, Percutaneous Approach
+0C9V3ZX	1	Drainage of Left Vocal Cord, Percutaneous Approach, Diagnostic
+0C9V3ZZ	1	Drainage of Left Vocal Cord, Percutaneous Approach
+0C9V40Z	1	Drainage of Left Vocal Cord with Drainage Device, Percutaneous Endoscopic Approach
+0C9V4ZX	1	Drainage of Left Vocal Cord, Percutaneous Endoscopic Approach, Diagnostic
+0C9V4ZZ	1	Drainage of Left Vocal Cord, Percutaneous Endoscopic Approach
+0C9V70Z	1	Drainage of Left Vocal Cord with Drainage Device, Via Natural or Artificial Opening
+0C9V7ZX	1	Drainage of Left Vocal Cord, Via Natural or Artificial Opening, Diagnostic
+0C9V7ZZ	1	Drainage of Left Vocal Cord, Via Natural or Artificial Opening
+0C9V80Z	1	Drainage of Left Vocal Cord with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0C9V8ZX	1	Drainage of Left Vocal Cord, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0C9V8ZZ	1	Drainage of Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0C9W000	1	Drainage of Upper Tooth with Drainage Device, Open Approach, Single
+0C9W001	1	Drainage of Upper Tooth with Drainage Device, Open Approach, Multiple
+0C9W002	1	Drainage of Upper Tooth with Drainage Device, Open Approach, All
+0C9W0Z0	1	Drainage of Upper Tooth, Open Approach, Single
+0C9W0Z1	1	Drainage of Upper Tooth, Open Approach, Multiple
+0C9W0Z2	1	Drainage of Upper Tooth, Open Approach, All
+0C9WX00	1	Drainage of Upper Tooth with Drainage Device, External Approach, Single
+0C9WX01	1	Drainage of Upper Tooth with Drainage Device, External Approach, Multiple
+0C9WX02	1	Drainage of Upper Tooth with Drainage Device, External Approach, All
+0C9WXZ0	1	Drainage of Upper Tooth, External Approach, Single
+0C9WXZ1	1	Drainage of Upper Tooth, External Approach, Multiple
+0C9WXZ2	1	Drainage of Upper Tooth, External Approach, All
+0C9X000	1	Drainage of Lower Tooth with Drainage Device, Open Approach, Single
+0C9X001	1	Drainage of Lower Tooth with Drainage Device, Open Approach, Multiple
+0C9X002	1	Drainage of Lower Tooth with Drainage Device, Open Approach, All
+0C9X0Z0	1	Drainage of Lower Tooth, Open Approach, Single
+0C9X0Z1	1	Drainage of Lower Tooth, Open Approach, Multiple
+0C9X0Z2	1	Drainage of Lower Tooth, Open Approach, All
+0C9XX00	1	Drainage of Lower Tooth with Drainage Device, External Approach, Single
+0C9XX01	1	Drainage of Lower Tooth with Drainage Device, External Approach, Multiple
+0C9XX02	1	Drainage of Lower Tooth with Drainage Device, External Approach, All
+0C9XXZ0	1	Drainage of Lower Tooth, External Approach, Single
+0C9XXZ1	1	Drainage of Lower Tooth, External Approach, Multiple
+0C9XXZ2	1	Drainage of Lower Tooth, External Approach, All
+0CB	0	Mouth and Throat, Excision
+0CB00ZX	1	Excision of Upper Lip, Open Approach, Diagnostic
+0CB00ZZ	1	Excision of Upper Lip, Open Approach
+0CB03ZX	1	Excision of Upper Lip, Percutaneous Approach, Diagnostic
+0CB03ZZ	1	Excision of Upper Lip, Percutaneous Approach
+0CB0XZX	1	Excision of Upper Lip, External Approach, Diagnostic
+0CB0XZZ	1	Excision of Upper Lip, External Approach
+0CB10ZX	1	Excision of Lower Lip, Open Approach, Diagnostic
+0CB10ZZ	1	Excision of Lower Lip, Open Approach
+0CB13ZX	1	Excision of Lower Lip, Percutaneous Approach, Diagnostic
+0CB13ZZ	1	Excision of Lower Lip, Percutaneous Approach
+0CB1XZX	1	Excision of Lower Lip, External Approach, Diagnostic
+0CB1XZZ	1	Excision of Lower Lip, External Approach
+0CB20ZX	1	Excision of Hard Palate, Open Approach, Diagnostic
+0CB20ZZ	1	Excision of Hard Palate, Open Approach
+0CB23ZX	1	Excision of Hard Palate, Percutaneous Approach, Diagnostic
+0CB23ZZ	1	Excision of Hard Palate, Percutaneous Approach
+0CB2XZX	1	Excision of Hard Palate, External Approach, Diagnostic
+0CB2XZZ	1	Excision of Hard Palate, External Approach
+0CB30ZX	1	Excision of Soft Palate, Open Approach, Diagnostic
+0CB30ZZ	1	Excision of Soft Palate, Open Approach
+0CB33ZX	1	Excision of Soft Palate, Percutaneous Approach, Diagnostic
+0CB33ZZ	1	Excision of Soft Palate, Percutaneous Approach
+0CB3XZX	1	Excision of Soft Palate, External Approach, Diagnostic
+0CB3XZZ	1	Excision of Soft Palate, External Approach
+0CB40ZX	1	Excision of Buccal Mucosa, Open Approach, Diagnostic
+0CB40ZZ	1	Excision of Buccal Mucosa, Open Approach
+0CB43ZX	1	Excision of Buccal Mucosa, Percutaneous Approach, Diagnostic
+0CB43ZZ	1	Excision of Buccal Mucosa, Percutaneous Approach
+0CB4XZX	1	Excision of Buccal Mucosa, External Approach, Diagnostic
+0CB4XZZ	1	Excision of Buccal Mucosa, External Approach
+0CB50ZX	1	Excision of Upper Gingiva, Open Approach, Diagnostic
+0CB50ZZ	1	Excision of Upper Gingiva, Open Approach
+0CB53ZX	1	Excision of Upper Gingiva, Percutaneous Approach, Diagnostic
+0CB53ZZ	1	Excision of Upper Gingiva, Percutaneous Approach
+0CB5XZX	1	Excision of Upper Gingiva, External Approach, Diagnostic
+0CB5XZZ	1	Excision of Upper Gingiva, External Approach
+0CB60ZX	1	Excision of Lower Gingiva, Open Approach, Diagnostic
+0CB60ZZ	1	Excision of Lower Gingiva, Open Approach
+0CB63ZX	1	Excision of Lower Gingiva, Percutaneous Approach, Diagnostic
+0CB63ZZ	1	Excision of Lower Gingiva, Percutaneous Approach
+0CB6XZX	1	Excision of Lower Gingiva, External Approach, Diagnostic
+0CB6XZZ	1	Excision of Lower Gingiva, External Approach
+0CB70ZX	1	Excision of Tongue, Open Approach, Diagnostic
+0CB70ZZ	1	Excision of Tongue, Open Approach
+0CB73ZX	1	Excision of Tongue, Percutaneous Approach, Diagnostic
+0CB73ZZ	1	Excision of Tongue, Percutaneous Approach
+0CB7XZX	1	Excision of Tongue, External Approach, Diagnostic
+0CB7XZZ	1	Excision of Tongue, External Approach
+0CB80ZX	1	Excision of Right Parotid Gland, Open Approach, Diagnostic
+0CB80ZZ	1	Excision of Right Parotid Gland, Open Approach
+0CB83ZX	1	Excision of Right Parotid Gland, Percutaneous Approach, Diagnostic
+0CB83ZZ	1	Excision of Right Parotid Gland, Percutaneous Approach
+0CB90ZX	1	Excision of Left Parotid Gland, Open Approach, Diagnostic
+0CB90ZZ	1	Excision of Left Parotid Gland, Open Approach
+0CB93ZX	1	Excision of Left Parotid Gland, Percutaneous Approach, Diagnostic
+0CB93ZZ	1	Excision of Left Parotid Gland, Percutaneous Approach
+0CBB0ZX	1	Excision of Right Parotid Duct, Open Approach, Diagnostic
+0CBB0ZZ	1	Excision of Right Parotid Duct, Open Approach
+0CBB3ZX	1	Excision of Right Parotid Duct, Percutaneous Approach, Diagnostic
+0CBB3ZZ	1	Excision of Right Parotid Duct, Percutaneous Approach
+0CBC0ZX	1	Excision of Left Parotid Duct, Open Approach, Diagnostic
+0CBC0ZZ	1	Excision of Left Parotid Duct, Open Approach
+0CBC3ZX	1	Excision of Left Parotid Duct, Percutaneous Approach, Diagnostic
+0CBC3ZZ	1	Excision of Left Parotid Duct, Percutaneous Approach
+0CBD0ZX	1	Excision of Right Sublingual Gland, Open Approach, Diagnostic
+0CBD0ZZ	1	Excision of Right Sublingual Gland, Open Approach
+0CBD3ZX	1	Excision of Right Sublingual Gland, Percutaneous Approach, Diagnostic
+0CBD3ZZ	1	Excision of Right Sublingual Gland, Percutaneous Approach
+0CBF0ZX	1	Excision of Left Sublingual Gland, Open Approach, Diagnostic
+0CBF0ZZ	1	Excision of Left Sublingual Gland, Open Approach
+0CBF3ZX	1	Excision of Left Sublingual Gland, Percutaneous Approach, Diagnostic
+0CBF3ZZ	1	Excision of Left Sublingual Gland, Percutaneous Approach
+0CBG0ZX	1	Excision of Right Submaxillary Gland, Open Approach, Diagnostic
+0CBG0ZZ	1	Excision of Right Submaxillary Gland, Open Approach
+0CBG3ZX	1	Excision of Right Submaxillary Gland, Percutaneous Approach, Diagnostic
+0CBG3ZZ	1	Excision of Right Submaxillary Gland, Percutaneous Approach
+0CBH0ZX	1	Excision of Left Submaxillary Gland, Open Approach, Diagnostic
+0CBH0ZZ	1	Excision of Left Submaxillary Gland, Open Approach
+0CBH3ZX	1	Excision of Left Submaxillary Gland, Percutaneous Approach, Diagnostic
+0CBH3ZZ	1	Excision of Left Submaxillary Gland, Percutaneous Approach
+0CBJ0ZX	1	Excision of Minor Salivary Gland, Open Approach, Diagnostic
+0CBJ0ZZ	1	Excision of Minor Salivary Gland, Open Approach
+0CBJ3ZX	1	Excision of Minor Salivary Gland, Percutaneous Approach, Diagnostic
+0CBJ3ZZ	1	Excision of Minor Salivary Gland, Percutaneous Approach
+0CBM0ZX	1	Excision of Pharynx, Open Approach, Diagnostic
+0CBM0ZZ	1	Excision of Pharynx, Open Approach
+0CBM3ZX	1	Excision of Pharynx, Percutaneous Approach, Diagnostic
+0CBM3ZZ	1	Excision of Pharynx, Percutaneous Approach
+0CBM4ZX	1	Excision of Pharynx, Percutaneous Endoscopic Approach, Diagnostic
+0CBM4ZZ	1	Excision of Pharynx, Percutaneous Endoscopic Approach
+0CBM7ZX	1	Excision of Pharynx, Via Natural or Artificial Opening, Diagnostic
+0CBM7ZZ	1	Excision of Pharynx, Via Natural or Artificial Opening
+0CBM8ZX	1	Excision of Pharynx, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0CBM8ZZ	1	Excision of Pharynx, Via Natural or Artificial Opening Endoscopic
+0CBN0ZX	1	Excision of Uvula, Open Approach, Diagnostic
+0CBN0ZZ	1	Excision of Uvula, Open Approach
+0CBN3ZX	1	Excision of Uvula, Percutaneous Approach, Diagnostic
+0CBN3ZZ	1	Excision of Uvula, Percutaneous Approach
+0CBNXZX	1	Excision of Uvula, External Approach, Diagnostic
+0CBNXZZ	1	Excision of Uvula, External Approach
+0CBP0ZX	1	Excision of Tonsils, Open Approach, Diagnostic
+0CBP0ZZ	1	Excision of Tonsils, Open Approach
+0CBP3ZX	1	Excision of Tonsils, Percutaneous Approach, Diagnostic
+0CBP3ZZ	1	Excision of Tonsils, Percutaneous Approach
+0CBPXZX	1	Excision of Tonsils, External Approach, Diagnostic
+0CBPXZZ	1	Excision of Tonsils, External Approach
+0CBQ0ZX	1	Excision of Adenoids, Open Approach, Diagnostic
+0CBQ0ZZ	1	Excision of Adenoids, Open Approach
+0CBQ3ZX	1	Excision of Adenoids, Percutaneous Approach, Diagnostic
+0CBQ3ZZ	1	Excision of Adenoids, Percutaneous Approach
+0CBQXZX	1	Excision of Adenoids, External Approach, Diagnostic
+0CBQXZZ	1	Excision of Adenoids, External Approach
+0CBR0ZX	1	Excision of Epiglottis, Open Approach, Diagnostic
+0CBR0ZZ	1	Excision of Epiglottis, Open Approach
+0CBR3ZX	1	Excision of Epiglottis, Percutaneous Approach, Diagnostic
+0CBR3ZZ	1	Excision of Epiglottis, Percutaneous Approach
+0CBR4ZX	1	Excision of Epiglottis, Percutaneous Endoscopic Approach, Diagnostic
+0CBR4ZZ	1	Excision of Epiglottis, Percutaneous Endoscopic Approach
+0CBR7ZX	1	Excision of Epiglottis, Via Natural or Artificial Opening, Diagnostic
+0CBR7ZZ	1	Excision of Epiglottis, Via Natural or Artificial Opening
+0CBR8ZX	1	Excision of Epiglottis, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0CBR8ZZ	1	Excision of Epiglottis, Via Natural or Artificial Opening Endoscopic
+0CBS0ZX	1	Excision of Larynx, Open Approach, Diagnostic
+0CBS0ZZ	1	Excision of Larynx, Open Approach
+0CBS3ZX	1	Excision of Larynx, Percutaneous Approach, Diagnostic
+0CBS3ZZ	1	Excision of Larynx, Percutaneous Approach
+0CBS4ZX	1	Excision of Larynx, Percutaneous Endoscopic Approach, Diagnostic
+0CBS4ZZ	1	Excision of Larynx, Percutaneous Endoscopic Approach
+0CBS7ZX	1	Excision of Larynx, Via Natural or Artificial Opening, Diagnostic
+0CBS7ZZ	1	Excision of Larynx, Via Natural or Artificial Opening
+0CBS8ZX	1	Excision of Larynx, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0CBS8ZZ	1	Excision of Larynx, Via Natural or Artificial Opening Endoscopic
+0CBT0ZX	1	Excision of Right Vocal Cord, Open Approach, Diagnostic
+0CBT0ZZ	1	Excision of Right Vocal Cord, Open Approach
+0CBT3ZX	1	Excision of Right Vocal Cord, Percutaneous Approach, Diagnostic
+0CBT3ZZ	1	Excision of Right Vocal Cord, Percutaneous Approach
+0CBT4ZX	1	Excision of Right Vocal Cord, Percutaneous Endoscopic Approach, Diagnostic
+0CBT4ZZ	1	Excision of Right Vocal Cord, Percutaneous Endoscopic Approach
+0CBT7ZX	1	Excision of Right Vocal Cord, Via Natural or Artificial Opening, Diagnostic
+0CBT7ZZ	1	Excision of Right Vocal Cord, Via Natural or Artificial Opening
+0CBT8ZX	1	Excision of Right Vocal Cord, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0CBT8ZZ	1	Excision of Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CBV0ZX	1	Excision of Left Vocal Cord, Open Approach, Diagnostic
+0CBV0ZZ	1	Excision of Left Vocal Cord, Open Approach
+0CBV3ZX	1	Excision of Left Vocal Cord, Percutaneous Approach, Diagnostic
+0CBV3ZZ	1	Excision of Left Vocal Cord, Percutaneous Approach
+0CBV4ZX	1	Excision of Left Vocal Cord, Percutaneous Endoscopic Approach, Diagnostic
+0CBV4ZZ	1	Excision of Left Vocal Cord, Percutaneous Endoscopic Approach
+0CBV7ZX	1	Excision of Left Vocal Cord, Via Natural or Artificial Opening, Diagnostic
+0CBV7ZZ	1	Excision of Left Vocal Cord, Via Natural or Artificial Opening
+0CBV8ZX	1	Excision of Left Vocal Cord, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0CBV8ZZ	1	Excision of Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CBW0Z0	1	Excision of Upper Tooth, Open Approach, Single
+0CBW0Z1	1	Excision of Upper Tooth, Open Approach, Multiple
+0CBW0Z2	1	Excision of Upper Tooth, Open Approach, All
+0CBWXZ0	1	Excision of Upper Tooth, External Approach, Single
+0CBWXZ1	1	Excision of Upper Tooth, External Approach, Multiple
+0CBWXZ2	1	Excision of Upper Tooth, External Approach, All
+0CBX0Z0	1	Excision of Lower Tooth, Open Approach, Single
+0CBX0Z1	1	Excision of Lower Tooth, Open Approach, Multiple
+0CBX0Z2	1	Excision of Lower Tooth, Open Approach, All
+0CBXXZ0	1	Excision of Lower Tooth, External Approach, Single
+0CBXXZ1	1	Excision of Lower Tooth, External Approach, Multiple
+0CBXXZ2	1	Excision of Lower Tooth, External Approach, All
+0CC	0	Mouth and Throat, Extirpation
+0CC00ZZ	1	Extirpation of Matter from Upper Lip, Open Approach
+0CC03ZZ	1	Extirpation of Matter from Upper Lip, Percutaneous Approach
+0CC0XZZ	1	Extirpation of Matter from Upper Lip, External Approach
+0CC10ZZ	1	Extirpation of Matter from Lower Lip, Open Approach
+0CC13ZZ	1	Extirpation of Matter from Lower Lip, Percutaneous Approach
+0CC1XZZ	1	Extirpation of Matter from Lower Lip, External Approach
+0CC20ZZ	1	Extirpation of Matter from Hard Palate, Open Approach
+0CC23ZZ	1	Extirpation of Matter from Hard Palate, Percutaneous Approach
+0CC2XZZ	1	Extirpation of Matter from Hard Palate, External Approach
+0CC30ZZ	1	Extirpation of Matter from Soft Palate, Open Approach
+0CC33ZZ	1	Extirpation of Matter from Soft Palate, Percutaneous Approach
+0CC3XZZ	1	Extirpation of Matter from Soft Palate, External Approach
+0CC40ZZ	1	Extirpation of Matter from Buccal Mucosa, Open Approach
+0CC43ZZ	1	Extirpation of Matter from Buccal Mucosa, Percutaneous Approach
+0CC4XZZ	1	Extirpation of Matter from Buccal Mucosa, External Approach
+0CC50ZZ	1	Extirpation of Matter from Upper Gingiva, Open Approach
+0CC53ZZ	1	Extirpation of Matter from Upper Gingiva, Percutaneous Approach
+0CC5XZZ	1	Extirpation of Matter from Upper Gingiva, External Approach
+0CC60ZZ	1	Extirpation of Matter from Lower Gingiva, Open Approach
+0CC63ZZ	1	Extirpation of Matter from Lower Gingiva, Percutaneous Approach
+0CC6XZZ	1	Extirpation of Matter from Lower Gingiva, External Approach
+0CC70ZZ	1	Extirpation of Matter from Tongue, Open Approach
+0CC73ZZ	1	Extirpation of Matter from Tongue, Percutaneous Approach
+0CC7XZZ	1	Extirpation of Matter from Tongue, External Approach
+0CC80ZZ	1	Extirpation of Matter from Right Parotid Gland, Open Approach
+0CC83ZZ	1	Extirpation of Matter from Right Parotid Gland, Percutaneous Approach
+0CC90ZZ	1	Extirpation of Matter from Left Parotid Gland, Open Approach
+0CC93ZZ	1	Extirpation of Matter from Left Parotid Gland, Percutaneous Approach
+0CCB0ZZ	1	Extirpation of Matter from Right Parotid Duct, Open Approach
+0CCB3ZZ	1	Extirpation of Matter from Right Parotid Duct, Percutaneous Approach
+0CCC0ZZ	1	Extirpation of Matter from Left Parotid Duct, Open Approach
+0CCC3ZZ	1	Extirpation of Matter from Left Parotid Duct, Percutaneous Approach
+0CCD0ZZ	1	Extirpation of Matter from Right Sublingual Gland, Open Approach
+0CCD3ZZ	1	Extirpation of Matter from Right Sublingual Gland, Percutaneous Approach
+0CCF0ZZ	1	Extirpation of Matter from Left Sublingual Gland, Open Approach
+0CCF3ZZ	1	Extirpation of Matter from Left Sublingual Gland, Percutaneous Approach
+0CCG0ZZ	1	Extirpation of Matter from Right Submaxillary Gland, Open Approach
+0CCG3ZZ	1	Extirpation of Matter from Right Submaxillary Gland, Percutaneous Approach
+0CCH0ZZ	1	Extirpation of Matter from Left Submaxillary Gland, Open Approach
+0CCH3ZZ	1	Extirpation of Matter from Left Submaxillary Gland, Percutaneous Approach
+0CCJ0ZZ	1	Extirpation of Matter from Minor Salivary Gland, Open Approach
+0CCJ3ZZ	1	Extirpation of Matter from Minor Salivary Gland, Percutaneous Approach
+0CCM0ZZ	1	Extirpation of Matter from Pharynx, Open Approach
+0CCM3ZZ	1	Extirpation of Matter from Pharynx, Percutaneous Approach
+0CCM4ZZ	1	Extirpation of Matter from Pharynx, Percutaneous Endoscopic Approach
+0CCM7ZZ	1	Extirpation of Matter from Pharynx, Via Natural or Artificial Opening
+0CCM8ZZ	1	Extirpation of Matter from Pharynx, Via Natural or Artificial Opening Endoscopic
+0CCN0ZZ	1	Extirpation of Matter from Uvula, Open Approach
+0CCN3ZZ	1	Extirpation of Matter from Uvula, Percutaneous Approach
+0CCNXZZ	1	Extirpation of Matter from Uvula, External Approach
+0CCP0ZZ	1	Extirpation of Matter from Tonsils, Open Approach
+0CCP3ZZ	1	Extirpation of Matter from Tonsils, Percutaneous Approach
+0CCPXZZ	1	Extirpation of Matter from Tonsils, External Approach
+0CCQ0ZZ	1	Extirpation of Matter from Adenoids, Open Approach
+0CCQ3ZZ	1	Extirpation of Matter from Adenoids, Percutaneous Approach
+0CCQXZZ	1	Extirpation of Matter from Adenoids, External Approach
+0CCR0ZZ	1	Extirpation of Matter from Epiglottis, Open Approach
+0CCR3ZZ	1	Extirpation of Matter from Epiglottis, Percutaneous Approach
+0CCR4ZZ	1	Extirpation of Matter from Epiglottis, Percutaneous Endoscopic Approach
+0CCR7ZZ	1	Extirpation of Matter from Epiglottis, Via Natural or Artificial Opening
+0CCR8ZZ	1	Extirpation of Matter from Epiglottis, Via Natural or Artificial Opening Endoscopic
+0CCS0ZZ	1	Extirpation of Matter from Larynx, Open Approach
+0CCS3ZZ	1	Extirpation of Matter from Larynx, Percutaneous Approach
+0CCS4ZZ	1	Extirpation of Matter from Larynx, Percutaneous Endoscopic Approach
+0CCS7ZZ	1	Extirpation of Matter from Larynx, Via Natural or Artificial Opening
+0CCS8ZZ	1	Extirpation of Matter from Larynx, Via Natural or Artificial Opening Endoscopic
+0CCT0ZZ	1	Extirpation of Matter from Right Vocal Cord, Open Approach
+0CCT3ZZ	1	Extirpation of Matter from Right Vocal Cord, Percutaneous Approach
+0CCT4ZZ	1	Extirpation of Matter from Right Vocal Cord, Percutaneous Endoscopic Approach
+0CCT7ZZ	1	Extirpation of Matter from Right Vocal Cord, Via Natural or Artificial Opening
+0CCT8ZZ	1	Extirpation of Matter from Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CCV0ZZ	1	Extirpation of Matter from Left Vocal Cord, Open Approach
+0CCV3ZZ	1	Extirpation of Matter from Left Vocal Cord, Percutaneous Approach
+0CCV4ZZ	1	Extirpation of Matter from Left Vocal Cord, Percutaneous Endoscopic Approach
+0CCV7ZZ	1	Extirpation of Matter from Left Vocal Cord, Via Natural or Artificial Opening
+0CCV8ZZ	1	Extirpation of Matter from Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CCW0Z0	1	Extirpation of Matter from Upper Tooth, Single, Open Approach
+0CCW0Z1	1	Extirpation of Matter from Upper Tooth, Multiple, Open Approach
+0CCW0Z2	1	Extirpation of Matter from Upper Tooth, All, Open Approach
+0CCWXZ0	1	Extirpation of Matter from Upper Tooth, Single, External Approach
+0CCWXZ1	1	Extirpation of Matter from Upper Tooth, Multiple, External Approach
+0CCWXZ2	1	Extirpation of Matter from Upper Tooth, All, External Approach
+0CCX0Z0	1	Extirpation of Matter from Lower Tooth, Single, Open Approach
+0CCX0Z1	1	Extirpation of Matter from Lower Tooth, Multiple, Open Approach
+0CCX0Z2	1	Extirpation of Matter from Lower Tooth, All, Open Approach
+0CCXXZ0	1	Extirpation of Matter from Lower Tooth, Single, External Approach
+0CCXXZ1	1	Extirpation of Matter from Lower Tooth, Multiple, External Approach
+0CCXXZ2	1	Extirpation of Matter from Lower Tooth, All, External Approach
+0CD	0	Mouth and Throat, Extraction
+0CDT0ZZ	1	Extraction of Right Vocal Cord, Open Approach
+0CDT3ZZ	1	Extraction of Right Vocal Cord, Percutaneous Approach
+0CDT4ZZ	1	Extraction of Right Vocal Cord, Percutaneous Endoscopic Approach
+0CDT7ZZ	1	Extraction of Right Vocal Cord, Via Natural or Artificial Opening
+0CDT8ZZ	1	Extraction of Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CDV0ZZ	1	Extraction of Left Vocal Cord, Open Approach
+0CDV3ZZ	1	Extraction of Left Vocal Cord, Percutaneous Approach
+0CDV4ZZ	1	Extraction of Left Vocal Cord, Percutaneous Endoscopic Approach
+0CDV7ZZ	1	Extraction of Left Vocal Cord, Via Natural or Artificial Opening
+0CDV8ZZ	1	Extraction of Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CDWXZ0	1	Extraction of Upper Tooth, Single, External Approach
+0CDWXZ1	1	Extraction of Upper Tooth, Multiple, External Approach
+0CDWXZ2	1	Extraction of Upper Tooth, All, External Approach
+0CDXXZ0	1	Extraction of Lower Tooth, Single, External Approach
+0CDXXZ1	1	Extraction of Lower Tooth, Multiple, External Approach
+0CDXXZ2	1	Extraction of Lower Tooth, All, External Approach
+0CF	0	Mouth and Throat, Fragmentation
+0CFB0ZZ	1	Fragmentation in Right Parotid Duct, Open Approach
+0CFB3ZZ	1	Fragmentation in Right Parotid Duct, Percutaneous Approach
+0CFB7ZZ	1	Fragmentation in Right Parotid Duct, Via Natural or Artificial Opening
+0CFBXZZ	1	Fragmentation in Right Parotid Duct, External Approach
+0CFC0ZZ	1	Fragmentation in Left Parotid Duct, Open Approach
+0CFC3ZZ	1	Fragmentation in Left Parotid Duct, Percutaneous Approach
+0CFC7ZZ	1	Fragmentation in Left Parotid Duct, Via Natural or Artificial Opening
+0CFCXZZ	1	Fragmentation in Left Parotid Duct, External Approach
+0CH	0	Mouth and Throat, Insertion
+0CH701Z	1	Insertion of Radioactive Element into Tongue, Open Approach
+0CH731Z	1	Insertion of Radioactive Element into Tongue, Percutaneous Approach
+0CH7X1Z	1	Insertion of Radioactive Element into Tongue, External Approach
+0CHA01Z	1	Insertion of Radioactive Element into Salivary Gland, Open Approach
+0CHA0YZ	1	Insertion of Other Device into Salivary Gland, Open Approach
+0CHA31Z	1	Insertion of Radioactive Element into Salivary Gland, Percutaneous Approach
+0CHA3YZ	1	Insertion of Other Device into Salivary Gland, Percutaneous Approach
+0CHA71Z	1	Insertion of Radioactive Element into Salivary Gland, Via Natural or Artificial Opening
+0CHA7YZ	1	Insertion of Other Device into Salivary Gland, Via Natural or Artificial Opening
+0CHA81Z	1	Insertion of Radioactive Element into Salivary Gland, Via Natural or Artificial Opening Endoscopic
+0CHA8YZ	1	Insertion of Other Device into Salivary Gland, Via Natural or Artificial Opening Endoscopic
+0CHS01Z	1	Insertion of Radioactive Element into Larynx, Open Approach
+0CHS0YZ	1	Insertion of Other Device into Larynx, Open Approach
+0CHS31Z	1	Insertion of Radioactive Element into Larynx, Percutaneous Approach
+0CHS3YZ	1	Insertion of Other Device into Larynx, Percutaneous Approach
+0CHS71Z	1	Insertion of Radioactive Element into Larynx, Via Natural or Artificial Opening
+0CHS7YZ	1	Insertion of Other Device into Larynx, Via Natural or Artificial Opening
+0CHS81Z	1	Insertion of Radioactive Element into Larynx, Via Natural or Artificial Opening Endoscopic
+0CHS8YZ	1	Insertion of Other Device into Larynx, Via Natural or Artificial Opening Endoscopic
+0CHY01Z	1	Insertion of Radioactive Element into Mouth and Throat, Open Approach
+0CHY0YZ	1	Insertion of Other Device into Mouth and Throat, Open Approach
+0CHY31Z	1	Insertion of Radioactive Element into Mouth and Throat, Percutaneous Approach
+0CHY3YZ	1	Insertion of Other Device into Mouth and Throat, Percutaneous Approach
+0CHY71Z	1	Insertion of Radioactive Element into Mouth and Throat, Via Natural or Artificial Opening
+0CHY7BZ	1	Insertion of Airway into Mouth and Throat, Via Natural or Artificial Opening
+0CHY7YZ	1	Insertion of Other Device into Mouth and Throat, Via Natural or Artificial Opening
+0CHY81Z	1	Insertion of Radioactive Element into Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CHY8BZ	1	Insertion of Airway into Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CHY8YZ	1	Insertion of Other Device into Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CJ	0	Mouth and Throat, Inspection
+0CJA0ZZ	1	Inspection of Salivary Gland, Open Approach
+0CJA3ZZ	1	Inspection of Salivary Gland, Percutaneous Approach
+0CJAXZZ	1	Inspection of Salivary Gland, External Approach
+0CJS0ZZ	1	Inspection of Larynx, Open Approach
+0CJS3ZZ	1	Inspection of Larynx, Percutaneous Approach
+0CJS4ZZ	1	Inspection of Larynx, Percutaneous Endoscopic Approach
+0CJS7ZZ	1	Inspection of Larynx, Via Natural or Artificial Opening
+0CJS8ZZ	1	Inspection of Larynx, Via Natural or Artificial Opening Endoscopic
+0CJSXZZ	1	Inspection of Larynx, External Approach
+0CJY0ZZ	1	Inspection of Mouth and Throat, Open Approach
+0CJY3ZZ	1	Inspection of Mouth and Throat, Percutaneous Approach
+0CJY4ZZ	1	Inspection of Mouth and Throat, Percutaneous Endoscopic Approach
+0CJY7ZZ	1	Inspection of Mouth and Throat, Via Natural or Artificial Opening
+0CJY8ZZ	1	Inspection of Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CJYXZZ	1	Inspection of Mouth and Throat, External Approach
+0CL	0	Mouth and Throat, Occlusion
+0CLB0CZ	1	Occlusion of Right Parotid Duct with Extraluminal Device, Open Approach
+0CLB0DZ	1	Occlusion of Right Parotid Duct with Intraluminal Device, Open Approach
+0CLB0ZZ	1	Occlusion of Right Parotid Duct, Open Approach
+0CLB3CZ	1	Occlusion of Right Parotid Duct with Extraluminal Device, Percutaneous Approach
+0CLB3DZ	1	Occlusion of Right Parotid Duct with Intraluminal Device, Percutaneous Approach
+0CLB3ZZ	1	Occlusion of Right Parotid Duct, Percutaneous Approach
+0CLB4CZ	1	Occlusion of Right Parotid Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0CLB4DZ	1	Occlusion of Right Parotid Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0CLB4ZZ	1	Occlusion of Right Parotid Duct, Percutaneous Endoscopic Approach
+0CLB7DZ	1	Occlusion of Right Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening
+0CLB7ZZ	1	Occlusion of Right Parotid Duct, Via Natural or Artificial Opening
+0CLB8DZ	1	Occlusion of Right Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0CLB8ZZ	1	Occlusion of Right Parotid Duct, Via Natural or Artificial Opening Endoscopic
+0CLC0CZ	1	Occlusion of Left Parotid Duct with Extraluminal Device, Open Approach
+0CLC0DZ	1	Occlusion of Left Parotid Duct with Intraluminal Device, Open Approach
+0CLC0ZZ	1	Occlusion of Left Parotid Duct, Open Approach
+0CLC3CZ	1	Occlusion of Left Parotid Duct with Extraluminal Device, Percutaneous Approach
+0CLC3DZ	1	Occlusion of Left Parotid Duct with Intraluminal Device, Percutaneous Approach
+0CLC3ZZ	1	Occlusion of Left Parotid Duct, Percutaneous Approach
+0CLC4CZ	1	Occlusion of Left Parotid Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0CLC4DZ	1	Occlusion of Left Parotid Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0CLC4ZZ	1	Occlusion of Left Parotid Duct, Percutaneous Endoscopic Approach
+0CLC7DZ	1	Occlusion of Left Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening
+0CLC7ZZ	1	Occlusion of Left Parotid Duct, Via Natural or Artificial Opening
+0CLC8DZ	1	Occlusion of Left Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0CLC8ZZ	1	Occlusion of Left Parotid Duct, Via Natural or Artificial Opening Endoscopic
+0CM	0	Mouth and Throat, Reattachment
+0CM00ZZ	1	Reattachment of Upper Lip, Open Approach
+0CM10ZZ	1	Reattachment of Lower Lip, Open Approach
+0CM30ZZ	1	Reattachment of Soft Palate, Open Approach
+0CM70ZZ	1	Reattachment of Tongue, Open Approach
+0CMN0ZZ	1	Reattachment of Uvula, Open Approach
+0CMW0Z0	1	Reattachment of Upper Tooth, Single, Open Approach
+0CMW0Z1	1	Reattachment of Upper Tooth, Multiple, Open Approach
+0CMW0Z2	1	Reattachment of Upper Tooth, All, Open Approach
+0CMWXZ0	1	Reattachment of Upper Tooth, Single, External Approach
+0CMWXZ1	1	Reattachment of Upper Tooth, Multiple, External Approach
+0CMWXZ2	1	Reattachment of Upper Tooth, All, External Approach
+0CMX0Z0	1	Reattachment of Lower Tooth, Single, Open Approach
+0CMX0Z1	1	Reattachment of Lower Tooth, Multiple, Open Approach
+0CMX0Z2	1	Reattachment of Lower Tooth, All, Open Approach
+0CMXXZ0	1	Reattachment of Lower Tooth, Single, External Approach
+0CMXXZ1	1	Reattachment of Lower Tooth, Multiple, External Approach
+0CMXXZ2	1	Reattachment of Lower Tooth, All, External Approach
+0CN	0	Mouth and Throat, Release
+0CN00ZZ	1	Release Upper Lip, Open Approach
+0CN03ZZ	1	Release Upper Lip, Percutaneous Approach
+0CN0XZZ	1	Release Upper Lip, External Approach
+0CN10ZZ	1	Release Lower Lip, Open Approach
+0CN13ZZ	1	Release Lower Lip, Percutaneous Approach
+0CN1XZZ	1	Release Lower Lip, External Approach
+0CN20ZZ	1	Release Hard Palate, Open Approach
+0CN23ZZ	1	Release Hard Palate, Percutaneous Approach
+0CN2XZZ	1	Release Hard Palate, External Approach
+0CN30ZZ	1	Release Soft Palate, Open Approach
+0CN33ZZ	1	Release Soft Palate, Percutaneous Approach
+0CN3XZZ	1	Release Soft Palate, External Approach
+0CN40ZZ	1	Release Buccal Mucosa, Open Approach
+0CN43ZZ	1	Release Buccal Mucosa, Percutaneous Approach
+0CN4XZZ	1	Release Buccal Mucosa, External Approach
+0CN50ZZ	1	Release Upper Gingiva, Open Approach
+0CN53ZZ	1	Release Upper Gingiva, Percutaneous Approach
+0CN5XZZ	1	Release Upper Gingiva, External Approach
+0CN60ZZ	1	Release Lower Gingiva, Open Approach
+0CN63ZZ	1	Release Lower Gingiva, Percutaneous Approach
+0CN6XZZ	1	Release Lower Gingiva, External Approach
+0CN70ZZ	1	Release Tongue, Open Approach
+0CN73ZZ	1	Release Tongue, Percutaneous Approach
+0CN7XZZ	1	Release Tongue, External Approach
+0CN80ZZ	1	Release Right Parotid Gland, Open Approach
+0CN83ZZ	1	Release Right Parotid Gland, Percutaneous Approach
+0CN90ZZ	1	Release Left Parotid Gland, Open Approach
+0CN93ZZ	1	Release Left Parotid Gland, Percutaneous Approach
+0CNB0ZZ	1	Release Right Parotid Duct, Open Approach
+0CNB3ZZ	1	Release Right Parotid Duct, Percutaneous Approach
+0CNC0ZZ	1	Release Left Parotid Duct, Open Approach
+0CNC3ZZ	1	Release Left Parotid Duct, Percutaneous Approach
+0CND0ZZ	1	Release Right Sublingual Gland, Open Approach
+0CND3ZZ	1	Release Right Sublingual Gland, Percutaneous Approach
+0CNF0ZZ	1	Release Left Sublingual Gland, Open Approach
+0CNF3ZZ	1	Release Left Sublingual Gland, Percutaneous Approach
+0CNG0ZZ	1	Release Right Submaxillary Gland, Open Approach
+0CNG3ZZ	1	Release Right Submaxillary Gland, Percutaneous Approach
+0CNH0ZZ	1	Release Left Submaxillary Gland, Open Approach
+0CNH3ZZ	1	Release Left Submaxillary Gland, Percutaneous Approach
+0CNJ0ZZ	1	Release Minor Salivary Gland, Open Approach
+0CNJ3ZZ	1	Release Minor Salivary Gland, Percutaneous Approach
+0CNM0ZZ	1	Release Pharynx, Open Approach
+0CNM3ZZ	1	Release Pharynx, Percutaneous Approach
+0CNM4ZZ	1	Release Pharynx, Percutaneous Endoscopic Approach
+0CNM7ZZ	1	Release Pharynx, Via Natural or Artificial Opening
+0CNM8ZZ	1	Release Pharynx, Via Natural or Artificial Opening Endoscopic
+0CNN0ZZ	1	Release Uvula, Open Approach
+0CNN3ZZ	1	Release Uvula, Percutaneous Approach
+0CNNXZZ	1	Release Uvula, External Approach
+0CNP0ZZ	1	Release Tonsils, Open Approach
+0CNP3ZZ	1	Release Tonsils, Percutaneous Approach
+0CNPXZZ	1	Release Tonsils, External Approach
+0CNQ0ZZ	1	Release Adenoids, Open Approach
+0CNQ3ZZ	1	Release Adenoids, Percutaneous Approach
+0CNQXZZ	1	Release Adenoids, External Approach
+0CNR0ZZ	1	Release Epiglottis, Open Approach
+0CNR3ZZ	1	Release Epiglottis, Percutaneous Approach
+0CNR4ZZ	1	Release Epiglottis, Percutaneous Endoscopic Approach
+0CNR7ZZ	1	Release Epiglottis, Via Natural or Artificial Opening
+0CNR8ZZ	1	Release Epiglottis, Via Natural or Artificial Opening Endoscopic
+0CNS0ZZ	1	Release Larynx, Open Approach
+0CNS3ZZ	1	Release Larynx, Percutaneous Approach
+0CNS4ZZ	1	Release Larynx, Percutaneous Endoscopic Approach
+0CNS7ZZ	1	Release Larynx, Via Natural or Artificial Opening
+0CNS8ZZ	1	Release Larynx, Via Natural or Artificial Opening Endoscopic
+0CNT0ZZ	1	Release Right Vocal Cord, Open Approach
+0CNT3ZZ	1	Release Right Vocal Cord, Percutaneous Approach
+0CNT4ZZ	1	Release Right Vocal Cord, Percutaneous Endoscopic Approach
+0CNT7ZZ	1	Release Right Vocal Cord, Via Natural or Artificial Opening
+0CNT8ZZ	1	Release Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CNV0ZZ	1	Release Left Vocal Cord, Open Approach
+0CNV3ZZ	1	Release Left Vocal Cord, Percutaneous Approach
+0CNV4ZZ	1	Release Left Vocal Cord, Percutaneous Endoscopic Approach
+0CNV7ZZ	1	Release Left Vocal Cord, Via Natural or Artificial Opening
+0CNV8ZZ	1	Release Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CNW0Z0	1	Release Upper Tooth, Single, Open Approach
+0CNW0Z1	1	Release Upper Tooth, Multiple, Open Approach
+0CNW0Z2	1	Release Upper Tooth, All, Open Approach
+0CNWXZ0	1	Release Upper Tooth, Single, External Approach
+0CNWXZ1	1	Release Upper Tooth, Multiple, External Approach
+0CNWXZ2	1	Release Upper Tooth, All, External Approach
+0CNX0Z0	1	Release Lower Tooth, Single, Open Approach
+0CNX0Z1	1	Release Lower Tooth, Multiple, Open Approach
+0CNX0Z2	1	Release Lower Tooth, All, Open Approach
+0CNXXZ0	1	Release Lower Tooth, Single, External Approach
+0CNXXZ1	1	Release Lower Tooth, Multiple, External Approach
+0CNXXZ2	1	Release Lower Tooth, All, External Approach
+0CP	0	Mouth and Throat, Removal
+0CPA00Z	1	Removal of Drainage Device from Salivary Gland, Open Approach
+0CPA0CZ	1	Removal of Extraluminal Device from Salivary Gland, Open Approach
+0CPA0YZ	1	Removal of Other Device from Salivary Gland, Open Approach
+0CPA30Z	1	Removal of Drainage Device from Salivary Gland, Percutaneous Approach
+0CPA3CZ	1	Removal of Extraluminal Device from Salivary Gland, Percutaneous Approach
+0CPA3YZ	1	Removal of Other Device from Salivary Gland, Percutaneous Approach
+0CPA7YZ	1	Removal of Other Device from Salivary Gland, Via Natural or Artificial Opening
+0CPA8YZ	1	Removal of Other Device from Salivary Gland, Via Natural or Artificial Opening Endoscopic
+0CPS00Z	1	Removal of Drainage Device from Larynx, Open Approach
+0CPS07Z	1	Removal of Autologous Tissue Substitute from Larynx, Open Approach
+0CPS0DZ	1	Removal of Intraluminal Device from Larynx, Open Approach
+0CPS0JZ	1	Removal of Synthetic Substitute from Larynx, Open Approach
+0CPS0KZ	1	Removal of Nonautologous Tissue Substitute from Larynx, Open Approach
+0CPS0YZ	1	Removal of Other Device from Larynx, Open Approach
+0CPS30Z	1	Removal of Drainage Device from Larynx, Percutaneous Approach
+0CPS37Z	1	Removal of Autologous Tissue Substitute from Larynx, Percutaneous Approach
+0CPS3DZ	1	Removal of Intraluminal Device from Larynx, Percutaneous Approach
+0CPS3JZ	1	Removal of Synthetic Substitute from Larynx, Percutaneous Approach
+0CPS3KZ	1	Removal of Nonautologous Tissue Substitute from Larynx, Percutaneous Approach
+0CPS3YZ	1	Removal of Other Device from Larynx, Percutaneous Approach
+0CPS70Z	1	Removal of Drainage Device from Larynx, Via Natural or Artificial Opening
+0CPS77Z	1	Removal of Autologous Tissue Substitute from Larynx, Via Natural or Artificial Opening
+0CPS7DZ	1	Removal of Intraluminal Device from Larynx, Via Natural or Artificial Opening
+0CPS7JZ	1	Removal of Synthetic Substitute from Larynx, Via Natural or Artificial Opening
+0CPS7KZ	1	Removal of Nonautologous Tissue Substitute from Larynx, Via Natural or Artificial Opening
+0CPS7YZ	1	Removal of Other Device from Larynx, Via Natural or Artificial Opening
+0CPS80Z	1	Removal of Drainage Device from Larynx, Via Natural or Artificial Opening Endoscopic
+0CPS87Z	1	Removal of Autologous Tissue Substitute from Larynx, Via Natural or Artificial Opening Endoscopic
+0CPS8DZ	1	Removal of Intraluminal Device from Larynx, Via Natural or Artificial Opening Endoscopic
+0CPS8JZ	1	Removal of Synthetic Substitute from Larynx, Via Natural or Artificial Opening Endoscopic
+0CPS8KZ	1	Removal of Nonautologous Tissue Substitute from Larynx, Via Natural or Artificial Opening Endoscopic
+0CPS8YZ	1	Removal of Other Device from Larynx, Via Natural or Artificial Opening Endoscopic
+0CPSX0Z	1	Removal of Drainage Device from Larynx, External Approach
+0CPSX7Z	1	Removal of Autologous Tissue Substitute from Larynx, External Approach
+0CPSXDZ	1	Removal of Intraluminal Device from Larynx, External Approach
+0CPSXJZ	1	Removal of Synthetic Substitute from Larynx, External Approach
+0CPSXKZ	1	Removal of Nonautologous Tissue Substitute from Larynx, External Approach
+0CPY00Z	1	Removal of Drainage Device from Mouth and Throat, Open Approach
+0CPY01Z	1	Removal of Radioactive Element from Mouth and Throat, Open Approach
+0CPY07Z	1	Removal of Autologous Tissue Substitute from Mouth and Throat, Open Approach
+0CPY0DZ	1	Removal of Intraluminal Device from Mouth and Throat, Open Approach
+0CPY0JZ	1	Removal of Synthetic Substitute from Mouth and Throat, Open Approach
+0CPY0KZ	1	Removal of Nonautologous Tissue Substitute from Mouth and Throat, Open Approach
+0CPY0YZ	1	Removal of Other Device from Mouth and Throat, Open Approach
+0CPY30Z	1	Removal of Drainage Device from Mouth and Throat, Percutaneous Approach
+0CPY31Z	1	Removal of Radioactive Element from Mouth and Throat, Percutaneous Approach
+0CPY37Z	1	Removal of Autologous Tissue Substitute from Mouth and Throat, Percutaneous Approach
+0CPY3DZ	1	Removal of Intraluminal Device from Mouth and Throat, Percutaneous Approach
+0CPY3JZ	1	Removal of Synthetic Substitute from Mouth and Throat, Percutaneous Approach
+0CPY3KZ	1	Removal of Nonautologous Tissue Substitute from Mouth and Throat, Percutaneous Approach
+0CPY3YZ	1	Removal of Other Device from Mouth and Throat, Percutaneous Approach
+0CPY70Z	1	Removal of Drainage Device from Mouth and Throat, Via Natural or Artificial Opening
+0CPY71Z	1	Removal of Radioactive Element from Mouth and Throat, Via Natural or Artificial Opening
+0CPY77Z	1	Removal of Autologous Tissue Substitute from Mouth and Throat, Via Natural or Artificial Opening
+0CPY7DZ	1	Removal of Intraluminal Device from Mouth and Throat, Via Natural or Artificial Opening
+0CPY7JZ	1	Removal of Synthetic Substitute from Mouth and Throat, Via Natural or Artificial Opening
+0CPY7KZ	1	Removal of Nonautologous Tissue Substitute from Mouth and Throat, Via Natural or Artificial Opening
+0CPY7YZ	1	Removal of Other Device from Mouth and Throat, Via Natural or Artificial Opening
+0CPY80Z	1	Removal of Drainage Device from Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CPY81Z	1	Removal of Radioactive Element from Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CPY87Z	1	Removal of Autologous Tissue Substitute from Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CPY8DZ	1	Removal of Intraluminal Device from Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CPY8JZ	1	Removal of Synthetic Substitute from Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CPY8KZ	1	Removal of Nonautologous Tissue Substitute from Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CPY8YZ	1	Removal of Other Device from Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CPYX0Z	1	Removal of Drainage Device from Mouth and Throat, External Approach
+0CPYX1Z	1	Removal of Radioactive Element from Mouth and Throat, External Approach
+0CPYX7Z	1	Removal of Autologous Tissue Substitute from Mouth and Throat, External Approach
+0CPYXDZ	1	Removal of Intraluminal Device from Mouth and Throat, External Approach
+0CPYXJZ	1	Removal of Synthetic Substitute from Mouth and Throat, External Approach
+0CPYXKZ	1	Removal of Nonautologous Tissue Substitute from Mouth and Throat, External Approach
+0CQ	0	Mouth and Throat, Repair
+0CQ00ZZ	1	Repair Upper Lip, Open Approach
+0CQ03ZZ	1	Repair Upper Lip, Percutaneous Approach
+0CQ0XZZ	1	Repair Upper Lip, External Approach
+0CQ10ZZ	1	Repair Lower Lip, Open Approach
+0CQ13ZZ	1	Repair Lower Lip, Percutaneous Approach
+0CQ1XZZ	1	Repair Lower Lip, External Approach
+0CQ20ZZ	1	Repair Hard Palate, Open Approach
+0CQ23ZZ	1	Repair Hard Palate, Percutaneous Approach
+0CQ2XZZ	1	Repair Hard Palate, External Approach
+0CQ30ZZ	1	Repair Soft Palate, Open Approach
+0CQ33ZZ	1	Repair Soft Palate, Percutaneous Approach
+0CQ3XZZ	1	Repair Soft Palate, External Approach
+0CQ40ZZ	1	Repair Buccal Mucosa, Open Approach
+0CQ43ZZ	1	Repair Buccal Mucosa, Percutaneous Approach
+0CQ4XZZ	1	Repair Buccal Mucosa, External Approach
+0CQ50ZZ	1	Repair Upper Gingiva, Open Approach
+0CQ53ZZ	1	Repair Upper Gingiva, Percutaneous Approach
+0CQ5XZZ	1	Repair Upper Gingiva, External Approach
+0CQ60ZZ	1	Repair Lower Gingiva, Open Approach
+0CQ63ZZ	1	Repair Lower Gingiva, Percutaneous Approach
+0CQ6XZZ	1	Repair Lower Gingiva, External Approach
+0CQ70ZZ	1	Repair Tongue, Open Approach
+0CQ73ZZ	1	Repair Tongue, Percutaneous Approach
+0CQ7XZZ	1	Repair Tongue, External Approach
+0CQ80ZZ	1	Repair Right Parotid Gland, Open Approach
+0CQ83ZZ	1	Repair Right Parotid Gland, Percutaneous Approach
+0CQ90ZZ	1	Repair Left Parotid Gland, Open Approach
+0CQ93ZZ	1	Repair Left Parotid Gland, Percutaneous Approach
+0CQB0ZZ	1	Repair Right Parotid Duct, Open Approach
+0CQB3ZZ	1	Repair Right Parotid Duct, Percutaneous Approach
+0CQC0ZZ	1	Repair Left Parotid Duct, Open Approach
+0CQC3ZZ	1	Repair Left Parotid Duct, Percutaneous Approach
+0CQD0ZZ	1	Repair Right Sublingual Gland, Open Approach
+0CQD3ZZ	1	Repair Right Sublingual Gland, Percutaneous Approach
+0CQF0ZZ	1	Repair Left Sublingual Gland, Open Approach
+0CQF3ZZ	1	Repair Left Sublingual Gland, Percutaneous Approach
+0CQG0ZZ	1	Repair Right Submaxillary Gland, Open Approach
+0CQG3ZZ	1	Repair Right Submaxillary Gland, Percutaneous Approach
+0CQH0ZZ	1	Repair Left Submaxillary Gland, Open Approach
+0CQH3ZZ	1	Repair Left Submaxillary Gland, Percutaneous Approach
+0CQJ0ZZ	1	Repair Minor Salivary Gland, Open Approach
+0CQJ3ZZ	1	Repair Minor Salivary Gland, Percutaneous Approach
+0CQM0ZZ	1	Repair Pharynx, Open Approach
+0CQM3ZZ	1	Repair Pharynx, Percutaneous Approach
+0CQM4ZZ	1	Repair Pharynx, Percutaneous Endoscopic Approach
+0CQM7ZZ	1	Repair Pharynx, Via Natural or Artificial Opening
+0CQM8ZZ	1	Repair Pharynx, Via Natural or Artificial Opening Endoscopic
+0CQN0ZZ	1	Repair Uvula, Open Approach
+0CQN3ZZ	1	Repair Uvula, Percutaneous Approach
+0CQNXZZ	1	Repair Uvula, External Approach
+0CQP0ZZ	1	Repair Tonsils, Open Approach
+0CQP3ZZ	1	Repair Tonsils, Percutaneous Approach
+0CQPXZZ	1	Repair Tonsils, External Approach
+0CQQ0ZZ	1	Repair Adenoids, Open Approach
+0CQQ3ZZ	1	Repair Adenoids, Percutaneous Approach
+0CQQXZZ	1	Repair Adenoids, External Approach
+0CQR0ZZ	1	Repair Epiglottis, Open Approach
+0CQR3ZZ	1	Repair Epiglottis, Percutaneous Approach
+0CQR4ZZ	1	Repair Epiglottis, Percutaneous Endoscopic Approach
+0CQR7ZZ	1	Repair Epiglottis, Via Natural or Artificial Opening
+0CQR8ZZ	1	Repair Epiglottis, Via Natural or Artificial Opening Endoscopic
+0CQS0ZZ	1	Repair Larynx, Open Approach
+0CQS3ZZ	1	Repair Larynx, Percutaneous Approach
+0CQS4ZZ	1	Repair Larynx, Percutaneous Endoscopic Approach
+0CQS7ZZ	1	Repair Larynx, Via Natural or Artificial Opening
+0CQS8ZZ	1	Repair Larynx, Via Natural or Artificial Opening Endoscopic
+0CQT0ZZ	1	Repair Right Vocal Cord, Open Approach
+0CQT3ZZ	1	Repair Right Vocal Cord, Percutaneous Approach
+0CQT4ZZ	1	Repair Right Vocal Cord, Percutaneous Endoscopic Approach
+0CQT7ZZ	1	Repair Right Vocal Cord, Via Natural or Artificial Opening
+0CQT8ZZ	1	Repair Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CQV0ZZ	1	Repair Left Vocal Cord, Open Approach
+0CQV3ZZ	1	Repair Left Vocal Cord, Percutaneous Approach
+0CQV4ZZ	1	Repair Left Vocal Cord, Percutaneous Endoscopic Approach
+0CQV7ZZ	1	Repair Left Vocal Cord, Via Natural or Artificial Opening
+0CQV8ZZ	1	Repair Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CQW0Z0	1	Repair of Upper Tooth, Single, Open Approach
+0CQW0Z1	1	Repair of Upper Tooth, Multiple, Open Approach
+0CQW0Z2	1	Repair of Upper Tooth, All, Open Approach
+0CQWXZ0	1	Repair of Upper Tooth, Single, External Approach
+0CQWXZ1	1	Repair of Upper Tooth, Multiple, External Approach
+0CQWXZ2	1	Repair of Upper Tooth, All, External Approach
+0CQX0Z0	1	Repair of Lower Tooth, Single, Open Approach
+0CQX0Z1	1	Repair of Lower Tooth, Multiple, Open Approach
+0CQX0Z2	1	Repair of Lower Tooth, All, Open Approach
+0CQXXZ0	1	Repair of Lower Tooth, Single, External Approach
+0CQXXZ1	1	Repair of Lower Tooth, Multiple, External Approach
+0CQXXZ2	1	Repair of Lower Tooth, All, External Approach
+0CR	0	Mouth and Throat, Replacement
+0CR007Z	1	Replacement of Upper Lip with Autologous Tissue Substitute, Open Approach
+0CR00JZ	1	Replacement of Upper Lip with Synthetic Substitute, Open Approach
+0CR00KZ	1	Replacement of Upper Lip with Nonautologous Tissue Substitute, Open Approach
+0CR037Z	1	Replacement of Upper Lip with Autologous Tissue Substitute, Percutaneous Approach
+0CR03JZ	1	Replacement of Upper Lip with Synthetic Substitute, Percutaneous Approach
+0CR03KZ	1	Replacement of Upper Lip with Nonautologous Tissue Substitute, Percutaneous Approach
+0CR0X7Z	1	Replacement of Upper Lip with Autologous Tissue Substitute, External Approach
+0CR0XJZ	1	Replacement of Upper Lip with Synthetic Substitute, External Approach
+0CR0XKZ	1	Replacement of Upper Lip with Nonautologous Tissue Substitute, External Approach
+0CR107Z	1	Replacement of Lower Lip with Autologous Tissue Substitute, Open Approach
+0CR10JZ	1	Replacement of Lower Lip with Synthetic Substitute, Open Approach
+0CR10KZ	1	Replacement of Lower Lip with Nonautologous Tissue Substitute, Open Approach
+0CR137Z	1	Replacement of Lower Lip with Autologous Tissue Substitute, Percutaneous Approach
+0CR13JZ	1	Replacement of Lower Lip with Synthetic Substitute, Percutaneous Approach
+0CR13KZ	1	Replacement of Lower Lip with Nonautologous Tissue Substitute, Percutaneous Approach
+0CR1X7Z	1	Replacement of Lower Lip with Autologous Tissue Substitute, External Approach
+0CR1XJZ	1	Replacement of Lower Lip with Synthetic Substitute, External Approach
+0CR1XKZ	1	Replacement of Lower Lip with Nonautologous Tissue Substitute, External Approach
+0CR207Z	1	Replacement of Hard Palate with Autologous Tissue Substitute, Open Approach
+0CR20JZ	1	Replacement of Hard Palate with Synthetic Substitute, Open Approach
+0CR20KZ	1	Replacement of Hard Palate with Nonautologous Tissue Substitute, Open Approach
+0CR237Z	1	Replacement of Hard Palate with Autologous Tissue Substitute, Percutaneous Approach
+0CR23JZ	1	Replacement of Hard Palate with Synthetic Substitute, Percutaneous Approach
+0CR23KZ	1	Replacement of Hard Palate with Nonautologous Tissue Substitute, Percutaneous Approach
+0CR2X7Z	1	Replacement of Hard Palate with Autologous Tissue Substitute, External Approach
+0CR2XJZ	1	Replacement of Hard Palate with Synthetic Substitute, External Approach
+0CR2XKZ	1	Replacement of Hard Palate with Nonautologous Tissue Substitute, External Approach
+0CR307Z	1	Replacement of Soft Palate with Autologous Tissue Substitute, Open Approach
+0CR30JZ	1	Replacement of Soft Palate with Synthetic Substitute, Open Approach
+0CR30KZ	1	Replacement of Soft Palate with Nonautologous Tissue Substitute, Open Approach
+0CR337Z	1	Replacement of Soft Palate with Autologous Tissue Substitute, Percutaneous Approach
+0CR33JZ	1	Replacement of Soft Palate with Synthetic Substitute, Percutaneous Approach
+0CR33KZ	1	Replacement of Soft Palate with Nonautologous Tissue Substitute, Percutaneous Approach
+0CR3X7Z	1	Replacement of Soft Palate with Autologous Tissue Substitute, External Approach
+0CR3XJZ	1	Replacement of Soft Palate with Synthetic Substitute, External Approach
+0CR3XKZ	1	Replacement of Soft Palate with Nonautologous Tissue Substitute, External Approach
+0CR407Z	1	Replacement of Buccal Mucosa with Autologous Tissue Substitute, Open Approach
+0CR40JZ	1	Replacement of Buccal Mucosa with Synthetic Substitute, Open Approach
+0CR40KZ	1	Replacement of Buccal Mucosa with Nonautologous Tissue Substitute, Open Approach
+0CR437Z	1	Replacement of Buccal Mucosa with Autologous Tissue Substitute, Percutaneous Approach
+0CR43JZ	1	Replacement of Buccal Mucosa with Synthetic Substitute, Percutaneous Approach
+0CR43KZ	1	Replacement of Buccal Mucosa with Nonautologous Tissue Substitute, Percutaneous Approach
+0CR4X7Z	1	Replacement of Buccal Mucosa with Autologous Tissue Substitute, External Approach
+0CR4XJZ	1	Replacement of Buccal Mucosa with Synthetic Substitute, External Approach
+0CR4XKZ	1	Replacement of Buccal Mucosa with Nonautologous Tissue Substitute, External Approach
+0CR507Z	1	Replacement of Upper Gingiva with Autologous Tissue Substitute, Open Approach
+0CR50JZ	1	Replacement of Upper Gingiva with Synthetic Substitute, Open Approach
+0CR50KZ	1	Replacement of Upper Gingiva with Nonautologous Tissue Substitute, Open Approach
+0CR537Z	1	Replacement of Upper Gingiva with Autologous Tissue Substitute, Percutaneous Approach
+0CR53JZ	1	Replacement of Upper Gingiva with Synthetic Substitute, Percutaneous Approach
+0CR53KZ	1	Replacement of Upper Gingiva with Nonautologous Tissue Substitute, Percutaneous Approach
+0CR5X7Z	1	Replacement of Upper Gingiva with Autologous Tissue Substitute, External Approach
+0CR5XJZ	1	Replacement of Upper Gingiva with Synthetic Substitute, External Approach
+0CR5XKZ	1	Replacement of Upper Gingiva with Nonautologous Tissue Substitute, External Approach
+0CR607Z	1	Replacement of Lower Gingiva with Autologous Tissue Substitute, Open Approach
+0CR60JZ	1	Replacement of Lower Gingiva with Synthetic Substitute, Open Approach
+0CR60KZ	1	Replacement of Lower Gingiva with Nonautologous Tissue Substitute, Open Approach
+0CR637Z	1	Replacement of Lower Gingiva with Autologous Tissue Substitute, Percutaneous Approach
+0CR63JZ	1	Replacement of Lower Gingiva with Synthetic Substitute, Percutaneous Approach
+0CR63KZ	1	Replacement of Lower Gingiva with Nonautologous Tissue Substitute, Percutaneous Approach
+0CR6X7Z	1	Replacement of Lower Gingiva with Autologous Tissue Substitute, External Approach
+0CR6XJZ	1	Replacement of Lower Gingiva with Synthetic Substitute, External Approach
+0CR6XKZ	1	Replacement of Lower Gingiva with Nonautologous Tissue Substitute, External Approach
+0CR707Z	1	Replacement of Tongue with Autologous Tissue Substitute, Open Approach
+0CR70JZ	1	Replacement of Tongue with Synthetic Substitute, Open Approach
+0CR70KZ	1	Replacement of Tongue with Nonautologous Tissue Substitute, Open Approach
+0CR737Z	1	Replacement of Tongue with Autologous Tissue Substitute, Percutaneous Approach
+0CR73JZ	1	Replacement of Tongue with Synthetic Substitute, Percutaneous Approach
+0CR73KZ	1	Replacement of Tongue with Nonautologous Tissue Substitute, Percutaneous Approach
+0CR7X7Z	1	Replacement of Tongue with Autologous Tissue Substitute, External Approach
+0CR7XJZ	1	Replacement of Tongue with Synthetic Substitute, External Approach
+0CR7XKZ	1	Replacement of Tongue with Nonautologous Tissue Substitute, External Approach
+0CRB07Z	1	Replacement of Right Parotid Duct with Autologous Tissue Substitute, Open Approach
+0CRB0JZ	1	Replacement of Right Parotid Duct with Synthetic Substitute, Open Approach
+0CRB0KZ	1	Replacement of Right Parotid Duct with Nonautologous Tissue Substitute, Open Approach
+0CRB37Z	1	Replacement of Right Parotid Duct with Autologous Tissue Substitute, Percutaneous Approach
+0CRB3JZ	1	Replacement of Right Parotid Duct with Synthetic Substitute, Percutaneous Approach
+0CRB3KZ	1	Replacement of Right Parotid Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0CRC07Z	1	Replacement of Left Parotid Duct with Autologous Tissue Substitute, Open Approach
+0CRC0JZ	1	Replacement of Left Parotid Duct with Synthetic Substitute, Open Approach
+0CRC0KZ	1	Replacement of Left Parotid Duct with Nonautologous Tissue Substitute, Open Approach
+0CRC37Z	1	Replacement of Left Parotid Duct with Autologous Tissue Substitute, Percutaneous Approach
+0CRC3JZ	1	Replacement of Left Parotid Duct with Synthetic Substitute, Percutaneous Approach
+0CRC3KZ	1	Replacement of Left Parotid Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0CRM07Z	1	Replacement of Pharynx with Autologous Tissue Substitute, Open Approach
+0CRM0JZ	1	Replacement of Pharynx with Synthetic Substitute, Open Approach
+0CRM0KZ	1	Replacement of Pharynx with Nonautologous Tissue Substitute, Open Approach
+0CRM77Z	1	Replacement of Pharynx with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CRM7JZ	1	Replacement of Pharynx with Synthetic Substitute, Via Natural or Artificial Opening
+0CRM7KZ	1	Replacement of Pharynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CRM87Z	1	Replacement of Pharynx with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRM8JZ	1	Replacement of Pharynx with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CRM8KZ	1	Replacement of Pharynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRN07Z	1	Replacement of Uvula with Autologous Tissue Substitute, Open Approach
+0CRN0JZ	1	Replacement of Uvula with Synthetic Substitute, Open Approach
+0CRN0KZ	1	Replacement of Uvula with Nonautologous Tissue Substitute, Open Approach
+0CRN37Z	1	Replacement of Uvula with Autologous Tissue Substitute, Percutaneous Approach
+0CRN3JZ	1	Replacement of Uvula with Synthetic Substitute, Percutaneous Approach
+0CRN3KZ	1	Replacement of Uvula with Nonautologous Tissue Substitute, Percutaneous Approach
+0CRNX7Z	1	Replacement of Uvula with Autologous Tissue Substitute, External Approach
+0CRNXJZ	1	Replacement of Uvula with Synthetic Substitute, External Approach
+0CRNXKZ	1	Replacement of Uvula with Nonautologous Tissue Substitute, External Approach
+0CRR07Z	1	Replacement of Epiglottis with Autologous Tissue Substitute, Open Approach
+0CRR0JZ	1	Replacement of Epiglottis with Synthetic Substitute, Open Approach
+0CRR0KZ	1	Replacement of Epiglottis with Nonautologous Tissue Substitute, Open Approach
+0CRR77Z	1	Replacement of Epiglottis with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CRR7JZ	1	Replacement of Epiglottis with Synthetic Substitute, Via Natural or Artificial Opening
+0CRR7KZ	1	Replacement of Epiglottis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CRR87Z	1	Replacement of Epiglottis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRR8JZ	1	Replacement of Epiglottis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CRR8KZ	1	Replacement of Epiglottis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRS07Z	1	Replacement of Larynx with Autologous Tissue Substitute, Open Approach
+0CRS0JZ	1	Replacement of Larynx with Synthetic Substitute, Open Approach
+0CRS0KZ	1	Replacement of Larynx with Nonautologous Tissue Substitute, Open Approach
+0CRS77Z	1	Replacement of Larynx with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CRS7JZ	1	Replacement of Larynx with Synthetic Substitute, Via Natural or Artificial Opening
+0CRS7KZ	1	Replacement of Larynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CRS87Z	1	Replacement of Larynx with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRS8JZ	1	Replacement of Larynx with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CRS8KZ	1	Replacement of Larynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRT07Z	1	Replacement of Right Vocal Cord with Autologous Tissue Substitute, Open Approach
+0CRT0JZ	1	Replacement of Right Vocal Cord with Synthetic Substitute, Open Approach
+0CRT0KZ	1	Replacement of Right Vocal Cord with Nonautologous Tissue Substitute, Open Approach
+0CRT77Z	1	Replacement of Right Vocal Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CRT7JZ	1	Replacement of Right Vocal Cord with Synthetic Substitute, Via Natural or Artificial Opening
+0CRT7KZ	1	Replacement of Right Vocal Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CRT87Z	1	Replacement of Right Vocal Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRT8JZ	1	Replacement of Right Vocal Cord with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CRT8KZ	1	Replacement of Right Vocal Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRV07Z	1	Replacement of Left Vocal Cord with Autologous Tissue Substitute, Open Approach
+0CRV0JZ	1	Replacement of Left Vocal Cord with Synthetic Substitute, Open Approach
+0CRV0KZ	1	Replacement of Left Vocal Cord with Nonautologous Tissue Substitute, Open Approach
+0CRV77Z	1	Replacement of Left Vocal Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CRV7JZ	1	Replacement of Left Vocal Cord with Synthetic Substitute, Via Natural or Artificial Opening
+0CRV7KZ	1	Replacement of Left Vocal Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CRV87Z	1	Replacement of Left Vocal Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRV8JZ	1	Replacement of Left Vocal Cord with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CRV8KZ	1	Replacement of Left Vocal Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CRW070	1	Replacement of Upper Tooth, Single, with Autologous Tissue Substitute, Open Approach
+0CRW071	1	Replacement of Upper Tooth, Multiple, with Autologous Tissue Substitute, Open Approach
+0CRW072	1	Replacement of Upper Tooth, All, with Autologous Tissue Substitute, Open Approach
+0CRW0J0	1	Replacement of Upper Tooth, Single, with Synthetic Substitute, Open Approach
+0CRW0J1	1	Replacement of Upper Tooth, Multiple, with Synthetic Substitute, Open Approach
+0CRW0J2	1	Replacement of Upper Tooth, All, with Synthetic Substitute, Open Approach
+0CRW0K0	1	Replacement of Upper Tooth, Single, with Nonautologous Tissue Substitute, Open Approach
+0CRW0K1	1	Replacement of Upper Tooth, Multiple, with Nonautologous Tissue Substitute, Open Approach
+0CRW0K2	1	Replacement of Upper Tooth, All, with Nonautologous Tissue Substitute, Open Approach
+0CRWX70	1	Replacement of Upper Tooth, Single, with Autologous Tissue Substitute, External Approach
+0CRWX71	1	Replacement of Upper Tooth, Multiple, with Autologous Tissue Substitute, External Approach
+0CRWX72	1	Replacement of Upper Tooth, All, with Autologous Tissue Substitute, External Approach
+0CRWXJ0	1	Replacement of Upper Tooth, Single, with Synthetic Substitute, External Approach
+0CRWXJ1	1	Replacement of Upper Tooth, Multiple, with Synthetic Substitute, External Approach
+0CRWXJ2	1	Replacement of Upper Tooth, All, with Synthetic Substitute, External Approach
+0CRWXK0	1	Replacement of Upper Tooth, Single, with Nonautologous Tissue Substitute, External Approach
+0CRWXK1	1	Replacement of Upper Tooth, Multiple, with Nonautologous Tissue Substitute, External Approach
+0CRWXK2	1	Replacement of Upper Tooth, All, with Nonautologous Tissue Substitute, External Approach
+0CRX070	1	Replacement of Lower Tooth, Single, with Autologous Tissue Substitute, Open Approach
+0CRX071	1	Replacement of Lower Tooth, Multiple, with Autologous Tissue Substitute, Open Approach
+0CRX072	1	Replacement of Lower Tooth, All, with Autologous Tissue Substitute, Open Approach
+0CRX0J0	1	Replacement of Lower Tooth, Single, with Synthetic Substitute, Open Approach
+0CRX0J1	1	Replacement of Lower Tooth, Multiple, with Synthetic Substitute, Open Approach
+0CRX0J2	1	Replacement of Lower Tooth, All, with Synthetic Substitute, Open Approach
+0CRX0K0	1	Replacement of Lower Tooth, Single, with Nonautologous Tissue Substitute, Open Approach
+0CRX0K1	1	Replacement of Lower Tooth, Multiple, with Nonautologous Tissue Substitute, Open Approach
+0CRX0K2	1	Replacement of Lower Tooth, All, with Nonautologous Tissue Substitute, Open Approach
+0CRXX70	1	Replacement of Lower Tooth, Single, with Autologous Tissue Substitute, External Approach
+0CRXX71	1	Replacement of Lower Tooth, Multiple, with Autologous Tissue Substitute, External Approach
+0CRXX72	1	Replacement of Lower Tooth, All, with Autologous Tissue Substitute, External Approach
+0CRXXJ0	1	Replacement of Lower Tooth, Single, with Synthetic Substitute, External Approach
+0CRXXJ1	1	Replacement of Lower Tooth, Multiple, with Synthetic Substitute, External Approach
+0CRXXJ2	1	Replacement of Lower Tooth, All, with Synthetic Substitute, External Approach
+0CRXXK0	1	Replacement of Lower Tooth, Single, with Nonautologous Tissue Substitute, External Approach
+0CRXXK1	1	Replacement of Lower Tooth, Multiple, with Nonautologous Tissue Substitute, External Approach
+0CRXXK2	1	Replacement of Lower Tooth, All, with Nonautologous Tissue Substitute, External Approach
+0CS	0	Mouth and Throat, Reposition
+0CS00ZZ	1	Reposition Upper Lip, Open Approach
+0CS0XZZ	1	Reposition Upper Lip, External Approach
+0CS10ZZ	1	Reposition Lower Lip, Open Approach
+0CS1XZZ	1	Reposition Lower Lip, External Approach
+0CS20ZZ	1	Reposition Hard Palate, Open Approach
+0CS2XZZ	1	Reposition Hard Palate, External Approach
+0CS30ZZ	1	Reposition Soft Palate, Open Approach
+0CS3XZZ	1	Reposition Soft Palate, External Approach
+0CS70ZZ	1	Reposition Tongue, Open Approach
+0CS7XZZ	1	Reposition Tongue, External Approach
+0CSB0ZZ	1	Reposition Right Parotid Duct, Open Approach
+0CSB3ZZ	1	Reposition Right Parotid Duct, Percutaneous Approach
+0CSC0ZZ	1	Reposition Left Parotid Duct, Open Approach
+0CSC3ZZ	1	Reposition Left Parotid Duct, Percutaneous Approach
+0CSN0ZZ	1	Reposition Uvula, Open Approach
+0CSNXZZ	1	Reposition Uvula, External Approach
+0CSR0ZZ	1	Reposition Epiglottis, Open Approach
+0CSR7ZZ	1	Reposition Epiglottis, Via Natural or Artificial Opening
+0CSR8ZZ	1	Reposition Epiglottis, Via Natural or Artificial Opening Endoscopic
+0CSS0ZZ	1	Reposition Larynx, Open Approach
+0CSS7ZZ	1	Reposition Larynx, Via Natural or Artificial Opening
+0CSS8ZZ	1	Reposition Larynx, Via Natural or Artificial Opening Endoscopic
+0CST0ZZ	1	Reposition Right Vocal Cord, Open Approach
+0CST7ZZ	1	Reposition Right Vocal Cord, Via Natural or Artificial Opening
+0CST8ZZ	1	Reposition Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CSV0ZZ	1	Reposition Left Vocal Cord, Open Approach
+0CSV7ZZ	1	Reposition Left Vocal Cord, Via Natural or Artificial Opening
+0CSV8ZZ	1	Reposition Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CSW050	1	Reposition Upper Tooth with External Fixation Device, Single, Open Approach
+0CSW051	1	Reposition Upper Tooth with External Fixation Device, Multiple, Open Approach
+0CSW052	1	Reposition Upper Tooth with External Fixation Device, All, Open Approach
+0CSW0Z0	1	Reposition Upper Tooth, Single, Open Approach
+0CSW0Z1	1	Reposition Upper Tooth, Multiple, Open Approach
+0CSW0Z2	1	Reposition Upper Tooth, All, Open Approach
+0CSWX50	1	Reposition Upper Tooth, Single, with External Fixation Device, External Approach
+0CSWX51	1	Reposition Upper Tooth, Multiple, with External Fixation Device, External Approach
+0CSWX52	1	Reposition Upper Tooth, All, with External Fixation Device, External Approach
+0CSWXZ0	1	Reposition Upper Tooth, Single, External Approach
+0CSWXZ1	1	Reposition Upper Tooth, Multiple, External Approach
+0CSWXZ2	1	Reposition Upper Tooth, All, External Approach
+0CSX050	1	Reposition Lower Tooth with External Fixation Device, Single, Open Approach
+0CSX051	1	Reposition Lower Tooth with External Fixation Device, Multiple, Open Approach
+0CSX052	1	Reposition Lower Tooth with External Fixation Device, All, Open Approach
+0CSX0Z0	1	Reposition Lower Tooth, Single, Open Approach
+0CSX0Z1	1	Reposition Lower Tooth, Multiple, Open Approach
+0CSX0Z2	1	Reposition Lower Tooth, All, Open Approach
+0CSXX50	1	Reposition Lower Tooth, Single, with External Fixation Device, External Approach
+0CSXX51	1	Reposition Lower Tooth, Multiple, with External Fixation Device, External Approach
+0CSXX52	1	Reposition Lower Tooth, All, with External Fixation Device, External Approach
+0CSXXZ0	1	Reposition Lower Tooth, Single, External Approach
+0CSXXZ1	1	Reposition Lower Tooth, Multiple, External Approach
+0CSXXZ2	1	Reposition Lower Tooth, All, External Approach
+0CT	0	Mouth and Throat, Resection
+0CT00ZZ	1	Resection of Upper Lip, Open Approach
+0CT0XZZ	1	Resection of Upper Lip, External Approach
+0CT10ZZ	1	Resection of Lower Lip, Open Approach
+0CT1XZZ	1	Resection of Lower Lip, External Approach
+0CT20ZZ	1	Resection of Hard Palate, Open Approach
+0CT2XZZ	1	Resection of Hard Palate, External Approach
+0CT30ZZ	1	Resection of Soft Palate, Open Approach
+0CT3XZZ	1	Resection of Soft Palate, External Approach
+0CT70ZZ	1	Resection of Tongue, Open Approach
+0CT7XZZ	1	Resection of Tongue, External Approach
+0CT80ZZ	1	Resection of Right Parotid Gland, Open Approach
+0CT90ZZ	1	Resection of Left Parotid Gland, Open Approach
+0CTB0ZZ	1	Resection of Right Parotid Duct, Open Approach
+0CTC0ZZ	1	Resection of Left Parotid Duct, Open Approach
+0CTD0ZZ	1	Resection of Right Sublingual Gland, Open Approach
+0CTF0ZZ	1	Resection of Left Sublingual Gland, Open Approach
+0CTG0ZZ	1	Resection of Right Submaxillary Gland, Open Approach
+0CTH0ZZ	1	Resection of Left Submaxillary Gland, Open Approach
+0CTJ0ZZ	1	Resection of Minor Salivary Gland, Open Approach
+0CTM0ZZ	1	Resection of Pharynx, Open Approach
+0CTM4ZZ	1	Resection of Pharynx, Percutaneous Endoscopic Approach
+0CTM7ZZ	1	Resection of Pharynx, Via Natural or Artificial Opening
+0CTM8ZZ	1	Resection of Pharynx, Via Natural or Artificial Opening Endoscopic
+0CTN0ZZ	1	Resection of Uvula, Open Approach
+0CTNXZZ	1	Resection of Uvula, External Approach
+0CTP0ZZ	1	Resection of Tonsils, Open Approach
+0CTPXZZ	1	Resection of Tonsils, External Approach
+0CTQ0ZZ	1	Resection of Adenoids, Open Approach
+0CTQXZZ	1	Resection of Adenoids, External Approach
+0CTR0ZZ	1	Resection of Epiglottis, Open Approach
+0CTR4ZZ	1	Resection of Epiglottis, Percutaneous Endoscopic Approach
+0CTR7ZZ	1	Resection of Epiglottis, Via Natural or Artificial Opening
+0CTR8ZZ	1	Resection of Epiglottis, Via Natural or Artificial Opening Endoscopic
+0CTS0ZZ	1	Resection of Larynx, Open Approach
+0CTS4ZZ	1	Resection of Larynx, Percutaneous Endoscopic Approach
+0CTS7ZZ	1	Resection of Larynx, Via Natural or Artificial Opening
+0CTS8ZZ	1	Resection of Larynx, Via Natural or Artificial Opening Endoscopic
+0CTT0ZZ	1	Resection of Right Vocal Cord, Open Approach
+0CTT4ZZ	1	Resection of Right Vocal Cord, Percutaneous Endoscopic Approach
+0CTT7ZZ	1	Resection of Right Vocal Cord, Via Natural or Artificial Opening
+0CTT8ZZ	1	Resection of Right Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CTV0ZZ	1	Resection of Left Vocal Cord, Open Approach
+0CTV4ZZ	1	Resection of Left Vocal Cord, Percutaneous Endoscopic Approach
+0CTV7ZZ	1	Resection of Left Vocal Cord, Via Natural or Artificial Opening
+0CTV8ZZ	1	Resection of Left Vocal Cord, Via Natural or Artificial Opening Endoscopic
+0CTW0Z0	1	Resection of Upper Tooth, Single, Open Approach
+0CTW0Z1	1	Resection of Upper Tooth, Multiple, Open Approach
+0CTW0Z2	1	Resection of Upper Tooth, All, Open Approach
+0CTX0Z0	1	Resection of Lower Tooth, Single, Open Approach
+0CTX0Z1	1	Resection of Lower Tooth, Multiple, Open Approach
+0CTX0Z2	1	Resection of Lower Tooth, All, Open Approach
+0CU	0	Mouth and Throat, Supplement
+0CU007Z	1	Supplement Upper Lip with Autologous Tissue Substitute, Open Approach
+0CU00JZ	1	Supplement Upper Lip with Synthetic Substitute, Open Approach
+0CU00KZ	1	Supplement Upper Lip with Nonautologous Tissue Substitute, Open Approach
+0CU037Z	1	Supplement Upper Lip with Autologous Tissue Substitute, Percutaneous Approach
+0CU03JZ	1	Supplement Upper Lip with Synthetic Substitute, Percutaneous Approach
+0CU03KZ	1	Supplement Upper Lip with Nonautologous Tissue Substitute, Percutaneous Approach
+0CU0X7Z	1	Supplement Upper Lip with Autologous Tissue Substitute, External Approach
+0CU0XJZ	1	Supplement Upper Lip with Synthetic Substitute, External Approach
+0CU0XKZ	1	Supplement Upper Lip with Nonautologous Tissue Substitute, External Approach
+0CU107Z	1	Supplement Lower Lip with Autologous Tissue Substitute, Open Approach
+0CU10JZ	1	Supplement Lower Lip with Synthetic Substitute, Open Approach
+0CU10KZ	1	Supplement Lower Lip with Nonautologous Tissue Substitute, Open Approach
+0CU137Z	1	Supplement Lower Lip with Autologous Tissue Substitute, Percutaneous Approach
+0CU13JZ	1	Supplement Lower Lip with Synthetic Substitute, Percutaneous Approach
+0CU13KZ	1	Supplement Lower Lip with Nonautologous Tissue Substitute, Percutaneous Approach
+0CU1X7Z	1	Supplement Lower Lip with Autologous Tissue Substitute, External Approach
+0CU1XJZ	1	Supplement Lower Lip with Synthetic Substitute, External Approach
+0CU1XKZ	1	Supplement Lower Lip with Nonautologous Tissue Substitute, External Approach
+0CU207Z	1	Supplement Hard Palate with Autologous Tissue Substitute, Open Approach
+0CU20JZ	1	Supplement Hard Palate with Synthetic Substitute, Open Approach
+0CU20KZ	1	Supplement Hard Palate with Nonautologous Tissue Substitute, Open Approach
+0CU237Z	1	Supplement Hard Palate with Autologous Tissue Substitute, Percutaneous Approach
+0CU23JZ	1	Supplement Hard Palate with Synthetic Substitute, Percutaneous Approach
+0CU23KZ	1	Supplement Hard Palate with Nonautologous Tissue Substitute, Percutaneous Approach
+0CU2X7Z	1	Supplement Hard Palate with Autologous Tissue Substitute, External Approach
+0CU2XJZ	1	Supplement Hard Palate with Synthetic Substitute, External Approach
+0CU2XKZ	1	Supplement Hard Palate with Nonautologous Tissue Substitute, External Approach
+0CU307Z	1	Supplement Soft Palate with Autologous Tissue Substitute, Open Approach
+0CU30JZ	1	Supplement Soft Palate with Synthetic Substitute, Open Approach
+0CU30KZ	1	Supplement Soft Palate with Nonautologous Tissue Substitute, Open Approach
+0CU337Z	1	Supplement Soft Palate with Autologous Tissue Substitute, Percutaneous Approach
+0CU33JZ	1	Supplement Soft Palate with Synthetic Substitute, Percutaneous Approach
+0CU33KZ	1	Supplement Soft Palate with Nonautologous Tissue Substitute, Percutaneous Approach
+0CU3X7Z	1	Supplement Soft Palate with Autologous Tissue Substitute, External Approach
+0CU3XJZ	1	Supplement Soft Palate with Synthetic Substitute, External Approach
+0CU3XKZ	1	Supplement Soft Palate with Nonautologous Tissue Substitute, External Approach
+0CU407Z	1	Supplement Buccal Mucosa with Autologous Tissue Substitute, Open Approach
+0CU40JZ	1	Supplement Buccal Mucosa with Synthetic Substitute, Open Approach
+0CU40KZ	1	Supplement Buccal Mucosa with Nonautologous Tissue Substitute, Open Approach
+0CU437Z	1	Supplement Buccal Mucosa with Autologous Tissue Substitute, Percutaneous Approach
+0CU43JZ	1	Supplement Buccal Mucosa with Synthetic Substitute, Percutaneous Approach
+0CU43KZ	1	Supplement Buccal Mucosa with Nonautologous Tissue Substitute, Percutaneous Approach
+0CU4X7Z	1	Supplement Buccal Mucosa with Autologous Tissue Substitute, External Approach
+0CU4XJZ	1	Supplement Buccal Mucosa with Synthetic Substitute, External Approach
+0CU4XKZ	1	Supplement Buccal Mucosa with Nonautologous Tissue Substitute, External Approach
+0CU507Z	1	Supplement Upper Gingiva with Autologous Tissue Substitute, Open Approach
+0CU50JZ	1	Supplement Upper Gingiva with Synthetic Substitute, Open Approach
+0CU50KZ	1	Supplement Upper Gingiva with Nonautologous Tissue Substitute, Open Approach
+0CU537Z	1	Supplement Upper Gingiva with Autologous Tissue Substitute, Percutaneous Approach
+0CU53JZ	1	Supplement Upper Gingiva with Synthetic Substitute, Percutaneous Approach
+0CU53KZ	1	Supplement Upper Gingiva with Nonautologous Tissue Substitute, Percutaneous Approach
+0CU5X7Z	1	Supplement Upper Gingiva with Autologous Tissue Substitute, External Approach
+0CU5XJZ	1	Supplement Upper Gingiva with Synthetic Substitute, External Approach
+0CU5XKZ	1	Supplement Upper Gingiva with Nonautologous Tissue Substitute, External Approach
+0CU607Z	1	Supplement Lower Gingiva with Autologous Tissue Substitute, Open Approach
+0CU60JZ	1	Supplement Lower Gingiva with Synthetic Substitute, Open Approach
+0CU60KZ	1	Supplement Lower Gingiva with Nonautologous Tissue Substitute, Open Approach
+0CU637Z	1	Supplement Lower Gingiva with Autologous Tissue Substitute, Percutaneous Approach
+0CU63JZ	1	Supplement Lower Gingiva with Synthetic Substitute, Percutaneous Approach
+0CU63KZ	1	Supplement Lower Gingiva with Nonautologous Tissue Substitute, Percutaneous Approach
+0CU6X7Z	1	Supplement Lower Gingiva with Autologous Tissue Substitute, External Approach
+0CU6XJZ	1	Supplement Lower Gingiva with Synthetic Substitute, External Approach
+0CU6XKZ	1	Supplement Lower Gingiva with Nonautologous Tissue Substitute, External Approach
+0CU707Z	1	Supplement Tongue with Autologous Tissue Substitute, Open Approach
+0CU70JZ	1	Supplement Tongue with Synthetic Substitute, Open Approach
+0CU70KZ	1	Supplement Tongue with Nonautologous Tissue Substitute, Open Approach
+0CU737Z	1	Supplement Tongue with Autologous Tissue Substitute, Percutaneous Approach
+0CU73JZ	1	Supplement Tongue with Synthetic Substitute, Percutaneous Approach
+0CU73KZ	1	Supplement Tongue with Nonautologous Tissue Substitute, Percutaneous Approach
+0CU7X7Z	1	Supplement Tongue with Autologous Tissue Substitute, External Approach
+0CU7XJZ	1	Supplement Tongue with Synthetic Substitute, External Approach
+0CU7XKZ	1	Supplement Tongue with Nonautologous Tissue Substitute, External Approach
+0CUM07Z	1	Supplement Pharynx with Autologous Tissue Substitute, Open Approach
+0CUM0JZ	1	Supplement Pharynx with Synthetic Substitute, Open Approach
+0CUM0KZ	1	Supplement Pharynx with Nonautologous Tissue Substitute, Open Approach
+0CUM77Z	1	Supplement Pharynx with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CUM7JZ	1	Supplement Pharynx with Synthetic Substitute, Via Natural or Artificial Opening
+0CUM7KZ	1	Supplement Pharynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CUM87Z	1	Supplement Pharynx with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUM8JZ	1	Supplement Pharynx with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CUM8KZ	1	Supplement Pharynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUN07Z	1	Supplement Uvula with Autologous Tissue Substitute, Open Approach
+0CUN0JZ	1	Supplement Uvula with Synthetic Substitute, Open Approach
+0CUN0KZ	1	Supplement Uvula with Nonautologous Tissue Substitute, Open Approach
+0CUN37Z	1	Supplement Uvula with Autologous Tissue Substitute, Percutaneous Approach
+0CUN3JZ	1	Supplement Uvula with Synthetic Substitute, Percutaneous Approach
+0CUN3KZ	1	Supplement Uvula with Nonautologous Tissue Substitute, Percutaneous Approach
+0CUNX7Z	1	Supplement Uvula with Autologous Tissue Substitute, External Approach
+0CUNXJZ	1	Supplement Uvula with Synthetic Substitute, External Approach
+0CUNXKZ	1	Supplement Uvula with Nonautologous Tissue Substitute, External Approach
+0CUR07Z	1	Supplement Epiglottis with Autologous Tissue Substitute, Open Approach
+0CUR0JZ	1	Supplement Epiglottis with Synthetic Substitute, Open Approach
+0CUR0KZ	1	Supplement Epiglottis with Nonautologous Tissue Substitute, Open Approach
+0CUR77Z	1	Supplement Epiglottis with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CUR7JZ	1	Supplement Epiglottis with Synthetic Substitute, Via Natural or Artificial Opening
+0CUR7KZ	1	Supplement Epiglottis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CUR87Z	1	Supplement Epiglottis with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUR8JZ	1	Supplement Epiglottis with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CUR8KZ	1	Supplement Epiglottis with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUS07Z	1	Supplement Larynx with Autologous Tissue Substitute, Open Approach
+0CUS0JZ	1	Supplement Larynx with Synthetic Substitute, Open Approach
+0CUS0KZ	1	Supplement Larynx with Nonautologous Tissue Substitute, Open Approach
+0CUS77Z	1	Supplement Larynx with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CUS7JZ	1	Supplement Larynx with Synthetic Substitute, Via Natural or Artificial Opening
+0CUS7KZ	1	Supplement Larynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CUS87Z	1	Supplement Larynx with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUS8JZ	1	Supplement Larynx with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CUS8KZ	1	Supplement Larynx with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUT07Z	1	Supplement Right Vocal Cord with Autologous Tissue Substitute, Open Approach
+0CUT0JZ	1	Supplement Right Vocal Cord with Synthetic Substitute, Open Approach
+0CUT0KZ	1	Supplement Right Vocal Cord with Nonautologous Tissue Substitute, Open Approach
+0CUT77Z	1	Supplement Right Vocal Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CUT7JZ	1	Supplement Right Vocal Cord with Synthetic Substitute, Via Natural or Artificial Opening
+0CUT7KZ	1	Supplement Right Vocal Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CUT87Z	1	Supplement Right Vocal Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUT8JZ	1	Supplement Right Vocal Cord with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CUT8KZ	1	Supplement Right Vocal Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUV07Z	1	Supplement Left Vocal Cord with Autologous Tissue Substitute, Open Approach
+0CUV0JZ	1	Supplement Left Vocal Cord with Synthetic Substitute, Open Approach
+0CUV0KZ	1	Supplement Left Vocal Cord with Nonautologous Tissue Substitute, Open Approach
+0CUV77Z	1	Supplement Left Vocal Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0CUV7JZ	1	Supplement Left Vocal Cord with Synthetic Substitute, Via Natural or Artificial Opening
+0CUV7KZ	1	Supplement Left Vocal Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0CUV87Z	1	Supplement Left Vocal Cord with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CUV8JZ	1	Supplement Left Vocal Cord with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0CUV8KZ	1	Supplement Left Vocal Cord with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0CV	0	Mouth and Throat, Restriction
+0CVB0CZ	1	Restriction of Right Parotid Duct with Extraluminal Device, Open Approach
+0CVB0DZ	1	Restriction of Right Parotid Duct with Intraluminal Device, Open Approach
+0CVB0ZZ	1	Restriction of Right Parotid Duct, Open Approach
+0CVB3CZ	1	Restriction of Right Parotid Duct with Extraluminal Device, Percutaneous Approach
+0CVB3DZ	1	Restriction of Right Parotid Duct with Intraluminal Device, Percutaneous Approach
+0CVB3ZZ	1	Restriction of Right Parotid Duct, Percutaneous Approach
+0CVB7DZ	1	Restriction of Right Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening
+0CVB7ZZ	1	Restriction of Right Parotid Duct, Via Natural or Artificial Opening
+0CVB8DZ	1	Restriction of Right Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0CVB8ZZ	1	Restriction of Right Parotid Duct, Via Natural or Artificial Opening Endoscopic
+0CVC0CZ	1	Restriction of Left Parotid Duct with Extraluminal Device, Open Approach
+0CVC0DZ	1	Restriction of Left Parotid Duct with Intraluminal Device, Open Approach
+0CVC0ZZ	1	Restriction of Left Parotid Duct, Open Approach
+0CVC3CZ	1	Restriction of Left Parotid Duct with Extraluminal Device, Percutaneous Approach
+0CVC3DZ	1	Restriction of Left Parotid Duct with Intraluminal Device, Percutaneous Approach
+0CVC3ZZ	1	Restriction of Left Parotid Duct, Percutaneous Approach
+0CVC7DZ	1	Restriction of Left Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening
+0CVC7ZZ	1	Restriction of Left Parotid Duct, Via Natural or Artificial Opening
+0CVC8DZ	1	Restriction of Left Parotid Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0CVC8ZZ	1	Restriction of Left Parotid Duct, Via Natural or Artificial Opening Endoscopic
+0CW	0	Mouth and Throat, Revision
+0CWA00Z	1	Revision of Drainage Device in Salivary Gland, Open Approach
+0CWA0CZ	1	Revision of Extraluminal Device in Salivary Gland, Open Approach
+0CWA0YZ	1	Revision of Other Device in Salivary Gland, Open Approach
+0CWA30Z	1	Revision of Drainage Device in Salivary Gland, Percutaneous Approach
+0CWA3CZ	1	Revision of Extraluminal Device in Salivary Gland, Percutaneous Approach
+0CWA3YZ	1	Revision of Other Device in Salivary Gland, Percutaneous Approach
+0CWA7YZ	1	Revision of Other Device in Salivary Gland, Via Natural or Artificial Opening
+0CWA8YZ	1	Revision of Other Device in Salivary Gland, Via Natural or Artificial Opening Endoscopic
+0CWAX0Z	1	Revision of Drainage Device in Salivary Gland, External Approach
+0CWAXCZ	1	Revision of Extraluminal Device in Salivary Gland, External Approach
+0CWS00Z	1	Revision of Drainage Device in Larynx, Open Approach
+0CWS07Z	1	Revision of Autologous Tissue Substitute in Larynx, Open Approach
+0CWS0DZ	1	Revision of Intraluminal Device in Larynx, Open Approach
+0CWS0JZ	1	Revision of Synthetic Substitute in Larynx, Open Approach
+0CWS0KZ	1	Revision of Nonautologous Tissue Substitute in Larynx, Open Approach
+0CWS0YZ	1	Revision of Other Device in Larynx, Open Approach
+0CWS30Z	1	Revision of Drainage Device in Larynx, Percutaneous Approach
+0CWS37Z	1	Revision of Autologous Tissue Substitute in Larynx, Percutaneous Approach
+0CWS3DZ	1	Revision of Intraluminal Device in Larynx, Percutaneous Approach
+0CWS3JZ	1	Revision of Synthetic Substitute in Larynx, Percutaneous Approach
+0CWS3KZ	1	Revision of Nonautologous Tissue Substitute in Larynx, Percutaneous Approach
+0CWS3YZ	1	Revision of Other Device in Larynx, Percutaneous Approach
+0CWS70Z	1	Revision of Drainage Device in Larynx, Via Natural or Artificial Opening
+0CWS77Z	1	Revision of Autologous Tissue Substitute in Larynx, Via Natural or Artificial Opening
+0CWS7DZ	1	Revision of Intraluminal Device in Larynx, Via Natural or Artificial Opening
+0CWS7JZ	1	Revision of Synthetic Substitute in Larynx, Via Natural or Artificial Opening
+0CWS7KZ	1	Revision of Nonautologous Tissue Substitute in Larynx, Via Natural or Artificial Opening
+0CWS7YZ	1	Revision of Other Device in Larynx, Via Natural or Artificial Opening
+0CWS80Z	1	Revision of Drainage Device in Larynx, Via Natural or Artificial Opening Endoscopic
+0CWS87Z	1	Revision of Autologous Tissue Substitute in Larynx, Via Natural or Artificial Opening Endoscopic
+0CWS8DZ	1	Revision of Intraluminal Device in Larynx, Via Natural or Artificial Opening Endoscopic
+0CWS8JZ	1	Revision of Synthetic Substitute in Larynx, Via Natural or Artificial Opening Endoscopic
+0CWS8KZ	1	Revision of Nonautologous Tissue Substitute in Larynx, Via Natural or Artificial Opening Endoscopic
+0CWS8YZ	1	Revision of Other Device in Larynx, Via Natural or Artificial Opening Endoscopic
+0CWSX0Z	1	Revision of Drainage Device in Larynx, External Approach
+0CWSX7Z	1	Revision of Autologous Tissue Substitute in Larynx, External Approach
+0CWSXDZ	1	Revision of Intraluminal Device in Larynx, External Approach
+0CWSXJZ	1	Revision of Synthetic Substitute in Larynx, External Approach
+0CWSXKZ	1	Revision of Nonautologous Tissue Substitute in Larynx, External Approach
+0CWY00Z	1	Revision of Drainage Device in Mouth and Throat, Open Approach
+0CWY01Z	1	Revision of Radioactive Element in Mouth and Throat, Open Approach
+0CWY07Z	1	Revision of Autologous Tissue Substitute in Mouth and Throat, Open Approach
+0CWY0DZ	1	Revision of Intraluminal Device in Mouth and Throat, Open Approach
+0CWY0JZ	1	Revision of Synthetic Substitute in Mouth and Throat, Open Approach
+0CWY0KZ	1	Revision of Nonautologous Tissue Substitute in Mouth and Throat, Open Approach
+0CWY0YZ	1	Revision of Other Device in Mouth and Throat, Open Approach
+0CWY30Z	1	Revision of Drainage Device in Mouth and Throat, Percutaneous Approach
+0CWY31Z	1	Revision of Radioactive Element in Mouth and Throat, Percutaneous Approach
+0CWY37Z	1	Revision of Autologous Tissue Substitute in Mouth and Throat, Percutaneous Approach
+0CWY3DZ	1	Revision of Intraluminal Device in Mouth and Throat, Percutaneous Approach
+0CWY3JZ	1	Revision of Synthetic Substitute in Mouth and Throat, Percutaneous Approach
+0CWY3KZ	1	Revision of Nonautologous Tissue Substitute in Mouth and Throat, Percutaneous Approach
+0CWY3YZ	1	Revision of Other Device in Mouth and Throat, Percutaneous Approach
+0CWY70Z	1	Revision of Drainage Device in Mouth and Throat, Via Natural or Artificial Opening
+0CWY71Z	1	Revision of Radioactive Element in Mouth and Throat, Via Natural or Artificial Opening
+0CWY77Z	1	Revision of Autologous Tissue Substitute in Mouth and Throat, Via Natural or Artificial Opening
+0CWY7DZ	1	Revision of Intraluminal Device in Mouth and Throat, Via Natural or Artificial Opening
+0CWY7JZ	1	Revision of Synthetic Substitute in Mouth and Throat, Via Natural or Artificial Opening
+0CWY7KZ	1	Revision of Nonautologous Tissue Substitute in Mouth and Throat, Via Natural or Artificial Opening
+0CWY7YZ	1	Revision of Other Device in Mouth and Throat, Via Natural or Artificial Opening
+0CWY80Z	1	Revision of Drainage Device in Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CWY81Z	1	Revision of Radioactive Element in Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CWY87Z	1	Revision of Autologous Tissue Substitute in Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CWY8DZ	1	Revision of Intraluminal Device in Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CWY8JZ	1	Revision of Synthetic Substitute in Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CWY8KZ	1	Revision of Nonautologous Tissue Substitute in Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CWY8YZ	1	Revision of Other Device in Mouth and Throat, Via Natural or Artificial Opening Endoscopic
+0CWYX0Z	1	Revision of Drainage Device in Mouth and Throat, External Approach
+0CWYX1Z	1	Revision of Radioactive Element in Mouth and Throat, External Approach
+0CWYX7Z	1	Revision of Autologous Tissue Substitute in Mouth and Throat, External Approach
+0CWYXDZ	1	Revision of Intraluminal Device in Mouth and Throat, External Approach
+0CWYXJZ	1	Revision of Synthetic Substitute in Mouth and Throat, External Approach
+0CWYXKZ	1	Revision of Nonautologous Tissue Substitute in Mouth and Throat, External Approach
+0CX	0	Mouth and Throat, Transfer
+0CX00ZZ	1	Transfer Upper Lip, Open Approach
+0CX0XZZ	1	Transfer Upper Lip, External Approach
+0CX10ZZ	1	Transfer Lower Lip, Open Approach
+0CX1XZZ	1	Transfer Lower Lip, External Approach
+0CX30ZZ	1	Transfer Soft Palate, Open Approach
+0CX3XZZ	1	Transfer Soft Palate, External Approach
+0CX40ZZ	1	Transfer Buccal Mucosa, Open Approach
+0CX4XZZ	1	Transfer Buccal Mucosa, External Approach
+0CX50ZZ	1	Transfer Upper Gingiva, Open Approach
+0CX5XZZ	1	Transfer Upper Gingiva, External Approach
+0CX60ZZ	1	Transfer Lower Gingiva, Open Approach
+0CX6XZZ	1	Transfer Lower Gingiva, External Approach
+0CX70ZZ	1	Transfer Tongue, Open Approach
+0CX7XZZ	1	Transfer Tongue, External Approach
+0CY	0	Mouth and Throat, Transplantation
+0CYS0Z0	1	Transplantation of Larynx, Allogeneic, Open Approach
+0CYS0Z1	1	Transplantation of Larynx, Syngeneic, Open Approach

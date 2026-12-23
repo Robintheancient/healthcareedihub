@@ -1,0 +1,1963 @@
+0F1	0	Hepatobiliary System and Pancreas, Bypass
+0F140D3	1	Bypass Gallbladder to Duodenum with Intraluminal Device, Open Approach
+0F140D4	1	Bypass Gallbladder to Stomach with Intraluminal Device, Open Approach
+0F140D5	1	Bypass Gallbladder to Right Hepatic Duct with Intraluminal Device, Open Approach
+0F140D6	1	Bypass Gallbladder to Left Hepatic Duct with Intraluminal Device, Open Approach
+0F140D7	1	Bypass Gallbladder to Caudate Hepatic Duct with Intraluminal Device, Open Approach
+0F140D8	1	Bypass Gallbladder to Cystic Duct with Intraluminal Device, Open Approach
+0F140D9	1	Bypass Gallbladder to Common Bile Duct with Intraluminal Device, Open Approach
+0F140DB	1	Bypass Gallbladder to Small Intestine with Intraluminal Device, Open Approach
+0F140Z3	1	Bypass Gallbladder to Duodenum, Open Approach
+0F140Z4	1	Bypass Gallbladder to Stomach, Open Approach
+0F140Z5	1	Bypass Gallbladder to Right Hepatic Duct, Open Approach
+0F140Z6	1	Bypass Gallbladder to Left Hepatic Duct, Open Approach
+0F140Z7	1	Bypass Gallbladder to Caudate Hepatic Duct, Open Approach
+0F140Z8	1	Bypass Gallbladder to Cystic Duct, Open Approach
+0F140Z9	1	Bypass Gallbladder to Common Bile Duct, Open Approach
+0F140ZB	1	Bypass Gallbladder to Small Intestine, Open Approach
+0F144D3	1	Bypass Gallbladder to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F144D4	1	Bypass Gallbladder to Stomach with Intraluminal Device, Percutaneous Endoscopic Approach
+0F144D5	1	Bypass Gallbladder to Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F144D6	1	Bypass Gallbladder to Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F144D7	1	Bypass Gallbladder to Caudate Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F144D8	1	Bypass Gallbladder to Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F144D9	1	Bypass Gallbladder to Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F144DB	1	Bypass Gallbladder to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F144Z3	1	Bypass Gallbladder to Duodenum, Percutaneous Endoscopic Approach
+0F144Z4	1	Bypass Gallbladder to Stomach, Percutaneous Endoscopic Approach
+0F144Z5	1	Bypass Gallbladder to Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F144Z6	1	Bypass Gallbladder to Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F144Z7	1	Bypass Gallbladder to Caudate Hepatic Duct, Percutaneous Endoscopic Approach
+0F144Z8	1	Bypass Gallbladder to Cystic Duct, Percutaneous Endoscopic Approach
+0F144Z9	1	Bypass Gallbladder to Common Bile Duct, Percutaneous Endoscopic Approach
+0F144ZB	1	Bypass Gallbladder to Small Intestine, Percutaneous Endoscopic Approach
+0F150D3	1	Bypass Right Hepatic Duct to Duodenum with Intraluminal Device, Open Approach
+0F150D4	1	Bypass Right Hepatic Duct to Stomach with Intraluminal Device, Open Approach
+0F150D5	1	Bypass Right Hepatic Duct to Right Hepatic Duct with Intraluminal Device, Open Approach
+0F150D6	1	Bypass Right Hepatic Duct to Left Hepatic Duct with Intraluminal Device, Open Approach
+0F150D7	1	Bypass Right Hepatic Duct to Caudate Hepatic Duct with Intraluminal Device, Open Approach
+0F150D8	1	Bypass Right Hepatic Duct to Cystic Duct with Intraluminal Device, Open Approach
+0F150D9	1	Bypass Right Hepatic Duct to Common Bile Duct with Intraluminal Device, Open Approach
+0F150DB	1	Bypass Right Hepatic Duct to Small Intestine with Intraluminal Device, Open Approach
+0F150Z3	1	Bypass Right Hepatic Duct to Duodenum, Open Approach
+0F150Z4	1	Bypass Right Hepatic Duct to Stomach, Open Approach
+0F150Z5	1	Bypass Right Hepatic Duct to Right Hepatic Duct, Open Approach
+0F150Z6	1	Bypass Right Hepatic Duct to Left Hepatic Duct, Open Approach
+0F150Z7	1	Bypass Right Hepatic Duct to Caudate Hepatic Duct, Open Approach
+0F150Z8	1	Bypass Right Hepatic Duct to Cystic Duct, Open Approach
+0F150Z9	1	Bypass Right Hepatic Duct to Common Bile Duct, Open Approach
+0F150ZB	1	Bypass Right Hepatic Duct to Small Intestine, Open Approach
+0F154D3	1	Bypass Right Hepatic Duct to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F154D4	1	Bypass Right Hepatic Duct to Stomach with Intraluminal Device, Percutaneous Endoscopic Approach
+0F154D5	1	Bypass Right Hepatic Duct to Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F154D6	1	Bypass Right Hepatic Duct to Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F154D7	1	Bypass Right Hepatic Duct to Caudate Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F154D8	1	Bypass Right Hepatic Duct to Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F154D9	1	Bypass Right Hepatic Duct to Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F154DB	1	Bypass Right Hepatic Duct to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F154Z3	1	Bypass Right Hepatic Duct to Duodenum, Percutaneous Endoscopic Approach
+0F154Z4	1	Bypass Right Hepatic Duct to Stomach, Percutaneous Endoscopic Approach
+0F154Z5	1	Bypass Right Hepatic Duct to Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F154Z6	1	Bypass Right Hepatic Duct to Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F154Z7	1	Bypass Right Hepatic Duct to Caudate Hepatic Duct, Percutaneous Endoscopic Approach
+0F154Z8	1	Bypass Right Hepatic Duct to Cystic Duct, Percutaneous Endoscopic Approach
+0F154Z9	1	Bypass Right Hepatic Duct to Common Bile Duct, Percutaneous Endoscopic Approach
+0F154ZB	1	Bypass Right Hepatic Duct to Small Intestine, Percutaneous Endoscopic Approach
+0F160D3	1	Bypass Left Hepatic Duct to Duodenum with Intraluminal Device, Open Approach
+0F160D4	1	Bypass Left Hepatic Duct to Stomach with Intraluminal Device, Open Approach
+0F160D5	1	Bypass Left Hepatic Duct to Right Hepatic Duct with Intraluminal Device, Open Approach
+0F160D6	1	Bypass Left Hepatic Duct to Left Hepatic Duct with Intraluminal Device, Open Approach
+0F160D7	1	Bypass Left Hepatic Duct to Caudate Hepatic Duct with Intraluminal Device, Open Approach
+0F160D8	1	Bypass Left Hepatic Duct to Cystic Duct with Intraluminal Device, Open Approach
+0F160D9	1	Bypass Left Hepatic Duct to Common Bile Duct with Intraluminal Device, Open Approach
+0F160DB	1	Bypass Left Hepatic Duct to Small Intestine with Intraluminal Device, Open Approach
+0F160Z3	1	Bypass Left Hepatic Duct to Duodenum, Open Approach
+0F160Z4	1	Bypass Left Hepatic Duct to Stomach, Open Approach
+0F160Z5	1	Bypass Left Hepatic Duct to Right Hepatic Duct, Open Approach
+0F160Z6	1	Bypass Left Hepatic Duct to Left Hepatic Duct, Open Approach
+0F160Z7	1	Bypass Left Hepatic Duct to Caudate Hepatic Duct, Open Approach
+0F160Z8	1	Bypass Left Hepatic Duct to Cystic Duct, Open Approach
+0F160Z9	1	Bypass Left Hepatic Duct to Common Bile Duct, Open Approach
+0F160ZB	1	Bypass Left Hepatic Duct to Small Intestine, Open Approach
+0F164D3	1	Bypass Left Hepatic Duct to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F164D4	1	Bypass Left Hepatic Duct to Stomach with Intraluminal Device, Percutaneous Endoscopic Approach
+0F164D5	1	Bypass Left Hepatic Duct to Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F164D6	1	Bypass Left Hepatic Duct to Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F164D7	1	Bypass Left Hepatic Duct to Caudate Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F164D8	1	Bypass Left Hepatic Duct to Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F164D9	1	Bypass Left Hepatic Duct to Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F164DB	1	Bypass Left Hepatic Duct to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F164Z3	1	Bypass Left Hepatic Duct to Duodenum, Percutaneous Endoscopic Approach
+0F164Z4	1	Bypass Left Hepatic Duct to Stomach, Percutaneous Endoscopic Approach
+0F164Z5	1	Bypass Left Hepatic Duct to Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F164Z6	1	Bypass Left Hepatic Duct to Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F164Z7	1	Bypass Left Hepatic Duct to Caudate Hepatic Duct, Percutaneous Endoscopic Approach
+0F164Z8	1	Bypass Left Hepatic Duct to Cystic Duct, Percutaneous Endoscopic Approach
+0F164Z9	1	Bypass Left Hepatic Duct to Common Bile Duct, Percutaneous Endoscopic Approach
+0F164ZB	1	Bypass Left Hepatic Duct to Small Intestine, Percutaneous Endoscopic Approach
+0F170D3	1	Bypass Common Hepatic Duct to Duodenum with Intraluminal Device, Open Approach
+0F170D4	1	Bypass Common Hepatic Duct to Stomach with Intraluminal Device, Open Approach
+0F170D5	1	Bypass Common Hepatic Duct to Right Hepatic Duct with Intraluminal Device, Open Approach
+0F170D6	1	Bypass Common Hepatic Duct to Left Hepatic Duct with Intraluminal Device, Open Approach
+0F170D7	1	Bypass Common Hepatic Duct to Caudate Hepatic Duct with Intraluminal Device, Open Approach
+0F170D8	1	Bypass Common Hepatic Duct to Cystic Duct with Intraluminal Device, Open Approach
+0F170D9	1	Bypass Common Hepatic Duct to Common Bile Duct with Intraluminal Device, Open Approach
+0F170DB	1	Bypass Common Hepatic Duct to Small Intestine with Intraluminal Device, Open Approach
+0F170Z3	1	Bypass Common Hepatic Duct to Duodenum, Open Approach
+0F170Z4	1	Bypass Common Hepatic Duct to Stomach, Open Approach
+0F170Z5	1	Bypass Common Hepatic Duct to Right Hepatic Duct, Open Approach
+0F170Z6	1	Bypass Common Hepatic Duct to Left Hepatic Duct, Open Approach
+0F170Z7	1	Bypass Common Hepatic Duct to Caudate Hepatic Duct, Open Approach
+0F170Z8	1	Bypass Common Hepatic Duct to Cystic Duct, Open Approach
+0F170Z9	1	Bypass Common Hepatic Duct to Common Bile Duct, Open Approach
+0F170ZB	1	Bypass Common Hepatic Duct to Small Intestine, Open Approach
+0F174D3	1	Bypass Common Hepatic Duct to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F174D4	1	Bypass Common Hepatic Duct to Stomach with Intraluminal Device, Percutaneous Endoscopic Approach
+0F174D5	1	Bypass Common Hepatic Duct to Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F174D6	1	Bypass Common Hepatic Duct to Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F174D7	1	Bypass Common Hepatic Duct to Caudate Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F174D8	1	Bypass Common Hepatic Duct to Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F174D9	1	Bypass Common Hepatic Duct to Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F174DB	1	Bypass Common Hepatic Duct to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F174Z3	1	Bypass Common Hepatic Duct to Duodenum, Percutaneous Endoscopic Approach
+0F174Z4	1	Bypass Common Hepatic Duct to Stomach, Percutaneous Endoscopic Approach
+0F174Z5	1	Bypass Common Hepatic Duct to Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F174Z6	1	Bypass Common Hepatic Duct to Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F174Z7	1	Bypass Common Hepatic Duct to Caudate Hepatic Duct, Percutaneous Endoscopic Approach
+0F174Z8	1	Bypass Common Hepatic Duct to Cystic Duct, Percutaneous Endoscopic Approach
+0F174Z9	1	Bypass Common Hepatic Duct to Common Bile Duct, Percutaneous Endoscopic Approach
+0F174ZB	1	Bypass Common Hepatic Duct to Small Intestine, Percutaneous Endoscopic Approach
+0F180D3	1	Bypass Cystic Duct to Duodenum with Intraluminal Device, Open Approach
+0F180D4	1	Bypass Cystic Duct to Stomach with Intraluminal Device, Open Approach
+0F180D5	1	Bypass Cystic Duct to Right Hepatic Duct with Intraluminal Device, Open Approach
+0F180D6	1	Bypass Cystic Duct to Left Hepatic Duct with Intraluminal Device, Open Approach
+0F180D7	1	Bypass Cystic Duct to Caudate Hepatic Duct with Intraluminal Device, Open Approach
+0F180D8	1	Bypass Cystic Duct to Cystic Duct with Intraluminal Device, Open Approach
+0F180D9	1	Bypass Cystic Duct to Common Bile Duct with Intraluminal Device, Open Approach
+0F180DB	1	Bypass Cystic Duct to Small Intestine with Intraluminal Device, Open Approach
+0F180Z3	1	Bypass Cystic Duct to Duodenum, Open Approach
+0F180Z4	1	Bypass Cystic Duct to Stomach, Open Approach
+0F180Z5	1	Bypass Cystic Duct to Right Hepatic Duct, Open Approach
+0F180Z6	1	Bypass Cystic Duct to Left Hepatic Duct, Open Approach
+0F180Z7	1	Bypass Cystic Duct to Caudate Hepatic Duct, Open Approach
+0F180Z8	1	Bypass Cystic Duct to Cystic Duct, Open Approach
+0F180Z9	1	Bypass Cystic Duct to Common Bile Duct, Open Approach
+0F180ZB	1	Bypass Cystic Duct to Small Intestine, Open Approach
+0F184D3	1	Bypass Cystic Duct to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F184D4	1	Bypass Cystic Duct to Stomach with Intraluminal Device, Percutaneous Endoscopic Approach
+0F184D5	1	Bypass Cystic Duct to Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F184D6	1	Bypass Cystic Duct to Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F184D7	1	Bypass Cystic Duct to Caudate Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F184D8	1	Bypass Cystic Duct to Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F184D9	1	Bypass Cystic Duct to Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F184DB	1	Bypass Cystic Duct to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F184Z3	1	Bypass Cystic Duct to Duodenum, Percutaneous Endoscopic Approach
+0F184Z4	1	Bypass Cystic Duct to Stomach, Percutaneous Endoscopic Approach
+0F184Z5	1	Bypass Cystic Duct to Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F184Z6	1	Bypass Cystic Duct to Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F184Z7	1	Bypass Cystic Duct to Caudate Hepatic Duct, Percutaneous Endoscopic Approach
+0F184Z8	1	Bypass Cystic Duct to Cystic Duct, Percutaneous Endoscopic Approach
+0F184Z9	1	Bypass Cystic Duct to Common Bile Duct, Percutaneous Endoscopic Approach
+0F184ZB	1	Bypass Cystic Duct to Small Intestine, Percutaneous Endoscopic Approach
+0F190D3	1	Bypass Common Bile Duct to Duodenum with Intraluminal Device, Open Approach
+0F190D4	1	Bypass Common Bile Duct to Stomach with Intraluminal Device, Open Approach
+0F190D5	1	Bypass Common Bile Duct to Right Hepatic Duct with Intraluminal Device, Open Approach
+0F190D6	1	Bypass Common Bile Duct to Left Hepatic Duct with Intraluminal Device, Open Approach
+0F190D7	1	Bypass Common Bile Duct to Caudate Hepatic Duct with Intraluminal Device, Open Approach
+0F190D8	1	Bypass Common Bile Duct to Cystic Duct with Intraluminal Device, Open Approach
+0F190D9	1	Bypass Common Bile Duct to Common Bile Duct with Intraluminal Device, Open Approach
+0F190DB	1	Bypass Common Bile Duct to Small Intestine with Intraluminal Device, Open Approach
+0F190Z3	1	Bypass Common Bile Duct to Duodenum, Open Approach
+0F190Z4	1	Bypass Common Bile Duct to Stomach, Open Approach
+0F190Z5	1	Bypass Common Bile Duct to Right Hepatic Duct, Open Approach
+0F190Z6	1	Bypass Common Bile Duct to Left Hepatic Duct, Open Approach
+0F190Z7	1	Bypass Common Bile Duct to Caudate Hepatic Duct, Open Approach
+0F190Z8	1	Bypass Common Bile Duct to Cystic Duct, Open Approach
+0F190Z9	1	Bypass Common Bile Duct to Common Bile Duct, Open Approach
+0F190ZB	1	Bypass Common Bile Duct to Small Intestine, Open Approach
+0F194D3	1	Bypass Common Bile Duct to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F194D4	1	Bypass Common Bile Duct to Stomach with Intraluminal Device, Percutaneous Endoscopic Approach
+0F194D5	1	Bypass Common Bile Duct to Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F194D6	1	Bypass Common Bile Duct to Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F194D7	1	Bypass Common Bile Duct to Caudate Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F194D8	1	Bypass Common Bile Duct to Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F194D9	1	Bypass Common Bile Duct to Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F194DB	1	Bypass Common Bile Duct to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F194Z3	1	Bypass Common Bile Duct to Duodenum, Percutaneous Endoscopic Approach
+0F194Z4	1	Bypass Common Bile Duct to Stomach, Percutaneous Endoscopic Approach
+0F194Z5	1	Bypass Common Bile Duct to Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F194Z6	1	Bypass Common Bile Duct to Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F194Z7	1	Bypass Common Bile Duct to Caudate Hepatic Duct, Percutaneous Endoscopic Approach
+0F194Z8	1	Bypass Common Bile Duct to Cystic Duct, Percutaneous Endoscopic Approach
+0F194Z9	1	Bypass Common Bile Duct to Common Bile Duct, Percutaneous Endoscopic Approach
+0F194ZB	1	Bypass Common Bile Duct to Small Intestine, Percutaneous Endoscopic Approach
+0F198D3	1	Bypass Common Bile Duct to Duodenum with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F198Z3	1	Bypass Common Bile Duct to Duodenum, Via Natural or Artificial Opening Endoscopic
+0F1D0D3	1	Bypass Pancreatic Duct to Duodenum with Intraluminal Device, Open Approach
+0F1D0D4	1	Bypass Pancreatic Duct to Stomach with Intraluminal Device, Open Approach
+0F1D0DB	1	Bypass Pancreatic Duct to Small Intestine with Intraluminal Device, Open Approach
+0F1D0DC	1	Bypass Pancreatic Duct to Large Intestine with Intraluminal Device, Open Approach
+0F1D0Z3	1	Bypass Pancreatic Duct to Duodenum, Open Approach
+0F1D0Z4	1	Bypass Pancreatic Duct to Stomach, Open Approach
+0F1D0ZB	1	Bypass Pancreatic Duct to Small Intestine, Open Approach
+0F1D0ZC	1	Bypass Pancreatic Duct to Large Intestine, Open Approach
+0F1D4D3	1	Bypass Pancreatic Duct to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1D4D4	1	Bypass Pancreatic Duct to Stomach with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1D4DB	1	Bypass Pancreatic Duct to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1D4DC	1	Bypass Pancreatic Duct to Large Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1D4Z3	1	Bypass Pancreatic Duct to Duodenum, Percutaneous Endoscopic Approach
+0F1D4Z4	1	Bypass Pancreatic Duct to Stomach, Percutaneous Endoscopic Approach
+0F1D4ZB	1	Bypass Pancreatic Duct to Small Intestine, Percutaneous Endoscopic Approach
+0F1D4ZC	1	Bypass Pancreatic Duct to Large Intestine, Percutaneous Endoscopic Approach
+0F1F0D3	1	Bypass Accessory Pancreatic Duct to Duodenum with Intraluminal Device, Open Approach
+0F1F0DB	1	Bypass Accessory Pancreatic Duct to Small Intestine with Intraluminal Device, Open Approach
+0F1F0DC	1	Bypass Accessory Pancreatic Duct to Large Intestine with Intraluminal Device, Open Approach
+0F1F0Z3	1	Bypass Accessory Pancreatic Duct to Duodenum, Open Approach
+0F1F0ZB	1	Bypass Accessory Pancreatic Duct to Small Intestine, Open Approach
+0F1F0ZC	1	Bypass Accessory Pancreatic Duct to Large Intestine, Open Approach
+0F1F4D3	1	Bypass Accessory Pancreatic Duct to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1F4DB	1	Bypass Accessory Pancreatic Duct to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1F4DC	1	Bypass Accessory Pancreatic Duct to Large Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1F4Z3	1	Bypass Accessory Pancreatic Duct to Duodenum, Percutaneous Endoscopic Approach
+0F1F4ZB	1	Bypass Accessory Pancreatic Duct to Small Intestine, Percutaneous Endoscopic Approach
+0F1F4ZC	1	Bypass Accessory Pancreatic Duct to Large Intestine, Percutaneous Endoscopic Approach
+0F1G0D3	1	Bypass Pancreas to Duodenum with Intraluminal Device, Open Approach
+0F1G0DB	1	Bypass Pancreas to Small Intestine with Intraluminal Device, Open Approach
+0F1G0DC	1	Bypass Pancreas to Large Intestine with Intraluminal Device, Open Approach
+0F1G0Z3	1	Bypass Pancreas to Duodenum, Open Approach
+0F1G0ZB	1	Bypass Pancreas to Small Intestine, Open Approach
+0F1G0ZC	1	Bypass Pancreas to Large Intestine, Open Approach
+0F1G4D3	1	Bypass Pancreas to Duodenum with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1G4DB	1	Bypass Pancreas to Small Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1G4DC	1	Bypass Pancreas to Large Intestine with Intraluminal Device, Percutaneous Endoscopic Approach
+0F1G4Z3	1	Bypass Pancreas to Duodenum, Percutaneous Endoscopic Approach
+0F1G4ZB	1	Bypass Pancreas to Small Intestine, Percutaneous Endoscopic Approach
+0F1G4ZC	1	Bypass Pancreas to Large Intestine, Percutaneous Endoscopic Approach
+0F2	0	Hepatobiliary System and Pancreas, Change
+0F20X0Z	1	Change Drainage Device in Liver, External Approach
+0F20XYZ	1	Change Other Device in Liver, External Approach
+0F24X0Z	1	Change Drainage Device in Gallbladder, External Approach
+0F24XYZ	1	Change Other Device in Gallbladder, External Approach
+0F2BX0Z	1	Change Drainage Device in Hepatobiliary Duct, External Approach
+0F2BXYZ	1	Change Other Device in Hepatobiliary Duct, External Approach
+0F2DX0Z	1	Change Drainage Device in Pancreatic Duct, External Approach
+0F2DXYZ	1	Change Other Device in Pancreatic Duct, External Approach
+0F2GX0Z	1	Change Drainage Device in Pancreas, External Approach
+0F2GXYZ	1	Change Other Device in Pancreas, External Approach
+0F5	0	Hepatobiliary System and Pancreas, Destruction
+0F500Z3	1	Destruction of Liver using Laser Interstitial Thermal Therapy, Open Approach
+0F500ZF	1	Destruction of Liver using Irreversible Electroporation, Open Approach
+0F500ZZ	1	Destruction of Liver, Open Approach
+0F503Z3	1	Destruction of Liver using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F503ZF	1	Destruction of Liver using Irreversible Electroporation, Percutaneous Approach
+0F503ZZ	1	Destruction of Liver, Percutaneous Approach
+0F504Z3	1	Destruction of Liver using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F504ZF	1	Destruction of Liver using Irreversible Electroporation, Percutaneous Endoscopic Approach
+0F504ZZ	1	Destruction of Liver, Percutaneous Endoscopic Approach
+0F510Z3	1	Destruction of Right Lobe Liver using Laser Interstitial Thermal Therapy, Open Approach
+0F510ZF	1	Destruction of Right Lobe Liver using Irreversible Electroporation, Open Approach
+0F510ZZ	1	Destruction of Right Lobe Liver, Open Approach
+0F513Z3	1	Destruction of Right Lobe Liver using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F513ZF	1	Destruction of Right Lobe Liver using Irreversible Electroporation, Percutaneous Approach
+0F513ZZ	1	Destruction of Right Lobe Liver, Percutaneous Approach
+0F514Z3	1	Destruction of Right Lobe Liver using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F514ZF	1	Destruction of Right Lobe Liver using Irreversible Electroporation, Percutaneous Endoscopic Approach
+0F514ZZ	1	Destruction of Right Lobe Liver, Percutaneous Endoscopic Approach
+0F520Z3	1	Destruction of Left Lobe Liver using Laser Interstitial Thermal Therapy, Open Approach
+0F520ZF	1	Destruction of Left Lobe Liver using Irreversible Electroporation, Open Approach
+0F520ZZ	1	Destruction of Left Lobe Liver, Open Approach
+0F523Z3	1	Destruction of Left Lobe Liver using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F523ZF	1	Destruction of Left Lobe Liver using Irreversible Electroporation, Percutaneous Approach
+0F523ZZ	1	Destruction of Left Lobe Liver, Percutaneous Approach
+0F524Z3	1	Destruction of Left Lobe Liver using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F524ZF	1	Destruction of Left Lobe Liver using Irreversible Electroporation, Percutaneous Endoscopic Approach
+0F524ZZ	1	Destruction of Left Lobe Liver, Percutaneous Endoscopic Approach
+0F540Z3	1	Destruction of Gallbladder using Laser Interstitial Thermal Therapy, Open Approach
+0F540ZZ	1	Destruction of Gallbladder, Open Approach
+0F543Z3	1	Destruction of Gallbladder using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F543ZZ	1	Destruction of Gallbladder, Percutaneous Approach
+0F544Z3	1	Destruction of Gallbladder using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F544ZZ	1	Destruction of Gallbladder, Percutaneous Endoscopic Approach
+0F548ZZ	1	Destruction of Gallbladder, Via Natural or Artificial Opening Endoscopic
+0F550Z3	1	Destruction of Right Hepatic Duct using Laser Interstitial Thermal Therapy, Open Approach
+0F550ZZ	1	Destruction of Right Hepatic Duct, Open Approach
+0F553Z3	1	Destruction of Right Hepatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F553ZZ	1	Destruction of Right Hepatic Duct, Percutaneous Approach
+0F554Z3	1	Destruction of Right Hepatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F554ZZ	1	Destruction of Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F557ZZ	1	Destruction of Right Hepatic Duct, Via Natural or Artificial Opening
+0F558ZZ	1	Destruction of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F560Z3	1	Destruction of Left Hepatic Duct using Laser Interstitial Thermal Therapy, Open Approach
+0F560ZZ	1	Destruction of Left Hepatic Duct, Open Approach
+0F563Z3	1	Destruction of Left Hepatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F563ZZ	1	Destruction of Left Hepatic Duct, Percutaneous Approach
+0F564Z3	1	Destruction of Left Hepatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F564ZZ	1	Destruction of Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F567ZZ	1	Destruction of Left Hepatic Duct, Via Natural or Artificial Opening
+0F568ZZ	1	Destruction of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F570Z3	1	Destruction of Common Hepatic Duct using Laser Interstitial Thermal Therapy, Open Approach
+0F570ZZ	1	Destruction of Common Hepatic Duct, Open Approach
+0F573Z3	1	Destruction of Common Hepatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F573ZZ	1	Destruction of Common Hepatic Duct, Percutaneous Approach
+0F574Z3	1	Destruction of Common Hepatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F574ZZ	1	Destruction of Common Hepatic Duct, Percutaneous Endoscopic Approach
+0F577ZZ	1	Destruction of Common Hepatic Duct, Via Natural or Artificial Opening
+0F578ZZ	1	Destruction of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F580Z3	1	Destruction of Cystic Duct using Laser Interstitial Thermal Therapy, Open Approach
+0F580ZZ	1	Destruction of Cystic Duct, Open Approach
+0F583Z3	1	Destruction of Cystic Duct using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F583ZZ	1	Destruction of Cystic Duct, Percutaneous Approach
+0F584Z3	1	Destruction of Cystic Duct using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F584ZZ	1	Destruction of Cystic Duct, Percutaneous Endoscopic Approach
+0F587ZZ	1	Destruction of Cystic Duct, Via Natural or Artificial Opening
+0F588ZZ	1	Destruction of Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0F590Z3	1	Destruction of Common Bile Duct using Laser Interstitial Thermal Therapy, Open Approach
+0F590ZZ	1	Destruction of Common Bile Duct, Open Approach
+0F593Z3	1	Destruction of Common Bile Duct using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F593ZZ	1	Destruction of Common Bile Duct, Percutaneous Approach
+0F594Z3	1	Destruction of Common Bile Duct using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F594ZZ	1	Destruction of Common Bile Duct, Percutaneous Endoscopic Approach
+0F597ZZ	1	Destruction of Common Bile Duct, Via Natural or Artificial Opening
+0F598ZZ	1	Destruction of Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0F5C0Z3	1	Destruction of Ampulla of Vater using Laser Interstitial Thermal Therapy, Open Approach
+0F5C0ZZ	1	Destruction of Ampulla of Vater, Open Approach
+0F5C3Z3	1	Destruction of Ampulla of Vater using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F5C3ZZ	1	Destruction of Ampulla of Vater, Percutaneous Approach
+0F5C4Z3	1	Destruction of Ampulla of Vater using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F5C4ZZ	1	Destruction of Ampulla of Vater, Percutaneous Endoscopic Approach
+0F5C7ZZ	1	Destruction of Ampulla of Vater, Via Natural or Artificial Opening
+0F5C8ZZ	1	Destruction of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0F5D0Z3	1	Destruction of Pancreatic Duct using Laser Interstitial Thermal Therapy, Open Approach
+0F5D0ZZ	1	Destruction of Pancreatic Duct, Open Approach
+0F5D3Z3	1	Destruction of Pancreatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F5D3ZZ	1	Destruction of Pancreatic Duct, Percutaneous Approach
+0F5D4Z3	1	Destruction of Pancreatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F5D4ZZ	1	Destruction of Pancreatic Duct, Percutaneous Endoscopic Approach
+0F5D7ZZ	1	Destruction of Pancreatic Duct, Via Natural or Artificial Opening
+0F5D8ZZ	1	Destruction of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0F5F0Z3	1	Destruction of Accessory Pancreatic Duct using Laser Interstitial Thermal Therapy, Open Approach
+0F5F0ZZ	1	Destruction of Accessory Pancreatic Duct, Open Approach
+0F5F3Z3	1	Destruction of Accessory Pancreatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F5F3ZZ	1	Destruction of Accessory Pancreatic Duct, Percutaneous Approach
+0F5F4Z3	1	Destruction of Accessory Pancreatic Duct using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F5F4ZZ	1	Destruction of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0F5F7ZZ	1	Destruction of Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0F5F8ZZ	1	Destruction of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0F5G0Z3	1	Destruction of Pancreas using Laser Interstitial Thermal Therapy, Open Approach
+0F5G0ZF	1	Destruction of Pancreas using Irreversible Electroporation, Open Approach
+0F5G0ZZ	1	Destruction of Pancreas, Open Approach
+0F5G3Z3	1	Destruction of Pancreas using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0F5G3ZF	1	Destruction of Pancreas using Irreversible Electroporation, Percutaneous Approach
+0F5G3ZZ	1	Destruction of Pancreas, Percutaneous Approach
+0F5G4Z3	1	Destruction of Pancreas using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+0F5G4ZF	1	Destruction of Pancreas using Irreversible Electroporation, Percutaneous Endoscopic Approach
+0F5G4ZZ	1	Destruction of Pancreas, Percutaneous Endoscopic Approach
+0F5G8ZZ	1	Destruction of Pancreas, Via Natural or Artificial Opening Endoscopic
+0F7	0	Hepatobiliary System and Pancreas, Dilation
+0F750DZ	1	Dilation of Right Hepatic Duct with Intraluminal Device, Open Approach
+0F750ZZ	1	Dilation of Right Hepatic Duct, Open Approach
+0F753DZ	1	Dilation of Right Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0F753ZZ	1	Dilation of Right Hepatic Duct, Percutaneous Approach
+0F754DZ	1	Dilation of Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F754ZZ	1	Dilation of Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F757DZ	1	Dilation of Right Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0F757ZZ	1	Dilation of Right Hepatic Duct, Via Natural or Artificial Opening
+0F758DZ	1	Dilation of Right Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F758ZZ	1	Dilation of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F760DZ	1	Dilation of Left Hepatic Duct with Intraluminal Device, Open Approach
+0F760ZZ	1	Dilation of Left Hepatic Duct, Open Approach
+0F763DZ	1	Dilation of Left Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0F763ZZ	1	Dilation of Left Hepatic Duct, Percutaneous Approach
+0F764DZ	1	Dilation of Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F764ZZ	1	Dilation of Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F767DZ	1	Dilation of Left Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0F767ZZ	1	Dilation of Left Hepatic Duct, Via Natural or Artificial Opening
+0F768DZ	1	Dilation of Left Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F768ZZ	1	Dilation of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F770DZ	1	Dilation of Common Hepatic Duct with Intraluminal Device, Open Approach
+0F770ZZ	1	Dilation of Common Hepatic Duct, Open Approach
+0F773DZ	1	Dilation of Common Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0F773ZZ	1	Dilation of Common Hepatic Duct, Percutaneous Approach
+0F774DZ	1	Dilation of Common Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F774ZZ	1	Dilation of Common Hepatic Duct, Percutaneous Endoscopic Approach
+0F777DZ	1	Dilation of Common Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0F777ZZ	1	Dilation of Common Hepatic Duct, Via Natural or Artificial Opening
+0F778DZ	1	Dilation of Common Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F778ZZ	1	Dilation of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F780DZ	1	Dilation of Cystic Duct with Intraluminal Device, Open Approach
+0F780ZZ	1	Dilation of Cystic Duct, Open Approach
+0F783DZ	1	Dilation of Cystic Duct with Intraluminal Device, Percutaneous Approach
+0F783ZZ	1	Dilation of Cystic Duct, Percutaneous Approach
+0F784DZ	1	Dilation of Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F784ZZ	1	Dilation of Cystic Duct, Percutaneous Endoscopic Approach
+0F787DZ	1	Dilation of Cystic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0F787ZZ	1	Dilation of Cystic Duct, Via Natural or Artificial Opening
+0F788DZ	1	Dilation of Cystic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F788ZZ	1	Dilation of Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0F790DZ	1	Dilation of Common Bile Duct with Intraluminal Device, Open Approach
+0F790ZZ	1	Dilation of Common Bile Duct, Open Approach
+0F793DZ	1	Dilation of Common Bile Duct with Intraluminal Device, Percutaneous Approach
+0F793ZZ	1	Dilation of Common Bile Duct, Percutaneous Approach
+0F794DZ	1	Dilation of Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F794ZZ	1	Dilation of Common Bile Duct, Percutaneous Endoscopic Approach
+0F797DZ	1	Dilation of Common Bile Duct with Intraluminal Device, Via Natural or Artificial Opening
+0F797ZZ	1	Dilation of Common Bile Duct, Via Natural or Artificial Opening
+0F798DZ	1	Dilation of Common Bile Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F798ZZ	1	Dilation of Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0F7C0DZ	1	Dilation of Ampulla of Vater with Intraluminal Device, Open Approach
+0F7C0ZZ	1	Dilation of Ampulla of Vater, Open Approach
+0F7C3DZ	1	Dilation of Ampulla of Vater with Intraluminal Device, Percutaneous Approach
+0F7C3ZZ	1	Dilation of Ampulla of Vater, Percutaneous Approach
+0F7C4DZ	1	Dilation of Ampulla of Vater with Intraluminal Device, Percutaneous Endoscopic Approach
+0F7C4ZZ	1	Dilation of Ampulla of Vater, Percutaneous Endoscopic Approach
+0F7C7DZ	1	Dilation of Ampulla of Vater with Intraluminal Device, Via Natural or Artificial Opening
+0F7C7ZZ	1	Dilation of Ampulla of Vater, Via Natural or Artificial Opening
+0F7C8DZ	1	Dilation of Ampulla of Vater with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F7C8ZZ	1	Dilation of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0F7D0DZ	1	Dilation of Pancreatic Duct with Intraluminal Device, Open Approach
+0F7D0ZZ	1	Dilation of Pancreatic Duct, Open Approach
+0F7D3DZ	1	Dilation of Pancreatic Duct with Intraluminal Device, Percutaneous Approach
+0F7D3ZZ	1	Dilation of Pancreatic Duct, Percutaneous Approach
+0F7D4DZ	1	Dilation of Pancreatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F7D4ZZ	1	Dilation of Pancreatic Duct, Percutaneous Endoscopic Approach
+0F7D7DZ	1	Dilation of Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0F7D7ZZ	1	Dilation of Pancreatic Duct, Via Natural or Artificial Opening
+0F7D8DZ	1	Dilation of Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F7D8ZZ	1	Dilation of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0F7F0DZ	1	Dilation of Accessory Pancreatic Duct with Intraluminal Device, Open Approach
+0F7F0ZZ	1	Dilation of Accessory Pancreatic Duct, Open Approach
+0F7F3DZ	1	Dilation of Accessory Pancreatic Duct with Intraluminal Device, Percutaneous Approach
+0F7F3ZZ	1	Dilation of Accessory Pancreatic Duct, Percutaneous Approach
+0F7F4DZ	1	Dilation of Accessory Pancreatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0F7F4ZZ	1	Dilation of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0F7F7DZ	1	Dilation of Accessory Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0F7F7ZZ	1	Dilation of Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0F7F8DZ	1	Dilation of Accessory Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0F7F8ZZ	1	Dilation of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0F8	0	Hepatobiliary System and Pancreas, Division
+0F800ZZ	1	Division of Liver, Open Approach
+0F803ZZ	1	Division of Liver, Percutaneous Approach
+0F804ZZ	1	Division of Liver, Percutaneous Endoscopic Approach
+0F810ZZ	1	Division of Right Lobe Liver, Open Approach
+0F813ZZ	1	Division of Right Lobe Liver, Percutaneous Approach
+0F814ZZ	1	Division of Right Lobe Liver, Percutaneous Endoscopic Approach
+0F820ZZ	1	Division of Left Lobe Liver, Open Approach
+0F823ZZ	1	Division of Left Lobe Liver, Percutaneous Approach
+0F824ZZ	1	Division of Left Lobe Liver, Percutaneous Endoscopic Approach
+0F8G0ZZ	1	Division of Pancreas, Open Approach
+0F8G3ZZ	1	Division of Pancreas, Percutaneous Approach
+0F8G4ZZ	1	Division of Pancreas, Percutaneous Endoscopic Approach
+0F9	0	Hepatobiliary System and Pancreas, Drainage
+0F9000Z	1	Drainage of Liver with Drainage Device, Open Approach
+0F900ZX	1	Drainage of Liver, Open Approach, Diagnostic
+0F900ZZ	1	Drainage of Liver, Open Approach
+0F9030Z	1	Drainage of Liver with Drainage Device, Percutaneous Approach
+0F903ZX	1	Drainage of Liver, Percutaneous Approach, Diagnostic
+0F903ZZ	1	Drainage of Liver, Percutaneous Approach
+0F9040Z	1	Drainage of Liver with Drainage Device, Percutaneous Endoscopic Approach
+0F904ZX	1	Drainage of Liver, Percutaneous Endoscopic Approach, Diagnostic
+0F904ZZ	1	Drainage of Liver, Percutaneous Endoscopic Approach
+0F9100Z	1	Drainage of Right Lobe Liver with Drainage Device, Open Approach
+0F910ZX	1	Drainage of Right Lobe Liver, Open Approach, Diagnostic
+0F910ZZ	1	Drainage of Right Lobe Liver, Open Approach
+0F9130Z	1	Drainage of Right Lobe Liver with Drainage Device, Percutaneous Approach
+0F913ZX	1	Drainage of Right Lobe Liver, Percutaneous Approach, Diagnostic
+0F913ZZ	1	Drainage of Right Lobe Liver, Percutaneous Approach
+0F9140Z	1	Drainage of Right Lobe Liver with Drainage Device, Percutaneous Endoscopic Approach
+0F914ZX	1	Drainage of Right Lobe Liver, Percutaneous Endoscopic Approach, Diagnostic
+0F914ZZ	1	Drainage of Right Lobe Liver, Percutaneous Endoscopic Approach
+0F9200Z	1	Drainage of Left Lobe Liver with Drainage Device, Open Approach
+0F920ZX	1	Drainage of Left Lobe Liver, Open Approach, Diagnostic
+0F920ZZ	1	Drainage of Left Lobe Liver, Open Approach
+0F9230Z	1	Drainage of Left Lobe Liver with Drainage Device, Percutaneous Approach
+0F923ZX	1	Drainage of Left Lobe Liver, Percutaneous Approach, Diagnostic
+0F923ZZ	1	Drainage of Left Lobe Liver, Percutaneous Approach
+0F9240Z	1	Drainage of Left Lobe Liver with Drainage Device, Percutaneous Endoscopic Approach
+0F924ZX	1	Drainage of Left Lobe Liver, Percutaneous Endoscopic Approach, Diagnostic
+0F924ZZ	1	Drainage of Left Lobe Liver, Percutaneous Endoscopic Approach
+0F9400Z	1	Drainage of Gallbladder with Drainage Device, Open Approach
+0F940ZX	1	Drainage of Gallbladder, Open Approach, Diagnostic
+0F940ZZ	1	Drainage of Gallbladder, Open Approach
+0F9430Z	1	Drainage of Gallbladder with Drainage Device, Percutaneous Approach
+0F943ZX	1	Drainage of Gallbladder, Percutaneous Approach, Diagnostic
+0F943ZZ	1	Drainage of Gallbladder, Percutaneous Approach
+0F9440Z	1	Drainage of Gallbladder with Drainage Device, Percutaneous Endoscopic Approach
+0F944ZX	1	Drainage of Gallbladder, Percutaneous Endoscopic Approach, Diagnostic
+0F944ZZ	1	Drainage of Gallbladder, Percutaneous Endoscopic Approach
+0F9480D	1	Drainage of Gallbladder with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9480E	1	Drainage of Gallbladder with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9480Z	1	Drainage of Gallbladder with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F948ZX	1	Drainage of Gallbladder, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F948ZZ	1	Drainage of Gallbladder, Via Natural or Artificial Opening Endoscopic
+0F9500Z	1	Drainage of Right Hepatic Duct with Drainage Device, Open Approach
+0F950ZX	1	Drainage of Right Hepatic Duct, Open Approach, Diagnostic
+0F950ZZ	1	Drainage of Right Hepatic Duct, Open Approach
+0F9530Z	1	Drainage of Right Hepatic Duct with Drainage Device, Percutaneous Approach
+0F953ZX	1	Drainage of Right Hepatic Duct, Percutaneous Approach, Diagnostic
+0F953ZZ	1	Drainage of Right Hepatic Duct, Percutaneous Approach
+0F9540Z	1	Drainage of Right Hepatic Duct with Drainage Device, Percutaneous Endoscopic Approach
+0F954ZX	1	Drainage of Right Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0F954ZZ	1	Drainage of Right Hepatic Duct, Percutaneous Endoscopic Approach
+0F9570Z	1	Drainage of Right Hepatic Duct with Drainage Device, Via Natural or Artificial Opening
+0F957ZX	1	Drainage of Right Hepatic Duct, Via Natural or Artificial Opening, Diagnostic
+0F957ZZ	1	Drainage of Right Hepatic Duct, Via Natural or Artificial Opening
+0F9580D	1	Drainage of Right Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9580E	1	Drainage of Right Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9580Z	1	Drainage of Right Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F958ZX	1	Drainage of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F958ZZ	1	Drainage of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F9600Z	1	Drainage of Left Hepatic Duct with Drainage Device, Open Approach
+0F960ZX	1	Drainage of Left Hepatic Duct, Open Approach, Diagnostic
+0F960ZZ	1	Drainage of Left Hepatic Duct, Open Approach
+0F9630Z	1	Drainage of Left Hepatic Duct with Drainage Device, Percutaneous Approach
+0F963ZX	1	Drainage of Left Hepatic Duct, Percutaneous Approach, Diagnostic
+0F963ZZ	1	Drainage of Left Hepatic Duct, Percutaneous Approach
+0F9640Z	1	Drainage of Left Hepatic Duct with Drainage Device, Percutaneous Endoscopic Approach
+0F964ZX	1	Drainage of Left Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0F964ZZ	1	Drainage of Left Hepatic Duct, Percutaneous Endoscopic Approach
+0F9670Z	1	Drainage of Left Hepatic Duct with Drainage Device, Via Natural or Artificial Opening
+0F967ZX	1	Drainage of Left Hepatic Duct, Via Natural or Artificial Opening, Diagnostic
+0F967ZZ	1	Drainage of Left Hepatic Duct, Via Natural or Artificial Opening
+0F9680D	1	Drainage of Left Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9680E	1	Drainage of Left Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9680Z	1	Drainage of Left Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F968ZX	1	Drainage of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F968ZZ	1	Drainage of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F9700Z	1	Drainage of Common Hepatic Duct with Drainage Device, Open Approach
+0F970ZX	1	Drainage of Common Hepatic Duct, Open Approach, Diagnostic
+0F970ZZ	1	Drainage of Common Hepatic Duct, Open Approach
+0F9730Z	1	Drainage of Common Hepatic Duct with Drainage Device, Percutaneous Approach
+0F973ZX	1	Drainage of Common Hepatic Duct, Percutaneous Approach, Diagnostic
+0F973ZZ	1	Drainage of Common Hepatic Duct, Percutaneous Approach
+0F9740Z	1	Drainage of Common Hepatic Duct with Drainage Device, Percutaneous Endoscopic Approach
+0F974ZX	1	Drainage of Common Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0F974ZZ	1	Drainage of Common Hepatic Duct, Percutaneous Endoscopic Approach
+0F9770Z	1	Drainage of Common Hepatic Duct with Drainage Device, Via Natural or Artificial Opening
+0F977ZX	1	Drainage of Common Hepatic Duct, Via Natural or Artificial Opening, Diagnostic
+0F977ZZ	1	Drainage of Common Hepatic Duct, Via Natural or Artificial Opening
+0F9780D	1	Drainage of Common Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9780E	1	Drainage of Common Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9780Z	1	Drainage of Common Hepatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F978ZX	1	Drainage of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F978ZZ	1	Drainage of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0F9800Z	1	Drainage of Cystic Duct with Drainage Device, Open Approach
+0F980ZX	1	Drainage of Cystic Duct, Open Approach, Diagnostic
+0F980ZZ	1	Drainage of Cystic Duct, Open Approach
+0F9830Z	1	Drainage of Cystic Duct with Drainage Device, Percutaneous Approach
+0F983ZX	1	Drainage of Cystic Duct, Percutaneous Approach, Diagnostic
+0F983ZZ	1	Drainage of Cystic Duct, Percutaneous Approach
+0F9840Z	1	Drainage of Cystic Duct with Drainage Device, Percutaneous Endoscopic Approach
+0F984ZX	1	Drainage of Cystic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0F984ZZ	1	Drainage of Cystic Duct, Percutaneous Endoscopic Approach
+0F9870Z	1	Drainage of Cystic Duct with Drainage Device, Via Natural or Artificial Opening
+0F987ZX	1	Drainage of Cystic Duct, Via Natural or Artificial Opening, Diagnostic
+0F987ZZ	1	Drainage of Cystic Duct, Via Natural or Artificial Opening
+0F9880D	1	Drainage of Cystic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9880E	1	Drainage of Cystic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9880Z	1	Drainage of Cystic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F988ZX	1	Drainage of Cystic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F988ZZ	1	Drainage of Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0F9900Z	1	Drainage of Common Bile Duct with Drainage Device, Open Approach
+0F990ZX	1	Drainage of Common Bile Duct, Open Approach, Diagnostic
+0F990ZZ	1	Drainage of Common Bile Duct, Open Approach
+0F9930Z	1	Drainage of Common Bile Duct with Drainage Device, Percutaneous Approach
+0F993ZX	1	Drainage of Common Bile Duct, Percutaneous Approach, Diagnostic
+0F993ZZ	1	Drainage of Common Bile Duct, Percutaneous Approach
+0F9940Z	1	Drainage of Common Bile Duct with Drainage Device, Percutaneous Endoscopic Approach
+0F994ZX	1	Drainage of Common Bile Duct, Percutaneous Endoscopic Approach, Diagnostic
+0F994ZZ	1	Drainage of Common Bile Duct, Percutaneous Endoscopic Approach
+0F9970Z	1	Drainage of Common Bile Duct with Drainage Device, Via Natural or Artificial Opening
+0F997ZX	1	Drainage of Common Bile Duct, Via Natural or Artificial Opening, Diagnostic
+0F997ZZ	1	Drainage of Common Bile Duct, Via Natural or Artificial Opening
+0F9980D	1	Drainage of Common Bile Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9980E	1	Drainage of Common Bile Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9980Z	1	Drainage of Common Bile Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F998ZX	1	Drainage of Common Bile Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F998ZZ	1	Drainage of Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0F9C00Z	1	Drainage of Ampulla of Vater with Drainage Device, Open Approach
+0F9C0ZX	1	Drainage of Ampulla of Vater, Open Approach, Diagnostic
+0F9C0ZZ	1	Drainage of Ampulla of Vater, Open Approach
+0F9C30Z	1	Drainage of Ampulla of Vater with Drainage Device, Percutaneous Approach
+0F9C3ZX	1	Drainage of Ampulla of Vater, Percutaneous Approach, Diagnostic
+0F9C3ZZ	1	Drainage of Ampulla of Vater, Percutaneous Approach
+0F9C40Z	1	Drainage of Ampulla of Vater with Drainage Device, Percutaneous Endoscopic Approach
+0F9C4ZX	1	Drainage of Ampulla of Vater, Percutaneous Endoscopic Approach, Diagnostic
+0F9C4ZZ	1	Drainage of Ampulla of Vater, Percutaneous Endoscopic Approach
+0F9C70Z	1	Drainage of Ampulla of Vater with Drainage Device, Via Natural or Artificial Opening
+0F9C7ZX	1	Drainage of Ampulla of Vater, Via Natural or Artificial Opening, Diagnostic
+0F9C7ZZ	1	Drainage of Ampulla of Vater, Via Natural or Artificial Opening
+0F9C80D	1	Drainage of Ampulla of Vater with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9C80E	1	Drainage of Ampulla of Vater with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9C80Z	1	Drainage of Ampulla of Vater with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F9C8ZX	1	Drainage of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F9C8ZZ	1	Drainage of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0F9D00Z	1	Drainage of Pancreatic Duct with Drainage Device, Open Approach
+0F9D0ZX	1	Drainage of Pancreatic Duct, Open Approach, Diagnostic
+0F9D0ZZ	1	Drainage of Pancreatic Duct, Open Approach
+0F9D30Z	1	Drainage of Pancreatic Duct with Drainage Device, Percutaneous Approach
+0F9D3ZX	1	Drainage of Pancreatic Duct, Percutaneous Approach, Diagnostic
+0F9D3ZZ	1	Drainage of Pancreatic Duct, Percutaneous Approach
+0F9D40Z	1	Drainage of Pancreatic Duct with Drainage Device, Percutaneous Endoscopic Approach
+0F9D4ZX	1	Drainage of Pancreatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0F9D4ZZ	1	Drainage of Pancreatic Duct, Percutaneous Endoscopic Approach
+0F9D70Z	1	Drainage of Pancreatic Duct with Drainage Device, Via Natural or Artificial Opening
+0F9D7ZX	1	Drainage of Pancreatic Duct, Via Natural or Artificial Opening, Diagnostic
+0F9D7ZZ	1	Drainage of Pancreatic Duct, Via Natural or Artificial Opening
+0F9D80D	1	Drainage of Pancreatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9D80E	1	Drainage of Pancreatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9D80Z	1	Drainage of Pancreatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F9D8ZX	1	Drainage of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F9D8ZZ	1	Drainage of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0F9F00Z	1	Drainage of Accessory Pancreatic Duct with Drainage Device, Open Approach
+0F9F0ZX	1	Drainage of Accessory Pancreatic Duct, Open Approach, Diagnostic
+0F9F0ZZ	1	Drainage of Accessory Pancreatic Duct, Open Approach
+0F9F30Z	1	Drainage of Accessory Pancreatic Duct with Drainage Device, Percutaneous Approach
+0F9F3ZX	1	Drainage of Accessory Pancreatic Duct, Percutaneous Approach, Diagnostic
+0F9F3ZZ	1	Drainage of Accessory Pancreatic Duct, Percutaneous Approach
+0F9F40Z	1	Drainage of Accessory Pancreatic Duct with Drainage Device, Percutaneous Endoscopic Approach
+0F9F4ZX	1	Drainage of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0F9F4ZZ	1	Drainage of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0F9F70Z	1	Drainage of Accessory Pancreatic Duct with Drainage Device, Via Natural or Artificial Opening
+0F9F7ZX	1	Drainage of Accessory Pancreatic Duct, Via Natural or Artificial Opening, Diagnostic
+0F9F7ZZ	1	Drainage of Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0F9F80D	1	Drainage of Accessory Pancreatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9F80E	1	Drainage of Accessory Pancreatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9F80Z	1	Drainage of Accessory Pancreatic Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F9F8ZX	1	Drainage of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F9F8ZZ	1	Drainage of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0F9G00Z	1	Drainage of Pancreas with Drainage Device, Open Approach
+0F9G0ZX	1	Drainage of Pancreas, Open Approach, Diagnostic
+0F9G0ZZ	1	Drainage of Pancreas, Open Approach
+0F9G30Z	1	Drainage of Pancreas with Drainage Device, Percutaneous Approach
+0F9G3ZX	1	Drainage of Pancreas, Percutaneous Approach, Diagnostic
+0F9G3ZZ	1	Drainage of Pancreas, Percutaneous Approach
+0F9G40Z	1	Drainage of Pancreas with Drainage Device, Percutaneous Endoscopic Approach
+0F9G4ZX	1	Drainage of Pancreas, Percutaneous Endoscopic Approach, Diagnostic
+0F9G4ZZ	1	Drainage of Pancreas, Percutaneous Endoscopic Approach
+0F9G80D	1	Drainage of Pancreas with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transmural
+0F9G80E	1	Drainage of Pancreas with Drainage Device, Via Natural or Artificial Opening Endoscopic, Transpapillary
+0F9G80Z	1	Drainage of Pancreas with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0F9G8ZX	1	Drainage of Pancreas, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0F9G8ZZ	1	Drainage of Pancreas, Via Natural or Artificial Opening Endoscopic
+0FB	0	Hepatobiliary System and Pancreas, Excision
+0FB00ZX	1	Excision of Liver, Open Approach, Diagnostic
+0FB00ZZ	1	Excision of Liver, Open Approach
+0FB03ZX	1	Excision of Liver, Percutaneous Approach, Diagnostic
+0FB03ZZ	1	Excision of Liver, Percutaneous Approach
+0FB04ZG	1	Excision of Liver, Percutaneous Endoscopic Approach, Hand-Assisted
+0FB04ZX	1	Excision of Liver, Percutaneous Endoscopic Approach, Diagnostic
+0FB04ZZ	1	Excision of Liver, Percutaneous Endoscopic Approach
+0FB10ZX	1	Excision of Right Lobe Liver, Open Approach, Diagnostic
+0FB10ZZ	1	Excision of Right Lobe Liver, Open Approach
+0FB13ZX	1	Excision of Right Lobe Liver, Percutaneous Approach, Diagnostic
+0FB13ZZ	1	Excision of Right Lobe Liver, Percutaneous Approach
+0FB14ZG	1	Excision of Right Lobe Liver, Percutaneous Endoscopic Approach, Hand-Assisted
+0FB14ZX	1	Excision of Right Lobe Liver, Percutaneous Endoscopic Approach, Diagnostic
+0FB14ZZ	1	Excision of Right Lobe Liver, Percutaneous Endoscopic Approach
+0FB20ZX	1	Excision of Left Lobe Liver, Open Approach, Diagnostic
+0FB20ZZ	1	Excision of Left Lobe Liver, Open Approach
+0FB23ZX	1	Excision of Left Lobe Liver, Percutaneous Approach, Diagnostic
+0FB23ZZ	1	Excision of Left Lobe Liver, Percutaneous Approach
+0FB24ZG	1	Excision of Left Lobe Liver, Percutaneous Endoscopic Approach, Hand-Assisted
+0FB24ZX	1	Excision of Left Lobe Liver, Percutaneous Endoscopic Approach, Diagnostic
+0FB24ZZ	1	Excision of Left Lobe Liver, Percutaneous Endoscopic Approach
+0FB40ZX	1	Excision of Gallbladder, Open Approach, Diagnostic
+0FB40ZZ	1	Excision of Gallbladder, Open Approach
+0FB43ZX	1	Excision of Gallbladder, Percutaneous Approach, Diagnostic
+0FB43ZZ	1	Excision of Gallbladder, Percutaneous Approach
+0FB44ZX	1	Excision of Gallbladder, Percutaneous Endoscopic Approach, Diagnostic
+0FB44ZZ	1	Excision of Gallbladder, Percutaneous Endoscopic Approach
+0FB48ZX	1	Excision of Gallbladder, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FB48ZZ	1	Excision of Gallbladder, Via Natural or Artificial Opening Endoscopic
+0FB50ZX	1	Excision of Right Hepatic Duct, Open Approach, Diagnostic
+0FB50ZZ	1	Excision of Right Hepatic Duct, Open Approach
+0FB53ZX	1	Excision of Right Hepatic Duct, Percutaneous Approach, Diagnostic
+0FB53ZZ	1	Excision of Right Hepatic Duct, Percutaneous Approach
+0FB54ZX	1	Excision of Right Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FB54ZZ	1	Excision of Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FB57ZX	1	Excision of Right Hepatic Duct, Via Natural or Artificial Opening, Diagnostic
+0FB57ZZ	1	Excision of Right Hepatic Duct, Via Natural or Artificial Opening
+0FB58ZX	1	Excision of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FB58ZZ	1	Excision of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FB60ZX	1	Excision of Left Hepatic Duct, Open Approach, Diagnostic
+0FB60ZZ	1	Excision of Left Hepatic Duct, Open Approach
+0FB63ZX	1	Excision of Left Hepatic Duct, Percutaneous Approach, Diagnostic
+0FB63ZZ	1	Excision of Left Hepatic Duct, Percutaneous Approach
+0FB64ZX	1	Excision of Left Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FB64ZZ	1	Excision of Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FB67ZX	1	Excision of Left Hepatic Duct, Via Natural or Artificial Opening, Diagnostic
+0FB67ZZ	1	Excision of Left Hepatic Duct, Via Natural or Artificial Opening
+0FB68ZX	1	Excision of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FB68ZZ	1	Excision of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FB70ZX	1	Excision of Common Hepatic Duct, Open Approach, Diagnostic
+0FB70ZZ	1	Excision of Common Hepatic Duct, Open Approach
+0FB73ZX	1	Excision of Common Hepatic Duct, Percutaneous Approach, Diagnostic
+0FB73ZZ	1	Excision of Common Hepatic Duct, Percutaneous Approach
+0FB74ZX	1	Excision of Common Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FB74ZZ	1	Excision of Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FB77ZX	1	Excision of Common Hepatic Duct, Via Natural or Artificial Opening, Diagnostic
+0FB77ZZ	1	Excision of Common Hepatic Duct, Via Natural or Artificial Opening
+0FB78ZX	1	Excision of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FB78ZZ	1	Excision of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FB80ZX	1	Excision of Cystic Duct, Open Approach, Diagnostic
+0FB80ZZ	1	Excision of Cystic Duct, Open Approach
+0FB83ZX	1	Excision of Cystic Duct, Percutaneous Approach, Diagnostic
+0FB83ZZ	1	Excision of Cystic Duct, Percutaneous Approach
+0FB84ZX	1	Excision of Cystic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FB84ZZ	1	Excision of Cystic Duct, Percutaneous Endoscopic Approach
+0FB87ZX	1	Excision of Cystic Duct, Via Natural or Artificial Opening, Diagnostic
+0FB87ZZ	1	Excision of Cystic Duct, Via Natural or Artificial Opening
+0FB88ZX	1	Excision of Cystic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FB88ZZ	1	Excision of Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0FB90ZX	1	Excision of Common Bile Duct, Open Approach, Diagnostic
+0FB90ZZ	1	Excision of Common Bile Duct, Open Approach
+0FB93ZX	1	Excision of Common Bile Duct, Percutaneous Approach, Diagnostic
+0FB93ZZ	1	Excision of Common Bile Duct, Percutaneous Approach
+0FB94ZX	1	Excision of Common Bile Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FB94ZZ	1	Excision of Common Bile Duct, Percutaneous Endoscopic Approach
+0FB97ZX	1	Excision of Common Bile Duct, Via Natural or Artificial Opening, Diagnostic
+0FB97ZZ	1	Excision of Common Bile Duct, Via Natural or Artificial Opening
+0FB98ZX	1	Excision of Common Bile Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FB98ZZ	1	Excision of Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0FBC0ZX	1	Excision of Ampulla of Vater, Open Approach, Diagnostic
+0FBC0ZZ	1	Excision of Ampulla of Vater, Open Approach
+0FBC3ZX	1	Excision of Ampulla of Vater, Percutaneous Approach, Diagnostic
+0FBC3ZZ	1	Excision of Ampulla of Vater, Percutaneous Approach
+0FBC4ZX	1	Excision of Ampulla of Vater, Percutaneous Endoscopic Approach, Diagnostic
+0FBC4ZZ	1	Excision of Ampulla of Vater, Percutaneous Endoscopic Approach
+0FBC7ZX	1	Excision of Ampulla of Vater, Via Natural or Artificial Opening, Diagnostic
+0FBC7ZZ	1	Excision of Ampulla of Vater, Via Natural or Artificial Opening
+0FBC8ZX	1	Excision of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FBC8ZZ	1	Excision of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0FBD0ZX	1	Excision of Pancreatic Duct, Open Approach, Diagnostic
+0FBD0ZZ	1	Excision of Pancreatic Duct, Open Approach
+0FBD3ZX	1	Excision of Pancreatic Duct, Percutaneous Approach, Diagnostic
+0FBD3ZZ	1	Excision of Pancreatic Duct, Percutaneous Approach
+0FBD4ZX	1	Excision of Pancreatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FBD4ZZ	1	Excision of Pancreatic Duct, Percutaneous Endoscopic Approach
+0FBD7ZX	1	Excision of Pancreatic Duct, Via Natural or Artificial Opening, Diagnostic
+0FBD7ZZ	1	Excision of Pancreatic Duct, Via Natural or Artificial Opening
+0FBD8ZX	1	Excision of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FBD8ZZ	1	Excision of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FBF0ZX	1	Excision of Accessory Pancreatic Duct, Open Approach, Diagnostic
+0FBF0ZZ	1	Excision of Accessory Pancreatic Duct, Open Approach
+0FBF3ZX	1	Excision of Accessory Pancreatic Duct, Percutaneous Approach, Diagnostic
+0FBF3ZZ	1	Excision of Accessory Pancreatic Duct, Percutaneous Approach
+0FBF4ZX	1	Excision of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FBF4ZZ	1	Excision of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FBF7ZX	1	Excision of Accessory Pancreatic Duct, Via Natural or Artificial Opening, Diagnostic
+0FBF7ZZ	1	Excision of Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0FBF8ZX	1	Excision of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FBF8ZZ	1	Excision of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FBG0ZX	1	Excision of Pancreas, Open Approach, Diagnostic
+0FBG0ZZ	1	Excision of Pancreas, Open Approach
+0FBG3ZX	1	Excision of Pancreas, Percutaneous Approach, Diagnostic
+0FBG3ZZ	1	Excision of Pancreas, Percutaneous Approach
+0FBG4ZG	1	Excision of Pancreas, Percutaneous Endoscopic Approach, Hand-Assisted
+0FBG4ZX	1	Excision of Pancreas, Percutaneous Endoscopic Approach, Diagnostic
+0FBG4ZZ	1	Excision of Pancreas, Percutaneous Endoscopic Approach
+0FBG8ZX	1	Excision of Pancreas, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FBG8ZZ	1	Excision of Pancreas, Via Natural or Artificial Opening Endoscopic
+0FC	0	Hepatobiliary System and Pancreas, Extirpation
+0FC00ZZ	1	Extirpation of Matter from Liver, Open Approach
+0FC03ZZ	1	Extirpation of Matter from Liver, Percutaneous Approach
+0FC04ZZ	1	Extirpation of Matter from Liver, Percutaneous Endoscopic Approach
+0FC10ZZ	1	Extirpation of Matter from Right Lobe Liver, Open Approach
+0FC13ZZ	1	Extirpation of Matter from Right Lobe Liver, Percutaneous Approach
+0FC14ZZ	1	Extirpation of Matter from Right Lobe Liver, Percutaneous Endoscopic Approach
+0FC20ZZ	1	Extirpation of Matter from Left Lobe Liver, Open Approach
+0FC23ZZ	1	Extirpation of Matter from Left Lobe Liver, Percutaneous Approach
+0FC24ZZ	1	Extirpation of Matter from Left Lobe Liver, Percutaneous Endoscopic Approach
+0FC40ZZ	1	Extirpation of Matter from Gallbladder, Open Approach
+0FC43ZZ	1	Extirpation of Matter from Gallbladder, Percutaneous Approach
+0FC44ZZ	1	Extirpation of Matter from Gallbladder, Percutaneous Endoscopic Approach
+0FC48ZZ	1	Extirpation of Matter from Gallbladder, Via Natural or Artificial Opening Endoscopic
+0FC50ZZ	1	Extirpation of Matter from Right Hepatic Duct, Open Approach
+0FC53ZZ	1	Extirpation of Matter from Right Hepatic Duct, Percutaneous Approach
+0FC54ZZ	1	Extirpation of Matter from Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FC57ZZ	1	Extirpation of Matter from Right Hepatic Duct, Via Natural or Artificial Opening
+0FC58ZZ	1	Extirpation of Matter from Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FC60ZZ	1	Extirpation of Matter from Left Hepatic Duct, Open Approach
+0FC63ZZ	1	Extirpation of Matter from Left Hepatic Duct, Percutaneous Approach
+0FC64ZZ	1	Extirpation of Matter from Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FC67ZZ	1	Extirpation of Matter from Left Hepatic Duct, Via Natural or Artificial Opening
+0FC68ZZ	1	Extirpation of Matter from Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FC70ZZ	1	Extirpation of Matter from Common Hepatic Duct, Open Approach
+0FC73ZZ	1	Extirpation of Matter from Common Hepatic Duct, Percutaneous Approach
+0FC74ZZ	1	Extirpation of Matter from Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FC77ZZ	1	Extirpation of Matter from Common Hepatic Duct, Via Natural or Artificial Opening
+0FC78ZZ	1	Extirpation of Matter from Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FC80ZZ	1	Extirpation of Matter from Cystic Duct, Open Approach
+0FC83ZZ	1	Extirpation of Matter from Cystic Duct, Percutaneous Approach
+0FC84ZZ	1	Extirpation of Matter from Cystic Duct, Percutaneous Endoscopic Approach
+0FC87ZZ	1	Extirpation of Matter from Cystic Duct, Via Natural or Artificial Opening
+0FC88ZZ	1	Extirpation of Matter from Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0FC90ZZ	1	Extirpation of Matter from Common Bile Duct, Open Approach
+0FC93ZZ	1	Extirpation of Matter from Common Bile Duct, Percutaneous Approach
+0FC94ZZ	1	Extirpation of Matter from Common Bile Duct, Percutaneous Endoscopic Approach
+0FC97ZZ	1	Extirpation of Matter from Common Bile Duct, Via Natural or Artificial Opening
+0FC98ZZ	1	Extirpation of Matter from Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0FCC0ZZ	1	Extirpation of Matter from Ampulla of Vater, Open Approach
+0FCC3ZZ	1	Extirpation of Matter from Ampulla of Vater, Percutaneous Approach
+0FCC4ZZ	1	Extirpation of Matter from Ampulla of Vater, Percutaneous Endoscopic Approach
+0FCC7ZZ	1	Extirpation of Matter from Ampulla of Vater, Via Natural or Artificial Opening
+0FCC8ZZ	1	Extirpation of Matter from Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0FCD0ZZ	1	Extirpation of Matter from Pancreatic Duct, Open Approach
+0FCD3ZZ	1	Extirpation of Matter from Pancreatic Duct, Percutaneous Approach
+0FCD4ZZ	1	Extirpation of Matter from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FCD7ZZ	1	Extirpation of Matter from Pancreatic Duct, Via Natural or Artificial Opening
+0FCD8ZZ	1	Extirpation of Matter from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FCF0ZZ	1	Extirpation of Matter from Accessory Pancreatic Duct, Open Approach
+0FCF3ZZ	1	Extirpation of Matter from Accessory Pancreatic Duct, Percutaneous Approach
+0FCF4ZZ	1	Extirpation of Matter from Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FCF7ZZ	1	Extirpation of Matter from Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0FCF8ZZ	1	Extirpation of Matter from Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FCG0ZZ	1	Extirpation of Matter from Pancreas, Open Approach
+0FCG3ZZ	1	Extirpation of Matter from Pancreas, Percutaneous Approach
+0FCG4ZZ	1	Extirpation of Matter from Pancreas, Percutaneous Endoscopic Approach
+0FCG8ZZ	1	Extirpation of Matter from Pancreas, Via Natural or Artificial Opening Endoscopic
+0FD	0	Hepatobiliary System and Pancreas, Extraction
+0FD03ZX	1	Extraction of Liver, Percutaneous Approach, Diagnostic
+0FD04ZX	1	Extraction of Liver, Percutaneous Endoscopic Approach, Diagnostic
+0FD13ZX	1	Extraction of Right Lobe Liver, Percutaneous Approach, Diagnostic
+0FD14ZX	1	Extraction of Right Lobe Liver, Percutaneous Endoscopic Approach, Diagnostic
+0FD23ZX	1	Extraction of Left Lobe Liver, Percutaneous Approach, Diagnostic
+0FD24ZX	1	Extraction of Left Lobe Liver, Percutaneous Endoscopic Approach, Diagnostic
+0FD43ZX	1	Extraction of Gallbladder, Percutaneous Approach, Diagnostic
+0FD44ZX	1	Extraction of Gallbladder, Percutaneous Endoscopic Approach, Diagnostic
+0FD48ZX	1	Extraction of Gallbladder, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FD53ZX	1	Extraction of Right Hepatic Duct, Percutaneous Approach, Diagnostic
+0FD54ZX	1	Extraction of Right Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FD58ZX	1	Extraction of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FD63ZX	1	Extraction of Left Hepatic Duct, Percutaneous Approach, Diagnostic
+0FD64ZX	1	Extraction of Left Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FD68ZX	1	Extraction of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FD73ZX	1	Extraction of Common Hepatic Duct, Percutaneous Approach, Diagnostic
+0FD74ZX	1	Extraction of Common Hepatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FD78ZX	1	Extraction of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FD83ZX	1	Extraction of Cystic Duct, Percutaneous Approach, Diagnostic
+0FD84ZX	1	Extraction of Cystic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FD88ZX	1	Extraction of Cystic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FD93ZX	1	Extraction of Common Bile Duct, Percutaneous Approach, Diagnostic
+0FD94ZX	1	Extraction of Common Bile Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FD98ZX	1	Extraction of Common Bile Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FDC3ZX	1	Extraction of Ampulla of Vater, Percutaneous Approach, Diagnostic
+0FDC4ZX	1	Extraction of Ampulla of Vater, Percutaneous Endoscopic Approach, Diagnostic
+0FDC8ZX	1	Extraction of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FDD3ZX	1	Extraction of Pancreatic Duct, Percutaneous Approach, Diagnostic
+0FDD4ZX	1	Extraction of Pancreatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FDD8ZX	1	Extraction of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FDF3ZX	1	Extraction of Accessory Pancreatic Duct, Percutaneous Approach, Diagnostic
+0FDF4ZX	1	Extraction of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach, Diagnostic
+0FDF8ZX	1	Extraction of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FDG3ZX	1	Extraction of Pancreas, Percutaneous Approach, Diagnostic
+0FDG4ZX	1	Extraction of Pancreas, Percutaneous Endoscopic Approach, Diagnostic
+0FDG8ZX	1	Extraction of Pancreas, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0FF	0	Hepatobiliary System and Pancreas, Fragmentation
+0FF40ZZ	1	Fragmentation in Gallbladder, Open Approach
+0FF43ZZ	1	Fragmentation in Gallbladder, Percutaneous Approach
+0FF44ZZ	1	Fragmentation in Gallbladder, Percutaneous Endoscopic Approach
+0FF47ZZ	1	Fragmentation in Gallbladder, Via Natural or Artificial Opening
+0FF48ZZ	1	Fragmentation in Gallbladder, Via Natural or Artificial Opening Endoscopic
+0FF4XZZ	1	Fragmentation in Gallbladder, External Approach
+0FF50ZZ	1	Fragmentation in Right Hepatic Duct, Open Approach
+0FF53ZZ	1	Fragmentation in Right Hepatic Duct, Percutaneous Approach
+0FF54ZZ	1	Fragmentation in Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FF57ZZ	1	Fragmentation in Right Hepatic Duct, Via Natural or Artificial Opening
+0FF58ZZ	1	Fragmentation in Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FF5XZZ	1	Fragmentation in Right Hepatic Duct, External Approach
+0FF60ZZ	1	Fragmentation in Left Hepatic Duct, Open Approach
+0FF63ZZ	1	Fragmentation in Left Hepatic Duct, Percutaneous Approach
+0FF64ZZ	1	Fragmentation in Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FF67ZZ	1	Fragmentation in Left Hepatic Duct, Via Natural or Artificial Opening
+0FF68ZZ	1	Fragmentation in Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FF6XZZ	1	Fragmentation in Left Hepatic Duct, External Approach
+0FF70ZZ	1	Fragmentation in Common Hepatic Duct, Open Approach
+0FF73ZZ	1	Fragmentation in Common Hepatic Duct, Percutaneous Approach
+0FF74ZZ	1	Fragmentation in Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FF77ZZ	1	Fragmentation in Common Hepatic Duct, Via Natural or Artificial Opening
+0FF78ZZ	1	Fragmentation in Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FF7XZZ	1	Fragmentation in Common Hepatic Duct, External Approach
+0FF80ZZ	1	Fragmentation in Cystic Duct, Open Approach
+0FF83ZZ	1	Fragmentation in Cystic Duct, Percutaneous Approach
+0FF84ZZ	1	Fragmentation in Cystic Duct, Percutaneous Endoscopic Approach
+0FF87ZZ	1	Fragmentation in Cystic Duct, Via Natural or Artificial Opening
+0FF88ZZ	1	Fragmentation in Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0FF8XZZ	1	Fragmentation in Cystic Duct, External Approach
+0FF90ZZ	1	Fragmentation in Common Bile Duct, Open Approach
+0FF93ZZ	1	Fragmentation in Common Bile Duct, Percutaneous Approach
+0FF94ZZ	1	Fragmentation in Common Bile Duct, Percutaneous Endoscopic Approach
+0FF97ZZ	1	Fragmentation in Common Bile Duct, Via Natural or Artificial Opening
+0FF98ZZ	1	Fragmentation in Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0FF9XZZ	1	Fragmentation in Common Bile Duct, External Approach
+0FFC0ZZ	1	Fragmentation in Ampulla of Vater, Open Approach
+0FFC3ZZ	1	Fragmentation in Ampulla of Vater, Percutaneous Approach
+0FFC4ZZ	1	Fragmentation in Ampulla of Vater, Percutaneous Endoscopic Approach
+0FFC7ZZ	1	Fragmentation in Ampulla of Vater, Via Natural or Artificial Opening
+0FFC8ZZ	1	Fragmentation in Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0FFCXZZ	1	Fragmentation in Ampulla of Vater, External Approach
+0FFD0ZZ	1	Fragmentation in Pancreatic Duct, Open Approach
+0FFD3ZZ	1	Fragmentation in Pancreatic Duct, Percutaneous Approach
+0FFD4ZZ	1	Fragmentation in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FFD7ZZ	1	Fragmentation in Pancreatic Duct, Via Natural or Artificial Opening
+0FFD8ZZ	1	Fragmentation in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FFDXZZ	1	Fragmentation in Pancreatic Duct, External Approach
+0FFF0ZZ	1	Fragmentation in Accessory Pancreatic Duct, Open Approach
+0FFF3ZZ	1	Fragmentation in Accessory Pancreatic Duct, Percutaneous Approach
+0FFF4ZZ	1	Fragmentation in Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FFF7ZZ	1	Fragmentation in Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0FFF8ZZ	1	Fragmentation in Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FFFXZZ	1	Fragmentation in Accessory Pancreatic Duct, External Approach
+0FH	0	Hepatobiliary System and Pancreas, Insertion
+0FH001Z	1	Insertion of Radioactive Element into Liver, Open Approach
+0FH002Z	1	Insertion of Monitoring Device into Liver, Open Approach
+0FH003Z	1	Insertion of Infusion Device into Liver, Open Approach
+0FH00YZ	1	Insertion of Other Device into Liver, Open Approach
+0FH031Z	1	Insertion of Radioactive Element into Liver, Percutaneous Approach
+0FH032Z	1	Insertion of Monitoring Device into Liver, Percutaneous Approach
+0FH033Z	1	Insertion of Infusion Device into Liver, Percutaneous Approach
+0FH03YZ	1	Insertion of Other Device into Liver, Percutaneous Approach
+0FH041Z	1	Insertion of Radioactive Element into Liver, Percutaneous Endoscopic Approach
+0FH042Z	1	Insertion of Monitoring Device into Liver, Percutaneous Endoscopic Approach
+0FH043Z	1	Insertion of Infusion Device into Liver, Percutaneous Endoscopic Approach
+0FH04YZ	1	Insertion of Other Device into Liver, Percutaneous Endoscopic Approach
+0FH102Z	1	Insertion of Monitoring Device into Right Lobe Liver, Open Approach
+0FH103Z	1	Insertion of Infusion Device into Right Lobe Liver, Open Approach
+0FH132Z	1	Insertion of Monitoring Device into Right Lobe Liver, Percutaneous Approach
+0FH133Z	1	Insertion of Infusion Device into Right Lobe Liver, Percutaneous Approach
+0FH142Z	1	Insertion of Monitoring Device into Right Lobe Liver, Percutaneous Endoscopic Approach
+0FH143Z	1	Insertion of Infusion Device into Right Lobe Liver, Percutaneous Endoscopic Approach
+0FH202Z	1	Insertion of Monitoring Device into Left Lobe Liver, Open Approach
+0FH203Z	1	Insertion of Infusion Device into Left Lobe Liver, Open Approach
+0FH232Z	1	Insertion of Monitoring Device into Left Lobe Liver, Percutaneous Approach
+0FH233Z	1	Insertion of Infusion Device into Left Lobe Liver, Percutaneous Approach
+0FH242Z	1	Insertion of Monitoring Device into Left Lobe Liver, Percutaneous Endoscopic Approach
+0FH243Z	1	Insertion of Infusion Device into Left Lobe Liver, Percutaneous Endoscopic Approach
+0FH401Z	1	Insertion of Radioactive Element into Gallbladder, Open Approach
+0FH402Z	1	Insertion of Monitoring Device into Gallbladder, Open Approach
+0FH403Z	1	Insertion of Infusion Device into Gallbladder, Open Approach
+0FH40YZ	1	Insertion of Other Device into Gallbladder, Open Approach
+0FH431Z	1	Insertion of Radioactive Element into Gallbladder, Percutaneous Approach
+0FH432Z	1	Insertion of Monitoring Device into Gallbladder, Percutaneous Approach
+0FH433Z	1	Insertion of Infusion Device into Gallbladder, Percutaneous Approach
+0FH43YZ	1	Insertion of Other Device into Gallbladder, Percutaneous Approach
+0FH441Z	1	Insertion of Radioactive Element into Gallbladder, Percutaneous Endoscopic Approach
+0FH442Z	1	Insertion of Monitoring Device into Gallbladder, Percutaneous Endoscopic Approach
+0FH443Z	1	Insertion of Infusion Device into Gallbladder, Percutaneous Endoscopic Approach
+0FH44YZ	1	Insertion of Other Device into Gallbladder, Percutaneous Endoscopic Approach
+0FHB01Z	1	Insertion of Radioactive Element into Hepatobiliary Duct, Open Approach
+0FHB02Z	1	Insertion of Monitoring Device into Hepatobiliary Duct, Open Approach
+0FHB03Z	1	Insertion of Infusion Device into Hepatobiliary Duct, Open Approach
+0FHB0DZ	1	Insertion of Intraluminal Device into Hepatobiliary Duct, Open Approach
+0FHB0YZ	1	Insertion of Other Device into Hepatobiliary Duct, Open Approach
+0FHB31Z	1	Insertion of Radioactive Element into Hepatobiliary Duct, Percutaneous Approach
+0FHB32Z	1	Insertion of Monitoring Device into Hepatobiliary Duct, Percutaneous Approach
+0FHB33Z	1	Insertion of Infusion Device into Hepatobiliary Duct, Percutaneous Approach
+0FHB3DZ	1	Insertion of Intraluminal Device into Hepatobiliary Duct, Percutaneous Approach
+0FHB3YZ	1	Insertion of Other Device into Hepatobiliary Duct, Percutaneous Approach
+0FHB41Z	1	Insertion of Radioactive Element into Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FHB42Z	1	Insertion of Monitoring Device into Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FHB43Z	1	Insertion of Infusion Device into Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FHB4DZ	1	Insertion of Intraluminal Device into Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FHB4YZ	1	Insertion of Other Device into Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FHB71Z	1	Insertion of Radioactive Element into Hepatobiliary Duct, Via Natural or Artificial Opening
+0FHB72Z	1	Insertion of Monitoring Device into Hepatobiliary Duct, Via Natural or Artificial Opening
+0FHB73Z	1	Insertion of Infusion Device into Hepatobiliary Duct, Via Natural or Artificial Opening
+0FHB7DZ	1	Insertion of Intraluminal Device into Hepatobiliary Duct, Via Natural or Artificial Opening
+0FHB7YZ	1	Insertion of Other Device into Hepatobiliary Duct, Via Natural or Artificial Opening
+0FHB81Z	1	Insertion of Radioactive Element into Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FHB82Z	1	Insertion of Monitoring Device into Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FHB83Z	1	Insertion of Infusion Device into Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FHB8DZ	1	Insertion of Intraluminal Device into Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FHB8YZ	1	Insertion of Other Device into Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FHD01Z	1	Insertion of Radioactive Element into Pancreatic Duct, Open Approach
+0FHD02Z	1	Insertion of Monitoring Device into Pancreatic Duct, Open Approach
+0FHD03Z	1	Insertion of Infusion Device into Pancreatic Duct, Open Approach
+0FHD0DZ	1	Insertion of Intraluminal Device into Pancreatic Duct, Open Approach
+0FHD0YZ	1	Insertion of Other Device into Pancreatic Duct, Open Approach
+0FHD31Z	1	Insertion of Radioactive Element into Pancreatic Duct, Percutaneous Approach
+0FHD32Z	1	Insertion of Monitoring Device into Pancreatic Duct, Percutaneous Approach
+0FHD33Z	1	Insertion of Infusion Device into Pancreatic Duct, Percutaneous Approach
+0FHD3DZ	1	Insertion of Intraluminal Device into Pancreatic Duct, Percutaneous Approach
+0FHD3YZ	1	Insertion of Other Device into Pancreatic Duct, Percutaneous Approach
+0FHD41Z	1	Insertion of Radioactive Element into Pancreatic Duct, Percutaneous Endoscopic Approach
+0FHD42Z	1	Insertion of Monitoring Device into Pancreatic Duct, Percutaneous Endoscopic Approach
+0FHD43Z	1	Insertion of Infusion Device into Pancreatic Duct, Percutaneous Endoscopic Approach
+0FHD4DZ	1	Insertion of Intraluminal Device into Pancreatic Duct, Percutaneous Endoscopic Approach
+0FHD4YZ	1	Insertion of Other Device into Pancreatic Duct, Percutaneous Endoscopic Approach
+0FHD71Z	1	Insertion of Radioactive Element into Pancreatic Duct, Via Natural or Artificial Opening
+0FHD72Z	1	Insertion of Monitoring Device into Pancreatic Duct, Via Natural or Artificial Opening
+0FHD73Z	1	Insertion of Infusion Device into Pancreatic Duct, Via Natural or Artificial Opening
+0FHD7DZ	1	Insertion of Intraluminal Device into Pancreatic Duct, Via Natural or Artificial Opening
+0FHD7YZ	1	Insertion of Other Device into Pancreatic Duct, Via Natural or Artificial Opening
+0FHD81Z	1	Insertion of Radioactive Element into Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FHD82Z	1	Insertion of Monitoring Device into Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FHD83Z	1	Insertion of Infusion Device into Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FHD8DZ	1	Insertion of Intraluminal Device into Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FHD8YZ	1	Insertion of Other Device into Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FHG01Z	1	Insertion of Radioactive Element into Pancreas, Open Approach
+0FHG02Z	1	Insertion of Monitoring Device into Pancreas, Open Approach
+0FHG03Z	1	Insertion of Infusion Device into Pancreas, Open Approach
+0FHG0YZ	1	Insertion of Other Device into Pancreas, Open Approach
+0FHG31Z	1	Insertion of Radioactive Element into Pancreas, Percutaneous Approach
+0FHG32Z	1	Insertion of Monitoring Device into Pancreas, Percutaneous Approach
+0FHG33Z	1	Insertion of Infusion Device into Pancreas, Percutaneous Approach
+0FHG3YZ	1	Insertion of Other Device into Pancreas, Percutaneous Approach
+0FHG41Z	1	Insertion of Radioactive Element into Pancreas, Percutaneous Endoscopic Approach
+0FHG42Z	1	Insertion of Monitoring Device into Pancreas, Percutaneous Endoscopic Approach
+0FHG43Z	1	Insertion of Infusion Device into Pancreas, Percutaneous Endoscopic Approach
+0FHG4YZ	1	Insertion of Other Device into Pancreas, Percutaneous Endoscopic Approach
+0FJ	0	Hepatobiliary System and Pancreas, Inspection
+0FJ00ZZ	1	Inspection of Liver, Open Approach
+0FJ03ZZ	1	Inspection of Liver, Percutaneous Approach
+0FJ04ZZ	1	Inspection of Liver, Percutaneous Endoscopic Approach
+0FJ0XZZ	1	Inspection of Liver, External Approach
+0FJ40ZZ	1	Inspection of Gallbladder, Open Approach
+0FJ43ZZ	1	Inspection of Gallbladder, Percutaneous Approach
+0FJ44ZZ	1	Inspection of Gallbladder, Percutaneous Endoscopic Approach
+0FJ48ZZ	1	Inspection of Gallbladder, Via Natural or Artificial Opening Endoscopic
+0FJ4XZZ	1	Inspection of Gallbladder, External Approach
+0FJB0ZZ	1	Inspection of Hepatobiliary Duct, Open Approach
+0FJB3ZZ	1	Inspection of Hepatobiliary Duct, Percutaneous Approach
+0FJB4ZZ	1	Inspection of Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FJB7ZZ	1	Inspection of Hepatobiliary Duct, Via Natural or Artificial Opening
+0FJB8ZZ	1	Inspection of Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FJD0ZZ	1	Inspection of Pancreatic Duct, Open Approach
+0FJD3ZZ	1	Inspection of Pancreatic Duct, Percutaneous Approach
+0FJD4ZZ	1	Inspection of Pancreatic Duct, Percutaneous Endoscopic Approach
+0FJD7ZZ	1	Inspection of Pancreatic Duct, Via Natural or Artificial Opening
+0FJD8ZZ	1	Inspection of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FJG0ZZ	1	Inspection of Pancreas, Open Approach
+0FJG3ZZ	1	Inspection of Pancreas, Percutaneous Approach
+0FJG4ZZ	1	Inspection of Pancreas, Percutaneous Endoscopic Approach
+0FJG8ZZ	1	Inspection of Pancreas, Via Natural or Artificial Opening Endoscopic
+0FJGXZZ	1	Inspection of Pancreas, External Approach
+0FL	0	Hepatobiliary System and Pancreas, Occlusion
+0FL50CZ	1	Occlusion of Right Hepatic Duct with Extraluminal Device, Open Approach
+0FL50DZ	1	Occlusion of Right Hepatic Duct with Intraluminal Device, Open Approach
+0FL50ZZ	1	Occlusion of Right Hepatic Duct, Open Approach
+0FL53CZ	1	Occlusion of Right Hepatic Duct with Extraluminal Device, Percutaneous Approach
+0FL53DZ	1	Occlusion of Right Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0FL53ZZ	1	Occlusion of Right Hepatic Duct, Percutaneous Approach
+0FL54CZ	1	Occlusion of Right Hepatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FL54DZ	1	Occlusion of Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FL54ZZ	1	Occlusion of Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FL57DZ	1	Occlusion of Right Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FL57ZZ	1	Occlusion of Right Hepatic Duct, Via Natural or Artificial Opening
+0FL58DZ	1	Occlusion of Right Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FL58ZZ	1	Occlusion of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FL60CZ	1	Occlusion of Left Hepatic Duct with Extraluminal Device, Open Approach
+0FL60DZ	1	Occlusion of Left Hepatic Duct with Intraluminal Device, Open Approach
+0FL60ZZ	1	Occlusion of Left Hepatic Duct, Open Approach
+0FL63CZ	1	Occlusion of Left Hepatic Duct with Extraluminal Device, Percutaneous Approach
+0FL63DZ	1	Occlusion of Left Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0FL63ZZ	1	Occlusion of Left Hepatic Duct, Percutaneous Approach
+0FL64CZ	1	Occlusion of Left Hepatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FL64DZ	1	Occlusion of Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FL64ZZ	1	Occlusion of Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FL67DZ	1	Occlusion of Left Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FL67ZZ	1	Occlusion of Left Hepatic Duct, Via Natural or Artificial Opening
+0FL68DZ	1	Occlusion of Left Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FL68ZZ	1	Occlusion of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FL70CZ	1	Occlusion of Common Hepatic Duct with Extraluminal Device, Open Approach
+0FL70DZ	1	Occlusion of Common Hepatic Duct with Intraluminal Device, Open Approach
+0FL70ZZ	1	Occlusion of Common Hepatic Duct, Open Approach
+0FL73CZ	1	Occlusion of Common Hepatic Duct with Extraluminal Device, Percutaneous Approach
+0FL73DZ	1	Occlusion of Common Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0FL73ZZ	1	Occlusion of Common Hepatic Duct, Percutaneous Approach
+0FL74CZ	1	Occlusion of Common Hepatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FL74DZ	1	Occlusion of Common Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FL74ZZ	1	Occlusion of Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FL77DZ	1	Occlusion of Common Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FL77ZZ	1	Occlusion of Common Hepatic Duct, Via Natural or Artificial Opening
+0FL78DZ	1	Occlusion of Common Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FL78ZZ	1	Occlusion of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FL80CZ	1	Occlusion of Cystic Duct with Extraluminal Device, Open Approach
+0FL80DZ	1	Occlusion of Cystic Duct with Intraluminal Device, Open Approach
+0FL80ZZ	1	Occlusion of Cystic Duct, Open Approach
+0FL83CZ	1	Occlusion of Cystic Duct with Extraluminal Device, Percutaneous Approach
+0FL83DZ	1	Occlusion of Cystic Duct with Intraluminal Device, Percutaneous Approach
+0FL83ZZ	1	Occlusion of Cystic Duct, Percutaneous Approach
+0FL84CZ	1	Occlusion of Cystic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FL84DZ	1	Occlusion of Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FL84ZZ	1	Occlusion of Cystic Duct, Percutaneous Endoscopic Approach
+0FL87DZ	1	Occlusion of Cystic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FL87ZZ	1	Occlusion of Cystic Duct, Via Natural or Artificial Opening
+0FL88DZ	1	Occlusion of Cystic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FL88ZZ	1	Occlusion of Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0FL90CZ	1	Occlusion of Common Bile Duct with Extraluminal Device, Open Approach
+0FL90DZ	1	Occlusion of Common Bile Duct with Intraluminal Device, Open Approach
+0FL90ZZ	1	Occlusion of Common Bile Duct, Open Approach
+0FL93CZ	1	Occlusion of Common Bile Duct with Extraluminal Device, Percutaneous Approach
+0FL93DZ	1	Occlusion of Common Bile Duct with Intraluminal Device, Percutaneous Approach
+0FL93ZZ	1	Occlusion of Common Bile Duct, Percutaneous Approach
+0FL94CZ	1	Occlusion of Common Bile Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FL94DZ	1	Occlusion of Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FL94ZZ	1	Occlusion of Common Bile Duct, Percutaneous Endoscopic Approach
+0FL97DZ	1	Occlusion of Common Bile Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FL97ZZ	1	Occlusion of Common Bile Duct, Via Natural or Artificial Opening
+0FL98DZ	1	Occlusion of Common Bile Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FL98ZZ	1	Occlusion of Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0FLC0CZ	1	Occlusion of Ampulla of Vater with Extraluminal Device, Open Approach
+0FLC0DZ	1	Occlusion of Ampulla of Vater with Intraluminal Device, Open Approach
+0FLC0ZZ	1	Occlusion of Ampulla of Vater, Open Approach
+0FLC3CZ	1	Occlusion of Ampulla of Vater with Extraluminal Device, Percutaneous Approach
+0FLC3DZ	1	Occlusion of Ampulla of Vater with Intraluminal Device, Percutaneous Approach
+0FLC3ZZ	1	Occlusion of Ampulla of Vater, Percutaneous Approach
+0FLC4CZ	1	Occlusion of Ampulla of Vater with Extraluminal Device, Percutaneous Endoscopic Approach
+0FLC4DZ	1	Occlusion of Ampulla of Vater with Intraluminal Device, Percutaneous Endoscopic Approach
+0FLC4ZZ	1	Occlusion of Ampulla of Vater, Percutaneous Endoscopic Approach
+0FLC7DZ	1	Occlusion of Ampulla of Vater with Intraluminal Device, Via Natural or Artificial Opening
+0FLC7ZZ	1	Occlusion of Ampulla of Vater, Via Natural or Artificial Opening
+0FLC8DZ	1	Occlusion of Ampulla of Vater with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FLC8ZZ	1	Occlusion of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0FLD0CZ	1	Occlusion of Pancreatic Duct with Extraluminal Device, Open Approach
+0FLD0DZ	1	Occlusion of Pancreatic Duct with Intraluminal Device, Open Approach
+0FLD0ZZ	1	Occlusion of Pancreatic Duct, Open Approach
+0FLD3CZ	1	Occlusion of Pancreatic Duct with Extraluminal Device, Percutaneous Approach
+0FLD3DZ	1	Occlusion of Pancreatic Duct with Intraluminal Device, Percutaneous Approach
+0FLD3ZZ	1	Occlusion of Pancreatic Duct, Percutaneous Approach
+0FLD4CZ	1	Occlusion of Pancreatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FLD4DZ	1	Occlusion of Pancreatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FLD4ZZ	1	Occlusion of Pancreatic Duct, Percutaneous Endoscopic Approach
+0FLD7DZ	1	Occlusion of Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FLD7ZZ	1	Occlusion of Pancreatic Duct, Via Natural or Artificial Opening
+0FLD8DZ	1	Occlusion of Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FLD8ZZ	1	Occlusion of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FLF0CZ	1	Occlusion of Accessory Pancreatic Duct with Extraluminal Device, Open Approach
+0FLF0DZ	1	Occlusion of Accessory Pancreatic Duct with Intraluminal Device, Open Approach
+0FLF0ZZ	1	Occlusion of Accessory Pancreatic Duct, Open Approach
+0FLF3CZ	1	Occlusion of Accessory Pancreatic Duct with Extraluminal Device, Percutaneous Approach
+0FLF3DZ	1	Occlusion of Accessory Pancreatic Duct with Intraluminal Device, Percutaneous Approach
+0FLF3ZZ	1	Occlusion of Accessory Pancreatic Duct, Percutaneous Approach
+0FLF4CZ	1	Occlusion of Accessory Pancreatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FLF4DZ	1	Occlusion of Accessory Pancreatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FLF4ZZ	1	Occlusion of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FLF7DZ	1	Occlusion of Accessory Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FLF7ZZ	1	Occlusion of Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0FLF8DZ	1	Occlusion of Accessory Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FLF8ZZ	1	Occlusion of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FM	0	Hepatobiliary System and Pancreas, Reattachment
+0FM00ZZ	1	Reattachment of Liver, Open Approach
+0FM04ZZ	1	Reattachment of Liver, Percutaneous Endoscopic Approach
+0FM10ZZ	1	Reattachment of Right Lobe Liver, Open Approach
+0FM14ZZ	1	Reattachment of Right Lobe Liver, Percutaneous Endoscopic Approach
+0FM20ZZ	1	Reattachment of Left Lobe Liver, Open Approach
+0FM24ZZ	1	Reattachment of Left Lobe Liver, Percutaneous Endoscopic Approach
+0FM40ZZ	1	Reattachment of Gallbladder, Open Approach
+0FM44ZZ	1	Reattachment of Gallbladder, Percutaneous Endoscopic Approach
+0FM50ZZ	1	Reattachment of Right Hepatic Duct, Open Approach
+0FM54ZZ	1	Reattachment of Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FM60ZZ	1	Reattachment of Left Hepatic Duct, Open Approach
+0FM64ZZ	1	Reattachment of Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FM70ZZ	1	Reattachment of Common Hepatic Duct, Open Approach
+0FM74ZZ	1	Reattachment of Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FM80ZZ	1	Reattachment of Cystic Duct, Open Approach
+0FM84ZZ	1	Reattachment of Cystic Duct, Percutaneous Endoscopic Approach
+0FM90ZZ	1	Reattachment of Common Bile Duct, Open Approach
+0FM94ZZ	1	Reattachment of Common Bile Duct, Percutaneous Endoscopic Approach
+0FMC0ZZ	1	Reattachment of Ampulla of Vater, Open Approach
+0FMC4ZZ	1	Reattachment of Ampulla of Vater, Percutaneous Endoscopic Approach
+0FMD0ZZ	1	Reattachment of Pancreatic Duct, Open Approach
+0FMD4ZZ	1	Reattachment of Pancreatic Duct, Percutaneous Endoscopic Approach
+0FMF0ZZ	1	Reattachment of Accessory Pancreatic Duct, Open Approach
+0FMF4ZZ	1	Reattachment of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FMG0ZZ	1	Reattachment of Pancreas, Open Approach
+0FMG4ZZ	1	Reattachment of Pancreas, Percutaneous Endoscopic Approach
+0FN	0	Hepatobiliary System and Pancreas, Release
+0FN00ZZ	1	Release Liver, Open Approach
+0FN03ZZ	1	Release Liver, Percutaneous Approach
+0FN04ZZ	1	Release Liver, Percutaneous Endoscopic Approach
+0FN10ZZ	1	Release Right Lobe Liver, Open Approach
+0FN13ZZ	1	Release Right Lobe Liver, Percutaneous Approach
+0FN14ZZ	1	Release Right Lobe Liver, Percutaneous Endoscopic Approach
+0FN20ZZ	1	Release Left Lobe Liver, Open Approach
+0FN23ZZ	1	Release Left Lobe Liver, Percutaneous Approach
+0FN24ZZ	1	Release Left Lobe Liver, Percutaneous Endoscopic Approach
+0FN40ZZ	1	Release Gallbladder, Open Approach
+0FN43ZZ	1	Release Gallbladder, Percutaneous Approach
+0FN44ZZ	1	Release Gallbladder, Percutaneous Endoscopic Approach
+0FN48ZZ	1	Release Gallbladder, Via Natural or Artificial Opening Endoscopic
+0FN50ZZ	1	Release Right Hepatic Duct, Open Approach
+0FN53ZZ	1	Release Right Hepatic Duct, Percutaneous Approach
+0FN54ZZ	1	Release Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FN57ZZ	1	Release Right Hepatic Duct, Via Natural or Artificial Opening
+0FN58ZZ	1	Release Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FN60ZZ	1	Release Left Hepatic Duct, Open Approach
+0FN63ZZ	1	Release Left Hepatic Duct, Percutaneous Approach
+0FN64ZZ	1	Release Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FN67ZZ	1	Release Left Hepatic Duct, Via Natural or Artificial Opening
+0FN68ZZ	1	Release Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FN70ZZ	1	Release Common Hepatic Duct, Open Approach
+0FN73ZZ	1	Release Common Hepatic Duct, Percutaneous Approach
+0FN74ZZ	1	Release Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FN77ZZ	1	Release Common Hepatic Duct, Via Natural or Artificial Opening
+0FN78ZZ	1	Release Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FN80ZZ	1	Release Cystic Duct, Open Approach
+0FN83ZZ	1	Release Cystic Duct, Percutaneous Approach
+0FN84ZZ	1	Release Cystic Duct, Percutaneous Endoscopic Approach
+0FN87ZZ	1	Release Cystic Duct, Via Natural or Artificial Opening
+0FN88ZZ	1	Release Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0FN90ZZ	1	Release Common Bile Duct, Open Approach
+0FN93ZZ	1	Release Common Bile Duct, Percutaneous Approach
+0FN94ZZ	1	Release Common Bile Duct, Percutaneous Endoscopic Approach
+0FN97ZZ	1	Release Common Bile Duct, Via Natural or Artificial Opening
+0FN98ZZ	1	Release Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0FNC0ZZ	1	Release Ampulla of Vater, Open Approach
+0FNC3ZZ	1	Release Ampulla of Vater, Percutaneous Approach
+0FNC4ZZ	1	Release Ampulla of Vater, Percutaneous Endoscopic Approach
+0FNC7ZZ	1	Release Ampulla of Vater, Via Natural or Artificial Opening
+0FNC8ZZ	1	Release Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0FND0ZZ	1	Release Pancreatic Duct, Open Approach
+0FND3ZZ	1	Release Pancreatic Duct, Percutaneous Approach
+0FND4ZZ	1	Release Pancreatic Duct, Percutaneous Endoscopic Approach
+0FND7ZZ	1	Release Pancreatic Duct, Via Natural or Artificial Opening
+0FND8ZZ	1	Release Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FNF0ZZ	1	Release Accessory Pancreatic Duct, Open Approach
+0FNF3ZZ	1	Release Accessory Pancreatic Duct, Percutaneous Approach
+0FNF4ZZ	1	Release Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FNF7ZZ	1	Release Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0FNF8ZZ	1	Release Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FNG0ZZ	1	Release Pancreas, Open Approach
+0FNG3ZZ	1	Release Pancreas, Percutaneous Approach
+0FNG4ZZ	1	Release Pancreas, Percutaneous Endoscopic Approach
+0FNG8ZZ	1	Release Pancreas, Via Natural or Artificial Opening Endoscopic
+0FP	0	Hepatobiliary System and Pancreas, Removal
+0FP000Z	1	Removal of Drainage Device from Liver, Open Approach
+0FP002Z	1	Removal of Monitoring Device from Liver, Open Approach
+0FP003Z	1	Removal of Infusion Device from Liver, Open Approach
+0FP00YZ	1	Removal of Other Device from Liver, Open Approach
+0FP030Z	1	Removal of Drainage Device from Liver, Percutaneous Approach
+0FP032Z	1	Removal of Monitoring Device from Liver, Percutaneous Approach
+0FP033Z	1	Removal of Infusion Device from Liver, Percutaneous Approach
+0FP03YZ	1	Removal of Other Device from Liver, Percutaneous Approach
+0FP040Z	1	Removal of Drainage Device from Liver, Percutaneous Endoscopic Approach
+0FP042Z	1	Removal of Monitoring Device from Liver, Percutaneous Endoscopic Approach
+0FP043Z	1	Removal of Infusion Device from Liver, Percutaneous Endoscopic Approach
+0FP04YZ	1	Removal of Other Device from Liver, Percutaneous Endoscopic Approach
+0FP0X0Z	1	Removal of Drainage Device from Liver, External Approach
+0FP0X2Z	1	Removal of Monitoring Device from Liver, External Approach
+0FP0X3Z	1	Removal of Infusion Device from Liver, External Approach
+0FP400Z	1	Removal of Drainage Device from Gallbladder, Open Approach
+0FP402Z	1	Removal of Monitoring Device from Gallbladder, Open Approach
+0FP403Z	1	Removal of Infusion Device from Gallbladder, Open Approach
+0FP40DZ	1	Removal of Intraluminal Device from Gallbladder, Open Approach
+0FP40YZ	1	Removal of Other Device from Gallbladder, Open Approach
+0FP430Z	1	Removal of Drainage Device from Gallbladder, Percutaneous Approach
+0FP432Z	1	Removal of Monitoring Device from Gallbladder, Percutaneous Approach
+0FP433Z	1	Removal of Infusion Device from Gallbladder, Percutaneous Approach
+0FP43DZ	1	Removal of Intraluminal Device from Gallbladder, Percutaneous Approach
+0FP43YZ	1	Removal of Other Device from Gallbladder, Percutaneous Approach
+0FP440Z	1	Removal of Drainage Device from Gallbladder, Percutaneous Endoscopic Approach
+0FP442Z	1	Removal of Monitoring Device from Gallbladder, Percutaneous Endoscopic Approach
+0FP443Z	1	Removal of Infusion Device from Gallbladder, Percutaneous Endoscopic Approach
+0FP44DZ	1	Removal of Intraluminal Device from Gallbladder, Percutaneous Endoscopic Approach
+0FP44YZ	1	Removal of Other Device from Gallbladder, Percutaneous Endoscopic Approach
+0FP480Z	1	Removal of Drainage Device from Gallbladder, Via Natural or Artificial Opening Endoscopic
+0FP4X0Z	1	Removal of Drainage Device from Gallbladder, External Approach
+0FP4X2Z	1	Removal of Monitoring Device from Gallbladder, External Approach
+0FP4X3Z	1	Removal of Infusion Device from Gallbladder, External Approach
+0FP4XDZ	1	Removal of Intraluminal Device from Gallbladder, External Approach
+0FPB00Z	1	Removal of Drainage Device from Hepatobiliary Duct, Open Approach
+0FPB01Z	1	Removal of Radioactive Element from Hepatobiliary Duct, Open Approach
+0FPB02Z	1	Removal of Monitoring Device from Hepatobiliary Duct, Open Approach
+0FPB03Z	1	Removal of Infusion Device from Hepatobiliary Duct, Open Approach
+0FPB07Z	1	Removal of Autologous Tissue Substitute from Hepatobiliary Duct, Open Approach
+0FPB0CZ	1	Removal of Extraluminal Device from Hepatobiliary Duct, Open Approach
+0FPB0DZ	1	Removal of Intraluminal Device from Hepatobiliary Duct, Open Approach
+0FPB0JZ	1	Removal of Synthetic Substitute from Hepatobiliary Duct, Open Approach
+0FPB0KZ	1	Removal of Nonautologous Tissue Substitute from Hepatobiliary Duct, Open Approach
+0FPB0YZ	1	Removal of Other Device from Hepatobiliary Duct, Open Approach
+0FPB30Z	1	Removal of Drainage Device from Hepatobiliary Duct, Percutaneous Approach
+0FPB31Z	1	Removal of Radioactive Element from Hepatobiliary Duct, Percutaneous Approach
+0FPB32Z	1	Removal of Monitoring Device from Hepatobiliary Duct, Percutaneous Approach
+0FPB33Z	1	Removal of Infusion Device from Hepatobiliary Duct, Percutaneous Approach
+0FPB37Z	1	Removal of Autologous Tissue Substitute from Hepatobiliary Duct, Percutaneous Approach
+0FPB3CZ	1	Removal of Extraluminal Device from Hepatobiliary Duct, Percutaneous Approach
+0FPB3DZ	1	Removal of Intraluminal Device from Hepatobiliary Duct, Percutaneous Approach
+0FPB3JZ	1	Removal of Synthetic Substitute from Hepatobiliary Duct, Percutaneous Approach
+0FPB3KZ	1	Removal of Nonautologous Tissue Substitute from Hepatobiliary Duct, Percutaneous Approach
+0FPB3YZ	1	Removal of Other Device from Hepatobiliary Duct, Percutaneous Approach
+0FPB40Z	1	Removal of Drainage Device from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB41Z	1	Removal of Radioactive Element from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB42Z	1	Removal of Monitoring Device from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB43Z	1	Removal of Infusion Device from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB47Z	1	Removal of Autologous Tissue Substitute from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB4CZ	1	Removal of Extraluminal Device from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB4DZ	1	Removal of Intraluminal Device from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB4JZ	1	Removal of Synthetic Substitute from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB4KZ	1	Removal of Nonautologous Tissue Substitute from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB4YZ	1	Removal of Other Device from Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FPB70Z	1	Removal of Drainage Device from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB71Z	1	Removal of Radioactive Element from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB72Z	1	Removal of Monitoring Device from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB73Z	1	Removal of Infusion Device from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB77Z	1	Removal of Autologous Tissue Substitute from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB7CZ	1	Removal of Extraluminal Device from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB7DZ	1	Removal of Intraluminal Device from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB7JZ	1	Removal of Synthetic Substitute from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB7KZ	1	Removal of Nonautologous Tissue Substitute from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB7YZ	1	Removal of Other Device from Hepatobiliary Duct, Via Natural or Artificial Opening
+0FPB80Z	1	Removal of Drainage Device from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB81Z	1	Removal of Radioactive Element from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB82Z	1	Removal of Monitoring Device from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB83Z	1	Removal of Infusion Device from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB87Z	1	Removal of Autologous Tissue Substitute from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB8CZ	1	Removal of Extraluminal Device from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB8DZ	1	Removal of Intraluminal Device from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB8JZ	1	Removal of Synthetic Substitute from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB8KZ	1	Removal of Nonautologous Tissue Substitute from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPB8YZ	1	Removal of Other Device from Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FPBX0Z	1	Removal of Drainage Device from Hepatobiliary Duct, External Approach
+0FPBX1Z	1	Removal of Radioactive Element from Hepatobiliary Duct, External Approach
+0FPBX2Z	1	Removal of Monitoring Device from Hepatobiliary Duct, External Approach
+0FPBX3Z	1	Removal of Infusion Device from Hepatobiliary Duct, External Approach
+0FPBXDZ	1	Removal of Intraluminal Device from Hepatobiliary Duct, External Approach
+0FPD00Z	1	Removal of Drainage Device from Pancreatic Duct, Open Approach
+0FPD01Z	1	Removal of Radioactive Element from Pancreatic Duct, Open Approach
+0FPD02Z	1	Removal of Monitoring Device from Pancreatic Duct, Open Approach
+0FPD03Z	1	Removal of Infusion Device from Pancreatic Duct, Open Approach
+0FPD07Z	1	Removal of Autologous Tissue Substitute from Pancreatic Duct, Open Approach
+0FPD0CZ	1	Removal of Extraluminal Device from Pancreatic Duct, Open Approach
+0FPD0DZ	1	Removal of Intraluminal Device from Pancreatic Duct, Open Approach
+0FPD0JZ	1	Removal of Synthetic Substitute from Pancreatic Duct, Open Approach
+0FPD0KZ	1	Removal of Nonautologous Tissue Substitute from Pancreatic Duct, Open Approach
+0FPD0YZ	1	Removal of Other Device from Pancreatic Duct, Open Approach
+0FPD30Z	1	Removal of Drainage Device from Pancreatic Duct, Percutaneous Approach
+0FPD31Z	1	Removal of Radioactive Element from Pancreatic Duct, Percutaneous Approach
+0FPD32Z	1	Removal of Monitoring Device from Pancreatic Duct, Percutaneous Approach
+0FPD33Z	1	Removal of Infusion Device from Pancreatic Duct, Percutaneous Approach
+0FPD37Z	1	Removal of Autologous Tissue Substitute from Pancreatic Duct, Percutaneous Approach
+0FPD3CZ	1	Removal of Extraluminal Device from Pancreatic Duct, Percutaneous Approach
+0FPD3DZ	1	Removal of Intraluminal Device from Pancreatic Duct, Percutaneous Approach
+0FPD3JZ	1	Removal of Synthetic Substitute from Pancreatic Duct, Percutaneous Approach
+0FPD3KZ	1	Removal of Nonautologous Tissue Substitute from Pancreatic Duct, Percutaneous Approach
+0FPD3YZ	1	Removal of Other Device from Pancreatic Duct, Percutaneous Approach
+0FPD40Z	1	Removal of Drainage Device from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD41Z	1	Removal of Radioactive Element from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD42Z	1	Removal of Monitoring Device from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD43Z	1	Removal of Infusion Device from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD47Z	1	Removal of Autologous Tissue Substitute from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD4CZ	1	Removal of Extraluminal Device from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD4DZ	1	Removal of Intraluminal Device from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD4JZ	1	Removal of Synthetic Substitute from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD4KZ	1	Removal of Nonautologous Tissue Substitute from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD4YZ	1	Removal of Other Device from Pancreatic Duct, Percutaneous Endoscopic Approach
+0FPD70Z	1	Removal of Drainage Device from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD71Z	1	Removal of Radioactive Element from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD72Z	1	Removal of Monitoring Device from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD73Z	1	Removal of Infusion Device from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD77Z	1	Removal of Autologous Tissue Substitute from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD7CZ	1	Removal of Extraluminal Device from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD7DZ	1	Removal of Intraluminal Device from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD7JZ	1	Removal of Synthetic Substitute from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD7KZ	1	Removal of Nonautologous Tissue Substitute from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD7YZ	1	Removal of Other Device from Pancreatic Duct, Via Natural or Artificial Opening
+0FPD80Z	1	Removal of Drainage Device from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD81Z	1	Removal of Radioactive Element from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD82Z	1	Removal of Monitoring Device from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD83Z	1	Removal of Infusion Device from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD87Z	1	Removal of Autologous Tissue Substitute from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD8CZ	1	Removal of Extraluminal Device from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD8DZ	1	Removal of Intraluminal Device from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD8JZ	1	Removal of Synthetic Substitute from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD8KZ	1	Removal of Nonautologous Tissue Substitute from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPD8YZ	1	Removal of Other Device from Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FPDX0Z	1	Removal of Drainage Device from Pancreatic Duct, External Approach
+0FPDX1Z	1	Removal of Radioactive Element from Pancreatic Duct, External Approach
+0FPDX2Z	1	Removal of Monitoring Device from Pancreatic Duct, External Approach
+0FPDX3Z	1	Removal of Infusion Device from Pancreatic Duct, External Approach
+0FPDXDZ	1	Removal of Intraluminal Device from Pancreatic Duct, External Approach
+0FPG00Z	1	Removal of Drainage Device from Pancreas, Open Approach
+0FPG02Z	1	Removal of Monitoring Device from Pancreas, Open Approach
+0FPG03Z	1	Removal of Infusion Device from Pancreas, Open Approach
+0FPG0DZ	1	Removal of Intraluminal Device from Pancreas, Open Approach
+0FPG0YZ	1	Removal of Other Device from Pancreas, Open Approach
+0FPG30Z	1	Removal of Drainage Device from Pancreas, Percutaneous Approach
+0FPG32Z	1	Removal of Monitoring Device from Pancreas, Percutaneous Approach
+0FPG33Z	1	Removal of Infusion Device from Pancreas, Percutaneous Approach
+0FPG3DZ	1	Removal of Intraluminal Device from Pancreas, Percutaneous Approach
+0FPG3YZ	1	Removal of Other Device from Pancreas, Percutaneous Approach
+0FPG40Z	1	Removal of Drainage Device from Pancreas, Percutaneous Endoscopic Approach
+0FPG42Z	1	Removal of Monitoring Device from Pancreas, Percutaneous Endoscopic Approach
+0FPG43Z	1	Removal of Infusion Device from Pancreas, Percutaneous Endoscopic Approach
+0FPG4DZ	1	Removal of Intraluminal Device from Pancreas, Percutaneous Endoscopic Approach
+0FPG4YZ	1	Removal of Other Device from Pancreas, Percutaneous Endoscopic Approach
+0FPG80Z	1	Removal of Drainage Device from Pancreas, Via Natural or Artificial Opening Endoscopic
+0FPGX0Z	1	Removal of Drainage Device from Pancreas, External Approach
+0FPGX2Z	1	Removal of Monitoring Device from Pancreas, External Approach
+0FPGX3Z	1	Removal of Infusion Device from Pancreas, External Approach
+0FPGXDZ	1	Removal of Intraluminal Device from Pancreas, External Approach
+0FQ	0	Hepatobiliary System and Pancreas, Repair
+0FQ00ZZ	1	Repair Liver, Open Approach
+0FQ03ZZ	1	Repair Liver, Percutaneous Approach
+0FQ04ZZ	1	Repair Liver, Percutaneous Endoscopic Approach
+0FQ10ZZ	1	Repair Right Lobe Liver, Open Approach
+0FQ13ZZ	1	Repair Right Lobe Liver, Percutaneous Approach
+0FQ14ZZ	1	Repair Right Lobe Liver, Percutaneous Endoscopic Approach
+0FQ20ZZ	1	Repair Left Lobe Liver, Open Approach
+0FQ23ZZ	1	Repair Left Lobe Liver, Percutaneous Approach
+0FQ24ZZ	1	Repair Left Lobe Liver, Percutaneous Endoscopic Approach
+0FQ40ZZ	1	Repair Gallbladder, Open Approach
+0FQ43ZZ	1	Repair Gallbladder, Percutaneous Approach
+0FQ44ZZ	1	Repair Gallbladder, Percutaneous Endoscopic Approach
+0FQ48ZZ	1	Repair Gallbladder, Via Natural or Artificial Opening Endoscopic
+0FQ50ZZ	1	Repair Right Hepatic Duct, Open Approach
+0FQ53ZZ	1	Repair Right Hepatic Duct, Percutaneous Approach
+0FQ54ZZ	1	Repair Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FQ57ZZ	1	Repair Right Hepatic Duct, Via Natural or Artificial Opening
+0FQ58ZZ	1	Repair Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FQ60ZZ	1	Repair Left Hepatic Duct, Open Approach
+0FQ63ZZ	1	Repair Left Hepatic Duct, Percutaneous Approach
+0FQ64ZZ	1	Repair Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FQ67ZZ	1	Repair Left Hepatic Duct, Via Natural or Artificial Opening
+0FQ68ZZ	1	Repair Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FQ70ZZ	1	Repair Common Hepatic Duct, Open Approach
+0FQ73ZZ	1	Repair Common Hepatic Duct, Percutaneous Approach
+0FQ74ZZ	1	Repair Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FQ77ZZ	1	Repair Common Hepatic Duct, Via Natural or Artificial Opening
+0FQ78ZZ	1	Repair Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FQ80ZZ	1	Repair Cystic Duct, Open Approach
+0FQ83ZZ	1	Repair Cystic Duct, Percutaneous Approach
+0FQ84ZZ	1	Repair Cystic Duct, Percutaneous Endoscopic Approach
+0FQ87ZZ	1	Repair Cystic Duct, Via Natural or Artificial Opening
+0FQ88ZZ	1	Repair Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0FQ90ZZ	1	Repair Common Bile Duct, Open Approach
+0FQ93ZZ	1	Repair Common Bile Duct, Percutaneous Approach
+0FQ94ZZ	1	Repair Common Bile Duct, Percutaneous Endoscopic Approach
+0FQ97ZZ	1	Repair Common Bile Duct, Via Natural or Artificial Opening
+0FQ98ZZ	1	Repair Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0FQC0ZZ	1	Repair Ampulla of Vater, Open Approach
+0FQC3ZZ	1	Repair Ampulla of Vater, Percutaneous Approach
+0FQC4ZZ	1	Repair Ampulla of Vater, Percutaneous Endoscopic Approach
+0FQC7ZZ	1	Repair Ampulla of Vater, Via Natural or Artificial Opening
+0FQC8ZZ	1	Repair Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0FQD0ZZ	1	Repair Pancreatic Duct, Open Approach
+0FQD3ZZ	1	Repair Pancreatic Duct, Percutaneous Approach
+0FQD4ZZ	1	Repair Pancreatic Duct, Percutaneous Endoscopic Approach
+0FQD7ZZ	1	Repair Pancreatic Duct, Via Natural or Artificial Opening
+0FQD8ZZ	1	Repair Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FQF0ZZ	1	Repair Accessory Pancreatic Duct, Open Approach
+0FQF3ZZ	1	Repair Accessory Pancreatic Duct, Percutaneous Approach
+0FQF4ZZ	1	Repair Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FQF7ZZ	1	Repair Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0FQF8ZZ	1	Repair Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FQG0ZZ	1	Repair Pancreas, Open Approach
+0FQG3ZZ	1	Repair Pancreas, Percutaneous Approach
+0FQG4ZZ	1	Repair Pancreas, Percutaneous Endoscopic Approach
+0FQG8ZZ	1	Repair Pancreas, Via Natural or Artificial Opening Endoscopic
+0FR	0	Hepatobiliary System and Pancreas, Replacement
+0FR507Z	1	Replacement of Right Hepatic Duct with Autologous Tissue Substitute, Open Approach
+0FR50JZ	1	Replacement of Right Hepatic Duct with Synthetic Substitute, Open Approach
+0FR50KZ	1	Replacement of Right Hepatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FR547Z	1	Replacement of Right Hepatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR54JZ	1	Replacement of Right Hepatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FR54KZ	1	Replacement of Right Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR587Z	1	Replacement of Right Hepatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR58JZ	1	Replacement of Right Hepatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FR58KZ	1	Replacement of Right Hepatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR607Z	1	Replacement of Left Hepatic Duct with Autologous Tissue Substitute, Open Approach
+0FR60JZ	1	Replacement of Left Hepatic Duct with Synthetic Substitute, Open Approach
+0FR60KZ	1	Replacement of Left Hepatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FR647Z	1	Replacement of Left Hepatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR64JZ	1	Replacement of Left Hepatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FR64KZ	1	Replacement of Left Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR687Z	1	Replacement of Left Hepatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR68JZ	1	Replacement of Left Hepatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FR68KZ	1	Replacement of Left Hepatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR707Z	1	Replacement of Common Hepatic Duct with Autologous Tissue Substitute, Open Approach
+0FR70JZ	1	Replacement of Common Hepatic Duct with Synthetic Substitute, Open Approach
+0FR70KZ	1	Replacement of Common Hepatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FR747Z	1	Replacement of Common Hepatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR74JZ	1	Replacement of Common Hepatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FR74KZ	1	Replacement of Common Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR787Z	1	Replacement of Common Hepatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR78JZ	1	Replacement of Common Hepatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FR78KZ	1	Replacement of Common Hepatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR807Z	1	Replacement of Cystic Duct with Autologous Tissue Substitute, Open Approach
+0FR80JZ	1	Replacement of Cystic Duct with Synthetic Substitute, Open Approach
+0FR80KZ	1	Replacement of Cystic Duct with Nonautologous Tissue Substitute, Open Approach
+0FR847Z	1	Replacement of Cystic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR84JZ	1	Replacement of Cystic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FR84KZ	1	Replacement of Cystic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR887Z	1	Replacement of Cystic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR88JZ	1	Replacement of Cystic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FR88KZ	1	Replacement of Cystic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR907Z	1	Replacement of Common Bile Duct with Autologous Tissue Substitute, Open Approach
+0FR90JZ	1	Replacement of Common Bile Duct with Synthetic Substitute, Open Approach
+0FR90KZ	1	Replacement of Common Bile Duct with Nonautologous Tissue Substitute, Open Approach
+0FR947Z	1	Replacement of Common Bile Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR94JZ	1	Replacement of Common Bile Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FR94KZ	1	Replacement of Common Bile Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FR987Z	1	Replacement of Common Bile Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FR98JZ	1	Replacement of Common Bile Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FR98KZ	1	Replacement of Common Bile Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FRC07Z	1	Replacement of Ampulla of Vater with Autologous Tissue Substitute, Open Approach
+0FRC0JZ	1	Replacement of Ampulla of Vater with Synthetic Substitute, Open Approach
+0FRC0KZ	1	Replacement of Ampulla of Vater with Nonautologous Tissue Substitute, Open Approach
+0FRC47Z	1	Replacement of Ampulla of Vater with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FRC4JZ	1	Replacement of Ampulla of Vater with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FRC4KZ	1	Replacement of Ampulla of Vater with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FRC87Z	1	Replacement of Ampulla of Vater with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FRC8JZ	1	Replacement of Ampulla of Vater with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FRC8KZ	1	Replacement of Ampulla of Vater with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FRD07Z	1	Replacement of Pancreatic Duct with Autologous Tissue Substitute, Open Approach
+0FRD0JZ	1	Replacement of Pancreatic Duct with Synthetic Substitute, Open Approach
+0FRD0KZ	1	Replacement of Pancreatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FRD47Z	1	Replacement of Pancreatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FRD4JZ	1	Replacement of Pancreatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FRD4KZ	1	Replacement of Pancreatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FRD87Z	1	Replacement of Pancreatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FRD8JZ	1	Replacement of Pancreatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FRD8KZ	1	Replacement of Pancreatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FRF07Z	1	Replacement of Accessory Pancreatic Duct with Autologous Tissue Substitute, Open Approach
+0FRF0JZ	1	Replacement of Accessory Pancreatic Duct with Synthetic Substitute, Open Approach
+0FRF0KZ	1	Replacement of Accessory Pancreatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FRF47Z	1	Replacement of Accessory Pancreatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FRF4JZ	1	Replacement of Accessory Pancreatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FRF4KZ	1	Replacement of Accessory Pancreatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FRF87Z	1	Replacement of Accessory Pancreatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FRF8JZ	1	Replacement of Accessory Pancreatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FRF8KZ	1	Replacement of Accessory Pancreatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FS	0	Hepatobiliary System and Pancreas, Reposition
+0FS00ZZ	1	Reposition Liver, Open Approach
+0FS04ZZ	1	Reposition Liver, Percutaneous Endoscopic Approach
+0FS40ZZ	1	Reposition Gallbladder, Open Approach
+0FS44ZZ	1	Reposition Gallbladder, Percutaneous Endoscopic Approach
+0FS50ZZ	1	Reposition Right Hepatic Duct, Open Approach
+0FS54ZZ	1	Reposition Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FS60ZZ	1	Reposition Left Hepatic Duct, Open Approach
+0FS64ZZ	1	Reposition Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FS70ZZ	1	Reposition Common Hepatic Duct, Open Approach
+0FS74ZZ	1	Reposition Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FS80ZZ	1	Reposition Cystic Duct, Open Approach
+0FS84ZZ	1	Reposition Cystic Duct, Percutaneous Endoscopic Approach
+0FS90ZZ	1	Reposition Common Bile Duct, Open Approach
+0FS94ZZ	1	Reposition Common Bile Duct, Percutaneous Endoscopic Approach
+0FSC0ZZ	1	Reposition Ampulla of Vater, Open Approach
+0FSC4ZZ	1	Reposition Ampulla of Vater, Percutaneous Endoscopic Approach
+0FSD0ZZ	1	Reposition Pancreatic Duct, Open Approach
+0FSD4ZZ	1	Reposition Pancreatic Duct, Percutaneous Endoscopic Approach
+0FSF0ZZ	1	Reposition Accessory Pancreatic Duct, Open Approach
+0FSF4ZZ	1	Reposition Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FSG0ZZ	1	Reposition Pancreas, Open Approach
+0FSG4ZZ	1	Reposition Pancreas, Percutaneous Endoscopic Approach
+0FT	0	Hepatobiliary System and Pancreas, Resection
+0FT00ZZ	1	Resection of Liver, Open Approach
+0FT04ZG	1	Resection of Liver, Percutaneous Endoscopic Approach, Hand-Assisted
+0FT04ZZ	1	Resection of Liver, Percutaneous Endoscopic Approach
+0FT10ZZ	1	Resection of Right Lobe Liver, Open Approach
+0FT14ZG	1	Resection of Right Lobe Liver, Percutaneous Endoscopic Approach, Hand-Assisted
+0FT14ZZ	1	Resection of Right Lobe Liver, Percutaneous Endoscopic Approach
+0FT20ZZ	1	Resection of Left Lobe Liver, Open Approach
+0FT24ZG	1	Resection of Left Lobe Liver, Percutaneous Endoscopic Approach, Hand-Assisted
+0FT24ZZ	1	Resection of Left Lobe Liver, Percutaneous Endoscopic Approach
+0FT40ZZ	1	Resection of Gallbladder, Open Approach
+0FT44ZG	1	Resection of Gallbladder, Percutaneous Endoscopic Approach, Hand-Assisted
+0FT44ZZ	1	Resection of Gallbladder, Percutaneous Endoscopic Approach
+0FT50ZZ	1	Resection of Right Hepatic Duct, Open Approach
+0FT54ZZ	1	Resection of Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FT57ZZ	1	Resection of Right Hepatic Duct, Via Natural or Artificial Opening
+0FT58ZZ	1	Resection of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FT60ZZ	1	Resection of Left Hepatic Duct, Open Approach
+0FT64ZZ	1	Resection of Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FT67ZZ	1	Resection of Left Hepatic Duct, Via Natural or Artificial Opening
+0FT68ZZ	1	Resection of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FT70ZZ	1	Resection of Common Hepatic Duct, Open Approach
+0FT74ZZ	1	Resection of Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FT77ZZ	1	Resection of Common Hepatic Duct, Via Natural or Artificial Opening
+0FT78ZZ	1	Resection of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FT80ZZ	1	Resection of Cystic Duct, Open Approach
+0FT84ZZ	1	Resection of Cystic Duct, Percutaneous Endoscopic Approach
+0FT87ZZ	1	Resection of Cystic Duct, Via Natural or Artificial Opening
+0FT88ZZ	1	Resection of Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0FT90ZZ	1	Resection of Common Bile Duct, Open Approach
+0FT94ZZ	1	Resection of Common Bile Duct, Percutaneous Endoscopic Approach
+0FT97ZZ	1	Resection of Common Bile Duct, Via Natural or Artificial Opening
+0FT98ZZ	1	Resection of Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0FTC0ZZ	1	Resection of Ampulla of Vater, Open Approach
+0FTC4ZZ	1	Resection of Ampulla of Vater, Percutaneous Endoscopic Approach
+0FTC7ZZ	1	Resection of Ampulla of Vater, Via Natural or Artificial Opening
+0FTC8ZZ	1	Resection of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0FTD0ZZ	1	Resection of Pancreatic Duct, Open Approach
+0FTD4ZZ	1	Resection of Pancreatic Duct, Percutaneous Endoscopic Approach
+0FTD7ZZ	1	Resection of Pancreatic Duct, Via Natural or Artificial Opening
+0FTD8ZZ	1	Resection of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FTF0ZZ	1	Resection of Accessory Pancreatic Duct, Open Approach
+0FTF4ZZ	1	Resection of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FTF7ZZ	1	Resection of Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0FTF8ZZ	1	Resection of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FTG0ZZ	1	Resection of Pancreas, Open Approach
+0FTG4ZG	1	Resection of Pancreas, Percutaneous Endoscopic Approach, Hand-Assisted
+0FTG4ZZ	1	Resection of Pancreas, Percutaneous Endoscopic Approach
+0FU	0	Hepatobiliary System and Pancreas, Supplement
+0FU507Z	1	Supplement Right Hepatic Duct with Autologous Tissue Substitute, Open Approach
+0FU50JZ	1	Supplement Right Hepatic Duct with Synthetic Substitute, Open Approach
+0FU50KZ	1	Supplement Right Hepatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FU537Z	1	Supplement Right Hepatic Duct with Autologous Tissue Substitute, Percutaneous Approach
+0FU53JZ	1	Supplement Right Hepatic Duct with Synthetic Substitute, Percutaneous Approach
+0FU53KZ	1	Supplement Right Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0FU547Z	1	Supplement Right Hepatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU54JZ	1	Supplement Right Hepatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FU54KZ	1	Supplement Right Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU587Z	1	Supplement Right Hepatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU58JZ	1	Supplement Right Hepatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FU58KZ	1	Supplement Right Hepatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU607Z	1	Supplement Left Hepatic Duct with Autologous Tissue Substitute, Open Approach
+0FU60JZ	1	Supplement Left Hepatic Duct with Synthetic Substitute, Open Approach
+0FU60KZ	1	Supplement Left Hepatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FU637Z	1	Supplement Left Hepatic Duct with Autologous Tissue Substitute, Percutaneous Approach
+0FU63JZ	1	Supplement Left Hepatic Duct with Synthetic Substitute, Percutaneous Approach
+0FU63KZ	1	Supplement Left Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0FU647Z	1	Supplement Left Hepatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU64JZ	1	Supplement Left Hepatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FU64KZ	1	Supplement Left Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU687Z	1	Supplement Left Hepatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU68JZ	1	Supplement Left Hepatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FU68KZ	1	Supplement Left Hepatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU707Z	1	Supplement Common Hepatic Duct with Autologous Tissue Substitute, Open Approach
+0FU70JZ	1	Supplement Common Hepatic Duct with Synthetic Substitute, Open Approach
+0FU70KZ	1	Supplement Common Hepatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FU737Z	1	Supplement Common Hepatic Duct with Autologous Tissue Substitute, Percutaneous Approach
+0FU73JZ	1	Supplement Common Hepatic Duct with Synthetic Substitute, Percutaneous Approach
+0FU73KZ	1	Supplement Common Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0FU747Z	1	Supplement Common Hepatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU74JZ	1	Supplement Common Hepatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FU74KZ	1	Supplement Common Hepatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU787Z	1	Supplement Common Hepatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU78JZ	1	Supplement Common Hepatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FU78KZ	1	Supplement Common Hepatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU807Z	1	Supplement Cystic Duct with Autologous Tissue Substitute, Open Approach
+0FU80JZ	1	Supplement Cystic Duct with Synthetic Substitute, Open Approach
+0FU80KZ	1	Supplement Cystic Duct with Nonautologous Tissue Substitute, Open Approach
+0FU837Z	1	Supplement Cystic Duct with Autologous Tissue Substitute, Percutaneous Approach
+0FU83JZ	1	Supplement Cystic Duct with Synthetic Substitute, Percutaneous Approach
+0FU83KZ	1	Supplement Cystic Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0FU847Z	1	Supplement Cystic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU84JZ	1	Supplement Cystic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FU84KZ	1	Supplement Cystic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU887Z	1	Supplement Cystic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU88JZ	1	Supplement Cystic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FU88KZ	1	Supplement Cystic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU907Z	1	Supplement Common Bile Duct with Autologous Tissue Substitute, Open Approach
+0FU90JZ	1	Supplement Common Bile Duct with Synthetic Substitute, Open Approach
+0FU90KZ	1	Supplement Common Bile Duct with Nonautologous Tissue Substitute, Open Approach
+0FU937Z	1	Supplement Common Bile Duct with Autologous Tissue Substitute, Percutaneous Approach
+0FU93JZ	1	Supplement Common Bile Duct with Synthetic Substitute, Percutaneous Approach
+0FU93KZ	1	Supplement Common Bile Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0FU947Z	1	Supplement Common Bile Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU94JZ	1	Supplement Common Bile Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FU94KZ	1	Supplement Common Bile Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FU987Z	1	Supplement Common Bile Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FU98JZ	1	Supplement Common Bile Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FU98KZ	1	Supplement Common Bile Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FUC07Z	1	Supplement Ampulla of Vater with Autologous Tissue Substitute, Open Approach
+0FUC0JZ	1	Supplement Ampulla of Vater with Synthetic Substitute, Open Approach
+0FUC0KZ	1	Supplement Ampulla of Vater with Nonautologous Tissue Substitute, Open Approach
+0FUC37Z	1	Supplement Ampulla of Vater with Autologous Tissue Substitute, Percutaneous Approach
+0FUC3JZ	1	Supplement Ampulla of Vater with Synthetic Substitute, Percutaneous Approach
+0FUC3KZ	1	Supplement Ampulla of Vater with Nonautologous Tissue Substitute, Percutaneous Approach
+0FUC47Z	1	Supplement Ampulla of Vater with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FUC4JZ	1	Supplement Ampulla of Vater with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FUC4KZ	1	Supplement Ampulla of Vater with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FUC87Z	1	Supplement Ampulla of Vater with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FUC8JZ	1	Supplement Ampulla of Vater with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FUC8KZ	1	Supplement Ampulla of Vater with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FUD07Z	1	Supplement Pancreatic Duct with Autologous Tissue Substitute, Open Approach
+0FUD0JZ	1	Supplement Pancreatic Duct with Synthetic Substitute, Open Approach
+0FUD0KZ	1	Supplement Pancreatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FUD37Z	1	Supplement Pancreatic Duct with Autologous Tissue Substitute, Percutaneous Approach
+0FUD3JZ	1	Supplement Pancreatic Duct with Synthetic Substitute, Percutaneous Approach
+0FUD3KZ	1	Supplement Pancreatic Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0FUD47Z	1	Supplement Pancreatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FUD4JZ	1	Supplement Pancreatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FUD4KZ	1	Supplement Pancreatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FUD87Z	1	Supplement Pancreatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FUD8JZ	1	Supplement Pancreatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FUD8KZ	1	Supplement Pancreatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FUF07Z	1	Supplement Accessory Pancreatic Duct with Autologous Tissue Substitute, Open Approach
+0FUF0JZ	1	Supplement Accessory Pancreatic Duct with Synthetic Substitute, Open Approach
+0FUF0KZ	1	Supplement Accessory Pancreatic Duct with Nonautologous Tissue Substitute, Open Approach
+0FUF37Z	1	Supplement Accessory Pancreatic Duct with Autologous Tissue Substitute, Percutaneous Approach
+0FUF3JZ	1	Supplement Accessory Pancreatic Duct with Synthetic Substitute, Percutaneous Approach
+0FUF3KZ	1	Supplement Accessory Pancreatic Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+0FUF47Z	1	Supplement Accessory Pancreatic Duct with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FUF4JZ	1	Supplement Accessory Pancreatic Duct with Synthetic Substitute, Percutaneous Endoscopic Approach
+0FUF4KZ	1	Supplement Accessory Pancreatic Duct with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0FUF87Z	1	Supplement Accessory Pancreatic Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FUF8JZ	1	Supplement Accessory Pancreatic Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0FUF8KZ	1	Supplement Accessory Pancreatic Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0FV	0	Hepatobiliary System and Pancreas, Restriction
+0FV50CZ	1	Restriction of Right Hepatic Duct with Extraluminal Device, Open Approach
+0FV50DZ	1	Restriction of Right Hepatic Duct with Intraluminal Device, Open Approach
+0FV50ZZ	1	Restriction of Right Hepatic Duct, Open Approach
+0FV53CZ	1	Restriction of Right Hepatic Duct with Extraluminal Device, Percutaneous Approach
+0FV53DZ	1	Restriction of Right Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0FV53ZZ	1	Restriction of Right Hepatic Duct, Percutaneous Approach
+0FV54CZ	1	Restriction of Right Hepatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FV54DZ	1	Restriction of Right Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FV54ZZ	1	Restriction of Right Hepatic Duct, Percutaneous Endoscopic Approach
+0FV57DZ	1	Restriction of Right Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FV57ZZ	1	Restriction of Right Hepatic Duct, Via Natural or Artificial Opening
+0FV58DZ	1	Restriction of Right Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FV58ZZ	1	Restriction of Right Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FV60CZ	1	Restriction of Left Hepatic Duct with Extraluminal Device, Open Approach
+0FV60DZ	1	Restriction of Left Hepatic Duct with Intraluminal Device, Open Approach
+0FV60ZZ	1	Restriction of Left Hepatic Duct, Open Approach
+0FV63CZ	1	Restriction of Left Hepatic Duct with Extraluminal Device, Percutaneous Approach
+0FV63DZ	1	Restriction of Left Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0FV63ZZ	1	Restriction of Left Hepatic Duct, Percutaneous Approach
+0FV64CZ	1	Restriction of Left Hepatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FV64DZ	1	Restriction of Left Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FV64ZZ	1	Restriction of Left Hepatic Duct, Percutaneous Endoscopic Approach
+0FV67DZ	1	Restriction of Left Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FV67ZZ	1	Restriction of Left Hepatic Duct, Via Natural or Artificial Opening
+0FV68DZ	1	Restriction of Left Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FV68ZZ	1	Restriction of Left Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FV70CZ	1	Restriction of Common Hepatic Duct with Extraluminal Device, Open Approach
+0FV70DZ	1	Restriction of Common Hepatic Duct with Intraluminal Device, Open Approach
+0FV70ZZ	1	Restriction of Common Hepatic Duct, Open Approach
+0FV73CZ	1	Restriction of Common Hepatic Duct with Extraluminal Device, Percutaneous Approach
+0FV73DZ	1	Restriction of Common Hepatic Duct with Intraluminal Device, Percutaneous Approach
+0FV73ZZ	1	Restriction of Common Hepatic Duct, Percutaneous Approach
+0FV74CZ	1	Restriction of Common Hepatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FV74DZ	1	Restriction of Common Hepatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FV74ZZ	1	Restriction of Common Hepatic Duct, Percutaneous Endoscopic Approach
+0FV77DZ	1	Restriction of Common Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FV77ZZ	1	Restriction of Common Hepatic Duct, Via Natural or Artificial Opening
+0FV78DZ	1	Restriction of Common Hepatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FV78ZZ	1	Restriction of Common Hepatic Duct, Via Natural or Artificial Opening Endoscopic
+0FV80CZ	1	Restriction of Cystic Duct with Extraluminal Device, Open Approach
+0FV80DZ	1	Restriction of Cystic Duct with Intraluminal Device, Open Approach
+0FV80ZZ	1	Restriction of Cystic Duct, Open Approach
+0FV83CZ	1	Restriction of Cystic Duct with Extraluminal Device, Percutaneous Approach
+0FV83DZ	1	Restriction of Cystic Duct with Intraluminal Device, Percutaneous Approach
+0FV83ZZ	1	Restriction of Cystic Duct, Percutaneous Approach
+0FV84CZ	1	Restriction of Cystic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FV84DZ	1	Restriction of Cystic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FV84ZZ	1	Restriction of Cystic Duct, Percutaneous Endoscopic Approach
+0FV87DZ	1	Restriction of Cystic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FV87ZZ	1	Restriction of Cystic Duct, Via Natural or Artificial Opening
+0FV88DZ	1	Restriction of Cystic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FV88ZZ	1	Restriction of Cystic Duct, Via Natural or Artificial Opening Endoscopic
+0FV90CZ	1	Restriction of Common Bile Duct with Extraluminal Device, Open Approach
+0FV90DZ	1	Restriction of Common Bile Duct with Intraluminal Device, Open Approach
+0FV90ZZ	1	Restriction of Common Bile Duct, Open Approach
+0FV93CZ	1	Restriction of Common Bile Duct with Extraluminal Device, Percutaneous Approach
+0FV93DZ	1	Restriction of Common Bile Duct with Intraluminal Device, Percutaneous Approach
+0FV93ZZ	1	Restriction of Common Bile Duct, Percutaneous Approach
+0FV94CZ	1	Restriction of Common Bile Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FV94DZ	1	Restriction of Common Bile Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FV94ZZ	1	Restriction of Common Bile Duct, Percutaneous Endoscopic Approach
+0FV97DZ	1	Restriction of Common Bile Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FV97ZZ	1	Restriction of Common Bile Duct, Via Natural or Artificial Opening
+0FV98DZ	1	Restriction of Common Bile Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FV98ZZ	1	Restriction of Common Bile Duct, Via Natural or Artificial Opening Endoscopic
+0FVC0CZ	1	Restriction of Ampulla of Vater with Extraluminal Device, Open Approach
+0FVC0DZ	1	Restriction of Ampulla of Vater with Intraluminal Device, Open Approach
+0FVC0ZZ	1	Restriction of Ampulla of Vater, Open Approach
+0FVC3CZ	1	Restriction of Ampulla of Vater with Extraluminal Device, Percutaneous Approach
+0FVC3DZ	1	Restriction of Ampulla of Vater with Intraluminal Device, Percutaneous Approach
+0FVC3ZZ	1	Restriction of Ampulla of Vater, Percutaneous Approach
+0FVC4CZ	1	Restriction of Ampulla of Vater with Extraluminal Device, Percutaneous Endoscopic Approach
+0FVC4DZ	1	Restriction of Ampulla of Vater with Intraluminal Device, Percutaneous Endoscopic Approach
+0FVC4ZZ	1	Restriction of Ampulla of Vater, Percutaneous Endoscopic Approach
+0FVC7DZ	1	Restriction of Ampulla of Vater with Intraluminal Device, Via Natural or Artificial Opening
+0FVC7ZZ	1	Restriction of Ampulla of Vater, Via Natural or Artificial Opening
+0FVC8DZ	1	Restriction of Ampulla of Vater with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FVC8ZZ	1	Restriction of Ampulla of Vater, Via Natural or Artificial Opening Endoscopic
+0FVD0CZ	1	Restriction of Pancreatic Duct with Extraluminal Device, Open Approach
+0FVD0DZ	1	Restriction of Pancreatic Duct with Intraluminal Device, Open Approach
+0FVD0ZZ	1	Restriction of Pancreatic Duct, Open Approach
+0FVD3CZ	1	Restriction of Pancreatic Duct with Extraluminal Device, Percutaneous Approach
+0FVD3DZ	1	Restriction of Pancreatic Duct with Intraluminal Device, Percutaneous Approach
+0FVD3ZZ	1	Restriction of Pancreatic Duct, Percutaneous Approach
+0FVD4CZ	1	Restriction of Pancreatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FVD4DZ	1	Restriction of Pancreatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FVD4ZZ	1	Restriction of Pancreatic Duct, Percutaneous Endoscopic Approach
+0FVD7DZ	1	Restriction of Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FVD7ZZ	1	Restriction of Pancreatic Duct, Via Natural or Artificial Opening
+0FVD8DZ	1	Restriction of Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FVD8ZZ	1	Restriction of Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FVF0CZ	1	Restriction of Accessory Pancreatic Duct with Extraluminal Device, Open Approach
+0FVF0DZ	1	Restriction of Accessory Pancreatic Duct with Intraluminal Device, Open Approach
+0FVF0ZZ	1	Restriction of Accessory Pancreatic Duct, Open Approach
+0FVF3CZ	1	Restriction of Accessory Pancreatic Duct with Extraluminal Device, Percutaneous Approach
+0FVF3DZ	1	Restriction of Accessory Pancreatic Duct with Intraluminal Device, Percutaneous Approach
+0FVF3ZZ	1	Restriction of Accessory Pancreatic Duct, Percutaneous Approach
+0FVF4CZ	1	Restriction of Accessory Pancreatic Duct with Extraluminal Device, Percutaneous Endoscopic Approach
+0FVF4DZ	1	Restriction of Accessory Pancreatic Duct with Intraluminal Device, Percutaneous Endoscopic Approach
+0FVF4ZZ	1	Restriction of Accessory Pancreatic Duct, Percutaneous Endoscopic Approach
+0FVF7DZ	1	Restriction of Accessory Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening
+0FVF7ZZ	1	Restriction of Accessory Pancreatic Duct, Via Natural or Artificial Opening
+0FVF8DZ	1	Restriction of Accessory Pancreatic Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+0FVF8ZZ	1	Restriction of Accessory Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FW	0	Hepatobiliary System and Pancreas, Revision
+0FW000Z	1	Revision of Drainage Device in Liver, Open Approach
+0FW002Z	1	Revision of Monitoring Device in Liver, Open Approach
+0FW003Z	1	Revision of Infusion Device in Liver, Open Approach
+0FW00YZ	1	Revision of Other Device in Liver, Open Approach
+0FW030Z	1	Revision of Drainage Device in Liver, Percutaneous Approach
+0FW032Z	1	Revision of Monitoring Device in Liver, Percutaneous Approach
+0FW033Z	1	Revision of Infusion Device in Liver, Percutaneous Approach
+0FW03YZ	1	Revision of Other Device in Liver, Percutaneous Approach
+0FW040Z	1	Revision of Drainage Device in Liver, Percutaneous Endoscopic Approach
+0FW042Z	1	Revision of Monitoring Device in Liver, Percutaneous Endoscopic Approach
+0FW043Z	1	Revision of Infusion Device in Liver, Percutaneous Endoscopic Approach
+0FW04YZ	1	Revision of Other Device in Liver, Percutaneous Endoscopic Approach
+0FW0X0Z	1	Revision of Drainage Device in Liver, External Approach
+0FW0X2Z	1	Revision of Monitoring Device in Liver, External Approach
+0FW0X3Z	1	Revision of Infusion Device in Liver, External Approach
+0FW400Z	1	Revision of Drainage Device in Gallbladder, Open Approach
+0FW402Z	1	Revision of Monitoring Device in Gallbladder, Open Approach
+0FW403Z	1	Revision of Infusion Device in Gallbladder, Open Approach
+0FW40DZ	1	Revision of Intraluminal Device in Gallbladder, Open Approach
+0FW40YZ	1	Revision of Other Device in Gallbladder, Open Approach
+0FW430Z	1	Revision of Drainage Device in Gallbladder, Percutaneous Approach
+0FW432Z	1	Revision of Monitoring Device in Gallbladder, Percutaneous Approach
+0FW433Z	1	Revision of Infusion Device in Gallbladder, Percutaneous Approach
+0FW43DZ	1	Revision of Intraluminal Device in Gallbladder, Percutaneous Approach
+0FW43YZ	1	Revision of Other Device in Gallbladder, Percutaneous Approach
+0FW440Z	1	Revision of Drainage Device in Gallbladder, Percutaneous Endoscopic Approach
+0FW442Z	1	Revision of Monitoring Device in Gallbladder, Percutaneous Endoscopic Approach
+0FW443Z	1	Revision of Infusion Device in Gallbladder, Percutaneous Endoscopic Approach
+0FW44DZ	1	Revision of Intraluminal Device in Gallbladder, Percutaneous Endoscopic Approach
+0FW44YZ	1	Revision of Other Device in Gallbladder, Percutaneous Endoscopic Approach
+0FW480Z	1	Revision of Drainage Device in Gallbladder, Via Natural or Artificial Opening Endoscopic
+0FW4X0Z	1	Revision of Drainage Device in Gallbladder, External Approach
+0FW4X2Z	1	Revision of Monitoring Device in Gallbladder, External Approach
+0FW4X3Z	1	Revision of Infusion Device in Gallbladder, External Approach
+0FW4XDZ	1	Revision of Intraluminal Device in Gallbladder, External Approach
+0FWB00Z	1	Revision of Drainage Device in Hepatobiliary Duct, Open Approach
+0FWB02Z	1	Revision of Monitoring Device in Hepatobiliary Duct, Open Approach
+0FWB03Z	1	Revision of Infusion Device in Hepatobiliary Duct, Open Approach
+0FWB07Z	1	Revision of Autologous Tissue Substitute in Hepatobiliary Duct, Open Approach
+0FWB0CZ	1	Revision of Extraluminal Device in Hepatobiliary Duct, Open Approach
+0FWB0DZ	1	Revision of Intraluminal Device in Hepatobiliary Duct, Open Approach
+0FWB0JZ	1	Revision of Synthetic Substitute in Hepatobiliary Duct, Open Approach
+0FWB0KZ	1	Revision of Nonautologous Tissue Substitute in Hepatobiliary Duct, Open Approach
+0FWB0YZ	1	Revision of Other Device in Hepatobiliary Duct, Open Approach
+0FWB30Z	1	Revision of Drainage Device in Hepatobiliary Duct, Percutaneous Approach
+0FWB32Z	1	Revision of Monitoring Device in Hepatobiliary Duct, Percutaneous Approach
+0FWB33Z	1	Revision of Infusion Device in Hepatobiliary Duct, Percutaneous Approach
+0FWB37Z	1	Revision of Autologous Tissue Substitute in Hepatobiliary Duct, Percutaneous Approach
+0FWB3CZ	1	Revision of Extraluminal Device in Hepatobiliary Duct, Percutaneous Approach
+0FWB3DZ	1	Revision of Intraluminal Device in Hepatobiliary Duct, Percutaneous Approach
+0FWB3JZ	1	Revision of Synthetic Substitute in Hepatobiliary Duct, Percutaneous Approach
+0FWB3KZ	1	Revision of Nonautologous Tissue Substitute in Hepatobiliary Duct, Percutaneous Approach
+0FWB3YZ	1	Revision of Other Device in Hepatobiliary Duct, Percutaneous Approach
+0FWB40Z	1	Revision of Drainage Device in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB42Z	1	Revision of Monitoring Device in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB43Z	1	Revision of Infusion Device in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB47Z	1	Revision of Autologous Tissue Substitute in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB4CZ	1	Revision of Extraluminal Device in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB4DZ	1	Revision of Intraluminal Device in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB4JZ	1	Revision of Synthetic Substitute in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB4KZ	1	Revision of Nonautologous Tissue Substitute in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB4YZ	1	Revision of Other Device in Hepatobiliary Duct, Percutaneous Endoscopic Approach
+0FWB70Z	1	Revision of Drainage Device in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB72Z	1	Revision of Monitoring Device in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB73Z	1	Revision of Infusion Device in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB77Z	1	Revision of Autologous Tissue Substitute in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB7CZ	1	Revision of Extraluminal Device in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB7DZ	1	Revision of Intraluminal Device in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB7JZ	1	Revision of Synthetic Substitute in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB7KZ	1	Revision of Nonautologous Tissue Substitute in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB7YZ	1	Revision of Other Device in Hepatobiliary Duct, Via Natural or Artificial Opening
+0FWB80Z	1	Revision of Drainage Device in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWB82Z	1	Revision of Monitoring Device in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWB83Z	1	Revision of Infusion Device in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWB87Z	1	Revision of Autologous Tissue Substitute in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWB8CZ	1	Revision of Extraluminal Device in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWB8DZ	1	Revision of Intraluminal Device in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWB8JZ	1	Revision of Synthetic Substitute in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWB8KZ	1	Revision of Nonautologous Tissue Substitute in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWB8YZ	1	Revision of Other Device in Hepatobiliary Duct, Via Natural or Artificial Opening Endoscopic
+0FWBX0Z	1	Revision of Drainage Device in Hepatobiliary Duct, External Approach
+0FWBX2Z	1	Revision of Monitoring Device in Hepatobiliary Duct, External Approach
+0FWBX3Z	1	Revision of Infusion Device in Hepatobiliary Duct, External Approach
+0FWBX7Z	1	Revision of Autologous Tissue Substitute in Hepatobiliary Duct, External Approach
+0FWBXCZ	1	Revision of Extraluminal Device in Hepatobiliary Duct, External Approach
+0FWBXDZ	1	Revision of Intraluminal Device in Hepatobiliary Duct, External Approach
+0FWBXJZ	1	Revision of Synthetic Substitute in Hepatobiliary Duct, External Approach
+0FWBXKZ	1	Revision of Nonautologous Tissue Substitute in Hepatobiliary Duct, External Approach
+0FWD00Z	1	Revision of Drainage Device in Pancreatic Duct, Open Approach
+0FWD02Z	1	Revision of Monitoring Device in Pancreatic Duct, Open Approach
+0FWD03Z	1	Revision of Infusion Device in Pancreatic Duct, Open Approach
+0FWD07Z	1	Revision of Autologous Tissue Substitute in Pancreatic Duct, Open Approach
+0FWD0CZ	1	Revision of Extraluminal Device in Pancreatic Duct, Open Approach
+0FWD0DZ	1	Revision of Intraluminal Device in Pancreatic Duct, Open Approach
+0FWD0JZ	1	Revision of Synthetic Substitute in Pancreatic Duct, Open Approach
+0FWD0KZ	1	Revision of Nonautologous Tissue Substitute in Pancreatic Duct, Open Approach
+0FWD0YZ	1	Revision of Other Device in Pancreatic Duct, Open Approach
+0FWD30Z	1	Revision of Drainage Device in Pancreatic Duct, Percutaneous Approach
+0FWD32Z	1	Revision of Monitoring Device in Pancreatic Duct, Percutaneous Approach
+0FWD33Z	1	Revision of Infusion Device in Pancreatic Duct, Percutaneous Approach
+0FWD37Z	1	Revision of Autologous Tissue Substitute in Pancreatic Duct, Percutaneous Approach
+0FWD3CZ	1	Revision of Extraluminal Device in Pancreatic Duct, Percutaneous Approach
+0FWD3DZ	1	Revision of Intraluminal Device in Pancreatic Duct, Percutaneous Approach
+0FWD3JZ	1	Revision of Synthetic Substitute in Pancreatic Duct, Percutaneous Approach
+0FWD3KZ	1	Revision of Nonautologous Tissue Substitute in Pancreatic Duct, Percutaneous Approach
+0FWD3YZ	1	Revision of Other Device in Pancreatic Duct, Percutaneous Approach
+0FWD40Z	1	Revision of Drainage Device in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD42Z	1	Revision of Monitoring Device in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD43Z	1	Revision of Infusion Device in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD47Z	1	Revision of Autologous Tissue Substitute in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD4CZ	1	Revision of Extraluminal Device in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD4DZ	1	Revision of Intraluminal Device in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD4JZ	1	Revision of Synthetic Substitute in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD4KZ	1	Revision of Nonautologous Tissue Substitute in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD4YZ	1	Revision of Other Device in Pancreatic Duct, Percutaneous Endoscopic Approach
+0FWD70Z	1	Revision of Drainage Device in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD72Z	1	Revision of Monitoring Device in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD73Z	1	Revision of Infusion Device in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD77Z	1	Revision of Autologous Tissue Substitute in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD7CZ	1	Revision of Extraluminal Device in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD7DZ	1	Revision of Intraluminal Device in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD7JZ	1	Revision of Synthetic Substitute in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD7KZ	1	Revision of Nonautologous Tissue Substitute in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD7YZ	1	Revision of Other Device in Pancreatic Duct, Via Natural or Artificial Opening
+0FWD80Z	1	Revision of Drainage Device in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWD82Z	1	Revision of Monitoring Device in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWD83Z	1	Revision of Infusion Device in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWD87Z	1	Revision of Autologous Tissue Substitute in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWD8CZ	1	Revision of Extraluminal Device in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWD8DZ	1	Revision of Intraluminal Device in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWD8JZ	1	Revision of Synthetic Substitute in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWD8KZ	1	Revision of Nonautologous Tissue Substitute in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWD8YZ	1	Revision of Other Device in Pancreatic Duct, Via Natural or Artificial Opening Endoscopic
+0FWDX0Z	1	Revision of Drainage Device in Pancreatic Duct, External Approach
+0FWDX2Z	1	Revision of Monitoring Device in Pancreatic Duct, External Approach
+0FWDX3Z	1	Revision of Infusion Device in Pancreatic Duct, External Approach
+0FWDX7Z	1	Revision of Autologous Tissue Substitute in Pancreatic Duct, External Approach
+0FWDXCZ	1	Revision of Extraluminal Device in Pancreatic Duct, External Approach
+0FWDXDZ	1	Revision of Intraluminal Device in Pancreatic Duct, External Approach
+0FWDXJZ	1	Revision of Synthetic Substitute in Pancreatic Duct, External Approach
+0FWDXKZ	1	Revision of Nonautologous Tissue Substitute in Pancreatic Duct, External Approach
+0FWG00Z	1	Revision of Drainage Device in Pancreas, Open Approach
+0FWG02Z	1	Revision of Monitoring Device in Pancreas, Open Approach
+0FWG03Z	1	Revision of Infusion Device in Pancreas, Open Approach
+0FWG0DZ	1	Revision of Intraluminal Device in Pancreas, Open Approach
+0FWG0YZ	1	Revision of Other Device in Pancreas, Open Approach
+0FWG30Z	1	Revision of Drainage Device in Pancreas, Percutaneous Approach
+0FWG32Z	1	Revision of Monitoring Device in Pancreas, Percutaneous Approach
+0FWG33Z	1	Revision of Infusion Device in Pancreas, Percutaneous Approach
+0FWG3DZ	1	Revision of Intraluminal Device in Pancreas, Percutaneous Approach
+0FWG3YZ	1	Revision of Other Device in Pancreas, Percutaneous Approach
+0FWG40Z	1	Revision of Drainage Device in Pancreas, Percutaneous Endoscopic Approach
+0FWG42Z	1	Revision of Monitoring Device in Pancreas, Percutaneous Endoscopic Approach
+0FWG43Z	1	Revision of Infusion Device in Pancreas, Percutaneous Endoscopic Approach
+0FWG4DZ	1	Revision of Intraluminal Device in Pancreas, Percutaneous Endoscopic Approach
+0FWG4YZ	1	Revision of Other Device in Pancreas, Percutaneous Endoscopic Approach
+0FWG80Z	1	Revision of Drainage Device in Pancreas, Via Natural or Artificial Opening Endoscopic
+0FWGX0Z	1	Revision of Drainage Device in Pancreas, External Approach
+0FWGX2Z	1	Revision of Monitoring Device in Pancreas, External Approach
+0FWGX3Z	1	Revision of Infusion Device in Pancreas, External Approach
+0FWGXDZ	1	Revision of Intraluminal Device in Pancreas, External Approach
+0FY	0	Hepatobiliary System and Pancreas, Transplantation
+0FY00Z0	1	Transplantation of Liver, Allogeneic, Open Approach
+0FY00Z1	1	Transplantation of Liver, Syngeneic, Open Approach
+0FY00Z2	1	Transplantation of Liver, Zooplastic, Open Approach
+0FYG0Z0	1	Transplantation of Pancreas, Allogeneic, Open Approach
+0FYG0Z1	1	Transplantation of Pancreas, Syngeneic, Open Approach
+0FYG0Z2	1	Transplantation of Pancreas, Zooplastic, Open Approach

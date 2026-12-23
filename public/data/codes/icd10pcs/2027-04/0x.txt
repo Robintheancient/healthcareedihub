@@ -1,0 +1,1168 @@
+0X0	0	Anatomical Regions, Upper Extremities, Alteration
+0X0207Z	1	Alteration of Right Shoulder Region with Autologous Tissue Substitute, Open Approach
+0X020JZ	1	Alteration of Right Shoulder Region with Synthetic Substitute, Open Approach
+0X020KZ	1	Alteration of Right Shoulder Region with Nonautologous Tissue Substitute, Open Approach
+0X020ZZ	1	Alteration of Right Shoulder Region, Open Approach
+0X0237Z	1	Alteration of Right Shoulder Region with Autologous Tissue Substitute, Percutaneous Approach
+0X023JZ	1	Alteration of Right Shoulder Region with Synthetic Substitute, Percutaneous Approach
+0X023KZ	1	Alteration of Right Shoulder Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0X023ZZ	1	Alteration of Right Shoulder Region, Percutaneous Approach
+0X0247Z	1	Alteration of Right Shoulder Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X024JZ	1	Alteration of Right Shoulder Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X024KZ	1	Alteration of Right Shoulder Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X024ZZ	1	Alteration of Right Shoulder Region, Percutaneous Endoscopic Approach
+0X0307Z	1	Alteration of Left Shoulder Region with Autologous Tissue Substitute, Open Approach
+0X030JZ	1	Alteration of Left Shoulder Region with Synthetic Substitute, Open Approach
+0X030KZ	1	Alteration of Left Shoulder Region with Nonautologous Tissue Substitute, Open Approach
+0X030ZZ	1	Alteration of Left Shoulder Region, Open Approach
+0X0337Z	1	Alteration of Left Shoulder Region with Autologous Tissue Substitute, Percutaneous Approach
+0X033JZ	1	Alteration of Left Shoulder Region with Synthetic Substitute, Percutaneous Approach
+0X033KZ	1	Alteration of Left Shoulder Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0X033ZZ	1	Alteration of Left Shoulder Region, Percutaneous Approach
+0X0347Z	1	Alteration of Left Shoulder Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X034JZ	1	Alteration of Left Shoulder Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X034KZ	1	Alteration of Left Shoulder Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X034ZZ	1	Alteration of Left Shoulder Region, Percutaneous Endoscopic Approach
+0X0407Z	1	Alteration of Right Axilla with Autologous Tissue Substitute, Open Approach
+0X040JZ	1	Alteration of Right Axilla with Synthetic Substitute, Open Approach
+0X040KZ	1	Alteration of Right Axilla with Nonautologous Tissue Substitute, Open Approach
+0X040ZZ	1	Alteration of Right Axilla, Open Approach
+0X0437Z	1	Alteration of Right Axilla with Autologous Tissue Substitute, Percutaneous Approach
+0X043JZ	1	Alteration of Right Axilla with Synthetic Substitute, Percutaneous Approach
+0X043KZ	1	Alteration of Right Axilla with Nonautologous Tissue Substitute, Percutaneous Approach
+0X043ZZ	1	Alteration of Right Axilla, Percutaneous Approach
+0X0447Z	1	Alteration of Right Axilla with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X044JZ	1	Alteration of Right Axilla with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X044KZ	1	Alteration of Right Axilla with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X044ZZ	1	Alteration of Right Axilla, Percutaneous Endoscopic Approach
+0X0507Z	1	Alteration of Left Axilla with Autologous Tissue Substitute, Open Approach
+0X050JZ	1	Alteration of Left Axilla with Synthetic Substitute, Open Approach
+0X050KZ	1	Alteration of Left Axilla with Nonautologous Tissue Substitute, Open Approach
+0X050ZZ	1	Alteration of Left Axilla, Open Approach
+0X0537Z	1	Alteration of Left Axilla with Autologous Tissue Substitute, Percutaneous Approach
+0X053JZ	1	Alteration of Left Axilla with Synthetic Substitute, Percutaneous Approach
+0X053KZ	1	Alteration of Left Axilla with Nonautologous Tissue Substitute, Percutaneous Approach
+0X053ZZ	1	Alteration of Left Axilla, Percutaneous Approach
+0X0547Z	1	Alteration of Left Axilla with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X054JZ	1	Alteration of Left Axilla with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X054KZ	1	Alteration of Left Axilla with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X054ZZ	1	Alteration of Left Axilla, Percutaneous Endoscopic Approach
+0X0607Z	1	Alteration of Right Upper Extremity with Autologous Tissue Substitute, Open Approach
+0X060JZ	1	Alteration of Right Upper Extremity with Synthetic Substitute, Open Approach
+0X060KZ	1	Alteration of Right Upper Extremity with Nonautologous Tissue Substitute, Open Approach
+0X060ZZ	1	Alteration of Right Upper Extremity, Open Approach
+0X0637Z	1	Alteration of Right Upper Extremity with Autologous Tissue Substitute, Percutaneous Approach
+0X063JZ	1	Alteration of Right Upper Extremity with Synthetic Substitute, Percutaneous Approach
+0X063KZ	1	Alteration of Right Upper Extremity with Nonautologous Tissue Substitute, Percutaneous Approach
+0X063ZZ	1	Alteration of Right Upper Extremity, Percutaneous Approach
+0X0647Z	1	Alteration of Right Upper Extremity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X064JZ	1	Alteration of Right Upper Extremity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X064KZ	1	Alteration of Right Upper Extremity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X064ZZ	1	Alteration of Right Upper Extremity, Percutaneous Endoscopic Approach
+0X0707Z	1	Alteration of Left Upper Extremity with Autologous Tissue Substitute, Open Approach
+0X070JZ	1	Alteration of Left Upper Extremity with Synthetic Substitute, Open Approach
+0X070KZ	1	Alteration of Left Upper Extremity with Nonautologous Tissue Substitute, Open Approach
+0X070ZZ	1	Alteration of Left Upper Extremity, Open Approach
+0X0737Z	1	Alteration of Left Upper Extremity with Autologous Tissue Substitute, Percutaneous Approach
+0X073JZ	1	Alteration of Left Upper Extremity with Synthetic Substitute, Percutaneous Approach
+0X073KZ	1	Alteration of Left Upper Extremity with Nonautologous Tissue Substitute, Percutaneous Approach
+0X073ZZ	1	Alteration of Left Upper Extremity, Percutaneous Approach
+0X0747Z	1	Alteration of Left Upper Extremity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X074JZ	1	Alteration of Left Upper Extremity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X074KZ	1	Alteration of Left Upper Extremity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X074ZZ	1	Alteration of Left Upper Extremity, Percutaneous Endoscopic Approach
+0X0807Z	1	Alteration of Right Upper Arm with Autologous Tissue Substitute, Open Approach
+0X080JZ	1	Alteration of Right Upper Arm with Synthetic Substitute, Open Approach
+0X080KZ	1	Alteration of Right Upper Arm with Nonautologous Tissue Substitute, Open Approach
+0X080ZZ	1	Alteration of Right Upper Arm, Open Approach
+0X0837Z	1	Alteration of Right Upper Arm with Autologous Tissue Substitute, Percutaneous Approach
+0X083JZ	1	Alteration of Right Upper Arm with Synthetic Substitute, Percutaneous Approach
+0X083KZ	1	Alteration of Right Upper Arm with Nonautologous Tissue Substitute, Percutaneous Approach
+0X083ZZ	1	Alteration of Right Upper Arm, Percutaneous Approach
+0X0847Z	1	Alteration of Right Upper Arm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X084JZ	1	Alteration of Right Upper Arm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X084KZ	1	Alteration of Right Upper Arm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X084ZZ	1	Alteration of Right Upper Arm, Percutaneous Endoscopic Approach
+0X0907Z	1	Alteration of Left Upper Arm with Autologous Tissue Substitute, Open Approach
+0X090JZ	1	Alteration of Left Upper Arm with Synthetic Substitute, Open Approach
+0X090KZ	1	Alteration of Left Upper Arm with Nonautologous Tissue Substitute, Open Approach
+0X090ZZ	1	Alteration of Left Upper Arm, Open Approach
+0X0937Z	1	Alteration of Left Upper Arm with Autologous Tissue Substitute, Percutaneous Approach
+0X093JZ	1	Alteration of Left Upper Arm with Synthetic Substitute, Percutaneous Approach
+0X093KZ	1	Alteration of Left Upper Arm with Nonautologous Tissue Substitute, Percutaneous Approach
+0X093ZZ	1	Alteration of Left Upper Arm, Percutaneous Approach
+0X0947Z	1	Alteration of Left Upper Arm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X094JZ	1	Alteration of Left Upper Arm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X094KZ	1	Alteration of Left Upper Arm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X094ZZ	1	Alteration of Left Upper Arm, Percutaneous Endoscopic Approach
+0X0B07Z	1	Alteration of Right Elbow Region with Autologous Tissue Substitute, Open Approach
+0X0B0JZ	1	Alteration of Right Elbow Region with Synthetic Substitute, Open Approach
+0X0B0KZ	1	Alteration of Right Elbow Region with Nonautologous Tissue Substitute, Open Approach
+0X0B0ZZ	1	Alteration of Right Elbow Region, Open Approach
+0X0B37Z	1	Alteration of Right Elbow Region with Autologous Tissue Substitute, Percutaneous Approach
+0X0B3JZ	1	Alteration of Right Elbow Region with Synthetic Substitute, Percutaneous Approach
+0X0B3KZ	1	Alteration of Right Elbow Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0X0B3ZZ	1	Alteration of Right Elbow Region, Percutaneous Approach
+0X0B47Z	1	Alteration of Right Elbow Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0B4JZ	1	Alteration of Right Elbow Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X0B4KZ	1	Alteration of Right Elbow Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0B4ZZ	1	Alteration of Right Elbow Region, Percutaneous Endoscopic Approach
+0X0C07Z	1	Alteration of Left Elbow Region with Autologous Tissue Substitute, Open Approach
+0X0C0JZ	1	Alteration of Left Elbow Region with Synthetic Substitute, Open Approach
+0X0C0KZ	1	Alteration of Left Elbow Region with Nonautologous Tissue Substitute, Open Approach
+0X0C0ZZ	1	Alteration of Left Elbow Region, Open Approach
+0X0C37Z	1	Alteration of Left Elbow Region with Autologous Tissue Substitute, Percutaneous Approach
+0X0C3JZ	1	Alteration of Left Elbow Region with Synthetic Substitute, Percutaneous Approach
+0X0C3KZ	1	Alteration of Left Elbow Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0X0C3ZZ	1	Alteration of Left Elbow Region, Percutaneous Approach
+0X0C47Z	1	Alteration of Left Elbow Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0C4JZ	1	Alteration of Left Elbow Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X0C4KZ	1	Alteration of Left Elbow Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0C4ZZ	1	Alteration of Left Elbow Region, Percutaneous Endoscopic Approach
+0X0D07Z	1	Alteration of Right Lower Arm with Autologous Tissue Substitute, Open Approach
+0X0D0JZ	1	Alteration of Right Lower Arm with Synthetic Substitute, Open Approach
+0X0D0KZ	1	Alteration of Right Lower Arm with Nonautologous Tissue Substitute, Open Approach
+0X0D0ZZ	1	Alteration of Right Lower Arm, Open Approach
+0X0D37Z	1	Alteration of Right Lower Arm with Autologous Tissue Substitute, Percutaneous Approach
+0X0D3JZ	1	Alteration of Right Lower Arm with Synthetic Substitute, Percutaneous Approach
+0X0D3KZ	1	Alteration of Right Lower Arm with Nonautologous Tissue Substitute, Percutaneous Approach
+0X0D3ZZ	1	Alteration of Right Lower Arm, Percutaneous Approach
+0X0D47Z	1	Alteration of Right Lower Arm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0D4JZ	1	Alteration of Right Lower Arm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X0D4KZ	1	Alteration of Right Lower Arm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0D4ZZ	1	Alteration of Right Lower Arm, Percutaneous Endoscopic Approach
+0X0F07Z	1	Alteration of Left Lower Arm with Autologous Tissue Substitute, Open Approach
+0X0F0JZ	1	Alteration of Left Lower Arm with Synthetic Substitute, Open Approach
+0X0F0KZ	1	Alteration of Left Lower Arm with Nonautologous Tissue Substitute, Open Approach
+0X0F0ZZ	1	Alteration of Left Lower Arm, Open Approach
+0X0F37Z	1	Alteration of Left Lower Arm with Autologous Tissue Substitute, Percutaneous Approach
+0X0F3JZ	1	Alteration of Left Lower Arm with Synthetic Substitute, Percutaneous Approach
+0X0F3KZ	1	Alteration of Left Lower Arm with Nonautologous Tissue Substitute, Percutaneous Approach
+0X0F3ZZ	1	Alteration of Left Lower Arm, Percutaneous Approach
+0X0F47Z	1	Alteration of Left Lower Arm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0F4JZ	1	Alteration of Left Lower Arm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X0F4KZ	1	Alteration of Left Lower Arm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0F4ZZ	1	Alteration of Left Lower Arm, Percutaneous Endoscopic Approach
+0X0G07Z	1	Alteration of Right Wrist Region with Autologous Tissue Substitute, Open Approach
+0X0G0JZ	1	Alteration of Right Wrist Region with Synthetic Substitute, Open Approach
+0X0G0KZ	1	Alteration of Right Wrist Region with Nonautologous Tissue Substitute, Open Approach
+0X0G0ZZ	1	Alteration of Right Wrist Region, Open Approach
+0X0G37Z	1	Alteration of Right Wrist Region with Autologous Tissue Substitute, Percutaneous Approach
+0X0G3JZ	1	Alteration of Right Wrist Region with Synthetic Substitute, Percutaneous Approach
+0X0G3KZ	1	Alteration of Right Wrist Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0X0G3ZZ	1	Alteration of Right Wrist Region, Percutaneous Approach
+0X0G47Z	1	Alteration of Right Wrist Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0G4JZ	1	Alteration of Right Wrist Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X0G4KZ	1	Alteration of Right Wrist Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0G4ZZ	1	Alteration of Right Wrist Region, Percutaneous Endoscopic Approach
+0X0H07Z	1	Alteration of Left Wrist Region with Autologous Tissue Substitute, Open Approach
+0X0H0JZ	1	Alteration of Left Wrist Region with Synthetic Substitute, Open Approach
+0X0H0KZ	1	Alteration of Left Wrist Region with Nonautologous Tissue Substitute, Open Approach
+0X0H0ZZ	1	Alteration of Left Wrist Region, Open Approach
+0X0H37Z	1	Alteration of Left Wrist Region with Autologous Tissue Substitute, Percutaneous Approach
+0X0H3JZ	1	Alteration of Left Wrist Region with Synthetic Substitute, Percutaneous Approach
+0X0H3KZ	1	Alteration of Left Wrist Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0X0H3ZZ	1	Alteration of Left Wrist Region, Percutaneous Approach
+0X0H47Z	1	Alteration of Left Wrist Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0H4JZ	1	Alteration of Left Wrist Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0X0H4KZ	1	Alteration of Left Wrist Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0X0H4ZZ	1	Alteration of Left Wrist Region, Percutaneous Endoscopic Approach
+0X2	0	Anatomical Regions, Upper Extremities, Change
+0X26X0Z	1	Change Drainage Device in Right Upper Extremity, External Approach
+0X26XYZ	1	Change Other Device in Right Upper Extremity, External Approach
+0X27X0Z	1	Change Drainage Device in Left Upper Extremity, External Approach
+0X27XYZ	1	Change Other Device in Left Upper Extremity, External Approach
+0X3	0	Anatomical Regions, Upper Extremities, Control
+0X320ZZ	1	Control Bleeding in Right Shoulder Region, Open Approach
+0X323ZZ	1	Control Bleeding in Right Shoulder Region, Percutaneous Approach
+0X324ZZ	1	Control Bleeding in Right Shoulder Region, Percutaneous Endoscopic Approach
+0X330ZZ	1	Control Bleeding in Left Shoulder Region, Open Approach
+0X333ZZ	1	Control Bleeding in Left Shoulder Region, Percutaneous Approach
+0X334ZZ	1	Control Bleeding in Left Shoulder Region, Percutaneous Endoscopic Approach
+0X340ZZ	1	Control Bleeding in Right Axilla, Open Approach
+0X343ZZ	1	Control Bleeding in Right Axilla, Percutaneous Approach
+0X344ZZ	1	Control Bleeding in Right Axilla, Percutaneous Endoscopic Approach
+0X350ZZ	1	Control Bleeding in Left Axilla, Open Approach
+0X353ZZ	1	Control Bleeding in Left Axilla, Percutaneous Approach
+0X354ZZ	1	Control Bleeding in Left Axilla, Percutaneous Endoscopic Approach
+0X360ZZ	1	Control Bleeding in Right Upper Extremity, Open Approach
+0X363ZZ	1	Control Bleeding in Right Upper Extremity, Percutaneous Approach
+0X364ZZ	1	Control Bleeding in Right Upper Extremity, Percutaneous Endoscopic Approach
+0X370ZZ	1	Control Bleeding in Left Upper Extremity, Open Approach
+0X373ZZ	1	Control Bleeding in Left Upper Extremity, Percutaneous Approach
+0X374ZZ	1	Control Bleeding in Left Upper Extremity, Percutaneous Endoscopic Approach
+0X380ZZ	1	Control Bleeding in Right Upper Arm, Open Approach
+0X383ZZ	1	Control Bleeding in Right Upper Arm, Percutaneous Approach
+0X384ZZ	1	Control Bleeding in Right Upper Arm, Percutaneous Endoscopic Approach
+0X390ZZ	1	Control Bleeding in Left Upper Arm, Open Approach
+0X393ZZ	1	Control Bleeding in Left Upper Arm, Percutaneous Approach
+0X394ZZ	1	Control Bleeding in Left Upper Arm, Percutaneous Endoscopic Approach
+0X3B0ZZ	1	Control Bleeding in Right Elbow Region, Open Approach
+0X3B3ZZ	1	Control Bleeding in Right Elbow Region, Percutaneous Approach
+0X3B4ZZ	1	Control Bleeding in Right Elbow Region, Percutaneous Endoscopic Approach
+0X3C0ZZ	1	Control Bleeding in Left Elbow Region, Open Approach
+0X3C3ZZ	1	Control Bleeding in Left Elbow Region, Percutaneous Approach
+0X3C4ZZ	1	Control Bleeding in Left Elbow Region, Percutaneous Endoscopic Approach
+0X3D0ZZ	1	Control Bleeding in Right Lower Arm, Open Approach
+0X3D3ZZ	1	Control Bleeding in Right Lower Arm, Percutaneous Approach
+0X3D4ZZ	1	Control Bleeding in Right Lower Arm, Percutaneous Endoscopic Approach
+0X3F0ZZ	1	Control Bleeding in Left Lower Arm, Open Approach
+0X3F3ZZ	1	Control Bleeding in Left Lower Arm, Percutaneous Approach
+0X3F4ZZ	1	Control Bleeding in Left Lower Arm, Percutaneous Endoscopic Approach
+0X3G0ZZ	1	Control Bleeding in Right Wrist Region, Open Approach
+0X3G3ZZ	1	Control Bleeding in Right Wrist Region, Percutaneous Approach
+0X3G4ZZ	1	Control Bleeding in Right Wrist Region, Percutaneous Endoscopic Approach
+0X3H0ZZ	1	Control Bleeding in Left Wrist Region, Open Approach
+0X3H3ZZ	1	Control Bleeding in Left Wrist Region, Percutaneous Approach
+0X3H4ZZ	1	Control Bleeding in Left Wrist Region, Percutaneous Endoscopic Approach
+0X3J0ZZ	1	Control Bleeding in Right Hand, Open Approach
+0X3J3ZZ	1	Control Bleeding in Right Hand, Percutaneous Approach
+0X3J4ZZ	1	Control Bleeding in Right Hand, Percutaneous Endoscopic Approach
+0X3K0ZZ	1	Control Bleeding in Left Hand, Open Approach
+0X3K3ZZ	1	Control Bleeding in Left Hand, Percutaneous Approach
+0X3K4ZZ	1	Control Bleeding in Left Hand, Percutaneous Endoscopic Approach
+0X6	0	Anatomical Regions, Upper Extremities, Detachment
+0X600ZZ	1	Detachment at Right Forequarter, Open Approach
+0X610ZZ	1	Detachment at Left Forequarter, Open Approach
+0X620ZZ	1	Detachment at Right Shoulder Region, Open Approach
+0X630ZZ	1	Detachment at Left Shoulder Region, Open Approach
+0X680Z1	1	Detachment at Right Upper Arm, High, Open Approach
+0X680Z2	1	Detachment at Right Upper Arm, Mid, Open Approach
+0X680Z3	1	Detachment at Right Upper Arm, Low, Open Approach
+0X690Z1	1	Detachment at Left Upper Arm, High, Open Approach
+0X690Z2	1	Detachment at Left Upper Arm, Mid, Open Approach
+0X690Z3	1	Detachment at Left Upper Arm, Low, Open Approach
+0X6B0ZZ	1	Detachment at Right Elbow Region, Open Approach
+0X6C0ZZ	1	Detachment at Left Elbow Region, Open Approach
+0X6D0Z1	1	Detachment at Right Lower Arm, High, Open Approach
+0X6D0Z2	1	Detachment at Right Lower Arm, Mid, Open Approach
+0X6D0Z3	1	Detachment at Right Lower Arm, Low, Open Approach
+0X6F0Z1	1	Detachment at Left Lower Arm, High, Open Approach
+0X6F0Z2	1	Detachment at Left Lower Arm, Mid, Open Approach
+0X6F0Z3	1	Detachment at Left Lower Arm, Low, Open Approach
+0X6J0Z0	1	Detachment at Right Hand, Complete, Open Approach
+0X6J0Z4	1	Detachment at Right Hand, Complete 1st Ray, Open Approach
+0X6J0Z5	1	Detachment at Right Hand, Complete 2nd Ray, Open Approach
+0X6J0Z6	1	Detachment at Right Hand, Complete 3rd Ray, Open Approach
+0X6J0Z7	1	Detachment at Right Hand, Complete 4th Ray, Open Approach
+0X6J0Z8	1	Detachment at Right Hand, Complete 5th Ray, Open Approach
+0X6J0Z9	1	Detachment at Right Hand, Partial 1st Ray, Open Approach
+0X6J0ZB	1	Detachment at Right Hand, Partial 2nd Ray, Open Approach
+0X6J0ZC	1	Detachment at Right Hand, Partial 3rd Ray, Open Approach
+0X6J0ZD	1	Detachment at Right Hand, Partial 4th Ray, Open Approach
+0X6J0ZF	1	Detachment at Right Hand, Partial 5th Ray, Open Approach
+0X6K0Z0	1	Detachment at Left Hand, Complete, Open Approach
+0X6K0Z4	1	Detachment at Left Hand, Complete 1st Ray, Open Approach
+0X6K0Z5	1	Detachment at Left Hand, Complete 2nd Ray, Open Approach
+0X6K0Z6	1	Detachment at Left Hand, Complete 3rd Ray, Open Approach
+0X6K0Z7	1	Detachment at Left Hand, Complete 4th Ray, Open Approach
+0X6K0Z8	1	Detachment at Left Hand, Complete 5th Ray, Open Approach
+0X6K0Z9	1	Detachment at Left Hand, Partial 1st Ray, Open Approach
+0X6K0ZB	1	Detachment at Left Hand, Partial 2nd Ray, Open Approach
+0X6K0ZC	1	Detachment at Left Hand, Partial 3rd Ray, Open Approach
+0X6K0ZD	1	Detachment at Left Hand, Partial 4th Ray, Open Approach
+0X6K0ZF	1	Detachment at Left Hand, Partial 5th Ray, Open Approach
+0X6L0Z0	1	Detachment at Right Thumb, Complete, Open Approach
+0X6L0Z1	1	Detachment at Right Thumb, High, Open Approach
+0X6L0Z3	1	Detachment at Right Thumb, Low, Open Approach
+0X6M0Z0	1	Detachment at Left Thumb, Complete, Open Approach
+0X6M0Z1	1	Detachment at Left Thumb, High, Open Approach
+0X6M0Z3	1	Detachment at Left Thumb, Low, Open Approach
+0X6N0Z0	1	Detachment at Right Index Finger, Complete, Open Approach
+0X6N0Z1	1	Detachment at Right Index Finger, High, Open Approach
+0X6N0Z2	1	Detachment at Right Index Finger, Mid, Open Approach
+0X6N0Z3	1	Detachment at Right Index Finger, Low, Open Approach
+0X6P0Z0	1	Detachment at Left Index Finger, Complete, Open Approach
+0X6P0Z1	1	Detachment at Left Index Finger, High, Open Approach
+0X6P0Z2	1	Detachment at Left Index Finger, Mid, Open Approach
+0X6P0Z3	1	Detachment at Left Index Finger, Low, Open Approach
+0X6Q0Z0	1	Detachment at Right Middle Finger, Complete, Open Approach
+0X6Q0Z1	1	Detachment at Right Middle Finger, High, Open Approach
+0X6Q0Z2	1	Detachment at Right Middle Finger, Mid, Open Approach
+0X6Q0Z3	1	Detachment at Right Middle Finger, Low, Open Approach
+0X6R0Z0	1	Detachment at Left Middle Finger, Complete, Open Approach
+0X6R0Z1	1	Detachment at Left Middle Finger, High, Open Approach
+0X6R0Z2	1	Detachment at Left Middle Finger, Mid, Open Approach
+0X6R0Z3	1	Detachment at Left Middle Finger, Low, Open Approach
+0X6S0Z0	1	Detachment at Right Ring Finger, Complete, Open Approach
+0X6S0Z1	1	Detachment at Right Ring Finger, High, Open Approach
+0X6S0Z2	1	Detachment at Right Ring Finger, Mid, Open Approach
+0X6S0Z3	1	Detachment at Right Ring Finger, Low, Open Approach
+0X6T0Z0	1	Detachment at Left Ring Finger, Complete, Open Approach
+0X6T0Z1	1	Detachment at Left Ring Finger, High, Open Approach
+0X6T0Z2	1	Detachment at Left Ring Finger, Mid, Open Approach
+0X6T0Z3	1	Detachment at Left Ring Finger, Low, Open Approach
+0X6V0Z0	1	Detachment at Right Little Finger, Complete, Open Approach
+0X6V0Z1	1	Detachment at Right Little Finger, High, Open Approach
+0X6V0Z2	1	Detachment at Right Little Finger, Mid, Open Approach
+0X6V0Z3	1	Detachment at Right Little Finger, Low, Open Approach
+0X6W0Z0	1	Detachment at Left Little Finger, Complete, Open Approach
+0X6W0Z1	1	Detachment at Left Little Finger, High, Open Approach
+0X6W0Z2	1	Detachment at Left Little Finger, Mid, Open Approach
+0X6W0Z3	1	Detachment at Left Little Finger, Low, Open Approach
+0X9	0	Anatomical Regions, Upper Extremities, Drainage
+0X9200Z	1	Drainage of Right Shoulder Region with Drainage Device, Open Approach
+0X920ZX	1	Drainage of Right Shoulder Region, Open Approach, Diagnostic
+0X920ZZ	1	Drainage of Right Shoulder Region, Open Approach
+0X9230Z	1	Drainage of Right Shoulder Region with Drainage Device, Percutaneous Approach
+0X923ZX	1	Drainage of Right Shoulder Region, Percutaneous Approach, Diagnostic
+0X923ZZ	1	Drainage of Right Shoulder Region, Percutaneous Approach
+0X9240Z	1	Drainage of Right Shoulder Region with Drainage Device, Percutaneous Endoscopic Approach
+0X924ZX	1	Drainage of Right Shoulder Region, Percutaneous Endoscopic Approach, Diagnostic
+0X924ZZ	1	Drainage of Right Shoulder Region, Percutaneous Endoscopic Approach
+0X9300Z	1	Drainage of Left Shoulder Region with Drainage Device, Open Approach
+0X930ZX	1	Drainage of Left Shoulder Region, Open Approach, Diagnostic
+0X930ZZ	1	Drainage of Left Shoulder Region, Open Approach
+0X9330Z	1	Drainage of Left Shoulder Region with Drainage Device, Percutaneous Approach
+0X933ZX	1	Drainage of Left Shoulder Region, Percutaneous Approach, Diagnostic
+0X933ZZ	1	Drainage of Left Shoulder Region, Percutaneous Approach
+0X9340Z	1	Drainage of Left Shoulder Region with Drainage Device, Percutaneous Endoscopic Approach
+0X934ZX	1	Drainage of Left Shoulder Region, Percutaneous Endoscopic Approach, Diagnostic
+0X934ZZ	1	Drainage of Left Shoulder Region, Percutaneous Endoscopic Approach
+0X9400Z	1	Drainage of Right Axilla with Drainage Device, Open Approach
+0X940ZX	1	Drainage of Right Axilla, Open Approach, Diagnostic
+0X940ZZ	1	Drainage of Right Axilla, Open Approach
+0X9430Z	1	Drainage of Right Axilla with Drainage Device, Percutaneous Approach
+0X943ZX	1	Drainage of Right Axilla, Percutaneous Approach, Diagnostic
+0X943ZZ	1	Drainage of Right Axilla, Percutaneous Approach
+0X9440Z	1	Drainage of Right Axilla with Drainage Device, Percutaneous Endoscopic Approach
+0X944ZX	1	Drainage of Right Axilla, Percutaneous Endoscopic Approach, Diagnostic
+0X944ZZ	1	Drainage of Right Axilla, Percutaneous Endoscopic Approach
+0X9500Z	1	Drainage of Left Axilla with Drainage Device, Open Approach
+0X950ZX	1	Drainage of Left Axilla, Open Approach, Diagnostic
+0X950ZZ	1	Drainage of Left Axilla, Open Approach
+0X9530Z	1	Drainage of Left Axilla with Drainage Device, Percutaneous Approach
+0X953ZX	1	Drainage of Left Axilla, Percutaneous Approach, Diagnostic
+0X953ZZ	1	Drainage of Left Axilla, Percutaneous Approach
+0X9540Z	1	Drainage of Left Axilla with Drainage Device, Percutaneous Endoscopic Approach
+0X954ZX	1	Drainage of Left Axilla, Percutaneous Endoscopic Approach, Diagnostic
+0X954ZZ	1	Drainage of Left Axilla, Percutaneous Endoscopic Approach
+0X9600Z	1	Drainage of Right Upper Extremity with Drainage Device, Open Approach
+0X960ZX	1	Drainage of Right Upper Extremity, Open Approach, Diagnostic
+0X960ZZ	1	Drainage of Right Upper Extremity, Open Approach
+0X9630Z	1	Drainage of Right Upper Extremity with Drainage Device, Percutaneous Approach
+0X963ZX	1	Drainage of Right Upper Extremity, Percutaneous Approach, Diagnostic
+0X963ZZ	1	Drainage of Right Upper Extremity, Percutaneous Approach
+0X9640Z	1	Drainage of Right Upper Extremity with Drainage Device, Percutaneous Endoscopic Approach
+0X964ZX	1	Drainage of Right Upper Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0X964ZZ	1	Drainage of Right Upper Extremity, Percutaneous Endoscopic Approach
+0X9700Z	1	Drainage of Left Upper Extremity with Drainage Device, Open Approach
+0X970ZX	1	Drainage of Left Upper Extremity, Open Approach, Diagnostic
+0X970ZZ	1	Drainage of Left Upper Extremity, Open Approach
+0X9730Z	1	Drainage of Left Upper Extremity with Drainage Device, Percutaneous Approach
+0X973ZX	1	Drainage of Left Upper Extremity, Percutaneous Approach, Diagnostic
+0X973ZZ	1	Drainage of Left Upper Extremity, Percutaneous Approach
+0X9740Z	1	Drainage of Left Upper Extremity with Drainage Device, Percutaneous Endoscopic Approach
+0X974ZX	1	Drainage of Left Upper Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0X974ZZ	1	Drainage of Left Upper Extremity, Percutaneous Endoscopic Approach
+0X9800Z	1	Drainage of Right Upper Arm with Drainage Device, Open Approach
+0X980ZX	1	Drainage of Right Upper Arm, Open Approach, Diagnostic
+0X980ZZ	1	Drainage of Right Upper Arm, Open Approach
+0X9830Z	1	Drainage of Right Upper Arm with Drainage Device, Percutaneous Approach
+0X983ZX	1	Drainage of Right Upper Arm, Percutaneous Approach, Diagnostic
+0X983ZZ	1	Drainage of Right Upper Arm, Percutaneous Approach
+0X9840Z	1	Drainage of Right Upper Arm with Drainage Device, Percutaneous Endoscopic Approach
+0X984ZX	1	Drainage of Right Upper Arm, Percutaneous Endoscopic Approach, Diagnostic
+0X984ZZ	1	Drainage of Right Upper Arm, Percutaneous Endoscopic Approach
+0X9900Z	1	Drainage of Left Upper Arm with Drainage Device, Open Approach
+0X990ZX	1	Drainage of Left Upper Arm, Open Approach, Diagnostic
+0X990ZZ	1	Drainage of Left Upper Arm, Open Approach
+0X9930Z	1	Drainage of Left Upper Arm with Drainage Device, Percutaneous Approach
+0X993ZX	1	Drainage of Left Upper Arm, Percutaneous Approach, Diagnostic
+0X993ZZ	1	Drainage of Left Upper Arm, Percutaneous Approach
+0X9940Z	1	Drainage of Left Upper Arm with Drainage Device, Percutaneous Endoscopic Approach
+0X994ZX	1	Drainage of Left Upper Arm, Percutaneous Endoscopic Approach, Diagnostic
+0X994ZZ	1	Drainage of Left Upper Arm, Percutaneous Endoscopic Approach
+0X9B00Z	1	Drainage of Right Elbow Region with Drainage Device, Open Approach
+0X9B0ZX	1	Drainage of Right Elbow Region, Open Approach, Diagnostic
+0X9B0ZZ	1	Drainage of Right Elbow Region, Open Approach
+0X9B30Z	1	Drainage of Right Elbow Region with Drainage Device, Percutaneous Approach
+0X9B3ZX	1	Drainage of Right Elbow Region, Percutaneous Approach, Diagnostic
+0X9B3ZZ	1	Drainage of Right Elbow Region, Percutaneous Approach
+0X9B40Z	1	Drainage of Right Elbow Region with Drainage Device, Percutaneous Endoscopic Approach
+0X9B4ZX	1	Drainage of Right Elbow Region, Percutaneous Endoscopic Approach, Diagnostic
+0X9B4ZZ	1	Drainage of Right Elbow Region, Percutaneous Endoscopic Approach
+0X9C00Z	1	Drainage of Left Elbow Region with Drainage Device, Open Approach
+0X9C0ZX	1	Drainage of Left Elbow Region, Open Approach, Diagnostic
+0X9C0ZZ	1	Drainage of Left Elbow Region, Open Approach
+0X9C30Z	1	Drainage of Left Elbow Region with Drainage Device, Percutaneous Approach
+0X9C3ZX	1	Drainage of Left Elbow Region, Percutaneous Approach, Diagnostic
+0X9C3ZZ	1	Drainage of Left Elbow Region, Percutaneous Approach
+0X9C40Z	1	Drainage of Left Elbow Region with Drainage Device, Percutaneous Endoscopic Approach
+0X9C4ZX	1	Drainage of Left Elbow Region, Percutaneous Endoscopic Approach, Diagnostic
+0X9C4ZZ	1	Drainage of Left Elbow Region, Percutaneous Endoscopic Approach
+0X9D00Z	1	Drainage of Right Lower Arm with Drainage Device, Open Approach
+0X9D0ZX	1	Drainage of Right Lower Arm, Open Approach, Diagnostic
+0X9D0ZZ	1	Drainage of Right Lower Arm, Open Approach
+0X9D30Z	1	Drainage of Right Lower Arm with Drainage Device, Percutaneous Approach
+0X9D3ZX	1	Drainage of Right Lower Arm, Percutaneous Approach, Diagnostic
+0X9D3ZZ	1	Drainage of Right Lower Arm, Percutaneous Approach
+0X9D40Z	1	Drainage of Right Lower Arm with Drainage Device, Percutaneous Endoscopic Approach
+0X9D4ZX	1	Drainage of Right Lower Arm, Percutaneous Endoscopic Approach, Diagnostic
+0X9D4ZZ	1	Drainage of Right Lower Arm, Percutaneous Endoscopic Approach
+0X9F00Z	1	Drainage of Left Lower Arm with Drainage Device, Open Approach
+0X9F0ZX	1	Drainage of Left Lower Arm, Open Approach, Diagnostic
+0X9F0ZZ	1	Drainage of Left Lower Arm, Open Approach
+0X9F30Z	1	Drainage of Left Lower Arm with Drainage Device, Percutaneous Approach
+0X9F3ZX	1	Drainage of Left Lower Arm, Percutaneous Approach, Diagnostic
+0X9F3ZZ	1	Drainage of Left Lower Arm, Percutaneous Approach
+0X9F40Z	1	Drainage of Left Lower Arm with Drainage Device, Percutaneous Endoscopic Approach
+0X9F4ZX	1	Drainage of Left Lower Arm, Percutaneous Endoscopic Approach, Diagnostic
+0X9F4ZZ	1	Drainage of Left Lower Arm, Percutaneous Endoscopic Approach
+0X9G00Z	1	Drainage of Right Wrist Region with Drainage Device, Open Approach
+0X9G0ZX	1	Drainage of Right Wrist Region, Open Approach, Diagnostic
+0X9G0ZZ	1	Drainage of Right Wrist Region, Open Approach
+0X9G30Z	1	Drainage of Right Wrist Region with Drainage Device, Percutaneous Approach
+0X9G3ZX	1	Drainage of Right Wrist Region, Percutaneous Approach, Diagnostic
+0X9G3ZZ	1	Drainage of Right Wrist Region, Percutaneous Approach
+0X9G40Z	1	Drainage of Right Wrist Region with Drainage Device, Percutaneous Endoscopic Approach
+0X9G4ZX	1	Drainage of Right Wrist Region, Percutaneous Endoscopic Approach, Diagnostic
+0X9G4ZZ	1	Drainage of Right Wrist Region, Percutaneous Endoscopic Approach
+0X9H00Z	1	Drainage of Left Wrist Region with Drainage Device, Open Approach
+0X9H0ZX	1	Drainage of Left Wrist Region, Open Approach, Diagnostic
+0X9H0ZZ	1	Drainage of Left Wrist Region, Open Approach
+0X9H30Z	1	Drainage of Left Wrist Region with Drainage Device, Percutaneous Approach
+0X9H3ZX	1	Drainage of Left Wrist Region, Percutaneous Approach, Diagnostic
+0X9H3ZZ	1	Drainage of Left Wrist Region, Percutaneous Approach
+0X9H40Z	1	Drainage of Left Wrist Region with Drainage Device, Percutaneous Endoscopic Approach
+0X9H4ZX	1	Drainage of Left Wrist Region, Percutaneous Endoscopic Approach, Diagnostic
+0X9H4ZZ	1	Drainage of Left Wrist Region, Percutaneous Endoscopic Approach
+0X9J00Z	1	Drainage of Right Hand with Drainage Device, Open Approach
+0X9J0ZX	1	Drainage of Right Hand, Open Approach, Diagnostic
+0X9J0ZZ	1	Drainage of Right Hand, Open Approach
+0X9J30Z	1	Drainage of Right Hand with Drainage Device, Percutaneous Approach
+0X9J3ZX	1	Drainage of Right Hand, Percutaneous Approach, Diagnostic
+0X9J3ZZ	1	Drainage of Right Hand, Percutaneous Approach
+0X9J40Z	1	Drainage of Right Hand with Drainage Device, Percutaneous Endoscopic Approach
+0X9J4ZX	1	Drainage of Right Hand, Percutaneous Endoscopic Approach, Diagnostic
+0X9J4ZZ	1	Drainage of Right Hand, Percutaneous Endoscopic Approach
+0X9K00Z	1	Drainage of Left Hand with Drainage Device, Open Approach
+0X9K0ZX	1	Drainage of Left Hand, Open Approach, Diagnostic
+0X9K0ZZ	1	Drainage of Left Hand, Open Approach
+0X9K30Z	1	Drainage of Left Hand with Drainage Device, Percutaneous Approach
+0X9K3ZX	1	Drainage of Left Hand, Percutaneous Approach, Diagnostic
+0X9K3ZZ	1	Drainage of Left Hand, Percutaneous Approach
+0X9K40Z	1	Drainage of Left Hand with Drainage Device, Percutaneous Endoscopic Approach
+0X9K4ZX	1	Drainage of Left Hand, Percutaneous Endoscopic Approach, Diagnostic
+0X9K4ZZ	1	Drainage of Left Hand, Percutaneous Endoscopic Approach
+0XB	0	Anatomical Regions, Upper Extremities, Excision
+0XB20ZX	1	Excision of Right Shoulder Region, Open Approach, Diagnostic
+0XB20ZZ	1	Excision of Right Shoulder Region, Open Approach
+0XB23ZX	1	Excision of Right Shoulder Region, Percutaneous Approach, Diagnostic
+0XB23ZZ	1	Excision of Right Shoulder Region, Percutaneous Approach
+0XB24ZX	1	Excision of Right Shoulder Region, Percutaneous Endoscopic Approach, Diagnostic
+0XB24ZZ	1	Excision of Right Shoulder Region, Percutaneous Endoscopic Approach
+0XB30ZX	1	Excision of Left Shoulder Region, Open Approach, Diagnostic
+0XB30ZZ	1	Excision of Left Shoulder Region, Open Approach
+0XB33ZX	1	Excision of Left Shoulder Region, Percutaneous Approach, Diagnostic
+0XB33ZZ	1	Excision of Left Shoulder Region, Percutaneous Approach
+0XB34ZX	1	Excision of Left Shoulder Region, Percutaneous Endoscopic Approach, Diagnostic
+0XB34ZZ	1	Excision of Left Shoulder Region, Percutaneous Endoscopic Approach
+0XB40ZX	1	Excision of Right Axilla, Open Approach, Diagnostic
+0XB40ZZ	1	Excision of Right Axilla, Open Approach
+0XB43ZX	1	Excision of Right Axilla, Percutaneous Approach, Diagnostic
+0XB43ZZ	1	Excision of Right Axilla, Percutaneous Approach
+0XB44ZX	1	Excision of Right Axilla, Percutaneous Endoscopic Approach, Diagnostic
+0XB44ZZ	1	Excision of Right Axilla, Percutaneous Endoscopic Approach
+0XB50ZX	1	Excision of Left Axilla, Open Approach, Diagnostic
+0XB50ZZ	1	Excision of Left Axilla, Open Approach
+0XB53ZX	1	Excision of Left Axilla, Percutaneous Approach, Diagnostic
+0XB53ZZ	1	Excision of Left Axilla, Percutaneous Approach
+0XB54ZX	1	Excision of Left Axilla, Percutaneous Endoscopic Approach, Diagnostic
+0XB54ZZ	1	Excision of Left Axilla, Percutaneous Endoscopic Approach
+0XB60ZX	1	Excision of Right Upper Extremity, Open Approach, Diagnostic
+0XB60ZZ	1	Excision of Right Upper Extremity, Open Approach
+0XB63ZX	1	Excision of Right Upper Extremity, Percutaneous Approach, Diagnostic
+0XB63ZZ	1	Excision of Right Upper Extremity, Percutaneous Approach
+0XB64ZX	1	Excision of Right Upper Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0XB64ZZ	1	Excision of Right Upper Extremity, Percutaneous Endoscopic Approach
+0XB70ZX	1	Excision of Left Upper Extremity, Open Approach, Diagnostic
+0XB70ZZ	1	Excision of Left Upper Extremity, Open Approach
+0XB73ZX	1	Excision of Left Upper Extremity, Percutaneous Approach, Diagnostic
+0XB73ZZ	1	Excision of Left Upper Extremity, Percutaneous Approach
+0XB74ZX	1	Excision of Left Upper Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0XB74ZZ	1	Excision of Left Upper Extremity, Percutaneous Endoscopic Approach
+0XB80ZX	1	Excision of Right Upper Arm, Open Approach, Diagnostic
+0XB80ZZ	1	Excision of Right Upper Arm, Open Approach
+0XB83ZX	1	Excision of Right Upper Arm, Percutaneous Approach, Diagnostic
+0XB83ZZ	1	Excision of Right Upper Arm, Percutaneous Approach
+0XB84ZX	1	Excision of Right Upper Arm, Percutaneous Endoscopic Approach, Diagnostic
+0XB84ZZ	1	Excision of Right Upper Arm, Percutaneous Endoscopic Approach
+0XB90ZX	1	Excision of Left Upper Arm, Open Approach, Diagnostic
+0XB90ZZ	1	Excision of Left Upper Arm, Open Approach
+0XB93ZX	1	Excision of Left Upper Arm, Percutaneous Approach, Diagnostic
+0XB93ZZ	1	Excision of Left Upper Arm, Percutaneous Approach
+0XB94ZX	1	Excision of Left Upper Arm, Percutaneous Endoscopic Approach, Diagnostic
+0XB94ZZ	1	Excision of Left Upper Arm, Percutaneous Endoscopic Approach
+0XBB0ZX	1	Excision of Right Elbow Region, Open Approach, Diagnostic
+0XBB0ZZ	1	Excision of Right Elbow Region, Open Approach
+0XBB3ZX	1	Excision of Right Elbow Region, Percutaneous Approach, Diagnostic
+0XBB3ZZ	1	Excision of Right Elbow Region, Percutaneous Approach
+0XBB4ZX	1	Excision of Right Elbow Region, Percutaneous Endoscopic Approach, Diagnostic
+0XBB4ZZ	1	Excision of Right Elbow Region, Percutaneous Endoscopic Approach
+0XBC0ZX	1	Excision of Left Elbow Region, Open Approach, Diagnostic
+0XBC0ZZ	1	Excision of Left Elbow Region, Open Approach
+0XBC3ZX	1	Excision of Left Elbow Region, Percutaneous Approach, Diagnostic
+0XBC3ZZ	1	Excision of Left Elbow Region, Percutaneous Approach
+0XBC4ZX	1	Excision of Left Elbow Region, Percutaneous Endoscopic Approach, Diagnostic
+0XBC4ZZ	1	Excision of Left Elbow Region, Percutaneous Endoscopic Approach
+0XBD0ZX	1	Excision of Right Lower Arm, Open Approach, Diagnostic
+0XBD0ZZ	1	Excision of Right Lower Arm, Open Approach
+0XBD3ZX	1	Excision of Right Lower Arm, Percutaneous Approach, Diagnostic
+0XBD3ZZ	1	Excision of Right Lower Arm, Percutaneous Approach
+0XBD4ZX	1	Excision of Right Lower Arm, Percutaneous Endoscopic Approach, Diagnostic
+0XBD4ZZ	1	Excision of Right Lower Arm, Percutaneous Endoscopic Approach
+0XBF0ZX	1	Excision of Left Lower Arm, Open Approach, Diagnostic
+0XBF0ZZ	1	Excision of Left Lower Arm, Open Approach
+0XBF3ZX	1	Excision of Left Lower Arm, Percutaneous Approach, Diagnostic
+0XBF3ZZ	1	Excision of Left Lower Arm, Percutaneous Approach
+0XBF4ZX	1	Excision of Left Lower Arm, Percutaneous Endoscopic Approach, Diagnostic
+0XBF4ZZ	1	Excision of Left Lower Arm, Percutaneous Endoscopic Approach
+0XBG0ZX	1	Excision of Right Wrist Region, Open Approach, Diagnostic
+0XBG0ZZ	1	Excision of Right Wrist Region, Open Approach
+0XBG3ZX	1	Excision of Right Wrist Region, Percutaneous Approach, Diagnostic
+0XBG3ZZ	1	Excision of Right Wrist Region, Percutaneous Approach
+0XBG4ZX	1	Excision of Right Wrist Region, Percutaneous Endoscopic Approach, Diagnostic
+0XBG4ZZ	1	Excision of Right Wrist Region, Percutaneous Endoscopic Approach
+0XBH0ZX	1	Excision of Left Wrist Region, Open Approach, Diagnostic
+0XBH0ZZ	1	Excision of Left Wrist Region, Open Approach
+0XBH3ZX	1	Excision of Left Wrist Region, Percutaneous Approach, Diagnostic
+0XBH3ZZ	1	Excision of Left Wrist Region, Percutaneous Approach
+0XBH4ZX	1	Excision of Left Wrist Region, Percutaneous Endoscopic Approach, Diagnostic
+0XBH4ZZ	1	Excision of Left Wrist Region, Percutaneous Endoscopic Approach
+0XBJ0ZX	1	Excision of Right Hand, Open Approach, Diagnostic
+0XBJ0ZZ	1	Excision of Right Hand, Open Approach
+0XBJ3ZX	1	Excision of Right Hand, Percutaneous Approach, Diagnostic
+0XBJ3ZZ	1	Excision of Right Hand, Percutaneous Approach
+0XBJ4ZX	1	Excision of Right Hand, Percutaneous Endoscopic Approach, Diagnostic
+0XBJ4ZZ	1	Excision of Right Hand, Percutaneous Endoscopic Approach
+0XBK0ZX	1	Excision of Left Hand, Open Approach, Diagnostic
+0XBK0ZZ	1	Excision of Left Hand, Open Approach
+0XBK3ZX	1	Excision of Left Hand, Percutaneous Approach, Diagnostic
+0XBK3ZZ	1	Excision of Left Hand, Percutaneous Approach
+0XBK4ZX	1	Excision of Left Hand, Percutaneous Endoscopic Approach, Diagnostic
+0XBK4ZZ	1	Excision of Left Hand, Percutaneous Endoscopic Approach
+0XH	0	Anatomical Regions, Upper Extremities, Insertion
+0XH201Z	1	Insertion of Radioactive Element into Right Shoulder Region, Open Approach
+0XH203Z	1	Insertion of Infusion Device into Right Shoulder Region, Open Approach
+0XH20YZ	1	Insertion of Other Device into Right Shoulder Region, Open Approach
+0XH231Z	1	Insertion of Radioactive Element into Right Shoulder Region, Percutaneous Approach
+0XH233Z	1	Insertion of Infusion Device into Right Shoulder Region, Percutaneous Approach
+0XH23YZ	1	Insertion of Other Device into Right Shoulder Region, Percutaneous Approach
+0XH241Z	1	Insertion of Radioactive Element into Right Shoulder Region, Percutaneous Endoscopic Approach
+0XH243Z	1	Insertion of Infusion Device into Right Shoulder Region, Percutaneous Endoscopic Approach
+0XH24YZ	1	Insertion of Other Device into Right Shoulder Region, Percutaneous Endoscopic Approach
+0XH301Z	1	Insertion of Radioactive Element into Left Shoulder Region, Open Approach
+0XH303Z	1	Insertion of Infusion Device into Left Shoulder Region, Open Approach
+0XH30YZ	1	Insertion of Other Device into Left Shoulder Region, Open Approach
+0XH331Z	1	Insertion of Radioactive Element into Left Shoulder Region, Percutaneous Approach
+0XH333Z	1	Insertion of Infusion Device into Left Shoulder Region, Percutaneous Approach
+0XH33YZ	1	Insertion of Other Device into Left Shoulder Region, Percutaneous Approach
+0XH341Z	1	Insertion of Radioactive Element into Left Shoulder Region, Percutaneous Endoscopic Approach
+0XH343Z	1	Insertion of Infusion Device into Left Shoulder Region, Percutaneous Endoscopic Approach
+0XH34YZ	1	Insertion of Other Device into Left Shoulder Region, Percutaneous Endoscopic Approach
+0XH401Z	1	Insertion of Radioactive Element into Right Axilla, Open Approach
+0XH403Z	1	Insertion of Infusion Device into Right Axilla, Open Approach
+0XH40YZ	1	Insertion of Other Device into Right Axilla, Open Approach
+0XH431Z	1	Insertion of Radioactive Element into Right Axilla, Percutaneous Approach
+0XH433Z	1	Insertion of Infusion Device into Right Axilla, Percutaneous Approach
+0XH43YZ	1	Insertion of Other Device into Right Axilla, Percutaneous Approach
+0XH441Z	1	Insertion of Radioactive Element into Right Axilla, Percutaneous Endoscopic Approach
+0XH443Z	1	Insertion of Infusion Device into Right Axilla, Percutaneous Endoscopic Approach
+0XH44YZ	1	Insertion of Other Device into Right Axilla, Percutaneous Endoscopic Approach
+0XH501Z	1	Insertion of Radioactive Element into Left Axilla, Open Approach
+0XH503Z	1	Insertion of Infusion Device into Left Axilla, Open Approach
+0XH50YZ	1	Insertion of Other Device into Left Axilla, Open Approach
+0XH531Z	1	Insertion of Radioactive Element into Left Axilla, Percutaneous Approach
+0XH533Z	1	Insertion of Infusion Device into Left Axilla, Percutaneous Approach
+0XH53YZ	1	Insertion of Other Device into Left Axilla, Percutaneous Approach
+0XH541Z	1	Insertion of Radioactive Element into Left Axilla, Percutaneous Endoscopic Approach
+0XH543Z	1	Insertion of Infusion Device into Left Axilla, Percutaneous Endoscopic Approach
+0XH54YZ	1	Insertion of Other Device into Left Axilla, Percutaneous Endoscopic Approach
+0XH601Z	1	Insertion of Radioactive Element into Right Upper Extremity, Open Approach
+0XH603Z	1	Insertion of Infusion Device into Right Upper Extremity, Open Approach
+0XH60YZ	1	Insertion of Other Device into Right Upper Extremity, Open Approach
+0XH631Z	1	Insertion of Radioactive Element into Right Upper Extremity, Percutaneous Approach
+0XH633Z	1	Insertion of Infusion Device into Right Upper Extremity, Percutaneous Approach
+0XH63YZ	1	Insertion of Other Device into Right Upper Extremity, Percutaneous Approach
+0XH641Z	1	Insertion of Radioactive Element into Right Upper Extremity, Percutaneous Endoscopic Approach
+0XH643Z	1	Insertion of Infusion Device into Right Upper Extremity, Percutaneous Endoscopic Approach
+0XH64YZ	1	Insertion of Other Device into Right Upper Extremity, Percutaneous Endoscopic Approach
+0XH701Z	1	Insertion of Radioactive Element into Left Upper Extremity, Open Approach
+0XH703Z	1	Insertion of Infusion Device into Left Upper Extremity, Open Approach
+0XH70YZ	1	Insertion of Other Device into Left Upper Extremity, Open Approach
+0XH731Z	1	Insertion of Radioactive Element into Left Upper Extremity, Percutaneous Approach
+0XH733Z	1	Insertion of Infusion Device into Left Upper Extremity, Percutaneous Approach
+0XH73YZ	1	Insertion of Other Device into Left Upper Extremity, Percutaneous Approach
+0XH741Z	1	Insertion of Radioactive Element into Left Upper Extremity, Percutaneous Endoscopic Approach
+0XH743Z	1	Insertion of Infusion Device into Left Upper Extremity, Percutaneous Endoscopic Approach
+0XH74YZ	1	Insertion of Other Device into Left Upper Extremity, Percutaneous Endoscopic Approach
+0XH801Z	1	Insertion of Radioactive Element into Right Upper Arm, Open Approach
+0XH803Z	1	Insertion of Infusion Device into Right Upper Arm, Open Approach
+0XH80YZ	1	Insertion of Other Device into Right Upper Arm, Open Approach
+0XH831Z	1	Insertion of Radioactive Element into Right Upper Arm, Percutaneous Approach
+0XH833Z	1	Insertion of Infusion Device into Right Upper Arm, Percutaneous Approach
+0XH83YZ	1	Insertion of Other Device into Right Upper Arm, Percutaneous Approach
+0XH841Z	1	Insertion of Radioactive Element into Right Upper Arm, Percutaneous Endoscopic Approach
+0XH843Z	1	Insertion of Infusion Device into Right Upper Arm, Percutaneous Endoscopic Approach
+0XH84YZ	1	Insertion of Other Device into Right Upper Arm, Percutaneous Endoscopic Approach
+0XH901Z	1	Insertion of Radioactive Element into Left Upper Arm, Open Approach
+0XH903Z	1	Insertion of Infusion Device into Left Upper Arm, Open Approach
+0XH90YZ	1	Insertion of Other Device into Left Upper Arm, Open Approach
+0XH931Z	1	Insertion of Radioactive Element into Left Upper Arm, Percutaneous Approach
+0XH933Z	1	Insertion of Infusion Device into Left Upper Arm, Percutaneous Approach
+0XH93YZ	1	Insertion of Other Device into Left Upper Arm, Percutaneous Approach
+0XH941Z	1	Insertion of Radioactive Element into Left Upper Arm, Percutaneous Endoscopic Approach
+0XH943Z	1	Insertion of Infusion Device into Left Upper Arm, Percutaneous Endoscopic Approach
+0XH94YZ	1	Insertion of Other Device into Left Upper Arm, Percutaneous Endoscopic Approach
+0XHB01Z	1	Insertion of Radioactive Element into Right Elbow Region, Open Approach
+0XHB03Z	1	Insertion of Infusion Device into Right Elbow Region, Open Approach
+0XHB0YZ	1	Insertion of Other Device into Right Elbow Region, Open Approach
+0XHB31Z	1	Insertion of Radioactive Element into Right Elbow Region, Percutaneous Approach
+0XHB33Z	1	Insertion of Infusion Device into Right Elbow Region, Percutaneous Approach
+0XHB3YZ	1	Insertion of Other Device into Right Elbow Region, Percutaneous Approach
+0XHB41Z	1	Insertion of Radioactive Element into Right Elbow Region, Percutaneous Endoscopic Approach
+0XHB43Z	1	Insertion of Infusion Device into Right Elbow Region, Percutaneous Endoscopic Approach
+0XHB4YZ	1	Insertion of Other Device into Right Elbow Region, Percutaneous Endoscopic Approach
+0XHC01Z	1	Insertion of Radioactive Element into Left Elbow Region, Open Approach
+0XHC03Z	1	Insertion of Infusion Device into Left Elbow Region, Open Approach
+0XHC0YZ	1	Insertion of Other Device into Left Elbow Region, Open Approach
+0XHC31Z	1	Insertion of Radioactive Element into Left Elbow Region, Percutaneous Approach
+0XHC33Z	1	Insertion of Infusion Device into Left Elbow Region, Percutaneous Approach
+0XHC3YZ	1	Insertion of Other Device into Left Elbow Region, Percutaneous Approach
+0XHC41Z	1	Insertion of Radioactive Element into Left Elbow Region, Percutaneous Endoscopic Approach
+0XHC43Z	1	Insertion of Infusion Device into Left Elbow Region, Percutaneous Endoscopic Approach
+0XHC4YZ	1	Insertion of Other Device into Left Elbow Region, Percutaneous Endoscopic Approach
+0XHD01Z	1	Insertion of Radioactive Element into Right Lower Arm, Open Approach
+0XHD03Z	1	Insertion of Infusion Device into Right Lower Arm, Open Approach
+0XHD0YZ	1	Insertion of Other Device into Right Lower Arm, Open Approach
+0XHD31Z	1	Insertion of Radioactive Element into Right Lower Arm, Percutaneous Approach
+0XHD33Z	1	Insertion of Infusion Device into Right Lower Arm, Percutaneous Approach
+0XHD3YZ	1	Insertion of Other Device into Right Lower Arm, Percutaneous Approach
+0XHD41Z	1	Insertion of Radioactive Element into Right Lower Arm, Percutaneous Endoscopic Approach
+0XHD43Z	1	Insertion of Infusion Device into Right Lower Arm, Percutaneous Endoscopic Approach
+0XHD4YZ	1	Insertion of Other Device into Right Lower Arm, Percutaneous Endoscopic Approach
+0XHF01Z	1	Insertion of Radioactive Element into Left Lower Arm, Open Approach
+0XHF03Z	1	Insertion of Infusion Device into Left Lower Arm, Open Approach
+0XHF0YZ	1	Insertion of Other Device into Left Lower Arm, Open Approach
+0XHF31Z	1	Insertion of Radioactive Element into Left Lower Arm, Percutaneous Approach
+0XHF33Z	1	Insertion of Infusion Device into Left Lower Arm, Percutaneous Approach
+0XHF3YZ	1	Insertion of Other Device into Left Lower Arm, Percutaneous Approach
+0XHF41Z	1	Insertion of Radioactive Element into Left Lower Arm, Percutaneous Endoscopic Approach
+0XHF43Z	1	Insertion of Infusion Device into Left Lower Arm, Percutaneous Endoscopic Approach
+0XHF4YZ	1	Insertion of Other Device into Left Lower Arm, Percutaneous Endoscopic Approach
+0XHG01Z	1	Insertion of Radioactive Element into Right Wrist Region, Open Approach
+0XHG03Z	1	Insertion of Infusion Device into Right Wrist Region, Open Approach
+0XHG0YZ	1	Insertion of Other Device into Right Wrist Region, Open Approach
+0XHG31Z	1	Insertion of Radioactive Element into Right Wrist Region, Percutaneous Approach
+0XHG33Z	1	Insertion of Infusion Device into Right Wrist Region, Percutaneous Approach
+0XHG3YZ	1	Insertion of Other Device into Right Wrist Region, Percutaneous Approach
+0XHG41Z	1	Insertion of Radioactive Element into Right Wrist Region, Percutaneous Endoscopic Approach
+0XHG43Z	1	Insertion of Infusion Device into Right Wrist Region, Percutaneous Endoscopic Approach
+0XHG4YZ	1	Insertion of Other Device into Right Wrist Region, Percutaneous Endoscopic Approach
+0XHH01Z	1	Insertion of Radioactive Element into Left Wrist Region, Open Approach
+0XHH03Z	1	Insertion of Infusion Device into Left Wrist Region, Open Approach
+0XHH0YZ	1	Insertion of Other Device into Left Wrist Region, Open Approach
+0XHH31Z	1	Insertion of Radioactive Element into Left Wrist Region, Percutaneous Approach
+0XHH33Z	1	Insertion of Infusion Device into Left Wrist Region, Percutaneous Approach
+0XHH3YZ	1	Insertion of Other Device into Left Wrist Region, Percutaneous Approach
+0XHH41Z	1	Insertion of Radioactive Element into Left Wrist Region, Percutaneous Endoscopic Approach
+0XHH43Z	1	Insertion of Infusion Device into Left Wrist Region, Percutaneous Endoscopic Approach
+0XHH4YZ	1	Insertion of Other Device into Left Wrist Region, Percutaneous Endoscopic Approach
+0XHJ01Z	1	Insertion of Radioactive Element into Right Hand, Open Approach
+0XHJ03Z	1	Insertion of Infusion Device into Right Hand, Open Approach
+0XHJ0YZ	1	Insertion of Other Device into Right Hand, Open Approach
+0XHJ31Z	1	Insertion of Radioactive Element into Right Hand, Percutaneous Approach
+0XHJ33Z	1	Insertion of Infusion Device into Right Hand, Percutaneous Approach
+0XHJ3YZ	1	Insertion of Other Device into Right Hand, Percutaneous Approach
+0XHJ41Z	1	Insertion of Radioactive Element into Right Hand, Percutaneous Endoscopic Approach
+0XHJ43Z	1	Insertion of Infusion Device into Right Hand, Percutaneous Endoscopic Approach
+0XHJ4YZ	1	Insertion of Other Device into Right Hand, Percutaneous Endoscopic Approach
+0XHK01Z	1	Insertion of Radioactive Element into Left Hand, Open Approach
+0XHK03Z	1	Insertion of Infusion Device into Left Hand, Open Approach
+0XHK0YZ	1	Insertion of Other Device into Left Hand, Open Approach
+0XHK31Z	1	Insertion of Radioactive Element into Left Hand, Percutaneous Approach
+0XHK33Z	1	Insertion of Infusion Device into Left Hand, Percutaneous Approach
+0XHK3YZ	1	Insertion of Other Device into Left Hand, Percutaneous Approach
+0XHK41Z	1	Insertion of Radioactive Element into Left Hand, Percutaneous Endoscopic Approach
+0XHK43Z	1	Insertion of Infusion Device into Left Hand, Percutaneous Endoscopic Approach
+0XHK4YZ	1	Insertion of Other Device into Left Hand, Percutaneous Endoscopic Approach
+0XJ	0	Anatomical Regions, Upper Extremities, Inspection
+0XJ20ZZ	1	Inspection of Right Shoulder Region, Open Approach
+0XJ23ZZ	1	Inspection of Right Shoulder Region, Percutaneous Approach
+0XJ24ZZ	1	Inspection of Right Shoulder Region, Percutaneous Endoscopic Approach
+0XJ2XZZ	1	Inspection of Right Shoulder Region, External Approach
+0XJ30ZZ	1	Inspection of Left Shoulder Region, Open Approach
+0XJ33ZZ	1	Inspection of Left Shoulder Region, Percutaneous Approach
+0XJ34ZZ	1	Inspection of Left Shoulder Region, Percutaneous Endoscopic Approach
+0XJ3XZZ	1	Inspection of Left Shoulder Region, External Approach
+0XJ40ZZ	1	Inspection of Right Axilla, Open Approach
+0XJ43ZZ	1	Inspection of Right Axilla, Percutaneous Approach
+0XJ44ZZ	1	Inspection of Right Axilla, Percutaneous Endoscopic Approach
+0XJ4XZZ	1	Inspection of Right Axilla, External Approach
+0XJ50ZZ	1	Inspection of Left Axilla, Open Approach
+0XJ53ZZ	1	Inspection of Left Axilla, Percutaneous Approach
+0XJ54ZZ	1	Inspection of Left Axilla, Percutaneous Endoscopic Approach
+0XJ5XZZ	1	Inspection of Left Axilla, External Approach
+0XJ60ZZ	1	Inspection of Right Upper Extremity, Open Approach
+0XJ63ZZ	1	Inspection of Right Upper Extremity, Percutaneous Approach
+0XJ64ZZ	1	Inspection of Right Upper Extremity, Percutaneous Endoscopic Approach
+0XJ6XZZ	1	Inspection of Right Upper Extremity, External Approach
+0XJ70ZZ	1	Inspection of Left Upper Extremity, Open Approach
+0XJ73ZZ	1	Inspection of Left Upper Extremity, Percutaneous Approach
+0XJ74ZZ	1	Inspection of Left Upper Extremity, Percutaneous Endoscopic Approach
+0XJ7XZZ	1	Inspection of Left Upper Extremity, External Approach
+0XJ80ZZ	1	Inspection of Right Upper Arm, Open Approach
+0XJ83ZZ	1	Inspection of Right Upper Arm, Percutaneous Approach
+0XJ84ZZ	1	Inspection of Right Upper Arm, Percutaneous Endoscopic Approach
+0XJ8XZZ	1	Inspection of Right Upper Arm, External Approach
+0XJ90ZZ	1	Inspection of Left Upper Arm, Open Approach
+0XJ93ZZ	1	Inspection of Left Upper Arm, Percutaneous Approach
+0XJ94ZZ	1	Inspection of Left Upper Arm, Percutaneous Endoscopic Approach
+0XJ9XZZ	1	Inspection of Left Upper Arm, External Approach
+0XJB0ZZ	1	Inspection of Right Elbow Region, Open Approach
+0XJB3ZZ	1	Inspection of Right Elbow Region, Percutaneous Approach
+0XJB4ZZ	1	Inspection of Right Elbow Region, Percutaneous Endoscopic Approach
+0XJBXZZ	1	Inspection of Right Elbow Region, External Approach
+0XJC0ZZ	1	Inspection of Left Elbow Region, Open Approach
+0XJC3ZZ	1	Inspection of Left Elbow Region, Percutaneous Approach
+0XJC4ZZ	1	Inspection of Left Elbow Region, Percutaneous Endoscopic Approach
+0XJCXZZ	1	Inspection of Left Elbow Region, External Approach
+0XJD0ZZ	1	Inspection of Right Lower Arm, Open Approach
+0XJD3ZZ	1	Inspection of Right Lower Arm, Percutaneous Approach
+0XJD4ZZ	1	Inspection of Right Lower Arm, Percutaneous Endoscopic Approach
+0XJDXZZ	1	Inspection of Right Lower Arm, External Approach
+0XJF0ZZ	1	Inspection of Left Lower Arm, Open Approach
+0XJF3ZZ	1	Inspection of Left Lower Arm, Percutaneous Approach
+0XJF4ZZ	1	Inspection of Left Lower Arm, Percutaneous Endoscopic Approach
+0XJFXZZ	1	Inspection of Left Lower Arm, External Approach
+0XJG0ZZ	1	Inspection of Right Wrist Region, Open Approach
+0XJG3ZZ	1	Inspection of Right Wrist Region, Percutaneous Approach
+0XJG4ZZ	1	Inspection of Right Wrist Region, Percutaneous Endoscopic Approach
+0XJGXZZ	1	Inspection of Right Wrist Region, External Approach
+0XJH0ZZ	1	Inspection of Left Wrist Region, Open Approach
+0XJH3ZZ	1	Inspection of Left Wrist Region, Percutaneous Approach
+0XJH4ZZ	1	Inspection of Left Wrist Region, Percutaneous Endoscopic Approach
+0XJHXZZ	1	Inspection of Left Wrist Region, External Approach
+0XJJ0ZZ	1	Inspection of Right Hand, Open Approach
+0XJJ3ZZ	1	Inspection of Right Hand, Percutaneous Approach
+0XJJ4ZZ	1	Inspection of Right Hand, Percutaneous Endoscopic Approach
+0XJJXZZ	1	Inspection of Right Hand, External Approach
+0XJK0ZZ	1	Inspection of Left Hand, Open Approach
+0XJK3ZZ	1	Inspection of Left Hand, Percutaneous Approach
+0XJK4ZZ	1	Inspection of Left Hand, Percutaneous Endoscopic Approach
+0XJKXZZ	1	Inspection of Left Hand, External Approach
+0XM	0	Anatomical Regions, Upper Extremities, Reattachment
+0XM00ZZ	1	Reattachment of Right Forequarter, Open Approach
+0XM10ZZ	1	Reattachment of Left Forequarter, Open Approach
+0XM20ZZ	1	Reattachment of Right Shoulder Region, Open Approach
+0XM30ZZ	1	Reattachment of Left Shoulder Region, Open Approach
+0XM40ZZ	1	Reattachment of Right Axilla, Open Approach
+0XM50ZZ	1	Reattachment of Left Axilla, Open Approach
+0XM60ZZ	1	Reattachment of Right Upper Extremity, Open Approach
+0XM70ZZ	1	Reattachment of Left Upper Extremity, Open Approach
+0XM80ZZ	1	Reattachment of Right Upper Arm, Open Approach
+0XM90ZZ	1	Reattachment of Left Upper Arm, Open Approach
+0XMB0ZZ	1	Reattachment of Right Elbow Region, Open Approach
+0XMC0ZZ	1	Reattachment of Left Elbow Region, Open Approach
+0XMD0ZZ	1	Reattachment of Right Lower Arm, Open Approach
+0XMF0ZZ	1	Reattachment of Left Lower Arm, Open Approach
+0XMG0ZZ	1	Reattachment of Right Wrist Region, Open Approach
+0XMH0ZZ	1	Reattachment of Left Wrist Region, Open Approach
+0XMJ0ZZ	1	Reattachment of Right Hand, Open Approach
+0XMK0ZZ	1	Reattachment of Left Hand, Open Approach
+0XML0ZZ	1	Reattachment of Right Thumb, Open Approach
+0XMM0ZZ	1	Reattachment of Left Thumb, Open Approach
+0XMN0ZZ	1	Reattachment of Right Index Finger, Open Approach
+0XMP0ZZ	1	Reattachment of Left Index Finger, Open Approach
+0XMQ0ZZ	1	Reattachment of Right Middle Finger, Open Approach
+0XMR0ZZ	1	Reattachment of Left Middle Finger, Open Approach
+0XMS0ZZ	1	Reattachment of Right Ring Finger, Open Approach
+0XMT0ZZ	1	Reattachment of Left Ring Finger, Open Approach
+0XMV0ZZ	1	Reattachment of Right Little Finger, Open Approach
+0XMW0ZZ	1	Reattachment of Left Little Finger, Open Approach
+0XP	0	Anatomical Regions, Upper Extremities, Removal
+0XP600Z	1	Removal of Drainage Device from Right Upper Extremity, Open Approach
+0XP601Z	1	Removal of Radioactive Element from Right Upper Extremity, Open Approach
+0XP603Z	1	Removal of Infusion Device from Right Upper Extremity, Open Approach
+0XP607Z	1	Removal of Autologous Tissue Substitute from Right Upper Extremity, Open Approach
+0XP60JZ	1	Removal of Synthetic Substitute from Right Upper Extremity, Open Approach
+0XP60KZ	1	Removal of Nonautologous Tissue Substitute from Right Upper Extremity, Open Approach
+0XP60YZ	1	Removal of Other Device from Right Upper Extremity, Open Approach
+0XP630Z	1	Removal of Drainage Device from Right Upper Extremity, Percutaneous Approach
+0XP631Z	1	Removal of Radioactive Element from Right Upper Extremity, Percutaneous Approach
+0XP633Z	1	Removal of Infusion Device from Right Upper Extremity, Percutaneous Approach
+0XP637Z	1	Removal of Autologous Tissue Substitute from Right Upper Extremity, Percutaneous Approach
+0XP63JZ	1	Removal of Synthetic Substitute from Right Upper Extremity, Percutaneous Approach
+0XP63KZ	1	Removal of Nonautologous Tissue Substitute from Right Upper Extremity, Percutaneous Approach
+0XP63YZ	1	Removal of Other Device from Right Upper Extremity, Percutaneous Approach
+0XP640Z	1	Removal of Drainage Device from Right Upper Extremity, Percutaneous Endoscopic Approach
+0XP641Z	1	Removal of Radioactive Element from Right Upper Extremity, Percutaneous Endoscopic Approach
+0XP643Z	1	Removal of Infusion Device from Right Upper Extremity, Percutaneous Endoscopic Approach
+0XP647Z	1	Removal of Autologous Tissue Substitute from Right Upper Extremity, Percutaneous Endoscopic Approach
+0XP64JZ	1	Removal of Synthetic Substitute from Right Upper Extremity, Percutaneous Endoscopic Approach
+0XP64KZ	1	Removal of Nonautologous Tissue Substitute from Right Upper Extremity, Percutaneous Endoscopic Approach
+0XP64YZ	1	Removal of Other Device from Right Upper Extremity, Percutaneous Endoscopic Approach
+0XP6X0Z	1	Removal of Drainage Device from Right Upper Extremity, External Approach
+0XP6X1Z	1	Removal of Radioactive Element from Right Upper Extremity, External Approach
+0XP6X3Z	1	Removal of Infusion Device from Right Upper Extremity, External Approach
+0XP6X7Z	1	Removal of Autologous Tissue Substitute from Right Upper Extremity, External Approach
+0XP6XJZ	1	Removal of Synthetic Substitute from Right Upper Extremity, External Approach
+0XP6XKZ	1	Removal of Nonautologous Tissue Substitute from Right Upper Extremity, External Approach
+0XP6XYZ	1	Removal of Other Device from Right Upper Extremity, External Approach
+0XP700Z	1	Removal of Drainage Device from Left Upper Extremity, Open Approach
+0XP701Z	1	Removal of Radioactive Element from Left Upper Extremity, Open Approach
+0XP703Z	1	Removal of Infusion Device from Left Upper Extremity, Open Approach
+0XP707Z	1	Removal of Autologous Tissue Substitute from Left Upper Extremity, Open Approach
+0XP70JZ	1	Removal of Synthetic Substitute from Left Upper Extremity, Open Approach
+0XP70KZ	1	Removal of Nonautologous Tissue Substitute from Left Upper Extremity, Open Approach
+0XP70YZ	1	Removal of Other Device from Left Upper Extremity, Open Approach
+0XP730Z	1	Removal of Drainage Device from Left Upper Extremity, Percutaneous Approach
+0XP731Z	1	Removal of Radioactive Element from Left Upper Extremity, Percutaneous Approach
+0XP733Z	1	Removal of Infusion Device from Left Upper Extremity, Percutaneous Approach
+0XP737Z	1	Removal of Autologous Tissue Substitute from Left Upper Extremity, Percutaneous Approach
+0XP73JZ	1	Removal of Synthetic Substitute from Left Upper Extremity, Percutaneous Approach
+0XP73KZ	1	Removal of Nonautologous Tissue Substitute from Left Upper Extremity, Percutaneous Approach
+0XP73YZ	1	Removal of Other Device from Left Upper Extremity, Percutaneous Approach
+0XP740Z	1	Removal of Drainage Device from Left Upper Extremity, Percutaneous Endoscopic Approach
+0XP741Z	1	Removal of Radioactive Element from Left Upper Extremity, Percutaneous Endoscopic Approach
+0XP743Z	1	Removal of Infusion Device from Left Upper Extremity, Percutaneous Endoscopic Approach
+0XP747Z	1	Removal of Autologous Tissue Substitute from Left Upper Extremity, Percutaneous Endoscopic Approach
+0XP74JZ	1	Removal of Synthetic Substitute from Left Upper Extremity, Percutaneous Endoscopic Approach
+0XP74KZ	1	Removal of Nonautologous Tissue Substitute from Left Upper Extremity, Percutaneous Endoscopic Approach
+0XP74YZ	1	Removal of Other Device from Left Upper Extremity, Percutaneous Endoscopic Approach
+0XP7X0Z	1	Removal of Drainage Device from Left Upper Extremity, External Approach
+0XP7X1Z	1	Removal of Radioactive Element from Left Upper Extremity, External Approach
+0XP7X3Z	1	Removal of Infusion Device from Left Upper Extremity, External Approach
+0XP7X7Z	1	Removal of Autologous Tissue Substitute from Left Upper Extremity, External Approach
+0XP7XJZ	1	Removal of Synthetic Substitute from Left Upper Extremity, External Approach
+0XP7XKZ	1	Removal of Nonautologous Tissue Substitute from Left Upper Extremity, External Approach
+0XP7XYZ	1	Removal of Other Device from Left Upper Extremity, External Approach
+0XQ	0	Anatomical Regions, Upper Extremities, Repair
+0XQ20ZZ	1	Repair Right Shoulder Region, Open Approach
+0XQ23ZZ	1	Repair Right Shoulder Region, Percutaneous Approach
+0XQ24ZZ	1	Repair Right Shoulder Region, Percutaneous Endoscopic Approach
+0XQ2XZZ	1	Repair Right Shoulder Region, External Approach
+0XQ30ZZ	1	Repair Left Shoulder Region, Open Approach
+0XQ33ZZ	1	Repair Left Shoulder Region, Percutaneous Approach
+0XQ34ZZ	1	Repair Left Shoulder Region, Percutaneous Endoscopic Approach
+0XQ3XZZ	1	Repair Left Shoulder Region, External Approach
+0XQ40ZZ	1	Repair Right Axilla, Open Approach
+0XQ43ZZ	1	Repair Right Axilla, Percutaneous Approach
+0XQ44ZZ	1	Repair Right Axilla, Percutaneous Endoscopic Approach
+0XQ4XZZ	1	Repair Right Axilla, External Approach
+0XQ50ZZ	1	Repair Left Axilla, Open Approach
+0XQ53ZZ	1	Repair Left Axilla, Percutaneous Approach
+0XQ54ZZ	1	Repair Left Axilla, Percutaneous Endoscopic Approach
+0XQ5XZZ	1	Repair Left Axilla, External Approach
+0XQ60ZZ	1	Repair Right Upper Extremity, Open Approach
+0XQ63ZZ	1	Repair Right Upper Extremity, Percutaneous Approach
+0XQ64ZZ	1	Repair Right Upper Extremity, Percutaneous Endoscopic Approach
+0XQ6XZZ	1	Repair Right Upper Extremity, External Approach
+0XQ70ZZ	1	Repair Left Upper Extremity, Open Approach
+0XQ73ZZ	1	Repair Left Upper Extremity, Percutaneous Approach
+0XQ74ZZ	1	Repair Left Upper Extremity, Percutaneous Endoscopic Approach
+0XQ7XZZ	1	Repair Left Upper Extremity, External Approach
+0XQ80ZZ	1	Repair Right Upper Arm, Open Approach
+0XQ83ZZ	1	Repair Right Upper Arm, Percutaneous Approach
+0XQ84ZZ	1	Repair Right Upper Arm, Percutaneous Endoscopic Approach
+0XQ8XZZ	1	Repair Right Upper Arm, External Approach
+0XQ90ZZ	1	Repair Left Upper Arm, Open Approach
+0XQ93ZZ	1	Repair Left Upper Arm, Percutaneous Approach
+0XQ94ZZ	1	Repair Left Upper Arm, Percutaneous Endoscopic Approach
+0XQ9XZZ	1	Repair Left Upper Arm, External Approach
+0XQB0ZZ	1	Repair Right Elbow Region, Open Approach
+0XQB3ZZ	1	Repair Right Elbow Region, Percutaneous Approach
+0XQB4ZZ	1	Repair Right Elbow Region, Percutaneous Endoscopic Approach
+0XQBXZZ	1	Repair Right Elbow Region, External Approach
+0XQC0ZZ	1	Repair Left Elbow Region, Open Approach
+0XQC3ZZ	1	Repair Left Elbow Region, Percutaneous Approach
+0XQC4ZZ	1	Repair Left Elbow Region, Percutaneous Endoscopic Approach
+0XQCXZZ	1	Repair Left Elbow Region, External Approach
+0XQD0ZZ	1	Repair Right Lower Arm, Open Approach
+0XQD3ZZ	1	Repair Right Lower Arm, Percutaneous Approach
+0XQD4ZZ	1	Repair Right Lower Arm, Percutaneous Endoscopic Approach
+0XQDXZZ	1	Repair Right Lower Arm, External Approach
+0XQF0ZZ	1	Repair Left Lower Arm, Open Approach
+0XQF3ZZ	1	Repair Left Lower Arm, Percutaneous Approach
+0XQF4ZZ	1	Repair Left Lower Arm, Percutaneous Endoscopic Approach
+0XQFXZZ	1	Repair Left Lower Arm, External Approach
+0XQG0ZZ	1	Repair Right Wrist Region, Open Approach
+0XQG3ZZ	1	Repair Right Wrist Region, Percutaneous Approach
+0XQG4ZZ	1	Repair Right Wrist Region, Percutaneous Endoscopic Approach
+0XQGXZZ	1	Repair Right Wrist Region, External Approach
+0XQH0ZZ	1	Repair Left Wrist Region, Open Approach
+0XQH3ZZ	1	Repair Left Wrist Region, Percutaneous Approach
+0XQH4ZZ	1	Repair Left Wrist Region, Percutaneous Endoscopic Approach
+0XQHXZZ	1	Repair Left Wrist Region, External Approach
+0XQJ0ZZ	1	Repair Right Hand, Open Approach
+0XQJ3ZZ	1	Repair Right Hand, Percutaneous Approach
+0XQJ4ZZ	1	Repair Right Hand, Percutaneous Endoscopic Approach
+0XQJXZZ	1	Repair Right Hand, External Approach
+0XQK0ZZ	1	Repair Left Hand, Open Approach
+0XQK3ZZ	1	Repair Left Hand, Percutaneous Approach
+0XQK4ZZ	1	Repair Left Hand, Percutaneous Endoscopic Approach
+0XQKXZZ	1	Repair Left Hand, External Approach
+0XQL0ZZ	1	Repair Right Thumb, Open Approach
+0XQL3ZZ	1	Repair Right Thumb, Percutaneous Approach
+0XQL4ZZ	1	Repair Right Thumb, Percutaneous Endoscopic Approach
+0XQLXZZ	1	Repair Right Thumb, External Approach
+0XQM0ZZ	1	Repair Left Thumb, Open Approach
+0XQM3ZZ	1	Repair Left Thumb, Percutaneous Approach
+0XQM4ZZ	1	Repair Left Thumb, Percutaneous Endoscopic Approach
+0XQMXZZ	1	Repair Left Thumb, External Approach
+0XQN0ZZ	1	Repair Right Index Finger, Open Approach
+0XQN3ZZ	1	Repair Right Index Finger, Percutaneous Approach
+0XQN4ZZ	1	Repair Right Index Finger, Percutaneous Endoscopic Approach
+0XQNXZZ	1	Repair Right Index Finger, External Approach
+0XQP0ZZ	1	Repair Left Index Finger, Open Approach
+0XQP3ZZ	1	Repair Left Index Finger, Percutaneous Approach
+0XQP4ZZ	1	Repair Left Index Finger, Percutaneous Endoscopic Approach
+0XQPXZZ	1	Repair Left Index Finger, External Approach
+0XQQ0ZZ	1	Repair Right Middle Finger, Open Approach
+0XQQ3ZZ	1	Repair Right Middle Finger, Percutaneous Approach
+0XQQ4ZZ	1	Repair Right Middle Finger, Percutaneous Endoscopic Approach
+0XQQXZZ	1	Repair Right Middle Finger, External Approach
+0XQR0ZZ	1	Repair Left Middle Finger, Open Approach
+0XQR3ZZ	1	Repair Left Middle Finger, Percutaneous Approach
+0XQR4ZZ	1	Repair Left Middle Finger, Percutaneous Endoscopic Approach
+0XQRXZZ	1	Repair Left Middle Finger, External Approach
+0XQS0ZZ	1	Repair Right Ring Finger, Open Approach
+0XQS3ZZ	1	Repair Right Ring Finger, Percutaneous Approach
+0XQS4ZZ	1	Repair Right Ring Finger, Percutaneous Endoscopic Approach
+0XQSXZZ	1	Repair Right Ring Finger, External Approach
+0XQT0ZZ	1	Repair Left Ring Finger, Open Approach
+0XQT3ZZ	1	Repair Left Ring Finger, Percutaneous Approach
+0XQT4ZZ	1	Repair Left Ring Finger, Percutaneous Endoscopic Approach
+0XQTXZZ	1	Repair Left Ring Finger, External Approach
+0XQV0ZZ	1	Repair Right Little Finger, Open Approach
+0XQV3ZZ	1	Repair Right Little Finger, Percutaneous Approach
+0XQV4ZZ	1	Repair Right Little Finger, Percutaneous Endoscopic Approach
+0XQVXZZ	1	Repair Right Little Finger, External Approach
+0XQW0ZZ	1	Repair Left Little Finger, Open Approach
+0XQW3ZZ	1	Repair Left Little Finger, Percutaneous Approach
+0XQW4ZZ	1	Repair Left Little Finger, Percutaneous Endoscopic Approach
+0XQWXZZ	1	Repair Left Little Finger, External Approach
+0XR	0	Anatomical Regions, Upper Extremities, Replacement
+0XRL07N	1	Replacement of Right Thumb with Right Toe, Autologous Tissue Substitute, Open Approach
+0XRL07P	1	Replacement of Right Thumb with Left Toe, Autologous Tissue Substitute, Open Approach
+0XRL47N	1	Replacement of Right Thumb with Right Toe, Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XRL47P	1	Replacement of Right Thumb with Left Toe, Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XRM07N	1	Replacement of Left Thumb with Right Toe, Autologous Tissue Substitute, Open Approach
+0XRM07P	1	Replacement of Left Thumb with Left Toe, Autologous Tissue Substitute, Open Approach
+0XRM47N	1	Replacement of Left Thumb with Right Toe, Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XRM47P	1	Replacement of Left Thumb with Left Toe, Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU	0	Anatomical Regions, Upper Extremities, Supplement
+0XU207Z	1	Supplement Right Shoulder Region with Autologous Tissue Substitute, Open Approach
+0XU20JZ	1	Supplement Right Shoulder Region with Synthetic Substitute, Open Approach
+0XU20KZ	1	Supplement Right Shoulder Region with Nonautologous Tissue Substitute, Open Approach
+0XU247Z	1	Supplement Right Shoulder Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU24JZ	1	Supplement Right Shoulder Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XU24KZ	1	Supplement Right Shoulder Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU307Z	1	Supplement Left Shoulder Region with Autologous Tissue Substitute, Open Approach
+0XU30JZ	1	Supplement Left Shoulder Region with Synthetic Substitute, Open Approach
+0XU30KZ	1	Supplement Left Shoulder Region with Nonautologous Tissue Substitute, Open Approach
+0XU347Z	1	Supplement Left Shoulder Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU34JZ	1	Supplement Left Shoulder Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XU34KZ	1	Supplement Left Shoulder Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU407Z	1	Supplement Right Axilla with Autologous Tissue Substitute, Open Approach
+0XU40JZ	1	Supplement Right Axilla with Synthetic Substitute, Open Approach
+0XU40KZ	1	Supplement Right Axilla with Nonautologous Tissue Substitute, Open Approach
+0XU447Z	1	Supplement Right Axilla with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU44JZ	1	Supplement Right Axilla with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XU44KZ	1	Supplement Right Axilla with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU507Z	1	Supplement Left Axilla with Autologous Tissue Substitute, Open Approach
+0XU50JZ	1	Supplement Left Axilla with Synthetic Substitute, Open Approach
+0XU50KZ	1	Supplement Left Axilla with Nonautologous Tissue Substitute, Open Approach
+0XU547Z	1	Supplement Left Axilla with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU54JZ	1	Supplement Left Axilla with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XU54KZ	1	Supplement Left Axilla with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU607Z	1	Supplement Right Upper Extremity with Autologous Tissue Substitute, Open Approach
+0XU60JZ	1	Supplement Right Upper Extremity with Synthetic Substitute, Open Approach
+0XU60KZ	1	Supplement Right Upper Extremity with Nonautologous Tissue Substitute, Open Approach
+0XU647Z	1	Supplement Right Upper Extremity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU64JZ	1	Supplement Right Upper Extremity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XU64KZ	1	Supplement Right Upper Extremity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU707Z	1	Supplement Left Upper Extremity with Autologous Tissue Substitute, Open Approach
+0XU70JZ	1	Supplement Left Upper Extremity with Synthetic Substitute, Open Approach
+0XU70KZ	1	Supplement Left Upper Extremity with Nonautologous Tissue Substitute, Open Approach
+0XU747Z	1	Supplement Left Upper Extremity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU74JZ	1	Supplement Left Upper Extremity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XU74KZ	1	Supplement Left Upper Extremity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU807Z	1	Supplement Right Upper Arm with Autologous Tissue Substitute, Open Approach
+0XU80JZ	1	Supplement Right Upper Arm with Synthetic Substitute, Open Approach
+0XU80KZ	1	Supplement Right Upper Arm with Nonautologous Tissue Substitute, Open Approach
+0XU847Z	1	Supplement Right Upper Arm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU84JZ	1	Supplement Right Upper Arm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XU84KZ	1	Supplement Right Upper Arm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU907Z	1	Supplement Left Upper Arm with Autologous Tissue Substitute, Open Approach
+0XU90JZ	1	Supplement Left Upper Arm with Synthetic Substitute, Open Approach
+0XU90KZ	1	Supplement Left Upper Arm with Nonautologous Tissue Substitute, Open Approach
+0XU947Z	1	Supplement Left Upper Arm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XU94JZ	1	Supplement Left Upper Arm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XU94KZ	1	Supplement Left Upper Arm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUB07Z	1	Supplement Right Elbow Region with Autologous Tissue Substitute, Open Approach
+0XUB0JZ	1	Supplement Right Elbow Region with Synthetic Substitute, Open Approach
+0XUB0KZ	1	Supplement Right Elbow Region with Nonautologous Tissue Substitute, Open Approach
+0XUB47Z	1	Supplement Right Elbow Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUB4JZ	1	Supplement Right Elbow Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUB4KZ	1	Supplement Right Elbow Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUC07Z	1	Supplement Left Elbow Region with Autologous Tissue Substitute, Open Approach
+0XUC0JZ	1	Supplement Left Elbow Region with Synthetic Substitute, Open Approach
+0XUC0KZ	1	Supplement Left Elbow Region with Nonautologous Tissue Substitute, Open Approach
+0XUC47Z	1	Supplement Left Elbow Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUC4JZ	1	Supplement Left Elbow Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUC4KZ	1	Supplement Left Elbow Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUD07Z	1	Supplement Right Lower Arm with Autologous Tissue Substitute, Open Approach
+0XUD0JZ	1	Supplement Right Lower Arm with Synthetic Substitute, Open Approach
+0XUD0KZ	1	Supplement Right Lower Arm with Nonautologous Tissue Substitute, Open Approach
+0XUD47Z	1	Supplement Right Lower Arm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUD4JZ	1	Supplement Right Lower Arm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUD4KZ	1	Supplement Right Lower Arm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUF07Z	1	Supplement Left Lower Arm with Autologous Tissue Substitute, Open Approach
+0XUF0JZ	1	Supplement Left Lower Arm with Synthetic Substitute, Open Approach
+0XUF0KZ	1	Supplement Left Lower Arm with Nonautologous Tissue Substitute, Open Approach
+0XUF47Z	1	Supplement Left Lower Arm with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUF4JZ	1	Supplement Left Lower Arm with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUF4KZ	1	Supplement Left Lower Arm with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUG07Z	1	Supplement Right Wrist Region with Autologous Tissue Substitute, Open Approach
+0XUG0JZ	1	Supplement Right Wrist Region with Synthetic Substitute, Open Approach
+0XUG0KZ	1	Supplement Right Wrist Region with Nonautologous Tissue Substitute, Open Approach
+0XUG47Z	1	Supplement Right Wrist Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUG4JZ	1	Supplement Right Wrist Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUG4KZ	1	Supplement Right Wrist Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUH07Z	1	Supplement Left Wrist Region with Autologous Tissue Substitute, Open Approach
+0XUH0JZ	1	Supplement Left Wrist Region with Synthetic Substitute, Open Approach
+0XUH0KZ	1	Supplement Left Wrist Region with Nonautologous Tissue Substitute, Open Approach
+0XUH47Z	1	Supplement Left Wrist Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUH4JZ	1	Supplement Left Wrist Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUH4KZ	1	Supplement Left Wrist Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUJ07Z	1	Supplement Right Hand with Autologous Tissue Substitute, Open Approach
+0XUJ0JZ	1	Supplement Right Hand with Synthetic Substitute, Open Approach
+0XUJ0KZ	1	Supplement Right Hand with Nonautologous Tissue Substitute, Open Approach
+0XUJ47Z	1	Supplement Right Hand with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUJ4JZ	1	Supplement Right Hand with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUJ4KZ	1	Supplement Right Hand with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUK07Z	1	Supplement Left Hand with Autologous Tissue Substitute, Open Approach
+0XUK0JZ	1	Supplement Left Hand with Synthetic Substitute, Open Approach
+0XUK0KZ	1	Supplement Left Hand with Nonautologous Tissue Substitute, Open Approach
+0XUK47Z	1	Supplement Left Hand with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUK4JZ	1	Supplement Left Hand with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUK4KZ	1	Supplement Left Hand with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUL07Z	1	Supplement Right Thumb with Autologous Tissue Substitute, Open Approach
+0XUL0JZ	1	Supplement Right Thumb with Synthetic Substitute, Open Approach
+0XUL0KZ	1	Supplement Right Thumb with Nonautologous Tissue Substitute, Open Approach
+0XUL47Z	1	Supplement Right Thumb with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUL4JZ	1	Supplement Right Thumb with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUL4KZ	1	Supplement Right Thumb with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUM07Z	1	Supplement Left Thumb with Autologous Tissue Substitute, Open Approach
+0XUM0JZ	1	Supplement Left Thumb with Synthetic Substitute, Open Approach
+0XUM0KZ	1	Supplement Left Thumb with Nonautologous Tissue Substitute, Open Approach
+0XUM47Z	1	Supplement Left Thumb with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUM4JZ	1	Supplement Left Thumb with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUM4KZ	1	Supplement Left Thumb with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUN07Z	1	Supplement Right Index Finger with Autologous Tissue Substitute, Open Approach
+0XUN0JZ	1	Supplement Right Index Finger with Synthetic Substitute, Open Approach
+0XUN0KZ	1	Supplement Right Index Finger with Nonautologous Tissue Substitute, Open Approach
+0XUN47Z	1	Supplement Right Index Finger with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUN4JZ	1	Supplement Right Index Finger with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUN4KZ	1	Supplement Right Index Finger with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUP07Z	1	Supplement Left Index Finger with Autologous Tissue Substitute, Open Approach
+0XUP0JZ	1	Supplement Left Index Finger with Synthetic Substitute, Open Approach
+0XUP0KZ	1	Supplement Left Index Finger with Nonautologous Tissue Substitute, Open Approach
+0XUP47Z	1	Supplement Left Index Finger with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUP4JZ	1	Supplement Left Index Finger with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUP4KZ	1	Supplement Left Index Finger with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUQ07Z	1	Supplement Right Middle Finger with Autologous Tissue Substitute, Open Approach
+0XUQ0JZ	1	Supplement Right Middle Finger with Synthetic Substitute, Open Approach
+0XUQ0KZ	1	Supplement Right Middle Finger with Nonautologous Tissue Substitute, Open Approach
+0XUQ47Z	1	Supplement Right Middle Finger with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUQ4JZ	1	Supplement Right Middle Finger with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUQ4KZ	1	Supplement Right Middle Finger with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUR07Z	1	Supplement Left Middle Finger with Autologous Tissue Substitute, Open Approach
+0XUR0JZ	1	Supplement Left Middle Finger with Synthetic Substitute, Open Approach
+0XUR0KZ	1	Supplement Left Middle Finger with Nonautologous Tissue Substitute, Open Approach
+0XUR47Z	1	Supplement Left Middle Finger with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUR4JZ	1	Supplement Left Middle Finger with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUR4KZ	1	Supplement Left Middle Finger with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUS07Z	1	Supplement Right Ring Finger with Autologous Tissue Substitute, Open Approach
+0XUS0JZ	1	Supplement Right Ring Finger with Synthetic Substitute, Open Approach
+0XUS0KZ	1	Supplement Right Ring Finger with Nonautologous Tissue Substitute, Open Approach
+0XUS47Z	1	Supplement Right Ring Finger with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUS4JZ	1	Supplement Right Ring Finger with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUS4KZ	1	Supplement Right Ring Finger with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUT07Z	1	Supplement Left Ring Finger with Autologous Tissue Substitute, Open Approach
+0XUT0JZ	1	Supplement Left Ring Finger with Synthetic Substitute, Open Approach
+0XUT0KZ	1	Supplement Left Ring Finger with Nonautologous Tissue Substitute, Open Approach
+0XUT47Z	1	Supplement Left Ring Finger with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUT4JZ	1	Supplement Left Ring Finger with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUT4KZ	1	Supplement Left Ring Finger with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUV07Z	1	Supplement Right Little Finger with Autologous Tissue Substitute, Open Approach
+0XUV0JZ	1	Supplement Right Little Finger with Synthetic Substitute, Open Approach
+0XUV0KZ	1	Supplement Right Little Finger with Nonautologous Tissue Substitute, Open Approach
+0XUV47Z	1	Supplement Right Little Finger with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUV4JZ	1	Supplement Right Little Finger with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUV4KZ	1	Supplement Right Little Finger with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUW07Z	1	Supplement Left Little Finger with Autologous Tissue Substitute, Open Approach
+0XUW0JZ	1	Supplement Left Little Finger with Synthetic Substitute, Open Approach
+0XUW0KZ	1	Supplement Left Little Finger with Nonautologous Tissue Substitute, Open Approach
+0XUW47Z	1	Supplement Left Little Finger with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XUW4JZ	1	Supplement Left Little Finger with Synthetic Substitute, Percutaneous Endoscopic Approach
+0XUW4KZ	1	Supplement Left Little Finger with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0XW	0	Anatomical Regions, Upper Extremities, Revision
+0XW600Z	1	Revision of Drainage Device in Right Upper Extremity, Open Approach
+0XW603Z	1	Revision of Infusion Device in Right Upper Extremity, Open Approach
+0XW607Z	1	Revision of Autologous Tissue Substitute in Right Upper Extremity, Open Approach
+0XW60JZ	1	Revision of Synthetic Substitute in Right Upper Extremity, Open Approach
+0XW60KZ	1	Revision of Nonautologous Tissue Substitute in Right Upper Extremity, Open Approach
+0XW60YZ	1	Revision of Other Device in Right Upper Extremity, Open Approach
+0XW630Z	1	Revision of Drainage Device in Right Upper Extremity, Percutaneous Approach
+0XW633Z	1	Revision of Infusion Device in Right Upper Extremity, Percutaneous Approach
+0XW637Z	1	Revision of Autologous Tissue Substitute in Right Upper Extremity, Percutaneous Approach
+0XW63JZ	1	Revision of Synthetic Substitute in Right Upper Extremity, Percutaneous Approach
+0XW63KZ	1	Revision of Nonautologous Tissue Substitute in Right Upper Extremity, Percutaneous Approach
+0XW63YZ	1	Revision of Other Device in Right Upper Extremity, Percutaneous Approach
+0XW640Z	1	Revision of Drainage Device in Right Upper Extremity, Percutaneous Endoscopic Approach
+0XW643Z	1	Revision of Infusion Device in Right Upper Extremity, Percutaneous Endoscopic Approach
+0XW647Z	1	Revision of Autologous Tissue Substitute in Right Upper Extremity, Percutaneous Endoscopic Approach
+0XW64JZ	1	Revision of Synthetic Substitute in Right Upper Extremity, Percutaneous Endoscopic Approach
+0XW64KZ	1	Revision of Nonautologous Tissue Substitute in Right Upper Extremity, Percutaneous Endoscopic Approach
+0XW64YZ	1	Revision of Other Device in Right Upper Extremity, Percutaneous Endoscopic Approach
+0XW6X0Z	1	Revision of Drainage Device in Right Upper Extremity, External Approach
+0XW6X3Z	1	Revision of Infusion Device in Right Upper Extremity, External Approach
+0XW6X7Z	1	Revision of Autologous Tissue Substitute in Right Upper Extremity, External Approach
+0XW6XJZ	1	Revision of Synthetic Substitute in Right Upper Extremity, External Approach
+0XW6XKZ	1	Revision of Nonautologous Tissue Substitute in Right Upper Extremity, External Approach
+0XW6XYZ	1	Revision of Other Device in Right Upper Extremity, External Approach
+0XW700Z	1	Revision of Drainage Device in Left Upper Extremity, Open Approach
+0XW703Z	1	Revision of Infusion Device in Left Upper Extremity, Open Approach
+0XW707Z	1	Revision of Autologous Tissue Substitute in Left Upper Extremity, Open Approach
+0XW70JZ	1	Revision of Synthetic Substitute in Left Upper Extremity, Open Approach
+0XW70KZ	1	Revision of Nonautologous Tissue Substitute in Left Upper Extremity, Open Approach
+0XW70YZ	1	Revision of Other Device in Left Upper Extremity, Open Approach
+0XW730Z	1	Revision of Drainage Device in Left Upper Extremity, Percutaneous Approach
+0XW733Z	1	Revision of Infusion Device in Left Upper Extremity, Percutaneous Approach
+0XW737Z	1	Revision of Autologous Tissue Substitute in Left Upper Extremity, Percutaneous Approach
+0XW73JZ	1	Revision of Synthetic Substitute in Left Upper Extremity, Percutaneous Approach
+0XW73KZ	1	Revision of Nonautologous Tissue Substitute in Left Upper Extremity, Percutaneous Approach
+0XW73YZ	1	Revision of Other Device in Left Upper Extremity, Percutaneous Approach
+0XW740Z	1	Revision of Drainage Device in Left Upper Extremity, Percutaneous Endoscopic Approach
+0XW743Z	1	Revision of Infusion Device in Left Upper Extremity, Percutaneous Endoscopic Approach
+0XW747Z	1	Revision of Autologous Tissue Substitute in Left Upper Extremity, Percutaneous Endoscopic Approach
+0XW74JZ	1	Revision of Synthetic Substitute in Left Upper Extremity, Percutaneous Endoscopic Approach
+0XW74KZ	1	Revision of Nonautologous Tissue Substitute in Left Upper Extremity, Percutaneous Endoscopic Approach
+0XW74YZ	1	Revision of Other Device in Left Upper Extremity, Percutaneous Endoscopic Approach
+0XW7X0Z	1	Revision of Drainage Device in Left Upper Extremity, External Approach
+0XW7X3Z	1	Revision of Infusion Device in Left Upper Extremity, External Approach
+0XW7X7Z	1	Revision of Autologous Tissue Substitute in Left Upper Extremity, External Approach
+0XW7XJZ	1	Revision of Synthetic Substitute in Left Upper Extremity, External Approach
+0XW7XKZ	1	Revision of Nonautologous Tissue Substitute in Left Upper Extremity, External Approach
+0XW7XYZ	1	Revision of Other Device in Left Upper Extremity, External Approach
+0XX	0	Anatomical Regions, Upper Extremities, Transfer
+0XXN0ZL	1	Transfer Right Index Finger to Right Thumb, Open Approach
+0XXP0ZM	1	Transfer Left Index Finger to Left Thumb, Open Approach
+0XY	0	Anatomical Regions, Upper Extremities, Transplantation
+0XYJ0Z0	1	Transplantation of Right Hand, Allogeneic, Open Approach
+0XYJ0Z1	1	Transplantation of Right Hand, Syngeneic, Open Approach
+0XYK0Z0	1	Transplantation of Left Hand, Allogeneic, Open Approach
+0XYK0Z1	1	Transplantation of Left Hand, Syngeneic, Open Approach

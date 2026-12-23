@@ -1,0 +1,1207 @@
+L00	1	Staphylococcal scalded skin syndrome
+L01	0	Impetigo
+L010	0	Impetigo
+L0100	1	Impetigo, unspecified
+L0101	1	Non-bullous impetigo
+L0102	1	Bockhart's impetigo
+L0103	1	Bullous impetigo
+L0109	1	Other impetigo
+L011	1	Impetiginization of other dermatoses
+L02	0	Cutaneous abscess, furuncle and carbuncle
+L020	0	Cutaneous abscess, furuncle and carbuncle of face
+L0201	1	Cutaneous abscess of face
+L0202	1	Furuncle of face
+L0203	1	Carbuncle of face
+L021	0	Cutaneous abscess, furuncle and carbuncle of neck
+L0211	1	Cutaneous abscess of neck
+L0212	1	Furuncle of neck
+L0213	1	Carbuncle of neck
+L022	0	Cutaneous abscess, furuncle and carbuncle of trunk
+L0221	0	Cutaneous abscess of trunk
+L02211	1	Cutaneous abscess of abdominal wall
+L02212	1	Cutaneous abscess of back [any part, except buttock and flank]
+L02213	1	Cutaneous abscess of chest wall
+L02214	1	Cutaneous abscess of groin
+L02215	1	Cutaneous abscess of perineum
+L02216	1	Cutaneous abscess of umbilicus
+L02217	1	Cutaneous abscess of flank
+L02219	1	Cutaneous abscess of trunk, unspecified
+L0222	0	Furuncle of trunk
+L02221	1	Furuncle of abdominal wall
+L02222	1	Furuncle of back [any part, except buttock and flank]
+L02223	1	Furuncle of chest wall
+L02224	1	Furuncle of groin
+L02225	1	Furuncle of perineum
+L02226	1	Furuncle of umbilicus
+L02227	1	Furuncle of flank
+L02229	1	Furuncle of trunk, unspecified
+L0223	0	Carbuncle of trunk
+L02231	1	Carbuncle of abdominal wall
+L02232	1	Carbuncle of back [any part, except buttock and flank]
+L02233	1	Carbuncle of chest wall
+L02234	1	Carbuncle of groin
+L02235	1	Carbuncle of perineum
+L02236	1	Carbuncle of umbilicus
+L02237	1	Carbuncle of flank
+L02239	1	Carbuncle of trunk, unspecified
+L023	0	Cutaneous abscess, furuncle and carbuncle of buttock
+L0231	1	Cutaneous abscess of buttock
+L0232	1	Furuncle of buttock
+L0233	1	Carbuncle of buttock
+L024	0	Cutaneous abscess, furuncle and carbuncle of limb
+L0241	0	Cutaneous abscess of limb
+L02411	1	Cutaneous abscess of right axilla
+L02412	1	Cutaneous abscess of left axilla
+L02413	1	Cutaneous abscess of right upper limb
+L02414	1	Cutaneous abscess of left upper limb
+L02415	1	Cutaneous abscess of right lower limb
+L02416	1	Cutaneous abscess of left lower limb
+L02419	1	Cutaneous abscess of limb, unspecified
+L0242	0	Furuncle of limb
+L02421	1	Furuncle of right axilla
+L02422	1	Furuncle of left axilla
+L02423	1	Furuncle of right upper limb
+L02424	1	Furuncle of left upper limb
+L02425	1	Furuncle of right lower limb
+L02426	1	Furuncle of left lower limb
+L02429	1	Furuncle of limb, unspecified
+L0243	0	Carbuncle of limb
+L02431	1	Carbuncle of right axilla
+L02432	1	Carbuncle of left axilla
+L02433	1	Carbuncle of right upper limb
+L02434	1	Carbuncle of left upper limb
+L02435	1	Carbuncle of right lower limb
+L02436	1	Carbuncle of left lower limb
+L02439	1	Carbuncle of limb, unspecified
+L025	0	Cutaneous abscess, furuncle and carbuncle of hand
+L0251	0	Cutaneous abscess of hand
+L02511	1	Cutaneous abscess of right hand
+L02512	1	Cutaneous abscess of left hand
+L02519	1	Cutaneous abscess of unspecified hand
+L0252	0	Furuncle hand
+L02521	1	Furuncle right hand
+L02522	1	Furuncle left hand
+L02529	1	Furuncle unspecified hand
+L0253	0	Carbuncle of hand
+L02531	1	Carbuncle of right hand
+L02532	1	Carbuncle of left hand
+L02539	1	Carbuncle of unspecified hand
+L026	0	Cutaneous abscess, furuncle and carbuncle of foot
+L0261	0	Cutaneous abscess of foot
+L02611	1	Cutaneous abscess of right foot
+L02612	1	Cutaneous abscess of left foot
+L02619	1	Cutaneous abscess of unspecified foot
+L0262	0	Furuncle of foot
+L02621	1	Furuncle of right foot
+L02622	1	Furuncle of left foot
+L02629	1	Furuncle of unspecified foot
+L0263	0	Carbuncle of foot
+L02631	1	Carbuncle of right foot
+L02632	1	Carbuncle of left foot
+L02639	1	Carbuncle of unspecified foot
+L028	0	Cutaneous abscess, furuncle and carbuncle of other sites
+L0281	0	Cutaneous abscess of other sites
+L02811	1	Cutaneous abscess of head [any part, except face]
+L02818	1	Cutaneous abscess of other sites
+L0282	0	Furuncle of other sites
+L02821	1	Furuncle of head [any part, except face]
+L02828	1	Furuncle of other sites
+L0283	0	Carbuncle of other sites
+L02831	1	Carbuncle of head [any part, except face]
+L02838	1	Carbuncle of other sites
+L029	0	Cutaneous abscess, furuncle and carbuncle, unspecified
+L0291	1	Cutaneous abscess, unspecified
+L0292	1	Furuncle, unspecified
+L0293	1	Carbuncle, unspecified
+L03	0	Cellulitis and acute lymphangitis
+L030	0	Cellulitis and acute lymphangitis of finger and toe
+L0301	0	Cellulitis of finger
+L03011	1	Cellulitis of right finger
+L03012	1	Cellulitis of left finger
+L03019	1	Cellulitis of unspecified finger
+L0302	0	Acute lymphangitis of finger
+L03021	1	Acute lymphangitis of right finger
+L03022	1	Acute lymphangitis of left finger
+L03029	1	Acute lymphangitis of unspecified finger
+L0303	0	Cellulitis of toe
+L03031	1	Cellulitis of right toe
+L03032	1	Cellulitis of left toe
+L03039	1	Cellulitis of unspecified toe
+L0304	0	Acute lymphangitis of toe
+L03041	1	Acute lymphangitis of right toe
+L03042	1	Acute lymphangitis of left toe
+L03049	1	Acute lymphangitis of unspecified toe
+L031	0	Cellulitis and acute lymphangitis of other parts of limb
+L0311	0	Cellulitis of other parts of limb
+L03111	1	Cellulitis of right axilla
+L03112	1	Cellulitis of left axilla
+L03113	1	Cellulitis of right upper limb
+L03114	1	Cellulitis of left upper limb
+L03115	1	Cellulitis of right lower limb
+L03116	1	Cellulitis of left lower limb
+L03119	1	Cellulitis of unspecified part of limb
+L0312	0	Acute lymphangitis of other parts of limb
+L03121	1	Acute lymphangitis of right axilla
+L03122	1	Acute lymphangitis of left axilla
+L03123	1	Acute lymphangitis of right upper limb
+L03124	1	Acute lymphangitis of left upper limb
+L03125	1	Acute lymphangitis of right lower limb
+L03126	1	Acute lymphangitis of left lower limb
+L03129	1	Acute lymphangitis of unspecified part of limb
+L032	0	Cellulitis and acute lymphangitis of face and neck
+L0321	0	Cellulitis and acute lymphangitis of face
+L03211	1	Cellulitis of face
+L03212	1	Acute lymphangitis of face
+L03213	1	Periorbital cellulitis
+L0322	0	Cellulitis and acute lymphangitis of neck
+L03221	1	Cellulitis of neck
+L03222	1	Acute lymphangitis of neck
+L033	0	Cellulitis and acute lymphangitis of trunk
+L0331	0	Cellulitis of trunk
+L03311	1	Cellulitis of abdominal wall
+L03312	1	Cellulitis of back [any part except buttock and flank]
+L03313	1	Cellulitis of chest wall
+L03314	1	Cellulitis of groin
+L03315	1	Cellulitis of perineum
+L03316	1	Cellulitis of umbilicus
+L03317	1	Cellulitis of buttock
+L03319	1	Cellulitis of trunk, unspecified
+L0331A	1	Cellulitis of flank
+L0332	0	Acute lymphangitis of trunk
+L03321	1	Acute lymphangitis of abdominal wall
+L03322	1	Acute lymphangitis of back [any part except buttock and flank]
+L03323	1	Acute lymphangitis of chest wall
+L03324	1	Acute lymphangitis of groin
+L03325	1	Acute lymphangitis of perineum
+L03326	1	Acute lymphangitis of umbilicus
+L03327	1	Acute lymphangitis of buttock
+L03329	1	Acute lymphangitis of trunk, unspecified
+L0332A	1	Acute lymphangitis of flank
+L038	0	Cellulitis and acute lymphangitis of other sites
+L0381	0	Cellulitis of other sites
+L03811	1	Cellulitis of head [any part, except face]
+L03818	1	Cellulitis of other sites
+L0389	0	Acute lymphangitis of other sites
+L03891	1	Acute lymphangitis of head [any part, except face]
+L03898	1	Acute lymphangitis of other sites
+L039	0	Cellulitis and acute lymphangitis, unspecified
+L0390	1	Cellulitis, unspecified
+L0391	1	Acute lymphangitis, unspecified
+L04	0	Acute lymphadenitis
+L040	1	Acute lymphadenitis of face, head and neck
+L041	1	Acute lymphadenitis of trunk
+L042	1	Acute lymphadenitis of upper limb
+L043	1	Acute lymphadenitis of lower limb
+L048	1	Acute lymphadenitis of other sites
+L049	1	Acute lymphadenitis, unspecified
+L05	0	Pilonidal cyst and sinus
+L050	0	Pilonidal cyst and sinus with abscess
+L0501	1	Pilonidal cyst with abscess
+L0502	1	Pilonidal sinus with abscess
+L059	0	Pilonidal cyst and sinus without abscess
+L0591	1	Pilonidal cyst without abscess
+L0592	1	Pilonidal sinus without abscess
+L08	0	Other local infections of skin and subcutaneous tissue
+L080	1	Pyoderma
+L081	1	Erythrasma
+L088	0	Other specified local infections of the skin and subcutaneous tissue
+L0881	1	Pyoderma vegetans
+L0882	1	Omphalitis not of newborn
+L0889	1	Other specified local infections of the skin and subcutaneous tissue
+L089	1	Local infection of the skin and subcutaneous tissue, unspecified
+L10	0	Pemphigus
+L100	1	Pemphigus vulgaris
+L101	1	Pemphigus vegetans
+L102	1	Pemphigus foliaceous
+L103	1	Brazilian pemphigus [fogo selvagem]
+L104	1	Pemphigus erythematosus
+L105	1	Drug-induced pemphigus
+L108	0	Other pemphigus
+L1081	1	Paraneoplastic pemphigus
+L1089	1	Other pemphigus
+L109	1	Pemphigus, unspecified
+L11	0	Other acantholytic disorders
+L110	1	Acquired keratosis follicularis
+L111	1	Transient acantholytic dermatosis [Grover]
+L118	1	Other specified acantholytic disorders
+L119	1	Acantholytic disorder, unspecified
+L12	0	Pemphigoid
+L120	1	Bullous pemphigoid
+L121	1	Cicatricial pemphigoid
+L122	1	Chronic bullous disease of childhood
+L123	0	Acquired epidermolysis bullosa
+L1230	1	Acquired epidermolysis bullosa, unspecified
+L1231	1	Epidermolysis bullosa due to drug
+L1235	1	Other acquired epidermolysis bullosa
+L128	1	Other pemphigoid
+L129	1	Pemphigoid, unspecified
+L13	0	Other bullous disorders
+L130	1	Dermatitis herpetiformis
+L131	1	Subcorneal pustular dermatitis
+L138	1	Other specified bullous disorders
+L139	1	Bullous disorder, unspecified
+L14	1	Bullous disorders in diseases classified elsewhere
+L20	0	Atopic dermatitis
+L200	1	Besnier's prurigo
+L208	0	Other atopic dermatitis
+L2081	1	Atopic neurodermatitis
+L2082	1	Flexural eczema
+L2083	1	Infantile (acute) (chronic) eczema
+L2084	1	Intrinsic (allergic) eczema
+L2089	1	Other atopic dermatitis
+L209	1	Atopic dermatitis, unspecified
+L21	0	Seborrheic dermatitis
+L210	1	Seborrhea capitis
+L211	1	Seborrheic infantile dermatitis
+L218	1	Other seborrheic dermatitis
+L219	1	Seborrheic dermatitis, unspecified
+L22	1	Diaper dermatitis
+L23	0	Allergic contact dermatitis
+L230	1	Allergic contact dermatitis due to metals
+L231	1	Allergic contact dermatitis due to adhesives
+L232	1	Allergic contact dermatitis due to cosmetics
+L233	1	Allergic contact dermatitis due to drugs in contact with skin
+L234	1	Allergic contact dermatitis due to dyes
+L235	1	Allergic contact dermatitis due to other chemical products
+L236	1	Allergic contact dermatitis due to food in contact with the skin
+L237	1	Allergic contact dermatitis due to plants, except food
+L238	0	Allergic contact dermatitis due to other agents
+L2381	1	Allergic contact dermatitis due to animal (cat) (dog) dander
+L2389	1	Allergic contact dermatitis due to other agents
+L239	1	Allergic contact dermatitis, unspecified cause
+L24	0	Irritant contact dermatitis
+L240	1	Irritant contact dermatitis due to detergents
+L241	1	Irritant contact dermatitis due to oils and greases
+L242	1	Irritant contact dermatitis due to solvents
+L243	1	Irritant contact dermatitis due to cosmetics
+L244	1	Irritant contact dermatitis due to drugs in contact with skin
+L245	1	Irritant contact dermatitis due to other chemical products
+L246	1	Irritant contact dermatitis due to food in contact with skin
+L247	1	Irritant contact dermatitis due to plants, except food
+L248	0	Irritant contact dermatitis due to other agents
+L2481	1	Irritant contact dermatitis due to metals
+L2489	1	Irritant contact dermatitis due to other agents
+L249	1	Irritant contact dermatitis, unspecified cause
+L24A	0	Irritant contact dermatitis due to friction or contact with body fluids
+L24A0	1	Irritant contact dermatitis due to friction or contact with body fluids, unspecified
+L24A1	1	Irritant contact dermatitis due to saliva
+L24A2	1	Irritant contact dermatitis due to fecal, urinary or dual incontinence
+L24A9	1	Irritant contact dermatitis due friction or contact with other specified body fluids
+L24B	0	Irritant contact dermatitis related to stoma or fistula
+L24B0	1	Irritant contact dermatitis related to unspecified stoma or fistula
+L24B1	1	Irritant contact dermatitis related to digestive stoma or fistula
+L24B2	1	Irritant contact dermatitis related to respiratory stoma or fistula
+L24B3	1	Irritant contact dermatitis related to fecal or urinary stoma or fistula
+L25	0	Unspecified contact dermatitis
+L250	1	Unspecified contact dermatitis due to cosmetics
+L251	1	Unspecified contact dermatitis due to drugs in contact with skin
+L252	1	Unspecified contact dermatitis due to dyes
+L253	1	Unspecified contact dermatitis due to other chemical products
+L254	1	Unspecified contact dermatitis due to food in contact with skin
+L255	1	Unspecified contact dermatitis due to plants, except food
+L258	1	Unspecified contact dermatitis due to other agents
+L259	1	Unspecified contact dermatitis, unspecified cause
+L26	1	Exfoliative dermatitis
+L27	0	Dermatitis due to substances taken internally
+L270	1	Generalized skin eruption due to drugs and medicaments taken internally
+L271	1	Localized skin eruption due to drugs and medicaments taken internally
+L272	1	Dermatitis due to ingested food
+L278	1	Dermatitis due to other substances taken internally
+L279	1	Dermatitis due to unspecified substance taken internally
+L28	0	Lichen simplex chronicus and prurigo
+L280	1	Lichen simplex chronicus
+L281	1	Prurigo nodularis
+L282	1	Other prurigo
+L29	0	Pruritus
+L290	1	Pruritus ani
+L291	1	Pruritus scroti
+L292	1	Pruritus vulvae
+L293	1	Anogenital pruritus, unspecified
+L298	0	Other pruritus
+L2981	1	Cholestatic pruritus
+L2989	1	Other pruritus
+L299	1	Pruritus, unspecified
+L30	0	Other and unspecified dermatitis
+L300	1	Nummular dermatitis
+L301	1	Dyshidrosis [pompholyx]
+L302	1	Cutaneous autosensitization
+L303	1	Infective dermatitis
+L304	1	Erythema intertrigo
+L305	1	Pityriasis alba
+L308	1	Other specified dermatitis
+L309	1	Dermatitis, unspecified
+L40	0	Psoriasis
+L400	1	Psoriasis vulgaris
+L401	1	Generalized pustular psoriasis
+L402	1	Acrodermatitis continua
+L403	1	Pustulosis palmaris et plantaris
+L404	1	Guttate psoriasis
+L405	0	Arthropathic psoriasis
+L4050	1	Arthropathic psoriasis, unspecified
+L4051	1	Distal interphalangeal psoriatic arthropathy
+L4052	1	Psoriatic arthritis mutilans
+L4053	1	Psoriatic spondylitis
+L4054	1	Psoriatic juvenile arthropathy
+L4059	1	Other psoriatic arthropathy
+L408	1	Other psoriasis
+L409	1	Psoriasis, unspecified
+L41	0	Parapsoriasis
+L410	1	Pityriasis lichenoides et varioliformis acuta
+L411	1	Pityriasis lichenoides chronica
+L413	1	Small plaque parapsoriasis
+L414	1	Large plaque parapsoriasis
+L415	1	Retiform parapsoriasis
+L418	1	Other parapsoriasis
+L419	1	Parapsoriasis, unspecified
+L42	1	Pityriasis rosea
+L43	0	Lichen planus
+L430	1	Hypertrophic lichen planus
+L431	1	Bullous lichen planus
+L432	1	Lichenoid drug reaction
+L433	1	Subacute (active) lichen planus
+L438	1	Other lichen planus
+L439	1	Lichen planus, unspecified
+L44	0	Other papulosquamous disorders
+L440	1	Pityriasis rubra pilaris
+L441	1	Lichen nitidus
+L442	1	Lichen striatus
+L443	1	Lichen ruber moniliformis
+L444	1	Infantile papular acrodermatitis [Gianotti-Crosti]
+L448	1	Other specified papulosquamous disorders
+L449	1	Papulosquamous disorder, unspecified
+L45	1	Papulosquamous disorders in diseases classified elsewhere
+L49	0	Exfoliation due to erythematous conditions according to extent of body surface involved
+L490	1	Exfoliation due to erythematous condition involving less than 10 percent of body surface
+L491	1	Exfoliation due to erythematous condition involving 10-19 percent of body surface
+L492	1	Exfoliation due to erythematous condition involving 20-29 percent of body surface
+L493	1	Exfoliation due to erythematous condition involving 30-39 percent of body surface
+L494	1	Exfoliation due to erythematous condition involving 40-49 percent of body surface
+L495	1	Exfoliation due to erythematous condition involving 50-59 percent of body surface
+L496	1	Exfoliation due to erythematous condition involving 60-69 percent of body surface
+L497	1	Exfoliation due to erythematous condition involving 70-79 percent of body surface
+L498	1	Exfoliation due to erythematous condition involving 80-89 percent of body surface
+L499	1	Exfoliation due to erythematous condition involving 90 or more percent of body surface
+L50	0	Urticaria
+L500	1	Allergic urticaria
+L501	1	Idiopathic urticaria
+L502	1	Urticaria due to cold and heat
+L503	1	Dermatographic urticaria
+L504	1	Vibratory urticaria
+L505	1	Cholinergic urticaria
+L506	1	Contact urticaria
+L508	1	Other urticaria
+L509	1	Urticaria, unspecified
+L51	0	Erythema multiforme
+L510	1	Nonbullous erythema multiforme
+L511	1	Stevens-Johnson syndrome
+L512	1	Toxic epidermal necrolysis [Lyell]
+L513	1	Stevens-Johnson syndrome-toxic epidermal necrolysis overlap syndrome
+L518	1	Other erythema multiforme
+L519	1	Erythema multiforme, unspecified
+L52	1	Erythema nodosum
+L53	0	Other erythematous conditions
+L530	1	Toxic erythema
+L531	1	Erythema annulare centrifugum
+L532	1	Erythema marginatum
+L533	1	Other chronic figurate erythema
+L538	1	Other specified erythematous conditions
+L539	1	Erythematous condition, unspecified
+L54	1	Erythema in diseases classified elsewhere
+L55	0	Sunburn
+L550	1	Sunburn of first degree
+L551	1	Sunburn of second degree
+L552	1	Sunburn of third degree
+L559	1	Sunburn, unspecified
+L56	0	Other acute skin changes due to ultraviolet radiation
+L560	1	Drug phototoxic response
+L561	1	Drug photoallergic response
+L562	1	Photocontact dermatitis [berloque dermatitis]
+L563	1	Solar urticaria
+L564	1	Polymorphous light eruption
+L565	1	Disseminated superficial actinic porokeratosis (DSAP)
+L568	1	Other specified acute skin changes due to ultraviolet radiation
+L569	1	Acute skin change due to ultraviolet radiation, unspecified
+L57	0	Skin changes due to chronic exposure to nonionizing radiation
+L570	1	Actinic keratosis
+L571	1	Actinic reticuloid
+L572	1	Cutis rhomboidalis nuchae
+L573	1	Poikiloderma of Civatte
+L574	1	Cutis laxa senilis
+L575	1	Actinic granuloma
+L578	1	Other skin changes due to chronic exposure to nonionizing radiation
+L579	1	Skin changes due to chronic exposure to nonionizing radiation, unspecified
+L58	0	Radiodermatitis
+L580	1	Acute radiodermatitis
+L581	1	Chronic radiodermatitis
+L589	1	Radiodermatitis, unspecified
+L59	0	Other disorders of skin and subcutaneous tissue related to radiation
+L590	1	Erythema ab igne [dermatitis ab igne]
+L598	1	Other specified disorders of the skin and subcutaneous tissue related to radiation
+L599	1	Disorder of the skin and subcutaneous tissue related to radiation, unspecified
+L60	0	Nail disorders
+L600	1	Ingrowing nail
+L601	1	Onycholysis
+L602	1	Onychogryphosis
+L603	1	Nail dystrophy
+L604	1	Beau's lines
+L605	1	Yellow nail syndrome
+L608	1	Other nail disorders
+L609	1	Nail disorder, unspecified
+L62	1	Nail disorders in diseases classified elsewhere
+L63	0	Alopecia areata
+L630	1	Alopecia (capitis) totalis
+L631	1	Alopecia universalis
+L632	1	Ophiasis
+L638	1	Other alopecia areata
+L639	1	Alopecia areata, unspecified
+L64	0	Androgenic alopecia
+L640	1	Drug-induced androgenic alopecia
+L648	1	Other androgenic alopecia
+L649	1	Androgenic alopecia, unspecified
+L65	0	Other nonscarring hair loss
+L650	1	Telogen effluvium
+L651	1	Anagen effluvium
+L652	1	Alopecia mucinosa
+L658	1	Other specified nonscarring hair loss
+L659	1	Nonscarring hair loss, unspecified
+L66	0	Cicatricial alopecia [scarring hair loss]
+L660	1	Pseudopelade
+L661	0	Lichen planopilaris
+L6610	1	Lichen planopilaris, unspecified
+L6611	1	Classic lichen planopilaris
+L6612	1	Frontal fibrosing alopecia
+L6619	1	Other lichen planopilaris
+L662	1	Folliculitis decalvans
+L663	1	Perifolliculitis capitis abscedens
+L664	1	Folliculitis ulerythematosa reticulata
+L668	0	Other cicatricial alopecia
+L6681	1	Central centrifugal cicatricial alopecia
+L6689	1	Other cicatricial alopecia
+L669	1	Cicatricial alopecia, unspecified
+L67	0	Hair color and hair shaft abnormalities
+L670	1	Trichorrhexis nodosa
+L671	1	Variations in hair color
+L678	1	Other hair color and hair shaft abnormalities
+L679	1	Hair color and hair shaft abnormality, unspecified
+L68	0	Hypertrichosis
+L680	1	Hirsutism
+L681	1	Acquired hypertrichosis lanuginosa
+L682	1	Localized hypertrichosis
+L683	1	Polytrichia
+L688	1	Other hypertrichosis
+L689	1	Hypertrichosis, unspecified
+L70	0	Acne
+L700	1	Acne vulgaris
+L701	1	Acne conglobata
+L702	1	Acne varioliformis
+L703	1	Acne tropica
+L704	1	Infantile acne
+L705	1	Acne excoriee
+L708	1	Other acne
+L709	1	Acne, unspecified
+L71	0	Rosacea
+L710	1	Perioral dermatitis
+L711	1	Rhinophyma
+L718	1	Other rosacea
+L719	1	Rosacea, unspecified
+L72	0	Follicular cysts of skin and subcutaneous tissue
+L720	1	Epidermal cyst
+L721	0	Pilar and trichodermal cyst
+L7211	1	Pilar cyst
+L7212	1	Trichodermal cyst
+L722	1	Steatocystoma multiplex
+L723	1	Sebaceous cyst
+L728	1	Other follicular cysts of the skin and subcutaneous tissue
+L729	1	Follicular cyst of the skin and subcutaneous tissue, unspecified
+L73	0	Other follicular disorders
+L730	1	Acne keloid
+L731	1	Pseudofolliculitis barbae
+L732	1	Hidradenitis suppurativa
+L738	1	Other specified follicular disorders
+L739	1	Follicular disorder, unspecified
+L74	0	Eccrine sweat disorders
+L740	1	Miliaria rubra
+L741	1	Miliaria crystallina
+L742	1	Miliaria profunda
+L743	1	Miliaria, unspecified
+L744	1	Anhidrosis
+L745	0	Focal hyperhidrosis
+L7451	0	Primary focal hyperhidrosis
+L74510	1	Primary focal hyperhidrosis, axilla
+L74511	1	Primary focal hyperhidrosis, face
+L74512	1	Primary focal hyperhidrosis, palms
+L74513	1	Primary focal hyperhidrosis, soles
+L74519	1	Primary focal hyperhidrosis, unspecified
+L7452	1	Secondary focal hyperhidrosis
+L748	1	Other eccrine sweat disorders
+L749	1	Eccrine sweat disorder, unspecified
+L75	0	Apocrine sweat disorders
+L750	1	Bromhidrosis
+L751	1	Chromhidrosis
+L752	1	Apocrine miliaria
+L758	1	Other apocrine sweat disorders
+L759	1	Apocrine sweat disorder, unspecified
+L76	0	Intraoperative and postprocedural complications of skin and subcutaneous tissue
+L760	0	Intraoperative hemorrhage and hematoma of skin and subcutaneous tissue complicating a procedure
+L7601	1	Intraoperative hemorrhage and hematoma of skin and subcutaneous tissue complicating a dermatologic procedure
+L7602	1	Intraoperative hemorrhage and hematoma of skin and subcutaneous tissue complicating other procedure
+L761	0	Accidental puncture and laceration of skin and subcutaneous tissue during a procedure
+L7611	1	Accidental puncture and laceration of skin and subcutaneous tissue during a dermatologic procedure
+L7612	1	Accidental puncture and laceration of skin and subcutaneous tissue during other procedure
+L762	0	Postprocedural hemorrhage of skin and subcutaneous tissue following a procedure
+L7621	1	Postprocedural hemorrhage of skin and subcutaneous tissue following a dermatologic procedure
+L7622	1	Postprocedural hemorrhage of skin and subcutaneous tissue following other procedure
+L763	0	Postprocedural hematoma and seroma of skin and subcutaneous tissue following a procedure
+L7631	1	Postprocedural hematoma of skin and subcutaneous tissue following a dermatologic procedure
+L7632	1	Postprocedural hematoma of skin and subcutaneous tissue following other procedure
+L7633	1	Postprocedural seroma of skin and subcutaneous tissue following a dermatologic procedure
+L7634	1	Postprocedural seroma of skin and subcutaneous tissue following other procedure
+L768	0	Other intraoperative and postprocedural complications of skin and subcutaneous tissue
+L7681	1	Other intraoperative complications of skin and subcutaneous tissue
+L7682	1	Other postprocedural complications of skin and subcutaneous tissue
+L80	1	Vitiligo
+L81	0	Other disorders of pigmentation
+L810	1	Postinflammatory hyperpigmentation
+L811	1	Chloasma
+L812	1	Freckles
+L813	1	Cafe au lait spots
+L814	1	Other melanin hyperpigmentation
+L815	1	Leukoderma, not elsewhere classified
+L816	1	Other disorders of diminished melanin formation
+L817	1	Pigmented purpuric dermatosis
+L818	1	Other specified disorders of pigmentation
+L819	1	Disorder of pigmentation, unspecified
+L82	0	Seborrheic keratosis
+L820	1	Inflamed seborrheic keratosis
+L821	1	Other seborrheic keratosis
+L83	1	Acanthosis nigricans
+L84	1	Corns and callosities
+L85	0	Other epidermal thickening
+L850	1	Acquired ichthyosis
+L851	1	Acquired keratosis [keratoderma] palmaris et plantaris
+L852	1	Keratosis punctata (palmaris et plantaris)
+L853	1	Xerosis cutis
+L858	1	Other specified epidermal thickening
+L859	1	Epidermal thickening, unspecified
+L86	1	Keratoderma in diseases classified elsewhere
+L87	0	Transepidermal elimination disorders
+L870	1	Keratosis follicularis et parafollicularis in cutem penetrans
+L871	1	Reactive perforating collagenosis
+L872	1	Elastosis perforans serpiginosa
+L878	1	Other transepidermal elimination disorders
+L879	1	Transepidermal elimination disorder, unspecified
+L88	1	Pyoderma gangrenosum
+L89	0	Pressure ulcer
+L890	0	Pressure ulcer of elbow
+L8900	0	Pressure ulcer of unspecified elbow
+L89000	1	Pressure ulcer of unspecified elbow, unstageable
+L89001	1	Pressure ulcer of unspecified elbow, stage 1
+L89002	1	Pressure ulcer of unspecified elbow, stage 2
+L89003	1	Pressure ulcer of unspecified elbow, stage 3
+L89004	1	Pressure ulcer of unspecified elbow, stage 4
+L89006	1	Pressure-induced deep tissue damage of unspecified elbow
+L89009	1	Pressure ulcer of unspecified elbow, unspecified stage
+L8901	0	Pressure ulcer of right elbow
+L89010	1	Pressure ulcer of right elbow, unstageable
+L89011	1	Pressure ulcer of right elbow, stage 1
+L89012	1	Pressure ulcer of right elbow, stage 2
+L89013	1	Pressure ulcer of right elbow, stage 3
+L89014	1	Pressure ulcer of right elbow, stage 4
+L89016	1	Pressure-induced deep tissue damage of right elbow
+L89019	1	Pressure ulcer of right elbow, unspecified stage
+L8902	0	Pressure ulcer of left elbow
+L89020	1	Pressure ulcer of left elbow, unstageable
+L89021	1	Pressure ulcer of left elbow, stage 1
+L89022	1	Pressure ulcer of left elbow, stage 2
+L89023	1	Pressure ulcer of left elbow, stage 3
+L89024	1	Pressure ulcer of left elbow, stage 4
+L89026	1	Pressure-induced deep tissue damage of left elbow
+L89029	1	Pressure ulcer of left elbow, unspecified stage
+L891	0	Pressure ulcer of back
+L8910	0	Pressure ulcer of unspecified part of back
+L89100	1	Pressure ulcer of unspecified part of back, unstageable
+L89101	1	Pressure ulcer of unspecified part of back, stage 1
+L89102	1	Pressure ulcer of unspecified part of back, stage 2
+L89103	1	Pressure ulcer of unspecified part of back, stage 3
+L89104	1	Pressure ulcer of unspecified part of back, stage 4
+L89106	1	Pressure-induced deep tissue damage of unspecified part of back
+L89109	1	Pressure ulcer of unspecified part of back, unspecified stage
+L8911	0	Pressure ulcer of right upper back
+L89110	1	Pressure ulcer of right upper back, unstageable
+L89111	1	Pressure ulcer of right upper back, stage 1
+L89112	1	Pressure ulcer of right upper back, stage 2
+L89113	1	Pressure ulcer of right upper back, stage 3
+L89114	1	Pressure ulcer of right upper back, stage 4
+L89116	1	Pressure-induced deep tissue damage of right upper back
+L89119	1	Pressure ulcer of right upper back, unspecified stage
+L8912	0	Pressure ulcer of left upper back
+L89120	1	Pressure ulcer of left upper back, unstageable
+L89121	1	Pressure ulcer of left upper back, stage 1
+L89122	1	Pressure ulcer of left upper back, stage 2
+L89123	1	Pressure ulcer of left upper back, stage 3
+L89124	1	Pressure ulcer of left upper back, stage 4
+L89126	1	Pressure-induced deep tissue damage of left upper back
+L89129	1	Pressure ulcer of left upper back, unspecified stage
+L8913	0	Pressure ulcer of right lower back
+L89130	1	Pressure ulcer of right lower back, unstageable
+L89131	1	Pressure ulcer of right lower back, stage 1
+L89132	1	Pressure ulcer of right lower back, stage 2
+L89133	1	Pressure ulcer of right lower back, stage 3
+L89134	1	Pressure ulcer of right lower back, stage 4
+L89136	1	Pressure-induced deep tissue damage of right lower back
+L89139	1	Pressure ulcer of right lower back, unspecified stage
+L8914	0	Pressure ulcer of left lower back
+L89140	1	Pressure ulcer of left lower back, unstageable
+L89141	1	Pressure ulcer of left lower back, stage 1
+L89142	1	Pressure ulcer of left lower back, stage 2
+L89143	1	Pressure ulcer of left lower back, stage 3
+L89144	1	Pressure ulcer of left lower back, stage 4
+L89146	1	Pressure-induced deep tissue damage of left lower back
+L89149	1	Pressure ulcer of left lower back, unspecified stage
+L8915	0	Pressure ulcer of sacral region
+L89150	1	Pressure ulcer of sacral region, unstageable
+L89151	1	Pressure ulcer of sacral region, stage 1
+L89152	1	Pressure ulcer of sacral region, stage 2
+L89153	1	Pressure ulcer of sacral region, stage 3
+L89154	1	Pressure ulcer of sacral region, stage 4
+L89156	1	Pressure-induced deep tissue damage of sacral region
+L89159	1	Pressure ulcer of sacral region, unspecified stage
+L892	0	Pressure ulcer of hip
+L8920	0	Pressure ulcer of unspecified hip
+L89200	1	Pressure ulcer of unspecified hip, unstageable
+L89201	1	Pressure ulcer of unspecified hip, stage 1
+L89202	1	Pressure ulcer of unspecified hip, stage 2
+L89203	1	Pressure ulcer of unspecified hip, stage 3
+L89204	1	Pressure ulcer of unspecified hip, stage 4
+L89206	1	Pressure-induced deep tissue damage of unspecified hip
+L89209	1	Pressure ulcer of unspecified hip, unspecified stage
+L8921	0	Pressure ulcer of right hip
+L89210	1	Pressure ulcer of right hip, unstageable
+L89211	1	Pressure ulcer of right hip, stage 1
+L89212	1	Pressure ulcer of right hip, stage 2
+L89213	1	Pressure ulcer of right hip, stage 3
+L89214	1	Pressure ulcer of right hip, stage 4
+L89216	1	Pressure-induced deep tissue damage of right hip
+L89219	1	Pressure ulcer of right hip, unspecified stage
+L8922	0	Pressure ulcer of left hip
+L89220	1	Pressure ulcer of left hip, unstageable
+L89221	1	Pressure ulcer of left hip, stage 1
+L89222	1	Pressure ulcer of left hip, stage 2
+L89223	1	Pressure ulcer of left hip, stage 3
+L89224	1	Pressure ulcer of left hip, stage 4
+L89226	1	Pressure-induced deep tissue damage of left hip
+L89229	1	Pressure ulcer of left hip, unspecified stage
+L893	0	Pressure ulcer of buttock
+L8930	0	Pressure ulcer of unspecified buttock
+L89300	1	Pressure ulcer of unspecified buttock, unstageable
+L89301	1	Pressure ulcer of unspecified buttock, stage 1
+L89302	1	Pressure ulcer of unspecified buttock, stage 2
+L89303	1	Pressure ulcer of unspecified buttock, stage 3
+L89304	1	Pressure ulcer of unspecified buttock, stage 4
+L89306	1	Pressure-induced deep tissue damage of unspecified buttock
+L89309	1	Pressure ulcer of unspecified buttock, unspecified stage
+L8931	0	Pressure ulcer of right buttock
+L89310	1	Pressure ulcer of right buttock, unstageable
+L89311	1	Pressure ulcer of right buttock, stage 1
+L89312	1	Pressure ulcer of right buttock, stage 2
+L89313	1	Pressure ulcer of right buttock, stage 3
+L89314	1	Pressure ulcer of right buttock, stage 4
+L89316	1	Pressure-induced deep tissue damage of right buttock
+L89319	1	Pressure ulcer of right buttock, unspecified stage
+L8932	0	Pressure ulcer of left buttock
+L89320	1	Pressure ulcer of left buttock, unstageable
+L89321	1	Pressure ulcer of left buttock, stage 1
+L89322	1	Pressure ulcer of left buttock, stage 2
+L89323	1	Pressure ulcer of left buttock, stage 3
+L89324	1	Pressure ulcer of left buttock, stage 4
+L89326	1	Pressure-induced deep tissue damage of left buttock
+L89329	1	Pressure ulcer of left buttock, unspecified stage
+L894	0	Pressure ulcer of contiguous site of back, buttock and hip
+L8940	1	Pressure ulcer of contiguous site of back, buttock and hip, unspecified stage
+L8941	1	Pressure ulcer of contiguous site of back, buttock and hip, stage 1
+L8942	1	Pressure ulcer of contiguous site of back, buttock and hip, stage 2
+L8943	1	Pressure ulcer of contiguous site of back, buttock and hip, stage 3
+L8944	1	Pressure ulcer of contiguous site of back, buttock and hip, stage 4
+L8945	1	Pressure ulcer of contiguous site of back, buttock and hip, unstageable
+L8946	1	Pressure-induced deep tissue damage of contiguous site of back, buttock and hip
+L895	0	Pressure ulcer of ankle
+L8950	0	Pressure ulcer of unspecified ankle
+L89500	1	Pressure ulcer of unspecified ankle, unstageable
+L89501	1	Pressure ulcer of unspecified ankle, stage 1
+L89502	1	Pressure ulcer of unspecified ankle, stage 2
+L89503	1	Pressure ulcer of unspecified ankle, stage 3
+L89504	1	Pressure ulcer of unspecified ankle, stage 4
+L89506	1	Pressure-induced deep tissue damage of unspecified ankle
+L89509	1	Pressure ulcer of unspecified ankle, unspecified stage
+L8951	0	Pressure ulcer of right ankle
+L89510	1	Pressure ulcer of right ankle, unstageable
+L89511	1	Pressure ulcer of right ankle, stage 1
+L89512	1	Pressure ulcer of right ankle, stage 2
+L89513	1	Pressure ulcer of right ankle, stage 3
+L89514	1	Pressure ulcer of right ankle, stage 4
+L89516	1	Pressure-induced deep tissue damage of right ankle
+L89519	1	Pressure ulcer of right ankle, unspecified stage
+L8952	0	Pressure ulcer of left ankle
+L89520	1	Pressure ulcer of left ankle, unstageable
+L89521	1	Pressure ulcer of left ankle, stage 1
+L89522	1	Pressure ulcer of left ankle, stage 2
+L89523	1	Pressure ulcer of left ankle, stage 3
+L89524	1	Pressure ulcer of left ankle, stage 4
+L89526	1	Pressure-induced deep tissue damage of left ankle
+L89529	1	Pressure ulcer of left ankle, unspecified stage
+L896	0	Pressure ulcer of heel
+L8960	0	Pressure ulcer of unspecified heel
+L89600	1	Pressure ulcer of unspecified heel, unstageable
+L89601	1	Pressure ulcer of unspecified heel, stage 1
+L89602	1	Pressure ulcer of unspecified heel, stage 2
+L89603	1	Pressure ulcer of unspecified heel, stage 3
+L89604	1	Pressure ulcer of unspecified heel, stage 4
+L89606	1	Pressure-induced deep tissue damage of unspecified heel
+L89609	1	Pressure ulcer of unspecified heel, unspecified stage
+L8961	0	Pressure ulcer of right heel
+L89610	1	Pressure ulcer of right heel, unstageable
+L89611	1	Pressure ulcer of right heel, stage 1
+L89612	1	Pressure ulcer of right heel, stage 2
+L89613	1	Pressure ulcer of right heel, stage 3
+L89614	1	Pressure ulcer of right heel, stage 4
+L89616	1	Pressure-induced deep tissue damage of right heel
+L89619	1	Pressure ulcer of right heel, unspecified stage
+L8962	0	Pressure ulcer of left heel
+L89620	1	Pressure ulcer of left heel, unstageable
+L89621	1	Pressure ulcer of left heel, stage 1
+L89622	1	Pressure ulcer of left heel, stage 2
+L89623	1	Pressure ulcer of left heel, stage 3
+L89624	1	Pressure ulcer of left heel, stage 4
+L89626	1	Pressure-induced deep tissue damage of left heel
+L89629	1	Pressure ulcer of left heel, unspecified stage
+L898	0	Pressure ulcer of other site
+L8981	0	Pressure ulcer of head
+L89810	1	Pressure ulcer of head, unstageable
+L89811	1	Pressure ulcer of head, stage 1
+L89812	1	Pressure ulcer of head, stage 2
+L89813	1	Pressure ulcer of head, stage 3
+L89814	1	Pressure ulcer of head, stage 4
+L89816	1	Pressure-induced deep tissue damage of head
+L89819	1	Pressure ulcer of head, unspecified stage
+L8989	0	Pressure ulcer of other site
+L89890	1	Pressure ulcer of other site, unstageable
+L89891	1	Pressure ulcer of other site, stage 1
+L89892	1	Pressure ulcer of other site, stage 2
+L89893	1	Pressure ulcer of other site, stage 3
+L89894	1	Pressure ulcer of other site, stage 4
+L89896	1	Pressure-induced deep tissue damage of other site
+L89899	1	Pressure ulcer of other site, unspecified stage
+L899	0	Pressure ulcer of unspecified site
+L8990	1	Pressure ulcer of unspecified site, unspecified stage
+L8991	1	Pressure ulcer of unspecified site, stage 1
+L8992	1	Pressure ulcer of unspecified site, stage 2
+L8993	1	Pressure ulcer of unspecified site, stage 3
+L8994	1	Pressure ulcer of unspecified site, stage 4
+L8995	1	Pressure ulcer of unspecified site, unstageable
+L8996	1	Pressure-induced deep tissue damage of unspecified site
+L90	0	Atrophic disorders of skin
+L900	1	Lichen sclerosus et atrophicus
+L901	1	Anetoderma of Schweninger-Buzzi
+L902	1	Anetoderma of Jadassohn-Pellizzari
+L903	1	Atrophoderma of Pasini and Pierini
+L904	1	Acrodermatitis chronica atrophicans
+L905	1	Scar conditions and fibrosis of skin
+L906	1	Striae atrophicae
+L908	1	Other atrophic disorders of skin
+L909	1	Atrophic disorder of skin, unspecified
+L91	0	Hypertrophic disorders of skin
+L910	1	Hypertrophic scar
+L918	1	Other hypertrophic disorders of the skin
+L919	1	Hypertrophic disorder of the skin, unspecified
+L92	0	Granulomatous disorders of skin and subcutaneous tissue
+L920	1	Granuloma annulare
+L921	1	Necrobiosis lipoidica, not elsewhere classified
+L922	1	Granuloma faciale [eosinophilic granuloma of skin]
+L923	1	Foreign body granuloma of the skin and subcutaneous tissue
+L928	1	Other granulomatous disorders of the skin and subcutaneous tissue
+L929	1	Granulomatous disorder of the skin and subcutaneous tissue, unspecified
+L93	0	Lupus erythematosus
+L930	1	Discoid lupus erythematosus
+L931	1	Subacute cutaneous lupus erythematosus
+L932	1	Other local lupus erythematosus
+L94	0	Other localized connective tissue disorders
+L940	1	Localized scleroderma [morphea]
+L941	1	Linear scleroderma
+L942	1	Calcinosis cutis
+L943	1	Sclerodactyly
+L944	1	Gottron's papules
+L945	1	Poikiloderma vasculare atrophicans
+L946	1	Ainhum
+L948	1	Other specified localized connective tissue disorders
+L949	1	Localized connective tissue disorder, unspecified
+L95	0	Vasculitis limited to skin, not elsewhere classified
+L950	1	Livedoid vasculitis
+L951	1	Erythema elevatum diutinum
+L958	1	Other vasculitis limited to the skin
+L959	1	Vasculitis limited to the skin, unspecified
+L97	0	Non-pressure chronic ulcer of lower limb, not elsewhere classified
+L971	0	Non-pressure chronic ulcer of thigh
+L9710	0	Non-pressure chronic ulcer of unspecified thigh
+L97101	1	Non-pressure chronic ulcer of unspecified thigh limited to breakdown of skin
+L97102	1	Non-pressure chronic ulcer of unspecified thigh with fat layer exposed
+L97103	1	Non-pressure chronic ulcer of unspecified thigh with necrosis of muscle
+L97104	1	Non-pressure chronic ulcer of unspecified thigh with necrosis of bone
+L97105	1	Non-pressure chronic ulcer of unspecified thigh with muscle involvement without evidence of necrosis
+L97106	1	Non-pressure chronic ulcer of unspecified thigh with bone involvement without evidence of necrosis
+L97108	1	Non-pressure chronic ulcer of unspecified thigh with other specified severity
+L97109	1	Non-pressure chronic ulcer of unspecified thigh with unspecified severity
+L9711	0	Non-pressure chronic ulcer of right thigh
+L97111	1	Non-pressure chronic ulcer of right thigh limited to breakdown of skin
+L97112	1	Non-pressure chronic ulcer of right thigh with fat layer exposed
+L97113	1	Non-pressure chronic ulcer of right thigh with necrosis of muscle
+L97114	1	Non-pressure chronic ulcer of right thigh with necrosis of bone
+L97115	1	Non-pressure chronic ulcer of right thigh with muscle involvement without evidence of necrosis
+L97116	1	Non-pressure chronic ulcer of right thigh with bone involvement without evidence of necrosis
+L97118	1	Non-pressure chronic ulcer of right thigh with other specified severity
+L97119	1	Non-pressure chronic ulcer of right thigh with unspecified severity
+L9712	0	Non-pressure chronic ulcer of left thigh
+L97121	1	Non-pressure chronic ulcer of left thigh limited to breakdown of skin
+L97122	1	Non-pressure chronic ulcer of left thigh with fat layer exposed
+L97123	1	Non-pressure chronic ulcer of left thigh with necrosis of muscle
+L97124	1	Non-pressure chronic ulcer of left thigh with necrosis of bone
+L97125	1	Non-pressure chronic ulcer of left thigh with muscle involvement without evidence of necrosis
+L97126	1	Non-pressure chronic ulcer of left thigh with bone involvement without evidence of necrosis
+L97128	1	Non-pressure chronic ulcer of left thigh with other specified severity
+L97129	1	Non-pressure chronic ulcer of left thigh with unspecified severity
+L972	0	Non-pressure chronic ulcer of calf
+L9720	0	Non-pressure chronic ulcer of unspecified calf
+L97201	1	Non-pressure chronic ulcer of unspecified calf limited to breakdown of skin
+L97202	1	Non-pressure chronic ulcer of unspecified calf with fat layer exposed
+L97203	1	Non-pressure chronic ulcer of unspecified calf with necrosis of muscle
+L97204	1	Non-pressure chronic ulcer of unspecified calf with necrosis of bone
+L97205	1	Non-pressure chronic ulcer of unspecified calf with muscle involvement without evidence of necrosis
+L97206	1	Non-pressure chronic ulcer of unspecified calf with bone involvement without evidence of necrosis
+L97208	1	Non-pressure chronic ulcer of unspecified calf with other specified severity
+L97209	1	Non-pressure chronic ulcer of unspecified calf with unspecified severity
+L9721	0	Non-pressure chronic ulcer of right calf
+L97211	1	Non-pressure chronic ulcer of right calf limited to breakdown of skin
+L97212	1	Non-pressure chronic ulcer of right calf with fat layer exposed
+L97213	1	Non-pressure chronic ulcer of right calf with necrosis of muscle
+L97214	1	Non-pressure chronic ulcer of right calf with necrosis of bone
+L97215	1	Non-pressure chronic ulcer of right calf with muscle involvement without evidence of necrosis
+L97216	1	Non-pressure chronic ulcer of right calf with bone involvement without evidence of necrosis
+L97218	1	Non-pressure chronic ulcer of right calf with other specified severity
+L97219	1	Non-pressure chronic ulcer of right calf with unspecified severity
+L9722	0	Non-pressure chronic ulcer of left calf
+L97221	1	Non-pressure chronic ulcer of left calf limited to breakdown of skin
+L97222	1	Non-pressure chronic ulcer of left calf with fat layer exposed
+L97223	1	Non-pressure chronic ulcer of left calf with necrosis of muscle
+L97224	1	Non-pressure chronic ulcer of left calf with necrosis of bone
+L97225	1	Non-pressure chronic ulcer of left calf with muscle involvement without evidence of necrosis
+L97226	1	Non-pressure chronic ulcer of left calf with bone involvement without evidence of necrosis
+L97228	1	Non-pressure chronic ulcer of left calf with other specified severity
+L97229	1	Non-pressure chronic ulcer of left calf with unspecified severity
+L973	0	Non-pressure chronic ulcer of ankle
+L9730	0	Non-pressure chronic ulcer of unspecified ankle
+L97301	1	Non-pressure chronic ulcer of unspecified ankle limited to breakdown of skin
+L97302	1	Non-pressure chronic ulcer of unspecified ankle with fat layer exposed
+L97303	1	Non-pressure chronic ulcer of unspecified ankle with necrosis of muscle
+L97304	1	Non-pressure chronic ulcer of unspecified ankle with necrosis of bone
+L97305	1	Non-pressure chronic ulcer of unspecified ankle with muscle involvement without evidence of necrosis
+L97306	1	Non-pressure chronic ulcer of unspecified ankle with bone involvement without evidence of necrosis
+L97308	1	Non-pressure chronic ulcer of unspecified ankle with other specified severity
+L97309	1	Non-pressure chronic ulcer of unspecified ankle with unspecified severity
+L9731	0	Non-pressure chronic ulcer of right ankle
+L97311	1	Non-pressure chronic ulcer of right ankle limited to breakdown of skin
+L97312	1	Non-pressure chronic ulcer of right ankle with fat layer exposed
+L97313	1	Non-pressure chronic ulcer of right ankle with necrosis of muscle
+L97314	1	Non-pressure chronic ulcer of right ankle with necrosis of bone
+L97315	1	Non-pressure chronic ulcer of right ankle with muscle involvement without evidence of necrosis
+L97316	1	Non-pressure chronic ulcer of right ankle with bone involvement without evidence of necrosis
+L97318	1	Non-pressure chronic ulcer of right ankle with other specified severity
+L97319	1	Non-pressure chronic ulcer of right ankle with unspecified severity
+L9732	0	Non-pressure chronic ulcer of left ankle
+L97321	1	Non-pressure chronic ulcer of left ankle limited to breakdown of skin
+L97322	1	Non-pressure chronic ulcer of left ankle with fat layer exposed
+L97323	1	Non-pressure chronic ulcer of left ankle with necrosis of muscle
+L97324	1	Non-pressure chronic ulcer of left ankle with necrosis of bone
+L97325	1	Non-pressure chronic ulcer of left ankle with muscle involvement without evidence of necrosis
+L97326	1	Non-pressure chronic ulcer of left ankle with bone involvement without evidence of necrosis
+L97328	1	Non-pressure chronic ulcer of left ankle with other specified severity
+L97329	1	Non-pressure chronic ulcer of left ankle with unspecified severity
+L974	0	Non-pressure chronic ulcer of heel and midfoot
+L9740	0	Non-pressure chronic ulcer of unspecified heel and midfoot
+L97401	1	Non-pressure chronic ulcer of unspecified heel and midfoot limited to breakdown of skin
+L97402	1	Non-pressure chronic ulcer of unspecified heel and midfoot with fat layer exposed
+L97403	1	Non-pressure chronic ulcer of unspecified heel and midfoot with necrosis of muscle
+L97404	1	Non-pressure chronic ulcer of unspecified heel and midfoot with necrosis of bone
+L97405	1	Non-pressure chronic ulcer of unspecified heel and midfoot with muscle involvement without evidence of necrosis
+L97406	1	Non-pressure chronic ulcer of unspecified heel and midfoot with bone involvement without evidence of necrosis
+L97408	1	Non-pressure chronic ulcer of unspecified heel and midfoot with other specified severity
+L97409	1	Non-pressure chronic ulcer of unspecified heel and midfoot with unspecified severity
+L9741	0	Non-pressure chronic ulcer of right heel and midfoot
+L97411	1	Non-pressure chronic ulcer of right heel and midfoot limited to breakdown of skin
+L97412	1	Non-pressure chronic ulcer of right heel and midfoot with fat layer exposed
+L97413	1	Non-pressure chronic ulcer of right heel and midfoot with necrosis of muscle
+L97414	1	Non-pressure chronic ulcer of right heel and midfoot with necrosis of bone
+L97415	1	Non-pressure chronic ulcer of right heel and midfoot with muscle involvement without evidence of necrosis
+L97416	1	Non-pressure chronic ulcer of right heel and midfoot with bone involvement without evidence of necrosis
+L97418	1	Non-pressure chronic ulcer of right heel and midfoot with other specified severity
+L97419	1	Non-pressure chronic ulcer of right heel and midfoot with unspecified severity
+L9742	0	Non-pressure chronic ulcer of left heel and midfoot
+L97421	1	Non-pressure chronic ulcer of left heel and midfoot limited to breakdown of skin
+L97422	1	Non-pressure chronic ulcer of left heel and midfoot with fat layer exposed
+L97423	1	Non-pressure chronic ulcer of left heel and midfoot with necrosis of muscle
+L97424	1	Non-pressure chronic ulcer of left heel and midfoot with necrosis of bone
+L97425	1	Non-pressure chronic ulcer of left heel and midfoot with muscle involvement without evidence of necrosis
+L97426	1	Non-pressure chronic ulcer of left heel and midfoot with bone involvement without evidence of necrosis
+L97428	1	Non-pressure chronic ulcer of left heel and midfoot with other specified severity
+L97429	1	Non-pressure chronic ulcer of left heel and midfoot with unspecified severity
+L975	0	Non-pressure chronic ulcer of other part of foot
+L9750	0	Non-pressure chronic ulcer of other part of unspecified foot
+L97501	1	Non-pressure chronic ulcer of other part of unspecified foot limited to breakdown of skin
+L97502	1	Non-pressure chronic ulcer of other part of unspecified foot with fat layer exposed
+L97503	1	Non-pressure chronic ulcer of other part of unspecified foot with necrosis of muscle
+L97504	1	Non-pressure chronic ulcer of other part of unspecified foot with necrosis of bone
+L97505	1	Non-pressure chronic ulcer of other part of unspecified foot with muscle involvement without evidence of necrosis
+L97506	1	Non-pressure chronic ulcer of other part of unspecified foot with bone involvement without evidence of necrosis
+L97508	1	Non-pressure chronic ulcer of other part of unspecified foot with other specified severity
+L97509	1	Non-pressure chronic ulcer of other part of unspecified foot with unspecified severity
+L9751	0	Non-pressure chronic ulcer of other part of right foot
+L97511	1	Non-pressure chronic ulcer of other part of right foot limited to breakdown of skin
+L97512	1	Non-pressure chronic ulcer of other part of right foot with fat layer exposed
+L97513	1	Non-pressure chronic ulcer of other part of right foot with necrosis of muscle
+L97514	1	Non-pressure chronic ulcer of other part of right foot with necrosis of bone
+L97515	1	Non-pressure chronic ulcer of other part of right foot with muscle involvement without evidence of necrosis
+L97516	1	Non-pressure chronic ulcer of other part of right foot with bone involvement without evidence of necrosis
+L97518	1	Non-pressure chronic ulcer of other part of right foot with other specified severity
+L97519	1	Non-pressure chronic ulcer of other part of right foot with unspecified severity
+L9752	0	Non-pressure chronic ulcer of other part of left foot
+L97521	1	Non-pressure chronic ulcer of other part of left foot limited to breakdown of skin
+L97522	1	Non-pressure chronic ulcer of other part of left foot with fat layer exposed
+L97523	1	Non-pressure chronic ulcer of other part of left foot with necrosis of muscle
+L97524	1	Non-pressure chronic ulcer of other part of left foot with necrosis of bone
+L97525	1	Non-pressure chronic ulcer of other part of left foot with muscle involvement without evidence of necrosis
+L97526	1	Non-pressure chronic ulcer of other part of left foot with bone involvement without evidence of necrosis
+L97528	1	Non-pressure chronic ulcer of other part of left foot with other specified severity
+L97529	1	Non-pressure chronic ulcer of other part of left foot with unspecified severity
+L978	0	Non-pressure chronic ulcer of other part of lower leg
+L9780	0	Non-pressure chronic ulcer of other part of unspecified lower leg
+L97801	1	Non-pressure chronic ulcer of other part of unspecified lower leg limited to breakdown of skin
+L97802	1	Non-pressure chronic ulcer of other part of unspecified lower leg with fat layer exposed
+L97803	1	Non-pressure chronic ulcer of other part of unspecified lower leg with necrosis of muscle
+L97804	1	Non-pressure chronic ulcer of other part of unspecified lower leg with necrosis of bone
+L97805	1	Non-pressure chronic ulcer of other part of unspecified lower leg with muscle involvement without evidence of necrosis
+L97806	1	Non-pressure chronic ulcer of other part of unspecified lower leg with bone involvement without evidence of necrosis
+L97808	1	Non-pressure chronic ulcer of other part of unspecified lower leg with other specified severity
+L97809	1	Non-pressure chronic ulcer of other part of unspecified lower leg with unspecified severity
+L9781	0	Non-pressure chronic ulcer of other part of right lower leg
+L97811	1	Non-pressure chronic ulcer of other part of right lower leg limited to breakdown of skin
+L97812	1	Non-pressure chronic ulcer of other part of right lower leg with fat layer exposed
+L97813	1	Non-pressure chronic ulcer of other part of right lower leg with necrosis of muscle
+L97814	1	Non-pressure chronic ulcer of other part of right lower leg with necrosis of bone
+L97815	1	Non-pressure chronic ulcer of other part of right lower leg with muscle involvement without evidence of necrosis
+L97816	1	Non-pressure chronic ulcer of other part of right lower leg with bone involvement without evidence of necrosis
+L97818	1	Non-pressure chronic ulcer of other part of right lower leg with other specified severity
+L97819	1	Non-pressure chronic ulcer of other part of right lower leg with unspecified severity
+L9782	0	Non-pressure chronic ulcer of other part of left lower leg
+L97821	1	Non-pressure chronic ulcer of other part of left lower leg limited to breakdown of skin
+L97822	1	Non-pressure chronic ulcer of other part of left lower leg with fat layer exposed
+L97823	1	Non-pressure chronic ulcer of other part of left lower leg with necrosis of muscle
+L97824	1	Non-pressure chronic ulcer of other part of left lower leg with necrosis of bone
+L97825	1	Non-pressure chronic ulcer of other part of left lower leg with muscle involvement without evidence of necrosis
+L97826	1	Non-pressure chronic ulcer of other part of left lower leg with bone involvement without evidence of necrosis
+L97828	1	Non-pressure chronic ulcer of other part of left lower leg with other specified severity
+L97829	1	Non-pressure chronic ulcer of other part of left lower leg with unspecified severity
+L979	0	Non-pressure chronic ulcer of unspecified part of lower leg
+L9790	0	Non-pressure chronic ulcer of unspecified part of unspecified lower leg
+L97901	1	Non-pressure chronic ulcer of unspecified part of unspecified lower leg limited to breakdown of skin
+L97902	1	Non-pressure chronic ulcer of unspecified part of unspecified lower leg with fat layer exposed
+L97903	1	Non-pressure chronic ulcer of unspecified part of unspecified lower leg with necrosis of muscle
+L97904	1	Non-pressure chronic ulcer of unspecified part of unspecified lower leg with necrosis of bone
+L97905	1	Non-pressure chronic ulcer of unspecified part of unspecified lower leg with muscle involvement without evidence of necrosis
+L97906	1	Non-pressure chronic ulcer of unspecified part of unspecified lower leg with bone involvement without evidence of necrosis
+L97908	1	Non-pressure chronic ulcer of unspecified part of unspecified lower leg with other specified severity
+L97909	1	Non-pressure chronic ulcer of unspecified part of unspecified lower leg with unspecified severity
+L9791	0	Non-pressure chronic ulcer of unspecified part of right lower leg
+L97911	1	Non-pressure chronic ulcer of unspecified part of right lower leg limited to breakdown of skin
+L97912	1	Non-pressure chronic ulcer of unspecified part of right lower leg with fat layer exposed
+L97913	1	Non-pressure chronic ulcer of unspecified part of right lower leg with necrosis of muscle
+L97914	1	Non-pressure chronic ulcer of unspecified part of right lower leg with necrosis of bone
+L97915	1	Non-pressure chronic ulcer of unspecified part of right lower leg with muscle involvement without evidence of necrosis
+L97916	1	Non-pressure chronic ulcer of unspecified part of right lower leg with bone involvement without evidence of necrosis
+L97918	1	Non-pressure chronic ulcer of unspecified part of right lower leg with other specified severity
+L97919	1	Non-pressure chronic ulcer of unspecified part of right lower leg with unspecified severity
+L9792	0	Non-pressure chronic ulcer of unspecified part of left lower leg
+L97921	1	Non-pressure chronic ulcer of unspecified part of left lower leg limited to breakdown of skin
+L97922	1	Non-pressure chronic ulcer of unspecified part of left lower leg with fat layer exposed
+L97923	1	Non-pressure chronic ulcer of unspecified part of left lower leg with necrosis of muscle
+L97924	1	Non-pressure chronic ulcer of unspecified part of left lower leg with necrosis of bone
+L97925	1	Non-pressure chronic ulcer of unspecified part of left lower leg with muscle involvement without evidence of necrosis
+L97926	1	Non-pressure chronic ulcer of unspecified part of left lower leg with bone involvement without evidence of necrosis
+L97928	1	Non-pressure chronic ulcer of unspecified part of left lower leg with other specified severity
+L97929	1	Non-pressure chronic ulcer of unspecified part of left lower leg with unspecified severity
+L98	0	Other disorders of skin and subcutaneous tissue, not elsewhere classified
+L980	1	Pyogenic granuloma
+L981	1	Factitial dermatitis
+L982	1	Febrile neutrophilic dermatosis [Sweet]
+L983	1	Eosinophilic cellulitis [Wells]
+L984	0	Non-pressure chronic ulcer of skin, not elsewhere classified
+L9841	0	Non-pressure chronic ulcer of buttock
+L98411	1	Non-pressure chronic ulcer of buttock limited to breakdown of skin
+L98412	1	Non-pressure chronic ulcer of buttock with fat layer exposed
+L98413	1	Non-pressure chronic ulcer of buttock with necrosis of muscle
+L98414	1	Non-pressure chronic ulcer of buttock with necrosis of bone
+L98415	1	Non-pressure chronic ulcer of buttock with muscle involvement without evidence of necrosis
+L98416	1	Non-pressure chronic ulcer of buttock with bone involvement without evidence of necrosis
+L98418	1	Non-pressure chronic ulcer of buttock with other specified severity
+L98419	1	Non-pressure chronic ulcer of buttock with unspecified severity
+L9842	0	Non-pressure chronic ulcer of back
+L98421	1	Non-pressure chronic ulcer of back limited to breakdown of skin
+L98422	1	Non-pressure chronic ulcer of back with fat layer exposed
+L98423	1	Non-pressure chronic ulcer of back with necrosis of muscle
+L98424	1	Non-pressure chronic ulcer of back with necrosis of bone
+L98425	1	Non-pressure chronic ulcer of back with muscle involvement without evidence of necrosis
+L98426	1	Non-pressure chronic ulcer of back with bone involvement without evidence of necrosis
+L98428	1	Non-pressure chronic ulcer of back with other specified severity
+L98429	1	Non-pressure chronic ulcer of back with unspecified severity
+L9843	0	Non-pressure chronic ulcer of abdomen
+L98431	1	Non-pressure chronic ulcer of abdomen limited to breakdown of skin
+L98432	1	Non-pressure chronic ulcer of abdomen with fat layer exposed
+L98433	1	Non-pressure chronic ulcer of abdomen with necrosis of muscle
+L98434	1	Non-pressure chronic ulcer of abdomen with necrosis of bone
+L98435	1	Non-pressure chronic ulcer of abdomen with muscle involvement without evidence of necrosis
+L98436	1	Non-pressure chronic ulcer of abdomen with bone involvement without evidence of necrosis
+L98438	1	Non-pressure chronic ulcer of abdomen with other specified severity
+L98439	1	Non-pressure chronic ulcer of abdomen with unspecified severity
+L9844	0	Non-pressure chronic ulcer of chest
+L98441	1	Non-pressure chronic ulcer of chest limited to breakdown of skin
+L98442	1	Non-pressure chronic ulcer of chest with fat layer exposed
+L98443	1	Non-pressure chronic ulcer of chest with necrosis of muscle
+L98444	1	Non-pressure chronic ulcer of chest with necrosis of bone
+L98445	1	Non-pressure chronic ulcer of chest with muscle involvement without evidence of necrosis
+L98446	1	Non-pressure chronic ulcer of chest with bone involvement without evidence of necrosis
+L98448	1	Non-pressure chronic ulcer of chest with other specified severity
+L98449	1	Non-pressure chronic ulcer of chest with unspecified severity
+L9845	0	Non-pressure chronic ulcer of neck
+L98451	1	Non-pressure chronic ulcer of neck limited to breakdown of skin
+L98452	1	Non-pressure chronic ulcer of neck with fat layer exposed
+L98453	1	Non-pressure chronic ulcer of neck with necrosis of muscle
+L98454	1	Non-pressure chronic ulcer of neck with necrosis of bone
+L98455	1	Non-pressure chronic ulcer of neck with muscle involvement without evidence of necrosis
+L98456	1	Non-pressure chronic ulcer of neck with bone involvement without evidence of necrosis
+L98458	1	Non-pressure chronic ulcer of neck with other specified severity
+L98459	1	Non-pressure chronic ulcer of neck with unspecified severity
+L9846	0	Non-pressure chronic ulcer of face
+L98461	1	Non-pressure chronic ulcer of face limited to breakdown of skin
+L98462	1	Non-pressure chronic ulcer of face with fat layer exposed
+L98463	1	Non-pressure chronic ulcer of face with necrosis of muscle
+L98464	1	Non-pressure chronic ulcer of face with necrosis of bone
+L98465	1	Non-pressure chronic ulcer of face with muscle involvement without evidence of necrosis
+L98466	1	Non-pressure chronic ulcer of face with bone involvement without evidence of necrosis
+L98468	1	Non-pressure chronic ulcer of face with other specified severity
+L98469	1	Non-pressure chronic ulcer of face with unspecified severity
+L9847	0	Non-pressure chronic ulcer of groin
+L98471	1	Non-pressure chronic ulcer of groin limited to breakdown of skin
+L98472	1	Non-pressure chronic ulcer of groin with fat layer exposed
+L98473	1	Non-pressure chronic ulcer of groin with necrosis of muscle
+L98474	1	Non-pressure chronic ulcer of groin with necrosis of bone
+L98475	1	Non-pressure chronic ulcer of groin with muscle involvement without evidence of necrosis
+L98476	1	Non-pressure chronic ulcer of groin with bone involvement without evidence of necrosis
+L98478	1	Non-pressure chronic ulcer of groin with other specified severity
+L98479	1	Non-pressure chronic ulcer of groin with unspecified severity
+L9849	0	Non-pressure chronic ulcer of skin of other sites
+L98491	1	Non-pressure chronic ulcer of skin of other sites limited to breakdown of skin
+L98492	1	Non-pressure chronic ulcer of skin of other sites with fat layer exposed
+L98493	1	Non-pressure chronic ulcer of skin of other sites with necrosis of muscle
+L98494	1	Non-pressure chronic ulcer of skin of other sites with necrosis of bone
+L98495	1	Non-pressure chronic ulcer of skin of other sites with muscle involvement without evidence of necrosis
+L98496	1	Non-pressure chronic ulcer of skin of other sites with bone involvement without evidence of necrosis
+L98498	1	Non-pressure chronic ulcer of skin of other sites with other specified severity
+L98499	1	Non-pressure chronic ulcer of skin of other sites with unspecified severity
+L98A	0	Non-pressure chronic ulcer of upper limb, not elsewhere classified
+L98A1	0	Non-pressure chronic ulcer of upper arm
+L98A11	0	Non-pressure chronic ulcer of right upper arm
+L98A111	1	Non-pressure chronic ulcer of right upper arm limited to breakdown of skin
+L98A112	1	Non-pressure chronic ulcer of right upper arm with fat layer exposed
+L98A113	1	Non-pressure chronic ulcer of right upper arm with necrosis of muscle
+L98A114	1	Non-pressure chronic ulcer of right upper arm with necrosis of bone
+L98A115	1	Non-pressure chronic ulcer of right upper arm with muscle involvement without evidence of necrosis
+L98A116	1	Non-pressure chronic ulcer of right upper arm with bone involvement without evidence of necrosis
+L98A118	1	Non-pressure chronic ulcer of right upper arm with other specified severity
+L98A119	1	Non-pressure chronic ulcer of right upper arm with unspecified severity
+L98A12	0	Non-pressure chronic ulcer of left upper arm
+L98A121	1	Non-pressure chronic ulcer of left upper arm limited to breakdown of skin
+L98A122	1	Non-pressure chronic ulcer of left upper arm with fat layer exposed
+L98A123	1	Non-pressure chronic ulcer of left upper arm with necrosis of muscle
+L98A124	1	Non-pressure chronic ulcer of left upper arm with necrosis of bone
+L98A125	1	Non-pressure chronic ulcer of left upper arm with muscle involvement without evidence of necrosis
+L98A126	1	Non-pressure chronic ulcer of left upper arm with bone involvement without evidence of necrosis
+L98A128	1	Non-pressure chronic ulcer of left upper arm with other specified severity
+L98A129	1	Non-pressure chronic ulcer of left upper arm with unspecified severity
+L98A19	0	Non-pressure chronic ulcer of unspecified upper arm
+L98A191	1	Non-pressure chronic ulcer of unspecified upper arm limited to breakdown of skin
+L98A192	1	Non-pressure chronic ulcer of unspecified upper arm with fat layer exposed
+L98A193	1	Non-pressure chronic ulcer of unspecified upper arm with necrosis of muscle
+L98A194	1	Non-pressure chronic ulcer of unspecified upper arm with necrosis of bone
+L98A195	1	Non-pressure chronic ulcer of unspecified upper arm with muscle involvement without evidence of necrosis
+L98A196	1	Non-pressure chronic ulcer of unspecified upper arm with bone involvement without evidence of necrosis
+L98A198	1	Non-pressure chronic ulcer of unspecified upper arm with other specified severity
+L98A199	1	Non-pressure chronic ulcer of unspecified upper arm with unspecified severity
+L98A2	0	Non-pressure chronic ulcer of forearm
+L98A21	0	Non-pressure chronic ulcer of right forearm
+L98A211	1	Non-pressure chronic ulcer of right forearm limited to breakdown of skin
+L98A212	1	Non-pressure chronic ulcer of right forearm with fat layer exposed
+L98A213	1	Non-pressure chronic ulcer of right forearm with necrosis of muscle
+L98A214	1	Non-pressure chronic ulcer of right forearm with necrosis of bone
+L98A215	1	Non-pressure chronic ulcer of right forearm with muscle involvement without evidence of necrosis
+L98A216	1	Non-pressure chronic ulcer of right forearm with bone involvement without evidence of necrosis
+L98A218	1	Non-pressure chronic ulcer of right forearm with other specified severity
+L98A219	1	Non-pressure chronic ulcer of right forearm with unspecified severity
+L98A22	0	Non-pressure chronic ulcer of left forearm
+L98A221	1	Non-pressure chronic ulcer of left forearm limited to breakdown of skin
+L98A222	1	Non-pressure chronic ulcer of left forearm with fat layer exposed
+L98A223	1	Non-pressure chronic ulcer of left forearm with necrosis of muscle
+L98A224	1	Non-pressure chronic ulcer of left forearm with necrosis of bone
+L98A225	1	Non-pressure chronic ulcer of left forearm with muscle involvement without evidence of necrosis
+L98A226	1	Non-pressure chronic ulcer of left forearm with bone involvement without evidence of necrosis
+L98A228	1	Non-pressure chronic ulcer of left forearm with other specified severity
+L98A229	1	Non-pressure chronic ulcer of left forearm with unspecified severity
+L98A29	0	Non-pressure chronic ulcer of unspecified forearm
+L98A291	1	Non-pressure chronic ulcer of unspecified forearm limited to breakdown of skin
+L98A292	1	Non-pressure chronic ulcer of unspecified forearm with fat layer exposed
+L98A293	1	Non-pressure chronic ulcer of unspecified forearm with necrosis of muscle
+L98A294	1	Non-pressure chronic ulcer of unspecified forearm with necrosis of bone
+L98A295	1	Non-pressure chronic ulcer of unspecified forearm with muscle involvement without evidence of necrosis
+L98A296	1	Non-pressure chronic ulcer of unspecified forearm with bone involvement without evidence of necrosis
+L98A298	1	Non-pressure chronic ulcer of unspecified forearm with other specified severity
+L98A299	1	Non-pressure chronic ulcer of unspecified forearm with unspecified severity
+L98A3	0	Non-pressure chronic ulcer of hand
+L98A31	0	Non-pressure chronic ulcer of right hand
+L98A311	1	Non-pressure chronic ulcer of right hand limited to breakdown of skin
+L98A312	1	Non-pressure chronic ulcer of right hand with fat layer exposed
+L98A313	1	Non-pressure chronic ulcer of right hand with necrosis of muscle
+L98A314	1	Non-pressure chronic ulcer of right hand with necrosis of bone
+L98A315	1	Non-pressure chronic ulcer of right hand with muscle involvement without evidence of necrosis
+L98A316	1	Non-pressure chronic ulcer of right hand with bone involvement without evidence of necrosis
+L98A318	1	Non-pressure chronic ulcer of right hand with other specified severity
+L98A319	1	Non-pressure chronic ulcer of right hand with unspecified severity
+L98A32	0	Non-pressure chronic ulcer of left hand
+L98A321	1	Non-pressure chronic ulcer of left hand limited to breakdown of skin
+L98A322	1	Non-pressure chronic ulcer of left hand with fat layer exposed
+L98A323	1	Non-pressure chronic ulcer of left hand with necrosis of muscle
+L98A324	1	Non-pressure chronic ulcer of left hand with necrosis of bone
+L98A325	1	Non-pressure chronic ulcer of left hand with muscle involvement without evidence of necrosis
+L98A326	1	Non-pressure chronic ulcer of left hand with bone involvement without evidence of necrosis
+L98A328	1	Non-pressure chronic ulcer of left hand with other specified severity
+L98A329	1	Non-pressure chronic ulcer of left hand with unspecified severity
+L98A39	0	Non-pressure chronic ulcer of unspecified hand
+L98A391	1	Non-pressure chronic ulcer of unspecified hand limited to breakdown of skin
+L98A392	1	Non-pressure chronic ulcer of unspecified hand with fat layer exposed
+L98A393	1	Non-pressure chronic ulcer of unspecified hand with necrosis of muscle
+L98A394	1	Non-pressure chronic ulcer of unspecified hand with necrosis of bone
+L98A395	1	Non-pressure chronic ulcer of unspecified hand with muscle involvement without evidence of necrosis
+L98A396	1	Non-pressure chronic ulcer of unspecified hand with bone involvement without evidence of necrosis
+L98A398	1	Non-pressure chronic ulcer of unspecified hand with other specified severity
+L98A399	1	Non-pressure chronic ulcer of unspecified hand with unspecified severity
+L985	1	Mucinosis of the skin
+L986	1	Other infiltrative disorders of the skin and subcutaneous tissue
+L987	1	Excessive and redundant skin and subcutaneous tissue
+L988	1	Other specified disorders of the skin and subcutaneous tissue
+L989	1	Disorder of the skin and subcutaneous tissue, unspecified
+L99	1	Other disorders of skin and subcutaneous tissue in diseases classified elsewhere

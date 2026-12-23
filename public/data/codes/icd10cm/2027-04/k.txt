@@ -1,0 +1,1117 @@
+K00	0	Disorders of tooth development and eruption
+K000	1	Anodontia
+K001	1	Supernumerary teeth
+K002	1	Abnormalities of size and form of teeth
+K003	1	Mottled teeth
+K004	1	Disturbances in tooth formation
+K005	1	Hereditary disturbances in tooth structure, not elsewhere classified
+K006	1	Disturbances in tooth eruption
+K007	1	Teething syndrome
+K008	1	Other disorders of tooth development
+K009	1	Disorder of tooth development, unspecified
+K01	0	Embedded and impacted teeth
+K010	1	Embedded teeth
+K011	1	Impacted teeth
+K02	0	Dental caries
+K023	1	Arrested dental caries
+K025	0	Dental caries on pit and fissure surface
+K0251	1	Dental caries on pit and fissure surface limited to enamel
+K0252	1	Dental caries on pit and fissure surface penetrating into dentin
+K0253	1	Dental caries on pit and fissure surface penetrating into pulp
+K026	0	Dental caries on smooth surface
+K0261	1	Dental caries on smooth surface limited to enamel
+K0262	1	Dental caries on smooth surface penetrating into dentin
+K0263	1	Dental caries on smooth surface penetrating into pulp
+K027	1	Dental root caries
+K029	1	Dental caries, unspecified
+K03	0	Other diseases of hard tissues of teeth
+K030	1	Excessive attrition of teeth
+K031	1	Abrasion of teeth
+K032	1	Erosion of teeth
+K033	1	Pathological resorption of teeth
+K034	1	Hypercementosis
+K035	1	Ankylosis of teeth
+K036	1	Deposits [accretions] on teeth
+K037	1	Posteruptive color changes of dental hard tissues
+K038	0	Other specified diseases of hard tissues of teeth
+K0381	1	Cracked tooth
+K0389	1	Other specified diseases of hard tissues of teeth
+K039	1	Disease of hard tissues of teeth, unspecified
+K04	0	Diseases of pulp and periapical tissues
+K040	0	Pulpitis
+K0401	1	Reversible pulpitis
+K0402	1	Irreversible pulpitis
+K041	1	Necrosis of pulp
+K042	1	Pulp degeneration
+K043	1	Abnormal hard tissue formation in pulp
+K044	1	Acute apical periodontitis of pulpal origin
+K045	1	Chronic apical periodontitis
+K046	1	Periapical abscess with sinus
+K047	1	Periapical abscess without sinus
+K048	1	Radicular cyst
+K049	0	Other and unspecified diseases of pulp and periapical tissues
+K0490	1	Unspecified diseases of pulp and periapical tissues
+K0499	1	Other diseases of pulp and periapical tissues
+K05	0	Gingivitis and periodontal diseases
+K050	0	Acute gingivitis
+K0500	1	Acute gingivitis, plaque induced
+K0501	1	Acute gingivitis, non-plaque induced
+K051	0	Chronic gingivitis
+K0510	1	Chronic gingivitis, plaque induced
+K0511	1	Chronic gingivitis, non-plaque induced
+K052	0	Aggressive periodontitis
+K0520	1	Aggressive periodontitis, unspecified
+K0521	0	Aggressive periodontitis, localized
+K05211	1	Aggressive periodontitis, localized, slight
+K05212	1	Aggressive periodontitis, localized, moderate
+K05213	1	Aggressive periodontitis, localized, severe
+K05219	1	Aggressive periodontitis, localized, unspecified severity
+K0522	0	Aggressive periodontitis, generalized
+K05221	1	Aggressive periodontitis, generalized, slight
+K05222	1	Aggressive periodontitis, generalized, moderate
+K05223	1	Aggressive periodontitis, generalized, severe
+K05229	1	Aggressive periodontitis, generalized, unspecified severity
+K053	0	Chronic periodontitis
+K0530	1	Chronic periodontitis, unspecified
+K0531	0	Chronic periodontitis, localized
+K05311	1	Chronic periodontitis, localized, slight
+K05312	1	Chronic periodontitis, localized, moderate
+K05313	1	Chronic periodontitis, localized, severe
+K05319	1	Chronic periodontitis, localized, unspecified severity
+K0532	0	Chronic periodontitis, generalized
+K05321	1	Chronic periodontitis, generalized, slight
+K05322	1	Chronic periodontitis, generalized, moderate
+K05323	1	Chronic periodontitis, generalized, severe
+K05329	1	Chronic periodontitis, generalized, unspecified severity
+K054	1	Periodontosis
+K055	1	Other periodontal diseases
+K056	1	Periodontal disease, unspecified
+K06	0	Other disorders of gingiva and edentulous alveolar ridge
+K060	0	Gingival recession
+K0601	0	Gingival recession, localized
+K06010	1	Localized gingival recession, unspecified
+K06011	1	Localized gingival recession, minimal
+K06012	1	Localized gingival recession, moderate
+K06013	1	Localized gingival recession, severe
+K0602	0	Gingival recession, generalized
+K06020	1	Generalized gingival recession, unspecified
+K06021	1	Generalized gingival recession, minimal
+K06022	1	Generalized gingival recession, moderate
+K06023	1	Generalized gingival recession, severe
+K061	1	Gingival enlargement
+K062	1	Gingival and edentulous alveolar ridge lesions associated with trauma
+K063	1	Horizontal alveolar bone loss
+K068	1	Other specified disorders of gingiva and edentulous alveolar ridge
+K069	1	Disorder of gingiva and edentulous alveolar ridge, unspecified
+K08	0	Other disorders of teeth and supporting structures
+K080	1	Exfoliation of teeth due to systemic causes
+K081	0	Complete loss of teeth
+K0810	0	Complete loss of teeth, unspecified cause
+K08101	1	Complete loss of teeth, unspecified cause, class I
+K08102	1	Complete loss of teeth, unspecified cause, class II
+K08103	1	Complete loss of teeth, unspecified cause, class III
+K08104	1	Complete loss of teeth, unspecified cause, class IV
+K08109	1	Complete loss of teeth, unspecified cause, unspecified class
+K0811	0	Complete loss of teeth due to trauma
+K08111	1	Complete loss of teeth due to trauma, class I
+K08112	1	Complete loss of teeth due to trauma, class II
+K08113	1	Complete loss of teeth due to trauma, class III
+K08114	1	Complete loss of teeth due to trauma, class IV
+K08119	1	Complete loss of teeth due to trauma, unspecified class
+K0812	0	Complete loss of teeth due to periodontal diseases
+K08121	1	Complete loss of teeth due to periodontal diseases, class I
+K08122	1	Complete loss of teeth due to periodontal diseases, class II
+K08123	1	Complete loss of teeth due to periodontal diseases, class III
+K08124	1	Complete loss of teeth due to periodontal diseases, class IV
+K08129	1	Complete loss of teeth due to periodontal diseases, unspecified class
+K0813	0	Complete loss of teeth due to caries
+K08131	1	Complete loss of teeth due to caries, class I
+K08132	1	Complete loss of teeth due to caries, class II
+K08133	1	Complete loss of teeth due to caries, class III
+K08134	1	Complete loss of teeth due to caries, class IV
+K08139	1	Complete loss of teeth due to caries, unspecified class
+K0819	0	Complete loss of teeth due to other specified cause
+K08191	1	Complete loss of teeth due to other specified cause, class I
+K08192	1	Complete loss of teeth due to other specified cause, class II
+K08193	1	Complete loss of teeth due to other specified cause, class III
+K08194	1	Complete loss of teeth due to other specified cause, class IV
+K08199	1	Complete loss of teeth due to other specified cause, unspecified class
+K082	0	Atrophy of edentulous alveolar ridge
+K0820	1	Unspecified atrophy of edentulous alveolar ridge
+K0821	1	Minimal atrophy of the mandible
+K0822	1	Moderate atrophy of the mandible
+K0823	1	Severe atrophy of the mandible
+K0824	1	Minimal atrophy of maxilla
+K0825	1	Moderate atrophy of the maxilla
+K0826	1	Severe atrophy of the maxilla
+K083	1	Retained dental root
+K084	0	Partial loss of teeth
+K0840	0	Partial loss of teeth, unspecified cause
+K08401	1	Partial loss of teeth, unspecified cause, class I
+K08402	1	Partial loss of teeth, unspecified cause, class II
+K08403	1	Partial loss of teeth, unspecified cause, class III
+K08404	1	Partial loss of teeth, unspecified cause, class IV
+K08409	1	Partial loss of teeth, unspecified cause, unspecified class
+K0841	0	Partial loss of teeth due to trauma
+K08411	1	Partial loss of teeth due to trauma, class I
+K08412	1	Partial loss of teeth due to trauma, class II
+K08413	1	Partial loss of teeth due to trauma, class III
+K08414	1	Partial loss of teeth due to trauma, class IV
+K08419	1	Partial loss of teeth due to trauma, unspecified class
+K0842	0	Partial loss of teeth due to periodontal diseases
+K08421	1	Partial loss of teeth due to periodontal diseases, class I
+K08422	1	Partial loss of teeth due to periodontal diseases, class II
+K08423	1	Partial loss of teeth due to periodontal diseases, class III
+K08424	1	Partial loss of teeth due to periodontal diseases, class IV
+K08429	1	Partial loss of teeth due to periodontal diseases, unspecified class
+K0843	0	Partial loss of teeth due to caries
+K08431	1	Partial loss of teeth due to caries, class I
+K08432	1	Partial loss of teeth due to caries, class II
+K08433	1	Partial loss of teeth due to caries, class III
+K08434	1	Partial loss of teeth due to caries, class IV
+K08439	1	Partial loss of teeth due to caries, unspecified class
+K0849	0	Partial loss of teeth due to other specified cause
+K08491	1	Partial loss of teeth due to other specified cause, class I
+K08492	1	Partial loss of teeth due to other specified cause, class II
+K08493	1	Partial loss of teeth due to other specified cause, class III
+K08494	1	Partial loss of teeth due to other specified cause, class IV
+K08499	1	Partial loss of teeth due to other specified cause, unspecified class
+K085	0	Unsatisfactory restoration of tooth
+K0850	1	Unsatisfactory restoration of tooth, unspecified
+K0851	1	Open restoration margins of tooth
+K0852	1	Unrepairable overhanging of dental restorative materials
+K0853	0	Fractured dental restorative material
+K08530	1	Fractured dental restorative material without loss of material
+K08531	1	Fractured dental restorative material with loss of material
+K08539	1	Fractured dental restorative material, unspecified
+K0854	1	Contour of existing restoration of tooth biologically incompatible with oral health
+K0855	1	Allergy to existing dental restorative material
+K0856	1	Poor aesthetic of existing restoration of tooth
+K0859	1	Other unsatisfactory restoration of tooth
+K088	0	Other specified disorders of teeth and supporting structures
+K0881	1	Primary occlusal trauma
+K0882	1	Secondary occlusal trauma
+K0889	1	Other specified disorders of teeth and supporting structures
+K089	1	Disorder of teeth and supporting structures, unspecified
+K09	0	Cysts of oral region, not elsewhere classified
+K090	1	Developmental odontogenic cysts
+K091	1	Developmental (nonodontogenic) cysts of oral region
+K098	1	Other cysts of oral region, not elsewhere classified
+K099	1	Cyst of oral region, unspecified
+K11	0	Diseases of salivary glands
+K110	1	Atrophy of salivary gland
+K111	1	Hypertrophy of salivary gland
+K112	0	Sialoadenitis
+K1120	1	Sialoadenitis, unspecified
+K1121	1	Acute sialoadenitis
+K1122	1	Acute recurrent sialoadenitis
+K1123	1	Chronic sialoadenitis
+K113	1	Abscess of salivary gland
+K114	1	Fistula of salivary gland
+K115	1	Sialolithiasis
+K116	1	Mucocele of salivary gland
+K117	1	Disturbances of salivary secretion
+K118	1	Other diseases of salivary glands
+K119	1	Disease of salivary gland, unspecified
+K12	0	Stomatitis and related lesions
+K120	1	Recurrent oral aphthae
+K121	1	Other forms of stomatitis
+K122	1	Cellulitis and abscess of mouth
+K123	0	Oral mucositis (ulcerative)
+K1230	1	Oral mucositis (ulcerative), unspecified
+K1231	1	Oral mucositis (ulcerative) due to antineoplastic therapy
+K1232	1	Oral mucositis (ulcerative) due to other drugs
+K1233	1	Oral mucositis (ulcerative) due to radiation
+K1239	1	Other oral mucositis (ulcerative)
+K13	0	Other diseases of lip and oral mucosa
+K130	1	Diseases of lips
+K131	1	Cheek and lip biting
+K132	0	Leukoplakia and other disturbances of oral epithelium, including tongue
+K1321	1	Leukoplakia of oral mucosa, including tongue
+K1322	1	Minimal keratinized residual ridge mucosa
+K1323	1	Excessive keratinized residual ridge mucosa
+K1324	1	Leukokeratosis nicotina palati
+K1329	1	Other disturbances of oral epithelium, including tongue
+K133	1	Hairy leukoplakia
+K134	1	Granuloma and granuloma-like lesions of oral mucosa
+K135	1	Oral submucous fibrosis
+K136	1	Irritative hyperplasia of oral mucosa
+K137	0	Other and unspecified lesions of oral mucosa
+K1370	1	Unspecified lesions of oral mucosa
+K1379	1	Other lesions of oral mucosa
+K14	0	Diseases of tongue
+K140	1	Glossitis
+K141	1	Geographic tongue
+K142	1	Median rhomboid glossitis
+K143	1	Hypertrophy of tongue papillae
+K144	1	Atrophy of tongue papillae
+K145	1	Plicated tongue
+K146	1	Glossodynia
+K148	1	Other diseases of tongue
+K149	1	Disease of tongue, unspecified
+K20	0	Esophagitis
+K200	1	Eosinophilic esophagitis
+K208	0	Other esophagitis
+K2080	1	Other esophagitis without bleeding
+K2081	1	Other esophagitis with bleeding
+K209	0	Esophagitis, unspecified
+K2090	1	Esophagitis, unspecified without bleeding
+K2091	1	Esophagitis, unspecified with bleeding
+K21	0	Gastro-esophageal reflux disease
+K210	0	Gastro-esophageal reflux disease with esophagitis
+K2100	1	Gastro-esophageal reflux disease with esophagitis, without bleeding
+K2101	1	Gastro-esophageal reflux disease with esophagitis, with bleeding
+K219	1	Gastro-esophageal reflux disease without esophagitis
+K22	0	Other diseases of esophagus
+K220	1	Achalasia of cardia
+K221	0	Ulcer of esophagus
+K2210	1	Ulcer of esophagus without bleeding
+K2211	1	Ulcer of esophagus with bleeding
+K222	1	Esophageal obstruction
+K223	1	Perforation of esophagus
+K224	1	Dyskinesia of esophagus
+K225	1	Diverticulum of esophagus, acquired
+K226	1	Gastro-esophageal laceration-hemorrhage syndrome
+K227	0	Barrett's esophagus
+K2270	1	Barrett's esophagus without dysplasia
+K2271	0	Barrett's esophagus with dysplasia
+K22710	1	Barrett's esophagus with low grade dysplasia
+K22711	1	Barrett's esophagus with high grade dysplasia
+K22719	1	Barrett's esophagus with dysplasia, unspecified
+K228	0	Other specified diseases of esophagus
+K2281	1	Esophageal polyp
+K2282	1	Esophagogastric junction polyp
+K2289	1	Other specified disease of esophagus
+K229	1	Disease of esophagus, unspecified
+K23	1	Disorders of esophagus in diseases classified elsewhere
+K25	0	Gastric ulcer
+K250	1	Acute gastric ulcer with hemorrhage
+K251	1	Acute gastric ulcer with perforation
+K252	1	Acute gastric ulcer with both hemorrhage and perforation
+K253	1	Acute gastric ulcer without hemorrhage or perforation
+K254	1	Chronic or unspecified gastric ulcer with hemorrhage
+K255	1	Chronic or unspecified gastric ulcer with perforation
+K256	1	Chronic or unspecified gastric ulcer with both hemorrhage and perforation
+K257	1	Chronic gastric ulcer without hemorrhage or perforation
+K259	1	Gastric ulcer, unspecified as acute or chronic, without hemorrhage or perforation
+K26	0	Duodenal ulcer
+K260	1	Acute duodenal ulcer with hemorrhage
+K261	1	Acute duodenal ulcer with perforation
+K262	1	Acute duodenal ulcer with both hemorrhage and perforation
+K263	1	Acute duodenal ulcer without hemorrhage or perforation
+K264	1	Chronic or unspecified duodenal ulcer with hemorrhage
+K265	1	Chronic or unspecified duodenal ulcer with perforation
+K266	1	Chronic or unspecified duodenal ulcer with both hemorrhage and perforation
+K267	1	Chronic duodenal ulcer without hemorrhage or perforation
+K269	1	Duodenal ulcer, unspecified as acute or chronic, without hemorrhage or perforation
+K27	0	Peptic ulcer, site unspecified
+K270	1	Acute peptic ulcer, site unspecified, with hemorrhage
+K271	1	Acute peptic ulcer, site unspecified, with perforation
+K272	1	Acute peptic ulcer, site unspecified, with both hemorrhage and perforation
+K273	1	Acute peptic ulcer, site unspecified, without hemorrhage or perforation
+K274	1	Chronic or unspecified peptic ulcer, site unspecified, with hemorrhage
+K275	1	Chronic or unspecified peptic ulcer, site unspecified, with perforation
+K276	1	Chronic or unspecified peptic ulcer, site unspecified, with both hemorrhage and perforation
+K277	1	Chronic peptic ulcer, site unspecified, without hemorrhage or perforation
+K279	1	Peptic ulcer, site unspecified, unspecified as acute or chronic, without hemorrhage or perforation
+K28	0	Gastrojejunal ulcer
+K280	1	Acute gastrojejunal ulcer with hemorrhage
+K281	1	Acute gastrojejunal ulcer with perforation
+K282	1	Acute gastrojejunal ulcer with both hemorrhage and perforation
+K283	1	Acute gastrojejunal ulcer without hemorrhage or perforation
+K284	1	Chronic or unspecified gastrojejunal ulcer with hemorrhage
+K285	1	Chronic or unspecified gastrojejunal ulcer with perforation
+K286	1	Chronic or unspecified gastrojejunal ulcer with both hemorrhage and perforation
+K287	1	Chronic gastrojejunal ulcer without hemorrhage or perforation
+K289	1	Gastrojejunal ulcer, unspecified as acute or chronic, without hemorrhage or perforation
+K29	0	Gastritis and duodenitis
+K290	0	Acute gastritis
+K2900	1	Acute gastritis without bleeding
+K2901	1	Acute gastritis with bleeding
+K292	0	Alcoholic gastritis
+K2920	1	Alcoholic gastritis without bleeding
+K2921	1	Alcoholic gastritis with bleeding
+K293	0	Chronic superficial gastritis
+K2930	1	Chronic superficial gastritis without bleeding
+K2931	1	Chronic superficial gastritis with bleeding
+K294	0	Chronic atrophic gastritis
+K2940	1	Chronic atrophic gastritis without bleeding
+K2941	1	Chronic atrophic gastritis with bleeding
+K295	0	Unspecified chronic gastritis
+K2950	1	Unspecified chronic gastritis without bleeding
+K2951	1	Unspecified chronic gastritis with bleeding
+K296	0	Other gastritis
+K2960	1	Other gastritis without bleeding
+K2961	1	Other gastritis with bleeding
+K297	0	Gastritis, unspecified
+K2970	1	Gastritis, unspecified, without bleeding
+K2971	1	Gastritis, unspecified, with bleeding
+K298	0	Duodenitis
+K2980	1	Duodenitis without bleeding
+K2981	1	Duodenitis with bleeding
+K299	0	Gastroduodenitis, unspecified
+K2990	1	Gastroduodenitis, unspecified, without bleeding
+K2991	1	Gastroduodenitis, unspecified, with bleeding
+K30	1	Functional dyspepsia
+K31	0	Other diseases of stomach and duodenum
+K310	1	Acute dilatation of stomach
+K311	1	Adult hypertrophic pyloric stenosis
+K31B	1	Hypertrophic pyloric stenosis, in childhood
+K312	1	Hourglass stricture and stenosis of stomach
+K313	1	Pylorospasm, not elsewhere classified
+K314	1	Gastric diverticulum
+K315	1	Obstruction of duodenum
+K316	1	Fistula of stomach and duodenum
+K317	1	Polyp of stomach and duodenum
+K318	0	Other specified diseases of stomach and duodenum
+K3181	0	Angiodysplasia of stomach and duodenum
+K31811	1	Angiodysplasia of stomach and duodenum with bleeding
+K31819	1	Angiodysplasia of stomach and duodenum without bleeding
+K3182	1	Dieulafoy lesion (hemorrhagic) of stomach and duodenum
+K3183	1	Achlorhydria
+K3184	1	Gastroparesis
+K3189	1	Other diseases of stomach and duodenum
+K319	1	Disease of stomach and duodenum, unspecified
+K31A	0	Gastric intestinal metaplasia
+K31A0	1	Gastric intestinal metaplasia, unspecified
+K31A1	0	Gastric intestinal metaplasia without dysplasia
+K31A11	1	Gastric intestinal metaplasia without dysplasia, involving the antrum
+K31A12	1	Gastric intestinal metaplasia without dysplasia, involving the body (corpus)
+K31A13	1	Gastric intestinal metaplasia without dysplasia, involving the fundus
+K31A14	1	Gastric intestinal metaplasia without dysplasia, involving the cardia
+K31A15	1	Gastric intestinal metaplasia without dysplasia, involving multiple sites
+K31A19	1	Gastric intestinal metaplasia without dysplasia, unspecified site
+K31A2	0	Gastric intestinal metaplasia with dysplasia
+K31A21	1	Gastric intestinal metaplasia with low grade dysplasia
+K31A22	1	Gastric intestinal metaplasia with high grade dysplasia
+K31A29	1	Gastric intestinal metaplasia with dysplasia, unspecified
+K35	0	Acute appendicitis
+K352	0	Acute appendicitis with generalized peritonitis
+K3520	0	Acute appendicitis with generalized peritonitis, without abscess
+K35200	1	Acute appendicitis with generalized peritonitis, without perforation or abscess
+K35201	1	Acute appendicitis with generalized peritonitis, with perforation, without abscess
+K35209	1	Acute appendicitis with generalized peritonitis, without abscess, unspecified as to perforation
+K3521	0	Acute appendicitis with generalized peritonitis, with abscess
+K35210	1	Acute appendicitis with generalized peritonitis, without perforation, with abscess
+K35211	1	Acute appendicitis with generalized peritonitis, with perforation and abscess
+K35219	1	Acute appendicitis with generalized peritonitis, with abscess, unspecified as to perforation
+K353	0	Acute appendicitis with localized peritonitis
+K3530	1	Acute appendicitis with localized peritonitis, without perforation or gangrene
+K3531	1	Acute appendicitis with localized peritonitis and gangrene, without perforation
+K3532	1	Acute appendicitis with perforation, localized peritonitis, and gangrene, without abscess
+K3533	1	Acute appendicitis with perforation, localized peritonitis, and gangrene, with abscess
+K358	0	Other and unspecified acute appendicitis
+K3580	1	Unspecified acute appendicitis
+K3589	0	Other acute appendicitis
+K35890	1	Other acute appendicitis without perforation or gangrene
+K35891	1	Other acute appendicitis without perforation, with gangrene
+K36	1	Other appendicitis
+K37	1	Unspecified appendicitis
+K38	0	Other diseases of appendix
+K380	1	Hyperplasia of appendix
+K381	1	Appendicular concretions
+K382	1	Diverticulum of appendix
+K383	1	Fistula of appendix
+K388	1	Other specified diseases of appendix
+K389	1	Disease of appendix, unspecified
+K40	0	Inguinal hernia
+K400	0	Bilateral inguinal hernia, with obstruction, without gangrene
+K4000	1	Bilateral inguinal hernia, with obstruction, without gangrene, not specified as recurrent
+K4001	1	Bilateral inguinal hernia, with obstruction, without gangrene, recurrent
+K401	0	Bilateral inguinal hernia, with gangrene
+K4010	1	Bilateral inguinal hernia, with gangrene, not specified as recurrent
+K4011	1	Bilateral inguinal hernia, with gangrene, recurrent
+K402	0	Bilateral inguinal hernia, without obstruction or gangrene
+K4020	1	Bilateral inguinal hernia, without obstruction or gangrene, not specified as recurrent
+K4021	1	Bilateral inguinal hernia, without obstruction or gangrene, recurrent
+K403	0	Unilateral inguinal hernia, with obstruction, without gangrene
+K4030	1	Unilateral inguinal hernia, with obstruction, without gangrene, not specified as recurrent
+K4031	1	Unilateral inguinal hernia, with obstruction, without gangrene, recurrent
+K404	0	Unilateral inguinal hernia, with gangrene
+K4040	1	Unilateral inguinal hernia, with gangrene, not specified as recurrent
+K4041	1	Unilateral inguinal hernia, with gangrene, recurrent
+K409	0	Unilateral inguinal hernia, without obstruction or gangrene
+K4090	1	Unilateral inguinal hernia, without obstruction or gangrene, not specified as recurrent
+K4091	1	Unilateral inguinal hernia, without obstruction or gangrene, recurrent
+K41	0	Femoral hernia
+K410	0	Bilateral femoral hernia, with obstruction, without gangrene
+K4100	1	Bilateral femoral hernia, with obstruction, without gangrene, not specified as recurrent
+K4101	1	Bilateral femoral hernia, with obstruction, without gangrene, recurrent
+K411	0	Bilateral femoral hernia, with gangrene
+K4110	1	Bilateral femoral hernia, with gangrene, not specified as recurrent
+K4111	1	Bilateral femoral hernia, with gangrene, recurrent
+K412	0	Bilateral femoral hernia, without obstruction or gangrene
+K4120	1	Bilateral femoral hernia, without obstruction or gangrene, not specified as recurrent
+K4121	1	Bilateral femoral hernia, without obstruction or gangrene, recurrent
+K413	0	Unilateral femoral hernia, with obstruction, without gangrene
+K4130	1	Unilateral femoral hernia, with obstruction, without gangrene, not specified as recurrent
+K4131	1	Unilateral femoral hernia, with obstruction, without gangrene, recurrent
+K414	0	Unilateral femoral hernia, with gangrene
+K4140	1	Unilateral femoral hernia, with gangrene, not specified as recurrent
+K4141	1	Unilateral femoral hernia, with gangrene, recurrent
+K419	0	Unilateral femoral hernia, without obstruction or gangrene
+K4190	1	Unilateral femoral hernia, without obstruction or gangrene, not specified as recurrent
+K4191	1	Unilateral femoral hernia, without obstruction or gangrene, recurrent
+K42	0	Umbilical hernia
+K420	1	Umbilical hernia with obstruction, without gangrene
+K421	1	Umbilical hernia with gangrene
+K429	1	Umbilical hernia without obstruction or gangrene
+K43	0	Ventral hernia
+K430	1	Incisional hernia with obstruction, without gangrene
+K431	1	Incisional hernia with gangrene
+K432	1	Incisional hernia without obstruction or gangrene
+K433	1	Parastomal hernia with obstruction, without gangrene
+K434	1	Parastomal hernia with gangrene
+K435	1	Parastomal hernia without obstruction or gangrene
+K436	1	Other and unspecified ventral hernia with obstruction, without gangrene
+K437	1	Other and unspecified ventral hernia with gangrene
+K439	1	Ventral hernia without obstruction or gangrene
+K44	0	Diaphragmatic hernia
+K440	1	Diaphragmatic hernia with obstruction, without gangrene
+K441	1	Diaphragmatic hernia with gangrene
+K449	1	Diaphragmatic hernia without obstruction or gangrene
+K45	0	Other abdominal hernia
+K450	1	Other specified abdominal hernia with obstruction, without gangrene
+K451	1	Other specified abdominal hernia with gangrene
+K458	1	Other specified abdominal hernia without obstruction or gangrene
+K46	0	Unspecified abdominal hernia
+K460	1	Unspecified abdominal hernia with obstruction, without gangrene
+K461	1	Unspecified abdominal hernia with gangrene
+K469	1	Unspecified abdominal hernia without obstruction or gangrene
+K50	0	Crohn's disease [regional enteritis]
+K500	0	Crohn's disease of small intestine
+K5000	1	Crohn's disease of small intestine without complications
+K5001	0	Crohn's disease of small intestine with complications
+K50011	1	Crohn's disease of small intestine with rectal bleeding
+K50012	1	Crohn's disease of small intestine with intestinal obstruction
+K50013	1	Crohn's disease of small intestine with fistula
+K50014	1	Crohn's disease of small intestine with abscess
+K50018	1	Crohn's disease of small intestine with other complication
+K50019	1	Crohn's disease of small intestine with unspecified complications
+K501	0	Crohn's disease of large intestine
+K5010	1	Crohn's disease of large intestine without complications
+K5011	0	Crohn's disease of large intestine with complications
+K50111	1	Crohn's disease of large intestine with rectal bleeding
+K50112	1	Crohn's disease of large intestine with intestinal obstruction
+K50113	1	Crohn's disease of large intestine with fistula
+K50114	1	Crohn's disease of large intestine with abscess
+K50118	1	Crohn's disease of large intestine with other complication
+K50119	1	Crohn's disease of large intestine with unspecified complications
+K508	0	Crohn's disease of both small and large intestine
+K5080	1	Crohn's disease of both small and large intestine without complications
+K5081	0	Crohn's disease of both small and large intestine with complications
+K50811	1	Crohn's disease of both small and large intestine with rectal bleeding
+K50812	1	Crohn's disease of both small and large intestine with intestinal obstruction
+K50813	1	Crohn's disease of both small and large intestine with fistula
+K50814	1	Crohn's disease of both small and large intestine with abscess
+K50818	1	Crohn's disease of both small and large intestine with other complication
+K50819	1	Crohn's disease of both small and large intestine with unspecified complications
+K509	0	Crohn's disease, unspecified
+K5090	1	Crohn's disease, unspecified, without complications
+K5091	0	Crohn's disease, unspecified, with complications
+K50911	1	Crohn's disease, unspecified, with rectal bleeding
+K50912	1	Crohn's disease, unspecified, with intestinal obstruction
+K50913	1	Crohn's disease, unspecified, with fistula
+K50914	1	Crohn's disease, unspecified, with abscess
+K50918	1	Crohn's disease, unspecified, with other complication
+K50919	1	Crohn's disease, unspecified, with unspecified complications
+K51	0	Ulcerative colitis
+K510	0	Ulcerative (chronic) pancolitis
+K5100	1	Ulcerative (chronic) pancolitis without complications
+K5101	0	Ulcerative (chronic) pancolitis with complications
+K51011	1	Ulcerative (chronic) pancolitis with rectal bleeding
+K51012	1	Ulcerative (chronic) pancolitis with intestinal obstruction
+K51013	1	Ulcerative (chronic) pancolitis with fistula
+K51014	1	Ulcerative (chronic) pancolitis with abscess
+K51018	1	Ulcerative (chronic) pancolitis with other complication
+K51019	1	Ulcerative (chronic) pancolitis with unspecified complications
+K512	0	Ulcerative (chronic) proctitis
+K5120	1	Ulcerative (chronic) proctitis without complications
+K5121	0	Ulcerative (chronic) proctitis with complications
+K51211	1	Ulcerative (chronic) proctitis with rectal bleeding
+K51212	1	Ulcerative (chronic) proctitis with intestinal obstruction
+K51213	1	Ulcerative (chronic) proctitis with fistula
+K51214	1	Ulcerative (chronic) proctitis with abscess
+K51218	1	Ulcerative (chronic) proctitis with other complication
+K51219	1	Ulcerative (chronic) proctitis with unspecified complications
+K513	0	Ulcerative (chronic) rectosigmoiditis
+K5130	1	Ulcerative (chronic) rectosigmoiditis without complications
+K5131	0	Ulcerative (chronic) rectosigmoiditis with complications
+K51311	1	Ulcerative (chronic) rectosigmoiditis with rectal bleeding
+K51312	1	Ulcerative (chronic) rectosigmoiditis with intestinal obstruction
+K51313	1	Ulcerative (chronic) rectosigmoiditis with fistula
+K51314	1	Ulcerative (chronic) rectosigmoiditis with abscess
+K51318	1	Ulcerative (chronic) rectosigmoiditis with other complication
+K51319	1	Ulcerative (chronic) rectosigmoiditis with unspecified complications
+K514	0	Inflammatory polyps of colon
+K5140	1	Inflammatory polyps of colon without complications
+K5141	0	Inflammatory polyps of colon with complications
+K51411	1	Inflammatory polyps of colon with rectal bleeding
+K51412	1	Inflammatory polyps of colon with intestinal obstruction
+K51413	1	Inflammatory polyps of colon with fistula
+K51414	1	Inflammatory polyps of colon with abscess
+K51418	1	Inflammatory polyps of colon with other complication
+K51419	1	Inflammatory polyps of colon with unspecified complications
+K515	0	Left sided colitis
+K5150	1	Left sided colitis without complications
+K5151	0	Left sided colitis with complications
+K51511	1	Left sided colitis with rectal bleeding
+K51512	1	Left sided colitis with intestinal obstruction
+K51513	1	Left sided colitis with fistula
+K51514	1	Left sided colitis with abscess
+K51518	1	Left sided colitis with other complication
+K51519	1	Left sided colitis with unspecified complications
+K518	0	Other ulcerative colitis
+K5180	1	Other ulcerative colitis without complications
+K5181	0	Other ulcerative colitis with complications
+K51811	1	Other ulcerative colitis with rectal bleeding
+K51812	1	Other ulcerative colitis with intestinal obstruction
+K51813	1	Other ulcerative colitis with fistula
+K51814	1	Other ulcerative colitis with abscess
+K51818	1	Other ulcerative colitis with other complication
+K51819	1	Other ulcerative colitis with unspecified complications
+K519	0	Ulcerative colitis, unspecified
+K5190	1	Ulcerative colitis, unspecified, without complications
+K5191	0	Ulcerative colitis, unspecified, with complications
+K51911	1	Ulcerative colitis, unspecified with rectal bleeding
+K51912	1	Ulcerative colitis, unspecified with intestinal obstruction
+K51913	1	Ulcerative colitis, unspecified with fistula
+K51914	1	Ulcerative colitis, unspecified with abscess
+K51918	1	Ulcerative colitis, unspecified with other complication
+K51919	1	Ulcerative colitis, unspecified with unspecified complications
+K52	0	Other and unspecified noninfective gastroenteritis and colitis
+K520	1	Gastroenteritis and colitis due to radiation
+K521	1	Toxic gastroenteritis and colitis
+K522	0	Allergic and dietetic gastroenteritis and colitis
+K5221	1	Food protein-induced enterocolitis syndrome
+K5222	1	Food protein-induced enteropathy
+K5229	1	Other allergic and dietetic gastroenteritis and colitis
+K523	1	Indeterminate colitis
+K528	0	Other specified noninfective gastroenteritis and colitis
+K5281	1	Eosinophilic gastritis or gastroenteritis
+K5282	1	Eosinophilic colitis
+K5283	0	Microscopic colitis
+K52831	1	Collagenous colitis
+K52832	1	Lymphocytic colitis
+K52838	1	Other microscopic colitis
+K52839	1	Microscopic colitis, unspecified
+K5289	1	Other specified noninfective gastroenteritis and colitis
+K529	1	Noninfective gastroenteritis and colitis, unspecified
+K55	0	Vascular disorders of intestine
+K550	0	Acute vascular disorders of intestine
+K5501	0	Acute (reversible) ischemia of small intestine
+K55011	1	Focal (segmental) acute (reversible) ischemia of small intestine
+K55012	1	Diffuse acute (reversible) ischemia of small intestine
+K55019	1	Acute (reversible) ischemia of small intestine, extent unspecified
+K5502	0	Acute infarction of small intestine
+K55021	1	Focal (segmental) acute infarction of small intestine
+K55022	1	Diffuse acute infarction of small intestine
+K55029	1	Acute infarction of small intestine, extent unspecified
+K5503	0	Acute (reversible) ischemia of large intestine
+K55031	1	Focal (segmental) acute (reversible) ischemia of large intestine
+K55032	1	Diffuse acute (reversible) ischemia of large intestine
+K55039	1	Acute (reversible) ischemia of large intestine, extent unspecified
+K5504	0	Acute infarction of large intestine
+K55041	1	Focal (segmental) acute infarction of large intestine
+K55042	1	Diffuse acute infarction of large intestine
+K55049	1	Acute infarction of large intestine, extent unspecified
+K5505	0	Acute (reversible) ischemia of intestine, part unspecified
+K55051	1	Focal (segmental) acute (reversible) ischemia of intestine, part unspecified
+K55052	1	Diffuse acute (reversible) ischemia of intestine, part unspecified
+K55059	1	Acute (reversible) ischemia of intestine, part and extent unspecified
+K5506	0	Acute infarction of intestine, part unspecified
+K55061	1	Focal (segmental) acute infarction of intestine, part unspecified
+K55062	1	Diffuse acute infarction of intestine, part unspecified
+K55069	1	Acute infarction of intestine, part and extent unspecified
+K551	1	Chronic vascular disorders of intestine
+K552	0	Angiodysplasia of colon
+K5520	1	Angiodysplasia of colon without hemorrhage
+K5521	1	Angiodysplasia of colon with hemorrhage
+K553	0	Necrotizing enterocolitis
+K5530	1	Necrotizing enterocolitis, unspecified
+K5531	1	Stage 1 necrotizing enterocolitis
+K5532	1	Stage 2 necrotizing enterocolitis
+K5533	1	Stage 3 necrotizing enterocolitis
+K558	1	Other vascular disorders of intestine
+K559	1	Vascular disorder of intestine, unspecified
+K56	0	Paralytic ileus and intestinal obstruction without hernia
+K560	1	Paralytic ileus
+K561	1	Intussusception
+K562	1	Volvulus
+K563	1	Gallstone ileus
+K564	0	Other impaction of intestine
+K5641	1	Fecal impaction
+K5649	1	Other impaction of intestine
+K565	0	Intestinal adhesions [bands] with obstruction (postinfection)
+K5650	1	Intestinal adhesions [bands], unspecified as to partial versus complete obstruction
+K5651	1	Intestinal adhesions [bands], with partial obstruction
+K5652	1	Intestinal adhesions [bands] with complete obstruction
+K566	0	Other and unspecified intestinal obstruction
+K5660	0	Unspecified intestinal obstruction
+K56600	1	Partial intestinal obstruction, unspecified as to cause
+K56601	1	Complete intestinal obstruction, unspecified as to cause
+K56609	1	Unspecified intestinal obstruction, unspecified as to partial versus complete obstruction
+K5669	0	Other intestinal obstruction
+K56690	1	Other partial intestinal obstruction
+K56691	1	Other complete intestinal obstruction
+K56699	1	Other intestinal obstruction unspecified as to partial versus complete obstruction
+K567	1	Ileus, unspecified
+K57	0	Diverticular disease of intestine
+K570	0	Diverticulitis of small intestine with perforation and abscess
+K5700	1	Diverticulitis of small intestine with perforation and abscess without bleeding
+K5701	1	Diverticulitis of small intestine with perforation and abscess with bleeding
+K571	0	Diverticular disease of small intestine without perforation or abscess
+K5710	1	Diverticulosis of small intestine without perforation or abscess without bleeding
+K5711	1	Diverticulosis of small intestine without perforation or abscess with bleeding
+K5712	1	Diverticulitis of small intestine without perforation or abscess without bleeding
+K5713	1	Diverticulitis of small intestine without perforation or abscess with bleeding
+K572	0	Diverticulitis of large intestine with perforation and abscess
+K5720	1	Diverticulitis of large intestine with perforation and abscess without bleeding
+K5721	1	Diverticulitis of large intestine with perforation and abscess with bleeding
+K573	0	Diverticular disease of large intestine without perforation or abscess
+K5730	1	Diverticulosis of large intestine without perforation or abscess without bleeding
+K5731	1	Diverticulosis of large intestine without perforation or abscess with bleeding
+K5732	1	Diverticulitis of large intestine without perforation or abscess without bleeding
+K5733	1	Diverticulitis of large intestine without perforation or abscess with bleeding
+K574	0	Diverticulitis of both small and large intestine with perforation and abscess
+K5740	1	Diverticulitis of both small and large intestine with perforation and abscess without bleeding
+K5741	1	Diverticulitis of both small and large intestine with perforation and abscess with bleeding
+K575	0	Diverticular disease of both small and large intestine without perforation or abscess
+K5750	1	Diverticulosis of both small and large intestine without perforation or abscess without bleeding
+K5751	1	Diverticulosis of both small and large intestine without perforation or abscess with bleeding
+K5752	1	Diverticulitis of both small and large intestine without perforation or abscess without bleeding
+K5753	1	Diverticulitis of both small and large intestine without perforation or abscess with bleeding
+K578	0	Diverticulitis of intestine, part unspecified, with perforation and abscess
+K5780	1	Diverticulitis of intestine, part unspecified, with perforation and abscess without bleeding
+K5781	1	Diverticulitis of intestine, part unspecified, with perforation and abscess with bleeding
+K579	0	Diverticular disease of intestine, part unspecified, without perforation or abscess
+K5790	1	Diverticulosis of intestine, part unspecified, without perforation or abscess without bleeding
+K5791	1	Diverticulosis of intestine, part unspecified, without perforation or abscess with bleeding
+K5792	1	Diverticulitis of intestine, part unspecified, without perforation or abscess without bleeding
+K5793	1	Diverticulitis of intestine, part unspecified, without perforation or abscess with bleeding
+K58	0	Irritable bowel syndrome
+K580	1	Irritable bowel syndrome with diarrhea
+K581	1	Irritable bowel syndrome with constipation
+K582	1	Mixed irritable bowel syndrome
+K588	1	Other irritable bowel syndrome
+K589	1	Irritable bowel syndrome, unspecified
+K59	0	Other functional intestinal disorders
+K590	0	Constipation
+K5900	1	Constipation, unspecified
+K5901	1	Slow transit constipation
+K5902	1	Outlet dysfunction constipation
+K5903	1	Drug induced constipation
+K5904	1	Chronic idiopathic constipation
+K5909	1	Other constipation
+K591	1	Functional diarrhea
+K592	1	Neurogenic bowel, not elsewhere classified
+K593	0	Megacolon, not elsewhere classified
+K5931	1	Toxic megacolon
+K5939	1	Other megacolon
+K594	1	Anal spasm
+K598	0	Other specified functional intestinal disorders
+K5981	1	Ogilvie syndrome
+K5989	1	Other specified functional intestinal disorders
+K599	1	Functional intestinal disorder, unspecified
+K60	0	Fissure and fistula of anal and rectal regions
+K600	1	Acute anal fissure
+K601	1	Chronic anal fissure
+K602	1	Anal fissure, unspecified
+K603	0	Anal fistula
+K6030	1	Anal fistula, unspecified
+K6031	0	Anal fistula, simple
+K60311	1	Anal fistula, simple, initial
+K60312	1	Anal fistula, simple, persistent
+K60313	1	Anal fistula, simple, recurrent
+K60319	1	Anal fistula, simple, unspecified
+K6032	0	Anal fistula, complex
+K60321	1	Anal fistula, complex, initial
+K60322	1	Anal fistula, complex, persistent
+K60323	1	Anal fistula, complex, recurrent
+K60329	1	Anal fistula, complex, unspecified
+K604	0	Rectal fistula
+K6040	1	Rectal fistula, unspecified
+K6041	0	Rectal fistula, simple
+K60411	1	Rectal fistula, simple, initial
+K60412	1	Rectal fistula, simple, persistent
+K60413	1	Rectal fistula, simple, recurrent
+K60419	1	Rectal fistula, simple, unspecified
+K6042	0	Rectal fistula, complex
+K60421	1	Rectal fistula, complex, initial
+K60422	1	Rectal fistula, complex, persistent
+K60423	1	Rectal fistula, complex, recurrent
+K60429	1	Rectal fistula, complex, unspecified
+K605	0	Anorectal fistula
+K6050	1	Anorectal fistula, unspecified
+K6051	0	Anorectal fistula, simple
+K60511	1	Anorectal fistula, simple, initial
+K60512	1	Anorectal fistula, simple, persistent
+K60513	1	Anorectal fistula, simple, recurrent
+K60519	1	Anorectal fistula, simple, unspecified
+K6052	0	Anorectal fistula, complex
+K60521	1	Anorectal fistula, complex, initial
+K60522	1	Anorectal fistula, complex, persistent
+K60523	1	Anorectal fistula, complex, recurrent
+K60529	1	Anorectal fistula, complex, unspecified
+K61	0	Abscess of anal and rectal regions
+K610	1	Anal abscess
+K611	1	Rectal abscess
+K612	1	Anorectal abscess
+K613	0	Ischiorectal abscess
+K6131	1	Horseshoe abscess
+K6139	1	Other ischiorectal abscess
+K614	1	Intrasphincteric abscess
+K615	1	Supralevator abscess
+K62	0	Other diseases of anus and rectum
+K620	1	Anal polyp
+K621	1	Rectal polyp
+K622	1	Anal prolapse
+K623	1	Rectal prolapse
+K624	1	Stenosis of anus and rectum
+K625	1	Hemorrhage of anus and rectum
+K626	1	Ulcer of anus and rectum
+K627	1	Radiation proctitis
+K628	0	Other specified diseases of anus and rectum
+K6281	1	Anal sphincter tear (healed) (nontraumatic) (old)
+K6282	1	Dysplasia of anus
+K6289	1	Other specified diseases of anus and rectum
+K629	1	Disease of anus and rectum, unspecified
+K63	0	Other diseases of intestine
+K630	1	Abscess of intestine
+K631	1	Perforation of intestine (nontraumatic)
+K632	1	Fistula of intestine
+K633	1	Ulcer of intestine
+K634	1	Enteroptosis
+K635	1	Polyp of colon
+K638	0	Other specified diseases of intestine
+K6381	1	Dieulafoy lesion of intestine
+K6382	0	Intestinal microbial overgrowth
+K63821	0	Small intestinal bacterial overgrowth
+K638211	1	Small intestinal bacterial overgrowth, hydrogen-subtype
+K638212	1	Small intestinal bacterial overgrowth, hydrogen sulfide-subtype
+K638219	1	Small intestinal bacterial overgrowth, unspecified
+K63822	1	Small intestinal fungal overgrowth
+K63829	1	Intestinal methanogen overgrowth, unspecified
+K6389	1	Other specified diseases of intestine
+K639	1	Disease of intestine, unspecified
+K64	0	Hemorrhoids and perianal venous thrombosis
+K640	1	First degree hemorrhoids
+K641	1	Second degree hemorrhoids
+K642	1	Third degree hemorrhoids
+K643	1	Fourth degree hemorrhoids
+K644	1	Residual hemorrhoidal skin tags
+K645	1	Perianal venous thrombosis
+K648	1	Other hemorrhoids
+K649	1	Unspecified hemorrhoids
+K65	0	Peritonitis
+K650	1	Generalized (acute) peritonitis
+K651	1	Peritoneal abscess
+K652	1	Spontaneous bacterial peritonitis
+K653	1	Choleperitonitis
+K654	1	Sclerosing mesenteritis
+K658	1	Other peritonitis
+K659	1	Peritonitis, unspecified
+K66	0	Other disorders of peritoneum
+K660	1	Peritoneal adhesions (postprocedural) (postinfection)
+K661	1	Hemoperitoneum
+K668	1	Other specified disorders of peritoneum
+K669	1	Disorder of peritoneum, unspecified
+K67	1	Disorders of peritoneum in infectious diseases classified elsewhere
+K68	0	Disorders of retroperitoneum
+K681	0	Retroperitoneal abscess
+K6811	1	Postprocedural retroperitoneal abscess
+K6812	1	Psoas muscle abscess
+K6819	1	Other retroperitoneal abscess
+K682	1	Retroperitoneal fibrosis
+K683	1	Retroperitoneal hematoma
+K689	1	Other disorders of retroperitoneum
+K6A	0	Diseases of the pelvis, not elsewhere classified
+K6A0	0	Pelvic abscess
+K6A01	1	Prevesical abscess
+K6A09	1	Other pelvic abscess
+K6A8	1	Other diseases of the pelvis, not elsewhere classified
+K70	0	Alcoholic liver disease
+K700	1	Alcoholic fatty liver
+K701	0	Alcoholic hepatitis
+K7010	1	Alcoholic hepatitis without ascites
+K7011	1	Alcoholic hepatitis with ascites
+K702	1	Alcoholic fibrosis and sclerosis of liver
+K703	0	Alcoholic cirrhosis of liver
+K7030	1	Alcoholic cirrhosis of liver without ascites
+K7031	1	Alcoholic cirrhosis of liver with ascites
+K704	0	Alcoholic hepatic failure
+K7040	1	Alcoholic hepatic failure without coma
+K7041	1	Alcoholic hepatic failure with coma
+K709	1	Alcoholic liver disease, unspecified
+K71	0	Toxic liver disease
+K710	1	Toxic liver disease with cholestasis
+K711	0	Toxic liver disease with hepatic necrosis
+K7110	1	Toxic liver disease with hepatic necrosis, without coma
+K7111	1	Toxic liver disease with hepatic necrosis, with coma
+K712	1	Toxic liver disease with acute hepatitis
+K713	1	Toxic liver disease with chronic persistent hepatitis
+K714	1	Toxic liver disease with chronic lobular hepatitis
+K715	0	Toxic liver disease with chronic active hepatitis
+K7150	1	Toxic liver disease with chronic active hepatitis without ascites
+K7151	1	Toxic liver disease with chronic active hepatitis with ascites
+K716	1	Toxic liver disease with hepatitis, not elsewhere classified
+K717	1	Toxic liver disease with fibrosis and cirrhosis of liver
+K718	1	Toxic liver disease with other disorders of liver
+K719	1	Toxic liver disease, unspecified
+K72	0	Hepatic failure, not elsewhere classified
+K720	0	Acute and subacute hepatic failure
+K7200	1	Acute and subacute hepatic failure without coma
+K7201	1	Acute and subacute hepatic failure with coma
+K721	0	Chronic hepatic failure
+K7210	1	Chronic hepatic failure without coma
+K7211	1	Chronic hepatic failure with coma
+K729	0	Hepatic failure, unspecified
+K7290	1	Hepatic failure, unspecified without coma
+K7291	1	Hepatic failure, unspecified with coma
+K73	0	Chronic hepatitis, not elsewhere classified
+K730	1	Chronic persistent hepatitis, not elsewhere classified
+K731	1	Chronic lobular hepatitis, not elsewhere classified
+K732	1	Chronic active hepatitis, not elsewhere classified
+K738	1	Other chronic hepatitis, not elsewhere classified
+K739	1	Chronic hepatitis, unspecified
+K74	0	Fibrosis and cirrhosis of liver
+K740	0	Hepatic fibrosis
+K7400	1	Hepatic fibrosis, unspecified
+K7401	1	Hepatic fibrosis, early fibrosis
+K740A	1	Hepatic fibrosis, moderate fibrosis
+K7402	1	Hepatic fibrosis, advanced fibrosis
+K741	1	Hepatic sclerosis
+K742	1	Hepatic fibrosis with hepatic sclerosis
+K743	1	Primary biliary cirrhosis
+K744	1	Secondary biliary cirrhosis
+K745	1	Biliary cirrhosis, unspecified
+K746	0	Other and unspecified cirrhosis of liver
+K7460	1	Unspecified cirrhosis of liver
+K7469	1	Other cirrhosis of liver
+K75	0	Other inflammatory liver diseases
+K750	1	Abscess of liver
+K751	1	Phlebitis of portal vein
+K752	1	Nonspecific reactive hepatitis
+K753	1	Granulomatous hepatitis, not elsewhere classified
+K754	1	Autoimmune hepatitis
+K758	0	Other specified inflammatory liver diseases
+K7581	1	Nonalcoholic steatohepatitis (NASH)
+K7589	1	Other specified inflammatory liver diseases
+K759	1	Inflammatory liver disease, unspecified
+K76	0	Other diseases of liver
+K760	1	Fatty (change of) liver, not elsewhere classified
+K761	1	Chronic passive congestion of liver
+K762	1	Central hemorrhagic necrosis of liver
+K763	1	Infarction of liver
+K764	1	Peliosis hepatis
+K765	1	Hepatic veno-occlusive disease
+K766	1	Portal hypertension
+K767	1	Hepatorenal syndrome
+K768	0	Other specified diseases of liver
+K7681	1	Hepatopulmonary syndrome
+K7682	1	Hepatic encephalopathy
+K7683	1	Intestinal failure-associated liver disease
+K7689	1	Other specified diseases of liver
+K769	1	Liver disease, unspecified
+K77	1	Liver disorders in diseases classified elsewhere
+K80	0	Cholelithiasis
+K800	0	Calculus of gallbladder with acute cholecystitis
+K8000	1	Calculus of gallbladder with acute cholecystitis without obstruction
+K8001	1	Calculus of gallbladder with acute cholecystitis with obstruction
+K801	0	Calculus of gallbladder with other cholecystitis
+K8010	1	Calculus of gallbladder with chronic cholecystitis without obstruction
+K8011	1	Calculus of gallbladder with chronic cholecystitis with obstruction
+K8012	1	Calculus of gallbladder with acute and chronic cholecystitis without obstruction
+K8013	1	Calculus of gallbladder with acute and chronic cholecystitis with obstruction
+K8018	1	Calculus of gallbladder with other cholecystitis without obstruction
+K8019	1	Calculus of gallbladder with other cholecystitis with obstruction
+K802	0	Calculus of gallbladder without cholecystitis
+K8020	1	Calculus of gallbladder without cholecystitis without obstruction
+K8021	1	Calculus of gallbladder without cholecystitis with obstruction
+K803	0	Calculus of bile duct with cholangitis
+K8030	1	Calculus of bile duct with cholangitis, unspecified, without obstruction
+K8031	1	Calculus of bile duct with cholangitis, unspecified, with obstruction
+K8032	1	Calculus of bile duct with acute cholangitis without obstruction
+K8033	1	Calculus of bile duct with acute cholangitis with obstruction
+K8034	1	Calculus of bile duct with chronic cholangitis without obstruction
+K8035	1	Calculus of bile duct with chronic cholangitis with obstruction
+K8036	1	Calculus of bile duct with acute and chronic cholangitis without obstruction
+K8037	1	Calculus of bile duct with acute and chronic cholangitis with obstruction
+K804	0	Calculus of bile duct with cholecystitis
+K8040	1	Calculus of bile duct with cholecystitis, unspecified, without obstruction
+K8041	1	Calculus of bile duct with cholecystitis, unspecified, with obstruction
+K8042	1	Calculus of bile duct with acute cholecystitis without obstruction
+K8043	1	Calculus of bile duct with acute cholecystitis with obstruction
+K8044	1	Calculus of bile duct with chronic cholecystitis without obstruction
+K8045	1	Calculus of bile duct with chronic cholecystitis with obstruction
+K8046	1	Calculus of bile duct with acute and chronic cholecystitis without obstruction
+K8047	1	Calculus of bile duct with acute and chronic cholecystitis with obstruction
+K805	0	Calculus of bile duct without cholangitis or cholecystitis
+K8050	1	Calculus of bile duct without cholangitis or cholecystitis without obstruction
+K8051	1	Calculus of bile duct without cholangitis or cholecystitis with obstruction
+K806	0	Calculus of gallbladder and bile duct with cholecystitis
+K8060	1	Calculus of gallbladder and bile duct with cholecystitis, unspecified, without obstruction
+K8061	1	Calculus of gallbladder and bile duct with cholecystitis, unspecified, with obstruction
+K8062	1	Calculus of gallbladder and bile duct with acute cholecystitis without obstruction
+K8063	1	Calculus of gallbladder and bile duct with acute cholecystitis with obstruction
+K8064	1	Calculus of gallbladder and bile duct with chronic cholecystitis without obstruction
+K8065	1	Calculus of gallbladder and bile duct with chronic cholecystitis with obstruction
+K8066	1	Calculus of gallbladder and bile duct with acute and chronic cholecystitis without obstruction
+K8067	1	Calculus of gallbladder and bile duct with acute and chronic cholecystitis with obstruction
+K807	0	Calculus of gallbladder and bile duct without cholecystitis
+K8070	1	Calculus of gallbladder and bile duct without cholecystitis without obstruction
+K8071	1	Calculus of gallbladder and bile duct without cholecystitis with obstruction
+K808	0	Other cholelithiasis
+K8080	1	Other cholelithiasis without obstruction
+K8081	1	Other cholelithiasis with obstruction
+K81	0	Cholecystitis
+K810	1	Acute cholecystitis
+K811	1	Chronic cholecystitis
+K812	1	Acute cholecystitis with chronic cholecystitis
+K819	1	Cholecystitis, unspecified
+K82	0	Other diseases of gallbladder
+K820	1	Obstruction of gallbladder
+K821	1	Hydrops of gallbladder
+K822	1	Perforation of gallbladder
+K823	1	Fistula of gallbladder
+K824	1	Cholesterolosis of gallbladder
+K828	1	Other specified diseases of gallbladder
+K829	1	Disease of gallbladder, unspecified
+K82A	0	Disorders of gallbladder in diseases classified elsewhere
+K82A1	1	Gangrene of gallbladder in cholecystitis
+K82A2	1	Perforation of gallbladder in cholecystitis
+K83	0	Other diseases of biliary tract
+K830	0	Cholangitis
+K8301	1	Primary sclerosing cholangitis
+K8309	1	Other cholangitis
+K831	1	Obstruction of bile duct
+K832	1	Perforation of bile duct
+K833	1	Fistula of bile duct
+K834	1	Spasm of sphincter of Oddi
+K835	1	Biliary cyst
+K838	1	Other specified diseases of biliary tract
+K839	1	Disease of biliary tract, unspecified
+K85	0	Acute pancreatitis
+K850	0	Idiopathic acute pancreatitis
+K8500	1	Idiopathic acute pancreatitis without necrosis or infection
+K8501	1	Idiopathic acute pancreatitis with uninfected necrosis
+K8502	1	Idiopathic acute pancreatitis with infected necrosis
+K851	0	Biliary acute pancreatitis
+K8510	1	Biliary acute pancreatitis without necrosis or infection
+K8511	1	Biliary acute pancreatitis with uninfected necrosis
+K8512	1	Biliary acute pancreatitis with infected necrosis
+K852	0	Alcohol induced acute pancreatitis
+K8520	1	Alcohol induced acute pancreatitis without necrosis or infection
+K8521	1	Alcohol induced acute pancreatitis with uninfected necrosis
+K8522	1	Alcohol induced acute pancreatitis with infected necrosis
+K853	0	Drug induced acute pancreatitis
+K8530	1	Drug induced acute pancreatitis without necrosis or infection
+K8531	1	Drug induced acute pancreatitis with uninfected necrosis
+K8532	1	Drug induced acute pancreatitis with infected necrosis
+K858	0	Other acute pancreatitis
+K8580	1	Other acute pancreatitis without necrosis or infection
+K8581	1	Other acute pancreatitis with uninfected necrosis
+K8582	1	Other acute pancreatitis with infected necrosis
+K859	0	Acute pancreatitis, unspecified
+K8590	1	Acute pancreatitis without necrosis or infection, unspecified
+K8591	1	Acute pancreatitis with uninfected necrosis, unspecified
+K8592	1	Acute pancreatitis with infected necrosis, unspecified
+K86	0	Other diseases of pancreas
+K860	1	Alcohol-induced chronic pancreatitis
+K861	1	Other chronic pancreatitis
+K862	1	Cyst of pancreas
+K863	1	Pseudocyst of pancreas
+K868	0	Other specified diseases of pancreas
+K8681	1	Exocrine pancreatic insufficiency
+K8689	1	Other specified diseases of pancreas
+K869	1	Disease of pancreas, unspecified
+K87	1	Disorders of gallbladder, biliary tract and pancreas in diseases classified elsewhere
+K90	0	Intestinal malabsorption
+K900	1	Celiac disease
+K901	1	Tropical sprue
+K902	1	Blind loop syndrome, not elsewhere classified
+K903	1	Pancreatic steatorrhea
+K904	0	Other malabsorption due to intolerance
+K9041	1	Non-celiac gluten sensitivity
+K9049	1	Malabsorption due to intolerance, not elsewhere classified
+K908	0	Other intestinal malabsorption
+K9081	1	Whipple's disease
+K9082	0	Short bowel syndrome
+K90821	1	Short bowel syndrome with colon in continuity
+K90822	1	Short bowel syndrome without colon in continuity
+K90829	1	Short bowel syndrome, unspecified
+K9083	1	Intestinal failure
+K9089	1	Other intestinal malabsorption
+K909	1	Intestinal malabsorption, unspecified
+K91	0	Intraoperative and postprocedural complications and disorders of digestive system, not elsewhere classified
+K910	1	Vomiting following gastrointestinal surgery
+K911	1	Postgastric surgery syndromes
+K912	1	Postsurgical malabsorption, not elsewhere classified
+K913	0	Postprocedural intestinal obstruction
+K9130	1	Postprocedural intestinal obstruction, unspecified as to partial versus complete
+K9131	1	Postprocedural partial intestinal obstruction
+K9132	1	Postprocedural complete intestinal obstruction
+K915	1	Postcholecystectomy syndrome
+K916	0	Intraoperative hemorrhage and hematoma of a digestive system organ or structure complicating a procedure
+K9161	1	Intraoperative hemorrhage and hematoma of a digestive system organ or structure complicating a digestive system procedure
+K9162	1	Intraoperative hemorrhage and hematoma of a digestive system organ or structure complicating other procedure
+K917	0	Accidental puncture and laceration of a digestive system organ or structure during a procedure
+K9171	1	Accidental puncture and laceration of a digestive system organ or structure during a digestive system procedure
+K9172	1	Accidental puncture and laceration of a digestive system organ or structure during other procedure
+K918	0	Other intraoperative and postprocedural complications and disorders of digestive system
+K9181	1	Other intraoperative complications of digestive system
+K9182	1	Postprocedural hepatic failure
+K9183	1	Postprocedural hepatorenal syndrome
+K9184	0	Postprocedural hemorrhage of a digestive system organ or structure following a procedure
+K91840	1	Postprocedural hemorrhage of a digestive system organ or structure following a digestive system procedure
+K91841	1	Postprocedural hemorrhage of a digestive system organ or structure following other procedure
+K9185	0	Complications of intestinal pouch
+K91850	1	Pouchitis
+K91858	1	Other complications of intestinal pouch
+K9186	1	Retained cholelithiasis following cholecystectomy
+K9187	0	Postprocedural hematoma and seroma of a digestive system organ or structure following a procedure
+K91870	1	Postprocedural hematoma of a digestive system organ or structure following a digestive system procedure
+K91871	1	Postprocedural hematoma of a digestive system organ or structure following other procedure
+K91872	1	Postprocedural seroma of a digestive system organ or structure following a digestive system procedure
+K91873	1	Postprocedural seroma of a digestive system organ or structure following other procedure
+K9189	1	Other postprocedural complications and disorders of digestive system
+K92	0	Other diseases of digestive system
+K920	1	Hematemesis
+K921	1	Melena
+K922	1	Gastrointestinal hemorrhage, unspecified
+K928	0	Other specified diseases of the digestive system
+K9281	1	Gastrointestinal mucositis (ulcerative)
+K9289	1	Other specified diseases of the digestive system
+K929	1	Disease of digestive system, unspecified
+K94	0	Complications of artificial openings of the digestive system
+K940	0	Colostomy complications
+K9400	1	Colostomy complication, unspecified
+K9401	1	Colostomy hemorrhage
+K9402	1	Colostomy infection
+K9403	1	Colostomy malfunction
+K9409	1	Other complications of colostomy
+K941	0	Enterostomy complications
+K9410	1	Enterostomy complication, unspecified
+K9411	1	Enterostomy hemorrhage
+K9412	1	Enterostomy infection
+K9413	1	Enterostomy malfunction
+K9419	1	Other complications of enterostomy
+K942	0	Gastrostomy complications
+K9420	1	Gastrostomy complication, unspecified
+K9421	1	Gastrostomy hemorrhage
+K9422	1	Gastrostomy infection
+K9423	1	Gastrostomy malfunction
+K9429	1	Other complications of gastrostomy
+K943	0	Esophagostomy complications
+K9430	1	Esophagostomy complications, unspecified
+K9431	1	Esophagostomy hemorrhage
+K9432	1	Esophagostomy infection
+K9433	1	Esophagostomy malfunction
+K9439	1	Other complications of esophagostomy
+K95	0	Complications of bariatric procedures
+K950	0	Complications of gastric band procedure
+K9501	1	Infection due to gastric band procedure
+K9509	1	Other complications of gastric band procedure
+K958	0	Complications of other bariatric procedure
+K9581	1	Infection due to other bariatric procedure
+K9589	1	Other complications of other bariatric procedure

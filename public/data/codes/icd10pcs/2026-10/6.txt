@@ -1,0 +1,58 @@
+6A0	0	Extracorporeal or Systemic Therapies, Physiological Systems, Atmospheric Control
+6A0Z0ZZ	1	Atmospheric Control, Single
+6A0Z1ZZ	1	Atmospheric Control, Multiple
+6A1	0	Extracorporeal or Systemic Therapies, Physiological Systems, Decompression
+6A150ZZ	1	Decompression, Circulatory, Single
+6A151ZZ	1	Decompression, Circulatory, Multiple
+6A2	0	Extracorporeal or Systemic Therapies, Physiological Systems, Electromagnetic Therapy
+6A210ZZ	1	Electromagnetic Therapy, Urinary, Single
+6A211ZZ	1	Electromagnetic Therapy, Urinary, Multiple
+6A220ZZ	1	Electromagnetic Therapy, Central Nervous, Single
+6A221ZZ	1	Electromagnetic Therapy, Central Nervous, Multiple
+6A3	0	Extracorporeal or Systemic Therapies, Physiological Systems, Hyperthermia
+6A3Z0ZZ	1	Hyperthermia, Single
+6A3Z1ZZ	1	Hyperthermia, Multiple
+6A4	0	Extracorporeal or Systemic Therapies, Physiological Systems, Hypothermia
+6A4T00A	1	Hypothermia of Urinary System using Donor Organ Protective Thermal Insulation, Single, Intraoperative
+6A4Z0ZZ	1	Hypothermia, Single
+6A4Z1ZZ	1	Hypothermia, Multiple
+6A5	0	Extracorporeal or Systemic Therapies, Physiological Systems, Pheresis
+6A550Z0	1	Pheresis of Erythrocytes, Single
+6A550Z1	1	Pheresis of Leukocytes, Single
+6A550Z2	1	Pheresis of Platelets, Single
+6A550Z3	1	Pheresis of Plasma, Single
+6A550ZT	1	Pheresis of Cord Blood Stem Cells, Single
+6A550ZV	1	Pheresis of Hematopoietic Stem Cells, Single
+6A551Z0	1	Pheresis of Erythrocytes, Multiple
+6A551Z1	1	Pheresis of Leukocytes, Multiple
+6A551Z2	1	Pheresis of Platelets, Multiple
+6A551Z3	1	Pheresis of Plasma, Multiple
+6A551ZT	1	Pheresis of Cord Blood Stem Cells, Multiple
+6A551ZV	1	Pheresis of Hematopoietic Stem Cells, Multiple
+6A6	0	Extracorporeal or Systemic Therapies, Physiological Systems, Phototherapy
+6A600ZZ	1	Phototherapy of Skin, Single
+6A601ZZ	1	Phototherapy of Skin, Multiple
+6A650ZZ	1	Phototherapy, Circulatory, Single
+6A651ZZ	1	Phototherapy, Circulatory, Multiple
+6A7	0	Extracorporeal or Systemic Therapies, Physiological Systems, Ultrasound Therapy
+6A750Z4	1	Ultrasound Therapy of Head and Neck Vessels, Single
+6A750Z5	1	Ultrasound Therapy of Heart, Single
+6A750Z6	1	Ultrasound Therapy of Peripheral Vessels, Single
+6A750Z7	1	Ultrasound Therapy of Other Vessels, Single
+6A750ZZ	1	Ultrasound Therapy, Circulatory, Single
+6A751Z4	1	Ultrasound Therapy of Head and Neck Vessels, Multiple
+6A751Z5	1	Ultrasound Therapy of Heart, Multiple
+6A751Z6	1	Ultrasound Therapy of Peripheral Vessels, Multiple
+6A751Z7	1	Ultrasound Therapy of Other Vessels, Multiple
+6A751ZZ	1	Ultrasound Therapy, Circulatory, Multiple
+6A8	0	Extracorporeal or Systemic Therapies, Physiological Systems, Ultraviolet Light Therapy
+6A800ZZ	1	Ultraviolet Light Therapy of Skin, Single
+6A801ZZ	1	Ultraviolet Light Therapy of Skin, Multiple
+6A9	0	Extracorporeal or Systemic Therapies, Physiological Systems, Shock Wave Therapy
+6A930ZZ	1	Shock Wave Therapy, Musculoskeletal, Single
+6A931ZZ	1	Shock Wave Therapy, Musculoskeletal, Multiple
+6AB	0	Extracorporeal or Systemic Therapies, Physiological Systems, Perfusion
+6AB50BZ	1	Perfusion of Circulatory Donor Organ, Single
+6ABB0BZ	1	Perfusion of Respiratory System Donor Organ, Single
+6ABF0BZ	1	Perfusion of Hepatobiliary System and Pancreas Donor Organ, Single
+6ABT0BZ	1	Perfusion of Urinary System Donor Organ, Single

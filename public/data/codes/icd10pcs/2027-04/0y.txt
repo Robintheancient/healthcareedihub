@@ -1,0 +1,1241 @@
+0Y0	0	Anatomical Regions, Lower Extremities, Alteration
+0Y0007Z	1	Alteration of Right Buttock with Autologous Tissue Substitute, Open Approach
+0Y000JZ	1	Alteration of Right Buttock with Synthetic Substitute, Open Approach
+0Y000KZ	1	Alteration of Right Buttock with Nonautologous Tissue Substitute, Open Approach
+0Y000ZZ	1	Alteration of Right Buttock, Open Approach
+0Y0037Z	1	Alteration of Right Buttock with Autologous Tissue Substitute, Percutaneous Approach
+0Y003JZ	1	Alteration of Right Buttock with Synthetic Substitute, Percutaneous Approach
+0Y003KZ	1	Alteration of Right Buttock with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y003ZZ	1	Alteration of Right Buttock, Percutaneous Approach
+0Y0047Z	1	Alteration of Right Buttock with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y004JZ	1	Alteration of Right Buttock with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y004KZ	1	Alteration of Right Buttock with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y004ZZ	1	Alteration of Right Buttock, Percutaneous Endoscopic Approach
+0Y0107Z	1	Alteration of Left Buttock with Autologous Tissue Substitute, Open Approach
+0Y010JZ	1	Alteration of Left Buttock with Synthetic Substitute, Open Approach
+0Y010KZ	1	Alteration of Left Buttock with Nonautologous Tissue Substitute, Open Approach
+0Y010ZZ	1	Alteration of Left Buttock, Open Approach
+0Y0137Z	1	Alteration of Left Buttock with Autologous Tissue Substitute, Percutaneous Approach
+0Y013JZ	1	Alteration of Left Buttock with Synthetic Substitute, Percutaneous Approach
+0Y013KZ	1	Alteration of Left Buttock with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y013ZZ	1	Alteration of Left Buttock, Percutaneous Approach
+0Y0147Z	1	Alteration of Left Buttock with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y014JZ	1	Alteration of Left Buttock with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y014KZ	1	Alteration of Left Buttock with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y014ZZ	1	Alteration of Left Buttock, Percutaneous Endoscopic Approach
+0Y0907Z	1	Alteration of Right Lower Extremity with Autologous Tissue Substitute, Open Approach
+0Y090JZ	1	Alteration of Right Lower Extremity with Synthetic Substitute, Open Approach
+0Y090KZ	1	Alteration of Right Lower Extremity with Nonautologous Tissue Substitute, Open Approach
+0Y090ZZ	1	Alteration of Right Lower Extremity, Open Approach
+0Y0937Z	1	Alteration of Right Lower Extremity with Autologous Tissue Substitute, Percutaneous Approach
+0Y093JZ	1	Alteration of Right Lower Extremity with Synthetic Substitute, Percutaneous Approach
+0Y093KZ	1	Alteration of Right Lower Extremity with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y093ZZ	1	Alteration of Right Lower Extremity, Percutaneous Approach
+0Y0947Z	1	Alteration of Right Lower Extremity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y094JZ	1	Alteration of Right Lower Extremity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y094KZ	1	Alteration of Right Lower Extremity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y094ZZ	1	Alteration of Right Lower Extremity, Percutaneous Endoscopic Approach
+0Y0B07Z	1	Alteration of Left Lower Extremity with Autologous Tissue Substitute, Open Approach
+0Y0B0JZ	1	Alteration of Left Lower Extremity with Synthetic Substitute, Open Approach
+0Y0B0KZ	1	Alteration of Left Lower Extremity with Nonautologous Tissue Substitute, Open Approach
+0Y0B0ZZ	1	Alteration of Left Lower Extremity, Open Approach
+0Y0B37Z	1	Alteration of Left Lower Extremity with Autologous Tissue Substitute, Percutaneous Approach
+0Y0B3JZ	1	Alteration of Left Lower Extremity with Synthetic Substitute, Percutaneous Approach
+0Y0B3KZ	1	Alteration of Left Lower Extremity with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0B3ZZ	1	Alteration of Left Lower Extremity, Percutaneous Approach
+0Y0B47Z	1	Alteration of Left Lower Extremity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0B4JZ	1	Alteration of Left Lower Extremity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0B4KZ	1	Alteration of Left Lower Extremity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0B4ZZ	1	Alteration of Left Lower Extremity, Percutaneous Endoscopic Approach
+0Y0C07Z	1	Alteration of Right Upper Leg with Autologous Tissue Substitute, Open Approach
+0Y0C0JZ	1	Alteration of Right Upper Leg with Synthetic Substitute, Open Approach
+0Y0C0KZ	1	Alteration of Right Upper Leg with Nonautologous Tissue Substitute, Open Approach
+0Y0C0ZZ	1	Alteration of Right Upper Leg, Open Approach
+0Y0C37Z	1	Alteration of Right Upper Leg with Autologous Tissue Substitute, Percutaneous Approach
+0Y0C3JZ	1	Alteration of Right Upper Leg with Synthetic Substitute, Percutaneous Approach
+0Y0C3KZ	1	Alteration of Right Upper Leg with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0C3ZZ	1	Alteration of Right Upper Leg, Percutaneous Approach
+0Y0C47Z	1	Alteration of Right Upper Leg with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0C4JZ	1	Alteration of Right Upper Leg with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0C4KZ	1	Alteration of Right Upper Leg with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0C4ZZ	1	Alteration of Right Upper Leg, Percutaneous Endoscopic Approach
+0Y0D07Z	1	Alteration of Left Upper Leg with Autologous Tissue Substitute, Open Approach
+0Y0D0JZ	1	Alteration of Left Upper Leg with Synthetic Substitute, Open Approach
+0Y0D0KZ	1	Alteration of Left Upper Leg with Nonautologous Tissue Substitute, Open Approach
+0Y0D0ZZ	1	Alteration of Left Upper Leg, Open Approach
+0Y0D37Z	1	Alteration of Left Upper Leg with Autologous Tissue Substitute, Percutaneous Approach
+0Y0D3JZ	1	Alteration of Left Upper Leg with Synthetic Substitute, Percutaneous Approach
+0Y0D3KZ	1	Alteration of Left Upper Leg with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0D3ZZ	1	Alteration of Left Upper Leg, Percutaneous Approach
+0Y0D47Z	1	Alteration of Left Upper Leg with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0D4JZ	1	Alteration of Left Upper Leg with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0D4KZ	1	Alteration of Left Upper Leg with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0D4ZZ	1	Alteration of Left Upper Leg, Percutaneous Endoscopic Approach
+0Y0F07Z	1	Alteration of Right Knee Region with Autologous Tissue Substitute, Open Approach
+0Y0F0JZ	1	Alteration of Right Knee Region with Synthetic Substitute, Open Approach
+0Y0F0KZ	1	Alteration of Right Knee Region with Nonautologous Tissue Substitute, Open Approach
+0Y0F0ZZ	1	Alteration of Right Knee Region, Open Approach
+0Y0F37Z	1	Alteration of Right Knee Region with Autologous Tissue Substitute, Percutaneous Approach
+0Y0F3JZ	1	Alteration of Right Knee Region with Synthetic Substitute, Percutaneous Approach
+0Y0F3KZ	1	Alteration of Right Knee Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0F3ZZ	1	Alteration of Right Knee Region, Percutaneous Approach
+0Y0F47Z	1	Alteration of Right Knee Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0F4JZ	1	Alteration of Right Knee Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0F4KZ	1	Alteration of Right Knee Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0F4ZZ	1	Alteration of Right Knee Region, Percutaneous Endoscopic Approach
+0Y0G07Z	1	Alteration of Left Knee Region with Autologous Tissue Substitute, Open Approach
+0Y0G0JZ	1	Alteration of Left Knee Region with Synthetic Substitute, Open Approach
+0Y0G0KZ	1	Alteration of Left Knee Region with Nonautologous Tissue Substitute, Open Approach
+0Y0G0ZZ	1	Alteration of Left Knee Region, Open Approach
+0Y0G37Z	1	Alteration of Left Knee Region with Autologous Tissue Substitute, Percutaneous Approach
+0Y0G3JZ	1	Alteration of Left Knee Region with Synthetic Substitute, Percutaneous Approach
+0Y0G3KZ	1	Alteration of Left Knee Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0G3ZZ	1	Alteration of Left Knee Region, Percutaneous Approach
+0Y0G47Z	1	Alteration of Left Knee Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0G4JZ	1	Alteration of Left Knee Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0G4KZ	1	Alteration of Left Knee Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0G4ZZ	1	Alteration of Left Knee Region, Percutaneous Endoscopic Approach
+0Y0H07Z	1	Alteration of Right Lower Leg with Autologous Tissue Substitute, Open Approach
+0Y0H0JZ	1	Alteration of Right Lower Leg with Synthetic Substitute, Open Approach
+0Y0H0KZ	1	Alteration of Right Lower Leg with Nonautologous Tissue Substitute, Open Approach
+0Y0H0ZZ	1	Alteration of Right Lower Leg, Open Approach
+0Y0H37Z	1	Alteration of Right Lower Leg with Autologous Tissue Substitute, Percutaneous Approach
+0Y0H3JZ	1	Alteration of Right Lower Leg with Synthetic Substitute, Percutaneous Approach
+0Y0H3KZ	1	Alteration of Right Lower Leg with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0H3ZZ	1	Alteration of Right Lower Leg, Percutaneous Approach
+0Y0H47Z	1	Alteration of Right Lower Leg with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0H4JZ	1	Alteration of Right Lower Leg with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0H4KZ	1	Alteration of Right Lower Leg with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0H4ZZ	1	Alteration of Right Lower Leg, Percutaneous Endoscopic Approach
+0Y0J07Z	1	Alteration of Left Lower Leg with Autologous Tissue Substitute, Open Approach
+0Y0J0JZ	1	Alteration of Left Lower Leg with Synthetic Substitute, Open Approach
+0Y0J0KZ	1	Alteration of Left Lower Leg with Nonautologous Tissue Substitute, Open Approach
+0Y0J0ZZ	1	Alteration of Left Lower Leg, Open Approach
+0Y0J37Z	1	Alteration of Left Lower Leg with Autologous Tissue Substitute, Percutaneous Approach
+0Y0J3JZ	1	Alteration of Left Lower Leg with Synthetic Substitute, Percutaneous Approach
+0Y0J3KZ	1	Alteration of Left Lower Leg with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0J3ZZ	1	Alteration of Left Lower Leg, Percutaneous Approach
+0Y0J47Z	1	Alteration of Left Lower Leg with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0J4JZ	1	Alteration of Left Lower Leg with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0J4KZ	1	Alteration of Left Lower Leg with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0J4ZZ	1	Alteration of Left Lower Leg, Percutaneous Endoscopic Approach
+0Y0K07Z	1	Alteration of Right Ankle Region with Autologous Tissue Substitute, Open Approach
+0Y0K0JZ	1	Alteration of Right Ankle Region with Synthetic Substitute, Open Approach
+0Y0K0KZ	1	Alteration of Right Ankle Region with Nonautologous Tissue Substitute, Open Approach
+0Y0K0ZZ	1	Alteration of Right Ankle Region, Open Approach
+0Y0K37Z	1	Alteration of Right Ankle Region with Autologous Tissue Substitute, Percutaneous Approach
+0Y0K3JZ	1	Alteration of Right Ankle Region with Synthetic Substitute, Percutaneous Approach
+0Y0K3KZ	1	Alteration of Right Ankle Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0K3ZZ	1	Alteration of Right Ankle Region, Percutaneous Approach
+0Y0K47Z	1	Alteration of Right Ankle Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0K4JZ	1	Alteration of Right Ankle Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0K4KZ	1	Alteration of Right Ankle Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0K4ZZ	1	Alteration of Right Ankle Region, Percutaneous Endoscopic Approach
+0Y0L07Z	1	Alteration of Left Ankle Region with Autologous Tissue Substitute, Open Approach
+0Y0L0JZ	1	Alteration of Left Ankle Region with Synthetic Substitute, Open Approach
+0Y0L0KZ	1	Alteration of Left Ankle Region with Nonautologous Tissue Substitute, Open Approach
+0Y0L0ZZ	1	Alteration of Left Ankle Region, Open Approach
+0Y0L37Z	1	Alteration of Left Ankle Region with Autologous Tissue Substitute, Percutaneous Approach
+0Y0L3JZ	1	Alteration of Left Ankle Region with Synthetic Substitute, Percutaneous Approach
+0Y0L3KZ	1	Alteration of Left Ankle Region with Nonautologous Tissue Substitute, Percutaneous Approach
+0Y0L3ZZ	1	Alteration of Left Ankle Region, Percutaneous Approach
+0Y0L47Z	1	Alteration of Left Ankle Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0L4JZ	1	Alteration of Left Ankle Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0Y0L4KZ	1	Alteration of Left Ankle Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0Y0L4ZZ	1	Alteration of Left Ankle Region, Percutaneous Endoscopic Approach
+0Y2	0	Anatomical Regions, Lower Extremities, Change
+0Y29X0Z	1	Change Drainage Device in Right Lower Extremity, External Approach
+0Y29XYZ	1	Change Other Device in Right Lower Extremity, External Approach
+0Y2BX0Z	1	Change Drainage Device in Left Lower Extremity, External Approach
+0Y2BXYZ	1	Change Other Device in Left Lower Extremity, External Approach
+0Y3	0	Anatomical Regions, Lower Extremities, Control
+0Y300ZZ	1	Control Bleeding in Right Buttock, Open Approach
+0Y303ZZ	1	Control Bleeding in Right Buttock, Percutaneous Approach
+0Y304ZZ	1	Control Bleeding in Right Buttock, Percutaneous Endoscopic Approach
+0Y310ZZ	1	Control Bleeding in Left Buttock, Open Approach
+0Y313ZZ	1	Control Bleeding in Left Buttock, Percutaneous Approach
+0Y314ZZ	1	Control Bleeding in Left Buttock, Percutaneous Endoscopic Approach
+0Y350ZZ	1	Control Bleeding in Right Inguinal Region, Open Approach
+0Y353ZZ	1	Control Bleeding in Right Inguinal Region, Percutaneous Approach
+0Y354ZZ	1	Control Bleeding in Right Inguinal Region, Percutaneous Endoscopic Approach
+0Y360ZZ	1	Control Bleeding in Left Inguinal Region, Open Approach
+0Y363ZZ	1	Control Bleeding in Left Inguinal Region, Percutaneous Approach
+0Y364ZZ	1	Control Bleeding in Left Inguinal Region, Percutaneous Endoscopic Approach
+0Y370ZZ	1	Control Bleeding in Right Femoral Region, Open Approach
+0Y373ZZ	1	Control Bleeding in Right Femoral Region, Percutaneous Approach
+0Y374ZZ	1	Control Bleeding in Right Femoral Region, Percutaneous Endoscopic Approach
+0Y380ZZ	1	Control Bleeding in Left Femoral Region, Open Approach
+0Y383ZZ	1	Control Bleeding in Left Femoral Region, Percutaneous Approach
+0Y384ZZ	1	Control Bleeding in Left Femoral Region, Percutaneous Endoscopic Approach
+0Y390ZZ	1	Control Bleeding in Right Lower Extremity, Open Approach
+0Y393ZZ	1	Control Bleeding in Right Lower Extremity, Percutaneous Approach
+0Y394ZZ	1	Control Bleeding in Right Lower Extremity, Percutaneous Endoscopic Approach
+0Y3B0ZZ	1	Control Bleeding in Left Lower Extremity, Open Approach
+0Y3B3ZZ	1	Control Bleeding in Left Lower Extremity, Percutaneous Approach
+0Y3B4ZZ	1	Control Bleeding in Left Lower Extremity, Percutaneous Endoscopic Approach
+0Y3C0ZZ	1	Control Bleeding in Right Upper Leg, Open Approach
+0Y3C3ZZ	1	Control Bleeding in Right Upper Leg, Percutaneous Approach
+0Y3C4ZZ	1	Control Bleeding in Right Upper Leg, Percutaneous Endoscopic Approach
+0Y3D0ZZ	1	Control Bleeding in Left Upper Leg, Open Approach
+0Y3D3ZZ	1	Control Bleeding in Left Upper Leg, Percutaneous Approach
+0Y3D4ZZ	1	Control Bleeding in Left Upper Leg, Percutaneous Endoscopic Approach
+0Y3F0ZZ	1	Control Bleeding in Right Knee Region, Open Approach
+0Y3F3ZZ	1	Control Bleeding in Right Knee Region, Percutaneous Approach
+0Y3F4ZZ	1	Control Bleeding in Right Knee Region, Percutaneous Endoscopic Approach
+0Y3G0ZZ	1	Control Bleeding in Left Knee Region, Open Approach
+0Y3G3ZZ	1	Control Bleeding in Left Knee Region, Percutaneous Approach
+0Y3G4ZZ	1	Control Bleeding in Left Knee Region, Percutaneous Endoscopic Approach
+0Y3H0ZZ	1	Control Bleeding in Right Lower Leg, Open Approach
+0Y3H3ZZ	1	Control Bleeding in Right Lower Leg, Percutaneous Approach
+0Y3H4ZZ	1	Control Bleeding in Right Lower Leg, Percutaneous Endoscopic Approach
+0Y3J0ZZ	1	Control Bleeding in Left Lower Leg, Open Approach
+0Y3J3ZZ	1	Control Bleeding in Left Lower Leg, Percutaneous Approach
+0Y3J4ZZ	1	Control Bleeding in Left Lower Leg, Percutaneous Endoscopic Approach
+0Y3K0ZZ	1	Control Bleeding in Right Ankle Region, Open Approach
+0Y3K3ZZ	1	Control Bleeding in Right Ankle Region, Percutaneous Approach
+0Y3K4ZZ	1	Control Bleeding in Right Ankle Region, Percutaneous Endoscopic Approach
+0Y3L0ZZ	1	Control Bleeding in Left Ankle Region, Open Approach
+0Y3L3ZZ	1	Control Bleeding in Left Ankle Region, Percutaneous Approach
+0Y3L4ZZ	1	Control Bleeding in Left Ankle Region, Percutaneous Endoscopic Approach
+0Y3M0ZZ	1	Control Bleeding in Right Foot, Open Approach
+0Y3M3ZZ	1	Control Bleeding in Right Foot, Percutaneous Approach
+0Y3M4ZZ	1	Control Bleeding in Right Foot, Percutaneous Endoscopic Approach
+0Y3N0ZZ	1	Control Bleeding in Left Foot, Open Approach
+0Y3N3ZZ	1	Control Bleeding in Left Foot, Percutaneous Approach
+0Y3N4ZZ	1	Control Bleeding in Left Foot, Percutaneous Endoscopic Approach
+0Y6	0	Anatomical Regions, Lower Extremities, Detachment
+0Y620ZZ	1	Detachment at Right Hindquarter, Open Approach
+0Y630ZZ	1	Detachment at Left Hindquarter, Open Approach
+0Y640ZZ	1	Detachment at Bilateral Hindquarter, Open Approach
+0Y670ZZ	1	Detachment at Right Femoral Region, Open Approach
+0Y680ZZ	1	Detachment at Left Femoral Region, Open Approach
+0Y6C0Z1	1	Detachment at Right Upper Leg, High, Open Approach
+0Y6C0Z2	1	Detachment at Right Upper Leg, Mid, Open Approach
+0Y6C0Z3	1	Detachment at Right Upper Leg, Low, Open Approach
+0Y6D0Z1	1	Detachment at Left Upper Leg, High, Open Approach
+0Y6D0Z2	1	Detachment at Left Upper Leg, Mid, Open Approach
+0Y6D0Z3	1	Detachment at Left Upper Leg, Low, Open Approach
+0Y6F0ZZ	1	Detachment at Right Knee Region, Open Approach
+0Y6G0ZZ	1	Detachment at Left Knee Region, Open Approach
+0Y6H0Z1	1	Detachment at Right Lower Leg, High, Open Approach
+0Y6H0Z2	1	Detachment at Right Lower Leg, Mid, Open Approach
+0Y6H0Z3	1	Detachment at Right Lower Leg, Low, Open Approach
+0Y6J0Z1	1	Detachment at Left Lower Leg, High, Open Approach
+0Y6J0Z2	1	Detachment at Left Lower Leg, Mid, Open Approach
+0Y6J0Z3	1	Detachment at Left Lower Leg, Low, Open Approach
+0Y6M0Z0	1	Detachment at Right Foot, Complete, Open Approach
+0Y6M0Z4	1	Detachment at Right Foot, Complete 1st Ray, Open Approach
+0Y6M0Z5	1	Detachment at Right Foot, Complete 2nd Ray, Open Approach
+0Y6M0Z6	1	Detachment at Right Foot, Complete 3rd Ray, Open Approach
+0Y6M0Z7	1	Detachment at Right Foot, Complete 4th Ray, Open Approach
+0Y6M0Z8	1	Detachment at Right Foot, Complete 5th Ray, Open Approach
+0Y6M0Z9	1	Detachment at Right Foot, Partial 1st Ray, Open Approach
+0Y6M0ZB	1	Detachment at Right Foot, Partial 2nd Ray, Open Approach
+0Y6M0ZC	1	Detachment at Right Foot, Partial 3rd Ray, Open Approach
+0Y6M0ZD	1	Detachment at Right Foot, Partial 4th Ray, Open Approach
+0Y6M0ZF	1	Detachment at Right Foot, Partial 5th Ray, Open Approach
+0Y6N0Z0	1	Detachment at Left Foot, Complete, Open Approach
+0Y6N0Z4	1	Detachment at Left Foot, Complete 1st Ray, Open Approach
+0Y6N0Z5	1	Detachment at Left Foot, Complete 2nd Ray, Open Approach
+0Y6N0Z6	1	Detachment at Left Foot, Complete 3rd Ray, Open Approach
+0Y6N0Z7	1	Detachment at Left Foot, Complete 4th Ray, Open Approach
+0Y6N0Z8	1	Detachment at Left Foot, Complete 5th Ray, Open Approach
+0Y6N0Z9	1	Detachment at Left Foot, Partial 1st Ray, Open Approach
+0Y6N0ZB	1	Detachment at Left Foot, Partial 2nd Ray, Open Approach
+0Y6N0ZC	1	Detachment at Left Foot, Partial 3rd Ray, Open Approach
+0Y6N0ZD	1	Detachment at Left Foot, Partial 4th Ray, Open Approach
+0Y6N0ZF	1	Detachment at Left Foot, Partial 5th Ray, Open Approach
+0Y6P0Z0	1	Detachment at Right 1st Toe, Complete, Open Approach
+0Y6P0Z1	1	Detachment at Right 1st Toe, High, Open Approach
+0Y6P0Z3	1	Detachment at Right 1st Toe, Low, Open Approach
+0Y6Q0Z0	1	Detachment at Left 1st Toe, Complete, Open Approach
+0Y6Q0Z1	1	Detachment at Left 1st Toe, High, Open Approach
+0Y6Q0Z3	1	Detachment at Left 1st Toe, Low, Open Approach
+0Y6R0Z0	1	Detachment at Right 2nd Toe, Complete, Open Approach
+0Y6R0Z1	1	Detachment at Right 2nd Toe, High, Open Approach
+0Y6R0Z2	1	Detachment at Right 2nd Toe, Mid, Open Approach
+0Y6R0Z3	1	Detachment at Right 2nd Toe, Low, Open Approach
+0Y6S0Z0	1	Detachment at Left 2nd Toe, Complete, Open Approach
+0Y6S0Z1	1	Detachment at Left 2nd Toe, High, Open Approach
+0Y6S0Z2	1	Detachment at Left 2nd Toe, Mid, Open Approach
+0Y6S0Z3	1	Detachment at Left 2nd Toe, Low, Open Approach
+0Y6T0Z0	1	Detachment at Right 3rd Toe, Complete, Open Approach
+0Y6T0Z1	1	Detachment at Right 3rd Toe, High, Open Approach
+0Y6T0Z2	1	Detachment at Right 3rd Toe, Mid, Open Approach
+0Y6T0Z3	1	Detachment at Right 3rd Toe, Low, Open Approach
+0Y6U0Z0	1	Detachment at Left 3rd Toe, Complete, Open Approach
+0Y6U0Z1	1	Detachment at Left 3rd Toe, High, Open Approach
+0Y6U0Z2	1	Detachment at Left 3rd Toe, Mid, Open Approach
+0Y6U0Z3	1	Detachment at Left 3rd Toe, Low, Open Approach
+0Y6V0Z0	1	Detachment at Right 4th Toe, Complete, Open Approach
+0Y6V0Z1	1	Detachment at Right 4th Toe, High, Open Approach
+0Y6V0Z2	1	Detachment at Right 4th Toe, Mid, Open Approach
+0Y6V0Z3	1	Detachment at Right 4th Toe, Low, Open Approach
+0Y6W0Z0	1	Detachment at Left 4th Toe, Complete, Open Approach
+0Y6W0Z1	1	Detachment at Left 4th Toe, High, Open Approach
+0Y6W0Z2	1	Detachment at Left 4th Toe, Mid, Open Approach
+0Y6W0Z3	1	Detachment at Left 4th Toe, Low, Open Approach
+0Y6X0Z0	1	Detachment at Right 5th Toe, Complete, Open Approach
+0Y6X0Z1	1	Detachment at Right 5th Toe, High, Open Approach
+0Y6X0Z2	1	Detachment at Right 5th Toe, Mid, Open Approach
+0Y6X0Z3	1	Detachment at Right 5th Toe, Low, Open Approach
+0Y6Y0Z0	1	Detachment at Left 5th Toe, Complete, Open Approach
+0Y6Y0Z1	1	Detachment at Left 5th Toe, High, Open Approach
+0Y6Y0Z2	1	Detachment at Left 5th Toe, Mid, Open Approach
+0Y6Y0Z3	1	Detachment at Left 5th Toe, Low, Open Approach
+0Y9	0	Anatomical Regions, Lower Extremities, Drainage
+0Y9000Z	1	Drainage of Right Buttock with Drainage Device, Open Approach
+0Y900ZX	1	Drainage of Right Buttock, Open Approach, Diagnostic
+0Y900ZZ	1	Drainage of Right Buttock, Open Approach
+0Y9030Z	1	Drainage of Right Buttock with Drainage Device, Percutaneous Approach
+0Y903ZX	1	Drainage of Right Buttock, Percutaneous Approach, Diagnostic
+0Y903ZZ	1	Drainage of Right Buttock, Percutaneous Approach
+0Y9040Z	1	Drainage of Right Buttock with Drainage Device, Percutaneous Endoscopic Approach
+0Y904ZX	1	Drainage of Right Buttock, Percutaneous Endoscopic Approach, Diagnostic
+0Y904ZZ	1	Drainage of Right Buttock, Percutaneous Endoscopic Approach
+0Y9100Z	1	Drainage of Left Buttock with Drainage Device, Open Approach
+0Y910ZX	1	Drainage of Left Buttock, Open Approach, Diagnostic
+0Y910ZZ	1	Drainage of Left Buttock, Open Approach
+0Y9130Z	1	Drainage of Left Buttock with Drainage Device, Percutaneous Approach
+0Y913ZX	1	Drainage of Left Buttock, Percutaneous Approach, Diagnostic
+0Y913ZZ	1	Drainage of Left Buttock, Percutaneous Approach
+0Y9140Z	1	Drainage of Left Buttock with Drainage Device, Percutaneous Endoscopic Approach
+0Y914ZX	1	Drainage of Left Buttock, Percutaneous Endoscopic Approach, Diagnostic
+0Y914ZZ	1	Drainage of Left Buttock, Percutaneous Endoscopic Approach
+0Y9500Z	1	Drainage of Right Inguinal Region with Drainage Device, Open Approach
+0Y950ZX	1	Drainage of Right Inguinal Region, Open Approach, Diagnostic
+0Y950ZZ	1	Drainage of Right Inguinal Region, Open Approach
+0Y9530Z	1	Drainage of Right Inguinal Region with Drainage Device, Percutaneous Approach
+0Y953ZX	1	Drainage of Right Inguinal Region, Percutaneous Approach, Diagnostic
+0Y953ZZ	1	Drainage of Right Inguinal Region, Percutaneous Approach
+0Y9540Z	1	Drainage of Right Inguinal Region with Drainage Device, Percutaneous Endoscopic Approach
+0Y954ZX	1	Drainage of Right Inguinal Region, Percutaneous Endoscopic Approach, Diagnostic
+0Y954ZZ	1	Drainage of Right Inguinal Region, Percutaneous Endoscopic Approach
+0Y9600Z	1	Drainage of Left Inguinal Region with Drainage Device, Open Approach
+0Y960ZX	1	Drainage of Left Inguinal Region, Open Approach, Diagnostic
+0Y960ZZ	1	Drainage of Left Inguinal Region, Open Approach
+0Y9630Z	1	Drainage of Left Inguinal Region with Drainage Device, Percutaneous Approach
+0Y963ZX	1	Drainage of Left Inguinal Region, Percutaneous Approach, Diagnostic
+0Y963ZZ	1	Drainage of Left Inguinal Region, Percutaneous Approach
+0Y9640Z	1	Drainage of Left Inguinal Region with Drainage Device, Percutaneous Endoscopic Approach
+0Y964ZX	1	Drainage of Left Inguinal Region, Percutaneous Endoscopic Approach, Diagnostic
+0Y964ZZ	1	Drainage of Left Inguinal Region, Percutaneous Endoscopic Approach
+0Y9700Z	1	Drainage of Right Femoral Region with Drainage Device, Open Approach
+0Y970ZX	1	Drainage of Right Femoral Region, Open Approach, Diagnostic
+0Y970ZZ	1	Drainage of Right Femoral Region, Open Approach
+0Y9730Z	1	Drainage of Right Femoral Region with Drainage Device, Percutaneous Approach
+0Y973ZX	1	Drainage of Right Femoral Region, Percutaneous Approach, Diagnostic
+0Y973ZZ	1	Drainage of Right Femoral Region, Percutaneous Approach
+0Y9740Z	1	Drainage of Right Femoral Region with Drainage Device, Percutaneous Endoscopic Approach
+0Y974ZX	1	Drainage of Right Femoral Region, Percutaneous Endoscopic Approach, Diagnostic
+0Y974ZZ	1	Drainage of Right Femoral Region, Percutaneous Endoscopic Approach
+0Y9800Z	1	Drainage of Left Femoral Region with Drainage Device, Open Approach
+0Y980ZX	1	Drainage of Left Femoral Region, Open Approach, Diagnostic
+0Y980ZZ	1	Drainage of Left Femoral Region, Open Approach
+0Y9830Z	1	Drainage of Left Femoral Region with Drainage Device, Percutaneous Approach
+0Y983ZX	1	Drainage of Left Femoral Region, Percutaneous Approach, Diagnostic
+0Y983ZZ	1	Drainage of Left Femoral Region, Percutaneous Approach
+0Y9840Z	1	Drainage of Left Femoral Region with Drainage Device, Percutaneous Endoscopic Approach
+0Y984ZX	1	Drainage of Left Femoral Region, Percutaneous Endoscopic Approach, Diagnostic
+0Y984ZZ	1	Drainage of Left Femoral Region, Percutaneous Endoscopic Approach
+0Y9900Z	1	Drainage of Right Lower Extremity with Drainage Device, Open Approach
+0Y990ZX	1	Drainage of Right Lower Extremity, Open Approach, Diagnostic
+0Y990ZZ	1	Drainage of Right Lower Extremity, Open Approach
+0Y9930Z	1	Drainage of Right Lower Extremity with Drainage Device, Percutaneous Approach
+0Y993ZX	1	Drainage of Right Lower Extremity, Percutaneous Approach, Diagnostic
+0Y993ZZ	1	Drainage of Right Lower Extremity, Percutaneous Approach
+0Y9940Z	1	Drainage of Right Lower Extremity with Drainage Device, Percutaneous Endoscopic Approach
+0Y994ZX	1	Drainage of Right Lower Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0Y994ZZ	1	Drainage of Right Lower Extremity, Percutaneous Endoscopic Approach
+0Y9B00Z	1	Drainage of Left Lower Extremity with Drainage Device, Open Approach
+0Y9B0ZX	1	Drainage of Left Lower Extremity, Open Approach, Diagnostic
+0Y9B0ZZ	1	Drainage of Left Lower Extremity, Open Approach
+0Y9B30Z	1	Drainage of Left Lower Extremity with Drainage Device, Percutaneous Approach
+0Y9B3ZX	1	Drainage of Left Lower Extremity, Percutaneous Approach, Diagnostic
+0Y9B3ZZ	1	Drainage of Left Lower Extremity, Percutaneous Approach
+0Y9B40Z	1	Drainage of Left Lower Extremity with Drainage Device, Percutaneous Endoscopic Approach
+0Y9B4ZX	1	Drainage of Left Lower Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0Y9B4ZZ	1	Drainage of Left Lower Extremity, Percutaneous Endoscopic Approach
+0Y9C00Z	1	Drainage of Right Upper Leg with Drainage Device, Open Approach
+0Y9C0ZX	1	Drainage of Right Upper Leg, Open Approach, Diagnostic
+0Y9C0ZZ	1	Drainage of Right Upper Leg, Open Approach
+0Y9C30Z	1	Drainage of Right Upper Leg with Drainage Device, Percutaneous Approach
+0Y9C3ZX	1	Drainage of Right Upper Leg, Percutaneous Approach, Diagnostic
+0Y9C3ZZ	1	Drainage of Right Upper Leg, Percutaneous Approach
+0Y9C40Z	1	Drainage of Right Upper Leg with Drainage Device, Percutaneous Endoscopic Approach
+0Y9C4ZX	1	Drainage of Right Upper Leg, Percutaneous Endoscopic Approach, Diagnostic
+0Y9C4ZZ	1	Drainage of Right Upper Leg, Percutaneous Endoscopic Approach
+0Y9D00Z	1	Drainage of Left Upper Leg with Drainage Device, Open Approach
+0Y9D0ZX	1	Drainage of Left Upper Leg, Open Approach, Diagnostic
+0Y9D0ZZ	1	Drainage of Left Upper Leg, Open Approach
+0Y9D30Z	1	Drainage of Left Upper Leg with Drainage Device, Percutaneous Approach
+0Y9D3ZX	1	Drainage of Left Upper Leg, Percutaneous Approach, Diagnostic
+0Y9D3ZZ	1	Drainage of Left Upper Leg, Percutaneous Approach
+0Y9D40Z	1	Drainage of Left Upper Leg with Drainage Device, Percutaneous Endoscopic Approach
+0Y9D4ZX	1	Drainage of Left Upper Leg, Percutaneous Endoscopic Approach, Diagnostic
+0Y9D4ZZ	1	Drainage of Left Upper Leg, Percutaneous Endoscopic Approach
+0Y9F00Z	1	Drainage of Right Knee Region with Drainage Device, Open Approach
+0Y9F0ZX	1	Drainage of Right Knee Region, Open Approach, Diagnostic
+0Y9F0ZZ	1	Drainage of Right Knee Region, Open Approach
+0Y9F30Z	1	Drainage of Right Knee Region with Drainage Device, Percutaneous Approach
+0Y9F3ZX	1	Drainage of Right Knee Region, Percutaneous Approach, Diagnostic
+0Y9F3ZZ	1	Drainage of Right Knee Region, Percutaneous Approach
+0Y9F40Z	1	Drainage of Right Knee Region with Drainage Device, Percutaneous Endoscopic Approach
+0Y9F4ZX	1	Drainage of Right Knee Region, Percutaneous Endoscopic Approach, Diagnostic
+0Y9F4ZZ	1	Drainage of Right Knee Region, Percutaneous Endoscopic Approach
+0Y9G00Z	1	Drainage of Left Knee Region with Drainage Device, Open Approach
+0Y9G0ZX	1	Drainage of Left Knee Region, Open Approach, Diagnostic
+0Y9G0ZZ	1	Drainage of Left Knee Region, Open Approach
+0Y9G30Z	1	Drainage of Left Knee Region with Drainage Device, Percutaneous Approach
+0Y9G3ZX	1	Drainage of Left Knee Region, Percutaneous Approach, Diagnostic
+0Y9G3ZZ	1	Drainage of Left Knee Region, Percutaneous Approach
+0Y9G40Z	1	Drainage of Left Knee Region with Drainage Device, Percutaneous Endoscopic Approach
+0Y9G4ZX	1	Drainage of Left Knee Region, Percutaneous Endoscopic Approach, Diagnostic
+0Y9G4ZZ	1	Drainage of Left Knee Region, Percutaneous Endoscopic Approach
+0Y9H00Z	1	Drainage of Right Lower Leg with Drainage Device, Open Approach
+0Y9H0ZX	1	Drainage of Right Lower Leg, Open Approach, Diagnostic
+0Y9H0ZZ	1	Drainage of Right Lower Leg, Open Approach
+0Y9H30Z	1	Drainage of Right Lower Leg with Drainage Device, Percutaneous Approach
+0Y9H3ZX	1	Drainage of Right Lower Leg, Percutaneous Approach, Diagnostic
+0Y9H3ZZ	1	Drainage of Right Lower Leg, Percutaneous Approach
+0Y9H40Z	1	Drainage of Right Lower Leg with Drainage Device, Percutaneous Endoscopic Approach
+0Y9H4ZX	1	Drainage of Right Lower Leg, Percutaneous Endoscopic Approach, Diagnostic
+0Y9H4ZZ	1	Drainage of Right Lower Leg, Percutaneous Endoscopic Approach
+0Y9J00Z	1	Drainage of Left Lower Leg with Drainage Device, Open Approach
+0Y9J0ZX	1	Drainage of Left Lower Leg, Open Approach, Diagnostic
+0Y9J0ZZ	1	Drainage of Left Lower Leg, Open Approach
+0Y9J30Z	1	Drainage of Left Lower Leg with Drainage Device, Percutaneous Approach
+0Y9J3ZX	1	Drainage of Left Lower Leg, Percutaneous Approach, Diagnostic
+0Y9J3ZZ	1	Drainage of Left Lower Leg, Percutaneous Approach
+0Y9J40Z	1	Drainage of Left Lower Leg with Drainage Device, Percutaneous Endoscopic Approach
+0Y9J4ZX	1	Drainage of Left Lower Leg, Percutaneous Endoscopic Approach, Diagnostic
+0Y9J4ZZ	1	Drainage of Left Lower Leg, Percutaneous Endoscopic Approach
+0Y9K00Z	1	Drainage of Right Ankle Region with Drainage Device, Open Approach
+0Y9K0ZX	1	Drainage of Right Ankle Region, Open Approach, Diagnostic
+0Y9K0ZZ	1	Drainage of Right Ankle Region, Open Approach
+0Y9K30Z	1	Drainage of Right Ankle Region with Drainage Device, Percutaneous Approach
+0Y9K3ZX	1	Drainage of Right Ankle Region, Percutaneous Approach, Diagnostic
+0Y9K3ZZ	1	Drainage of Right Ankle Region, Percutaneous Approach
+0Y9K40Z	1	Drainage of Right Ankle Region with Drainage Device, Percutaneous Endoscopic Approach
+0Y9K4ZX	1	Drainage of Right Ankle Region, Percutaneous Endoscopic Approach, Diagnostic
+0Y9K4ZZ	1	Drainage of Right Ankle Region, Percutaneous Endoscopic Approach
+0Y9L00Z	1	Drainage of Left Ankle Region with Drainage Device, Open Approach
+0Y9L0ZX	1	Drainage of Left Ankle Region, Open Approach, Diagnostic
+0Y9L0ZZ	1	Drainage of Left Ankle Region, Open Approach
+0Y9L30Z	1	Drainage of Left Ankle Region with Drainage Device, Percutaneous Approach
+0Y9L3ZX	1	Drainage of Left Ankle Region, Percutaneous Approach, Diagnostic
+0Y9L3ZZ	1	Drainage of Left Ankle Region, Percutaneous Approach
+0Y9L40Z	1	Drainage of Left Ankle Region with Drainage Device, Percutaneous Endoscopic Approach
+0Y9L4ZX	1	Drainage of Left Ankle Region, Percutaneous Endoscopic Approach, Diagnostic
+0Y9L4ZZ	1	Drainage of Left Ankle Region, Percutaneous Endoscopic Approach
+0Y9M00Z	1	Drainage of Right Foot with Drainage Device, Open Approach
+0Y9M0ZX	1	Drainage of Right Foot, Open Approach, Diagnostic
+0Y9M0ZZ	1	Drainage of Right Foot, Open Approach
+0Y9M30Z	1	Drainage of Right Foot with Drainage Device, Percutaneous Approach
+0Y9M3ZX	1	Drainage of Right Foot, Percutaneous Approach, Diagnostic
+0Y9M3ZZ	1	Drainage of Right Foot, Percutaneous Approach
+0Y9M40Z	1	Drainage of Right Foot with Drainage Device, Percutaneous Endoscopic Approach
+0Y9M4ZX	1	Drainage of Right Foot, Percutaneous Endoscopic Approach, Diagnostic
+0Y9M4ZZ	1	Drainage of Right Foot, Percutaneous Endoscopic Approach
+0Y9N00Z	1	Drainage of Left Foot with Drainage Device, Open Approach
+0Y9N0ZX	1	Drainage of Left Foot, Open Approach, Diagnostic
+0Y9N0ZZ	1	Drainage of Left Foot, Open Approach
+0Y9N30Z	1	Drainage of Left Foot with Drainage Device, Percutaneous Approach
+0Y9N3ZX	1	Drainage of Left Foot, Percutaneous Approach, Diagnostic
+0Y9N3ZZ	1	Drainage of Left Foot, Percutaneous Approach
+0Y9N40Z	1	Drainage of Left Foot with Drainage Device, Percutaneous Endoscopic Approach
+0Y9N4ZX	1	Drainage of Left Foot, Percutaneous Endoscopic Approach, Diagnostic
+0Y9N4ZZ	1	Drainage of Left Foot, Percutaneous Endoscopic Approach
+0YB	0	Anatomical Regions, Lower Extremities, Excision
+0YB00ZX	1	Excision of Right Buttock, Open Approach, Diagnostic
+0YB00ZZ	1	Excision of Right Buttock, Open Approach
+0YB03ZX	1	Excision of Right Buttock, Percutaneous Approach, Diagnostic
+0YB03ZZ	1	Excision of Right Buttock, Percutaneous Approach
+0YB04ZX	1	Excision of Right Buttock, Percutaneous Endoscopic Approach, Diagnostic
+0YB04ZZ	1	Excision of Right Buttock, Percutaneous Endoscopic Approach
+0YB10ZX	1	Excision of Left Buttock, Open Approach, Diagnostic
+0YB10ZZ	1	Excision of Left Buttock, Open Approach
+0YB13ZX	1	Excision of Left Buttock, Percutaneous Approach, Diagnostic
+0YB13ZZ	1	Excision of Left Buttock, Percutaneous Approach
+0YB14ZX	1	Excision of Left Buttock, Percutaneous Endoscopic Approach, Diagnostic
+0YB14ZZ	1	Excision of Left Buttock, Percutaneous Endoscopic Approach
+0YB50ZX	1	Excision of Right Inguinal Region, Open Approach, Diagnostic
+0YB50ZZ	1	Excision of Right Inguinal Region, Open Approach
+0YB53ZX	1	Excision of Right Inguinal Region, Percutaneous Approach, Diagnostic
+0YB53ZZ	1	Excision of Right Inguinal Region, Percutaneous Approach
+0YB54ZX	1	Excision of Right Inguinal Region, Percutaneous Endoscopic Approach, Diagnostic
+0YB54ZZ	1	Excision of Right Inguinal Region, Percutaneous Endoscopic Approach
+0YB60ZX	1	Excision of Left Inguinal Region, Open Approach, Diagnostic
+0YB60ZZ	1	Excision of Left Inguinal Region, Open Approach
+0YB63ZX	1	Excision of Left Inguinal Region, Percutaneous Approach, Diagnostic
+0YB63ZZ	1	Excision of Left Inguinal Region, Percutaneous Approach
+0YB64ZX	1	Excision of Left Inguinal Region, Percutaneous Endoscopic Approach, Diagnostic
+0YB64ZZ	1	Excision of Left Inguinal Region, Percutaneous Endoscopic Approach
+0YB70ZX	1	Excision of Right Femoral Region, Open Approach, Diagnostic
+0YB70ZZ	1	Excision of Right Femoral Region, Open Approach
+0YB73ZX	1	Excision of Right Femoral Region, Percutaneous Approach, Diagnostic
+0YB73ZZ	1	Excision of Right Femoral Region, Percutaneous Approach
+0YB74ZX	1	Excision of Right Femoral Region, Percutaneous Endoscopic Approach, Diagnostic
+0YB74ZZ	1	Excision of Right Femoral Region, Percutaneous Endoscopic Approach
+0YB80ZX	1	Excision of Left Femoral Region, Open Approach, Diagnostic
+0YB80ZZ	1	Excision of Left Femoral Region, Open Approach
+0YB83ZX	1	Excision of Left Femoral Region, Percutaneous Approach, Diagnostic
+0YB83ZZ	1	Excision of Left Femoral Region, Percutaneous Approach
+0YB84ZX	1	Excision of Left Femoral Region, Percutaneous Endoscopic Approach, Diagnostic
+0YB84ZZ	1	Excision of Left Femoral Region, Percutaneous Endoscopic Approach
+0YB90ZX	1	Excision of Right Lower Extremity, Open Approach, Diagnostic
+0YB90ZZ	1	Excision of Right Lower Extremity, Open Approach
+0YB93ZX	1	Excision of Right Lower Extremity, Percutaneous Approach, Diagnostic
+0YB93ZZ	1	Excision of Right Lower Extremity, Percutaneous Approach
+0YB94ZX	1	Excision of Right Lower Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0YB94ZZ	1	Excision of Right Lower Extremity, Percutaneous Endoscopic Approach
+0YBB0ZX	1	Excision of Left Lower Extremity, Open Approach, Diagnostic
+0YBB0ZZ	1	Excision of Left Lower Extremity, Open Approach
+0YBB3ZX	1	Excision of Left Lower Extremity, Percutaneous Approach, Diagnostic
+0YBB3ZZ	1	Excision of Left Lower Extremity, Percutaneous Approach
+0YBB4ZX	1	Excision of Left Lower Extremity, Percutaneous Endoscopic Approach, Diagnostic
+0YBB4ZZ	1	Excision of Left Lower Extremity, Percutaneous Endoscopic Approach
+0YBC0ZX	1	Excision of Right Upper Leg, Open Approach, Diagnostic
+0YBC0ZZ	1	Excision of Right Upper Leg, Open Approach
+0YBC3ZX	1	Excision of Right Upper Leg, Percutaneous Approach, Diagnostic
+0YBC3ZZ	1	Excision of Right Upper Leg, Percutaneous Approach
+0YBC4ZX	1	Excision of Right Upper Leg, Percutaneous Endoscopic Approach, Diagnostic
+0YBC4ZZ	1	Excision of Right Upper Leg, Percutaneous Endoscopic Approach
+0YBD0ZX	1	Excision of Left Upper Leg, Open Approach, Diagnostic
+0YBD0ZZ	1	Excision of Left Upper Leg, Open Approach
+0YBD3ZX	1	Excision of Left Upper Leg, Percutaneous Approach, Diagnostic
+0YBD3ZZ	1	Excision of Left Upper Leg, Percutaneous Approach
+0YBD4ZX	1	Excision of Left Upper Leg, Percutaneous Endoscopic Approach, Diagnostic
+0YBD4ZZ	1	Excision of Left Upper Leg, Percutaneous Endoscopic Approach
+0YBF0ZX	1	Excision of Right Knee Region, Open Approach, Diagnostic
+0YBF0ZZ	1	Excision of Right Knee Region, Open Approach
+0YBF3ZX	1	Excision of Right Knee Region, Percutaneous Approach, Diagnostic
+0YBF3ZZ	1	Excision of Right Knee Region, Percutaneous Approach
+0YBF4ZX	1	Excision of Right Knee Region, Percutaneous Endoscopic Approach, Diagnostic
+0YBF4ZZ	1	Excision of Right Knee Region, Percutaneous Endoscopic Approach
+0YBG0ZX	1	Excision of Left Knee Region, Open Approach, Diagnostic
+0YBG0ZZ	1	Excision of Left Knee Region, Open Approach
+0YBG3ZX	1	Excision of Left Knee Region, Percutaneous Approach, Diagnostic
+0YBG3ZZ	1	Excision of Left Knee Region, Percutaneous Approach
+0YBG4ZX	1	Excision of Left Knee Region, Percutaneous Endoscopic Approach, Diagnostic
+0YBG4ZZ	1	Excision of Left Knee Region, Percutaneous Endoscopic Approach
+0YBH0ZX	1	Excision of Right Lower Leg, Open Approach, Diagnostic
+0YBH0ZZ	1	Excision of Right Lower Leg, Open Approach
+0YBH3ZX	1	Excision of Right Lower Leg, Percutaneous Approach, Diagnostic
+0YBH3ZZ	1	Excision of Right Lower Leg, Percutaneous Approach
+0YBH4ZX	1	Excision of Right Lower Leg, Percutaneous Endoscopic Approach, Diagnostic
+0YBH4ZZ	1	Excision of Right Lower Leg, Percutaneous Endoscopic Approach
+0YBJ0ZX	1	Excision of Left Lower Leg, Open Approach, Diagnostic
+0YBJ0ZZ	1	Excision of Left Lower Leg, Open Approach
+0YBJ3ZX	1	Excision of Left Lower Leg, Percutaneous Approach, Diagnostic
+0YBJ3ZZ	1	Excision of Left Lower Leg, Percutaneous Approach
+0YBJ4ZX	1	Excision of Left Lower Leg, Percutaneous Endoscopic Approach, Diagnostic
+0YBJ4ZZ	1	Excision of Left Lower Leg, Percutaneous Endoscopic Approach
+0YBK0ZX	1	Excision of Right Ankle Region, Open Approach, Diagnostic
+0YBK0ZZ	1	Excision of Right Ankle Region, Open Approach
+0YBK3ZX	1	Excision of Right Ankle Region, Percutaneous Approach, Diagnostic
+0YBK3ZZ	1	Excision of Right Ankle Region, Percutaneous Approach
+0YBK4ZX	1	Excision of Right Ankle Region, Percutaneous Endoscopic Approach, Diagnostic
+0YBK4ZZ	1	Excision of Right Ankle Region, Percutaneous Endoscopic Approach
+0YBL0ZX	1	Excision of Left Ankle Region, Open Approach, Diagnostic
+0YBL0ZZ	1	Excision of Left Ankle Region, Open Approach
+0YBL3ZX	1	Excision of Left Ankle Region, Percutaneous Approach, Diagnostic
+0YBL3ZZ	1	Excision of Left Ankle Region, Percutaneous Approach
+0YBL4ZX	1	Excision of Left Ankle Region, Percutaneous Endoscopic Approach, Diagnostic
+0YBL4ZZ	1	Excision of Left Ankle Region, Percutaneous Endoscopic Approach
+0YBM0ZX	1	Excision of Right Foot, Open Approach, Diagnostic
+0YBM0ZZ	1	Excision of Right Foot, Open Approach
+0YBM3ZX	1	Excision of Right Foot, Percutaneous Approach, Diagnostic
+0YBM3ZZ	1	Excision of Right Foot, Percutaneous Approach
+0YBM4ZX	1	Excision of Right Foot, Percutaneous Endoscopic Approach, Diagnostic
+0YBM4ZZ	1	Excision of Right Foot, Percutaneous Endoscopic Approach
+0YBN0ZX	1	Excision of Left Foot, Open Approach, Diagnostic
+0YBN0ZZ	1	Excision of Left Foot, Open Approach
+0YBN3ZX	1	Excision of Left Foot, Percutaneous Approach, Diagnostic
+0YBN3ZZ	1	Excision of Left Foot, Percutaneous Approach
+0YBN4ZX	1	Excision of Left Foot, Percutaneous Endoscopic Approach, Diagnostic
+0YBN4ZZ	1	Excision of Left Foot, Percutaneous Endoscopic Approach
+0YH	0	Anatomical Regions, Lower Extremities, Insertion
+0YH001Z	1	Insertion of Radioactive Element into Right Buttock, Open Approach
+0YH003Z	1	Insertion of Infusion Device into Right Buttock, Open Approach
+0YH00YZ	1	Insertion of Other Device into Right Buttock, Open Approach
+0YH031Z	1	Insertion of Radioactive Element into Right Buttock, Percutaneous Approach
+0YH033Z	1	Insertion of Infusion Device into Right Buttock, Percutaneous Approach
+0YH03YZ	1	Insertion of Other Device into Right Buttock, Percutaneous Approach
+0YH041Z	1	Insertion of Radioactive Element into Right Buttock, Percutaneous Endoscopic Approach
+0YH043Z	1	Insertion of Infusion Device into Right Buttock, Percutaneous Endoscopic Approach
+0YH04YZ	1	Insertion of Other Device into Right Buttock, Percutaneous Endoscopic Approach
+0YH101Z	1	Insertion of Radioactive Element into Left Buttock, Open Approach
+0YH103Z	1	Insertion of Infusion Device into Left Buttock, Open Approach
+0YH10YZ	1	Insertion of Other Device into Left Buttock, Open Approach
+0YH131Z	1	Insertion of Radioactive Element into Left Buttock, Percutaneous Approach
+0YH133Z	1	Insertion of Infusion Device into Left Buttock, Percutaneous Approach
+0YH13YZ	1	Insertion of Other Device into Left Buttock, Percutaneous Approach
+0YH141Z	1	Insertion of Radioactive Element into Left Buttock, Percutaneous Endoscopic Approach
+0YH143Z	1	Insertion of Infusion Device into Left Buttock, Percutaneous Endoscopic Approach
+0YH14YZ	1	Insertion of Other Device into Left Buttock, Percutaneous Endoscopic Approach
+0YH501Z	1	Insertion of Radioactive Element into Right Inguinal Region, Open Approach
+0YH503Z	1	Insertion of Infusion Device into Right Inguinal Region, Open Approach
+0YH50YZ	1	Insertion of Other Device into Right Inguinal Region, Open Approach
+0YH531Z	1	Insertion of Radioactive Element into Right Inguinal Region, Percutaneous Approach
+0YH533Z	1	Insertion of Infusion Device into Right Inguinal Region, Percutaneous Approach
+0YH53YZ	1	Insertion of Other Device into Right Inguinal Region, Percutaneous Approach
+0YH541Z	1	Insertion of Radioactive Element into Right Inguinal Region, Percutaneous Endoscopic Approach
+0YH543Z	1	Insertion of Infusion Device into Right Inguinal Region, Percutaneous Endoscopic Approach
+0YH54YZ	1	Insertion of Other Device into Right Inguinal Region, Percutaneous Endoscopic Approach
+0YH601Z	1	Insertion of Radioactive Element into Left Inguinal Region, Open Approach
+0YH603Z	1	Insertion of Infusion Device into Left Inguinal Region, Open Approach
+0YH60YZ	1	Insertion of Other Device into Left Inguinal Region, Open Approach
+0YH631Z	1	Insertion of Radioactive Element into Left Inguinal Region, Percutaneous Approach
+0YH633Z	1	Insertion of Infusion Device into Left Inguinal Region, Percutaneous Approach
+0YH63YZ	1	Insertion of Other Device into Left Inguinal Region, Percutaneous Approach
+0YH641Z	1	Insertion of Radioactive Element into Left Inguinal Region, Percutaneous Endoscopic Approach
+0YH643Z	1	Insertion of Infusion Device into Left Inguinal Region, Percutaneous Endoscopic Approach
+0YH64YZ	1	Insertion of Other Device into Left Inguinal Region, Percutaneous Endoscopic Approach
+0YH701Z	1	Insertion of Radioactive Element into Right Femoral Region, Open Approach
+0YH703Z	1	Insertion of Infusion Device into Right Femoral Region, Open Approach
+0YH70YZ	1	Insertion of Other Device into Right Femoral Region, Open Approach
+0YH731Z	1	Insertion of Radioactive Element into Right Femoral Region, Percutaneous Approach
+0YH733Z	1	Insertion of Infusion Device into Right Femoral Region, Percutaneous Approach
+0YH73YZ	1	Insertion of Other Device into Right Femoral Region, Percutaneous Approach
+0YH741Z	1	Insertion of Radioactive Element into Right Femoral Region, Percutaneous Endoscopic Approach
+0YH743Z	1	Insertion of Infusion Device into Right Femoral Region, Percutaneous Endoscopic Approach
+0YH74YZ	1	Insertion of Other Device into Right Femoral Region, Percutaneous Endoscopic Approach
+0YH801Z	1	Insertion of Radioactive Element into Left Femoral Region, Open Approach
+0YH803Z	1	Insertion of Infusion Device into Left Femoral Region, Open Approach
+0YH80YZ	1	Insertion of Other Device into Left Femoral Region, Open Approach
+0YH831Z	1	Insertion of Radioactive Element into Left Femoral Region, Percutaneous Approach
+0YH833Z	1	Insertion of Infusion Device into Left Femoral Region, Percutaneous Approach
+0YH83YZ	1	Insertion of Other Device into Left Femoral Region, Percutaneous Approach
+0YH841Z	1	Insertion of Radioactive Element into Left Femoral Region, Percutaneous Endoscopic Approach
+0YH843Z	1	Insertion of Infusion Device into Left Femoral Region, Percutaneous Endoscopic Approach
+0YH84YZ	1	Insertion of Other Device into Left Femoral Region, Percutaneous Endoscopic Approach
+0YH901Z	1	Insertion of Radioactive Element into Right Lower Extremity, Open Approach
+0YH903Z	1	Insertion of Infusion Device into Right Lower Extremity, Open Approach
+0YH90YZ	1	Insertion of Other Device into Right Lower Extremity, Open Approach
+0YH931Z	1	Insertion of Radioactive Element into Right Lower Extremity, Percutaneous Approach
+0YH933Z	1	Insertion of Infusion Device into Right Lower Extremity, Percutaneous Approach
+0YH93YZ	1	Insertion of Other Device into Right Lower Extremity, Percutaneous Approach
+0YH941Z	1	Insertion of Radioactive Element into Right Lower Extremity, Percutaneous Endoscopic Approach
+0YH943Z	1	Insertion of Infusion Device into Right Lower Extremity, Percutaneous Endoscopic Approach
+0YH94YZ	1	Insertion of Other Device into Right Lower Extremity, Percutaneous Endoscopic Approach
+0YHB01Z	1	Insertion of Radioactive Element into Left Lower Extremity, Open Approach
+0YHB03Z	1	Insertion of Infusion Device into Left Lower Extremity, Open Approach
+0YHB0YZ	1	Insertion of Other Device into Left Lower Extremity, Open Approach
+0YHB31Z	1	Insertion of Radioactive Element into Left Lower Extremity, Percutaneous Approach
+0YHB33Z	1	Insertion of Infusion Device into Left Lower Extremity, Percutaneous Approach
+0YHB3YZ	1	Insertion of Other Device into Left Lower Extremity, Percutaneous Approach
+0YHB41Z	1	Insertion of Radioactive Element into Left Lower Extremity, Percutaneous Endoscopic Approach
+0YHB43Z	1	Insertion of Infusion Device into Left Lower Extremity, Percutaneous Endoscopic Approach
+0YHB4YZ	1	Insertion of Other Device into Left Lower Extremity, Percutaneous Endoscopic Approach
+0YHC01Z	1	Insertion of Radioactive Element into Right Upper Leg, Open Approach
+0YHC03Z	1	Insertion of Infusion Device into Right Upper Leg, Open Approach
+0YHC0YZ	1	Insertion of Other Device into Right Upper Leg, Open Approach
+0YHC31Z	1	Insertion of Radioactive Element into Right Upper Leg, Percutaneous Approach
+0YHC33Z	1	Insertion of Infusion Device into Right Upper Leg, Percutaneous Approach
+0YHC3YZ	1	Insertion of Other Device into Right Upper Leg, Percutaneous Approach
+0YHC41Z	1	Insertion of Radioactive Element into Right Upper Leg, Percutaneous Endoscopic Approach
+0YHC43Z	1	Insertion of Infusion Device into Right Upper Leg, Percutaneous Endoscopic Approach
+0YHC4YZ	1	Insertion of Other Device into Right Upper Leg, Percutaneous Endoscopic Approach
+0YHD01Z	1	Insertion of Radioactive Element into Left Upper Leg, Open Approach
+0YHD03Z	1	Insertion of Infusion Device into Left Upper Leg, Open Approach
+0YHD0YZ	1	Insertion of Other Device into Left Upper Leg, Open Approach
+0YHD31Z	1	Insertion of Radioactive Element into Left Upper Leg, Percutaneous Approach
+0YHD33Z	1	Insertion of Infusion Device into Left Upper Leg, Percutaneous Approach
+0YHD3YZ	1	Insertion of Other Device into Left Upper Leg, Percutaneous Approach
+0YHD41Z	1	Insertion of Radioactive Element into Left Upper Leg, Percutaneous Endoscopic Approach
+0YHD43Z	1	Insertion of Infusion Device into Left Upper Leg, Percutaneous Endoscopic Approach
+0YHD4YZ	1	Insertion of Other Device into Left Upper Leg, Percutaneous Endoscopic Approach
+0YHF01Z	1	Insertion of Radioactive Element into Right Knee Region, Open Approach
+0YHF03Z	1	Insertion of Infusion Device into Right Knee Region, Open Approach
+0YHF0YZ	1	Insertion of Other Device into Right Knee Region, Open Approach
+0YHF31Z	1	Insertion of Radioactive Element into Right Knee Region, Percutaneous Approach
+0YHF33Z	1	Insertion of Infusion Device into Right Knee Region, Percutaneous Approach
+0YHF3YZ	1	Insertion of Other Device into Right Knee Region, Percutaneous Approach
+0YHF41Z	1	Insertion of Radioactive Element into Right Knee Region, Percutaneous Endoscopic Approach
+0YHF43Z	1	Insertion of Infusion Device into Right Knee Region, Percutaneous Endoscopic Approach
+0YHF4YZ	1	Insertion of Other Device into Right Knee Region, Percutaneous Endoscopic Approach
+0YHG01Z	1	Insertion of Radioactive Element into Left Knee Region, Open Approach
+0YHG03Z	1	Insertion of Infusion Device into Left Knee Region, Open Approach
+0YHG0YZ	1	Insertion of Other Device into Left Knee Region, Open Approach
+0YHG31Z	1	Insertion of Radioactive Element into Left Knee Region, Percutaneous Approach
+0YHG33Z	1	Insertion of Infusion Device into Left Knee Region, Percutaneous Approach
+0YHG3YZ	1	Insertion of Other Device into Left Knee Region, Percutaneous Approach
+0YHG41Z	1	Insertion of Radioactive Element into Left Knee Region, Percutaneous Endoscopic Approach
+0YHG43Z	1	Insertion of Infusion Device into Left Knee Region, Percutaneous Endoscopic Approach
+0YHG4YZ	1	Insertion of Other Device into Left Knee Region, Percutaneous Endoscopic Approach
+0YHH01Z	1	Insertion of Radioactive Element into Right Lower Leg, Open Approach
+0YHH03Z	1	Insertion of Infusion Device into Right Lower Leg, Open Approach
+0YHH0YZ	1	Insertion of Other Device into Right Lower Leg, Open Approach
+0YHH31Z	1	Insertion of Radioactive Element into Right Lower Leg, Percutaneous Approach
+0YHH33Z	1	Insertion of Infusion Device into Right Lower Leg, Percutaneous Approach
+0YHH3YZ	1	Insertion of Other Device into Right Lower Leg, Percutaneous Approach
+0YHH41Z	1	Insertion of Radioactive Element into Right Lower Leg, Percutaneous Endoscopic Approach
+0YHH43Z	1	Insertion of Infusion Device into Right Lower Leg, Percutaneous Endoscopic Approach
+0YHH4YZ	1	Insertion of Other Device into Right Lower Leg, Percutaneous Endoscopic Approach
+0YHJ01Z	1	Insertion of Radioactive Element into Left Lower Leg, Open Approach
+0YHJ03Z	1	Insertion of Infusion Device into Left Lower Leg, Open Approach
+0YHJ0YZ	1	Insertion of Other Device into Left Lower Leg, Open Approach
+0YHJ31Z	1	Insertion of Radioactive Element into Left Lower Leg, Percutaneous Approach
+0YHJ33Z	1	Insertion of Infusion Device into Left Lower Leg, Percutaneous Approach
+0YHJ3YZ	1	Insertion of Other Device into Left Lower Leg, Percutaneous Approach
+0YHJ41Z	1	Insertion of Radioactive Element into Left Lower Leg, Percutaneous Endoscopic Approach
+0YHJ43Z	1	Insertion of Infusion Device into Left Lower Leg, Percutaneous Endoscopic Approach
+0YHJ4YZ	1	Insertion of Other Device into Left Lower Leg, Percutaneous Endoscopic Approach
+0YHK01Z	1	Insertion of Radioactive Element into Right Ankle Region, Open Approach
+0YHK03Z	1	Insertion of Infusion Device into Right Ankle Region, Open Approach
+0YHK0YZ	1	Insertion of Other Device into Right Ankle Region, Open Approach
+0YHK31Z	1	Insertion of Radioactive Element into Right Ankle Region, Percutaneous Approach
+0YHK33Z	1	Insertion of Infusion Device into Right Ankle Region, Percutaneous Approach
+0YHK3YZ	1	Insertion of Other Device into Right Ankle Region, Percutaneous Approach
+0YHK41Z	1	Insertion of Radioactive Element into Right Ankle Region, Percutaneous Endoscopic Approach
+0YHK43Z	1	Insertion of Infusion Device into Right Ankle Region, Percutaneous Endoscopic Approach
+0YHK4YZ	1	Insertion of Other Device into Right Ankle Region, Percutaneous Endoscopic Approach
+0YHL01Z	1	Insertion of Radioactive Element into Left Ankle Region, Open Approach
+0YHL03Z	1	Insertion of Infusion Device into Left Ankle Region, Open Approach
+0YHL0YZ	1	Insertion of Other Device into Left Ankle Region, Open Approach
+0YHL31Z	1	Insertion of Radioactive Element into Left Ankle Region, Percutaneous Approach
+0YHL33Z	1	Insertion of Infusion Device into Left Ankle Region, Percutaneous Approach
+0YHL3YZ	1	Insertion of Other Device into Left Ankle Region, Percutaneous Approach
+0YHL41Z	1	Insertion of Radioactive Element into Left Ankle Region, Percutaneous Endoscopic Approach
+0YHL43Z	1	Insertion of Infusion Device into Left Ankle Region, Percutaneous Endoscopic Approach
+0YHL4YZ	1	Insertion of Other Device into Left Ankle Region, Percutaneous Endoscopic Approach
+0YHM01Z	1	Insertion of Radioactive Element into Right Foot, Open Approach
+0YHM03Z	1	Insertion of Infusion Device into Right Foot, Open Approach
+0YHM0YZ	1	Insertion of Other Device into Right Foot, Open Approach
+0YHM31Z	1	Insertion of Radioactive Element into Right Foot, Percutaneous Approach
+0YHM33Z	1	Insertion of Infusion Device into Right Foot, Percutaneous Approach
+0YHM3YZ	1	Insertion of Other Device into Right Foot, Percutaneous Approach
+0YHM41Z	1	Insertion of Radioactive Element into Right Foot, Percutaneous Endoscopic Approach
+0YHM43Z	1	Insertion of Infusion Device into Right Foot, Percutaneous Endoscopic Approach
+0YHM4YZ	1	Insertion of Other Device into Right Foot, Percutaneous Endoscopic Approach
+0YHN01Z	1	Insertion of Radioactive Element into Left Foot, Open Approach
+0YHN03Z	1	Insertion of Infusion Device into Left Foot, Open Approach
+0YHN0YZ	1	Insertion of Other Device into Left Foot, Open Approach
+0YHN31Z	1	Insertion of Radioactive Element into Left Foot, Percutaneous Approach
+0YHN33Z	1	Insertion of Infusion Device into Left Foot, Percutaneous Approach
+0YHN3YZ	1	Insertion of Other Device into Left Foot, Percutaneous Approach
+0YHN41Z	1	Insertion of Radioactive Element into Left Foot, Percutaneous Endoscopic Approach
+0YHN43Z	1	Insertion of Infusion Device into Left Foot, Percutaneous Endoscopic Approach
+0YHN4YZ	1	Insertion of Other Device into Left Foot, Percutaneous Endoscopic Approach
+0YJ	0	Anatomical Regions, Lower Extremities, Inspection
+0YJ00ZZ	1	Inspection of Right Buttock, Open Approach
+0YJ03ZZ	1	Inspection of Right Buttock, Percutaneous Approach
+0YJ04ZZ	1	Inspection of Right Buttock, Percutaneous Endoscopic Approach
+0YJ0XZZ	1	Inspection of Right Buttock, External Approach
+0YJ10ZZ	1	Inspection of Left Buttock, Open Approach
+0YJ13ZZ	1	Inspection of Left Buttock, Percutaneous Approach
+0YJ14ZZ	1	Inspection of Left Buttock, Percutaneous Endoscopic Approach
+0YJ1XZZ	1	Inspection of Left Buttock, External Approach
+0YJ50ZZ	1	Inspection of Right Inguinal Region, Open Approach
+0YJ53ZZ	1	Inspection of Right Inguinal Region, Percutaneous Approach
+0YJ54ZZ	1	Inspection of Right Inguinal Region, Percutaneous Endoscopic Approach
+0YJ5XZZ	1	Inspection of Right Inguinal Region, External Approach
+0YJ60ZZ	1	Inspection of Left Inguinal Region, Open Approach
+0YJ63ZZ	1	Inspection of Left Inguinal Region, Percutaneous Approach
+0YJ64ZZ	1	Inspection of Left Inguinal Region, Percutaneous Endoscopic Approach
+0YJ6XZZ	1	Inspection of Left Inguinal Region, External Approach
+0YJ70ZZ	1	Inspection of Right Femoral Region, Open Approach
+0YJ73ZZ	1	Inspection of Right Femoral Region, Percutaneous Approach
+0YJ74ZZ	1	Inspection of Right Femoral Region, Percutaneous Endoscopic Approach
+0YJ7XZZ	1	Inspection of Right Femoral Region, External Approach
+0YJ80ZZ	1	Inspection of Left Femoral Region, Open Approach
+0YJ83ZZ	1	Inspection of Left Femoral Region, Percutaneous Approach
+0YJ84ZZ	1	Inspection of Left Femoral Region, Percutaneous Endoscopic Approach
+0YJ8XZZ	1	Inspection of Left Femoral Region, External Approach
+0YJ90ZZ	1	Inspection of Right Lower Extremity, Open Approach
+0YJ93ZZ	1	Inspection of Right Lower Extremity, Percutaneous Approach
+0YJ94ZZ	1	Inspection of Right Lower Extremity, Percutaneous Endoscopic Approach
+0YJ9XZZ	1	Inspection of Right Lower Extremity, External Approach
+0YJA0ZZ	1	Inspection of Bilateral Inguinal Region, Open Approach
+0YJA3ZZ	1	Inspection of Bilateral Inguinal Region, Percutaneous Approach
+0YJA4ZZ	1	Inspection of Bilateral Inguinal Region, Percutaneous Endoscopic Approach
+0YJAXZZ	1	Inspection of Bilateral Inguinal Region, External Approach
+0YJB0ZZ	1	Inspection of Left Lower Extremity, Open Approach
+0YJB3ZZ	1	Inspection of Left Lower Extremity, Percutaneous Approach
+0YJB4ZZ	1	Inspection of Left Lower Extremity, Percutaneous Endoscopic Approach
+0YJBXZZ	1	Inspection of Left Lower Extremity, External Approach
+0YJC0ZZ	1	Inspection of Right Upper Leg, Open Approach
+0YJC3ZZ	1	Inspection of Right Upper Leg, Percutaneous Approach
+0YJC4ZZ	1	Inspection of Right Upper Leg, Percutaneous Endoscopic Approach
+0YJCXZZ	1	Inspection of Right Upper Leg, External Approach
+0YJD0ZZ	1	Inspection of Left Upper Leg, Open Approach
+0YJD3ZZ	1	Inspection of Left Upper Leg, Percutaneous Approach
+0YJD4ZZ	1	Inspection of Left Upper Leg, Percutaneous Endoscopic Approach
+0YJDXZZ	1	Inspection of Left Upper Leg, External Approach
+0YJE0ZZ	1	Inspection of Bilateral Femoral Region, Open Approach
+0YJE3ZZ	1	Inspection of Bilateral Femoral Region, Percutaneous Approach
+0YJE4ZZ	1	Inspection of Bilateral Femoral Region, Percutaneous Endoscopic Approach
+0YJEXZZ	1	Inspection of Bilateral Femoral Region, External Approach
+0YJF0ZZ	1	Inspection of Right Knee Region, Open Approach
+0YJF3ZZ	1	Inspection of Right Knee Region, Percutaneous Approach
+0YJF4ZZ	1	Inspection of Right Knee Region, Percutaneous Endoscopic Approach
+0YJFXZZ	1	Inspection of Right Knee Region, External Approach
+0YJG0ZZ	1	Inspection of Left Knee Region, Open Approach
+0YJG3ZZ	1	Inspection of Left Knee Region, Percutaneous Approach
+0YJG4ZZ	1	Inspection of Left Knee Region, Percutaneous Endoscopic Approach
+0YJGXZZ	1	Inspection of Left Knee Region, External Approach
+0YJH0ZZ	1	Inspection of Right Lower Leg, Open Approach
+0YJH3ZZ	1	Inspection of Right Lower Leg, Percutaneous Approach
+0YJH4ZZ	1	Inspection of Right Lower Leg, Percutaneous Endoscopic Approach
+0YJHXZZ	1	Inspection of Right Lower Leg, External Approach
+0YJJ0ZZ	1	Inspection of Left Lower Leg, Open Approach
+0YJJ3ZZ	1	Inspection of Left Lower Leg, Percutaneous Approach
+0YJJ4ZZ	1	Inspection of Left Lower Leg, Percutaneous Endoscopic Approach
+0YJJXZZ	1	Inspection of Left Lower Leg, External Approach
+0YJK0ZZ	1	Inspection of Right Ankle Region, Open Approach
+0YJK3ZZ	1	Inspection of Right Ankle Region, Percutaneous Approach
+0YJK4ZZ	1	Inspection of Right Ankle Region, Percutaneous Endoscopic Approach
+0YJKXZZ	1	Inspection of Right Ankle Region, External Approach
+0YJL0ZZ	1	Inspection of Left Ankle Region, Open Approach
+0YJL3ZZ	1	Inspection of Left Ankle Region, Percutaneous Approach
+0YJL4ZZ	1	Inspection of Left Ankle Region, Percutaneous Endoscopic Approach
+0YJLXZZ	1	Inspection of Left Ankle Region, External Approach
+0YJM0ZZ	1	Inspection of Right Foot, Open Approach
+0YJM3ZZ	1	Inspection of Right Foot, Percutaneous Approach
+0YJM4ZZ	1	Inspection of Right Foot, Percutaneous Endoscopic Approach
+0YJMXZZ	1	Inspection of Right Foot, External Approach
+0YJN0ZZ	1	Inspection of Left Foot, Open Approach
+0YJN3ZZ	1	Inspection of Left Foot, Percutaneous Approach
+0YJN4ZZ	1	Inspection of Left Foot, Percutaneous Endoscopic Approach
+0YJNXZZ	1	Inspection of Left Foot, External Approach
+0YM	0	Anatomical Regions, Lower Extremities, Reattachment
+0YM00ZZ	1	Reattachment of Right Buttock, Open Approach
+0YM10ZZ	1	Reattachment of Left Buttock, Open Approach
+0YM20ZZ	1	Reattachment of Right Hindquarter, Open Approach
+0YM30ZZ	1	Reattachment of Left Hindquarter, Open Approach
+0YM40ZZ	1	Reattachment of Bilateral Hindquarter, Open Approach
+0YM50ZZ	1	Reattachment of Right Inguinal Region, Open Approach
+0YM60ZZ	1	Reattachment of Left Inguinal Region, Open Approach
+0YM70ZZ	1	Reattachment of Right Femoral Region, Open Approach
+0YM80ZZ	1	Reattachment of Left Femoral Region, Open Approach
+0YM90ZZ	1	Reattachment of Right Lower Extremity, Open Approach
+0YMB0ZZ	1	Reattachment of Left Lower Extremity, Open Approach
+0YMC0ZZ	1	Reattachment of Right Upper Leg, Open Approach
+0YMD0ZZ	1	Reattachment of Left Upper Leg, Open Approach
+0YMF0ZZ	1	Reattachment of Right Knee Region, Open Approach
+0YMG0ZZ	1	Reattachment of Left Knee Region, Open Approach
+0YMH0ZZ	1	Reattachment of Right Lower Leg, Open Approach
+0YMJ0ZZ	1	Reattachment of Left Lower Leg, Open Approach
+0YMK0ZZ	1	Reattachment of Right Ankle Region, Open Approach
+0YML0ZZ	1	Reattachment of Left Ankle Region, Open Approach
+0YMM0ZZ	1	Reattachment of Right Foot, Open Approach
+0YMN0ZZ	1	Reattachment of Left Foot, Open Approach
+0YMP0ZZ	1	Reattachment of Right 1st Toe, Open Approach
+0YMQ0ZZ	1	Reattachment of Left 1st Toe, Open Approach
+0YMR0ZZ	1	Reattachment of Right 2nd Toe, Open Approach
+0YMS0ZZ	1	Reattachment of Left 2nd Toe, Open Approach
+0YMT0ZZ	1	Reattachment of Right 3rd Toe, Open Approach
+0YMU0ZZ	1	Reattachment of Left 3rd Toe, Open Approach
+0YMV0ZZ	1	Reattachment of Right 4th Toe, Open Approach
+0YMW0ZZ	1	Reattachment of Left 4th Toe, Open Approach
+0YMX0ZZ	1	Reattachment of Right 5th Toe, Open Approach
+0YMY0ZZ	1	Reattachment of Left 5th Toe, Open Approach
+0YP	0	Anatomical Regions, Lower Extremities, Removal
+0YP900Z	1	Removal of Drainage Device from Right Lower Extremity, Open Approach
+0YP901Z	1	Removal of Radioactive Element from Right Lower Extremity, Open Approach
+0YP903Z	1	Removal of Infusion Device from Right Lower Extremity, Open Approach
+0YP907Z	1	Removal of Autologous Tissue Substitute from Right Lower Extremity, Open Approach
+0YP90JZ	1	Removal of Synthetic Substitute from Right Lower Extremity, Open Approach
+0YP90KZ	1	Removal of Nonautologous Tissue Substitute from Right Lower Extremity, Open Approach
+0YP90YZ	1	Removal of Other Device from Right Lower Extremity, Open Approach
+0YP930Z	1	Removal of Drainage Device from Right Lower Extremity, Percutaneous Approach
+0YP931Z	1	Removal of Radioactive Element from Right Lower Extremity, Percutaneous Approach
+0YP933Z	1	Removal of Infusion Device from Right Lower Extremity, Percutaneous Approach
+0YP937Z	1	Removal of Autologous Tissue Substitute from Right Lower Extremity, Percutaneous Approach
+0YP93JZ	1	Removal of Synthetic Substitute from Right Lower Extremity, Percutaneous Approach
+0YP93KZ	1	Removal of Nonautologous Tissue Substitute from Right Lower Extremity, Percutaneous Approach
+0YP93YZ	1	Removal of Other Device from Right Lower Extremity, Percutaneous Approach
+0YP940Z	1	Removal of Drainage Device from Right Lower Extremity, Percutaneous Endoscopic Approach
+0YP941Z	1	Removal of Radioactive Element from Right Lower Extremity, Percutaneous Endoscopic Approach
+0YP943Z	1	Removal of Infusion Device from Right Lower Extremity, Percutaneous Endoscopic Approach
+0YP947Z	1	Removal of Autologous Tissue Substitute from Right Lower Extremity, Percutaneous Endoscopic Approach
+0YP94JZ	1	Removal of Synthetic Substitute from Right Lower Extremity, Percutaneous Endoscopic Approach
+0YP94KZ	1	Removal of Nonautologous Tissue Substitute from Right Lower Extremity, Percutaneous Endoscopic Approach
+0YP94YZ	1	Removal of Other Device from Right Lower Extremity, Percutaneous Endoscopic Approach
+0YP9X0Z	1	Removal of Drainage Device from Right Lower Extremity, External Approach
+0YP9X1Z	1	Removal of Radioactive Element from Right Lower Extremity, External Approach
+0YP9X3Z	1	Removal of Infusion Device from Right Lower Extremity, External Approach
+0YP9X7Z	1	Removal of Autologous Tissue Substitute from Right Lower Extremity, External Approach
+0YP9XJZ	1	Removal of Synthetic Substitute from Right Lower Extremity, External Approach
+0YP9XKZ	1	Removal of Nonautologous Tissue Substitute from Right Lower Extremity, External Approach
+0YP9XYZ	1	Removal of Other Device from Right Lower Extremity, External Approach
+0YPB00Z	1	Removal of Drainage Device from Left Lower Extremity, Open Approach
+0YPB01Z	1	Removal of Radioactive Element from Left Lower Extremity, Open Approach
+0YPB03Z	1	Removal of Infusion Device from Left Lower Extremity, Open Approach
+0YPB07Z	1	Removal of Autologous Tissue Substitute from Left Lower Extremity, Open Approach
+0YPB0JZ	1	Removal of Synthetic Substitute from Left Lower Extremity, Open Approach
+0YPB0KZ	1	Removal of Nonautologous Tissue Substitute from Left Lower Extremity, Open Approach
+0YPB0YZ	1	Removal of Other Device from Left Lower Extremity, Open Approach
+0YPB30Z	1	Removal of Drainage Device from Left Lower Extremity, Percutaneous Approach
+0YPB31Z	1	Removal of Radioactive Element from Left Lower Extremity, Percutaneous Approach
+0YPB33Z	1	Removal of Infusion Device from Left Lower Extremity, Percutaneous Approach
+0YPB37Z	1	Removal of Autologous Tissue Substitute from Left Lower Extremity, Percutaneous Approach
+0YPB3JZ	1	Removal of Synthetic Substitute from Left Lower Extremity, Percutaneous Approach
+0YPB3KZ	1	Removal of Nonautologous Tissue Substitute from Left Lower Extremity, Percutaneous Approach
+0YPB3YZ	1	Removal of Other Device from Left Lower Extremity, Percutaneous Approach
+0YPB40Z	1	Removal of Drainage Device from Left Lower Extremity, Percutaneous Endoscopic Approach
+0YPB41Z	1	Removal of Radioactive Element from Left Lower Extremity, Percutaneous Endoscopic Approach
+0YPB43Z	1	Removal of Infusion Device from Left Lower Extremity, Percutaneous Endoscopic Approach
+0YPB47Z	1	Removal of Autologous Tissue Substitute from Left Lower Extremity, Percutaneous Endoscopic Approach
+0YPB4JZ	1	Removal of Synthetic Substitute from Left Lower Extremity, Percutaneous Endoscopic Approach
+0YPB4KZ	1	Removal of Nonautologous Tissue Substitute from Left Lower Extremity, Percutaneous Endoscopic Approach
+0YPB4YZ	1	Removal of Other Device from Left Lower Extremity, Percutaneous Endoscopic Approach
+0YPBX0Z	1	Removal of Drainage Device from Left Lower Extremity, External Approach
+0YPBX1Z	1	Removal of Radioactive Element from Left Lower Extremity, External Approach
+0YPBX3Z	1	Removal of Infusion Device from Left Lower Extremity, External Approach
+0YPBX7Z	1	Removal of Autologous Tissue Substitute from Left Lower Extremity, External Approach
+0YPBXJZ	1	Removal of Synthetic Substitute from Left Lower Extremity, External Approach
+0YPBXKZ	1	Removal of Nonautologous Tissue Substitute from Left Lower Extremity, External Approach
+0YPBXYZ	1	Removal of Other Device from Left Lower Extremity, External Approach
+0YQ	0	Anatomical Regions, Lower Extremities, Repair
+0YQ00ZZ	1	Repair Right Buttock, Open Approach
+0YQ03ZZ	1	Repair Right Buttock, Percutaneous Approach
+0YQ04ZZ	1	Repair Right Buttock, Percutaneous Endoscopic Approach
+0YQ0XZZ	1	Repair Right Buttock, External Approach
+0YQ10ZZ	1	Repair Left Buttock, Open Approach
+0YQ13ZZ	1	Repair Left Buttock, Percutaneous Approach
+0YQ14ZZ	1	Repair Left Buttock, Percutaneous Endoscopic Approach
+0YQ1XZZ	1	Repair Left Buttock, External Approach
+0YQ50ZZ	1	Repair Right Inguinal Region, Open Approach
+0YQ53ZZ	1	Repair Right Inguinal Region, Percutaneous Approach
+0YQ54ZZ	1	Repair Right Inguinal Region, Percutaneous Endoscopic Approach
+0YQ5XZZ	1	Repair Right Inguinal Region, External Approach
+0YQ60ZZ	1	Repair Left Inguinal Region, Open Approach
+0YQ63ZZ	1	Repair Left Inguinal Region, Percutaneous Approach
+0YQ64ZZ	1	Repair Left Inguinal Region, Percutaneous Endoscopic Approach
+0YQ6XZZ	1	Repair Left Inguinal Region, External Approach
+0YQ70ZZ	1	Repair Right Femoral Region, Open Approach
+0YQ73ZZ	1	Repair Right Femoral Region, Percutaneous Approach
+0YQ74ZZ	1	Repair Right Femoral Region, Percutaneous Endoscopic Approach
+0YQ7XZZ	1	Repair Right Femoral Region, External Approach
+0YQ80ZZ	1	Repair Left Femoral Region, Open Approach
+0YQ83ZZ	1	Repair Left Femoral Region, Percutaneous Approach
+0YQ84ZZ	1	Repair Left Femoral Region, Percutaneous Endoscopic Approach
+0YQ8XZZ	1	Repair Left Femoral Region, External Approach
+0YQ90ZZ	1	Repair Right Lower Extremity, Open Approach
+0YQ93ZZ	1	Repair Right Lower Extremity, Percutaneous Approach
+0YQ94ZZ	1	Repair Right Lower Extremity, Percutaneous Endoscopic Approach
+0YQ9XZZ	1	Repair Right Lower Extremity, External Approach
+0YQA0ZZ	1	Repair Bilateral Inguinal Region, Open Approach
+0YQA3ZZ	1	Repair Bilateral Inguinal Region, Percutaneous Approach
+0YQA4ZZ	1	Repair Bilateral Inguinal Region, Percutaneous Endoscopic Approach
+0YQAXZZ	1	Repair Bilateral Inguinal Region, External Approach
+0YQB0ZZ	1	Repair Left Lower Extremity, Open Approach
+0YQB3ZZ	1	Repair Left Lower Extremity, Percutaneous Approach
+0YQB4ZZ	1	Repair Left Lower Extremity, Percutaneous Endoscopic Approach
+0YQBXZZ	1	Repair Left Lower Extremity, External Approach
+0YQC0ZZ	1	Repair Right Upper Leg, Open Approach
+0YQC3ZZ	1	Repair Right Upper Leg, Percutaneous Approach
+0YQC4ZZ	1	Repair Right Upper Leg, Percutaneous Endoscopic Approach
+0YQCXZZ	1	Repair Right Upper Leg, External Approach
+0YQD0ZZ	1	Repair Left Upper Leg, Open Approach
+0YQD3ZZ	1	Repair Left Upper Leg, Percutaneous Approach
+0YQD4ZZ	1	Repair Left Upper Leg, Percutaneous Endoscopic Approach
+0YQDXZZ	1	Repair Left Upper Leg, External Approach
+0YQE0ZZ	1	Repair Bilateral Femoral Region, Open Approach
+0YQE3ZZ	1	Repair Bilateral Femoral Region, Percutaneous Approach
+0YQE4ZZ	1	Repair Bilateral Femoral Region, Percutaneous Endoscopic Approach
+0YQEXZZ	1	Repair Bilateral Femoral Region, External Approach
+0YQF0ZZ	1	Repair Right Knee Region, Open Approach
+0YQF3ZZ	1	Repair Right Knee Region, Percutaneous Approach
+0YQF4ZZ	1	Repair Right Knee Region, Percutaneous Endoscopic Approach
+0YQFXZZ	1	Repair Right Knee Region, External Approach
+0YQG0ZZ	1	Repair Left Knee Region, Open Approach
+0YQG3ZZ	1	Repair Left Knee Region, Percutaneous Approach
+0YQG4ZZ	1	Repair Left Knee Region, Percutaneous Endoscopic Approach
+0YQGXZZ	1	Repair Left Knee Region, External Approach
+0YQH0ZZ	1	Repair Right Lower Leg, Open Approach
+0YQH3ZZ	1	Repair Right Lower Leg, Percutaneous Approach
+0YQH4ZZ	1	Repair Right Lower Leg, Percutaneous Endoscopic Approach
+0YQHXZZ	1	Repair Right Lower Leg, External Approach
+0YQJ0ZZ	1	Repair Left Lower Leg, Open Approach
+0YQJ3ZZ	1	Repair Left Lower Leg, Percutaneous Approach
+0YQJ4ZZ	1	Repair Left Lower Leg, Percutaneous Endoscopic Approach
+0YQJXZZ	1	Repair Left Lower Leg, External Approach
+0YQK0ZZ	1	Repair Right Ankle Region, Open Approach
+0YQK3ZZ	1	Repair Right Ankle Region, Percutaneous Approach
+0YQK4ZZ	1	Repair Right Ankle Region, Percutaneous Endoscopic Approach
+0YQKXZZ	1	Repair Right Ankle Region, External Approach
+0YQL0ZZ	1	Repair Left Ankle Region, Open Approach
+0YQL3ZZ	1	Repair Left Ankle Region, Percutaneous Approach
+0YQL4ZZ	1	Repair Left Ankle Region, Percutaneous Endoscopic Approach
+0YQLXZZ	1	Repair Left Ankle Region, External Approach
+0YQM0ZZ	1	Repair Right Foot, Open Approach
+0YQM3ZZ	1	Repair Right Foot, Percutaneous Approach
+0YQM4ZZ	1	Repair Right Foot, Percutaneous Endoscopic Approach
+0YQMXZZ	1	Repair Right Foot, External Approach
+0YQN0ZZ	1	Repair Left Foot, Open Approach
+0YQN3ZZ	1	Repair Left Foot, Percutaneous Approach
+0YQN4ZZ	1	Repair Left Foot, Percutaneous Endoscopic Approach
+0YQNXZZ	1	Repair Left Foot, External Approach
+0YQP0ZZ	1	Repair Right 1st Toe, Open Approach
+0YQP3ZZ	1	Repair Right 1st Toe, Percutaneous Approach
+0YQP4ZZ	1	Repair Right 1st Toe, Percutaneous Endoscopic Approach
+0YQPXZZ	1	Repair Right 1st Toe, External Approach
+0YQQ0ZZ	1	Repair Left 1st Toe, Open Approach
+0YQQ3ZZ	1	Repair Left 1st Toe, Percutaneous Approach
+0YQQ4ZZ	1	Repair Left 1st Toe, Percutaneous Endoscopic Approach
+0YQQXZZ	1	Repair Left 1st Toe, External Approach
+0YQR0ZZ	1	Repair Right 2nd Toe, Open Approach
+0YQR3ZZ	1	Repair Right 2nd Toe, Percutaneous Approach
+0YQR4ZZ	1	Repair Right 2nd Toe, Percutaneous Endoscopic Approach
+0YQRXZZ	1	Repair Right 2nd Toe, External Approach
+0YQS0ZZ	1	Repair Left 2nd Toe, Open Approach
+0YQS3ZZ	1	Repair Left 2nd Toe, Percutaneous Approach
+0YQS4ZZ	1	Repair Left 2nd Toe, Percutaneous Endoscopic Approach
+0YQSXZZ	1	Repair Left 2nd Toe, External Approach
+0YQT0ZZ	1	Repair Right 3rd Toe, Open Approach
+0YQT3ZZ	1	Repair Right 3rd Toe, Percutaneous Approach
+0YQT4ZZ	1	Repair Right 3rd Toe, Percutaneous Endoscopic Approach
+0YQTXZZ	1	Repair Right 3rd Toe, External Approach
+0YQU0ZZ	1	Repair Left 3rd Toe, Open Approach
+0YQU3ZZ	1	Repair Left 3rd Toe, Percutaneous Approach
+0YQU4ZZ	1	Repair Left 3rd Toe, Percutaneous Endoscopic Approach
+0YQUXZZ	1	Repair Left 3rd Toe, External Approach
+0YQV0ZZ	1	Repair Right 4th Toe, Open Approach
+0YQV3ZZ	1	Repair Right 4th Toe, Percutaneous Approach
+0YQV4ZZ	1	Repair Right 4th Toe, Percutaneous Endoscopic Approach
+0YQVXZZ	1	Repair Right 4th Toe, External Approach
+0YQW0ZZ	1	Repair Left 4th Toe, Open Approach
+0YQW3ZZ	1	Repair Left 4th Toe, Percutaneous Approach
+0YQW4ZZ	1	Repair Left 4th Toe, Percutaneous Endoscopic Approach
+0YQWXZZ	1	Repair Left 4th Toe, External Approach
+0YQX0ZZ	1	Repair Right 5th Toe, Open Approach
+0YQX3ZZ	1	Repair Right 5th Toe, Percutaneous Approach
+0YQX4ZZ	1	Repair Right 5th Toe, Percutaneous Endoscopic Approach
+0YQXXZZ	1	Repair Right 5th Toe, External Approach
+0YQY0ZZ	1	Repair Left 5th Toe, Open Approach
+0YQY3ZZ	1	Repair Left 5th Toe, Percutaneous Approach
+0YQY4ZZ	1	Repair Left 5th Toe, Percutaneous Endoscopic Approach
+0YQYXZZ	1	Repair Left 5th Toe, External Approach
+0YU	0	Anatomical Regions, Lower Extremities, Supplement
+0YU007Z	1	Supplement Right Buttock with Autologous Tissue Substitute, Open Approach
+0YU00JZ	1	Supplement Right Buttock with Synthetic Substitute, Open Approach
+0YU00KZ	1	Supplement Right Buttock with Nonautologous Tissue Substitute, Open Approach
+0YU047Z	1	Supplement Right Buttock with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU04JZ	1	Supplement Right Buttock with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YU04KZ	1	Supplement Right Buttock with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU107Z	1	Supplement Left Buttock with Autologous Tissue Substitute, Open Approach
+0YU10JZ	1	Supplement Left Buttock with Synthetic Substitute, Open Approach
+0YU10KZ	1	Supplement Left Buttock with Nonautologous Tissue Substitute, Open Approach
+0YU147Z	1	Supplement Left Buttock with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU14JZ	1	Supplement Left Buttock with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YU14KZ	1	Supplement Left Buttock with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU507Z	1	Supplement Right Inguinal Region with Autologous Tissue Substitute, Open Approach
+0YU50JZ	1	Supplement Right Inguinal Region with Synthetic Substitute, Open Approach
+0YU50KZ	1	Supplement Right Inguinal Region with Nonautologous Tissue Substitute, Open Approach
+0YU547Z	1	Supplement Right Inguinal Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU54JZ	1	Supplement Right Inguinal Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YU54KZ	1	Supplement Right Inguinal Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU607Z	1	Supplement Left Inguinal Region with Autologous Tissue Substitute, Open Approach
+0YU60JZ	1	Supplement Left Inguinal Region with Synthetic Substitute, Open Approach
+0YU60KZ	1	Supplement Left Inguinal Region with Nonautologous Tissue Substitute, Open Approach
+0YU647Z	1	Supplement Left Inguinal Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU64JZ	1	Supplement Left Inguinal Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YU64KZ	1	Supplement Left Inguinal Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU707Z	1	Supplement Right Femoral Region with Autologous Tissue Substitute, Open Approach
+0YU70JZ	1	Supplement Right Femoral Region with Synthetic Substitute, Open Approach
+0YU70KZ	1	Supplement Right Femoral Region with Nonautologous Tissue Substitute, Open Approach
+0YU747Z	1	Supplement Right Femoral Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU74JZ	1	Supplement Right Femoral Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YU74KZ	1	Supplement Right Femoral Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU807Z	1	Supplement Left Femoral Region with Autologous Tissue Substitute, Open Approach
+0YU80JZ	1	Supplement Left Femoral Region with Synthetic Substitute, Open Approach
+0YU80KZ	1	Supplement Left Femoral Region with Nonautologous Tissue Substitute, Open Approach
+0YU847Z	1	Supplement Left Femoral Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU84JZ	1	Supplement Left Femoral Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YU84KZ	1	Supplement Left Femoral Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU907Z	1	Supplement Right Lower Extremity with Autologous Tissue Substitute, Open Approach
+0YU90JZ	1	Supplement Right Lower Extremity with Synthetic Substitute, Open Approach
+0YU90KZ	1	Supplement Right Lower Extremity with Nonautologous Tissue Substitute, Open Approach
+0YU947Z	1	Supplement Right Lower Extremity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YU94JZ	1	Supplement Right Lower Extremity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YU94KZ	1	Supplement Right Lower Extremity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUA07Z	1	Supplement Bilateral Inguinal Region with Autologous Tissue Substitute, Open Approach
+0YUA0JZ	1	Supplement Bilateral Inguinal Region with Synthetic Substitute, Open Approach
+0YUA0KZ	1	Supplement Bilateral Inguinal Region with Nonautologous Tissue Substitute, Open Approach
+0YUA47Z	1	Supplement Bilateral Inguinal Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUA4JZ	1	Supplement Bilateral Inguinal Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUA4KZ	1	Supplement Bilateral Inguinal Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUB07Z	1	Supplement Left Lower Extremity with Autologous Tissue Substitute, Open Approach
+0YUB0JZ	1	Supplement Left Lower Extremity with Synthetic Substitute, Open Approach
+0YUB0KZ	1	Supplement Left Lower Extremity with Nonautologous Tissue Substitute, Open Approach
+0YUB47Z	1	Supplement Left Lower Extremity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUB4JZ	1	Supplement Left Lower Extremity with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUB4KZ	1	Supplement Left Lower Extremity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUC07Z	1	Supplement Right Upper Leg with Autologous Tissue Substitute, Open Approach
+0YUC0JZ	1	Supplement Right Upper Leg with Synthetic Substitute, Open Approach
+0YUC0KZ	1	Supplement Right Upper Leg with Nonautologous Tissue Substitute, Open Approach
+0YUC47Z	1	Supplement Right Upper Leg with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUC4JZ	1	Supplement Right Upper Leg with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUC4KZ	1	Supplement Right Upper Leg with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUD07Z	1	Supplement Left Upper Leg with Autologous Tissue Substitute, Open Approach
+0YUD0JZ	1	Supplement Left Upper Leg with Synthetic Substitute, Open Approach
+0YUD0KZ	1	Supplement Left Upper Leg with Nonautologous Tissue Substitute, Open Approach
+0YUD47Z	1	Supplement Left Upper Leg with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUD4JZ	1	Supplement Left Upper Leg with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUD4KZ	1	Supplement Left Upper Leg with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUE07Z	1	Supplement Bilateral Femoral Region with Autologous Tissue Substitute, Open Approach
+0YUE0JZ	1	Supplement Bilateral Femoral Region with Synthetic Substitute, Open Approach
+0YUE0KZ	1	Supplement Bilateral Femoral Region with Nonautologous Tissue Substitute, Open Approach
+0YUE47Z	1	Supplement Bilateral Femoral Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUE4JZ	1	Supplement Bilateral Femoral Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUE4KZ	1	Supplement Bilateral Femoral Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUF07Z	1	Supplement Right Knee Region with Autologous Tissue Substitute, Open Approach
+0YUF0JZ	1	Supplement Right Knee Region with Synthetic Substitute, Open Approach
+0YUF0KZ	1	Supplement Right Knee Region with Nonautologous Tissue Substitute, Open Approach
+0YUF47Z	1	Supplement Right Knee Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUF4JZ	1	Supplement Right Knee Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUF4KZ	1	Supplement Right Knee Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUG07Z	1	Supplement Left Knee Region with Autologous Tissue Substitute, Open Approach
+0YUG0JZ	1	Supplement Left Knee Region with Synthetic Substitute, Open Approach
+0YUG0KZ	1	Supplement Left Knee Region with Nonautologous Tissue Substitute, Open Approach
+0YUG47Z	1	Supplement Left Knee Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUG4JZ	1	Supplement Left Knee Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUG4KZ	1	Supplement Left Knee Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUH07Z	1	Supplement Right Lower Leg with Autologous Tissue Substitute, Open Approach
+0YUH0JZ	1	Supplement Right Lower Leg with Synthetic Substitute, Open Approach
+0YUH0KZ	1	Supplement Right Lower Leg with Nonautologous Tissue Substitute, Open Approach
+0YUH47Z	1	Supplement Right Lower Leg with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUH4JZ	1	Supplement Right Lower Leg with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUH4KZ	1	Supplement Right Lower Leg with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUJ07Z	1	Supplement Left Lower Leg with Autologous Tissue Substitute, Open Approach
+0YUJ0JZ	1	Supplement Left Lower Leg with Synthetic Substitute, Open Approach
+0YUJ0KZ	1	Supplement Left Lower Leg with Nonautologous Tissue Substitute, Open Approach
+0YUJ47Z	1	Supplement Left Lower Leg with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUJ4JZ	1	Supplement Left Lower Leg with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUJ4KZ	1	Supplement Left Lower Leg with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUK07Z	1	Supplement Right Ankle Region with Autologous Tissue Substitute, Open Approach
+0YUK0JZ	1	Supplement Right Ankle Region with Synthetic Substitute, Open Approach
+0YUK0KZ	1	Supplement Right Ankle Region with Nonautologous Tissue Substitute, Open Approach
+0YUK47Z	1	Supplement Right Ankle Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUK4JZ	1	Supplement Right Ankle Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUK4KZ	1	Supplement Right Ankle Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUL07Z	1	Supplement Left Ankle Region with Autologous Tissue Substitute, Open Approach
+0YUL0JZ	1	Supplement Left Ankle Region with Synthetic Substitute, Open Approach
+0YUL0KZ	1	Supplement Left Ankle Region with Nonautologous Tissue Substitute, Open Approach
+0YUL47Z	1	Supplement Left Ankle Region with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUL4JZ	1	Supplement Left Ankle Region with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUL4KZ	1	Supplement Left Ankle Region with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUM07Z	1	Supplement Right Foot with Autologous Tissue Substitute, Open Approach
+0YUM0JZ	1	Supplement Right Foot with Synthetic Substitute, Open Approach
+0YUM0KZ	1	Supplement Right Foot with Nonautologous Tissue Substitute, Open Approach
+0YUM47Z	1	Supplement Right Foot with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUM4JZ	1	Supplement Right Foot with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUM4KZ	1	Supplement Right Foot with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUN07Z	1	Supplement Left Foot with Autologous Tissue Substitute, Open Approach
+0YUN0JZ	1	Supplement Left Foot with Synthetic Substitute, Open Approach
+0YUN0KZ	1	Supplement Left Foot with Nonautologous Tissue Substitute, Open Approach
+0YUN47Z	1	Supplement Left Foot with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUN4JZ	1	Supplement Left Foot with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUN4KZ	1	Supplement Left Foot with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUP07Z	1	Supplement Right 1st Toe with Autologous Tissue Substitute, Open Approach
+0YUP0JZ	1	Supplement Right 1st Toe with Synthetic Substitute, Open Approach
+0YUP0KZ	1	Supplement Right 1st Toe with Nonautologous Tissue Substitute, Open Approach
+0YUP47Z	1	Supplement Right 1st Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUP4JZ	1	Supplement Right 1st Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUP4KZ	1	Supplement Right 1st Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUQ07Z	1	Supplement Left 1st Toe with Autologous Tissue Substitute, Open Approach
+0YUQ0JZ	1	Supplement Left 1st Toe with Synthetic Substitute, Open Approach
+0YUQ0KZ	1	Supplement Left 1st Toe with Nonautologous Tissue Substitute, Open Approach
+0YUQ47Z	1	Supplement Left 1st Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUQ4JZ	1	Supplement Left 1st Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUQ4KZ	1	Supplement Left 1st Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUR07Z	1	Supplement Right 2nd Toe with Autologous Tissue Substitute, Open Approach
+0YUR0JZ	1	Supplement Right 2nd Toe with Synthetic Substitute, Open Approach
+0YUR0KZ	1	Supplement Right 2nd Toe with Nonautologous Tissue Substitute, Open Approach
+0YUR47Z	1	Supplement Right 2nd Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUR4JZ	1	Supplement Right 2nd Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUR4KZ	1	Supplement Right 2nd Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUS07Z	1	Supplement Left 2nd Toe with Autologous Tissue Substitute, Open Approach
+0YUS0JZ	1	Supplement Left 2nd Toe with Synthetic Substitute, Open Approach
+0YUS0KZ	1	Supplement Left 2nd Toe with Nonautologous Tissue Substitute, Open Approach
+0YUS47Z	1	Supplement Left 2nd Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUS4JZ	1	Supplement Left 2nd Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUS4KZ	1	Supplement Left 2nd Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUT07Z	1	Supplement Right 3rd Toe with Autologous Tissue Substitute, Open Approach
+0YUT0JZ	1	Supplement Right 3rd Toe with Synthetic Substitute, Open Approach
+0YUT0KZ	1	Supplement Right 3rd Toe with Nonautologous Tissue Substitute, Open Approach
+0YUT47Z	1	Supplement Right 3rd Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUT4JZ	1	Supplement Right 3rd Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUT4KZ	1	Supplement Right 3rd Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUU07Z	1	Supplement Left 3rd Toe with Autologous Tissue Substitute, Open Approach
+0YUU0JZ	1	Supplement Left 3rd Toe with Synthetic Substitute, Open Approach
+0YUU0KZ	1	Supplement Left 3rd Toe with Nonautologous Tissue Substitute, Open Approach
+0YUU47Z	1	Supplement Left 3rd Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUU4JZ	1	Supplement Left 3rd Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUU4KZ	1	Supplement Left 3rd Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUV07Z	1	Supplement Right 4th Toe with Autologous Tissue Substitute, Open Approach
+0YUV0JZ	1	Supplement Right 4th Toe with Synthetic Substitute, Open Approach
+0YUV0KZ	1	Supplement Right 4th Toe with Nonautologous Tissue Substitute, Open Approach
+0YUV47Z	1	Supplement Right 4th Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUV4JZ	1	Supplement Right 4th Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUV4KZ	1	Supplement Right 4th Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUW07Z	1	Supplement Left 4th Toe with Autologous Tissue Substitute, Open Approach
+0YUW0JZ	1	Supplement Left 4th Toe with Synthetic Substitute, Open Approach
+0YUW0KZ	1	Supplement Left 4th Toe with Nonautologous Tissue Substitute, Open Approach
+0YUW47Z	1	Supplement Left 4th Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUW4JZ	1	Supplement Left 4th Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUW4KZ	1	Supplement Left 4th Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUX07Z	1	Supplement Right 5th Toe with Autologous Tissue Substitute, Open Approach
+0YUX0JZ	1	Supplement Right 5th Toe with Synthetic Substitute, Open Approach
+0YUX0KZ	1	Supplement Right 5th Toe with Nonautologous Tissue Substitute, Open Approach
+0YUX47Z	1	Supplement Right 5th Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUX4JZ	1	Supplement Right 5th Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUX4KZ	1	Supplement Right 5th Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUY07Z	1	Supplement Left 5th Toe with Autologous Tissue Substitute, Open Approach
+0YUY0JZ	1	Supplement Left 5th Toe with Synthetic Substitute, Open Approach
+0YUY0KZ	1	Supplement Left 5th Toe with Nonautologous Tissue Substitute, Open Approach
+0YUY47Z	1	Supplement Left 5th Toe with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YUY4JZ	1	Supplement Left 5th Toe with Synthetic Substitute, Percutaneous Endoscopic Approach
+0YUY4KZ	1	Supplement Left 5th Toe with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+0YW	0	Anatomical Regions, Lower Extremities, Revision
+0YW900Z	1	Revision of Drainage Device in Right Lower Extremity, Open Approach
+0YW903Z	1	Revision of Infusion Device in Right Lower Extremity, Open Approach
+0YW907Z	1	Revision of Autologous Tissue Substitute in Right Lower Extremity, Open Approach
+0YW90JZ	1	Revision of Synthetic Substitute in Right Lower Extremity, Open Approach
+0YW90KZ	1	Revision of Nonautologous Tissue Substitute in Right Lower Extremity, Open Approach
+0YW90YZ	1	Revision of Other Device in Right Lower Extremity, Open Approach
+0YW930Z	1	Revision of Drainage Device in Right Lower Extremity, Percutaneous Approach
+0YW933Z	1	Revision of Infusion Device in Right Lower Extremity, Percutaneous Approach
+0YW937Z	1	Revision of Autologous Tissue Substitute in Right Lower Extremity, Percutaneous Approach
+0YW93JZ	1	Revision of Synthetic Substitute in Right Lower Extremity, Percutaneous Approach
+0YW93KZ	1	Revision of Nonautologous Tissue Substitute in Right Lower Extremity, Percutaneous Approach
+0YW93YZ	1	Revision of Other Device in Right Lower Extremity, Percutaneous Approach
+0YW940Z	1	Revision of Drainage Device in Right Lower Extremity, Percutaneous Endoscopic Approach
+0YW943Z	1	Revision of Infusion Device in Right Lower Extremity, Percutaneous Endoscopic Approach
+0YW947Z	1	Revision of Autologous Tissue Substitute in Right Lower Extremity, Percutaneous Endoscopic Approach
+0YW94JZ	1	Revision of Synthetic Substitute in Right Lower Extremity, Percutaneous Endoscopic Approach
+0YW94KZ	1	Revision of Nonautologous Tissue Substitute in Right Lower Extremity, Percutaneous Endoscopic Approach
+0YW94YZ	1	Revision of Other Device in Right Lower Extremity, Percutaneous Endoscopic Approach
+0YW9X0Z	1	Revision of Drainage Device in Right Lower Extremity, External Approach
+0YW9X3Z	1	Revision of Infusion Device in Right Lower Extremity, External Approach
+0YW9X7Z	1	Revision of Autologous Tissue Substitute in Right Lower Extremity, External Approach
+0YW9XJZ	1	Revision of Synthetic Substitute in Right Lower Extremity, External Approach
+0YW9XKZ	1	Revision of Nonautologous Tissue Substitute in Right Lower Extremity, External Approach
+0YW9XYZ	1	Revision of Other Device in Right Lower Extremity, External Approach
+0YWB00Z	1	Revision of Drainage Device in Left Lower Extremity, Open Approach
+0YWB03Z	1	Revision of Infusion Device in Left Lower Extremity, Open Approach
+0YWB07Z	1	Revision of Autologous Tissue Substitute in Left Lower Extremity, Open Approach
+0YWB0JZ	1	Revision of Synthetic Substitute in Left Lower Extremity, Open Approach
+0YWB0KZ	1	Revision of Nonautologous Tissue Substitute in Left Lower Extremity, Open Approach
+0YWB0YZ	1	Revision of Other Device in Left Lower Extremity, Open Approach
+0YWB30Z	1	Revision of Drainage Device in Left Lower Extremity, Percutaneous Approach
+0YWB33Z	1	Revision of Infusion Device in Left Lower Extremity, Percutaneous Approach
+0YWB37Z	1	Revision of Autologous Tissue Substitute in Left Lower Extremity, Percutaneous Approach
+0YWB3JZ	1	Revision of Synthetic Substitute in Left Lower Extremity, Percutaneous Approach
+0YWB3KZ	1	Revision of Nonautologous Tissue Substitute in Left Lower Extremity, Percutaneous Approach
+0YWB3YZ	1	Revision of Other Device in Left Lower Extremity, Percutaneous Approach
+0YWB40Z	1	Revision of Drainage Device in Left Lower Extremity, Percutaneous Endoscopic Approach
+0YWB43Z	1	Revision of Infusion Device in Left Lower Extremity, Percutaneous Endoscopic Approach
+0YWB47Z	1	Revision of Autologous Tissue Substitute in Left Lower Extremity, Percutaneous Endoscopic Approach
+0YWB4JZ	1	Revision of Synthetic Substitute in Left Lower Extremity, Percutaneous Endoscopic Approach
+0YWB4KZ	1	Revision of Nonautologous Tissue Substitute in Left Lower Extremity, Percutaneous Endoscopic Approach
+0YWB4YZ	1	Revision of Other Device in Left Lower Extremity, Percutaneous Endoscopic Approach
+0YWBX0Z	1	Revision of Drainage Device in Left Lower Extremity, External Approach
+0YWBX3Z	1	Revision of Infusion Device in Left Lower Extremity, External Approach
+0YWBX7Z	1	Revision of Autologous Tissue Substitute in Left Lower Extremity, External Approach
+0YWBXJZ	1	Revision of Synthetic Substitute in Left Lower Extremity, External Approach
+0YWBXKZ	1	Revision of Nonautologous Tissue Substitute in Left Lower Extremity, External Approach
+0YWBXYZ	1	Revision of Other Device in Left Lower Extremity, External Approach

@@ -1,0 +1,1095 @@
+Q00	0	Anencephaly and similar malformations
+Q000	1	Anencephaly
+Q001	1	Craniorachischisis
+Q002	1	Iniencephaly
+Q01	0	Encephalocele
+Q010	1	Frontal encephalocele
+Q011	1	Nasofrontal encephalocele
+Q012	1	Occipital encephalocele
+Q018	1	Encephalocele of other sites
+Q019	1	Encephalocele, unspecified
+Q02	1	Microcephaly
+Q03	0	Congenital hydrocephalus
+Q030	1	Malformations of aqueduct of Sylvius
+Q031	1	Atresia of foramina of Magendie and Luschka
+Q038	1	Other congenital hydrocephalus
+Q039	1	Congenital hydrocephalus, unspecified
+Q04	0	Other congenital malformations of brain
+Q040	1	Congenital malformations of corpus callosum
+Q041	1	Arhinencephaly
+Q042	1	Holoprosencephaly
+Q043	1	Other reduction deformities of brain
+Q044	1	Septo-optic dysplasia of brain
+Q045	1	Megalencephaly
+Q046	1	Congenital cerebral cysts
+Q048	1	Other specified congenital malformations of brain
+Q049	1	Congenital malformation of brain, unspecified
+Q05	0	Spina bifida
+Q050	1	Cervical spina bifida with hydrocephalus
+Q051	1	Thoracic spina bifida with hydrocephalus
+Q052	1	Lumbar spina bifida with hydrocephalus
+Q053	1	Sacral spina bifida with hydrocephalus
+Q054	1	Unspecified spina bifida with hydrocephalus
+Q055	1	Cervical spina bifida without hydrocephalus
+Q056	1	Thoracic spina bifida without hydrocephalus
+Q057	1	Lumbar spina bifida without hydrocephalus
+Q058	1	Sacral spina bifida without hydrocephalus
+Q059	1	Spina bifida, unspecified
+Q06	0	Other congenital malformations of spinal cord
+Q060	1	Amyelia
+Q061	1	Hypoplasia and dysplasia of spinal cord
+Q062	1	Diastematomyelia
+Q063	1	Other congenital cauda equina malformations
+Q064	1	Hydromyelia
+Q068	1	Other specified congenital malformations of spinal cord
+Q069	1	Congenital malformation of spinal cord, unspecified
+Q07	0	Other congenital malformations of nervous system
+Q070	0	Arnold-Chiari syndrome
+Q0700	1	Arnold-Chiari syndrome without spina bifida or hydrocephalus
+Q0701	1	Arnold-Chiari syndrome with spina bifida
+Q0702	1	Arnold-Chiari syndrome with hydrocephalus
+Q0703	1	Arnold-Chiari syndrome with spina bifida and hydrocephalus
+Q078	1	Other specified congenital malformations of nervous system
+Q079	1	Congenital malformation of nervous system, unspecified
+Q10	0	Congenital malformations of eyelid, lacrimal apparatus and orbit
+Q100	1	Congenital ptosis
+Q101	1	Congenital ectropion
+Q102	1	Congenital entropion
+Q103	1	Other congenital malformations of eyelid
+Q104	1	Absence and agenesis of lacrimal apparatus
+Q105	1	Congenital stenosis and stricture of lacrimal duct
+Q106	1	Other congenital malformations of lacrimal apparatus
+Q107	1	Congenital malformation of orbit
+Q11	0	Anophthalmos, microphthalmos and macrophthalmos
+Q110	1	Cystic eyeball
+Q111	1	Other anophthalmos
+Q112	1	Microphthalmos
+Q113	1	Macrophthalmos
+Q12	0	Congenital lens malformations
+Q120	1	Congenital cataract
+Q121	1	Congenital displaced lens
+Q122	1	Coloboma of lens
+Q123	1	Congenital aphakia
+Q124	1	Spherophakia
+Q128	1	Other congenital lens malformations
+Q129	1	Congenital lens malformation, unspecified
+Q13	0	Congenital malformations of anterior segment of eye
+Q130	1	Coloboma of iris
+Q131	1	Absence of iris
+Q132	1	Other congenital malformations of iris
+Q133	1	Congenital corneal opacity
+Q134	1	Other congenital corneal malformations
+Q135	1	Blue sclera
+Q138	0	Other congenital malformations of anterior segment of eye
+Q1381	1	Rieger anomaly
+Q1389	1	Other congenital malformations of anterior segment of eye
+Q139	1	Congenital malformation of anterior segment of eye, unspecified
+Q14	0	Congenital malformations of posterior segment of eye
+Q140	1	Congenital malformation of vitreous humor
+Q141	1	Congenital malformation of retina
+Q142	1	Congenital malformation of optic disc
+Q143	1	Congenital malformation of choroid
+Q148	1	Other congenital malformations of posterior segment of eye
+Q149	1	Congenital malformation of posterior segment of eye, unspecified
+Q15	0	Other congenital malformations of eye
+Q150	1	Congenital glaucoma
+Q158	1	Other specified congenital malformations of eye
+Q159	1	Congenital malformation of eye, unspecified
+Q16	0	Congenital malformations of ear causing impairment of hearing
+Q160	1	Congenital absence of (ear) auricle
+Q161	1	Congenital absence, atresia and stricture of auditory canal (external)
+Q162	1	Absence of eustachian tube
+Q163	1	Congenital malformation of ear ossicles
+Q164	1	Other congenital malformations of middle ear
+Q165	1	Congenital malformation of inner ear
+Q169	1	Congenital malformation of ear causing impairment of hearing, unspecified
+Q17	0	Other congenital malformations of ear
+Q170	1	Accessory auricle
+Q171	1	Macrotia
+Q172	1	Microtia
+Q173	1	Other misshapen ear
+Q174	1	Misplaced ear
+Q175	1	Prominent ear
+Q178	1	Other specified congenital malformations of ear
+Q179	1	Congenital malformation of ear, unspecified
+Q18	0	Other congenital malformations of face and neck
+Q180	1	Sinus, fistula and cyst of branchial cleft
+Q181	1	Preauricular sinus and cyst
+Q182	1	Other branchial cleft malformations
+Q183	1	Webbing of neck
+Q184	1	Macrostomia
+Q185	1	Microstomia
+Q186	1	Macrocheilia
+Q187	1	Microcheilia
+Q188	1	Other specified congenital malformations of face and neck
+Q189	1	Congenital malformation of face and neck, unspecified
+Q20	0	Congenital malformations of cardiac chambers and connections
+Q200	1	Common arterial trunk
+Q201	1	Double outlet right ventricle
+Q202	1	Double outlet left ventricle
+Q203	1	Discordant ventriculoarterial connection
+Q204	1	Double inlet ventricle
+Q205	1	Discordant atrioventricular connection
+Q206	1	Isomerism of atrial appendages
+Q208	1	Other congenital malformations of cardiac chambers and connections
+Q209	1	Congenital malformation of cardiac chambers and connections, unspecified
+Q21	0	Congenital malformations of cardiac septa
+Q210	1	Ventricular septal defect
+Q211	0	Atrial septal defect
+Q2110	1	Atrial septal defect, unspecified
+Q2111	1	Secundum atrial septal defect
+Q2112	1	Patent foramen ovale
+Q2113	1	Coronary sinus atrial septal defect
+Q2114	1	Superior sinus venosus atrial septal defect
+Q2115	1	Inferior sinus venosus atrial septal defect
+Q2116	1	Sinus venosus atrial septal defect, unspecified
+Q2119	1	Other specified atrial septal defect
+Q212	0	Atrioventricular septal defect
+Q2120	1	Atrioventricular septal defect, unspecified as to partial or complete
+Q2121	1	Partial atrioventricular septal defect
+Q2122	1	Transitional atrioventricular septal defect
+Q2123	1	Complete atrioventricular septal defect
+Q213	1	Tetralogy of Fallot
+Q214	1	Aortopulmonary septal defect
+Q218	1	Other congenital malformations of cardiac septa
+Q219	1	Congenital malformation of cardiac septum, unspecified
+Q22	0	Congenital malformations of pulmonary and tricuspid valves
+Q220	1	Pulmonary valve atresia
+Q221	1	Congenital pulmonary valve stenosis
+Q222	1	Congenital pulmonary valve insufficiency
+Q223	1	Other congenital malformations of pulmonary valve
+Q224	1	Congenital tricuspid stenosis
+Q225	1	Ebstein's anomaly
+Q226	1	Hypoplastic right heart syndrome
+Q228	1	Other congenital malformations of tricuspid valve
+Q229	1	Congenital malformation of tricuspid valve, unspecified
+Q23	0	Congenital malformations of aortic and mitral valves
+Q230	1	Congenital stenosis of aortic valve
+Q231	1	Congenital insufficiency of aortic valve
+Q232	1	Congenital mitral stenosis
+Q233	1	Congenital mitral insufficiency
+Q234	1	Hypoplastic left heart syndrome
+Q238	0	Other congenital malformations of aortic and mitral valves
+Q2381	1	Bicuspid aortic valve
+Q2382	1	Congenital mitral valve cleft leaflet
+Q2388	1	Other congenital malformations of aortic and mitral valves
+Q239	1	Congenital malformation of aortic and mitral valves, unspecified
+Q24	0	Other congenital malformations of heart
+Q240	1	Dextrocardia
+Q241	1	Levocardia
+Q242	1	Cor triatriatum
+Q243	1	Pulmonary infundibular stenosis
+Q244	1	Congenital subaortic stenosis
+Q245	1	Malformation of coronary vessels
+Q246	1	Congenital heart block
+Q248	1	Other specified congenital malformations of heart
+Q249	1	Congenital malformation of heart, unspecified
+Q25	0	Congenital malformations of great arteries
+Q250	1	Patent ductus arteriosus
+Q251	1	Coarctation of aorta
+Q252	0	Atresia of aorta
+Q2521	1	Interruption of aortic arch
+Q2529	1	Other atresia of aorta
+Q253	1	Supravalvular aortic stenosis
+Q254	0	Other congenital malformations of aorta
+Q2540	1	Congenital malformation of aorta unspecified
+Q2541	1	Absence and aplasia of aorta
+Q2542	1	Hypoplasia of aorta
+Q2543	1	Congenital aneurysm of aorta
+Q2544	1	Congenital dilation of aorta
+Q2545	1	Double aortic arch
+Q2546	1	Tortuous aortic arch
+Q2547	1	Right aortic arch
+Q2548	1	Anomalous origin of subclavian artery
+Q2549	1	Other congenital malformations of aorta
+Q255	1	Atresia of pulmonary artery
+Q256	1	Stenosis of pulmonary artery
+Q257	0	Other congenital malformations of pulmonary artery
+Q2571	1	Coarctation of pulmonary artery
+Q2572	1	Congenital pulmonary arteriovenous malformation
+Q2579	1	Other congenital malformations of pulmonary artery
+Q258	1	Other congenital malformations of other great arteries
+Q259	1	Congenital malformation of great arteries, unspecified
+Q26	0	Congenital malformations of great veins
+Q260	1	Congenital stenosis of vena cava
+Q261	1	Persistent left superior vena cava
+Q262	1	Total anomalous pulmonary venous connection
+Q263	1	Partial anomalous pulmonary venous connection
+Q264	1	Anomalous pulmonary venous connection, unspecified
+Q265	1	Anomalous portal venous connection
+Q266	1	Portal vein-hepatic artery fistula
+Q268	1	Other congenital malformations of great veins
+Q269	1	Congenital malformation of great vein, unspecified
+Q27	0	Other congenital malformations of peripheral vascular system
+Q270	1	Congenital absence and hypoplasia of umbilical artery
+Q271	1	Congenital renal artery stenosis
+Q272	1	Other congenital malformations of renal artery
+Q273	0	Arteriovenous malformation (peripheral)
+Q2730	1	Arteriovenous malformation, site unspecified
+Q2731	1	Arteriovenous malformation of vessel of upper limb
+Q2732	1	Arteriovenous malformation of vessel of lower limb
+Q2733	1	Arteriovenous malformation of digestive system vessel
+Q2734	1	Arteriovenous malformation of renal vessel
+Q2739	1	Arteriovenous malformation, other site
+Q274	1	Congenital phlebectasia
+Q278	1	Other specified congenital malformations of peripheral vascular system
+Q279	1	Congenital malformation of peripheral vascular system, unspecified
+Q28	0	Other congenital malformations of circulatory system
+Q280	1	Arteriovenous malformation of precerebral vessels
+Q281	1	Other malformations of precerebral vessels
+Q282	1	Arteriovenous malformation of cerebral vessels
+Q283	1	Other malformations of cerebral vessels
+Q288	1	Other specified congenital malformations of circulatory system
+Q289	1	Congenital malformation of circulatory system, unspecified
+Q30	0	Congenital malformations of nose
+Q300	1	Choanal atresia
+Q301	1	Agenesis and underdevelopment of nose
+Q302	1	Fissured, notched and cleft nose
+Q303	1	Congenital perforated nasal septum
+Q308	1	Other congenital malformations of nose
+Q309	1	Congenital malformation of nose, unspecified
+Q31	0	Congenital malformations of larynx
+Q310	1	Web of larynx
+Q311	1	Congenital subglottic stenosis
+Q312	1	Laryngeal hypoplasia
+Q313	1	Laryngocele
+Q315	1	Congenital laryngomalacia
+Q318	1	Other congenital malformations of larynx
+Q319	1	Congenital malformation of larynx, unspecified
+Q32	0	Congenital malformations of trachea and bronchus
+Q320	1	Congenital tracheomalacia
+Q321	1	Other congenital malformations of trachea
+Q322	1	Congenital bronchomalacia
+Q323	1	Congenital stenosis of bronchus
+Q324	1	Other congenital malformations of bronchus
+Q33	0	Congenital malformations of lung
+Q330	1	Congenital cystic lung
+Q331	1	Accessory lobe of lung
+Q332	1	Sequestration of lung
+Q333	1	Agenesis of lung
+Q334	1	Congenital bronchiectasis
+Q335	1	Ectopic tissue in lung
+Q336	1	Congenital hypoplasia and dysplasia of lung
+Q338	1	Other congenital malformations of lung
+Q339	1	Congenital malformation of lung, unspecified
+Q34	0	Other congenital malformations of respiratory system
+Q340	1	Anomaly of pleura
+Q341	1	Congenital cyst of mediastinum
+Q348	1	Other specified congenital malformations of respiratory system
+Q349	1	Congenital malformation of respiratory system, unspecified
+Q35	0	Cleft palate
+Q351	1	Cleft hard palate
+Q353	1	Cleft soft palate
+Q355	1	Cleft hard palate with cleft soft palate
+Q357	1	Cleft uvula
+Q359	1	Cleft palate, unspecified
+Q36	0	Cleft lip
+Q360	1	Cleft lip, bilateral
+Q361	1	Cleft lip, median
+Q369	1	Cleft lip, unilateral
+Q37	0	Cleft palate with cleft lip
+Q370	1	Cleft hard palate with bilateral cleft lip
+Q371	1	Cleft hard palate with unilateral cleft lip
+Q372	1	Cleft soft palate with bilateral cleft lip
+Q373	1	Cleft soft palate with unilateral cleft lip
+Q374	1	Cleft hard and soft palate with bilateral cleft lip
+Q375	1	Cleft hard and soft palate with unilateral cleft lip
+Q378	1	Unspecified cleft palate with bilateral cleft lip
+Q379	1	Unspecified cleft palate with unilateral cleft lip
+Q38	0	Other congenital malformations of tongue, mouth and pharynx
+Q380	1	Congenital malformations of lips, not elsewhere classified
+Q381	1	Ankyloglossia
+Q382	1	Macroglossia
+Q383	1	Other congenital malformations of tongue
+Q384	1	Congenital malformations of salivary glands and ducts
+Q385	1	Congenital malformations of palate, not elsewhere classified
+Q386	1	Other congenital malformations of mouth
+Q387	1	Congenital pharyngeal pouch
+Q388	1	Other congenital malformations of pharynx
+Q39	0	Congenital malformations of esophagus
+Q390	1	Atresia of esophagus without fistula
+Q391	1	Atresia of esophagus with tracheo-esophageal fistula
+Q392	1	Congenital tracheo-esophageal fistula without atresia
+Q393	1	Congenital stenosis and stricture of esophagus
+Q394	1	Esophageal web
+Q395	1	Congenital dilatation of esophagus
+Q396	1	Congenital diverticulum of esophagus
+Q398	1	Other congenital malformations of esophagus
+Q399	1	Congenital malformation of esophagus, unspecified
+Q40	0	Other congenital malformations of upper alimentary tract
+Q400	1	Congenital hypertrophic pyloric stenosis
+Q401	1	Congenital hiatus hernia
+Q402	1	Other specified congenital malformations of stomach
+Q403	1	Congenital malformation of stomach, unspecified
+Q408	1	Other specified congenital malformations of upper alimentary tract
+Q409	1	Congenital malformation of upper alimentary tract, unspecified
+Q41	0	Congenital absence, atresia and stenosis of small intestine
+Q410	1	Congenital absence, atresia and stenosis of duodenum
+Q411	1	Congenital absence, atresia and stenosis of jejunum
+Q412	1	Congenital absence, atresia and stenosis of ileum
+Q418	1	Congenital absence, atresia and stenosis of other specified parts of small intestine
+Q419	1	Congenital absence, atresia and stenosis of small intestine, part unspecified
+Q42	0	Congenital absence, atresia and stenosis of large intestine
+Q420	1	Congenital absence, atresia and stenosis of rectum with fistula
+Q421	1	Congenital absence, atresia and stenosis of rectum without fistula
+Q422	1	Congenital absence, atresia and stenosis of anus with fistula
+Q423	1	Congenital absence, atresia and stenosis of anus without fistula
+Q428	1	Congenital absence, atresia and stenosis of other parts of large intestine
+Q429	1	Congenital absence, atresia and stenosis of large intestine, part unspecified
+Q43	0	Other congenital malformations of intestine
+Q430	1	Meckel's diverticulum (displaced) (hypertrophic)
+Q431	1	Hirschsprung's disease
+Q432	1	Other congenital functional disorders of colon
+Q433	1	Congenital malformations of intestinal fixation
+Q434	1	Duplication of intestine
+Q435	1	Ectopic anus
+Q436	1	Congenital fistula of rectum and anus
+Q437	1	Persistent cloaca
+Q438	1	Other specified congenital malformations of intestine
+Q439	1	Congenital malformation of intestine, unspecified
+Q44	0	Congenital malformations of gallbladder, bile ducts and liver
+Q440	1	Agenesis, aplasia and hypoplasia of gallbladder
+Q441	1	Other congenital malformations of gallbladder
+Q442	1	Atresia of bile ducts
+Q443	1	Congenital stenosis and stricture of bile ducts
+Q444	1	Choledochal cyst
+Q445	1	Other congenital malformations of bile ducts
+Q446	1	Cystic disease of liver
+Q447	0	Other congenital malformations of liver
+Q4470	1	Other congenital malformation of liver, unspecified
+Q4471	1	Alagille syndrome
+Q4479	1	Other congenital malformations of liver
+Q45	0	Other congenital malformations of digestive system
+Q450	1	Agenesis, aplasia and hypoplasia of pancreas
+Q451	1	Annular pancreas
+Q452	1	Congenital pancreatic cyst
+Q453	1	Other congenital malformations of pancreas and pancreatic duct
+Q458	1	Other specified congenital malformations of digestive system
+Q459	1	Congenital malformation of digestive system, unspecified
+Q50	0	Congenital malformations of ovaries, fallopian tubes and broad ligaments
+Q500	0	Congenital absence of ovary
+Q5001	1	Congenital absence of ovary, unilateral
+Q5002	1	Congenital absence of ovary, bilateral
+Q501	1	Developmental ovarian cyst
+Q502	1	Congenital torsion of ovary
+Q503	0	Other congenital malformations of ovary
+Q5031	1	Accessory ovary
+Q5032	1	Ovarian streak
+Q5039	1	Other congenital malformation of ovary
+Q504	1	Embryonic cyst of fallopian tube
+Q505	1	Embryonic cyst of broad ligament
+Q506	1	Other congenital malformations of fallopian tube and broad ligament
+Q51	0	Congenital malformations of uterus and cervix
+Q510	1	Agenesis and aplasia of uterus
+Q511	0	Doubling of uterus with doubling of cervix and vagina
+Q5110	1	Doubling of uterus with doubling of cervix and vagina without obstruction
+Q5111	1	Doubling of uterus with doubling of cervix and vagina with obstruction
+Q512	0	Other doubling of uterus
+Q5121	1	Complete doubling of uterus
+Q5122	1	Partial doubling of uterus
+Q5128	1	Other and unspecified doubling of uterus
+Q513	1	Bicornate uterus
+Q514	1	Unicornate uterus
+Q515	1	Agenesis and aplasia of cervix
+Q516	1	Embryonic cyst of cervix
+Q517	1	Congenital fistulae between uterus and digestive and urinary tracts
+Q518	0	Other congenital malformations of uterus and cervix
+Q5181	0	Other congenital malformations of uterus
+Q51810	1	Arcuate uterus
+Q51811	1	Hypoplasia of uterus
+Q51818	1	Other congenital malformations of uterus
+Q5182	0	Other congenital malformations of cervix
+Q51820	1	Cervical duplication
+Q51821	1	Hypoplasia of cervix
+Q51828	1	Other congenital malformations of cervix
+Q519	1	Congenital malformation of uterus and cervix, unspecified
+Q52	0	Other congenital malformations of female genitalia
+Q520	1	Congenital absence of vagina
+Q521	0	Doubling of vagina
+Q5210	1	Doubling of vagina, unspecified
+Q5211	1	Transverse vaginal septum
+Q5212	0	Longitudinal vaginal septum
+Q52120	1	Longitudinal vaginal septum, nonobstructing
+Q52121	1	Longitudinal vaginal septum, obstructing, right side
+Q52122	1	Longitudinal vaginal septum, obstructing, left side
+Q52123	1	Longitudinal vaginal septum, microperforate, right side
+Q52124	1	Longitudinal vaginal septum, microperforate, left side
+Q52129	1	Other and unspecified longitudinal vaginal septum
+Q522	1	Congenital rectovaginal fistula
+Q523	1	Imperforate hymen
+Q524	1	Other congenital malformations of vagina
+Q525	1	Fusion of labia
+Q526	1	Congenital malformation of clitoris
+Q527	0	Other and unspecified congenital malformations of vulva
+Q5270	1	Unspecified congenital malformations of vulva
+Q5271	1	Congenital absence of vulva
+Q5279	1	Other congenital malformations of vulva
+Q528	1	Other specified congenital malformations of female genitalia
+Q529	1	Congenital malformation of female genitalia, unspecified
+Q53	0	Undescended and ectopic testicle
+Q530	0	Ectopic testis
+Q5300	1	Ectopic testis, unspecified
+Q5301	1	Ectopic testis, unilateral
+Q5302	1	Ectopic testes, bilateral
+Q531	0	Undescended testicle, unilateral
+Q5310	1	Unspecified undescended testicle, unilateral
+Q5311	0	Abdominal testis, unilateral
+Q53111	1	Unilateral intraabdominal testis
+Q53112	1	Unilateral inguinal testis
+Q5312	1	Ectopic perineal testis, unilateral
+Q5313	1	Unilateral high scrotal testis
+Q532	0	Undescended testicle, bilateral
+Q5320	1	Undescended testicle, unspecified, bilateral
+Q5321	0	Abdominal testis, bilateral
+Q53211	1	Bilateral intraabdominal testes
+Q53212	1	Bilateral inguinal testes
+Q5322	1	Ectopic perineal testis, bilateral
+Q5323	1	Bilateral high scrotal testes
+Q539	1	Undescended testicle, unspecified
+Q54	0	Hypospadias
+Q540	1	Hypospadias, balanic
+Q541	1	Hypospadias, penile
+Q542	1	Hypospadias, penoscrotal
+Q543	1	Hypospadias, perineal
+Q544	1	Congenital chordee
+Q548	1	Other hypospadias
+Q549	1	Hypospadias, unspecified
+Q55	0	Other congenital malformations of male genital organs
+Q550	1	Absence and aplasia of testis
+Q551	1	Hypoplasia of testis and scrotum
+Q552	0	Other and unspecified congenital malformations of testis and scrotum
+Q5520	1	Unspecified congenital malformations of testis and scrotum
+Q5521	1	Polyorchism
+Q5522	1	Retractile testis
+Q5523	1	Scrotal transposition
+Q5529	1	Other congenital malformations of testis and scrotum
+Q553	1	Atresia of vas deferens
+Q554	1	Other congenital malformations of vas deferens, epididymis, seminal vesicles and prostate
+Q555	1	Congenital absence and aplasia of penis
+Q556	0	Other congenital malformations of penis
+Q5561	1	Curvature of penis (lateral)
+Q5562	1	Hypoplasia of penis
+Q5563	1	Congenital torsion of penis
+Q5564	1	Hidden penis
+Q5569	1	Other congenital malformation of penis
+Q557	1	Congenital vasocutaneous fistula
+Q558	1	Other specified congenital malformations of male genital organs
+Q559	1	Congenital malformation of male genital organ, unspecified
+Q56	0	Indeterminate sex and pseudohermaphroditism
+Q560	1	Hermaphroditism, not elsewhere classified
+Q561	1	Male pseudohermaphroditism, not elsewhere classified
+Q562	1	Female pseudohermaphroditism, not elsewhere classified
+Q563	1	Pseudohermaphroditism, unspecified
+Q564	1	Indeterminate sex, unspecified
+Q60	0	Renal agenesis and other reduction defects of kidney
+Q600	1	Renal agenesis, unilateral
+Q601	1	Renal agenesis, bilateral
+Q602	1	Renal agenesis, unspecified
+Q603	1	Renal hypoplasia, unilateral
+Q604	1	Renal hypoplasia, bilateral
+Q605	1	Renal hypoplasia, unspecified
+Q606	1	Potter's syndrome
+Q61	0	Cystic kidney disease
+Q610	0	Congenital renal cyst
+Q6100	1	Congenital renal cyst, unspecified
+Q6101	1	Congenital single renal cyst
+Q6102	1	Congenital multiple renal cysts
+Q611	0	Polycystic kidney, infantile type
+Q6111	1	Cystic dilatation of collecting ducts
+Q6119	1	Other polycystic kidney, infantile type
+Q612	1	Polycystic kidney, adult type
+Q613	1	Polycystic kidney, unspecified
+Q614	1	Renal dysplasia
+Q615	1	Medullary cystic kidney
+Q618	1	Other cystic kidney diseases
+Q619	1	Cystic kidney disease, unspecified
+Q62	0	Congenital obstructive defects of renal pelvis and congenital malformations of ureter
+Q620	1	Congenital hydronephrosis
+Q621	0	Congenital occlusion of ureter
+Q6210	1	Congenital occlusion of ureter, unspecified
+Q6211	1	Congenital occlusion of ureteropelvic junction
+Q6212	1	Congenital occlusion of ureterovesical orifice
+Q622	1	Congenital megaureter
+Q623	0	Other obstructive defects of renal pelvis and ureter
+Q6231	1	Congenital ureterocele, orthotopic
+Q6232	1	Cecoureterocele
+Q6239	1	Other obstructive defects of renal pelvis and ureter
+Q624	1	Agenesis of ureter
+Q625	1	Duplication of ureter
+Q626	0	Malposition of ureter
+Q6260	1	Malposition of ureter, unspecified
+Q6261	1	Deviation of ureter
+Q6262	1	Displacement of ureter
+Q6263	1	Anomalous implantation of ureter
+Q6269	1	Other malposition of ureter
+Q627	1	Congenital vesico-uretero-renal reflux
+Q628	1	Other congenital malformations of ureter
+Q63	0	Other congenital malformations of kidney
+Q630	1	Accessory kidney
+Q631	1	Lobulated, fused and horseshoe kidney
+Q632	1	Ectopic kidney
+Q633	1	Hyperplastic and giant kidney
+Q638	1	Other specified congenital malformations of kidney
+Q639	1	Congenital malformation of kidney, unspecified
+Q64	0	Other congenital malformations of urinary system
+Q640	1	Epispadias
+Q641	0	Exstrophy of urinary bladder
+Q6410	1	Exstrophy of urinary bladder, unspecified
+Q6411	1	Supravesical fissure of urinary bladder
+Q6412	1	Cloacal exstrophy of urinary bladder
+Q6419	1	Other exstrophy of urinary bladder
+Q642	1	Congenital posterior urethral valves
+Q643	0	Other atresia and stenosis of urethra and bladder neck
+Q6431	1	Congenital bladder neck obstruction
+Q6432	1	Congenital stricture of urethra
+Q6433	1	Congenital stricture of urinary meatus
+Q6439	1	Other atresia and stenosis of urethra and bladder neck
+Q644	1	Malformation of urachus
+Q645	1	Congenital absence of bladder and urethra
+Q646	1	Congenital diverticulum of bladder
+Q647	0	Other and unspecified congenital malformations of bladder and urethra
+Q6470	1	Unspecified congenital malformation of bladder and urethra
+Q6471	1	Congenital prolapse of urethra
+Q6472	1	Congenital prolapse of urinary meatus
+Q6473	1	Congenital urethrorectal fistula
+Q6474	1	Double urethra
+Q6475	1	Double urinary meatus
+Q6479	1	Other congenital malformations of bladder and urethra
+Q648	1	Other specified congenital malformations of urinary system
+Q649	1	Congenital malformation of urinary system, unspecified
+Q65	0	Congenital deformities of hip
+Q650	0	Congenital dislocation of hip, unilateral
+Q6500	1	Congenital dislocation of unspecified hip, unilateral
+Q6501	1	Congenital dislocation of right hip, unilateral
+Q6502	1	Congenital dislocation of left hip, unilateral
+Q651	1	Congenital dislocation of hip, bilateral
+Q652	1	Congenital dislocation of hip, unspecified
+Q653	0	Congenital partial dislocation of hip, unilateral
+Q6530	1	Congenital partial dislocation of unspecified hip, unilateral
+Q6531	1	Congenital partial dislocation of right hip, unilateral
+Q6532	1	Congenital partial dislocation of left hip, unilateral
+Q654	1	Congenital partial dislocation of hip, bilateral
+Q655	1	Congenital partial dislocation of hip, unspecified
+Q656	1	Congenital unstable hip
+Q658	0	Other congenital deformities of hip
+Q6581	1	Congenital coxa valga
+Q6582	1	Congenital coxa vara
+Q6589	1	Other specified congenital deformities of hip
+Q659	1	Congenital deformity of hip, unspecified
+Q66	0	Congenital deformities of feet
+Q660	0	Congenital talipes equinovarus
+Q6600	1	Congenital talipes equinovarus, unspecified foot
+Q6601	1	Congenital talipes equinovarus, right foot
+Q6602	1	Congenital talipes equinovarus, left foot
+Q661	0	Congenital talipes calcaneovarus
+Q6610	1	Congenital talipes calcaneovarus, unspecified foot
+Q6611	1	Congenital talipes calcaneovarus, right foot
+Q6612	1	Congenital talipes calcaneovarus, left foot
+Q662	0	Congenital metatarsus (primus) varus
+Q6621	0	Congenital metatarsus primus varus
+Q66211	1	Congenital metatarsus primus varus, right foot
+Q66212	1	Congenital metatarsus primus varus, left foot
+Q66219	1	Congenital metatarsus primus varus, unspecified foot
+Q6622	0	Congenital metatarsus adductus
+Q66221	1	Congenital metatarsus adductus, right foot
+Q66222	1	Congenital metatarsus adductus, left foot
+Q66229	1	Congenital metatarsus adductus, unspecified foot
+Q663	0	Other congenital varus deformities of feet
+Q6630	1	Other congenital varus deformities of feet, unspecified foot
+Q6631	1	Other congenital varus deformities of feet, right foot
+Q6632	1	Other congenital varus deformities of feet, left foot
+Q664	0	Congenital talipes calcaneovalgus
+Q6640	1	Congenital talipes calcaneovalgus, unspecified foot
+Q6641	1	Congenital talipes calcaneovalgus, right foot
+Q6642	1	Congenital talipes calcaneovalgus, left foot
+Q665	0	Congenital pes planus
+Q6650	1	Congenital pes planus, unspecified foot
+Q6651	1	Congenital pes planus, right foot
+Q6652	1	Congenital pes planus, left foot
+Q666	1	Other congenital valgus deformities of feet
+Q667	0	Congenital pes cavus
+Q6670	1	Congenital pes cavus, unspecified foot
+Q6671	1	Congenital pes cavus, right foot
+Q6672	1	Congenital pes cavus, left foot
+Q668	0	Other congenital deformities of feet
+Q6680	1	Congenital vertical talus deformity, unspecified foot
+Q6681	1	Congenital vertical talus deformity, right foot
+Q6682	1	Congenital vertical talus deformity, left foot
+Q6689	1	Other specified congenital deformities of feet
+Q669	0	Congenital deformity of feet, unspecified
+Q6690	1	Congenital deformity of feet, unspecified, unspecified foot
+Q6691	1	Congenital deformity of feet, unspecified, right foot
+Q6692	1	Congenital deformity of feet, unspecified, left foot
+Q67	0	Congenital musculoskeletal deformities of head, face, spine and chest
+Q670	1	Congenital facial asymmetry
+Q671	1	Congenital compression facies
+Q672	1	Dolichocephaly
+Q673	1	Plagiocephaly
+Q674	1	Other congenital deformities of skull, face and jaw
+Q675	1	Congenital deformity of spine
+Q676	1	Pectus excavatum
+Q677	1	Pectus carinatum
+Q678	1	Other congenital deformities of chest
+Q68	0	Other congenital musculoskeletal deformities
+Q680	1	Congenital deformity of sternocleidomastoid muscle
+Q681	1	Congenital deformity of finger(s) and hand
+Q682	1	Congenital deformity of knee
+Q683	1	Congenital bowing of femur
+Q684	1	Congenital bowing of tibia and fibula
+Q685	1	Congenital bowing of long bones of leg, unspecified
+Q686	1	Discoid meniscus
+Q688	1	Other specified congenital musculoskeletal deformities
+Q69	0	Polydactyly
+Q690	1	Accessory finger(s)
+Q691	1	Accessory thumb(s)
+Q692	1	Accessory toe(s)
+Q699	1	Polydactyly, unspecified
+Q70	0	Syndactyly
+Q700	0	Fused fingers
+Q7000	1	Fused fingers, unspecified hand
+Q7001	1	Fused fingers, right hand
+Q7002	1	Fused fingers, left hand
+Q7003	1	Fused fingers, bilateral
+Q701	0	Webbed fingers
+Q7010	1	Webbed fingers, unspecified hand
+Q7011	1	Webbed fingers, right hand
+Q7012	1	Webbed fingers, left hand
+Q7013	1	Webbed fingers, bilateral
+Q702	0	Fused toes
+Q7020	1	Fused toes, unspecified foot
+Q7021	1	Fused toes, right foot
+Q7022	1	Fused toes, left foot
+Q7023	1	Fused toes, bilateral
+Q703	0	Webbed toes
+Q7030	1	Webbed toes, unspecified foot
+Q7031	1	Webbed toes, right foot
+Q7032	1	Webbed toes, left foot
+Q7033	1	Webbed toes, bilateral
+Q704	1	Polysyndactyly, unspecified
+Q709	1	Syndactyly, unspecified
+Q71	0	Reduction defects of upper limb
+Q710	0	Congenital complete absence of upper limb
+Q7100	1	Congenital complete absence of unspecified upper limb
+Q7101	1	Congenital complete absence of right upper limb
+Q7102	1	Congenital complete absence of left upper limb
+Q7103	1	Congenital complete absence of upper limb, bilateral
+Q711	0	Congenital absence of upper arm and forearm with hand present
+Q7110	1	Congenital absence of unspecified upper arm and forearm with hand present
+Q7111	1	Congenital absence of right upper arm and forearm with hand present
+Q7112	1	Congenital absence of left upper arm and forearm with hand present
+Q7113	1	Congenital absence of upper arm and forearm with hand present, bilateral
+Q712	0	Congenital absence of both forearm and hand
+Q7120	1	Congenital absence of both forearm and hand, unspecified upper limb
+Q7121	1	Congenital absence of both forearm and hand, right upper limb
+Q7122	1	Congenital absence of both forearm and hand, left upper limb
+Q7123	1	Congenital absence of both forearm and hand, bilateral
+Q713	0	Congenital absence of hand and finger
+Q7130	1	Congenital absence of unspecified hand and finger
+Q7131	1	Congenital absence of right hand and finger
+Q7132	1	Congenital absence of left hand and finger
+Q7133	1	Congenital absence of hand and finger, bilateral
+Q714	0	Longitudinal reduction defect of radius
+Q7140	1	Longitudinal reduction defect of unspecified radius
+Q7141	1	Longitudinal reduction defect of right radius
+Q7142	1	Longitudinal reduction defect of left radius
+Q7143	1	Longitudinal reduction defect of radius, bilateral
+Q715	0	Longitudinal reduction defect of ulna
+Q7150	1	Longitudinal reduction defect of unspecified ulna
+Q7151	1	Longitudinal reduction defect of right ulna
+Q7152	1	Longitudinal reduction defect of left ulna
+Q7153	1	Longitudinal reduction defect of ulna, bilateral
+Q716	0	Lobster-claw hand
+Q7160	1	Lobster-claw hand, unspecified hand
+Q7161	1	Lobster-claw right hand
+Q7162	1	Lobster-claw left hand
+Q7163	1	Lobster-claw hand, bilateral
+Q718	0	Other reduction defects of upper limb
+Q7181	0	Congenital shortening of upper limb
+Q71811	1	Congenital shortening of right upper limb
+Q71812	1	Congenital shortening of left upper limb
+Q71813	1	Congenital shortening of upper limb, bilateral
+Q71819	1	Congenital shortening of unspecified upper limb
+Q7189	0	Other reduction defects of upper limb
+Q71891	1	Other reduction defects of right upper limb
+Q71892	1	Other reduction defects of left upper limb
+Q71893	1	Other reduction defects of upper limb, bilateral
+Q71899	1	Other reduction defects of unspecified upper limb
+Q719	0	Unspecified reduction defect of upper limb
+Q7190	1	Unspecified reduction defect of unspecified upper limb
+Q7191	1	Unspecified reduction defect of right upper limb
+Q7192	1	Unspecified reduction defect of left upper limb
+Q7193	1	Unspecified reduction defect of upper limb, bilateral
+Q72	0	Reduction defects of lower limb
+Q720	0	Congenital complete absence of lower limb
+Q7200	1	Congenital complete absence of unspecified lower limb
+Q7201	1	Congenital complete absence of right lower limb
+Q7202	1	Congenital complete absence of left lower limb
+Q7203	1	Congenital complete absence of lower limb, bilateral
+Q721	0	Congenital absence of thigh and lower leg with foot present
+Q7210	1	Congenital absence of unspecified thigh and lower leg with foot present
+Q7211	1	Congenital absence of right thigh and lower leg with foot present
+Q7212	1	Congenital absence of left thigh and lower leg with foot present
+Q7213	1	Congenital absence of thigh and lower leg with foot present, bilateral
+Q722	0	Congenital absence of both lower leg and foot
+Q7220	1	Congenital absence of both lower leg and foot, unspecified lower limb
+Q7221	1	Congenital absence of both lower leg and foot, right lower limb
+Q7222	1	Congenital absence of both lower leg and foot, left lower limb
+Q7223	1	Congenital absence of both lower leg and foot, bilateral
+Q723	0	Congenital absence of foot and toe(s)
+Q7230	1	Congenital absence of unspecified foot and toe(s)
+Q7231	1	Congenital absence of right foot and toe(s)
+Q7232	1	Congenital absence of left foot and toe(s)
+Q7233	1	Congenital absence of foot and toe(s), bilateral
+Q724	0	Longitudinal reduction defect of femur
+Q7240	1	Longitudinal reduction defect of unspecified femur
+Q7241	1	Longitudinal reduction defect of right femur
+Q7242	1	Longitudinal reduction defect of left femur
+Q7243	1	Longitudinal reduction defect of femur, bilateral
+Q725	0	Longitudinal reduction defect of tibia
+Q7250	1	Longitudinal reduction defect of unspecified tibia
+Q7251	1	Longitudinal reduction defect of right tibia
+Q7252	1	Longitudinal reduction defect of left tibia
+Q7253	1	Longitudinal reduction defect of tibia, bilateral
+Q726	0	Longitudinal reduction defect of fibula
+Q7260	1	Longitudinal reduction defect of unspecified fibula
+Q7261	1	Longitudinal reduction defect of right fibula
+Q7262	1	Longitudinal reduction defect of left fibula
+Q7263	1	Longitudinal reduction defect of fibula, bilateral
+Q727	0	Split foot
+Q7270	1	Split foot, unspecified lower limb
+Q7271	1	Split foot, right lower limb
+Q7272	1	Split foot, left lower limb
+Q7273	1	Split foot, bilateral
+Q728	0	Other reduction defects of lower limb
+Q7281	0	Congenital shortening of lower limb
+Q72811	1	Congenital shortening of right lower limb
+Q72812	1	Congenital shortening of left lower limb
+Q72813	1	Congenital shortening of lower limb, bilateral
+Q72819	1	Congenital shortening of unspecified lower limb
+Q7289	0	Other reduction defects of lower limb
+Q72891	1	Other reduction defects of right lower limb
+Q72892	1	Other reduction defects of left lower limb
+Q72893	1	Other reduction defects of lower limb, bilateral
+Q72899	1	Other reduction defects of unspecified lower limb
+Q729	0	Unspecified reduction defect of lower limb
+Q7290	1	Unspecified reduction defect of unspecified lower limb
+Q7291	1	Unspecified reduction defect of right lower limb
+Q7292	1	Unspecified reduction defect of left lower limb
+Q7293	1	Unspecified reduction defect of lower limb, bilateral
+Q73	0	Reduction defects of unspecified limb
+Q730	1	Congenital absence of unspecified limb(s)
+Q731	1	Phocomelia, unspecified limb(s)
+Q738	1	Other reduction defects of unspecified limb(s)
+Q74	0	Other congenital malformations of limb(s)
+Q740	1	Other congenital malformations of upper limb(s), including shoulder girdle
+Q741	1	Congenital malformation of knee
+Q742	1	Other congenital malformations of lower limb(s), including pelvic girdle
+Q743	1	Arthrogryposis multiplex congenita
+Q748	1	Other specified congenital malformations of limb(s)
+Q749	1	Unspecified congenital malformation of limb(s)
+Q75	0	Other congenital malformations of skull and face bones
+Q750	0	Craniosynostosis
+Q7500	0	Craniosynostosis, unspecified
+Q75001	1	Craniosynostosis, unspecified type, unilateral
+Q75002	1	Craniosynostosis, unspecified type, bilateral
+Q75009	1	Craniosynostosis, unspecified
+Q7501	1	Sagittal craniosynostosis
+Q7502	0	Coronal craniosynostosis
+Q75021	1	Coronal craniosynostosis, unilateral
+Q75022	1	Coronal craniosynostosis, bilateral
+Q75029	1	Coronal craniosynostosis, unspecified
+Q7503	1	Metopic craniosynostosis
+Q7504	0	Lambdoid craniosynostosis
+Q75041	1	Lambdoid craniosynostosis, unilateral
+Q75042	1	Lambdoid craniosynostosis, bilateral
+Q75049	1	Lambdoid craniosynostosis, unspecified
+Q7505	0	Multi-suture craniosynostosis
+Q75051	1	Cloverleaf skull
+Q75052	1	Pansynostosis
+Q75058	1	Other multi-suture craniosynostosis
+Q7508	1	Other single-suture craniosynostosis
+Q751	1	Craniofacial dysostosis
+Q752	1	Hypertelorism
+Q753	1	Macrocephaly
+Q754	1	Mandibulofacial dysostosis
+Q755	1	Oculomandibular dysostosis
+Q758	1	Other specified congenital malformations of skull and face bones
+Q759	1	Congenital malformation of skull and face bones, unspecified
+Q76	0	Congenital malformations of spine and bony thorax
+Q760	1	Spina bifida occulta
+Q761	1	Klippel-Feil syndrome
+Q762	1	Congenital spondylolisthesis
+Q763	1	Congenital scoliosis due to congenital bony malformation
+Q764	0	Other congenital malformations of spine, not associated with scoliosis
+Q7641	0	Congenital kyphosis
+Q76411	1	Congenital kyphosis, occipito-atlanto-axial region
+Q76412	1	Congenital kyphosis, cervical region
+Q76413	1	Congenital kyphosis, cervicothoracic region
+Q76414	1	Congenital kyphosis, thoracic region
+Q76415	1	Congenital kyphosis, thoracolumbar region
+Q76419	1	Congenital kyphosis, unspecified region
+Q7642	0	Congenital lordosis
+Q76425	1	Congenital lordosis, thoracolumbar region
+Q76426	1	Congenital lordosis, lumbar region
+Q76427	1	Congenital lordosis, lumbosacral region
+Q76428	1	Congenital lordosis, sacral and sacrococcygeal region
+Q76429	1	Congenital lordosis, unspecified region
+Q7649	1	Other congenital malformations of spine, not associated with scoliosis
+Q765	1	Cervical rib
+Q766	1	Other congenital malformations of ribs
+Q767	1	Congenital malformation of sternum
+Q768	1	Other congenital malformations of bony thorax
+Q769	1	Congenital malformation of bony thorax, unspecified
+Q77	0	Osteochondrodysplasia with defects of growth of tubular bones and spine
+Q770	1	Achondrogenesis
+Q771	1	Thanatophoric short stature
+Q772	1	Short rib syndrome
+Q773	1	Chondrodysplasia punctata
+Q774	1	Achondroplasia
+Q775	1	Diastrophic dysplasia
+Q776	1	Chondroectodermal dysplasia
+Q777	1	Spondyloepiphyseal dysplasia
+Q778	1	Other osteochondrodysplasia with defects of growth of tubular bones and spine
+Q779	1	Osteochondrodysplasia with defects of growth of tubular bones and spine, unspecified
+Q78	0	Other osteochondrodysplasias
+Q780	1	Osteogenesis imperfecta
+Q781	1	Polyostotic fibrous dysplasia
+Q782	1	Osteopetrosis
+Q783	1	Progressive diaphyseal dysplasia
+Q784	1	Enchondromatosis
+Q785	1	Metaphyseal dysplasia
+Q786	1	Multiple congenital exostoses
+Q788	1	Other specified osteochondrodysplasias
+Q789	1	Osteochondrodysplasia, unspecified
+Q79	0	Congenital malformations of musculoskeletal system, not elsewhere classified
+Q790	1	Congenital diaphragmatic hernia
+Q791	1	Other congenital malformations of diaphragm
+Q792	1	Exomphalos
+Q793	1	Gastroschisis
+Q794	1	Prune belly syndrome
+Q795	0	Other congenital malformations of abdominal wall
+Q7951	1	Congenital hernia of bladder
+Q7959	1	Other congenital malformations of abdominal wall
+Q796	0	Ehlers-Danlos syndromes
+Q7960	1	Ehlers-Danlos syndrome, unspecified
+Q7961	1	Classical Ehlers-Danlos syndrome
+Q7962	1	Hypermobile Ehlers-Danlos syndrome
+Q7963	1	Vascular Ehlers-Danlos syndrome
+Q7969	1	Other Ehlers-Danlos syndromes
+Q798	1	Other congenital malformations of musculoskeletal system
+Q799	1	Congenital malformation of musculoskeletal system, unspecified
+Q80	0	Congenital ichthyosis
+Q800	1	Ichthyosis vulgaris
+Q801	1	X-linked ichthyosis
+Q802	1	Lamellar ichthyosis
+Q803	1	Congenital bullous ichthyosiform erythroderma
+Q804	1	Harlequin fetus
+Q808	1	Other congenital ichthyosis
+Q809	1	Congenital ichthyosis, unspecified
+Q81	0	Epidermolysis bullosa
+Q810	1	Epidermolysis bullosa simplex
+Q811	1	Epidermolysis bullosa letalis
+Q812	1	Epidermolysis bullosa dystrophica
+Q818	1	Other epidermolysis bullosa
+Q819	1	Epidermolysis bullosa, unspecified
+Q82	0	Other congenital malformations of skin
+Q820	1	Hereditary lymphedema
+Q821	1	Xeroderma pigmentosum
+Q822	1	Congenital cutaneous mastocytosis
+Q823	1	Incontinentia pigmenti
+Q824	1	Ectodermal dysplasia (anhidrotic)
+Q825	1	Congenital non-neoplastic nevus
+Q826	1	Congenital sacral dimple
+Q828	1	Other specified congenital malformations of skin
+Q829	1	Congenital malformation of skin, unspecified
+Q83	0	Congenital malformations of breast
+Q830	1	Congenital absence of breast with absent nipple
+Q831	1	Accessory breast
+Q832	1	Absent nipple
+Q833	1	Accessory nipple
+Q838	1	Other congenital malformations of breast
+Q839	1	Congenital malformation of breast, unspecified
+Q84	0	Other congenital malformations of integument
+Q840	1	Congenital alopecia
+Q841	1	Congenital morphological disturbances of hair, not elsewhere classified
+Q842	1	Other congenital malformations of hair
+Q843	1	Anonychia
+Q844	1	Congenital leukonychia
+Q845	1	Enlarged and hypertrophic nails
+Q846	1	Other congenital malformations of nails
+Q848	1	Other specified congenital malformations of integument
+Q849	1	Congenital malformation of integument, unspecified
+Q85	0	Phakomatoses, not elsewhere classified
+Q850	0	Neurofibromatosis (nonmalignant)
+Q8500	1	Neurofibromatosis, unspecified
+Q8501	1	Neurofibromatosis, type 1
+Q8502	1	Neurofibromatosis, type 2
+Q8503	1	Schwannomatosis
+Q8509	1	Other neurofibromatosis
+Q851	1	Tuberous sclerosis
+Q858	0	Other phakomatoses, not elsewhere classified
+Q8581	1	PTEN hamartoma tumor syndrome
+Q8582	1	Other Cowden syndrome
+Q8583	1	Von Hippel-Lindau syndrome
+Q8589	1	Other phakomatoses, not elsewhere classified
+Q859	1	Phakomatosis, unspecified
+Q86	0	Congenital malformation syndromes due to known exogenous causes, not elsewhere classified
+Q860	1	Fetal alcohol syndrome (dysmorphic)
+Q861	1	Fetal hydantoin syndrome
+Q862	1	Dysmorphism due to warfarin
+Q868	1	Other congenital malformation syndromes due to known exogenous causes
+Q87	0	Other specified congenital malformation syndromes affecting multiple systems
+Q870	1	Congenital malformation syndromes predominantly affecting facial appearance
+Q871	0	Congenital malformation syndromes predominantly associated with short stature
+Q8711	1	Prader-Willi syndrome
+Q8719	1	Other congenital malformation syndromes predominantly associated with short stature
+Q872	1	Congenital malformation syndromes predominantly involving limbs
+Q873	1	Congenital malformation syndromes involving early overgrowth
+Q874	0	Marfan syndrome
+Q8740	1	Marfan syndrome, unspecified
+Q8741	0	Marfan syndrome with cardiovascular manifestations
+Q87410	1	Marfan syndrome with aortic dilation
+Q87418	1	Marfan syndrome with other cardiovascular manifestations
+Q8742	1	Marfan syndrome with ocular manifestations
+Q8743	1	Marfan syndrome with skeletal manifestation
+Q875	1	Other congenital malformation syndromes with other skeletal changes
+Q878	0	Other specified congenital malformation syndromes, not elsewhere classified
+Q8781	1	Alport syndrome
+Q8782	1	Arterial tortuosity syndrome
+Q8783	1	Bardet-Biedl syndrome
+Q8784	1	Laurence-Moon syndrome
+Q8785	1	MED13L syndrome
+Q8786	1	Kleefstra syndrome
+Q8787	1	Hao-Fountain Syndrome
+Q8788	1	CTNNB1 syndrome
+Q8789	1	Other specified congenital malformation syndromes, not elsewhere classified
+Q87A	1	Loeys-Dietz syndrome
+Q89	0	Other congenital malformations, not elsewhere classified
+Q890	0	Congenital absence and malformations of spleen
+Q8901	1	Asplenia (congenital)
+Q8909	1	Congenital malformations of spleen
+Q891	1	Congenital malformations of adrenal gland
+Q892	1	Congenital malformations of other endocrine glands
+Q893	1	Situs inversus
+Q894	1	Conjoined twins
+Q897	1	Multiple congenital malformations, not elsewhere classified
+Q898	0	Other specified congenital malformations
+Q8981	1	Kabuki syndrome
+Q8989	1	Other specified congenital malformations
+Q899	1	Congenital malformation, unspecified
+Q90	0	Down syndrome
+Q900	1	Trisomy 21, nonmosaicism (meiotic nondisjunction)
+Q901	1	Trisomy 21, mosaicism (mitotic nondisjunction)
+Q902	1	Trisomy 21, translocation
+Q909	1	Down syndrome, unspecified
+Q91	0	Trisomy 18 and Trisomy 13
+Q910	1	Trisomy 18, nonmosaicism (meiotic nondisjunction)
+Q911	1	Trisomy 18, mosaicism (mitotic nondisjunction)
+Q912	1	Trisomy 18, translocation
+Q913	1	Trisomy 18, unspecified
+Q914	1	Trisomy 13, nonmosaicism (meiotic nondisjunction)
+Q915	1	Trisomy 13, mosaicism (mitotic nondisjunction)
+Q916	1	Trisomy 13, translocation
+Q917	1	Trisomy 13, unspecified
+Q92	0	Other trisomies and partial trisomies of the autosomes, not elsewhere classified
+Q920	1	Whole chromosome trisomy, nonmosaicism (meiotic nondisjunction)
+Q921	1	Whole chromosome trisomy, mosaicism (mitotic nondisjunction)
+Q922	1	Partial trisomy
+Q925	1	Duplications with other complex rearrangements
+Q926	0	Marker chromosomes
+Q9261	1	Marker chromosomes in normal individual
+Q9262	1	Marker chromosomes in abnormal individual
+Q927	1	Triploidy and polyploidy
+Q928	1	Other specified trisomies and partial trisomies of autosomes
+Q929	1	Trisomy and partial trisomy of autosomes, unspecified
+Q93	0	Monosomies and deletions from the autosomes, not elsewhere classified
+Q930	1	Whole chromosome monosomy, nonmosaicism (meiotic nondisjunction)
+Q931	1	Whole chromosome monosomy, mosaicism (mitotic nondisjunction)
+Q932	1	Chromosome replaced with ring, dicentric or isochromosome
+Q933	1	Deletion of short arm of chromosome 4
+Q934	1	Deletion of short arm of chromosome 5
+Q935	0	Other deletions of part of a chromosome
+Q9351	1	Angelman syndrome
+Q9352	1	Phelan-McDermid syndrome
+Q9359	1	Other deletions of part of a chromosome
+Q937	1	Deletions with other complex rearrangements
+Q938	0	Other deletions from the autosomes
+Q9381	1	Velo-cardio-facial syndrome
+Q9382	1	Williams syndrome
+Q9388	1	Other microdeletions
+Q9389	1	Other deletions from the autosomes
+Q939	1	Deletion from autosomes, unspecified
+Q95	0	Balanced rearrangements and structural markers, not elsewhere classified
+Q950	1	Balanced translocation and insertion in normal individual
+Q951	1	Chromosome inversion in normal individual
+Q952	1	Balanced autosomal rearrangement in abnormal individual
+Q953	1	Balanced sex/autosomal rearrangement in abnormal individual
+Q955	1	Individual with autosomal fragile site
+Q958	1	Other balanced rearrangements and structural markers
+Q959	1	Balanced rearrangement and structural marker, unspecified
+Q96	0	Turner's syndrome
+Q960	1	Karyotype 45, X
+Q961	1	Karyotype 46, X iso (Xq)
+Q962	1	Karyotype 46, X with abnormal sex chromosome, except iso (Xq)
+Q963	1	Mosaicism, 45, X/46, XX or XY
+Q964	1	Mosaicism, 45, X/other cell line(s) with abnormal sex chromosome
+Q968	1	Other variants of Turner's syndrome
+Q969	1	Turner's syndrome, unspecified
+Q97	0	Other sex chromosome abnormalities, female phenotype, not elsewhere classified
+Q970	1	Karyotype 47, XXX
+Q971	1	Female with more than three X chromosomes
+Q972	1	Mosaicism, lines with various numbers of X chromosomes
+Q973	1	Female with 46, XY karyotype
+Q978	1	Other specified sex chromosome abnormalities, female phenotype
+Q979	1	Sex chromosome abnormality, female phenotype, unspecified
+Q98	0	Other sex chromosome abnormalities, male phenotype, not elsewhere classified
+Q980	1	Klinefelter syndrome karyotype 47, XXY
+Q981	1	Klinefelter syndrome, male with more than two X chromosomes
+Q983	1	Other male with 46, XX karyotype
+Q984	1	Klinefelter syndrome, unspecified
+Q985	1	Karyotype 47, XYY
+Q986	1	Male with structurally abnormal sex chromosome
+Q987	1	Male with sex chromosome mosaicism
+Q988	1	Other specified sex chromosome abnormalities, male phenotype
+Q989	1	Sex chromosome abnormality, male phenotype, unspecified
+Q99	0	Other chromosome abnormalities, not elsewhere classified
+Q990	1	Chimera 46, XX/46, XY
+Q991	1	46, XX true hermaphrodite
+Q992	1	Fragile X chromosome
+Q998	0	Other specified chromosome abnormalities
+Q9981	0	Usher syndrome
+Q99811	1	Usher syndrome, type 1
+Q99812	1	Usher syndrome, type 2
+Q99813	1	Usher syndrome, type 3
+Q99818	1	Other Usher syndrome
+Q99819	1	Usher syndrome, unspecified
+Q9989	1	Other specified chromosome abnormalities
+Q999	1	Chromosomal abnormality, unspecified
+QA0	0	Neurodevelopmental disorders related to specific genetic pathogenic variants
+QA00	0	Neurodevelopmental disorders related to pathogenic variants in specific genes
+QA001	0	Neurodevelopmental disorders related to pathogenic variants in certain specific genes
+QA0010	0	Neurodevelopmental disorders, related to pathogenic variants in ion channel genes
+QA00101	1	SCN2A-related neurodevelopmental disorder
+QA00102	1	CACNA1A-related neurodevelopmental disorder
+QA00109	1	Neurodevelopmental disorder related to pathogenic variant in other ion channel gene
+QA0011	1	Neurodevelopmental disorders, related to pathogenic variants in glutamate receptor genes
+QA0012	1	Neurodevelopmental disorders, related to pathogenic variants in other receptor genes
+QA0013	0	Neurodevelopmental disorders, related to pathogenic variants in other transporter and solute carrier genes
+QA00131	1	SLC6A1-related disorder
+QA00139	1	Neurodevelopmental disorder, related to pathogenic variant in other transporter or solute carrier gene
+QA0014	0	Neurodevelopmental disorders, related to pathogenic variants in synapse related genes
+QA00141	1	Syntaxin-binding protein 1-related disorder
+QA00142	1	DLG4-related synaptopathy
+QA00149	1	Neurodevelopmental disorder, related to pathogenic variant in other synapse related gene
+QA0015	0	Neurodevelopmental disorders, related to genes associated with transcription and gene expression
+QA00151	1	FOXG1 syndrome
+QA00159	1	Neurodevelopmental disorder, related to other genes associated with transcription and gene expression
+QA08	1	Other neurodevelopmental disorders related to pathogenic variants in other specific genes
+QA1	0	Genetic disorders associated with neoplasms, not elsewhere classified
+QA17	0	Inherited neoplasm predisposition syndromes involving multiple systems, not elsewhere classified
+QA171	1	Lynch syndrome
+QA179	0	Other inherited neoplasm predisposition syndrome of multiple systems
+QA1790	1	Familial cancer syndrome with pathogenic BRCA1 mutation
+QA1791	1	Familial cancer syndrome with pathogenic BRCA2 mutation
+QA1792	1	Li Fraumeni syndrome
+QA1798	1	Other inherited neoplasm predisposition syndrome of multiple systems

@@ -1,0 +1,1236 @@
+080	0	Eye, Alteration
+080N07Z	1	Alteration of Right Upper Eyelid with Autologous Tissue Substitute, Open Approach
+080N0JZ	1	Alteration of Right Upper Eyelid with Synthetic Substitute, Open Approach
+080N0KZ	1	Alteration of Right Upper Eyelid with Nonautologous Tissue Substitute, Open Approach
+080N0ZZ	1	Alteration of Right Upper Eyelid, Open Approach
+080N37Z	1	Alteration of Right Upper Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+080N3JZ	1	Alteration of Right Upper Eyelid with Synthetic Substitute, Percutaneous Approach
+080N3KZ	1	Alteration of Right Upper Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+080N3ZZ	1	Alteration of Right Upper Eyelid, Percutaneous Approach
+080NX7Z	1	Alteration of Right Upper Eyelid with Autologous Tissue Substitute, External Approach
+080NXJZ	1	Alteration of Right Upper Eyelid with Synthetic Substitute, External Approach
+080NXKZ	1	Alteration of Right Upper Eyelid with Nonautologous Tissue Substitute, External Approach
+080NXZZ	1	Alteration of Right Upper Eyelid, External Approach
+080P07Z	1	Alteration of Left Upper Eyelid with Autologous Tissue Substitute, Open Approach
+080P0JZ	1	Alteration of Left Upper Eyelid with Synthetic Substitute, Open Approach
+080P0KZ	1	Alteration of Left Upper Eyelid with Nonautologous Tissue Substitute, Open Approach
+080P0ZZ	1	Alteration of Left Upper Eyelid, Open Approach
+080P37Z	1	Alteration of Left Upper Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+080P3JZ	1	Alteration of Left Upper Eyelid with Synthetic Substitute, Percutaneous Approach
+080P3KZ	1	Alteration of Left Upper Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+080P3ZZ	1	Alteration of Left Upper Eyelid, Percutaneous Approach
+080PX7Z	1	Alteration of Left Upper Eyelid with Autologous Tissue Substitute, External Approach
+080PXJZ	1	Alteration of Left Upper Eyelid with Synthetic Substitute, External Approach
+080PXKZ	1	Alteration of Left Upper Eyelid with Nonautologous Tissue Substitute, External Approach
+080PXZZ	1	Alteration of Left Upper Eyelid, External Approach
+080Q07Z	1	Alteration of Right Lower Eyelid with Autologous Tissue Substitute, Open Approach
+080Q0JZ	1	Alteration of Right Lower Eyelid with Synthetic Substitute, Open Approach
+080Q0KZ	1	Alteration of Right Lower Eyelid with Nonautologous Tissue Substitute, Open Approach
+080Q0ZZ	1	Alteration of Right Lower Eyelid, Open Approach
+080Q37Z	1	Alteration of Right Lower Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+080Q3JZ	1	Alteration of Right Lower Eyelid with Synthetic Substitute, Percutaneous Approach
+080Q3KZ	1	Alteration of Right Lower Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+080Q3ZZ	1	Alteration of Right Lower Eyelid, Percutaneous Approach
+080QX7Z	1	Alteration of Right Lower Eyelid with Autologous Tissue Substitute, External Approach
+080QXJZ	1	Alteration of Right Lower Eyelid with Synthetic Substitute, External Approach
+080QXKZ	1	Alteration of Right Lower Eyelid with Nonautologous Tissue Substitute, External Approach
+080QXZZ	1	Alteration of Right Lower Eyelid, External Approach
+080R07Z	1	Alteration of Left Lower Eyelid with Autologous Tissue Substitute, Open Approach
+080R0JZ	1	Alteration of Left Lower Eyelid with Synthetic Substitute, Open Approach
+080R0KZ	1	Alteration of Left Lower Eyelid with Nonautologous Tissue Substitute, Open Approach
+080R0ZZ	1	Alteration of Left Lower Eyelid, Open Approach
+080R37Z	1	Alteration of Left Lower Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+080R3JZ	1	Alteration of Left Lower Eyelid with Synthetic Substitute, Percutaneous Approach
+080R3KZ	1	Alteration of Left Lower Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+080R3ZZ	1	Alteration of Left Lower Eyelid, Percutaneous Approach
+080RX7Z	1	Alteration of Left Lower Eyelid with Autologous Tissue Substitute, External Approach
+080RXJZ	1	Alteration of Left Lower Eyelid with Synthetic Substitute, External Approach
+080RXKZ	1	Alteration of Left Lower Eyelid with Nonautologous Tissue Substitute, External Approach
+080RXZZ	1	Alteration of Left Lower Eyelid, External Approach
+081	0	Eye, Bypass
+08123J4	1	Bypass Right Anterior Chamber to Sclera with Synthetic Substitute, Percutaneous Approach
+08123K4	1	Bypass Right Anterior Chamber to Sclera with Nonautologous Tissue Substitute, Percutaneous Approach
+08123Z4	1	Bypass Right Anterior Chamber to Sclera, Percutaneous Approach
+08133J4	1	Bypass Left Anterior Chamber to Sclera with Synthetic Substitute, Percutaneous Approach
+08133K4	1	Bypass Left Anterior Chamber to Sclera with Nonautologous Tissue Substitute, Percutaneous Approach
+08133Z4	1	Bypass Left Anterior Chamber to Sclera, Percutaneous Approach
+081X0J3	1	Bypass Right Lacrimal Duct to Nasal Cavity with Synthetic Substitute, Open Approach
+081X0K3	1	Bypass Right Lacrimal Duct to Nasal Cavity with Nonautologous Tissue Substitute, Open Approach
+081X0Z3	1	Bypass Right Lacrimal Duct to Nasal Cavity, Open Approach
+081X3J3	1	Bypass Right Lacrimal Duct to Nasal Cavity with Synthetic Substitute, Percutaneous Approach
+081X3K3	1	Bypass Right Lacrimal Duct to Nasal Cavity with Nonautologous Tissue Substitute, Percutaneous Approach
+081X3Z3	1	Bypass Right Lacrimal Duct to Nasal Cavity, Percutaneous Approach
+081Y0J3	1	Bypass Left Lacrimal Duct to Nasal Cavity with Synthetic Substitute, Open Approach
+081Y0K3	1	Bypass Left Lacrimal Duct to Nasal Cavity with Nonautologous Tissue Substitute, Open Approach
+081Y0Z3	1	Bypass Left Lacrimal Duct to Nasal Cavity, Open Approach
+081Y3J3	1	Bypass Left Lacrimal Duct to Nasal Cavity with Synthetic Substitute, Percutaneous Approach
+081Y3K3	1	Bypass Left Lacrimal Duct to Nasal Cavity with Nonautologous Tissue Substitute, Percutaneous Approach
+081Y3Z3	1	Bypass Left Lacrimal Duct to Nasal Cavity, Percutaneous Approach
+082	0	Eye, Change
+0820X0Z	1	Change Drainage Device in Right Eye, External Approach
+0820XYZ	1	Change Other Device in Right Eye, External Approach
+0821X0Z	1	Change Drainage Device in Left Eye, External Approach
+0821XYZ	1	Change Other Device in Left Eye, External Approach
+085	0	Eye, Destruction
+0850XZZ	1	Destruction of Right Eye, External Approach
+0851XZZ	1	Destruction of Left Eye, External Approach
+08523ZZ	1	Destruction of Right Anterior Chamber, Percutaneous Approach
+08533ZZ	1	Destruction of Left Anterior Chamber, Percutaneous Approach
+08543ZZ	1	Destruction of Right Vitreous, Percutaneous Approach
+08553ZZ	1	Destruction of Left Vitreous, Percutaneous Approach
+0856XZZ	1	Destruction of Right Sclera, External Approach
+0857XZZ	1	Destruction of Left Sclera, External Approach
+0858XZZ	1	Destruction of Right Cornea, External Approach
+0859XZZ	1	Destruction of Left Cornea, External Approach
+085A0ZZ	1	Destruction of Right Choroid, Open Approach
+085A3ZZ	1	Destruction of Right Choroid, Percutaneous Approach
+085B0ZZ	1	Destruction of Left Choroid, Open Approach
+085B3ZZ	1	Destruction of Left Choroid, Percutaneous Approach
+085C3ZZ	1	Destruction of Right Iris, Percutaneous Approach
+085D3ZZ	1	Destruction of Left Iris, Percutaneous Approach
+085E3ZZ	1	Destruction of Right Retina, Percutaneous Approach
+085F3ZZ	1	Destruction of Left Retina, Percutaneous Approach
+085G3ZZ	1	Destruction of Right Retinal Vessel, Percutaneous Approach
+085H3ZZ	1	Destruction of Left Retinal Vessel, Percutaneous Approach
+085J3ZZ	1	Destruction of Right Lens, Percutaneous Approach
+085K3ZZ	1	Destruction of Left Lens, Percutaneous Approach
+085L0ZZ	1	Destruction of Right Extraocular Muscle, Open Approach
+085L3ZZ	1	Destruction of Right Extraocular Muscle, Percutaneous Approach
+085M0ZZ	1	Destruction of Left Extraocular Muscle, Open Approach
+085M3ZZ	1	Destruction of Left Extraocular Muscle, Percutaneous Approach
+085N0ZZ	1	Destruction of Right Upper Eyelid, Open Approach
+085N3ZZ	1	Destruction of Right Upper Eyelid, Percutaneous Approach
+085NXZZ	1	Destruction of Right Upper Eyelid, External Approach
+085P0ZZ	1	Destruction of Left Upper Eyelid, Open Approach
+085P3ZZ	1	Destruction of Left Upper Eyelid, Percutaneous Approach
+085PXZZ	1	Destruction of Left Upper Eyelid, External Approach
+085Q0ZZ	1	Destruction of Right Lower Eyelid, Open Approach
+085Q3ZZ	1	Destruction of Right Lower Eyelid, Percutaneous Approach
+085QXZZ	1	Destruction of Right Lower Eyelid, External Approach
+085R0ZZ	1	Destruction of Left Lower Eyelid, Open Approach
+085R3ZZ	1	Destruction of Left Lower Eyelid, Percutaneous Approach
+085RXZZ	1	Destruction of Left Lower Eyelid, External Approach
+085SXZZ	1	Destruction of Right Conjunctiva, External Approach
+085TXZZ	1	Destruction of Left Conjunctiva, External Approach
+085V0ZZ	1	Destruction of Right Lacrimal Gland, Open Approach
+085V3ZZ	1	Destruction of Right Lacrimal Gland, Percutaneous Approach
+085W0ZZ	1	Destruction of Left Lacrimal Gland, Open Approach
+085W3ZZ	1	Destruction of Left Lacrimal Gland, Percutaneous Approach
+085X0ZZ	1	Destruction of Right Lacrimal Duct, Open Approach
+085X3ZZ	1	Destruction of Right Lacrimal Duct, Percutaneous Approach
+085X7ZZ	1	Destruction of Right Lacrimal Duct, Via Natural or Artificial Opening
+085X8ZZ	1	Destruction of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+085Y0ZZ	1	Destruction of Left Lacrimal Duct, Open Approach
+085Y3ZZ	1	Destruction of Left Lacrimal Duct, Percutaneous Approach
+085Y7ZZ	1	Destruction of Left Lacrimal Duct, Via Natural or Artificial Opening
+085Y8ZZ	1	Destruction of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+087	0	Eye, Dilation
+087X0DZ	1	Dilation of Right Lacrimal Duct with Intraluminal Device, Open Approach
+087X0ZZ	1	Dilation of Right Lacrimal Duct, Open Approach
+087X3DZ	1	Dilation of Right Lacrimal Duct with Intraluminal Device, Percutaneous Approach
+087X3ZZ	1	Dilation of Right Lacrimal Duct, Percutaneous Approach
+087X7DZ	1	Dilation of Right Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening
+087X7ZZ	1	Dilation of Right Lacrimal Duct, Via Natural or Artificial Opening
+087X8DZ	1	Dilation of Right Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+087X8ZZ	1	Dilation of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+087Y0DZ	1	Dilation of Left Lacrimal Duct with Intraluminal Device, Open Approach
+087Y0ZZ	1	Dilation of Left Lacrimal Duct, Open Approach
+087Y3DZ	1	Dilation of Left Lacrimal Duct with Intraluminal Device, Percutaneous Approach
+087Y3ZZ	1	Dilation of Left Lacrimal Duct, Percutaneous Approach
+087Y7DZ	1	Dilation of Left Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening
+087Y7ZZ	1	Dilation of Left Lacrimal Duct, Via Natural or Artificial Opening
+087Y8DZ	1	Dilation of Left Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+087Y8ZZ	1	Dilation of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+089	0	Eye, Drainage
+0890X0Z	1	Drainage of Right Eye with Drainage Device, External Approach
+0890XZX	1	Drainage of Right Eye, External Approach, Diagnostic
+0890XZZ	1	Drainage of Right Eye, External Approach
+0891X0Z	1	Drainage of Left Eye with Drainage Device, External Approach
+0891XZX	1	Drainage of Left Eye, External Approach, Diagnostic
+0891XZZ	1	Drainage of Left Eye, External Approach
+089230Z	1	Drainage of Right Anterior Chamber with Drainage Device, Percutaneous Approach
+08923ZX	1	Drainage of Right Anterior Chamber, Percutaneous Approach, Diagnostic
+08923ZZ	1	Drainage of Right Anterior Chamber, Percutaneous Approach
+089330Z	1	Drainage of Left Anterior Chamber with Drainage Device, Percutaneous Approach
+08933ZX	1	Drainage of Left Anterior Chamber, Percutaneous Approach, Diagnostic
+08933ZZ	1	Drainage of Left Anterior Chamber, Percutaneous Approach
+089430Z	1	Drainage of Right Vitreous with Drainage Device, Percutaneous Approach
+08943ZX	1	Drainage of Right Vitreous, Percutaneous Approach, Diagnostic
+08943ZZ	1	Drainage of Right Vitreous, Percutaneous Approach
+089530Z	1	Drainage of Left Vitreous with Drainage Device, Percutaneous Approach
+08953ZX	1	Drainage of Left Vitreous, Percutaneous Approach, Diagnostic
+08953ZZ	1	Drainage of Left Vitreous, Percutaneous Approach
+0896X0Z	1	Drainage of Right Sclera with Drainage Device, External Approach
+0896XZX	1	Drainage of Right Sclera, External Approach, Diagnostic
+0896XZZ	1	Drainage of Right Sclera, External Approach
+0897X0Z	1	Drainage of Left Sclera with Drainage Device, External Approach
+0897XZX	1	Drainage of Left Sclera, External Approach, Diagnostic
+0897XZZ	1	Drainage of Left Sclera, External Approach
+0898X0Z	1	Drainage of Right Cornea with Drainage Device, External Approach
+0898XZX	1	Drainage of Right Cornea, External Approach, Diagnostic
+0898XZZ	1	Drainage of Right Cornea, External Approach
+0899X0Z	1	Drainage of Left Cornea with Drainage Device, External Approach
+0899XZX	1	Drainage of Left Cornea, External Approach, Diagnostic
+0899XZZ	1	Drainage of Left Cornea, External Approach
+089A00Z	1	Drainage of Right Choroid with Drainage Device, Open Approach
+089A0ZX	1	Drainage of Right Choroid, Open Approach, Diagnostic
+089A0ZZ	1	Drainage of Right Choroid, Open Approach
+089A30Z	1	Drainage of Right Choroid with Drainage Device, Percutaneous Approach
+089A3ZX	1	Drainage of Right Choroid, Percutaneous Approach, Diagnostic
+089A3ZZ	1	Drainage of Right Choroid, Percutaneous Approach
+089B00Z	1	Drainage of Left Choroid with Drainage Device, Open Approach
+089B0ZX	1	Drainage of Left Choroid, Open Approach, Diagnostic
+089B0ZZ	1	Drainage of Left Choroid, Open Approach
+089B30Z	1	Drainage of Left Choroid with Drainage Device, Percutaneous Approach
+089B3ZX	1	Drainage of Left Choroid, Percutaneous Approach, Diagnostic
+089B3ZZ	1	Drainage of Left Choroid, Percutaneous Approach
+089C30Z	1	Drainage of Right Iris with Drainage Device, Percutaneous Approach
+089C3ZX	1	Drainage of Right Iris, Percutaneous Approach, Diagnostic
+089C3ZZ	1	Drainage of Right Iris, Percutaneous Approach
+089D30Z	1	Drainage of Left Iris with Drainage Device, Percutaneous Approach
+089D3ZX	1	Drainage of Left Iris, Percutaneous Approach, Diagnostic
+089D3ZZ	1	Drainage of Left Iris, Percutaneous Approach
+089E30Z	1	Drainage of Right Retina with Drainage Device, Percutaneous Approach
+089E3ZX	1	Drainage of Right Retina, Percutaneous Approach, Diagnostic
+089E3ZZ	1	Drainage of Right Retina, Percutaneous Approach
+089F30Z	1	Drainage of Left Retina with Drainage Device, Percutaneous Approach
+089F3ZX	1	Drainage of Left Retina, Percutaneous Approach, Diagnostic
+089F3ZZ	1	Drainage of Left Retina, Percutaneous Approach
+089G30Z	1	Drainage of Right Retinal Vessel with Drainage Device, Percutaneous Approach
+089G3ZX	1	Drainage of Right Retinal Vessel, Percutaneous Approach, Diagnostic
+089G3ZZ	1	Drainage of Right Retinal Vessel, Percutaneous Approach
+089H30Z	1	Drainage of Left Retinal Vessel with Drainage Device, Percutaneous Approach
+089H3ZX	1	Drainage of Left Retinal Vessel, Percutaneous Approach, Diagnostic
+089H3ZZ	1	Drainage of Left Retinal Vessel, Percutaneous Approach
+089J30Z	1	Drainage of Right Lens with Drainage Device, Percutaneous Approach
+089J3ZX	1	Drainage of Right Lens, Percutaneous Approach, Diagnostic
+089J3ZZ	1	Drainage of Right Lens, Percutaneous Approach
+089K30Z	1	Drainage of Left Lens with Drainage Device, Percutaneous Approach
+089K3ZX	1	Drainage of Left Lens, Percutaneous Approach, Diagnostic
+089K3ZZ	1	Drainage of Left Lens, Percutaneous Approach
+089L00Z	1	Drainage of Right Extraocular Muscle with Drainage Device, Open Approach
+089L0ZX	1	Drainage of Right Extraocular Muscle, Open Approach, Diagnostic
+089L0ZZ	1	Drainage of Right Extraocular Muscle, Open Approach
+089L30Z	1	Drainage of Right Extraocular Muscle with Drainage Device, Percutaneous Approach
+089L3ZX	1	Drainage of Right Extraocular Muscle, Percutaneous Approach, Diagnostic
+089L3ZZ	1	Drainage of Right Extraocular Muscle, Percutaneous Approach
+089M00Z	1	Drainage of Left Extraocular Muscle with Drainage Device, Open Approach
+089M0ZX	1	Drainage of Left Extraocular Muscle, Open Approach, Diagnostic
+089M0ZZ	1	Drainage of Left Extraocular Muscle, Open Approach
+089M30Z	1	Drainage of Left Extraocular Muscle with Drainage Device, Percutaneous Approach
+089M3ZX	1	Drainage of Left Extraocular Muscle, Percutaneous Approach, Diagnostic
+089M3ZZ	1	Drainage of Left Extraocular Muscle, Percutaneous Approach
+089N00Z	1	Drainage of Right Upper Eyelid with Drainage Device, Open Approach
+089N0ZX	1	Drainage of Right Upper Eyelid, Open Approach, Diagnostic
+089N0ZZ	1	Drainage of Right Upper Eyelid, Open Approach
+089N30Z	1	Drainage of Right Upper Eyelid with Drainage Device, Percutaneous Approach
+089N3ZX	1	Drainage of Right Upper Eyelid, Percutaneous Approach, Diagnostic
+089N3ZZ	1	Drainage of Right Upper Eyelid, Percutaneous Approach
+089NX0Z	1	Drainage of Right Upper Eyelid with Drainage Device, External Approach
+089NXZX	1	Drainage of Right Upper Eyelid, External Approach, Diagnostic
+089NXZZ	1	Drainage of Right Upper Eyelid, External Approach
+089P00Z	1	Drainage of Left Upper Eyelid with Drainage Device, Open Approach
+089P0ZX	1	Drainage of Left Upper Eyelid, Open Approach, Diagnostic
+089P0ZZ	1	Drainage of Left Upper Eyelid, Open Approach
+089P30Z	1	Drainage of Left Upper Eyelid with Drainage Device, Percutaneous Approach
+089P3ZX	1	Drainage of Left Upper Eyelid, Percutaneous Approach, Diagnostic
+089P3ZZ	1	Drainage of Left Upper Eyelid, Percutaneous Approach
+089PX0Z	1	Drainage of Left Upper Eyelid with Drainage Device, External Approach
+089PXZX	1	Drainage of Left Upper Eyelid, External Approach, Diagnostic
+089PXZZ	1	Drainage of Left Upper Eyelid, External Approach
+089Q00Z	1	Drainage of Right Lower Eyelid with Drainage Device, Open Approach
+089Q0ZX	1	Drainage of Right Lower Eyelid, Open Approach, Diagnostic
+089Q0ZZ	1	Drainage of Right Lower Eyelid, Open Approach
+089Q30Z	1	Drainage of Right Lower Eyelid with Drainage Device, Percutaneous Approach
+089Q3ZX	1	Drainage of Right Lower Eyelid, Percutaneous Approach, Diagnostic
+089Q3ZZ	1	Drainage of Right Lower Eyelid, Percutaneous Approach
+089QX0Z	1	Drainage of Right Lower Eyelid with Drainage Device, External Approach
+089QXZX	1	Drainage of Right Lower Eyelid, External Approach, Diagnostic
+089QXZZ	1	Drainage of Right Lower Eyelid, External Approach
+089R00Z	1	Drainage of Left Lower Eyelid with Drainage Device, Open Approach
+089R0ZX	1	Drainage of Left Lower Eyelid, Open Approach, Diagnostic
+089R0ZZ	1	Drainage of Left Lower Eyelid, Open Approach
+089R30Z	1	Drainage of Left Lower Eyelid with Drainage Device, Percutaneous Approach
+089R3ZX	1	Drainage of Left Lower Eyelid, Percutaneous Approach, Diagnostic
+089R3ZZ	1	Drainage of Left Lower Eyelid, Percutaneous Approach
+089RX0Z	1	Drainage of Left Lower Eyelid with Drainage Device, External Approach
+089RXZX	1	Drainage of Left Lower Eyelid, External Approach, Diagnostic
+089RXZZ	1	Drainage of Left Lower Eyelid, External Approach
+089SX0Z	1	Drainage of Right Conjunctiva with Drainage Device, External Approach
+089SXZX	1	Drainage of Right Conjunctiva, External Approach, Diagnostic
+089SXZZ	1	Drainage of Right Conjunctiva, External Approach
+089TX0Z	1	Drainage of Left Conjunctiva with Drainage Device, External Approach
+089TXZX	1	Drainage of Left Conjunctiva, External Approach, Diagnostic
+089TXZZ	1	Drainage of Left Conjunctiva, External Approach
+089V00Z	1	Drainage of Right Lacrimal Gland with Drainage Device, Open Approach
+089V0ZX	1	Drainage of Right Lacrimal Gland, Open Approach, Diagnostic
+089V0ZZ	1	Drainage of Right Lacrimal Gland, Open Approach
+089V30Z	1	Drainage of Right Lacrimal Gland with Drainage Device, Percutaneous Approach
+089V3ZX	1	Drainage of Right Lacrimal Gland, Percutaneous Approach, Diagnostic
+089V3ZZ	1	Drainage of Right Lacrimal Gland, Percutaneous Approach
+089W00Z	1	Drainage of Left Lacrimal Gland with Drainage Device, Open Approach
+089W0ZX	1	Drainage of Left Lacrimal Gland, Open Approach, Diagnostic
+089W0ZZ	1	Drainage of Left Lacrimal Gland, Open Approach
+089W30Z	1	Drainage of Left Lacrimal Gland with Drainage Device, Percutaneous Approach
+089W3ZX	1	Drainage of Left Lacrimal Gland, Percutaneous Approach, Diagnostic
+089W3ZZ	1	Drainage of Left Lacrimal Gland, Percutaneous Approach
+089X00Z	1	Drainage of Right Lacrimal Duct with Drainage Device, Open Approach
+089X0ZX	1	Drainage of Right Lacrimal Duct, Open Approach, Diagnostic
+089X0ZZ	1	Drainage of Right Lacrimal Duct, Open Approach
+089X30Z	1	Drainage of Right Lacrimal Duct with Drainage Device, Percutaneous Approach
+089X3ZX	1	Drainage of Right Lacrimal Duct, Percutaneous Approach, Diagnostic
+089X3ZZ	1	Drainage of Right Lacrimal Duct, Percutaneous Approach
+089X70Z	1	Drainage of Right Lacrimal Duct with Drainage Device, Via Natural or Artificial Opening
+089X7ZX	1	Drainage of Right Lacrimal Duct, Via Natural or Artificial Opening, Diagnostic
+089X7ZZ	1	Drainage of Right Lacrimal Duct, Via Natural or Artificial Opening
+089X80Z	1	Drainage of Right Lacrimal Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+089X8ZX	1	Drainage of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+089X8ZZ	1	Drainage of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+089Y00Z	1	Drainage of Left Lacrimal Duct with Drainage Device, Open Approach
+089Y0ZX	1	Drainage of Left Lacrimal Duct, Open Approach, Diagnostic
+089Y0ZZ	1	Drainage of Left Lacrimal Duct, Open Approach
+089Y30Z	1	Drainage of Left Lacrimal Duct with Drainage Device, Percutaneous Approach
+089Y3ZX	1	Drainage of Left Lacrimal Duct, Percutaneous Approach, Diagnostic
+089Y3ZZ	1	Drainage of Left Lacrimal Duct, Percutaneous Approach
+089Y70Z	1	Drainage of Left Lacrimal Duct with Drainage Device, Via Natural or Artificial Opening
+089Y7ZX	1	Drainage of Left Lacrimal Duct, Via Natural or Artificial Opening, Diagnostic
+089Y7ZZ	1	Drainage of Left Lacrimal Duct, Via Natural or Artificial Opening
+089Y80Z	1	Drainage of Left Lacrimal Duct with Drainage Device, Via Natural or Artificial Opening Endoscopic
+089Y8ZX	1	Drainage of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+089Y8ZZ	1	Drainage of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08B	0	Eye, Excision
+08B00ZX	1	Excision of Right Eye, Open Approach, Diagnostic
+08B00ZZ	1	Excision of Right Eye, Open Approach
+08B03ZX	1	Excision of Right Eye, Percutaneous Approach, Diagnostic
+08B03ZZ	1	Excision of Right Eye, Percutaneous Approach
+08B0XZX	1	Excision of Right Eye, External Approach, Diagnostic
+08B0XZZ	1	Excision of Right Eye, External Approach
+08B10ZX	1	Excision of Left Eye, Open Approach, Diagnostic
+08B10ZZ	1	Excision of Left Eye, Open Approach
+08B13ZX	1	Excision of Left Eye, Percutaneous Approach, Diagnostic
+08B13ZZ	1	Excision of Left Eye, Percutaneous Approach
+08B1XZX	1	Excision of Left Eye, External Approach, Diagnostic
+08B1XZZ	1	Excision of Left Eye, External Approach
+08B43ZX	1	Excision of Right Vitreous, Percutaneous Approach, Diagnostic
+08B43ZZ	1	Excision of Right Vitreous, Percutaneous Approach
+08B53ZX	1	Excision of Left Vitreous, Percutaneous Approach, Diagnostic
+08B53ZZ	1	Excision of Left Vitreous, Percutaneous Approach
+08B6XZX	1	Excision of Right Sclera, External Approach, Diagnostic
+08B6XZZ	1	Excision of Right Sclera, External Approach
+08B7XZX	1	Excision of Left Sclera, External Approach, Diagnostic
+08B7XZZ	1	Excision of Left Sclera, External Approach
+08B8XZX	1	Excision of Right Cornea, External Approach, Diagnostic
+08B8XZZ	1	Excision of Right Cornea, External Approach
+08B9XZX	1	Excision of Left Cornea, External Approach, Diagnostic
+08B9XZZ	1	Excision of Left Cornea, External Approach
+08BA0ZX	1	Excision of Right Choroid, Open Approach, Diagnostic
+08BA0ZZ	1	Excision of Right Choroid, Open Approach
+08BA3ZX	1	Excision of Right Choroid, Percutaneous Approach, Diagnostic
+08BA3ZZ	1	Excision of Right Choroid, Percutaneous Approach
+08BB0ZX	1	Excision of Left Choroid, Open Approach, Diagnostic
+08BB0ZZ	1	Excision of Left Choroid, Open Approach
+08BB3ZX	1	Excision of Left Choroid, Percutaneous Approach, Diagnostic
+08BB3ZZ	1	Excision of Left Choroid, Percutaneous Approach
+08BC3ZX	1	Excision of Right Iris, Percutaneous Approach, Diagnostic
+08BC3ZZ	1	Excision of Right Iris, Percutaneous Approach
+08BD3ZX	1	Excision of Left Iris, Percutaneous Approach, Diagnostic
+08BD3ZZ	1	Excision of Left Iris, Percutaneous Approach
+08BE3ZX	1	Excision of Right Retina, Percutaneous Approach, Diagnostic
+08BE3ZZ	1	Excision of Right Retina, Percutaneous Approach
+08BF3ZX	1	Excision of Left Retina, Percutaneous Approach, Diagnostic
+08BF3ZZ	1	Excision of Left Retina, Percutaneous Approach
+08BJ3ZX	1	Excision of Right Lens, Percutaneous Approach, Diagnostic
+08BJ3ZZ	1	Excision of Right Lens, Percutaneous Approach
+08BK3ZX	1	Excision of Left Lens, Percutaneous Approach, Diagnostic
+08BK3ZZ	1	Excision of Left Lens, Percutaneous Approach
+08BL0ZX	1	Excision of Right Extraocular Muscle, Open Approach, Diagnostic
+08BL0ZZ	1	Excision of Right Extraocular Muscle, Open Approach
+08BL3ZX	1	Excision of Right Extraocular Muscle, Percutaneous Approach, Diagnostic
+08BL3ZZ	1	Excision of Right Extraocular Muscle, Percutaneous Approach
+08BM0ZX	1	Excision of Left Extraocular Muscle, Open Approach, Diagnostic
+08BM0ZZ	1	Excision of Left Extraocular Muscle, Open Approach
+08BM3ZX	1	Excision of Left Extraocular Muscle, Percutaneous Approach, Diagnostic
+08BM3ZZ	1	Excision of Left Extraocular Muscle, Percutaneous Approach
+08BN0ZX	1	Excision of Right Upper Eyelid, Open Approach, Diagnostic
+08BN0ZZ	1	Excision of Right Upper Eyelid, Open Approach
+08BN3ZX	1	Excision of Right Upper Eyelid, Percutaneous Approach, Diagnostic
+08BN3ZZ	1	Excision of Right Upper Eyelid, Percutaneous Approach
+08BNXZX	1	Excision of Right Upper Eyelid, External Approach, Diagnostic
+08BNXZZ	1	Excision of Right Upper Eyelid, External Approach
+08BP0ZX	1	Excision of Left Upper Eyelid, Open Approach, Diagnostic
+08BP0ZZ	1	Excision of Left Upper Eyelid, Open Approach
+08BP3ZX	1	Excision of Left Upper Eyelid, Percutaneous Approach, Diagnostic
+08BP3ZZ	1	Excision of Left Upper Eyelid, Percutaneous Approach
+08BPXZX	1	Excision of Left Upper Eyelid, External Approach, Diagnostic
+08BPXZZ	1	Excision of Left Upper Eyelid, External Approach
+08BQ0ZX	1	Excision of Right Lower Eyelid, Open Approach, Diagnostic
+08BQ0ZZ	1	Excision of Right Lower Eyelid, Open Approach
+08BQ3ZX	1	Excision of Right Lower Eyelid, Percutaneous Approach, Diagnostic
+08BQ3ZZ	1	Excision of Right Lower Eyelid, Percutaneous Approach
+08BQXZX	1	Excision of Right Lower Eyelid, External Approach, Diagnostic
+08BQXZZ	1	Excision of Right Lower Eyelid, External Approach
+08BR0ZX	1	Excision of Left Lower Eyelid, Open Approach, Diagnostic
+08BR0ZZ	1	Excision of Left Lower Eyelid, Open Approach
+08BR3ZX	1	Excision of Left Lower Eyelid, Percutaneous Approach, Diagnostic
+08BR3ZZ	1	Excision of Left Lower Eyelid, Percutaneous Approach
+08BRXZX	1	Excision of Left Lower Eyelid, External Approach, Diagnostic
+08BRXZZ	1	Excision of Left Lower Eyelid, External Approach
+08BSXZX	1	Excision of Right Conjunctiva, External Approach, Diagnostic
+08BSXZZ	1	Excision of Right Conjunctiva, External Approach
+08BTXZX	1	Excision of Left Conjunctiva, External Approach, Diagnostic
+08BTXZZ	1	Excision of Left Conjunctiva, External Approach
+08BV0ZX	1	Excision of Right Lacrimal Gland, Open Approach, Diagnostic
+08BV0ZZ	1	Excision of Right Lacrimal Gland, Open Approach
+08BV3ZX	1	Excision of Right Lacrimal Gland, Percutaneous Approach, Diagnostic
+08BV3ZZ	1	Excision of Right Lacrimal Gland, Percutaneous Approach
+08BW0ZX	1	Excision of Left Lacrimal Gland, Open Approach, Diagnostic
+08BW0ZZ	1	Excision of Left Lacrimal Gland, Open Approach
+08BW3ZX	1	Excision of Left Lacrimal Gland, Percutaneous Approach, Diagnostic
+08BW3ZZ	1	Excision of Left Lacrimal Gland, Percutaneous Approach
+08BX0ZX	1	Excision of Right Lacrimal Duct, Open Approach, Diagnostic
+08BX0ZZ	1	Excision of Right Lacrimal Duct, Open Approach
+08BX3ZX	1	Excision of Right Lacrimal Duct, Percutaneous Approach, Diagnostic
+08BX3ZZ	1	Excision of Right Lacrimal Duct, Percutaneous Approach
+08BX7ZX	1	Excision of Right Lacrimal Duct, Via Natural or Artificial Opening, Diagnostic
+08BX7ZZ	1	Excision of Right Lacrimal Duct, Via Natural or Artificial Opening
+08BX8ZX	1	Excision of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+08BX8ZZ	1	Excision of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08BY0ZX	1	Excision of Left Lacrimal Duct, Open Approach, Diagnostic
+08BY0ZZ	1	Excision of Left Lacrimal Duct, Open Approach
+08BY3ZX	1	Excision of Left Lacrimal Duct, Percutaneous Approach, Diagnostic
+08BY3ZZ	1	Excision of Left Lacrimal Duct, Percutaneous Approach
+08BY7ZX	1	Excision of Left Lacrimal Duct, Via Natural or Artificial Opening, Diagnostic
+08BY7ZZ	1	Excision of Left Lacrimal Duct, Via Natural or Artificial Opening
+08BY8ZX	1	Excision of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic, Diagnostic
+08BY8ZZ	1	Excision of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08C	0	Eye, Extirpation
+08C0XZZ	1	Extirpation of Matter from Right Eye, External Approach
+08C1XZZ	1	Extirpation of Matter from Left Eye, External Approach
+08C23ZZ	1	Extirpation of Matter from Right Anterior Chamber, Percutaneous Approach
+08C2XZZ	1	Extirpation of Matter from Right Anterior Chamber, External Approach
+08C33ZZ	1	Extirpation of Matter from Left Anterior Chamber, Percutaneous Approach
+08C3XZZ	1	Extirpation of Matter from Left Anterior Chamber, External Approach
+08C43ZZ	1	Extirpation of Matter from Right Vitreous, Percutaneous Approach
+08C4XZZ	1	Extirpation of Matter from Right Vitreous, External Approach
+08C53ZZ	1	Extirpation of Matter from Left Vitreous, Percutaneous Approach
+08C5XZZ	1	Extirpation of Matter from Left Vitreous, External Approach
+08C6XZZ	1	Extirpation of Matter from Right Sclera, External Approach
+08C7XZZ	1	Extirpation of Matter from Left Sclera, External Approach
+08C8XZZ	1	Extirpation of Matter from Right Cornea, External Approach
+08C9XZZ	1	Extirpation of Matter from Left Cornea, External Approach
+08CA0ZZ	1	Extirpation of Matter from Right Choroid, Open Approach
+08CA3ZZ	1	Extirpation of Matter from Right Choroid, Percutaneous Approach
+08CAXZZ	1	Extirpation of Matter from Right Choroid, External Approach
+08CB0ZZ	1	Extirpation of Matter from Left Choroid, Open Approach
+08CB3ZZ	1	Extirpation of Matter from Left Choroid, Percutaneous Approach
+08CBXZZ	1	Extirpation of Matter from Left Choroid, External Approach
+08CC3ZZ	1	Extirpation of Matter from Right Iris, Percutaneous Approach
+08CCXZZ	1	Extirpation of Matter from Right Iris, External Approach
+08CD3ZZ	1	Extirpation of Matter from Left Iris, Percutaneous Approach
+08CDXZZ	1	Extirpation of Matter from Left Iris, External Approach
+08CE3ZZ	1	Extirpation of Matter from Right Retina, Percutaneous Approach
+08CEXZZ	1	Extirpation of Matter from Right Retina, External Approach
+08CF3ZZ	1	Extirpation of Matter from Left Retina, Percutaneous Approach
+08CFXZZ	1	Extirpation of Matter from Left Retina, External Approach
+08CG3ZZ	1	Extirpation of Matter from Right Retinal Vessel, Percutaneous Approach
+08CGXZZ	1	Extirpation of Matter from Right Retinal Vessel, External Approach
+08CH3ZZ	1	Extirpation of Matter from Left Retinal Vessel, Percutaneous Approach
+08CHXZZ	1	Extirpation of Matter from Left Retinal Vessel, External Approach
+08CJ3ZZ	1	Extirpation of Matter from Right Lens, Percutaneous Approach
+08CJXZZ	1	Extirpation of Matter from Right Lens, External Approach
+08CK3ZZ	1	Extirpation of Matter from Left Lens, Percutaneous Approach
+08CKXZZ	1	Extirpation of Matter from Left Lens, External Approach
+08CL0ZZ	1	Extirpation of Matter from Right Extraocular Muscle, Open Approach
+08CL3ZZ	1	Extirpation of Matter from Right Extraocular Muscle, Percutaneous Approach
+08CLXZZ	1	Extirpation of Matter from Right Extraocular Muscle, External Approach
+08CM0ZZ	1	Extirpation of Matter from Left Extraocular Muscle, Open Approach
+08CM3ZZ	1	Extirpation of Matter from Left Extraocular Muscle, Percutaneous Approach
+08CMXZZ	1	Extirpation of Matter from Left Extraocular Muscle, External Approach
+08CN0ZZ	1	Extirpation of Matter from Right Upper Eyelid, Open Approach
+08CN3ZZ	1	Extirpation of Matter from Right Upper Eyelid, Percutaneous Approach
+08CNXZZ	1	Extirpation of Matter from Right Upper Eyelid, External Approach
+08CP0ZZ	1	Extirpation of Matter from Left Upper Eyelid, Open Approach
+08CP3ZZ	1	Extirpation of Matter from Left Upper Eyelid, Percutaneous Approach
+08CPXZZ	1	Extirpation of Matter from Left Upper Eyelid, External Approach
+08CQ0ZZ	1	Extirpation of Matter from Right Lower Eyelid, Open Approach
+08CQ3ZZ	1	Extirpation of Matter from Right Lower Eyelid, Percutaneous Approach
+08CQXZZ	1	Extirpation of Matter from Right Lower Eyelid, External Approach
+08CR0ZZ	1	Extirpation of Matter from Left Lower Eyelid, Open Approach
+08CR3ZZ	1	Extirpation of Matter from Left Lower Eyelid, Percutaneous Approach
+08CRXZZ	1	Extirpation of Matter from Left Lower Eyelid, External Approach
+08CSXZZ	1	Extirpation of Matter from Right Conjunctiva, External Approach
+08CTXZZ	1	Extirpation of Matter from Left Conjunctiva, External Approach
+08CV0ZZ	1	Extirpation of Matter from Right Lacrimal Gland, Open Approach
+08CV3ZZ	1	Extirpation of Matter from Right Lacrimal Gland, Percutaneous Approach
+08CVXZZ	1	Extirpation of Matter from Right Lacrimal Gland, External Approach
+08CW0ZZ	1	Extirpation of Matter from Left Lacrimal Gland, Open Approach
+08CW3ZZ	1	Extirpation of Matter from Left Lacrimal Gland, Percutaneous Approach
+08CWXZZ	1	Extirpation of Matter from Left Lacrimal Gland, External Approach
+08CX0ZZ	1	Extirpation of Matter from Right Lacrimal Duct, Open Approach
+08CX3ZZ	1	Extirpation of Matter from Right Lacrimal Duct, Percutaneous Approach
+08CX7ZZ	1	Extirpation of Matter from Right Lacrimal Duct, Via Natural or Artificial Opening
+08CX8ZZ	1	Extirpation of Matter from Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08CY0ZZ	1	Extirpation of Matter from Left Lacrimal Duct, Open Approach
+08CY3ZZ	1	Extirpation of Matter from Left Lacrimal Duct, Percutaneous Approach
+08CY7ZZ	1	Extirpation of Matter from Left Lacrimal Duct, Via Natural or Artificial Opening
+08CY8ZZ	1	Extirpation of Matter from Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08D	0	Eye, Extraction
+08D8XZX	1	Extraction of Right Cornea, External Approach, Diagnostic
+08D8XZZ	1	Extraction of Right Cornea, External Approach
+08D9XZX	1	Extraction of Left Cornea, External Approach, Diagnostic
+08D9XZZ	1	Extraction of Left Cornea, External Approach
+08DJ3ZZ	1	Extraction of Right Lens, Percutaneous Approach
+08DK3ZZ	1	Extraction of Left Lens, Percutaneous Approach
+08F	0	Eye, Fragmentation
+08F43ZZ	1	Fragmentation in Right Vitreous, Percutaneous Approach
+08F4XZZ	1	Fragmentation in Right Vitreous, External Approach
+08F53ZZ	1	Fragmentation in Left Vitreous, Percutaneous Approach
+08F5XZZ	1	Fragmentation in Left Vitreous, External Approach
+08H	0	Eye, Insertion
+08H005Z	1	Insertion of Epiretinal Visual Prosthesis into Right Eye, Open Approach
+08H00YZ	1	Insertion of Other Device into Right Eye, Open Approach
+08H031Z	1	Insertion of Radioactive Element into Right Eye, Percutaneous Approach
+08H033Z	1	Insertion of Infusion Device into Right Eye, Percutaneous Approach
+08H03YZ	1	Insertion of Other Device into Right Eye, Percutaneous Approach
+08H07YZ	1	Insertion of Other Device into Right Eye, Via Natural or Artificial Opening
+08H08YZ	1	Insertion of Other Device into Right Eye, Via Natural or Artificial Opening Endoscopic
+08H0X1Z	1	Insertion of Radioactive Element into Right Eye, External Approach
+08H0X3Z	1	Insertion of Infusion Device into Right Eye, External Approach
+08H105Z	1	Insertion of Epiretinal Visual Prosthesis into Left Eye, Open Approach
+08H10YZ	1	Insertion of Other Device into Left Eye, Open Approach
+08H131Z	1	Insertion of Radioactive Element into Left Eye, Percutaneous Approach
+08H133Z	1	Insertion of Infusion Device into Left Eye, Percutaneous Approach
+08H13YZ	1	Insertion of Other Device into Left Eye, Percutaneous Approach
+08H17YZ	1	Insertion of Other Device into Left Eye, Via Natural or Artificial Opening
+08H18YZ	1	Insertion of Other Device into Left Eye, Via Natural or Artificial Opening Endoscopic
+08H1X1Z	1	Insertion of Radioactive Element into Left Eye, External Approach
+08H1X3Z	1	Insertion of Infusion Device into Left Eye, External Approach
+08J	0	Eye, Inspection
+08J0XZZ	1	Inspection of Right Eye, External Approach
+08J1XZZ	1	Inspection of Left Eye, External Approach
+08JJXZZ	1	Inspection of Right Lens, External Approach
+08JKXZZ	1	Inspection of Left Lens, External Approach
+08JL0ZZ	1	Inspection of Right Extraocular Muscle, Open Approach
+08JLXZZ	1	Inspection of Right Extraocular Muscle, External Approach
+08JM0ZZ	1	Inspection of Left Extraocular Muscle, Open Approach
+08JMXZZ	1	Inspection of Left Extraocular Muscle, External Approach
+08L	0	Eye, Occlusion
+08LX0CZ	1	Occlusion of Right Lacrimal Duct with Extraluminal Device, Open Approach
+08LX0DZ	1	Occlusion of Right Lacrimal Duct with Intraluminal Device, Open Approach
+08LX0ZZ	1	Occlusion of Right Lacrimal Duct, Open Approach
+08LX3CZ	1	Occlusion of Right Lacrimal Duct with Extraluminal Device, Percutaneous Approach
+08LX3DZ	1	Occlusion of Right Lacrimal Duct with Intraluminal Device, Percutaneous Approach
+08LX3ZZ	1	Occlusion of Right Lacrimal Duct, Percutaneous Approach
+08LX7DZ	1	Occlusion of Right Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening
+08LX7ZZ	1	Occlusion of Right Lacrimal Duct, Via Natural or Artificial Opening
+08LX8DZ	1	Occlusion of Right Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+08LX8ZZ	1	Occlusion of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08LY0CZ	1	Occlusion of Left Lacrimal Duct with Extraluminal Device, Open Approach
+08LY0DZ	1	Occlusion of Left Lacrimal Duct with Intraluminal Device, Open Approach
+08LY0ZZ	1	Occlusion of Left Lacrimal Duct, Open Approach
+08LY3CZ	1	Occlusion of Left Lacrimal Duct with Extraluminal Device, Percutaneous Approach
+08LY3DZ	1	Occlusion of Left Lacrimal Duct with Intraluminal Device, Percutaneous Approach
+08LY3ZZ	1	Occlusion of Left Lacrimal Duct, Percutaneous Approach
+08LY7DZ	1	Occlusion of Left Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening
+08LY7ZZ	1	Occlusion of Left Lacrimal Duct, Via Natural or Artificial Opening
+08LY8DZ	1	Occlusion of Left Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+08LY8ZZ	1	Occlusion of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08M	0	Eye, Reattachment
+08MNXZZ	1	Reattachment of Right Upper Eyelid, External Approach
+08MPXZZ	1	Reattachment of Left Upper Eyelid, External Approach
+08MQXZZ	1	Reattachment of Right Lower Eyelid, External Approach
+08MRXZZ	1	Reattachment of Left Lower Eyelid, External Approach
+08N	0	Eye, Release
+08N0XZZ	1	Release Right Eye, External Approach
+08N1XZZ	1	Release Left Eye, External Approach
+08N23ZZ	1	Release Right Anterior Chamber, Percutaneous Approach
+08N33ZZ	1	Release Left Anterior Chamber, Percutaneous Approach
+08N43ZZ	1	Release Right Vitreous, Percutaneous Approach
+08N53ZZ	1	Release Left Vitreous, Percutaneous Approach
+08N6XZZ	1	Release Right Sclera, External Approach
+08N7XZZ	1	Release Left Sclera, External Approach
+08N8XZZ	1	Release Right Cornea, External Approach
+08N9XZZ	1	Release Left Cornea, External Approach
+08NA0ZZ	1	Release Right Choroid, Open Approach
+08NA3ZZ	1	Release Right Choroid, Percutaneous Approach
+08NB0ZZ	1	Release Left Choroid, Open Approach
+08NB3ZZ	1	Release Left Choroid, Percutaneous Approach
+08NC3ZZ	1	Release Right Iris, Percutaneous Approach
+08ND3ZZ	1	Release Left Iris, Percutaneous Approach
+08NE3ZZ	1	Release Right Retina, Percutaneous Approach
+08NF3ZZ	1	Release Left Retina, Percutaneous Approach
+08NG3ZZ	1	Release Right Retinal Vessel, Percutaneous Approach
+08NH3ZZ	1	Release Left Retinal Vessel, Percutaneous Approach
+08NJ3ZZ	1	Release Right Lens, Percutaneous Approach
+08NK3ZZ	1	Release Left Lens, Percutaneous Approach
+08NL0ZZ	1	Release Right Extraocular Muscle, Open Approach
+08NL3ZZ	1	Release Right Extraocular Muscle, Percutaneous Approach
+08NM0ZZ	1	Release Left Extraocular Muscle, Open Approach
+08NM3ZZ	1	Release Left Extraocular Muscle, Percutaneous Approach
+08NN0ZZ	1	Release Right Upper Eyelid, Open Approach
+08NN3ZZ	1	Release Right Upper Eyelid, Percutaneous Approach
+08NNXZZ	1	Release Right Upper Eyelid, External Approach
+08NP0ZZ	1	Release Left Upper Eyelid, Open Approach
+08NP3ZZ	1	Release Left Upper Eyelid, Percutaneous Approach
+08NPXZZ	1	Release Left Upper Eyelid, External Approach
+08NQ0ZZ	1	Release Right Lower Eyelid, Open Approach
+08NQ3ZZ	1	Release Right Lower Eyelid, Percutaneous Approach
+08NQXZZ	1	Release Right Lower Eyelid, External Approach
+08NR0ZZ	1	Release Left Lower Eyelid, Open Approach
+08NR3ZZ	1	Release Left Lower Eyelid, Percutaneous Approach
+08NRXZZ	1	Release Left Lower Eyelid, External Approach
+08NSXZZ	1	Release Right Conjunctiva, External Approach
+08NTXZZ	1	Release Left Conjunctiva, External Approach
+08NV0ZZ	1	Release Right Lacrimal Gland, Open Approach
+08NV3ZZ	1	Release Right Lacrimal Gland, Percutaneous Approach
+08NW0ZZ	1	Release Left Lacrimal Gland, Open Approach
+08NW3ZZ	1	Release Left Lacrimal Gland, Percutaneous Approach
+08NX0ZZ	1	Release Right Lacrimal Duct, Open Approach
+08NX3ZZ	1	Release Right Lacrimal Duct, Percutaneous Approach
+08NX7ZZ	1	Release Right Lacrimal Duct, Via Natural or Artificial Opening
+08NX8ZZ	1	Release Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08NY0ZZ	1	Release Left Lacrimal Duct, Open Approach
+08NY3ZZ	1	Release Left Lacrimal Duct, Percutaneous Approach
+08NY7ZZ	1	Release Left Lacrimal Duct, Via Natural or Artificial Opening
+08NY8ZZ	1	Release Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08P	0	Eye, Removal
+08P000Z	1	Removal of Drainage Device from Right Eye, Open Approach
+08P001Z	1	Removal of Radioactive Element from Right Eye, Open Approach
+08P003Z	1	Removal of Infusion Device from Right Eye, Open Approach
+08P007Z	1	Removal of Autologous Tissue Substitute from Right Eye, Open Approach
+08P00CZ	1	Removal of Extraluminal Device from Right Eye, Open Approach
+08P00DZ	1	Removal of Intraluminal Device from Right Eye, Open Approach
+08P00JZ	1	Removal of Synthetic Substitute from Right Eye, Open Approach
+08P00KZ	1	Removal of Nonautologous Tissue Substitute from Right Eye, Open Approach
+08P00YZ	1	Removal of Other Device from Right Eye, Open Approach
+08P030Z	1	Removal of Drainage Device from Right Eye, Percutaneous Approach
+08P031Z	1	Removal of Radioactive Element from Right Eye, Percutaneous Approach
+08P033Z	1	Removal of Infusion Device from Right Eye, Percutaneous Approach
+08P037Z	1	Removal of Autologous Tissue Substitute from Right Eye, Percutaneous Approach
+08P03CZ	1	Removal of Extraluminal Device from Right Eye, Percutaneous Approach
+08P03DZ	1	Removal of Intraluminal Device from Right Eye, Percutaneous Approach
+08P03JZ	1	Removal of Synthetic Substitute from Right Eye, Percutaneous Approach
+08P03KZ	1	Removal of Nonautologous Tissue Substitute from Right Eye, Percutaneous Approach
+08P03YZ	1	Removal of Other Device from Right Eye, Percutaneous Approach
+08P070Z	1	Removal of Drainage Device from Right Eye, Via Natural or Artificial Opening
+08P071Z	1	Removal of Radioactive Element from Right Eye, Via Natural or Artificial Opening
+08P073Z	1	Removal of Infusion Device from Right Eye, Via Natural or Artificial Opening
+08P077Z	1	Removal of Autologous Tissue Substitute from Right Eye, Via Natural or Artificial Opening
+08P07CZ	1	Removal of Extraluminal Device from Right Eye, Via Natural or Artificial Opening
+08P07DZ	1	Removal of Intraluminal Device from Right Eye, Via Natural or Artificial Opening
+08P07JZ	1	Removal of Synthetic Substitute from Right Eye, Via Natural or Artificial Opening
+08P07KZ	1	Removal of Nonautologous Tissue Substitute from Right Eye, Via Natural or Artificial Opening
+08P07YZ	1	Removal of Other Device from Right Eye, Via Natural or Artificial Opening
+08P080Z	1	Removal of Drainage Device from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P081Z	1	Removal of Radioactive Element from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P083Z	1	Removal of Infusion Device from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P087Z	1	Removal of Autologous Tissue Substitute from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P08CZ	1	Removal of Extraluminal Device from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P08DZ	1	Removal of Intraluminal Device from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P08JZ	1	Removal of Synthetic Substitute from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P08KZ	1	Removal of Nonautologous Tissue Substitute from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P08YZ	1	Removal of Other Device from Right Eye, Via Natural or Artificial Opening Endoscopic
+08P0X0Z	1	Removal of Drainage Device from Right Eye, External Approach
+08P0X1Z	1	Removal of Radioactive Element from Right Eye, External Approach
+08P0X3Z	1	Removal of Infusion Device from Right Eye, External Approach
+08P0X7Z	1	Removal of Autologous Tissue Substitute from Right Eye, External Approach
+08P0XCZ	1	Removal of Extraluminal Device from Right Eye, External Approach
+08P0XDZ	1	Removal of Intraluminal Device from Right Eye, External Approach
+08P0XJZ	1	Removal of Synthetic Substitute from Right Eye, External Approach
+08P0XKZ	1	Removal of Nonautologous Tissue Substitute from Right Eye, External Approach
+08P100Z	1	Removal of Drainage Device from Left Eye, Open Approach
+08P101Z	1	Removal of Radioactive Element from Left Eye, Open Approach
+08P103Z	1	Removal of Infusion Device from Left Eye, Open Approach
+08P107Z	1	Removal of Autologous Tissue Substitute from Left Eye, Open Approach
+08P10CZ	1	Removal of Extraluminal Device from Left Eye, Open Approach
+08P10DZ	1	Removal of Intraluminal Device from Left Eye, Open Approach
+08P10JZ	1	Removal of Synthetic Substitute from Left Eye, Open Approach
+08P10KZ	1	Removal of Nonautologous Tissue Substitute from Left Eye, Open Approach
+08P10YZ	1	Removal of Other Device from Left Eye, Open Approach
+08P130Z	1	Removal of Drainage Device from Left Eye, Percutaneous Approach
+08P131Z	1	Removal of Radioactive Element from Left Eye, Percutaneous Approach
+08P133Z	1	Removal of Infusion Device from Left Eye, Percutaneous Approach
+08P137Z	1	Removal of Autologous Tissue Substitute from Left Eye, Percutaneous Approach
+08P13CZ	1	Removal of Extraluminal Device from Left Eye, Percutaneous Approach
+08P13DZ	1	Removal of Intraluminal Device from Left Eye, Percutaneous Approach
+08P13JZ	1	Removal of Synthetic Substitute from Left Eye, Percutaneous Approach
+08P13KZ	1	Removal of Nonautologous Tissue Substitute from Left Eye, Percutaneous Approach
+08P13YZ	1	Removal of Other Device from Left Eye, Percutaneous Approach
+08P170Z	1	Removal of Drainage Device from Left Eye, Via Natural or Artificial Opening
+08P171Z	1	Removal of Radioactive Element from Left Eye, Via Natural or Artificial Opening
+08P173Z	1	Removal of Infusion Device from Left Eye, Via Natural or Artificial Opening
+08P177Z	1	Removal of Autologous Tissue Substitute from Left Eye, Via Natural or Artificial Opening
+08P17CZ	1	Removal of Extraluminal Device from Left Eye, Via Natural or Artificial Opening
+08P17DZ	1	Removal of Intraluminal Device from Left Eye, Via Natural or Artificial Opening
+08P17JZ	1	Removal of Synthetic Substitute from Left Eye, Via Natural or Artificial Opening
+08P17KZ	1	Removal of Nonautologous Tissue Substitute from Left Eye, Via Natural or Artificial Opening
+08P17YZ	1	Removal of Other Device from Left Eye, Via Natural or Artificial Opening
+08P180Z	1	Removal of Drainage Device from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P181Z	1	Removal of Radioactive Element from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P183Z	1	Removal of Infusion Device from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P187Z	1	Removal of Autologous Tissue Substitute from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P18CZ	1	Removal of Extraluminal Device from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P18DZ	1	Removal of Intraluminal Device from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P18JZ	1	Removal of Synthetic Substitute from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P18KZ	1	Removal of Nonautologous Tissue Substitute from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P18YZ	1	Removal of Other Device from Left Eye, Via Natural or Artificial Opening Endoscopic
+08P1X0Z	1	Removal of Drainage Device from Left Eye, External Approach
+08P1X1Z	1	Removal of Radioactive Element from Left Eye, External Approach
+08P1X3Z	1	Removal of Infusion Device from Left Eye, External Approach
+08P1X7Z	1	Removal of Autologous Tissue Substitute from Left Eye, External Approach
+08P1XCZ	1	Removal of Extraluminal Device from Left Eye, External Approach
+08P1XDZ	1	Removal of Intraluminal Device from Left Eye, External Approach
+08P1XJZ	1	Removal of Synthetic Substitute from Left Eye, External Approach
+08P1XKZ	1	Removal of Nonautologous Tissue Substitute from Left Eye, External Approach
+08PJ3JZ	1	Removal of Synthetic Substitute from Right Lens, Percutaneous Approach
+08PJ3YZ	1	Removal of Other Device from Right Lens, Percutaneous Approach
+08PK3JZ	1	Removal of Synthetic Substitute from Left Lens, Percutaneous Approach
+08PK3YZ	1	Removal of Other Device from Left Lens, Percutaneous Approach
+08PL00Z	1	Removal of Drainage Device from Right Extraocular Muscle, Open Approach
+08PL07Z	1	Removal of Autologous Tissue Substitute from Right Extraocular Muscle, Open Approach
+08PL0JZ	1	Removal of Synthetic Substitute from Right Extraocular Muscle, Open Approach
+08PL0KZ	1	Removal of Nonautologous Tissue Substitute from Right Extraocular Muscle, Open Approach
+08PL0YZ	1	Removal of Other Device from Right Extraocular Muscle, Open Approach
+08PL30Z	1	Removal of Drainage Device from Right Extraocular Muscle, Percutaneous Approach
+08PL37Z	1	Removal of Autologous Tissue Substitute from Right Extraocular Muscle, Percutaneous Approach
+08PL3JZ	1	Removal of Synthetic Substitute from Right Extraocular Muscle, Percutaneous Approach
+08PL3KZ	1	Removal of Nonautologous Tissue Substitute from Right Extraocular Muscle, Percutaneous Approach
+08PL3YZ	1	Removal of Other Device from Right Extraocular Muscle, Percutaneous Approach
+08PM00Z	1	Removal of Drainage Device from Left Extraocular Muscle, Open Approach
+08PM07Z	1	Removal of Autologous Tissue Substitute from Left Extraocular Muscle, Open Approach
+08PM0JZ	1	Removal of Synthetic Substitute from Left Extraocular Muscle, Open Approach
+08PM0KZ	1	Removal of Nonautologous Tissue Substitute from Left Extraocular Muscle, Open Approach
+08PM0YZ	1	Removal of Other Device from Left Extraocular Muscle, Open Approach
+08PM30Z	1	Removal of Drainage Device from Left Extraocular Muscle, Percutaneous Approach
+08PM37Z	1	Removal of Autologous Tissue Substitute from Left Extraocular Muscle, Percutaneous Approach
+08PM3JZ	1	Removal of Synthetic Substitute from Left Extraocular Muscle, Percutaneous Approach
+08PM3KZ	1	Removal of Nonautologous Tissue Substitute from Left Extraocular Muscle, Percutaneous Approach
+08PM3YZ	1	Removal of Other Device from Left Extraocular Muscle, Percutaneous Approach
+08Q	0	Eye, Repair
+08Q0XZZ	1	Repair Right Eye, External Approach
+08Q1XZZ	1	Repair Left Eye, External Approach
+08Q23ZZ	1	Repair Right Anterior Chamber, Percutaneous Approach
+08Q33ZZ	1	Repair Left Anterior Chamber, Percutaneous Approach
+08Q43ZZ	1	Repair Right Vitreous, Percutaneous Approach
+08Q53ZZ	1	Repair Left Vitreous, Percutaneous Approach
+08Q6XZZ	1	Repair Right Sclera, External Approach
+08Q7XZZ	1	Repair Left Sclera, External Approach
+08Q8XZZ	1	Repair Right Cornea, External Approach
+08Q9XZZ	1	Repair Left Cornea, External Approach
+08QA0ZZ	1	Repair Right Choroid, Open Approach
+08QA3ZZ	1	Repair Right Choroid, Percutaneous Approach
+08QB0ZZ	1	Repair Left Choroid, Open Approach
+08QB3ZZ	1	Repair Left Choroid, Percutaneous Approach
+08QC3ZZ	1	Repair Right Iris, Percutaneous Approach
+08QD3ZZ	1	Repair Left Iris, Percutaneous Approach
+08QE3ZZ	1	Repair Right Retina, Percutaneous Approach
+08QF3ZZ	1	Repair Left Retina, Percutaneous Approach
+08QG3ZZ	1	Repair Right Retinal Vessel, Percutaneous Approach
+08QH3ZZ	1	Repair Left Retinal Vessel, Percutaneous Approach
+08QJ3ZZ	1	Repair Right Lens, Percutaneous Approach
+08QK3ZZ	1	Repair Left Lens, Percutaneous Approach
+08QL0ZZ	1	Repair Right Extraocular Muscle, Open Approach
+08QL3ZZ	1	Repair Right Extraocular Muscle, Percutaneous Approach
+08QM0ZZ	1	Repair Left Extraocular Muscle, Open Approach
+08QM3ZZ	1	Repair Left Extraocular Muscle, Percutaneous Approach
+08QN0ZZ	1	Repair Right Upper Eyelid, Open Approach
+08QN3ZZ	1	Repair Right Upper Eyelid, Percutaneous Approach
+08QNXZZ	1	Repair Right Upper Eyelid, External Approach
+08QP0ZZ	1	Repair Left Upper Eyelid, Open Approach
+08QP3ZZ	1	Repair Left Upper Eyelid, Percutaneous Approach
+08QPXZZ	1	Repair Left Upper Eyelid, External Approach
+08QQ0ZZ	1	Repair Right Lower Eyelid, Open Approach
+08QQ3ZZ	1	Repair Right Lower Eyelid, Percutaneous Approach
+08QQXZZ	1	Repair Right Lower Eyelid, External Approach
+08QR0ZZ	1	Repair Left Lower Eyelid, Open Approach
+08QR3ZZ	1	Repair Left Lower Eyelid, Percutaneous Approach
+08QRXZZ	1	Repair Left Lower Eyelid, External Approach
+08QSXZZ	1	Repair Right Conjunctiva, External Approach
+08QTXZZ	1	Repair Left Conjunctiva, External Approach
+08QV0ZZ	1	Repair Right Lacrimal Gland, Open Approach
+08QV3ZZ	1	Repair Right Lacrimal Gland, Percutaneous Approach
+08QW0ZZ	1	Repair Left Lacrimal Gland, Open Approach
+08QW3ZZ	1	Repair Left Lacrimal Gland, Percutaneous Approach
+08QX0ZZ	1	Repair Right Lacrimal Duct, Open Approach
+08QX3ZZ	1	Repair Right Lacrimal Duct, Percutaneous Approach
+08QX7ZZ	1	Repair Right Lacrimal Duct, Via Natural or Artificial Opening
+08QX8ZZ	1	Repair Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08QY0ZZ	1	Repair Left Lacrimal Duct, Open Approach
+08QY3ZZ	1	Repair Left Lacrimal Duct, Percutaneous Approach
+08QY7ZZ	1	Repair Left Lacrimal Duct, Via Natural or Artificial Opening
+08QY8ZZ	1	Repair Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08R	0	Eye, Replacement
+08R007Z	1	Replacement of Right Eye with Autologous Tissue Substitute, Open Approach
+08R00JZ	1	Replacement of Right Eye with Synthetic Substitute, Open Approach
+08R00KZ	1	Replacement of Right Eye with Nonautologous Tissue Substitute, Open Approach
+08R037Z	1	Replacement of Right Eye with Autologous Tissue Substitute, Percutaneous Approach
+08R03JZ	1	Replacement of Right Eye with Synthetic Substitute, Percutaneous Approach
+08R03KZ	1	Replacement of Right Eye with Nonautologous Tissue Substitute, Percutaneous Approach
+08R107Z	1	Replacement of Left Eye with Autologous Tissue Substitute, Open Approach
+08R10JZ	1	Replacement of Left Eye with Synthetic Substitute, Open Approach
+08R10KZ	1	Replacement of Left Eye with Nonautologous Tissue Substitute, Open Approach
+08R137Z	1	Replacement of Left Eye with Autologous Tissue Substitute, Percutaneous Approach
+08R13JZ	1	Replacement of Left Eye with Synthetic Substitute, Percutaneous Approach
+08R13KZ	1	Replacement of Left Eye with Nonautologous Tissue Substitute, Percutaneous Approach
+08R437Z	1	Replacement of Right Vitreous with Autologous Tissue Substitute, Percutaneous Approach
+08R43JZ	1	Replacement of Right Vitreous with Synthetic Substitute, Percutaneous Approach
+08R43KZ	1	Replacement of Right Vitreous with Nonautologous Tissue Substitute, Percutaneous Approach
+08R537Z	1	Replacement of Left Vitreous with Autologous Tissue Substitute, Percutaneous Approach
+08R53JZ	1	Replacement of Left Vitreous with Synthetic Substitute, Percutaneous Approach
+08R53KZ	1	Replacement of Left Vitreous with Nonautologous Tissue Substitute, Percutaneous Approach
+08R6X7Z	1	Replacement of Right Sclera with Autologous Tissue Substitute, External Approach
+08R6XJZ	1	Replacement of Right Sclera with Synthetic Substitute, External Approach
+08R6XKZ	1	Replacement of Right Sclera with Nonautologous Tissue Substitute, External Approach
+08R7X7Z	1	Replacement of Left Sclera with Autologous Tissue Substitute, External Approach
+08R7XJZ	1	Replacement of Left Sclera with Synthetic Substitute, External Approach
+08R7XKZ	1	Replacement of Left Sclera with Nonautologous Tissue Substitute, External Approach
+08R837Z	1	Replacement of Right Cornea with Autologous Tissue Substitute, Percutaneous Approach
+08R83JZ	1	Replacement of Right Cornea with Synthetic Substitute, Percutaneous Approach
+08R83KZ	1	Replacement of Right Cornea with Nonautologous Tissue Substitute, Percutaneous Approach
+08R8X7Z	1	Replacement of Right Cornea with Autologous Tissue Substitute, External Approach
+08R8XJZ	1	Replacement of Right Cornea with Synthetic Substitute, External Approach
+08R8XKZ	1	Replacement of Right Cornea with Nonautologous Tissue Substitute, External Approach
+08R937Z	1	Replacement of Left Cornea with Autologous Tissue Substitute, Percutaneous Approach
+08R93JZ	1	Replacement of Left Cornea with Synthetic Substitute, Percutaneous Approach
+08R93KZ	1	Replacement of Left Cornea with Nonautologous Tissue Substitute, Percutaneous Approach
+08R9X7Z	1	Replacement of Left Cornea with Autologous Tissue Substitute, External Approach
+08R9XJZ	1	Replacement of Left Cornea with Synthetic Substitute, External Approach
+08R9XKZ	1	Replacement of Left Cornea with Nonautologous Tissue Substitute, External Approach
+08RA07Z	1	Replacement of Right Choroid with Autologous Tissue Substitute, Open Approach
+08RA0JZ	1	Replacement of Right Choroid with Synthetic Substitute, Open Approach
+08RA0KZ	1	Replacement of Right Choroid with Nonautologous Tissue Substitute, Open Approach
+08RA37Z	1	Replacement of Right Choroid with Autologous Tissue Substitute, Percutaneous Approach
+08RA3JZ	1	Replacement of Right Choroid with Synthetic Substitute, Percutaneous Approach
+08RA3KZ	1	Replacement of Right Choroid with Nonautologous Tissue Substitute, Percutaneous Approach
+08RB07Z	1	Replacement of Left Choroid with Autologous Tissue Substitute, Open Approach
+08RB0JZ	1	Replacement of Left Choroid with Synthetic Substitute, Open Approach
+08RB0KZ	1	Replacement of Left Choroid with Nonautologous Tissue Substitute, Open Approach
+08RB37Z	1	Replacement of Left Choroid with Autologous Tissue Substitute, Percutaneous Approach
+08RB3JZ	1	Replacement of Left Choroid with Synthetic Substitute, Percutaneous Approach
+08RB3KZ	1	Replacement of Left Choroid with Nonautologous Tissue Substitute, Percutaneous Approach
+08RC37Z	1	Replacement of Right Iris with Autologous Tissue Substitute, Percutaneous Approach
+08RC3JZ	1	Replacement of Right Iris with Synthetic Substitute, Percutaneous Approach
+08RC3KZ	1	Replacement of Right Iris with Nonautologous Tissue Substitute, Percutaneous Approach
+08RD37Z	1	Replacement of Left Iris with Autologous Tissue Substitute, Percutaneous Approach
+08RD3JZ	1	Replacement of Left Iris with Synthetic Substitute, Percutaneous Approach
+08RD3KZ	1	Replacement of Left Iris with Nonautologous Tissue Substitute, Percutaneous Approach
+08RG37Z	1	Replacement of Right Retinal Vessel with Autologous Tissue Substitute, Percutaneous Approach
+08RG3JZ	1	Replacement of Right Retinal Vessel with Synthetic Substitute, Percutaneous Approach
+08RG3KZ	1	Replacement of Right Retinal Vessel with Nonautologous Tissue Substitute, Percutaneous Approach
+08RH37Z	1	Replacement of Left Retinal Vessel with Autologous Tissue Substitute, Percutaneous Approach
+08RH3JZ	1	Replacement of Left Retinal Vessel with Synthetic Substitute, Percutaneous Approach
+08RH3KZ	1	Replacement of Left Retinal Vessel with Nonautologous Tissue Substitute, Percutaneous Approach
+08RJ30Z	1	Replacement of Right Lens with Intraocular Telescope, Percutaneous Approach
+08RJ37Z	1	Replacement of Right Lens with Autologous Tissue Substitute, Percutaneous Approach
+08RJ3JZ	1	Replacement of Right Lens with Synthetic Substitute, Percutaneous Approach
+08RJ3KZ	1	Replacement of Right Lens with Nonautologous Tissue Substitute, Percutaneous Approach
+08RK30Z	1	Replacement of Left Lens with Intraocular Telescope, Percutaneous Approach
+08RK37Z	1	Replacement of Left Lens with Autologous Tissue Substitute, Percutaneous Approach
+08RK3JZ	1	Replacement of Left Lens with Synthetic Substitute, Percutaneous Approach
+08RK3KZ	1	Replacement of Left Lens with Nonautologous Tissue Substitute, Percutaneous Approach
+08RN07Z	1	Replacement of Right Upper Eyelid with Autologous Tissue Substitute, Open Approach
+08RN0JZ	1	Replacement of Right Upper Eyelid with Synthetic Substitute, Open Approach
+08RN0KZ	1	Replacement of Right Upper Eyelid with Nonautologous Tissue Substitute, Open Approach
+08RN37Z	1	Replacement of Right Upper Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+08RN3JZ	1	Replacement of Right Upper Eyelid with Synthetic Substitute, Percutaneous Approach
+08RN3KZ	1	Replacement of Right Upper Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+08RNX7Z	1	Replacement of Right Upper Eyelid with Autologous Tissue Substitute, External Approach
+08RNXJZ	1	Replacement of Right Upper Eyelid with Synthetic Substitute, External Approach
+08RNXKZ	1	Replacement of Right Upper Eyelid with Nonautologous Tissue Substitute, External Approach
+08RP07Z	1	Replacement of Left Upper Eyelid with Autologous Tissue Substitute, Open Approach
+08RP0JZ	1	Replacement of Left Upper Eyelid with Synthetic Substitute, Open Approach
+08RP0KZ	1	Replacement of Left Upper Eyelid with Nonautologous Tissue Substitute, Open Approach
+08RP37Z	1	Replacement of Left Upper Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+08RP3JZ	1	Replacement of Left Upper Eyelid with Synthetic Substitute, Percutaneous Approach
+08RP3KZ	1	Replacement of Left Upper Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+08RPX7Z	1	Replacement of Left Upper Eyelid with Autologous Tissue Substitute, External Approach
+08RPXJZ	1	Replacement of Left Upper Eyelid with Synthetic Substitute, External Approach
+08RPXKZ	1	Replacement of Left Upper Eyelid with Nonautologous Tissue Substitute, External Approach
+08RQ07Z	1	Replacement of Right Lower Eyelid with Autologous Tissue Substitute, Open Approach
+08RQ0JZ	1	Replacement of Right Lower Eyelid with Synthetic Substitute, Open Approach
+08RQ0KZ	1	Replacement of Right Lower Eyelid with Nonautologous Tissue Substitute, Open Approach
+08RQ37Z	1	Replacement of Right Lower Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+08RQ3JZ	1	Replacement of Right Lower Eyelid with Synthetic Substitute, Percutaneous Approach
+08RQ3KZ	1	Replacement of Right Lower Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+08RQX7Z	1	Replacement of Right Lower Eyelid with Autologous Tissue Substitute, External Approach
+08RQXJZ	1	Replacement of Right Lower Eyelid with Synthetic Substitute, External Approach
+08RQXKZ	1	Replacement of Right Lower Eyelid with Nonautologous Tissue Substitute, External Approach
+08RR07Z	1	Replacement of Left Lower Eyelid with Autologous Tissue Substitute, Open Approach
+08RR0JZ	1	Replacement of Left Lower Eyelid with Synthetic Substitute, Open Approach
+08RR0KZ	1	Replacement of Left Lower Eyelid with Nonautologous Tissue Substitute, Open Approach
+08RR37Z	1	Replacement of Left Lower Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+08RR3JZ	1	Replacement of Left Lower Eyelid with Synthetic Substitute, Percutaneous Approach
+08RR3KZ	1	Replacement of Left Lower Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+08RRX7Z	1	Replacement of Left Lower Eyelid with Autologous Tissue Substitute, External Approach
+08RRXJZ	1	Replacement of Left Lower Eyelid with Synthetic Substitute, External Approach
+08RRXKZ	1	Replacement of Left Lower Eyelid with Nonautologous Tissue Substitute, External Approach
+08RSX7Z	1	Replacement of Right Conjunctiva with Autologous Tissue Substitute, External Approach
+08RSXJZ	1	Replacement of Right Conjunctiva with Synthetic Substitute, External Approach
+08RSXKZ	1	Replacement of Right Conjunctiva with Nonautologous Tissue Substitute, External Approach
+08RTX7Z	1	Replacement of Left Conjunctiva with Autologous Tissue Substitute, External Approach
+08RTXJZ	1	Replacement of Left Conjunctiva with Synthetic Substitute, External Approach
+08RTXKZ	1	Replacement of Left Conjunctiva with Nonautologous Tissue Substitute, External Approach
+08RX07Z	1	Replacement of Right Lacrimal Duct with Autologous Tissue Substitute, Open Approach
+08RX0JZ	1	Replacement of Right Lacrimal Duct with Synthetic Substitute, Open Approach
+08RX0KZ	1	Replacement of Right Lacrimal Duct with Nonautologous Tissue Substitute, Open Approach
+08RX37Z	1	Replacement of Right Lacrimal Duct with Autologous Tissue Substitute, Percutaneous Approach
+08RX3JZ	1	Replacement of Right Lacrimal Duct with Synthetic Substitute, Percutaneous Approach
+08RX3KZ	1	Replacement of Right Lacrimal Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+08RX77Z	1	Replacement of Right Lacrimal Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening
+08RX7JZ	1	Replacement of Right Lacrimal Duct with Synthetic Substitute, Via Natural or Artificial Opening
+08RX7KZ	1	Replacement of Right Lacrimal Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+08RX87Z	1	Replacement of Right Lacrimal Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+08RX8JZ	1	Replacement of Right Lacrimal Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+08RX8KZ	1	Replacement of Right Lacrimal Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+08RY07Z	1	Replacement of Left Lacrimal Duct with Autologous Tissue Substitute, Open Approach
+08RY0JZ	1	Replacement of Left Lacrimal Duct with Synthetic Substitute, Open Approach
+08RY0KZ	1	Replacement of Left Lacrimal Duct with Nonautologous Tissue Substitute, Open Approach
+08RY37Z	1	Replacement of Left Lacrimal Duct with Autologous Tissue Substitute, Percutaneous Approach
+08RY3JZ	1	Replacement of Left Lacrimal Duct with Synthetic Substitute, Percutaneous Approach
+08RY3KZ	1	Replacement of Left Lacrimal Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+08RY77Z	1	Replacement of Left Lacrimal Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening
+08RY7JZ	1	Replacement of Left Lacrimal Duct with Synthetic Substitute, Via Natural or Artificial Opening
+08RY7KZ	1	Replacement of Left Lacrimal Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+08RY87Z	1	Replacement of Left Lacrimal Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+08RY8JZ	1	Replacement of Left Lacrimal Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+08RY8KZ	1	Replacement of Left Lacrimal Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+08S	0	Eye, Reposition
+08SC3ZZ	1	Reposition Right Iris, Percutaneous Approach
+08SD3ZZ	1	Reposition Left Iris, Percutaneous Approach
+08SG3ZZ	1	Reposition Right Retinal Vessel, Percutaneous Approach
+08SH3ZZ	1	Reposition Left Retinal Vessel, Percutaneous Approach
+08SJ3ZZ	1	Reposition Right Lens, Percutaneous Approach
+08SK3ZZ	1	Reposition Left Lens, Percutaneous Approach
+08SL0ZZ	1	Reposition Right Extraocular Muscle, Open Approach
+08SL3ZZ	1	Reposition Right Extraocular Muscle, Percutaneous Approach
+08SM0ZZ	1	Reposition Left Extraocular Muscle, Open Approach
+08SM3ZZ	1	Reposition Left Extraocular Muscle, Percutaneous Approach
+08SN0ZZ	1	Reposition Right Upper Eyelid, Open Approach
+08SN3ZZ	1	Reposition Right Upper Eyelid, Percutaneous Approach
+08SNXZZ	1	Reposition Right Upper Eyelid, External Approach
+08SP0ZZ	1	Reposition Left Upper Eyelid, Open Approach
+08SP3ZZ	1	Reposition Left Upper Eyelid, Percutaneous Approach
+08SPXZZ	1	Reposition Left Upper Eyelid, External Approach
+08SQ0ZZ	1	Reposition Right Lower Eyelid, Open Approach
+08SQ3ZZ	1	Reposition Right Lower Eyelid, Percutaneous Approach
+08SQXZZ	1	Reposition Right Lower Eyelid, External Approach
+08SR0ZZ	1	Reposition Left Lower Eyelid, Open Approach
+08SR3ZZ	1	Reposition Left Lower Eyelid, Percutaneous Approach
+08SRXZZ	1	Reposition Left Lower Eyelid, External Approach
+08SV0ZZ	1	Reposition Right Lacrimal Gland, Open Approach
+08SV3ZZ	1	Reposition Right Lacrimal Gland, Percutaneous Approach
+08SW0ZZ	1	Reposition Left Lacrimal Gland, Open Approach
+08SW3ZZ	1	Reposition Left Lacrimal Gland, Percutaneous Approach
+08SX0ZZ	1	Reposition Right Lacrimal Duct, Open Approach
+08SX3ZZ	1	Reposition Right Lacrimal Duct, Percutaneous Approach
+08SX7ZZ	1	Reposition Right Lacrimal Duct, Via Natural or Artificial Opening
+08SX8ZZ	1	Reposition Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08SY0ZZ	1	Reposition Left Lacrimal Duct, Open Approach
+08SY3ZZ	1	Reposition Left Lacrimal Duct, Percutaneous Approach
+08SY7ZZ	1	Reposition Left Lacrimal Duct, Via Natural or Artificial Opening
+08SY8ZZ	1	Reposition Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08T	0	Eye, Resection
+08T0XZZ	1	Resection of Right Eye, External Approach
+08T1XZZ	1	Resection of Left Eye, External Approach
+08T43ZZ	1	Resection of Right Vitreous, Percutaneous Approach
+08T53ZZ	1	Resection of Left Vitreous, Percutaneous Approach
+08T8XZZ	1	Resection of Right Cornea, External Approach
+08T9XZZ	1	Resection of Left Cornea, External Approach
+08TC3ZZ	1	Resection of Right Iris, Percutaneous Approach
+08TD3ZZ	1	Resection of Left Iris, Percutaneous Approach
+08TJ3ZZ	1	Resection of Right Lens, Percutaneous Approach
+08TK3ZZ	1	Resection of Left Lens, Percutaneous Approach
+08TL0ZZ	1	Resection of Right Extraocular Muscle, Open Approach
+08TL3ZZ	1	Resection of Right Extraocular Muscle, Percutaneous Approach
+08TM0ZZ	1	Resection of Left Extraocular Muscle, Open Approach
+08TM3ZZ	1	Resection of Left Extraocular Muscle, Percutaneous Approach
+08TN0ZZ	1	Resection of Right Upper Eyelid, Open Approach
+08TNXZZ	1	Resection of Right Upper Eyelid, External Approach
+08TP0ZZ	1	Resection of Left Upper Eyelid, Open Approach
+08TPXZZ	1	Resection of Left Upper Eyelid, External Approach
+08TQ0ZZ	1	Resection of Right Lower Eyelid, Open Approach
+08TQXZZ	1	Resection of Right Lower Eyelid, External Approach
+08TR0ZZ	1	Resection of Left Lower Eyelid, Open Approach
+08TRXZZ	1	Resection of Left Lower Eyelid, External Approach
+08TV0ZZ	1	Resection of Right Lacrimal Gland, Open Approach
+08TV3ZZ	1	Resection of Right Lacrimal Gland, Percutaneous Approach
+08TW0ZZ	1	Resection of Left Lacrimal Gland, Open Approach
+08TW3ZZ	1	Resection of Left Lacrimal Gland, Percutaneous Approach
+08TX0ZZ	1	Resection of Right Lacrimal Duct, Open Approach
+08TX3ZZ	1	Resection of Right Lacrimal Duct, Percutaneous Approach
+08TX7ZZ	1	Resection of Right Lacrimal Duct, Via Natural or Artificial Opening
+08TX8ZZ	1	Resection of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08TY0ZZ	1	Resection of Left Lacrimal Duct, Open Approach
+08TY3ZZ	1	Resection of Left Lacrimal Duct, Percutaneous Approach
+08TY7ZZ	1	Resection of Left Lacrimal Duct, Via Natural or Artificial Opening
+08TY8ZZ	1	Resection of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08U	0	Eye, Supplement
+08U007Z	1	Supplement of Right Eye with Autologous Tissue Substitute, Open Approach
+08U00JZ	1	Supplement of Right Eye with Synthetic Substitute, Open Approach
+08U00KZ	1	Supplement of Right Eye with Nonautologous Tissue Substitute, Open Approach
+08U037Z	1	Supplement of Right Eye with Autologous Tissue Substitute, Percutaneous Approach
+08U03JZ	1	Supplement of Right Eye with Synthetic Substitute, Percutaneous Approach
+08U03KZ	1	Supplement of Right Eye with Nonautologous Tissue Substitute, Percutaneous Approach
+08U107Z	1	Supplement of Left Eye with Autologous Tissue Substitute, Open Approach
+08U10JZ	1	Supplement of Left Eye with Synthetic Substitute, Open Approach
+08U10KZ	1	Supplement of Left Eye with Nonautologous Tissue Substitute, Open Approach
+08U137Z	1	Supplement of Left Eye with Autologous Tissue Substitute, Percutaneous Approach
+08U13JZ	1	Supplement of Left Eye with Synthetic Substitute, Percutaneous Approach
+08U13KZ	1	Supplement of Left Eye with Nonautologous Tissue Substitute, Percutaneous Approach
+08U807Z	1	Supplement Right Cornea with Autologous Tissue Substitute, Open Approach
+08U80JZ	1	Supplement Right Cornea with Synthetic Substitute, Open Approach
+08U80KZ	1	Supplement Right Cornea with Nonautologous Tissue Substitute, Open Approach
+08U837Z	1	Supplement Right Cornea with Autologous Tissue Substitute, Percutaneous Approach
+08U83JZ	1	Supplement Right Cornea with Synthetic Substitute, Percutaneous Approach
+08U83KZ	1	Supplement Right Cornea with Nonautologous Tissue Substitute, Percutaneous Approach
+08U8X7Z	1	Supplement Right Cornea with Autologous Tissue Substitute, External Approach
+08U8XJZ	1	Supplement Right Cornea with Synthetic Substitute, External Approach
+08U8XKZ	1	Supplement Right Cornea with Nonautologous Tissue Substitute, External Approach
+08U907Z	1	Supplement Left Cornea with Autologous Tissue Substitute, Open Approach
+08U90JZ	1	Supplement Left Cornea with Synthetic Substitute, Open Approach
+08U90KZ	1	Supplement Left Cornea with Nonautologous Tissue Substitute, Open Approach
+08U937Z	1	Supplement Left Cornea with Autologous Tissue Substitute, Percutaneous Approach
+08U93JZ	1	Supplement Left Cornea with Synthetic Substitute, Percutaneous Approach
+08U93KZ	1	Supplement Left Cornea with Nonautologous Tissue Substitute, Percutaneous Approach
+08U9X7Z	1	Supplement Left Cornea with Autologous Tissue Substitute, External Approach
+08U9XJZ	1	Supplement Left Cornea with Synthetic Substitute, External Approach
+08U9XKZ	1	Supplement Left Cornea with Nonautologous Tissue Substitute, External Approach
+08UC07Z	1	Supplement Right Iris with Autologous Tissue Substitute, Open Approach
+08UC0JZ	1	Supplement Right Iris with Synthetic Substitute, Open Approach
+08UC0KZ	1	Supplement Right Iris with Nonautologous Tissue Substitute, Open Approach
+08UC37Z	1	Supplement Right Iris with Autologous Tissue Substitute, Percutaneous Approach
+08UC3JZ	1	Supplement Right Iris with Synthetic Substitute, Percutaneous Approach
+08UC3KZ	1	Supplement Right Iris with Nonautologous Tissue Substitute, Percutaneous Approach
+08UD07Z	1	Supplement Left Iris with Autologous Tissue Substitute, Open Approach
+08UD0JZ	1	Supplement Left Iris with Synthetic Substitute, Open Approach
+08UD0KZ	1	Supplement Left Iris with Nonautologous Tissue Substitute, Open Approach
+08UD37Z	1	Supplement Left Iris with Autologous Tissue Substitute, Percutaneous Approach
+08UD3JZ	1	Supplement Left Iris with Synthetic Substitute, Percutaneous Approach
+08UD3KZ	1	Supplement Left Iris with Nonautologous Tissue Substitute, Percutaneous Approach
+08UE07Z	1	Supplement Right Retina with Autologous Tissue Substitute, Open Approach
+08UE0JZ	1	Supplement Right Retina with Synthetic Substitute, Open Approach
+08UE0KZ	1	Supplement Right Retina with Nonautologous Tissue Substitute, Open Approach
+08UE37Z	1	Supplement Right Retina with Autologous Tissue Substitute, Percutaneous Approach
+08UE3JZ	1	Supplement Right Retina with Synthetic Substitute, Percutaneous Approach
+08UE3KZ	1	Supplement Right Retina with Nonautologous Tissue Substitute, Percutaneous Approach
+08UF07Z	1	Supplement Left Retina with Autologous Tissue Substitute, Open Approach
+08UF0JZ	1	Supplement Left Retina with Synthetic Substitute, Open Approach
+08UF0KZ	1	Supplement Left Retina with Nonautologous Tissue Substitute, Open Approach
+08UF37Z	1	Supplement Left Retina with Autologous Tissue Substitute, Percutaneous Approach
+08UF3JZ	1	Supplement Left Retina with Synthetic Substitute, Percutaneous Approach
+08UF3KZ	1	Supplement Left Retina with Nonautologous Tissue Substitute, Percutaneous Approach
+08UG07Z	1	Supplement Right Retinal Vessel with Autologous Tissue Substitute, Open Approach
+08UG0JZ	1	Supplement Right Retinal Vessel with Synthetic Substitute, Open Approach
+08UG0KZ	1	Supplement Right Retinal Vessel with Nonautologous Tissue Substitute, Open Approach
+08UG37Z	1	Supplement Right Retinal Vessel with Autologous Tissue Substitute, Percutaneous Approach
+08UG3JZ	1	Supplement Right Retinal Vessel with Synthetic Substitute, Percutaneous Approach
+08UG3KZ	1	Supplement Right Retinal Vessel with Nonautologous Tissue Substitute, Percutaneous Approach
+08UH07Z	1	Supplement Left Retinal Vessel with Autologous Tissue Substitute, Open Approach
+08UH0JZ	1	Supplement Left Retinal Vessel with Synthetic Substitute, Open Approach
+08UH0KZ	1	Supplement Left Retinal Vessel with Nonautologous Tissue Substitute, Open Approach
+08UH37Z	1	Supplement Left Retinal Vessel with Autologous Tissue Substitute, Percutaneous Approach
+08UH3JZ	1	Supplement Left Retinal Vessel with Synthetic Substitute, Percutaneous Approach
+08UH3KZ	1	Supplement Left Retinal Vessel with Nonautologous Tissue Substitute, Percutaneous Approach
+08UL07Z	1	Supplement Right Extraocular Muscle with Autologous Tissue Substitute, Open Approach
+08UL0JZ	1	Supplement Right Extraocular Muscle with Synthetic Substitute, Open Approach
+08UL0KZ	1	Supplement Right Extraocular Muscle with Nonautologous Tissue Substitute, Open Approach
+08UL37Z	1	Supplement Right Extraocular Muscle with Autologous Tissue Substitute, Percutaneous Approach
+08UL3JZ	1	Supplement Right Extraocular Muscle with Synthetic Substitute, Percutaneous Approach
+08UL3KZ	1	Supplement Right Extraocular Muscle with Nonautologous Tissue Substitute, Percutaneous Approach
+08UM07Z	1	Supplement Left Extraocular Muscle with Autologous Tissue Substitute, Open Approach
+08UM0JZ	1	Supplement Left Extraocular Muscle with Synthetic Substitute, Open Approach
+08UM0KZ	1	Supplement Left Extraocular Muscle with Nonautologous Tissue Substitute, Open Approach
+08UM37Z	1	Supplement Left Extraocular Muscle with Autologous Tissue Substitute, Percutaneous Approach
+08UM3JZ	1	Supplement Left Extraocular Muscle with Synthetic Substitute, Percutaneous Approach
+08UM3KZ	1	Supplement Left Extraocular Muscle with Nonautologous Tissue Substitute, Percutaneous Approach
+08UN07Z	1	Supplement Right Upper Eyelid with Autologous Tissue Substitute, Open Approach
+08UN0JZ	1	Supplement Right Upper Eyelid with Synthetic Substitute, Open Approach
+08UN0KZ	1	Supplement Right Upper Eyelid with Nonautologous Tissue Substitute, Open Approach
+08UN37Z	1	Supplement Right Upper Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+08UN3JZ	1	Supplement Right Upper Eyelid with Synthetic Substitute, Percutaneous Approach
+08UN3KZ	1	Supplement Right Upper Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+08UNX7Z	1	Supplement Right Upper Eyelid with Autologous Tissue Substitute, External Approach
+08UNXJZ	1	Supplement Right Upper Eyelid with Synthetic Substitute, External Approach
+08UNXKZ	1	Supplement Right Upper Eyelid with Nonautologous Tissue Substitute, External Approach
+08UP07Z	1	Supplement Left Upper Eyelid with Autologous Tissue Substitute, Open Approach
+08UP0JZ	1	Supplement Left Upper Eyelid with Synthetic Substitute, Open Approach
+08UP0KZ	1	Supplement Left Upper Eyelid with Nonautologous Tissue Substitute, Open Approach
+08UP37Z	1	Supplement Left Upper Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+08UP3JZ	1	Supplement Left Upper Eyelid with Synthetic Substitute, Percutaneous Approach
+08UP3KZ	1	Supplement Left Upper Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+08UPX7Z	1	Supplement Left Upper Eyelid with Autologous Tissue Substitute, External Approach
+08UPXJZ	1	Supplement Left Upper Eyelid with Synthetic Substitute, External Approach
+08UPXKZ	1	Supplement Left Upper Eyelid with Nonautologous Tissue Substitute, External Approach
+08UQ07Z	1	Supplement Right Lower Eyelid with Autologous Tissue Substitute, Open Approach
+08UQ0JZ	1	Supplement Right Lower Eyelid with Synthetic Substitute, Open Approach
+08UQ0KZ	1	Supplement Right Lower Eyelid with Nonautologous Tissue Substitute, Open Approach
+08UQ37Z	1	Supplement Right Lower Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+08UQ3JZ	1	Supplement Right Lower Eyelid with Synthetic Substitute, Percutaneous Approach
+08UQ3KZ	1	Supplement Right Lower Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+08UQX7Z	1	Supplement Right Lower Eyelid with Autologous Tissue Substitute, External Approach
+08UQXJZ	1	Supplement Right Lower Eyelid with Synthetic Substitute, External Approach
+08UQXKZ	1	Supplement Right Lower Eyelid with Nonautologous Tissue Substitute, External Approach
+08UR07Z	1	Supplement Left Lower Eyelid with Autologous Tissue Substitute, Open Approach
+08UR0JZ	1	Supplement Left Lower Eyelid with Synthetic Substitute, Open Approach
+08UR0KZ	1	Supplement Left Lower Eyelid with Nonautologous Tissue Substitute, Open Approach
+08UR37Z	1	Supplement Left Lower Eyelid with Autologous Tissue Substitute, Percutaneous Approach
+08UR3JZ	1	Supplement Left Lower Eyelid with Synthetic Substitute, Percutaneous Approach
+08UR3KZ	1	Supplement Left Lower Eyelid with Nonautologous Tissue Substitute, Percutaneous Approach
+08URX7Z	1	Supplement Left Lower Eyelid with Autologous Tissue Substitute, External Approach
+08URXJZ	1	Supplement Left Lower Eyelid with Synthetic Substitute, External Approach
+08URXKZ	1	Supplement Left Lower Eyelid with Nonautologous Tissue Substitute, External Approach
+08UX07Z	1	Supplement Right Lacrimal Duct with Autologous Tissue Substitute, Open Approach
+08UX0JZ	1	Supplement Right Lacrimal Duct with Synthetic Substitute, Open Approach
+08UX0KZ	1	Supplement Right Lacrimal Duct with Nonautologous Tissue Substitute, Open Approach
+08UX37Z	1	Supplement Right Lacrimal Duct with Autologous Tissue Substitute, Percutaneous Approach
+08UX3JZ	1	Supplement Right Lacrimal Duct with Synthetic Substitute, Percutaneous Approach
+08UX3KZ	1	Supplement Right Lacrimal Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+08UX77Z	1	Supplement Right Lacrimal Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening
+08UX7JZ	1	Supplement Right Lacrimal Duct with Synthetic Substitute, Via Natural or Artificial Opening
+08UX7KZ	1	Supplement Right Lacrimal Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+08UX87Z	1	Supplement Right Lacrimal Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+08UX8JZ	1	Supplement Right Lacrimal Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+08UX8KZ	1	Supplement Right Lacrimal Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+08UY07Z	1	Supplement Left Lacrimal Duct with Autologous Tissue Substitute, Open Approach
+08UY0JZ	1	Supplement Left Lacrimal Duct with Synthetic Substitute, Open Approach
+08UY0KZ	1	Supplement Left Lacrimal Duct with Nonautologous Tissue Substitute, Open Approach
+08UY37Z	1	Supplement Left Lacrimal Duct with Autologous Tissue Substitute, Percutaneous Approach
+08UY3JZ	1	Supplement Left Lacrimal Duct with Synthetic Substitute, Percutaneous Approach
+08UY3KZ	1	Supplement Left Lacrimal Duct with Nonautologous Tissue Substitute, Percutaneous Approach
+08UY77Z	1	Supplement Left Lacrimal Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening
+08UY7JZ	1	Supplement Left Lacrimal Duct with Synthetic Substitute, Via Natural or Artificial Opening
+08UY7KZ	1	Supplement Left Lacrimal Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+08UY87Z	1	Supplement Left Lacrimal Duct with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+08UY8JZ	1	Supplement Left Lacrimal Duct with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+08UY8KZ	1	Supplement Left Lacrimal Duct with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+08V	0	Eye, Restriction
+08VX0CZ	1	Restriction of Right Lacrimal Duct with Extraluminal Device, Open Approach
+08VX0DZ	1	Restriction of Right Lacrimal Duct with Intraluminal Device, Open Approach
+08VX0ZZ	1	Restriction of Right Lacrimal Duct, Open Approach
+08VX3CZ	1	Restriction of Right Lacrimal Duct with Extraluminal Device, Percutaneous Approach
+08VX3DZ	1	Restriction of Right Lacrimal Duct with Intraluminal Device, Percutaneous Approach
+08VX3ZZ	1	Restriction of Right Lacrimal Duct, Percutaneous Approach
+08VX7DZ	1	Restriction of Right Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening
+08VX7ZZ	1	Restriction of Right Lacrimal Duct, Via Natural or Artificial Opening
+08VX8DZ	1	Restriction of Right Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+08VX8ZZ	1	Restriction of Right Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08VY0CZ	1	Restriction of Left Lacrimal Duct with Extraluminal Device, Open Approach
+08VY0DZ	1	Restriction of Left Lacrimal Duct with Intraluminal Device, Open Approach
+08VY0ZZ	1	Restriction of Left Lacrimal Duct, Open Approach
+08VY3CZ	1	Restriction of Left Lacrimal Duct with Extraluminal Device, Percutaneous Approach
+08VY3DZ	1	Restriction of Left Lacrimal Duct with Intraluminal Device, Percutaneous Approach
+08VY3ZZ	1	Restriction of Left Lacrimal Duct, Percutaneous Approach
+08VY7DZ	1	Restriction of Left Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening
+08VY7ZZ	1	Restriction of Left Lacrimal Duct, Via Natural or Artificial Opening
+08VY8DZ	1	Restriction of Left Lacrimal Duct with Intraluminal Device, Via Natural or Artificial Opening Endoscopic
+08VY8ZZ	1	Restriction of Left Lacrimal Duct, Via Natural or Artificial Opening Endoscopic
+08W	0	Eye, Revision
+08W000Z	1	Revision of Drainage Device in Right Eye, Open Approach
+08W003Z	1	Revision of Infusion Device in Right Eye, Open Approach
+08W007Z	1	Revision of Autologous Tissue Substitute in Right Eye, Open Approach
+08W00CZ	1	Revision of Extraluminal Device in Right Eye, Open Approach
+08W00DZ	1	Revision of Intraluminal Device in Right Eye, Open Approach
+08W00JZ	1	Revision of Synthetic Substitute in Right Eye, Open Approach
+08W00KZ	1	Revision of Nonautologous Tissue Substitute in Right Eye, Open Approach
+08W00YZ	1	Revision of Other Device in Right Eye, Open Approach
+08W030Z	1	Revision of Drainage Device in Right Eye, Percutaneous Approach
+08W033Z	1	Revision of Infusion Device in Right Eye, Percutaneous Approach
+08W037Z	1	Revision of Autologous Tissue Substitute in Right Eye, Percutaneous Approach
+08W03CZ	1	Revision of Extraluminal Device in Right Eye, Percutaneous Approach
+08W03DZ	1	Revision of Intraluminal Device in Right Eye, Percutaneous Approach
+08W03JZ	1	Revision of Synthetic Substitute in Right Eye, Percutaneous Approach
+08W03KZ	1	Revision of Nonautologous Tissue Substitute in Right Eye, Percutaneous Approach
+08W03YZ	1	Revision of Other Device in Right Eye, Percutaneous Approach
+08W070Z	1	Revision of Drainage Device in Right Eye, Via Natural or Artificial Opening
+08W073Z	1	Revision of Infusion Device in Right Eye, Via Natural or Artificial Opening
+08W077Z	1	Revision of Autologous Tissue Substitute in Right Eye, Via Natural or Artificial Opening
+08W07CZ	1	Revision of Extraluminal Device in Right Eye, Via Natural or Artificial Opening
+08W07DZ	1	Revision of Intraluminal Device in Right Eye, Via Natural or Artificial Opening
+08W07JZ	1	Revision of Synthetic Substitute in Right Eye, Via Natural or Artificial Opening
+08W07KZ	1	Revision of Nonautologous Tissue Substitute in Right Eye, Via Natural or Artificial Opening
+08W07YZ	1	Revision of Other Device in Right Eye, Via Natural or Artificial Opening
+08W080Z	1	Revision of Drainage Device in Right Eye, Via Natural or Artificial Opening Endoscopic
+08W083Z	1	Revision of Infusion Device in Right Eye, Via Natural or Artificial Opening Endoscopic
+08W087Z	1	Revision of Autologous Tissue Substitute in Right Eye, Via Natural or Artificial Opening Endoscopic
+08W08CZ	1	Revision of Extraluminal Device in Right Eye, Via Natural or Artificial Opening Endoscopic
+08W08DZ	1	Revision of Intraluminal Device in Right Eye, Via Natural or Artificial Opening Endoscopic
+08W08JZ	1	Revision of Synthetic Substitute in Right Eye, Via Natural or Artificial Opening Endoscopic
+08W08KZ	1	Revision of Nonautologous Tissue Substitute in Right Eye, Via Natural or Artificial Opening Endoscopic
+08W08YZ	1	Revision of Other Device in Right Eye, Via Natural or Artificial Opening Endoscopic
+08W0X0Z	1	Revision of Drainage Device in Right Eye, External Approach
+08W0X3Z	1	Revision of Infusion Device in Right Eye, External Approach
+08W0X7Z	1	Revision of Autologous Tissue Substitute in Right Eye, External Approach
+08W0XCZ	1	Revision of Extraluminal Device in Right Eye, External Approach
+08W0XDZ	1	Revision of Intraluminal Device in Right Eye, External Approach
+08W0XJZ	1	Revision of Synthetic Substitute in Right Eye, External Approach
+08W0XKZ	1	Revision of Nonautologous Tissue Substitute in Right Eye, External Approach
+08W100Z	1	Revision of Drainage Device in Left Eye, Open Approach
+08W103Z	1	Revision of Infusion Device in Left Eye, Open Approach
+08W107Z	1	Revision of Autologous Tissue Substitute in Left Eye, Open Approach
+08W10CZ	1	Revision of Extraluminal Device in Left Eye, Open Approach
+08W10DZ	1	Revision of Intraluminal Device in Left Eye, Open Approach
+08W10JZ	1	Revision of Synthetic Substitute in Left Eye, Open Approach
+08W10KZ	1	Revision of Nonautologous Tissue Substitute in Left Eye, Open Approach
+08W10YZ	1	Revision of Other Device in Left Eye, Open Approach
+08W130Z	1	Revision of Drainage Device in Left Eye, Percutaneous Approach
+08W133Z	1	Revision of Infusion Device in Left Eye, Percutaneous Approach
+08W137Z	1	Revision of Autologous Tissue Substitute in Left Eye, Percutaneous Approach
+08W13CZ	1	Revision of Extraluminal Device in Left Eye, Percutaneous Approach
+08W13DZ	1	Revision of Intraluminal Device in Left Eye, Percutaneous Approach
+08W13JZ	1	Revision of Synthetic Substitute in Left Eye, Percutaneous Approach
+08W13KZ	1	Revision of Nonautologous Tissue Substitute in Left Eye, Percutaneous Approach
+08W13YZ	1	Revision of Other Device in Left Eye, Percutaneous Approach
+08W170Z	1	Revision of Drainage Device in Left Eye, Via Natural or Artificial Opening
+08W173Z	1	Revision of Infusion Device in Left Eye, Via Natural or Artificial Opening
+08W177Z	1	Revision of Autologous Tissue Substitute in Left Eye, Via Natural or Artificial Opening
+08W17CZ	1	Revision of Extraluminal Device in Left Eye, Via Natural or Artificial Opening
+08W17DZ	1	Revision of Intraluminal Device in Left Eye, Via Natural or Artificial Opening
+08W17JZ	1	Revision of Synthetic Substitute in Left Eye, Via Natural or Artificial Opening
+08W17KZ	1	Revision of Nonautologous Tissue Substitute in Left Eye, Via Natural or Artificial Opening
+08W17YZ	1	Revision of Other Device in Left Eye, Via Natural or Artificial Opening
+08W180Z	1	Revision of Drainage Device in Left Eye, Via Natural or Artificial Opening Endoscopic
+08W183Z	1	Revision of Infusion Device in Left Eye, Via Natural or Artificial Opening Endoscopic
+08W187Z	1	Revision of Autologous Tissue Substitute in Left Eye, Via Natural or Artificial Opening Endoscopic
+08W18CZ	1	Revision of Extraluminal Device in Left Eye, Via Natural or Artificial Opening Endoscopic
+08W18DZ	1	Revision of Intraluminal Device in Left Eye, Via Natural or Artificial Opening Endoscopic
+08W18JZ	1	Revision of Synthetic Substitute in Left Eye, Via Natural or Artificial Opening Endoscopic
+08W18KZ	1	Revision of Nonautologous Tissue Substitute in Left Eye, Via Natural or Artificial Opening Endoscopic
+08W18YZ	1	Revision of Other Device in Left Eye, Via Natural or Artificial Opening Endoscopic
+08W1X0Z	1	Revision of Drainage Device in Left Eye, External Approach
+08W1X3Z	1	Revision of Infusion Device in Left Eye, External Approach
+08W1X7Z	1	Revision of Autologous Tissue Substitute in Left Eye, External Approach
+08W1XCZ	1	Revision of Extraluminal Device in Left Eye, External Approach
+08W1XDZ	1	Revision of Intraluminal Device in Left Eye, External Approach
+08W1XJZ	1	Revision of Synthetic Substitute in Left Eye, External Approach
+08W1XKZ	1	Revision of Nonautologous Tissue Substitute in Left Eye, External Approach
+08WJ3JZ	1	Revision of Synthetic Substitute in Right Lens, Percutaneous Approach
+08WJ3YZ	1	Revision of Other Device in Right Lens, Percutaneous Approach
+08WJXJZ	1	Revision of Synthetic Substitute in Right Lens, External Approach
+08WK3JZ	1	Revision of Synthetic Substitute in Left Lens, Percutaneous Approach
+08WK3YZ	1	Revision of Other Device in Left Lens, Percutaneous Approach
+08WKXJZ	1	Revision of Synthetic Substitute in Left Lens, External Approach
+08WL00Z	1	Revision of Drainage Device in Right Extraocular Muscle, Open Approach
+08WL07Z	1	Revision of Autologous Tissue Substitute in Right Extraocular Muscle, Open Approach
+08WL0JZ	1	Revision of Synthetic Substitute in Right Extraocular Muscle, Open Approach
+08WL0KZ	1	Revision of Nonautologous Tissue Substitute in Right Extraocular Muscle, Open Approach
+08WL0YZ	1	Revision of Other Device in Right Extraocular Muscle, Open Approach
+08WL30Z	1	Revision of Drainage Device in Right Extraocular Muscle, Percutaneous Approach
+08WL37Z	1	Revision of Autologous Tissue Substitute in Right Extraocular Muscle, Percutaneous Approach
+08WL3JZ	1	Revision of Synthetic Substitute in Right Extraocular Muscle, Percutaneous Approach
+08WL3KZ	1	Revision of Nonautologous Tissue Substitute in Right Extraocular Muscle, Percutaneous Approach
+08WL3YZ	1	Revision of Other Device in Right Extraocular Muscle, Percutaneous Approach
+08WM00Z	1	Revision of Drainage Device in Left Extraocular Muscle, Open Approach
+08WM07Z	1	Revision of Autologous Tissue Substitute in Left Extraocular Muscle, Open Approach
+08WM0JZ	1	Revision of Synthetic Substitute in Left Extraocular Muscle, Open Approach
+08WM0KZ	1	Revision of Nonautologous Tissue Substitute in Left Extraocular Muscle, Open Approach
+08WM0YZ	1	Revision of Other Device in Left Extraocular Muscle, Open Approach
+08WM30Z	1	Revision of Drainage Device in Left Extraocular Muscle, Percutaneous Approach
+08WM37Z	1	Revision of Autologous Tissue Substitute in Left Extraocular Muscle, Percutaneous Approach
+08WM3JZ	1	Revision of Synthetic Substitute in Left Extraocular Muscle, Percutaneous Approach
+08WM3KZ	1	Revision of Nonautologous Tissue Substitute in Left Extraocular Muscle, Percutaneous Approach
+08WM3YZ	1	Revision of Other Device in Left Extraocular Muscle, Percutaneous Approach
+08X	0	Eye, Transfer
+08XL0ZZ	1	Transfer Right Extraocular Muscle, Open Approach
+08XL3ZZ	1	Transfer Right Extraocular Muscle, Percutaneous Approach
+08XM0ZZ	1	Transfer Left Extraocular Muscle, Open Approach
+08XM3ZZ	1	Transfer Left Extraocular Muscle, Percutaneous Approach

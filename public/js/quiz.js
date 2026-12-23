@@ -14,7 +14,7 @@
     if (!done.length) { score.hidden = true; reset.hidden = true; return; }
     score.hidden = false; reset.hidden = false;
     score.textContent = done.length === qs.length
-      ? 'You scored ' + right + ' out of ' + qs.length + '.' + (right === qs.length ? ' Perfect.' : right >= qs.length - 1 ? ' Nearly there.' : ' Follow the links above to brush up.')
+      ? 'You scored ' + right + ' out of ' + qs.length + '.' + (right === qs.length ? ' Perfect.' : right >= qs.length * 0.9 ? ' Nearly there.' : right >= qs.length * 0.6 ? ' Good work. The links in each answer cover the rest.' : ' Follow the links in each answer to brush up.')
       : right + ' right so far, ' + (qs.length - done.length) + ' to go.';
   }
   qs.forEach(function (q) {

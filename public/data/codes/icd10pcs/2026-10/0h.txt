@@ -1,0 +1,1143 @@
+0H0	0	Skin and Breast, Alteration
+0H0T07Z	1	Alteration of Right Breast with Autologous Tissue Substitute, Open Approach
+0H0T0JZ	1	Alteration of Right Breast with Synthetic Substitute, Open Approach
+0H0T0KZ	1	Alteration of Right Breast with Nonautologous Tissue Substitute, Open Approach
+0H0T0ZZ	1	Alteration of Right Breast, Open Approach
+0H0T37Z	1	Alteration of Right Breast with Autologous Tissue Substitute, Percutaneous Approach
+0H0T3JZ	1	Alteration of Right Breast with Synthetic Substitute, Percutaneous Approach
+0H0T3KZ	1	Alteration of Right Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0H0T3ZZ	1	Alteration of Right Breast, Percutaneous Approach
+0H0U07Z	1	Alteration of Left Breast with Autologous Tissue Substitute, Open Approach
+0H0U0JZ	1	Alteration of Left Breast with Synthetic Substitute, Open Approach
+0H0U0KZ	1	Alteration of Left Breast with Nonautologous Tissue Substitute, Open Approach
+0H0U0ZZ	1	Alteration of Left Breast, Open Approach
+0H0U37Z	1	Alteration of Left Breast with Autologous Tissue Substitute, Percutaneous Approach
+0H0U3JZ	1	Alteration of Left Breast with Synthetic Substitute, Percutaneous Approach
+0H0U3KZ	1	Alteration of Left Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0H0U3ZZ	1	Alteration of Left Breast, Percutaneous Approach
+0H0V07Z	1	Alteration of Bilateral Breast with Autologous Tissue Substitute, Open Approach
+0H0V0JZ	1	Alteration of Bilateral Breast with Synthetic Substitute, Open Approach
+0H0V0KZ	1	Alteration of Bilateral Breast with Nonautologous Tissue Substitute, Open Approach
+0H0V0ZZ	1	Alteration of Bilateral Breast, Open Approach
+0H0V37Z	1	Alteration of Bilateral Breast with Autologous Tissue Substitute, Percutaneous Approach
+0H0V3JZ	1	Alteration of Bilateral Breast with Synthetic Substitute, Percutaneous Approach
+0H0V3KZ	1	Alteration of Bilateral Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0H0V3ZZ	1	Alteration of Bilateral Breast, Percutaneous Approach
+0H2	0	Skin and Breast, Change
+0H2PX0Z	1	Change Drainage Device in Skin, External Approach
+0H2PXYZ	1	Change Other Device in Skin, External Approach
+0H2TX0Z	1	Change Drainage Device in Right Breast, External Approach
+0H2TXYZ	1	Change Other Device in Right Breast, External Approach
+0H2UX0Z	1	Change Drainage Device in Left Breast, External Approach
+0H2UXYZ	1	Change Other Device in Left Breast, External Approach
+0H5	0	Skin and Breast, Destruction
+0H50XZD	1	Destruction of Scalp Skin, Multiple, External Approach
+0H50XZZ	1	Destruction of Scalp Skin, External Approach
+0H51XZD	1	Destruction of Face Skin, Multiple, External Approach
+0H51XZZ	1	Destruction of Face Skin, External Approach
+0H52XZD	1	Destruction of Right Ear Skin, Multiple, External Approach
+0H52XZZ	1	Destruction of Right Ear Skin, External Approach
+0H53XZD	1	Destruction of Left Ear Skin, Multiple, External Approach
+0H53XZZ	1	Destruction of Left Ear Skin, External Approach
+0H54XZD	1	Destruction of Neck Skin, Multiple, External Approach
+0H54XZZ	1	Destruction of Neck Skin, External Approach
+0H55XZD	1	Destruction of Chest Skin, Multiple, External Approach
+0H55XZZ	1	Destruction of Chest Skin, External Approach
+0H56XZD	1	Destruction of Back Skin, Multiple, External Approach
+0H56XZZ	1	Destruction of Back Skin, External Approach
+0H57XZD	1	Destruction of Abdomen Skin, Multiple, External Approach
+0H57XZZ	1	Destruction of Abdomen Skin, External Approach
+0H58XZD	1	Destruction of Buttock Skin, Multiple, External Approach
+0H58XZZ	1	Destruction of Buttock Skin, External Approach
+0H59XZD	1	Destruction of Perineum Skin, Multiple, External Approach
+0H59XZZ	1	Destruction of Perineum Skin, External Approach
+0H5AXZD	1	Destruction of Inguinal Skin, Multiple, External Approach
+0H5AXZZ	1	Destruction of Inguinal Skin, External Approach
+0H5BXZD	1	Destruction of Right Upper Arm Skin, Multiple, External Approach
+0H5BXZZ	1	Destruction of Right Upper Arm Skin, External Approach
+0H5CXZD	1	Destruction of Left Upper Arm Skin, Multiple, External Approach
+0H5CXZZ	1	Destruction of Left Upper Arm Skin, External Approach
+0H5DXZD	1	Destruction of Right Lower Arm Skin, Multiple, External Approach
+0H5DXZZ	1	Destruction of Right Lower Arm Skin, External Approach
+0H5EXZD	1	Destruction of Left Lower Arm Skin, Multiple, External Approach
+0H5EXZZ	1	Destruction of Left Lower Arm Skin, External Approach
+0H5FXZD	1	Destruction of Right Hand Skin, Multiple, External Approach
+0H5FXZZ	1	Destruction of Right Hand Skin, External Approach
+0H5GXZD	1	Destruction of Left Hand Skin, Multiple, External Approach
+0H5GXZZ	1	Destruction of Left Hand Skin, External Approach
+0H5HXZD	1	Destruction of Right Upper Leg Skin, Multiple, External Approach
+0H5HXZZ	1	Destruction of Right Upper Leg Skin, External Approach
+0H5JXZD	1	Destruction of Left Upper Leg Skin, Multiple, External Approach
+0H5JXZZ	1	Destruction of Left Upper Leg Skin, External Approach
+0H5KXZD	1	Destruction of Right Lower Leg Skin, Multiple, External Approach
+0H5KXZZ	1	Destruction of Right Lower Leg Skin, External Approach
+0H5LXZD	1	Destruction of Left Lower Leg Skin, Multiple, External Approach
+0H5LXZZ	1	Destruction of Left Lower Leg Skin, External Approach
+0H5MXZD	1	Destruction of Right Foot Skin, Multiple, External Approach
+0H5MXZZ	1	Destruction of Right Foot Skin, External Approach
+0H5NXZD	1	Destruction of Left Foot Skin, Multiple, External Approach
+0H5NXZZ	1	Destruction of Left Foot Skin, External Approach
+0H5QXZZ	1	Destruction of Finger Nail, External Approach
+0H5RXZZ	1	Destruction of Toe Nail, External Approach
+0H5T0Z3	1	Destruction of Right Breast using Laser Interstitial Thermal Therapy, Open Approach
+0H5T0ZZ	1	Destruction of Right Breast, Open Approach
+0H5T3Z3	1	Destruction of Right Breast using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0H5T3ZZ	1	Destruction of Right Breast, Percutaneous Approach
+0H5T7ZZ	1	Destruction of Right Breast, Via Natural or Artificial Opening
+0H5T8ZZ	1	Destruction of Right Breast, Via Natural or Artificial Opening Endoscopic
+0H5U0Z3	1	Destruction of Left Breast using Laser Interstitial Thermal Therapy, Open Approach
+0H5U0ZZ	1	Destruction of Left Breast, Open Approach
+0H5U3Z3	1	Destruction of Left Breast using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0H5U3ZZ	1	Destruction of Left Breast, Percutaneous Approach
+0H5U7ZZ	1	Destruction of Left Breast, Via Natural or Artificial Opening
+0H5U8ZZ	1	Destruction of Left Breast, Via Natural or Artificial Opening Endoscopic
+0H5V0Z3	1	Destruction of Bilateral Breast using Laser Interstitial Thermal Therapy, Open Approach
+0H5V0ZZ	1	Destruction of Bilateral Breast, Open Approach
+0H5V3Z3	1	Destruction of Bilateral Breast using Laser Interstitial Thermal Therapy, Percutaneous Approach
+0H5V3ZZ	1	Destruction of Bilateral Breast, Percutaneous Approach
+0H5V7ZZ	1	Destruction of Bilateral Breast, Via Natural or Artificial Opening
+0H5V8ZZ	1	Destruction of Bilateral Breast, Via Natural or Artificial Opening Endoscopic
+0H5W0ZZ	1	Destruction of Right Nipple, Open Approach
+0H5W3ZZ	1	Destruction of Right Nipple, Percutaneous Approach
+0H5W7ZZ	1	Destruction of Right Nipple, Via Natural or Artificial Opening
+0H5W8ZZ	1	Destruction of Right Nipple, Via Natural or Artificial Opening Endoscopic
+0H5WXZZ	1	Destruction of Right Nipple, External Approach
+0H5X0ZZ	1	Destruction of Left Nipple, Open Approach
+0H5X3ZZ	1	Destruction of Left Nipple, Percutaneous Approach
+0H5X7ZZ	1	Destruction of Left Nipple, Via Natural or Artificial Opening
+0H5X8ZZ	1	Destruction of Left Nipple, Via Natural or Artificial Opening Endoscopic
+0H5XXZZ	1	Destruction of Left Nipple, External Approach
+0H8	0	Skin and Breast, Division
+0H80XZZ	1	Division of Scalp Skin, External Approach
+0H81XZZ	1	Division of Face Skin, External Approach
+0H82XZZ	1	Division of Right Ear Skin, External Approach
+0H83XZZ	1	Division of Left Ear Skin, External Approach
+0H84XZZ	1	Division of Neck Skin, External Approach
+0H85XZZ	1	Division of Chest Skin, External Approach
+0H86XZZ	1	Division of Back Skin, External Approach
+0H87XZZ	1	Division of Abdomen Skin, External Approach
+0H88XZZ	1	Division of Buttock Skin, External Approach
+0H89XZZ	1	Division of Perineum Skin, External Approach
+0H8AXZZ	1	Division of Inguinal Skin, External Approach
+0H8BXZZ	1	Division of Right Upper Arm Skin, External Approach
+0H8CXZZ	1	Division of Left Upper Arm Skin, External Approach
+0H8DXZZ	1	Division of Right Lower Arm Skin, External Approach
+0H8EXZZ	1	Division of Left Lower Arm Skin, External Approach
+0H8FXZZ	1	Division of Right Hand Skin, External Approach
+0H8GXZZ	1	Division of Left Hand Skin, External Approach
+0H8HXZZ	1	Division of Right Upper Leg Skin, External Approach
+0H8JXZZ	1	Division of Left Upper Leg Skin, External Approach
+0H8KXZZ	1	Division of Right Lower Leg Skin, External Approach
+0H8LXZZ	1	Division of Left Lower Leg Skin, External Approach
+0H8MXZZ	1	Division of Right Foot Skin, External Approach
+0H8NXZZ	1	Division of Left Foot Skin, External Approach
+0H9	0	Skin and Breast, Drainage
+0H90X0Z	1	Drainage of Scalp Skin with Drainage Device, External Approach
+0H90XZX	1	Drainage of Scalp Skin, External Approach, Diagnostic
+0H90XZZ	1	Drainage of Scalp Skin, External Approach
+0H91X0Z	1	Drainage of Face Skin with Drainage Device, External Approach
+0H91XZX	1	Drainage of Face Skin, External Approach, Diagnostic
+0H91XZZ	1	Drainage of Face Skin, External Approach
+0H92X0Z	1	Drainage of Right Ear Skin with Drainage Device, External Approach
+0H92XZX	1	Drainage of Right Ear Skin, External Approach, Diagnostic
+0H92XZZ	1	Drainage of Right Ear Skin, External Approach
+0H93X0Z	1	Drainage of Left Ear Skin with Drainage Device, External Approach
+0H93XZX	1	Drainage of Left Ear Skin, External Approach, Diagnostic
+0H93XZZ	1	Drainage of Left Ear Skin, External Approach
+0H94X0Z	1	Drainage of Neck Skin with Drainage Device, External Approach
+0H94XZX	1	Drainage of Neck Skin, External Approach, Diagnostic
+0H94XZZ	1	Drainage of Neck Skin, External Approach
+0H95X0Z	1	Drainage of Chest Skin with Drainage Device, External Approach
+0H95XZX	1	Drainage of Chest Skin, External Approach, Diagnostic
+0H95XZZ	1	Drainage of Chest Skin, External Approach
+0H96X0Z	1	Drainage of Back Skin with Drainage Device, External Approach
+0H96XZX	1	Drainage of Back Skin, External Approach, Diagnostic
+0H96XZZ	1	Drainage of Back Skin, External Approach
+0H97X0Z	1	Drainage of Abdomen Skin with Drainage Device, External Approach
+0H97XZX	1	Drainage of Abdomen Skin, External Approach, Diagnostic
+0H97XZZ	1	Drainage of Abdomen Skin, External Approach
+0H98X0Z	1	Drainage of Buttock Skin with Drainage Device, External Approach
+0H98XZX	1	Drainage of Buttock Skin, External Approach, Diagnostic
+0H98XZZ	1	Drainage of Buttock Skin, External Approach
+0H99X0Z	1	Drainage of Perineum Skin with Drainage Device, External Approach
+0H99XZX	1	Drainage of Perineum Skin, External Approach, Diagnostic
+0H99XZZ	1	Drainage of Perineum Skin, External Approach
+0H9AX0Z	1	Drainage of Inguinal Skin with Drainage Device, External Approach
+0H9AXZX	1	Drainage of Inguinal Skin, External Approach, Diagnostic
+0H9AXZZ	1	Drainage of Inguinal Skin, External Approach
+0H9BX0Z	1	Drainage of Right Upper Arm Skin with Drainage Device, External Approach
+0H9BXZX	1	Drainage of Right Upper Arm Skin, External Approach, Diagnostic
+0H9BXZZ	1	Drainage of Right Upper Arm Skin, External Approach
+0H9CX0Z	1	Drainage of Left Upper Arm Skin with Drainage Device, External Approach
+0H9CXZX	1	Drainage of Left Upper Arm Skin, External Approach, Diagnostic
+0H9CXZZ	1	Drainage of Left Upper Arm Skin, External Approach
+0H9DX0Z	1	Drainage of Right Lower Arm Skin with Drainage Device, External Approach
+0H9DXZX	1	Drainage of Right Lower Arm Skin, External Approach, Diagnostic
+0H9DXZZ	1	Drainage of Right Lower Arm Skin, External Approach
+0H9EX0Z	1	Drainage of Left Lower Arm Skin with Drainage Device, External Approach
+0H9EXZX	1	Drainage of Left Lower Arm Skin, External Approach, Diagnostic
+0H9EXZZ	1	Drainage of Left Lower Arm Skin, External Approach
+0H9FX0Z	1	Drainage of Right Hand Skin with Drainage Device, External Approach
+0H9FXZX	1	Drainage of Right Hand Skin, External Approach, Diagnostic
+0H9FXZZ	1	Drainage of Right Hand Skin, External Approach
+0H9GX0Z	1	Drainage of Left Hand Skin with Drainage Device, External Approach
+0H9GXZX	1	Drainage of Left Hand Skin, External Approach, Diagnostic
+0H9GXZZ	1	Drainage of Left Hand Skin, External Approach
+0H9HX0Z	1	Drainage of Right Upper Leg Skin with Drainage Device, External Approach
+0H9HXZX	1	Drainage of Right Upper Leg Skin, External Approach, Diagnostic
+0H9HXZZ	1	Drainage of Right Upper Leg Skin, External Approach
+0H9JX0Z	1	Drainage of Left Upper Leg Skin with Drainage Device, External Approach
+0H9JXZX	1	Drainage of Left Upper Leg Skin, External Approach, Diagnostic
+0H9JXZZ	1	Drainage of Left Upper Leg Skin, External Approach
+0H9KX0Z	1	Drainage of Right Lower Leg Skin with Drainage Device, External Approach
+0H9KXZX	1	Drainage of Right Lower Leg Skin, External Approach, Diagnostic
+0H9KXZZ	1	Drainage of Right Lower Leg Skin, External Approach
+0H9LX0Z	1	Drainage of Left Lower Leg Skin with Drainage Device, External Approach
+0H9LXZX	1	Drainage of Left Lower Leg Skin, External Approach, Diagnostic
+0H9LXZZ	1	Drainage of Left Lower Leg Skin, External Approach
+0H9MX0Z	1	Drainage of Right Foot Skin with Drainage Device, External Approach
+0H9MXZX	1	Drainage of Right Foot Skin, External Approach, Diagnostic
+0H9MXZZ	1	Drainage of Right Foot Skin, External Approach
+0H9NX0Z	1	Drainage of Left Foot Skin with Drainage Device, External Approach
+0H9NXZX	1	Drainage of Left Foot Skin, External Approach, Diagnostic
+0H9NXZZ	1	Drainage of Left Foot Skin, External Approach
+0H9QX0Z	1	Drainage of Finger Nail with Drainage Device, External Approach
+0H9QXZX	1	Drainage of Finger Nail, External Approach, Diagnostic
+0H9QXZZ	1	Drainage of Finger Nail, External Approach
+0H9RX0Z	1	Drainage of Toe Nail with Drainage Device, External Approach
+0H9RXZX	1	Drainage of Toe Nail, External Approach, Diagnostic
+0H9RXZZ	1	Drainage of Toe Nail, External Approach
+0H9T00Z	1	Drainage of Right Breast with Drainage Device, Open Approach
+0H9T0ZX	1	Drainage of Right Breast, Open Approach, Diagnostic
+0H9T0ZZ	1	Drainage of Right Breast, Open Approach
+0H9T30Z	1	Drainage of Right Breast with Drainage Device, Percutaneous Approach
+0H9T3ZX	1	Drainage of Right Breast, Percutaneous Approach, Diagnostic
+0H9T3ZZ	1	Drainage of Right Breast, Percutaneous Approach
+0H9T70Z	1	Drainage of Right Breast with Drainage Device, Via Natural or Artificial Opening
+0H9T7ZX	1	Drainage of Right Breast, Via Natural or Artificial Opening, Diagnostic
+0H9T7ZZ	1	Drainage of Right Breast, Via Natural or Artificial Opening
+0H9T80Z	1	Drainage of Right Breast with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0H9T8ZX	1	Drainage of Right Breast, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0H9T8ZZ	1	Drainage of Right Breast, Via Natural or Artificial Opening Endoscopic
+0H9U00Z	1	Drainage of Left Breast with Drainage Device, Open Approach
+0H9U0ZX	1	Drainage of Left Breast, Open Approach, Diagnostic
+0H9U0ZZ	1	Drainage of Left Breast, Open Approach
+0H9U30Z	1	Drainage of Left Breast with Drainage Device, Percutaneous Approach
+0H9U3ZX	1	Drainage of Left Breast, Percutaneous Approach, Diagnostic
+0H9U3ZZ	1	Drainage of Left Breast, Percutaneous Approach
+0H9U70Z	1	Drainage of Left Breast with Drainage Device, Via Natural or Artificial Opening
+0H9U7ZX	1	Drainage of Left Breast, Via Natural or Artificial Opening, Diagnostic
+0H9U7ZZ	1	Drainage of Left Breast, Via Natural or Artificial Opening
+0H9U80Z	1	Drainage of Left Breast with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0H9U8ZX	1	Drainage of Left Breast, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0H9U8ZZ	1	Drainage of Left Breast, Via Natural or Artificial Opening Endoscopic
+0H9V00Z	1	Drainage of Bilateral Breast with Drainage Device, Open Approach
+0H9V0ZX	1	Drainage of Bilateral Breast, Open Approach, Diagnostic
+0H9V0ZZ	1	Drainage of Bilateral Breast, Open Approach
+0H9V30Z	1	Drainage of Bilateral Breast with Drainage Device, Percutaneous Approach
+0H9V3ZX	1	Drainage of Bilateral Breast, Percutaneous Approach, Diagnostic
+0H9V3ZZ	1	Drainage of Bilateral Breast, Percutaneous Approach
+0H9V70Z	1	Drainage of Bilateral Breast with Drainage Device, Via Natural or Artificial Opening
+0H9V7ZX	1	Drainage of Bilateral Breast, Via Natural or Artificial Opening, Diagnostic
+0H9V7ZZ	1	Drainage of Bilateral Breast, Via Natural or Artificial Opening
+0H9V80Z	1	Drainage of Bilateral Breast with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0H9V8ZX	1	Drainage of Bilateral Breast, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0H9V8ZZ	1	Drainage of Bilateral Breast, Via Natural or Artificial Opening Endoscopic
+0H9W00Z	1	Drainage of Right Nipple with Drainage Device, Open Approach
+0H9W0ZX	1	Drainage of Right Nipple, Open Approach, Diagnostic
+0H9W0ZZ	1	Drainage of Right Nipple, Open Approach
+0H9W30Z	1	Drainage of Right Nipple with Drainage Device, Percutaneous Approach
+0H9W3ZX	1	Drainage of Right Nipple, Percutaneous Approach, Diagnostic
+0H9W3ZZ	1	Drainage of Right Nipple, Percutaneous Approach
+0H9W70Z	1	Drainage of Right Nipple with Drainage Device, Via Natural or Artificial Opening
+0H9W7ZX	1	Drainage of Right Nipple, Via Natural or Artificial Opening, Diagnostic
+0H9W7ZZ	1	Drainage of Right Nipple, Via Natural or Artificial Opening
+0H9W80Z	1	Drainage of Right Nipple with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0H9W8ZX	1	Drainage of Right Nipple, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0H9W8ZZ	1	Drainage of Right Nipple, Via Natural or Artificial Opening Endoscopic
+0H9WX0Z	1	Drainage of Right Nipple with Drainage Device, External Approach
+0H9WXZX	1	Drainage of Right Nipple, External Approach, Diagnostic
+0H9WXZZ	1	Drainage of Right Nipple, External Approach
+0H9X00Z	1	Drainage of Left Nipple with Drainage Device, Open Approach
+0H9X0ZX	1	Drainage of Left Nipple, Open Approach, Diagnostic
+0H9X0ZZ	1	Drainage of Left Nipple, Open Approach
+0H9X30Z	1	Drainage of Left Nipple with Drainage Device, Percutaneous Approach
+0H9X3ZX	1	Drainage of Left Nipple, Percutaneous Approach, Diagnostic
+0H9X3ZZ	1	Drainage of Left Nipple, Percutaneous Approach
+0H9X70Z	1	Drainage of Left Nipple with Drainage Device, Via Natural or Artificial Opening
+0H9X7ZX	1	Drainage of Left Nipple, Via Natural or Artificial Opening, Diagnostic
+0H9X7ZZ	1	Drainage of Left Nipple, Via Natural or Artificial Opening
+0H9X80Z	1	Drainage of Left Nipple with Drainage Device, Via Natural or Artificial Opening Endoscopic
+0H9X8ZX	1	Drainage of Left Nipple, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0H9X8ZZ	1	Drainage of Left Nipple, Via Natural or Artificial Opening Endoscopic
+0H9XX0Z	1	Drainage of Left Nipple with Drainage Device, External Approach
+0H9XXZX	1	Drainage of Left Nipple, External Approach, Diagnostic
+0H9XXZZ	1	Drainage of Left Nipple, External Approach
+0HB	0	Skin and Breast, Excision
+0HB0XZX	1	Excision of Scalp Skin, External Approach, Diagnostic
+0HB0XZZ	1	Excision of Scalp Skin, External Approach
+0HB1XZX	1	Excision of Face Skin, External Approach, Diagnostic
+0HB1XZZ	1	Excision of Face Skin, External Approach
+0HB2XZX	1	Excision of Right Ear Skin, External Approach, Diagnostic
+0HB2XZZ	1	Excision of Right Ear Skin, External Approach
+0HB3XZX	1	Excision of Left Ear Skin, External Approach, Diagnostic
+0HB3XZZ	1	Excision of Left Ear Skin, External Approach
+0HB4XZX	1	Excision of Neck Skin, External Approach, Diagnostic
+0HB4XZZ	1	Excision of Neck Skin, External Approach
+0HB5XZX	1	Excision of Chest Skin, External Approach, Diagnostic
+0HB5XZZ	1	Excision of Chest Skin, External Approach
+0HB6XZX	1	Excision of Back Skin, External Approach, Diagnostic
+0HB6XZZ	1	Excision of Back Skin, External Approach
+0HB7XZX	1	Excision of Abdomen Skin, External Approach, Diagnostic
+0HB7XZZ	1	Excision of Abdomen Skin, External Approach
+0HB8XZX	1	Excision of Buttock Skin, External Approach, Diagnostic
+0HB8XZZ	1	Excision of Buttock Skin, External Approach
+0HB9XZX	1	Excision of Perineum Skin, External Approach, Diagnostic
+0HB9XZZ	1	Excision of Perineum Skin, External Approach
+0HBAXZX	1	Excision of Inguinal Skin, External Approach, Diagnostic
+0HBAXZZ	1	Excision of Inguinal Skin, External Approach
+0HBBXZX	1	Excision of Right Upper Arm Skin, External Approach, Diagnostic
+0HBBXZZ	1	Excision of Right Upper Arm Skin, External Approach
+0HBCXZX	1	Excision of Left Upper Arm Skin, External Approach, Diagnostic
+0HBCXZZ	1	Excision of Left Upper Arm Skin, External Approach
+0HBDXZX	1	Excision of Right Lower Arm Skin, External Approach, Diagnostic
+0HBDXZZ	1	Excision of Right Lower Arm Skin, External Approach
+0HBEXZX	1	Excision of Left Lower Arm Skin, External Approach, Diagnostic
+0HBEXZZ	1	Excision of Left Lower Arm Skin, External Approach
+0HBFXZX	1	Excision of Right Hand Skin, External Approach, Diagnostic
+0HBFXZZ	1	Excision of Right Hand Skin, External Approach
+0HBGXZX	1	Excision of Left Hand Skin, External Approach, Diagnostic
+0HBGXZZ	1	Excision of Left Hand Skin, External Approach
+0HBHXZX	1	Excision of Right Upper Leg Skin, External Approach, Diagnostic
+0HBHXZZ	1	Excision of Right Upper Leg Skin, External Approach
+0HBJXZX	1	Excision of Left Upper Leg Skin, External Approach, Diagnostic
+0HBJXZZ	1	Excision of Left Upper Leg Skin, External Approach
+0HBKXZX	1	Excision of Right Lower Leg Skin, External Approach, Diagnostic
+0HBKXZZ	1	Excision of Right Lower Leg Skin, External Approach
+0HBLXZX	1	Excision of Left Lower Leg Skin, External Approach, Diagnostic
+0HBLXZZ	1	Excision of Left Lower Leg Skin, External Approach
+0HBMXZX	1	Excision of Right Foot Skin, External Approach, Diagnostic
+0HBMXZZ	1	Excision of Right Foot Skin, External Approach
+0HBNXZX	1	Excision of Left Foot Skin, External Approach, Diagnostic
+0HBNXZZ	1	Excision of Left Foot Skin, External Approach
+0HBQXZX	1	Excision of Finger Nail, External Approach, Diagnostic
+0HBQXZZ	1	Excision of Finger Nail, External Approach
+0HBRXZX	1	Excision of Toe Nail, External Approach, Diagnostic
+0HBRXZZ	1	Excision of Toe Nail, External Approach
+0HBT0ZX	1	Excision of Right Breast, Open Approach, Diagnostic
+0HBT0ZZ	1	Excision of Right Breast, Open Approach
+0HBT3ZX	1	Excision of Right Breast, Percutaneous Approach, Diagnostic
+0HBT3ZZ	1	Excision of Right Breast, Percutaneous Approach
+0HBT7ZX	1	Excision of Right Breast, Via Natural or Artificial Opening, Diagnostic
+0HBT7ZZ	1	Excision of Right Breast, Via Natural or Artificial Opening
+0HBT8ZX	1	Excision of Right Breast, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0HBT8ZZ	1	Excision of Right Breast, Via Natural or Artificial Opening Endoscopic
+0HBU0ZX	1	Excision of Left Breast, Open Approach, Diagnostic
+0HBU0ZZ	1	Excision of Left Breast, Open Approach
+0HBU3ZX	1	Excision of Left Breast, Percutaneous Approach, Diagnostic
+0HBU3ZZ	1	Excision of Left Breast, Percutaneous Approach
+0HBU7ZX	1	Excision of Left Breast, Via Natural or Artificial Opening, Diagnostic
+0HBU7ZZ	1	Excision of Left Breast, Via Natural or Artificial Opening
+0HBU8ZX	1	Excision of Left Breast, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0HBU8ZZ	1	Excision of Left Breast, Via Natural or Artificial Opening Endoscopic
+0HBV0ZX	1	Excision of Bilateral Breast, Open Approach, Diagnostic
+0HBV0ZZ	1	Excision of Bilateral Breast, Open Approach
+0HBV3ZX	1	Excision of Bilateral Breast, Percutaneous Approach, Diagnostic
+0HBV3ZZ	1	Excision of Bilateral Breast, Percutaneous Approach
+0HBV7ZX	1	Excision of Bilateral Breast, Via Natural or Artificial Opening, Diagnostic
+0HBV7ZZ	1	Excision of Bilateral Breast, Via Natural or Artificial Opening
+0HBV8ZX	1	Excision of Bilateral Breast, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0HBV8ZZ	1	Excision of Bilateral Breast, Via Natural or Artificial Opening Endoscopic
+0HBW0ZX	1	Excision of Right Nipple, Open Approach, Diagnostic
+0HBW0ZZ	1	Excision of Right Nipple, Open Approach
+0HBW3ZX	1	Excision of Right Nipple, Percutaneous Approach, Diagnostic
+0HBW3ZZ	1	Excision of Right Nipple, Percutaneous Approach
+0HBW7ZX	1	Excision of Right Nipple, Via Natural or Artificial Opening, Diagnostic
+0HBW7ZZ	1	Excision of Right Nipple, Via Natural or Artificial Opening
+0HBW8ZX	1	Excision of Right Nipple, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0HBW8ZZ	1	Excision of Right Nipple, Via Natural or Artificial Opening Endoscopic
+0HBWXZX	1	Excision of Right Nipple, External Approach, Diagnostic
+0HBWXZZ	1	Excision of Right Nipple, External Approach
+0HBX0ZX	1	Excision of Left Nipple, Open Approach, Diagnostic
+0HBX0ZZ	1	Excision of Left Nipple, Open Approach
+0HBX3ZX	1	Excision of Left Nipple, Percutaneous Approach, Diagnostic
+0HBX3ZZ	1	Excision of Left Nipple, Percutaneous Approach
+0HBX7ZX	1	Excision of Left Nipple, Via Natural or Artificial Opening, Diagnostic
+0HBX7ZZ	1	Excision of Left Nipple, Via Natural or Artificial Opening
+0HBX8ZX	1	Excision of Left Nipple, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0HBX8ZZ	1	Excision of Left Nipple, Via Natural or Artificial Opening Endoscopic
+0HBXXZX	1	Excision of Left Nipple, External Approach, Diagnostic
+0HBXXZZ	1	Excision of Left Nipple, External Approach
+0HBY0ZX	1	Excision of Supernumerary Breast, Open Approach, Diagnostic
+0HBY0ZZ	1	Excision of Supernumerary Breast, Open Approach
+0HBY3ZX	1	Excision of Supernumerary Breast, Percutaneous Approach, Diagnostic
+0HBY3ZZ	1	Excision of Supernumerary Breast, Percutaneous Approach
+0HBY7ZX	1	Excision of Supernumerary Breast, Via Natural or Artificial Opening, Diagnostic
+0HBY7ZZ	1	Excision of Supernumerary Breast, Via Natural or Artificial Opening
+0HBY8ZX	1	Excision of Supernumerary Breast, Via Natural or Artificial Opening Endoscopic, Diagnostic
+0HBY8ZZ	1	Excision of Supernumerary Breast, Via Natural or Artificial Opening Endoscopic
+0HC	0	Skin and Breast, Extirpation
+0HC0XZZ	1	Extirpation of Matter from Scalp Skin, External Approach
+0HC1XZZ	1	Extirpation of Matter from Face Skin, External Approach
+0HC2XZZ	1	Extirpation of Matter from Right Ear Skin, External Approach
+0HC3XZZ	1	Extirpation of Matter from Left Ear Skin, External Approach
+0HC4XZZ	1	Extirpation of Matter from Neck Skin, External Approach
+0HC5XZZ	1	Extirpation of Matter from Chest Skin, External Approach
+0HC6XZZ	1	Extirpation of Matter from Back Skin, External Approach
+0HC7XZZ	1	Extirpation of Matter from Abdomen Skin, External Approach
+0HC8XZZ	1	Extirpation of Matter from Buttock Skin, External Approach
+0HC9XZZ	1	Extirpation of Matter from Perineum Skin, External Approach
+0HCAXZZ	1	Extirpation of Matter from Inguinal Skin, External Approach
+0HCBXZZ	1	Extirpation of Matter from Right Upper Arm Skin, External Approach
+0HCCXZZ	1	Extirpation of Matter from Left Upper Arm Skin, External Approach
+0HCDXZZ	1	Extirpation of Matter from Right Lower Arm Skin, External Approach
+0HCEXZZ	1	Extirpation of Matter from Left Lower Arm Skin, External Approach
+0HCFXZZ	1	Extirpation of Matter from Right Hand Skin, External Approach
+0HCGXZZ	1	Extirpation of Matter from Left Hand Skin, External Approach
+0HCHXZZ	1	Extirpation of Matter from Right Upper Leg Skin, External Approach
+0HCJXZZ	1	Extirpation of Matter from Left Upper Leg Skin, External Approach
+0HCKXZZ	1	Extirpation of Matter from Right Lower Leg Skin, External Approach
+0HCLXZZ	1	Extirpation of Matter from Left Lower Leg Skin, External Approach
+0HCMXZZ	1	Extirpation of Matter from Right Foot Skin, External Approach
+0HCNXZZ	1	Extirpation of Matter from Left Foot Skin, External Approach
+0HCQXZZ	1	Extirpation of Matter from Finger Nail, External Approach
+0HCRXZZ	1	Extirpation of Matter from Toe Nail, External Approach
+0HCT0ZZ	1	Extirpation of Matter from Right Breast, Open Approach
+0HCT3ZZ	1	Extirpation of Matter from Right Breast, Percutaneous Approach
+0HCT7ZZ	1	Extirpation of Matter from Right Breast, Via Natural or Artificial Opening
+0HCT8ZZ	1	Extirpation of Matter from Right Breast, Via Natural or Artificial Opening Endoscopic
+0HCU0ZZ	1	Extirpation of Matter from Left Breast, Open Approach
+0HCU3ZZ	1	Extirpation of Matter from Left Breast, Percutaneous Approach
+0HCU7ZZ	1	Extirpation of Matter from Left Breast, Via Natural or Artificial Opening
+0HCU8ZZ	1	Extirpation of Matter from Left Breast, Via Natural or Artificial Opening Endoscopic
+0HCV0ZZ	1	Extirpation of Matter from Bilateral Breast, Open Approach
+0HCV3ZZ	1	Extirpation of Matter from Bilateral Breast, Percutaneous Approach
+0HCV7ZZ	1	Extirpation of Matter from Bilateral Breast, Via Natural or Artificial Opening
+0HCV8ZZ	1	Extirpation of Matter from Bilateral Breast, Via Natural or Artificial Opening Endoscopic
+0HCW0ZZ	1	Extirpation of Matter from Right Nipple, Open Approach
+0HCW3ZZ	1	Extirpation of Matter from Right Nipple, Percutaneous Approach
+0HCW7ZZ	1	Extirpation of Matter from Right Nipple, Via Natural or Artificial Opening
+0HCW8ZZ	1	Extirpation of Matter from Right Nipple, Via Natural or Artificial Opening Endoscopic
+0HCWXZZ	1	Extirpation of Matter from Right Nipple, External Approach
+0HCX0ZZ	1	Extirpation of Matter from Left Nipple, Open Approach
+0HCX3ZZ	1	Extirpation of Matter from Left Nipple, Percutaneous Approach
+0HCX7ZZ	1	Extirpation of Matter from Left Nipple, Via Natural or Artificial Opening
+0HCX8ZZ	1	Extirpation of Matter from Left Nipple, Via Natural or Artificial Opening Endoscopic
+0HCXXZZ	1	Extirpation of Matter from Left Nipple, External Approach
+0HD	0	Skin and Breast, Extraction
+0HD0XZZ	1	Extraction of Scalp Skin, External Approach
+0HD1XZZ	1	Extraction of Face Skin, External Approach
+0HD2XZZ	1	Extraction of Right Ear Skin, External Approach
+0HD3XZZ	1	Extraction of Left Ear Skin, External Approach
+0HD4XZZ	1	Extraction of Neck Skin, External Approach
+0HD5XZZ	1	Extraction of Chest Skin, External Approach
+0HD6XZZ	1	Extraction of Back Skin, External Approach
+0HD7XZZ	1	Extraction of Abdomen Skin, External Approach
+0HD8XZZ	1	Extraction of Buttock Skin, External Approach
+0HD9XZZ	1	Extraction of Perineum Skin, External Approach
+0HDAXZZ	1	Extraction of Inguinal Skin, External Approach
+0HDBXZZ	1	Extraction of Right Upper Arm Skin, External Approach
+0HDCXZZ	1	Extraction of Left Upper Arm Skin, External Approach
+0HDDXZZ	1	Extraction of Right Lower Arm Skin, External Approach
+0HDEXZZ	1	Extraction of Left Lower Arm Skin, External Approach
+0HDFXZZ	1	Extraction of Right Hand Skin, External Approach
+0HDGXZZ	1	Extraction of Left Hand Skin, External Approach
+0HDHXZZ	1	Extraction of Right Upper Leg Skin, External Approach
+0HDJXZZ	1	Extraction of Left Upper Leg Skin, External Approach
+0HDKXZZ	1	Extraction of Right Lower Leg Skin, External Approach
+0HDLXZZ	1	Extraction of Left Lower Leg Skin, External Approach
+0HDMXZZ	1	Extraction of Right Foot Skin, External Approach
+0HDNXZZ	1	Extraction of Left Foot Skin, External Approach
+0HDQXZZ	1	Extraction of Finger Nail, External Approach
+0HDRXZZ	1	Extraction of Toe Nail, External Approach
+0HDSXZZ	1	Extraction of Hair, External Approach
+0HDT0ZZ	1	Extraction of Right Breast, Open Approach
+0HDU0ZZ	1	Extraction of Left Breast, Open Approach
+0HDV0ZZ	1	Extraction of Bilateral Breast, Open Approach
+0HDY0ZZ	1	Extraction of Supernumerary Breast, Open Approach
+0HH	0	Skin and Breast, Insertion
+0HHPXYZ	1	Insertion of Other Device into Skin, External Approach
+0HHT01Z	1	Insertion of Radioactive Element into Right Breast, Open Approach
+0HHT0NZ	1	Insertion of Tissue Expander into Right Breast, Open Approach
+0HHT0YZ	1	Insertion of Other Device into Right Breast, Open Approach
+0HHT31Z	1	Insertion of Radioactive Element into Right Breast, Percutaneous Approach
+0HHT3NZ	1	Insertion of Tissue Expander into Right Breast, Percutaneous Approach
+0HHT3YZ	1	Insertion of Other Device into Right Breast, Percutaneous Approach
+0HHT71Z	1	Insertion of Radioactive Element into Right Breast, Via Natural or Artificial Opening
+0HHT7NZ	1	Insertion of Tissue Expander into Right Breast, Via Natural or Artificial Opening
+0HHT7YZ	1	Insertion of Other Device into Right Breast, Via Natural or Artificial Opening
+0HHT81Z	1	Insertion of Radioactive Element into Right Breast, Via Natural or Artificial Opening Endoscopic
+0HHT8NZ	1	Insertion of Tissue Expander into Right Breast, Via Natural or Artificial Opening Endoscopic
+0HHT8YZ	1	Insertion of Other Device into Right Breast, Via Natural or Artificial Opening Endoscopic
+0HHU01Z	1	Insertion of Radioactive Element into Left Breast, Open Approach
+0HHU0NZ	1	Insertion of Tissue Expander into Left Breast, Open Approach
+0HHU0YZ	1	Insertion of Other Device into Left Breast, Open Approach
+0HHU31Z	1	Insertion of Radioactive Element into Left Breast, Percutaneous Approach
+0HHU3NZ	1	Insertion of Tissue Expander into Left Breast, Percutaneous Approach
+0HHU3YZ	1	Insertion of Other Device into Left Breast, Percutaneous Approach
+0HHU71Z	1	Insertion of Radioactive Element into Left Breast, Via Natural or Artificial Opening
+0HHU7NZ	1	Insertion of Tissue Expander into Left Breast, Via Natural or Artificial Opening
+0HHU7YZ	1	Insertion of Other Device into Left Breast, Via Natural or Artificial Opening
+0HHU81Z	1	Insertion of Radioactive Element into Left Breast, Via Natural or Artificial Opening Endoscopic
+0HHU8NZ	1	Insertion of Tissue Expander into Left Breast, Via Natural or Artificial Opening Endoscopic
+0HHU8YZ	1	Insertion of Other Device into Left Breast, Via Natural or Artificial Opening Endoscopic
+0HHV01Z	1	Insertion of Radioactive Element into Bilateral Breast, Open Approach
+0HHV0NZ	1	Insertion of Tissue Expander into Bilateral Breast, Open Approach
+0HHV31Z	1	Insertion of Radioactive Element into Bilateral Breast, Percutaneous Approach
+0HHV3NZ	1	Insertion of Tissue Expander into Bilateral Breast, Percutaneous Approach
+0HHV71Z	1	Insertion of Radioactive Element into Bilateral Breast, Via Natural or Artificial Opening
+0HHV7NZ	1	Insertion of Tissue Expander into Bilateral Breast, Via Natural or Artificial Opening
+0HHV81Z	1	Insertion of Radioactive Element into Bilateral Breast, Via Natural or Artificial Opening Endoscopic
+0HHV8NZ	1	Insertion of Tissue Expander into Bilateral Breast, Via Natural or Artificial Opening Endoscopic
+0HHW01Z	1	Insertion of Radioactive Element into Right Nipple, Open Approach
+0HHW0NZ	1	Insertion of Tissue Expander into Right Nipple, Open Approach
+0HHW31Z	1	Insertion of Radioactive Element into Right Nipple, Percutaneous Approach
+0HHW3NZ	1	Insertion of Tissue Expander into Right Nipple, Percutaneous Approach
+0HHW71Z	1	Insertion of Radioactive Element into Right Nipple, Via Natural or Artificial Opening
+0HHW7NZ	1	Insertion of Tissue Expander into Right Nipple, Via Natural or Artificial Opening
+0HHW81Z	1	Insertion of Radioactive Element into Right Nipple, Via Natural or Artificial Opening Endoscopic
+0HHW8NZ	1	Insertion of Tissue Expander into Right Nipple, Via Natural or Artificial Opening Endoscopic
+0HHWX1Z	1	Insertion of Radioactive Element into Right Nipple, External Approach
+0HHX01Z	1	Insertion of Radioactive Element into Left Nipple, Open Approach
+0HHX0NZ	1	Insertion of Tissue Expander into Left Nipple, Open Approach
+0HHX31Z	1	Insertion of Radioactive Element into Left Nipple, Percutaneous Approach
+0HHX3NZ	1	Insertion of Tissue Expander into Left Nipple, Percutaneous Approach
+0HHX71Z	1	Insertion of Radioactive Element into Left Nipple, Via Natural or Artificial Opening
+0HHX7NZ	1	Insertion of Tissue Expander into Left Nipple, Via Natural or Artificial Opening
+0HHX81Z	1	Insertion of Radioactive Element into Left Nipple, Via Natural or Artificial Opening Endoscopic
+0HHX8NZ	1	Insertion of Tissue Expander into Left Nipple, Via Natural or Artificial Opening Endoscopic
+0HHXX1Z	1	Insertion of Radioactive Element into Left Nipple, External Approach
+0HJ	0	Skin and Breast, Inspection
+0HJPXZZ	1	Inspection of Skin, External Approach
+0HJQXZZ	1	Inspection of Finger Nail, External Approach
+0HJRXZZ	1	Inspection of Toe Nail, External Approach
+0HJT0ZZ	1	Inspection of Right Breast, Open Approach
+0HJT3ZZ	1	Inspection of Right Breast, Percutaneous Approach
+0HJT7ZZ	1	Inspection of Right Breast, Via Natural or Artificial Opening
+0HJT8ZZ	1	Inspection of Right Breast, Via Natural or Artificial Opening Endoscopic
+0HJU0ZZ	1	Inspection of Left Breast, Open Approach
+0HJU3ZZ	1	Inspection of Left Breast, Percutaneous Approach
+0HJU7ZZ	1	Inspection of Left Breast, Via Natural or Artificial Opening
+0HJU8ZZ	1	Inspection of Left Breast, Via Natural or Artificial Opening Endoscopic
+0HM	0	Skin and Breast, Reattachment
+0HM0XZZ	1	Reattachment of Scalp Skin, External Approach
+0HM1XZZ	1	Reattachment of Face Skin, External Approach
+0HM2XZZ	1	Reattachment of Right Ear Skin, External Approach
+0HM3XZZ	1	Reattachment of Left Ear Skin, External Approach
+0HM4XZZ	1	Reattachment of Neck Skin, External Approach
+0HM5XZZ	1	Reattachment of Chest Skin, External Approach
+0HM6XZZ	1	Reattachment of Back Skin, External Approach
+0HM7XZZ	1	Reattachment of Abdomen Skin, External Approach
+0HM8XZZ	1	Reattachment of Buttock Skin, External Approach
+0HM9XZZ	1	Reattachment of Perineum Skin, External Approach
+0HMAXZZ	1	Reattachment of Inguinal Skin, External Approach
+0HMBXZZ	1	Reattachment of Right Upper Arm Skin, External Approach
+0HMCXZZ	1	Reattachment of Left Upper Arm Skin, External Approach
+0HMDXZZ	1	Reattachment of Right Lower Arm Skin, External Approach
+0HMEXZZ	1	Reattachment of Left Lower Arm Skin, External Approach
+0HMFXZZ	1	Reattachment of Right Hand Skin, External Approach
+0HMGXZZ	1	Reattachment of Left Hand Skin, External Approach
+0HMHXZZ	1	Reattachment of Right Upper Leg Skin, External Approach
+0HMJXZZ	1	Reattachment of Left Upper Leg Skin, External Approach
+0HMKXZZ	1	Reattachment of Right Lower Leg Skin, External Approach
+0HMLXZZ	1	Reattachment of Left Lower Leg Skin, External Approach
+0HMMXZZ	1	Reattachment of Right Foot Skin, External Approach
+0HMNXZZ	1	Reattachment of Left Foot Skin, External Approach
+0HMTXZZ	1	Reattachment of Right Breast, External Approach
+0HMUXZZ	1	Reattachment of Left Breast, External Approach
+0HMVXZZ	1	Reattachment of Bilateral Breast, External Approach
+0HMWXZZ	1	Reattachment of Right Nipple, External Approach
+0HMXXZZ	1	Reattachment of Left Nipple, External Approach
+0HN	0	Skin and Breast, Release
+0HN0XZZ	1	Release Scalp Skin, External Approach
+0HN1XZZ	1	Release Face Skin, External Approach
+0HN2XZZ	1	Release Right Ear Skin, External Approach
+0HN3XZZ	1	Release Left Ear Skin, External Approach
+0HN4XZZ	1	Release Neck Skin, External Approach
+0HN5XZZ	1	Release Chest Skin, External Approach
+0HN6XZZ	1	Release Back Skin, External Approach
+0HN7XZZ	1	Release Abdomen Skin, External Approach
+0HN8XZZ	1	Release Buttock Skin, External Approach
+0HN9XZZ	1	Release Perineum Skin, External Approach
+0HNAXZZ	1	Release Inguinal Skin, External Approach
+0HNBXZZ	1	Release Right Upper Arm Skin, External Approach
+0HNCXZZ	1	Release Left Upper Arm Skin, External Approach
+0HNDXZZ	1	Release Right Lower Arm Skin, External Approach
+0HNEXZZ	1	Release Left Lower Arm Skin, External Approach
+0HNFXZZ	1	Release Right Hand Skin, External Approach
+0HNGXZZ	1	Release Left Hand Skin, External Approach
+0HNHXZZ	1	Release Right Upper Leg Skin, External Approach
+0HNJXZZ	1	Release Left Upper Leg Skin, External Approach
+0HNKXZZ	1	Release Right Lower Leg Skin, External Approach
+0HNLXZZ	1	Release Left Lower Leg Skin, External Approach
+0HNMXZZ	1	Release Right Foot Skin, External Approach
+0HNNXZZ	1	Release Left Foot Skin, External Approach
+0HNQXZZ	1	Release Finger Nail, External Approach
+0HNRXZZ	1	Release Toe Nail, External Approach
+0HNT0ZZ	1	Release Right Breast, Open Approach
+0HNT3ZZ	1	Release Right Breast, Percutaneous Approach
+0HNT7ZZ	1	Release Right Breast, Via Natural or Artificial Opening
+0HNT8ZZ	1	Release Right Breast, Via Natural or Artificial Opening Endoscopic
+0HNU0ZZ	1	Release Left Breast, Open Approach
+0HNU3ZZ	1	Release Left Breast, Percutaneous Approach
+0HNU7ZZ	1	Release Left Breast, Via Natural or Artificial Opening
+0HNU8ZZ	1	Release Left Breast, Via Natural or Artificial Opening Endoscopic
+0HNV0ZZ	1	Release Bilateral Breast, Open Approach
+0HNV3ZZ	1	Release Bilateral Breast, Percutaneous Approach
+0HNV7ZZ	1	Release Bilateral Breast, Via Natural or Artificial Opening
+0HNV8ZZ	1	Release Bilateral Breast, Via Natural or Artificial Opening Endoscopic
+0HNW0ZZ	1	Release Right Nipple, Open Approach
+0HNW3ZZ	1	Release Right Nipple, Percutaneous Approach
+0HNW7ZZ	1	Release Right Nipple, Via Natural or Artificial Opening
+0HNW8ZZ	1	Release Right Nipple, Via Natural or Artificial Opening Endoscopic
+0HNWXZZ	1	Release Right Nipple, External Approach
+0HNX0ZZ	1	Release Left Nipple, Open Approach
+0HNX3ZZ	1	Release Left Nipple, Percutaneous Approach
+0HNX7ZZ	1	Release Left Nipple, Via Natural or Artificial Opening
+0HNX8ZZ	1	Release Left Nipple, Via Natural or Artificial Opening Endoscopic
+0HNXXZZ	1	Release Left Nipple, External Approach
+0HP	0	Skin and Breast, Removal
+0HPPX0Z	1	Removal of Drainage Device from Skin, External Approach
+0HPPX7Z	1	Removal of Autologous Tissue Substitute from Skin, External Approach
+0HPPXJZ	1	Removal of Synthetic Substitute from Skin, External Approach
+0HPPXKZ	1	Removal of Nonautologous Tissue Substitute from Skin, External Approach
+0HPPXYZ	1	Removal of Other Device from Skin, External Approach
+0HPQX0Z	1	Removal of Drainage Device from Finger Nail, External Approach
+0HPQX7Z	1	Removal of Autologous Tissue Substitute from Finger Nail, External Approach
+0HPQXJZ	1	Removal of Synthetic Substitute from Finger Nail, External Approach
+0HPQXKZ	1	Removal of Nonautologous Tissue Substitute from Finger Nail, External Approach
+0HPRX0Z	1	Removal of Drainage Device from Toe Nail, External Approach
+0HPRX7Z	1	Removal of Autologous Tissue Substitute from Toe Nail, External Approach
+0HPRXJZ	1	Removal of Synthetic Substitute from Toe Nail, External Approach
+0HPRXKZ	1	Removal of Nonautologous Tissue Substitute from Toe Nail, External Approach
+0HPSX7Z	1	Removal of Autologous Tissue Substitute from Hair, External Approach
+0HPSXJZ	1	Removal of Synthetic Substitute from Hair, External Approach
+0HPSXKZ	1	Removal of Nonautologous Tissue Substitute from Hair, External Approach
+0HPT00Z	1	Removal of Drainage Device from Right Breast, Open Approach
+0HPT01Z	1	Removal of Radioactive Element from Right Breast, Open Approach
+0HPT07Z	1	Removal of Autologous Tissue Substitute from Right Breast, Open Approach
+0HPT0JZ	1	Removal of Synthetic Substitute from Right Breast, Open Approach
+0HPT0KZ	1	Removal of Nonautologous Tissue Substitute from Right Breast, Open Approach
+0HPT0NZ	1	Removal of Tissue Expander from Right Breast, Open Approach
+0HPT0YZ	1	Removal of Other Device from Right Breast, Open Approach
+0HPT30Z	1	Removal of Drainage Device from Right Breast, Percutaneous Approach
+0HPT31Z	1	Removal of Radioactive Element from Right Breast, Percutaneous Approach
+0HPT37Z	1	Removal of Autologous Tissue Substitute from Right Breast, Percutaneous Approach
+0HPT3JZ	1	Removal of Synthetic Substitute from Right Breast, Percutaneous Approach
+0HPT3KZ	1	Removal of Nonautologous Tissue Substitute from Right Breast, Percutaneous Approach
+0HPT3NZ	1	Removal of Tissue Expander from Right Breast, Percutaneous Approach
+0HPT3YZ	1	Removal of Other Device from Right Breast, Percutaneous Approach
+0HPT70Z	1	Removal of Drainage Device from Right Breast, Via Natural or Artificial Opening
+0HPT71Z	1	Removal of Radioactive Element from Right Breast, Via Natural or Artificial Opening
+0HPT77Z	1	Removal of Autologous Tissue Substitute from Right Breast, Via Natural or Artificial Opening
+0HPT7JZ	1	Removal of Synthetic Substitute from Right Breast, Via Natural or Artificial Opening
+0HPT7KZ	1	Removal of Nonautologous Tissue Substitute from Right Breast, Via Natural or Artificial Opening
+0HPT7NZ	1	Removal of Tissue Expander from Right Breast, Via Natural or Artificial Opening
+0HPT7YZ	1	Removal of Other Device from Right Breast, Via Natural or Artificial Opening
+0HPT80Z	1	Removal of Drainage Device from Right Breast, Via Natural or Artificial Opening Endoscopic
+0HPT81Z	1	Removal of Radioactive Element from Right Breast, Via Natural or Artificial Opening Endoscopic
+0HPT87Z	1	Removal of Autologous Tissue Substitute from Right Breast, Via Natural or Artificial Opening Endoscopic
+0HPT8JZ	1	Removal of Synthetic Substitute from Right Breast, Via Natural or Artificial Opening Endoscopic
+0HPT8KZ	1	Removal of Nonautologous Tissue Substitute from Right Breast, Via Natural or Artificial Opening Endoscopic
+0HPT8NZ	1	Removal of Tissue Expander from Right Breast, Via Natural or Artificial Opening Endoscopic
+0HPT8YZ	1	Removal of Other Device from Right Breast, Via Natural or Artificial Opening Endoscopic
+0HPU00Z	1	Removal of Drainage Device from Left Breast, Open Approach
+0HPU01Z	1	Removal of Radioactive Element from Left Breast, Open Approach
+0HPU07Z	1	Removal of Autologous Tissue Substitute from Left Breast, Open Approach
+0HPU0JZ	1	Removal of Synthetic Substitute from Left Breast, Open Approach
+0HPU0KZ	1	Removal of Nonautologous Tissue Substitute from Left Breast, Open Approach
+0HPU0NZ	1	Removal of Tissue Expander from Left Breast, Open Approach
+0HPU0YZ	1	Removal of Other Device from Left Breast, Open Approach
+0HPU30Z	1	Removal of Drainage Device from Left Breast, Percutaneous Approach
+0HPU31Z	1	Removal of Radioactive Element from Left Breast, Percutaneous Approach
+0HPU37Z	1	Removal of Autologous Tissue Substitute from Left Breast, Percutaneous Approach
+0HPU3JZ	1	Removal of Synthetic Substitute from Left Breast, Percutaneous Approach
+0HPU3KZ	1	Removal of Nonautologous Tissue Substitute from Left Breast, Percutaneous Approach
+0HPU3NZ	1	Removal of Tissue Expander from Left Breast, Percutaneous Approach
+0HPU3YZ	1	Removal of Other Device from Left Breast, Percutaneous Approach
+0HPU70Z	1	Removal of Drainage Device from Left Breast, Via Natural or Artificial Opening
+0HPU71Z	1	Removal of Radioactive Element from Left Breast, Via Natural or Artificial Opening
+0HPU77Z	1	Removal of Autologous Tissue Substitute from Left Breast, Via Natural or Artificial Opening
+0HPU7JZ	1	Removal of Synthetic Substitute from Left Breast, Via Natural or Artificial Opening
+0HPU7KZ	1	Removal of Nonautologous Tissue Substitute from Left Breast, Via Natural or Artificial Opening
+0HPU7NZ	1	Removal of Tissue Expander from Left Breast, Via Natural or Artificial Opening
+0HPU7YZ	1	Removal of Other Device from Left Breast, Via Natural or Artificial Opening
+0HPU80Z	1	Removal of Drainage Device from Left Breast, Via Natural or Artificial Opening Endoscopic
+0HPU81Z	1	Removal of Radioactive Element from Left Breast, Via Natural or Artificial Opening Endoscopic
+0HPU87Z	1	Removal of Autologous Tissue Substitute from Left Breast, Via Natural or Artificial Opening Endoscopic
+0HPU8JZ	1	Removal of Synthetic Substitute from Left Breast, Via Natural or Artificial Opening Endoscopic
+0HPU8KZ	1	Removal of Nonautologous Tissue Substitute from Left Breast, Via Natural or Artificial Opening Endoscopic
+0HPU8NZ	1	Removal of Tissue Expander from Left Breast, Via Natural or Artificial Opening Endoscopic
+0HPU8YZ	1	Removal of Other Device from Left Breast, Via Natural or Artificial Opening Endoscopic
+0HQ	0	Skin and Breast, Repair
+0HQ0XZZ	1	Repair Scalp Skin, External Approach
+0HQ1XZZ	1	Repair Face Skin, External Approach
+0HQ2XZZ	1	Repair Right Ear Skin, External Approach
+0HQ3XZZ	1	Repair Left Ear Skin, External Approach
+0HQ4XZZ	1	Repair Neck Skin, External Approach
+0HQ5XZZ	1	Repair Chest Skin, External Approach
+0HQ6XZZ	1	Repair Back Skin, External Approach
+0HQ7XZZ	1	Repair Abdomen Skin, External Approach
+0HQ8XZZ	1	Repair Buttock Skin, External Approach
+0HQ9XZZ	1	Repair Perineum Skin, External Approach
+0HQAXZZ	1	Repair Inguinal Skin, External Approach
+0HQBXZZ	1	Repair Right Upper Arm Skin, External Approach
+0HQCXZZ	1	Repair Left Upper Arm Skin, External Approach
+0HQDXZZ	1	Repair Right Lower Arm Skin, External Approach
+0HQEXZZ	1	Repair Left Lower Arm Skin, External Approach
+0HQFXZZ	1	Repair Right Hand Skin, External Approach
+0HQGXZZ	1	Repair Left Hand Skin, External Approach
+0HQHXZZ	1	Repair Right Upper Leg Skin, External Approach
+0HQJXZZ	1	Repair Left Upper Leg Skin, External Approach
+0HQKXZZ	1	Repair Right Lower Leg Skin, External Approach
+0HQLXZZ	1	Repair Left Lower Leg Skin, External Approach
+0HQMXZZ	1	Repair Right Foot Skin, External Approach
+0HQNXZZ	1	Repair Left Foot Skin, External Approach
+0HQQXZZ	1	Repair Finger Nail, External Approach
+0HQRXZZ	1	Repair Toe Nail, External Approach
+0HQT0ZZ	1	Repair Right Breast, Open Approach
+0HQT3ZZ	1	Repair Right Breast, Percutaneous Approach
+0HQT7ZZ	1	Repair Right Breast, Via Natural or Artificial Opening
+0HQT8ZZ	1	Repair Right Breast, Via Natural or Artificial Opening Endoscopic
+0HQU0ZZ	1	Repair Left Breast, Open Approach
+0HQU3ZZ	1	Repair Left Breast, Percutaneous Approach
+0HQU7ZZ	1	Repair Left Breast, Via Natural or Artificial Opening
+0HQU8ZZ	1	Repair Left Breast, Via Natural or Artificial Opening Endoscopic
+0HQV0ZZ	1	Repair Bilateral Breast, Open Approach
+0HQV3ZZ	1	Repair Bilateral Breast, Percutaneous Approach
+0HQV7ZZ	1	Repair Bilateral Breast, Via Natural or Artificial Opening
+0HQV8ZZ	1	Repair Bilateral Breast, Via Natural or Artificial Opening Endoscopic
+0HQW0ZZ	1	Repair Right Nipple, Open Approach
+0HQW3ZZ	1	Repair Right Nipple, Percutaneous Approach
+0HQW7ZZ	1	Repair Right Nipple, Via Natural or Artificial Opening
+0HQW8ZZ	1	Repair Right Nipple, Via Natural or Artificial Opening Endoscopic
+0HQWXZZ	1	Repair Right Nipple, External Approach
+0HQX0ZZ	1	Repair Left Nipple, Open Approach
+0HQX3ZZ	1	Repair Left Nipple, Percutaneous Approach
+0HQX7ZZ	1	Repair Left Nipple, Via Natural or Artificial Opening
+0HQX8ZZ	1	Repair Left Nipple, Via Natural or Artificial Opening Endoscopic
+0HQXXZZ	1	Repair Left Nipple, External Approach
+0HQY0ZZ	1	Repair Supernumerary Breast, Open Approach
+0HQY3ZZ	1	Repair Supernumerary Breast, Percutaneous Approach
+0HQY7ZZ	1	Repair Supernumerary Breast, Via Natural or Artificial Opening
+0HQY8ZZ	1	Repair Supernumerary Breast, Via Natural or Artificial Opening Endoscopic
+0HR	0	Skin and Breast, Replacement
+0HR0X72	1	Replacement of Scalp Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR0X73	1	Replacement of Scalp Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR0X74	1	Replacement of Scalp Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR0XJ3	1	Replacement of Scalp Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR0XJ4	1	Replacement of Scalp Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR0XJZ	1	Replacement of Scalp Skin with Synthetic Substitute, External Approach
+0HR0XK3	1	Replacement of Scalp Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR0XK4	1	Replacement of Scalp Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR1X72	1	Replacement of Face Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR1X73	1	Replacement of Face Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR1X74	1	Replacement of Face Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR1XJ3	1	Replacement of Face Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR1XJ4	1	Replacement of Face Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR1XJZ	1	Replacement of Face Skin with Synthetic Substitute, External Approach
+0HR1XK3	1	Replacement of Face Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR1XK4	1	Replacement of Face Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR2X72	1	Replacement of Right Ear Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR2X73	1	Replacement of Right Ear Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR2X74	1	Replacement of Right Ear Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR2XJ3	1	Replacement of Right Ear Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR2XJ4	1	Replacement of Right Ear Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR2XJZ	1	Replacement of Right Ear Skin with Synthetic Substitute, External Approach
+0HR2XK3	1	Replacement of Right Ear Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR2XK4	1	Replacement of Right Ear Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR3X72	1	Replacement of Left Ear Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR3X73	1	Replacement of Left Ear Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR3X74	1	Replacement of Left Ear Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR3XJ3	1	Replacement of Left Ear Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR3XJ4	1	Replacement of Left Ear Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR3XJZ	1	Replacement of Left Ear Skin with Synthetic Substitute, External Approach
+0HR3XK3	1	Replacement of Left Ear Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR3XK4	1	Replacement of Left Ear Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR4X72	1	Replacement of Neck Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR4X73	1	Replacement of Neck Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR4X74	1	Replacement of Neck Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR4XJ3	1	Replacement of Neck Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR4XJ4	1	Replacement of Neck Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR4XJZ	1	Replacement of Neck Skin with Synthetic Substitute, External Approach
+0HR4XK3	1	Replacement of Neck Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR4XK4	1	Replacement of Neck Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR5X72	1	Replacement of Chest Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR5X73	1	Replacement of Chest Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR5X74	1	Replacement of Chest Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR5XJ3	1	Replacement of Chest Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR5XJ4	1	Replacement of Chest Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR5XJZ	1	Replacement of Chest Skin with Synthetic Substitute, External Approach
+0HR5XK3	1	Replacement of Chest Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR5XK4	1	Replacement of Chest Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR6X72	1	Replacement of Back Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR6X73	1	Replacement of Back Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR6X74	1	Replacement of Back Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR6XJ3	1	Replacement of Back Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR6XJ4	1	Replacement of Back Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR6XJZ	1	Replacement of Back Skin with Synthetic Substitute, External Approach
+0HR6XK3	1	Replacement of Back Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR6XK4	1	Replacement of Back Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR7X72	1	Replacement of Abdomen Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR7X73	1	Replacement of Abdomen Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR7X74	1	Replacement of Abdomen Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR7XJ3	1	Replacement of Abdomen Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR7XJ4	1	Replacement of Abdomen Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR7XJZ	1	Replacement of Abdomen Skin with Synthetic Substitute, External Approach
+0HR7XK3	1	Replacement of Abdomen Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR7XK4	1	Replacement of Abdomen Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR8X72	1	Replacement of Buttock Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR8X73	1	Replacement of Buttock Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR8X74	1	Replacement of Buttock Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR8XJ3	1	Replacement of Buttock Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR8XJ4	1	Replacement of Buttock Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR8XJZ	1	Replacement of Buttock Skin with Synthetic Substitute, External Approach
+0HR8XK3	1	Replacement of Buttock Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR8XK4	1	Replacement of Buttock Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HR9X72	1	Replacement of Perineum Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HR9X73	1	Replacement of Perineum Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HR9X74	1	Replacement of Perineum Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HR9XJ3	1	Replacement of Perineum Skin with Synthetic Substitute, Full Thickness, External Approach
+0HR9XJ4	1	Replacement of Perineum Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HR9XJZ	1	Replacement of Perineum Skin with Synthetic Substitute, External Approach
+0HR9XK3	1	Replacement of Perineum Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HR9XK4	1	Replacement of Perineum Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRAX72	1	Replacement of Inguinal Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRAX73	1	Replacement of Inguinal Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRAX74	1	Replacement of Inguinal Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRAXJ3	1	Replacement of Inguinal Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRAXJ4	1	Replacement of Inguinal Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRAXJZ	1	Replacement of Inguinal Skin with Synthetic Substitute, External Approach
+0HRAXK3	1	Replacement of Inguinal Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRAXK4	1	Replacement of Inguinal Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRBX72	1	Replacement of Right Upper Arm Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRBX73	1	Replacement of Right Upper Arm Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRBX74	1	Replacement of Right Upper Arm Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRBXJ3	1	Replacement of Right Upper Arm Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRBXJ4	1	Replacement of Right Upper Arm Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRBXJZ	1	Replacement of Right Upper Arm Skin with Synthetic Substitute, External Approach
+0HRBXK3	1	Replacement of Right Upper Arm Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRBXK4	1	Replacement of Right Upper Arm Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRCX72	1	Replacement of Left Upper Arm Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRCX73	1	Replacement of Left Upper Arm Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRCX74	1	Replacement of Left Upper Arm Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRCXJ3	1	Replacement of Left Upper Arm Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRCXJ4	1	Replacement of Left Upper Arm Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRCXJZ	1	Replacement of Left Upper Arm Skin with Synthetic Substitute, External Approach
+0HRCXK3	1	Replacement of Left Upper Arm Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRCXK4	1	Replacement of Left Upper Arm Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRDX72	1	Replacement of Right Lower Arm Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRDX73	1	Replacement of Right Lower Arm Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRDX74	1	Replacement of Right Lower Arm Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRDXJ3	1	Replacement of Right Lower Arm Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRDXJ4	1	Replacement of Right Lower Arm Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRDXJZ	1	Replacement of Right Lower Arm Skin with Synthetic Substitute, External Approach
+0HRDXK3	1	Replacement of Right Lower Arm Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRDXK4	1	Replacement of Right Lower Arm Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HREX72	1	Replacement of Left Lower Arm Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HREX73	1	Replacement of Left Lower Arm Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HREX74	1	Replacement of Left Lower Arm Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HREXJ3	1	Replacement of Left Lower Arm Skin with Synthetic Substitute, Full Thickness, External Approach
+0HREXJ4	1	Replacement of Left Lower Arm Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HREXJZ	1	Replacement of Left Lower Arm Skin with Synthetic Substitute, External Approach
+0HREXK3	1	Replacement of Left Lower Arm Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HREXK4	1	Replacement of Left Lower Arm Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRFX72	1	Replacement of Right Hand Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRFX73	1	Replacement of Right Hand Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRFX74	1	Replacement of Right Hand Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRFXJ3	1	Replacement of Right Hand Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRFXJ4	1	Replacement of Right Hand Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRFXJZ	1	Replacement of Right Hand Skin with Synthetic Substitute, External Approach
+0HRFXK3	1	Replacement of Right Hand Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRFXK4	1	Replacement of Right Hand Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRGX72	1	Replacement of Left Hand Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRGX73	1	Replacement of Left Hand Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRGX74	1	Replacement of Left Hand Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRGXJ3	1	Replacement of Left Hand Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRGXJ4	1	Replacement of Left Hand Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRGXJZ	1	Replacement of Left Hand Skin with Synthetic Substitute, External Approach
+0HRGXK3	1	Replacement of Left Hand Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRGXK4	1	Replacement of Left Hand Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRHX72	1	Replacement of Right Upper Leg Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRHX73	1	Replacement of Right Upper Leg Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRHX74	1	Replacement of Right Upper Leg Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRHXJ3	1	Replacement of Right Upper Leg Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRHXJ4	1	Replacement of Right Upper Leg Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRHXJZ	1	Replacement of Right Upper Leg Skin with Synthetic Substitute, External Approach
+0HRHXK3	1	Replacement of Right Upper Leg Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRHXK4	1	Replacement of Right Upper Leg Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRJX72	1	Replacement of Left Upper Leg Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRJX73	1	Replacement of Left Upper Leg Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRJX74	1	Replacement of Left Upper Leg Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRJXJ3	1	Replacement of Left Upper Leg Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRJXJ4	1	Replacement of Left Upper Leg Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRJXJZ	1	Replacement of Left Upper Leg Skin with Synthetic Substitute, External Approach
+0HRJXK3	1	Replacement of Left Upper Leg Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRJXK4	1	Replacement of Left Upper Leg Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRKX72	1	Replacement of Right Lower Leg Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRKX73	1	Replacement of Right Lower Leg Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRKX74	1	Replacement of Right Lower Leg Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRKXJ3	1	Replacement of Right Lower Leg Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRKXJ4	1	Replacement of Right Lower Leg Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRKXJZ	1	Replacement of Right Lower Leg Skin with Synthetic Substitute, External Approach
+0HRKXK3	1	Replacement of Right Lower Leg Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRKXK4	1	Replacement of Right Lower Leg Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRLX72	1	Replacement of Left Lower Leg Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRLX73	1	Replacement of Left Lower Leg Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRLX74	1	Replacement of Left Lower Leg Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRLXJ3	1	Replacement of Left Lower Leg Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRLXJ4	1	Replacement of Left Lower Leg Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRLXJZ	1	Replacement of Left Lower Leg Skin with Synthetic Substitute, External Approach
+0HRLXK3	1	Replacement of Left Lower Leg Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRLXK4	1	Replacement of Left Lower Leg Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRMX72	1	Replacement of Right Foot Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRMX73	1	Replacement of Right Foot Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRMX74	1	Replacement of Right Foot Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRMXJ3	1	Replacement of Right Foot Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRMXJ4	1	Replacement of Right Foot Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRMXJZ	1	Replacement of Right Foot Skin with Synthetic Substitute, External Approach
+0HRMXK3	1	Replacement of Right Foot Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRMXK4	1	Replacement of Right Foot Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRNX72	1	Replacement of Left Foot Skin with Autologous Tissue Substitute, Cell Suspension Technique, External Approach
+0HRNX73	1	Replacement of Left Foot Skin with Autologous Tissue Substitute, Full Thickness, External Approach
+0HRNX74	1	Replacement of Left Foot Skin with Autologous Tissue Substitute, Partial Thickness, External Approach
+0HRNXJ3	1	Replacement of Left Foot Skin with Synthetic Substitute, Full Thickness, External Approach
+0HRNXJ4	1	Replacement of Left Foot Skin with Synthetic Substitute, Partial Thickness, External Approach
+0HRNXJZ	1	Replacement of Left Foot Skin with Synthetic Substitute, External Approach
+0HRNXK3	1	Replacement of Left Foot Skin with Nonautologous Tissue Substitute, Full Thickness, External Approach
+0HRNXK4	1	Replacement of Left Foot Skin with Nonautologous Tissue Substitute, Partial Thickness, External Approach
+0HRQX7Z	1	Replacement of Finger Nail with Autologous Tissue Substitute, External Approach
+0HRQXJZ	1	Replacement of Finger Nail with Synthetic Substitute, External Approach
+0HRQXKZ	1	Replacement of Finger Nail with Nonautologous Tissue Substitute, External Approach
+0HRRX7Z	1	Replacement of Toe Nail with Autologous Tissue Substitute, External Approach
+0HRRXJZ	1	Replacement of Toe Nail with Synthetic Substitute, External Approach
+0HRRXKZ	1	Replacement of Toe Nail with Nonautologous Tissue Substitute, External Approach
+0HRSX7Z	1	Replacement of Hair with Autologous Tissue Substitute, External Approach
+0HRSXJZ	1	Replacement of Hair with Synthetic Substitute, External Approach
+0HRSXKZ	1	Replacement of Hair with Nonautologous Tissue Substitute, External Approach
+0HRT075	1	Replacement of Right Breast using Latissimus Dorsi Myocutaneous Flap, Open Approach
+0HRT076	1	Replacement of Right Breast using Transverse Rectus Abdominis Myocutaneous Flap, Open Approach
+0HRT077	1	Replacement of Right Breast using Deep Inferior Epigastric Artery Perforator Flap, Open Approach
+0HRT078	1	Replacement of Right Breast using Superficial Inferior Epigastric Artery Flap, Open Approach
+0HRT079	1	Replacement of Right Breast using Gluteal Artery Perforator Flap, Open Approach
+0HRT07B	1	Replacement of Right Breast using Lumbar Artery Perforator Flap, Open Approach
+0HRT07Z	1	Replacement of Right Breast with Autologous Tissue Substitute, Open Approach
+0HRT0JZ	1	Replacement of Right Breast with Synthetic Substitute, Open Approach
+0HRT0KZ	1	Replacement of Right Breast with Nonautologous Tissue Substitute, Open Approach
+0HRT37Z	1	Replacement of Right Breast with Autologous Tissue Substitute, Percutaneous Approach
+0HRT3JZ	1	Replacement of Right Breast with Synthetic Substitute, Percutaneous Approach
+0HRT3KZ	1	Replacement of Right Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0HRU075	1	Replacement of Left Breast using Latissimus Dorsi Myocutaneous Flap, Open Approach
+0HRU076	1	Replacement of Left Breast using Transverse Rectus Abdominis Myocutaneous Flap, Open Approach
+0HRU077	1	Replacement of Left Breast using Deep Inferior Epigastric Artery Perforator Flap, Open Approach
+0HRU078	1	Replacement of Left Breast using Superficial Inferior Epigastric Artery Flap, Open Approach
+0HRU079	1	Replacement of Left Breast using Gluteal Artery Perforator Flap, Open Approach
+0HRU07B	1	Replacement of Left Breast using Lumbar Artery Perforator Flap, Open Approach
+0HRU07Z	1	Replacement of Left Breast with Autologous Tissue Substitute, Open Approach
+0HRU0JZ	1	Replacement of Left Breast with Synthetic Substitute, Open Approach
+0HRU0KZ	1	Replacement of Left Breast with Nonautologous Tissue Substitute, Open Approach
+0HRU37Z	1	Replacement of Left Breast with Autologous Tissue Substitute, Percutaneous Approach
+0HRU3JZ	1	Replacement of Left Breast with Synthetic Substitute, Percutaneous Approach
+0HRU3KZ	1	Replacement of Left Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0HRV075	1	Replacement of Bilateral Breast using Latissimus Dorsi Myocutaneous Flap, Open Approach
+0HRV076	1	Replacement of Bilateral Breast using Transverse Rectus Abdominis Myocutaneous Flap, Open Approach
+0HRV077	1	Replacement of Bilateral Breast using Deep Inferior Epigastric Artery Perforator Flap, Open Approach
+0HRV078	1	Replacement of Bilateral Breast using Superficial Inferior Epigastric Artery Flap, Open Approach
+0HRV079	1	Replacement of Bilateral Breast using Gluteal Artery Perforator Flap, Open Approach
+0HRV07B	1	Replacement of Bilateral Breast using Lumbar Artery Perforator Flap, Open Approach
+0HRV07Z	1	Replacement of Bilateral Breast with Autologous Tissue Substitute, Open Approach
+0HRV0JZ	1	Replacement of Bilateral Breast with Synthetic Substitute, Open Approach
+0HRV0KZ	1	Replacement of Bilateral Breast with Nonautologous Tissue Substitute, Open Approach
+0HRV37Z	1	Replacement of Bilateral Breast with Autologous Tissue Substitute, Percutaneous Approach
+0HRV3JZ	1	Replacement of Bilateral Breast with Synthetic Substitute, Percutaneous Approach
+0HRV3KZ	1	Replacement of Bilateral Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0HRW07Z	1	Replacement of Right Nipple with Autologous Tissue Substitute, Open Approach
+0HRW0JZ	1	Replacement of Right Nipple with Synthetic Substitute, Open Approach
+0HRW0KZ	1	Replacement of Right Nipple with Nonautologous Tissue Substitute, Open Approach
+0HRW37Z	1	Replacement of Right Nipple with Autologous Tissue Substitute, Percutaneous Approach
+0HRW3JZ	1	Replacement of Right Nipple with Synthetic Substitute, Percutaneous Approach
+0HRW3KZ	1	Replacement of Right Nipple with Nonautologous Tissue Substitute, Percutaneous Approach
+0HRWX7Z	1	Replacement of Right Nipple with Autologous Tissue Substitute, External Approach
+0HRWXJZ	1	Replacement of Right Nipple with Synthetic Substitute, External Approach
+0HRWXKZ	1	Replacement of Right Nipple with Nonautologous Tissue Substitute, External Approach
+0HRX07Z	1	Replacement of Left Nipple with Autologous Tissue Substitute, Open Approach
+0HRX0JZ	1	Replacement of Left Nipple with Synthetic Substitute, Open Approach
+0HRX0KZ	1	Replacement of Left Nipple with Nonautologous Tissue Substitute, Open Approach
+0HRX37Z	1	Replacement of Left Nipple with Autologous Tissue Substitute, Percutaneous Approach
+0HRX3JZ	1	Replacement of Left Nipple with Synthetic Substitute, Percutaneous Approach
+0HRX3KZ	1	Replacement of Left Nipple with Nonautologous Tissue Substitute, Percutaneous Approach
+0HRXX7Z	1	Replacement of Left Nipple with Autologous Tissue Substitute, External Approach
+0HRXXJZ	1	Replacement of Left Nipple with Synthetic Substitute, External Approach
+0HRXXKZ	1	Replacement of Left Nipple with Nonautologous Tissue Substitute, External Approach
+0HS	0	Skin and Breast, Reposition
+0HSSXZZ	1	Reposition Hair, External Approach
+0HST0ZZ	1	Reposition Right Breast, Open Approach
+0HSU0ZZ	1	Reposition Left Breast, Open Approach
+0HSV0ZZ	1	Reposition Bilateral Breast, Open Approach
+0HSWXZZ	1	Reposition Right Nipple, External Approach
+0HSXXZZ	1	Reposition Left Nipple, External Approach
+0HT	0	Skin and Breast, Resection
+0HTQXZZ	1	Resection of Finger Nail, External Approach
+0HTRXZZ	1	Resection of Toe Nail, External Approach
+0HTT0ZZ	1	Resection of Right Breast, Open Approach
+0HTU0ZZ	1	Resection of Left Breast, Open Approach
+0HTV0ZZ	1	Resection of Bilateral Breast, Open Approach
+0HTWXZZ	1	Resection of Right Nipple, External Approach
+0HTXXZZ	1	Resection of Left Nipple, External Approach
+0HTY0ZZ	1	Resection of Supernumerary Breast, Open Approach
+0HU	0	Skin and Breast, Supplement
+0HUT07Z	1	Supplement Right Breast with Autologous Tissue Substitute, Open Approach
+0HUT0JZ	1	Supplement Right Breast with Synthetic Substitute, Open Approach
+0HUT0KZ	1	Supplement Right Breast with Nonautologous Tissue Substitute, Open Approach
+0HUT37Z	1	Supplement Right Breast with Autologous Tissue Substitute, Percutaneous Approach
+0HUT3JZ	1	Supplement Right Breast with Synthetic Substitute, Percutaneous Approach
+0HUT3KZ	1	Supplement Right Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0HUT77Z	1	Supplement Right Breast with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0HUT7JZ	1	Supplement Right Breast with Synthetic Substitute, Via Natural or Artificial Opening
+0HUT7KZ	1	Supplement Right Breast with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0HUT87Z	1	Supplement Right Breast with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUT8JZ	1	Supplement Right Breast with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0HUT8KZ	1	Supplement Right Breast with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUU07Z	1	Supplement Left Breast with Autologous Tissue Substitute, Open Approach
+0HUU0JZ	1	Supplement Left Breast with Synthetic Substitute, Open Approach
+0HUU0KZ	1	Supplement Left Breast with Nonautologous Tissue Substitute, Open Approach
+0HUU37Z	1	Supplement Left Breast with Autologous Tissue Substitute, Percutaneous Approach
+0HUU3JZ	1	Supplement Left Breast with Synthetic Substitute, Percutaneous Approach
+0HUU3KZ	1	Supplement Left Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0HUU77Z	1	Supplement Left Breast with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0HUU7JZ	1	Supplement Left Breast with Synthetic Substitute, Via Natural or Artificial Opening
+0HUU7KZ	1	Supplement Left Breast with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0HUU87Z	1	Supplement Left Breast with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUU8JZ	1	Supplement Left Breast with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0HUU8KZ	1	Supplement Left Breast with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUV07Z	1	Supplement Bilateral Breast with Autologous Tissue Substitute, Open Approach
+0HUV0JZ	1	Supplement Bilateral Breast with Synthetic Substitute, Open Approach
+0HUV0KZ	1	Supplement Bilateral Breast with Nonautologous Tissue Substitute, Open Approach
+0HUV37Z	1	Supplement Bilateral Breast with Autologous Tissue Substitute, Percutaneous Approach
+0HUV3JZ	1	Supplement Bilateral Breast with Synthetic Substitute, Percutaneous Approach
+0HUV3KZ	1	Supplement Bilateral Breast with Nonautologous Tissue Substitute, Percutaneous Approach
+0HUV77Z	1	Supplement Bilateral Breast with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0HUV7JZ	1	Supplement Bilateral Breast with Synthetic Substitute, Via Natural or Artificial Opening
+0HUV7KZ	1	Supplement Bilateral Breast with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0HUV87Z	1	Supplement Bilateral Breast with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUV8JZ	1	Supplement Bilateral Breast with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0HUV8KZ	1	Supplement Bilateral Breast with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUW07Z	1	Supplement Right Nipple with Autologous Tissue Substitute, Open Approach
+0HUW0JZ	1	Supplement Right Nipple with Synthetic Substitute, Open Approach
+0HUW0KZ	1	Supplement Right Nipple with Nonautologous Tissue Substitute, Open Approach
+0HUW37Z	1	Supplement Right Nipple with Autologous Tissue Substitute, Percutaneous Approach
+0HUW3JZ	1	Supplement Right Nipple with Synthetic Substitute, Percutaneous Approach
+0HUW3KZ	1	Supplement Right Nipple with Nonautologous Tissue Substitute, Percutaneous Approach
+0HUW77Z	1	Supplement Right Nipple with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0HUW7JZ	1	Supplement Right Nipple with Synthetic Substitute, Via Natural or Artificial Opening
+0HUW7KZ	1	Supplement Right Nipple with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0HUW87Z	1	Supplement Right Nipple with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUW8JZ	1	Supplement Right Nipple with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0HUW8KZ	1	Supplement Right Nipple with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUWX7Z	1	Supplement Right Nipple with Autologous Tissue Substitute, External Approach
+0HUWXJZ	1	Supplement Right Nipple with Synthetic Substitute, External Approach
+0HUWXKZ	1	Supplement Right Nipple with Nonautologous Tissue Substitute, External Approach
+0HUX07Z	1	Supplement Left Nipple with Autologous Tissue Substitute, Open Approach
+0HUX0JZ	1	Supplement Left Nipple with Synthetic Substitute, Open Approach
+0HUX0KZ	1	Supplement Left Nipple with Nonautologous Tissue Substitute, Open Approach
+0HUX37Z	1	Supplement Left Nipple with Autologous Tissue Substitute, Percutaneous Approach
+0HUX3JZ	1	Supplement Left Nipple with Synthetic Substitute, Percutaneous Approach
+0HUX3KZ	1	Supplement Left Nipple with Nonautologous Tissue Substitute, Percutaneous Approach
+0HUX77Z	1	Supplement Left Nipple with Autologous Tissue Substitute, Via Natural or Artificial Opening
+0HUX7JZ	1	Supplement Left Nipple with Synthetic Substitute, Via Natural or Artificial Opening
+0HUX7KZ	1	Supplement Left Nipple with Nonautologous Tissue Substitute, Via Natural or Artificial Opening
+0HUX87Z	1	Supplement Left Nipple with Autologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUX8JZ	1	Supplement Left Nipple with Synthetic Substitute, Via Natural or Artificial Opening Endoscopic
+0HUX8KZ	1	Supplement Left Nipple with Nonautologous Tissue Substitute, Via Natural or Artificial Opening Endoscopic
+0HUXX7Z	1	Supplement Left Nipple with Autologous Tissue Substitute, External Approach
+0HUXXJZ	1	Supplement Left Nipple with Synthetic Substitute, External Approach
+0HUXXKZ	1	Supplement Left Nipple with Nonautologous Tissue Substitute, External Approach
+0HW	0	Skin and Breast, Revision
+0HWPX0Z	1	Revision of Drainage Device in Skin, External Approach
+0HWPX7Z	1	Revision of Autologous Tissue Substitute in Skin, External Approach
+0HWPXJZ	1	Revision of Synthetic Substitute in Skin, External Approach
+0HWPXKZ	1	Revision of Nonautologous Tissue Substitute in Skin, External Approach
+0HWPXYZ	1	Revision of Other Device in Skin, External Approach
+0HWQX0Z	1	Revision of Drainage Device in Finger Nail, External Approach
+0HWQX7Z	1	Revision of Autologous Tissue Substitute in Finger Nail, External Approach
+0HWQXJZ	1	Revision of Synthetic Substitute in Finger Nail, External Approach
+0HWQXKZ	1	Revision of Nonautologous Tissue Substitute in Finger Nail, External Approach
+0HWRX0Z	1	Revision of Drainage Device in Toe Nail, External Approach
+0HWRX7Z	1	Revision of Autologous Tissue Substitute in Toe Nail, External Approach
+0HWRXJZ	1	Revision of Synthetic Substitute in Toe Nail, External Approach
+0HWRXKZ	1	Revision of Nonautologous Tissue Substitute in Toe Nail, External Approach
+0HWSX7Z	1	Revision of Autologous Tissue Substitute in Hair, External Approach
+0HWSXJZ	1	Revision of Synthetic Substitute in Hair, External Approach
+0HWSXKZ	1	Revision of Nonautologous Tissue Substitute in Hair, External Approach
+0HWT00Z	1	Revision of Drainage Device in Right Breast, Open Approach
+0HWT07Z	1	Revision of Autologous Tissue Substitute in Right Breast, Open Approach
+0HWT0JZ	1	Revision of Synthetic Substitute in Right Breast, Open Approach
+0HWT0KZ	1	Revision of Nonautologous Tissue Substitute in Right Breast, Open Approach
+0HWT0NZ	1	Revision of Tissue Expander in Right Breast, Open Approach
+0HWT0YZ	1	Revision of Other Device in Right Breast, Open Approach
+0HWT30Z	1	Revision of Drainage Device in Right Breast, Percutaneous Approach
+0HWT37Z	1	Revision of Autologous Tissue Substitute in Right Breast, Percutaneous Approach
+0HWT3JZ	1	Revision of Synthetic Substitute in Right Breast, Percutaneous Approach
+0HWT3KZ	1	Revision of Nonautologous Tissue Substitute in Right Breast, Percutaneous Approach
+0HWT3NZ	1	Revision of Tissue Expander in Right Breast, Percutaneous Approach
+0HWT3YZ	1	Revision of Other Device in Right Breast, Percutaneous Approach
+0HWT70Z	1	Revision of Drainage Device in Right Breast, Via Natural or Artificial Opening
+0HWT77Z	1	Revision of Autologous Tissue Substitute in Right Breast, Via Natural or Artificial Opening
+0HWT7JZ	1	Revision of Synthetic Substitute in Right Breast, Via Natural or Artificial Opening
+0HWT7KZ	1	Revision of Nonautologous Tissue Substitute in Right Breast, Via Natural or Artificial Opening
+0HWT7NZ	1	Revision of Tissue Expander in Right Breast, Via Natural or Artificial Opening
+0HWT7YZ	1	Revision of Other Device in Right Breast, Via Natural or Artificial Opening
+0HWT80Z	1	Revision of Drainage Device in Right Breast, Via Natural or Artificial Opening Endoscopic
+0HWT87Z	1	Revision of Autologous Tissue Substitute in Right Breast, Via Natural or Artificial Opening Endoscopic
+0HWT8JZ	1	Revision of Synthetic Substitute in Right Breast, Via Natural or Artificial Opening Endoscopic
+0HWT8KZ	1	Revision of Nonautologous Tissue Substitute in Right Breast, Via Natural or Artificial Opening Endoscopic
+0HWT8NZ	1	Revision of Tissue Expander in Right Breast, Via Natural or Artificial Opening Endoscopic
+0HWT8YZ	1	Revision of Other Device in Right Breast, Via Natural or Artificial Opening Endoscopic
+0HWU00Z	1	Revision of Drainage Device in Left Breast, Open Approach
+0HWU07Z	1	Revision of Autologous Tissue Substitute in Left Breast, Open Approach
+0HWU0JZ	1	Revision of Synthetic Substitute in Left Breast, Open Approach
+0HWU0KZ	1	Revision of Nonautologous Tissue Substitute in Left Breast, Open Approach
+0HWU0NZ	1	Revision of Tissue Expander in Left Breast, Open Approach
+0HWU0YZ	1	Revision of Other Device in Left Breast, Open Approach
+0HWU30Z	1	Revision of Drainage Device in Left Breast, Percutaneous Approach
+0HWU37Z	1	Revision of Autologous Tissue Substitute in Left Breast, Percutaneous Approach
+0HWU3JZ	1	Revision of Synthetic Substitute in Left Breast, Percutaneous Approach
+0HWU3KZ	1	Revision of Nonautologous Tissue Substitute in Left Breast, Percutaneous Approach
+0HWU3NZ	1	Revision of Tissue Expander in Left Breast, Percutaneous Approach
+0HWU3YZ	1	Revision of Other Device in Left Breast, Percutaneous Approach
+0HWU70Z	1	Revision of Drainage Device in Left Breast, Via Natural or Artificial Opening
+0HWU77Z	1	Revision of Autologous Tissue Substitute in Left Breast, Via Natural or Artificial Opening
+0HWU7JZ	1	Revision of Synthetic Substitute in Left Breast, Via Natural or Artificial Opening
+0HWU7KZ	1	Revision of Nonautologous Tissue Substitute in Left Breast, Via Natural or Artificial Opening
+0HWU7NZ	1	Revision of Tissue Expander in Left Breast, Via Natural or Artificial Opening
+0HWU7YZ	1	Revision of Other Device in Left Breast, Via Natural or Artificial Opening
+0HWU80Z	1	Revision of Drainage Device in Left Breast, Via Natural or Artificial Opening Endoscopic
+0HWU87Z	1	Revision of Autologous Tissue Substitute in Left Breast, Via Natural or Artificial Opening Endoscopic
+0HWU8JZ	1	Revision of Synthetic Substitute in Left Breast, Via Natural or Artificial Opening Endoscopic
+0HWU8KZ	1	Revision of Nonautologous Tissue Substitute in Left Breast, Via Natural or Artificial Opening Endoscopic
+0HWU8NZ	1	Revision of Tissue Expander in Left Breast, Via Natural or Artificial Opening Endoscopic
+0HWU8YZ	1	Revision of Other Device in Left Breast, Via Natural or Artificial Opening Endoscopic
+0HX	0	Skin and Breast, Transfer
+0HX0XZZ	1	Transfer Scalp Skin, External Approach
+0HX1XZZ	1	Transfer Face Skin, External Approach
+0HX2XZZ	1	Transfer Right Ear Skin, External Approach
+0HX3XZZ	1	Transfer Left Ear Skin, External Approach
+0HX4XZZ	1	Transfer Neck Skin, External Approach
+0HX5XZZ	1	Transfer Chest Skin, External Approach
+0HX6XZZ	1	Transfer Back Skin, External Approach
+0HX7XZZ	1	Transfer Abdomen Skin, External Approach
+0HX8XZZ	1	Transfer Buttock Skin, External Approach
+0HX9XZZ	1	Transfer Perineum Skin, External Approach
+0HXAXZZ	1	Transfer Inguinal Skin, External Approach
+0HXBXZZ	1	Transfer Right Upper Arm Skin, External Approach
+0HXCXZZ	1	Transfer Left Upper Arm Skin, External Approach
+0HXDXZZ	1	Transfer Right Lower Arm Skin, External Approach
+0HXEXZZ	1	Transfer Left Lower Arm Skin, External Approach
+0HXFXZZ	1	Transfer Right Hand Skin, External Approach
+0HXGXZZ	1	Transfer Left Hand Skin, External Approach
+0HXHXZZ	1	Transfer Right Upper Leg Skin, External Approach
+0HXJXZZ	1	Transfer Left Upper Leg Skin, External Approach
+0HXKXZZ	1	Transfer Right Lower Leg Skin, External Approach
+0HXLXZZ	1	Transfer Left Lower Leg Skin, External Approach
+0HXMXZZ	1	Transfer Right Foot Skin, External Approach
+0HXNXZZ	1	Transfer Left Foot Skin, External Approach

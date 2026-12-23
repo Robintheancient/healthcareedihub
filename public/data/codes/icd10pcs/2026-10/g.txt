@@ -1,0 +1,40 @@
+GZ1	0	Mental Health, Psychological Tests
+GZ10ZZZ	1	Psychological Tests, Developmental
+GZ11ZZZ	1	Psychological Tests, Personality and Behavioral
+GZ12ZZZ	1	Psychological Tests, Intellectual and Psychoeducational
+GZ13ZZZ	1	Psychological Tests, Neuropsychological
+GZ14ZZZ	1	Psychological Tests, Neurobehavioral and Cognitive Status
+GZ2	0	Mental Health, Crisis Intervention
+GZ2ZZZZ	1	Crisis Intervention
+GZ3	0	Mental Health, Medication Management
+GZ3ZZZZ	1	Medication Management
+GZ5	0	Mental Health, Individual Psychotherapy
+GZ50ZZZ	1	Individual Psychotherapy, Interactive
+GZ51ZZZ	1	Individual Psychotherapy, Behavioral
+GZ52ZZZ	1	Individual Psychotherapy, Cognitive
+GZ53ZZZ	1	Individual Psychotherapy, Interpersonal
+GZ54ZZZ	1	Individual Psychotherapy, Psychoanalysis
+GZ55ZZZ	1	Individual Psychotherapy, Psychodynamic
+GZ56ZZZ	1	Individual Psychotherapy, Supportive
+GZ58ZZZ	1	Individual Psychotherapy, Cognitive-Behavioral
+GZ59ZZZ	1	Individual Psychotherapy, Psychophysiological
+GZ6	0	Mental Health, Counseling
+GZ60ZZZ	1	Educational Counseling
+GZ61ZZZ	1	Vocational Counseling
+GZ63ZZZ	1	Other Counseling
+GZ7	0	Mental Health, Family Psychotherapy
+GZ72ZZZ	1	Family Psychotherapy
+GZB	0	Mental Health, Electroconvulsive Therapy
+GZB0ZZZ	1	Electroconvulsive Therapy, Unilateral-Single Seizure
+GZB2ZZZ	1	Electroconvulsive Therapy, Bilateral-Single Seizure
+GZB4ZZZ	1	Other Electroconvulsive Therapy
+GZC	0	Mental Health, Biofeedback
+GZC9ZZZ	1	Biofeedback
+GZF	0	Mental Health, Hypnosis
+GZFZZZZ	1	Hypnosis
+GZG	0	Mental Health, Narcosynthesis
+GZGZZZZ	1	Narcosynthesis
+GZH	0	Mental Health, Group Psychotherapy
+GZHZZZZ	1	Group Psychotherapy
+GZJ	0	Mental Health, Light Therapy
+GZJZZZZ	1	Light Therapy

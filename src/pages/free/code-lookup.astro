@@ -1,0 +1,74 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { u } from '../../lib/url';
+import { SITE } from '../../config';
+import releases from '../../data/code-releases.json';
+
+const today = new Date().toISOString().slice(0, 10);
+const now = <T extends { from: string }>(list: T[]) => [...list].reverse().find((r) => r.from <= today) ?? list[0];
+const icd = now(releases.icd10cm);
+const pcs = now(releases.icd10pcs);
+const tax = now(releases.taxonomy);
+const hcpcs = now(releases.hcpcs);
+const thousands = (x: number) => (Math.floor(x / 1000) * 1000).toLocaleString('en-US');
+const pageUrl = new URL(u('/free/code-lookup/'), Astro.site).href;
+const examples = ['heart attack', 'J45.909', 'knee replacement', 'wheelchair', '0DTJ4ZZ'];
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Medical code lookup: ICD-10-CM, ICD-10-PCS, HCPCS, place of service and provider taxonomy', url: pageUrl,
+  applicationCategory: 'ReferenceApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+---
+<Base title="ICD-10, HCPCS & Taxonomy Code Lookup" description="Free lookup for ICD-10-CM, ICD-10-PCS, HCPCS, place of service and taxonomy codes. Search by code or plain words, and see where each goes in an 837."
+  crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Code lookup', path: '/free/code-lookup/' }]} jsonLd={ld}>
+  <div class="page">
+    <div class="kicker">Free · no sign-in</div>
+    <h1>Medical code lookup</h1>
+    <p class="lede">Search ICD-10-CM, ICD-10-PCS, HCPCS, place of service and provider taxonomy codes in one place. Type a code to see what it means, or type a few words to find the code. Open any result to see where that code goes in an electronic claim (the 837).</p>
+
+    <form class="site-search" id="code-form" role="search" data-base={u('/data/codes/')} data-releases={JSON.stringify(releases)}>
+      <label for="cq" class="sr-only">Code or words to look up</label>
+      <input id="cq" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="100" placeholder="Try J45.909 or heart attack" />
+      <button type="submit" class="btn primary">Look up</button>
+    </form>
+    <p class="search-try" id="code-try">Try: {examples.map((e, i) => <>{i > 0 && ' · '}<button type="button" class="code-eg" data-q={e}>{e}</button></>)}</p>
+    <div class="search-filters" id="code-filters" role="group" aria-label="Which codes to search">
+      <button type="button" data-set="" aria-pressed="true">All codes</button>
+      <button type="button" data-set="icd10cm" aria-pressed="false">Diagnoses (ICD-10-CM)</button>
+      <button type="button" data-set="icd10pcs" aria-pressed="false">Inpatient procedures (ICD-10-PCS)</button>
+      <button type="button" data-set="hcpcs" aria-pressed="false">Supplies, drugs, services (HCPCS)</button>
+      <button type="button" data-set="pos" aria-pressed="false">Place of service</button>
+      <button type="button" data-set="taxonomy" aria-pressed="false">Provider taxonomy</button>
+    </div>
+    <p class="search-status" id="code-status" role="status" aria-live="polite"></p>
+    <div id="code-note" class="notice" hidden></div>
+    <ol class="code-results" id="code-results"></ol>
+    <button type="button" class="btn outline" id="code-more" hidden>Show more</button>
+    <noscript><p>The lookup needs JavaScript. You can download the same code files from CMS: <a href="https://www.cms.gov/medicare/coding-billing/ICD-10-codes">ICD-10-CM and ICD-10-PCS</a> and <a href="https://www.cms.gov/medicare/coding/hcpcsreleasecodesets/hcpcs-quarterly-update">HCPCS Level II</a>.</p></noscript>
+
+    <h2>Which codes are here</h2>
+    <StackTable head={['Code set', 'What it covers']} rows={[
+      ['ICD-10-CM', `Diagnoses: why the patient was seen. More than ${thousands(icd.billable)} can go on a claim; the rest are headings above them.`],
+      ['ICD-10-PCS', `Procedures done during an inpatient hospital stay, such as a knee replacement. More than ${thousands(pcs.billable)} codes, all seven characters.`],
+      ['HCPCS Level II', 'Supplies, equipment, ambulance rides, drugs given by a provider, and some services. One letter and four digits.'],
+      ['Place of service', `Where the care happened, such as 11 for an office. ${releases.pos[0].codes} two-digit codes, used on professional claims.`],
+      ['Provider taxonomy', `The provider's type and specialty, such as family medicine. ${tax.codes} codes, ten characters each.`],
+    ]} />
+    <p id="code-release">In effect today: ICD-10-CM {icd.label}, ICD-10-PCS {pcs.label} and HCPCS {hcpcs.label}.</p>
+    <p>When the government posts a new list, it is loaded here ahead of time and takes over on the day it starts.</p>
+
+    <h2>Before you use a code</h2>
+    <ul>
+      <li><b>The date matters.</b> A code has to be valid on the date of service (the discharge date for an inpatient stay), not the day the claim is sent. This page shows the codes in effect today.</li>
+      <li><b>A listed code is not a covered code.</b> Coverage and payment depend on the health plan.</li>
+      <li><b>Words only get you close.</b> Coders confirm the choice against the official index, notes and guidelines, which this page does not include.</li>
+      <li><b>Never type patient details here.</b> Your searches run inside your browser. We don't send them to our server or to Google Analytics.</li>
+    </ul>
+    <p class="meta">Sources: CMS, <a href="https://www.cms.gov/medicare/coding-billing/ICD-10-codes">ICD-10-CM and ICD-10-PCS code files</a> and <a href="https://www.cms.gov/medicare/coding/hcpcsreleasecodesets/hcpcs-quarterly-update">HCPCS Level II quarterly file</a> and <a href="https://www.cms.gov/medicare/coding-billing/place-of-service-codes/code-sets">place of service codes</a>; NUCC, <a href="https://www.nucc.org/index.php/code-sets-mainmenu-41/provider-taxonomy-mainmenu-40">Health Care Provider Taxonomy</a> ({tax.label}). ICD-10-CM is maintained by the National Center for Health Statistics, ICD-10-PCS and HCPCS Level II by CMS. The everyday-word matches are ours. For education, not coding advice.</p>
+    <p class="meta" id="taxonomy-notice"><b>Provider taxonomy notice.</b> Health Care Provider Taxonomy Code Set © Copyright 2026 American Medical Association. Published in cooperation with the National Uniform Claim Committee (NUCC) by the American Medical Association. Used with permission. Its text is shown unchanged and provided “AS IS” without warranty of any kind; the AMA, the NUCC and its members are not responsible for any use of it. Applicable FARS/DFARS restrictions apply. Including it does not mean the AMA or the NUCC endorses this site. It is provided here for use in the United States. You may pass it on only on the same terms, with these notices kept: see the <a href="https://nucc.org/index.php/nucc-structure-mainmenu-36/contact-us-mainmenu-34?id=111">NUCC permission terms</a>.</p>
+    <p class="meta">Next: see how a claim is built in the <a href={u('/b/1/11/')}>Chapter 11 companion</a>, or look up a term in the <a href={u('/glossary/')}>glossary</a>.</p>
+  </div>
+  <script is:inline src={u('/js/code-lookup.js')} defer></script>
+</Base>

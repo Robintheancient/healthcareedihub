@@ -1,0 +1,572 @@
+X05	0	New Technology, Nervous System, Destruction
+X051329	1	Destruction of Renal Sympathetic Nerve(s) using Ultrasound Ablation, Percutaneous Approach, New Technology Group 9
+X05133A	1	Destruction of Renal Sympathetic Nerve(s) using Radiofrequency Ablation, Percutaneous Approach, New Technology Group 10
+X05233B	1	Destruction of Thoracic Sympathetic Nerve, Cardiac Plexus using Radiofrequency Ablation, Percutaneous Approach, New Technology Group 11
+X053X4B	1	Destruction of Brain using Focused Ultrasound Therapy, External Approach, New Technology Group 11
+X0H	0	New Technology, Nervous System, Insertion
+X0H008C	1	Insertion of Electrode Array, Single into Brain, Open Approach, New Technology Group 12
+X0H009C	1	Insertion of Electrode Array, Multiple into Brain, Open Approach, New Technology Group 12
+X0HK3Q8	1	Insertion of Neurostimulator Lead into Sphenopalatine Ganglion, Percutaneous Approach, New Technology Group 8
+X0HQ05C	1	Insertion of Leadless Neurostimulator Generator into Vagus Nerve, Open Approach, New Technology Group 12
+X0HQ3R8	1	Insertion of Neurostimulator Lead with Paired Stimulation System into Vagus Nerve, Percutaneous Approach, New Technology Group 8
+X0Z	0	New Technology, Nervous System
+X0Z0X18	1	Computer-assisted Transcranial Magnetic Stimulation of Prefrontal Cortex, New Technology Group 8
+X27	0	New Technology, Cardiovascular System, Dilation
+X2723CB	1	Dilation of Inferior Vena Cava and Iliocaval Confluence with Open-structure Polymer Lattice Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27339B	1	Dilation of Right Pulmonary Artery with Expandable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27439B	1	Dilation of Left Pulmonary Artery with Expandable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27535B	1	Dilation of Right Subclavian Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27635B	1	Dilation of Left Subclavian Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27735B	1	Dilation of Right Axillary Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27835B	1	Dilation of Left Axillary Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27935B	1	Dilation of Right Brachial Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27A35B	1	Dilation of Left Brachial Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27B35B	1	Dilation of Right Basilic Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27C35B	1	Dilation of Left Basilic Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27D35B	1	Dilation of Right Cephalic Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27E35B	1	Dilation of Left Cephalic Vein with Cell Impermeable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27P3NC	1	Dilation of Right Anterior Tibial Artery with Intraluminal Device(s), Small-diameter, Percutaneous Approach, New Technology Group 12
+X27P3TA	1	Dilation of Right Anterior Tibial Artery with Intraluminal Device, Everolimus-eluting Resorbable Scaffold(s), Percutaneous Approach, New Technology Group 10
+X27Q3NC	1	Dilation of Left Anterior Tibial Artery with Intraluminal Device(s), Small-diameter, Percutaneous Approach, New Technology Group 12
+X27Q3TA	1	Dilation of Left Anterior Tibial Artery with Intraluminal Device, Everolimus-eluting Resorbable Scaffold(s), Percutaneous Approach, New Technology Group 10
+X27R3NC	1	Dilation of Right Posterior Tibial Artery with Intraluminal Device(s), Small-diameter, Percutaneous Approach, New Technology Group 12
+X27R3TA	1	Dilation of Right Posterior Tibial Artery with Intraluminal Device, Everolimus-eluting Resorbable Scaffold(s), Percutaneous Approach, New Technology Group 10
+X27S3NC	1	Dilation of Left Posterior Tibial Artery with Intraluminal Device(s), Small-diameter, Percutaneous Approach, New Technology Group 12
+X27S3TA	1	Dilation of Left Posterior Tibial Artery with Intraluminal Device, Everolimus-eluting Resorbable Scaffold(s), Percutaneous Approach, New Technology Group 10
+X27T3NC	1	Dilation of Right Peroneal Artery with Intraluminal Device(s), Small-diameter, Percutaneous Approach, New Technology Group 12
+X27T3TA	1	Dilation of Right Peroneal Artery with Intraluminal Device, Everolimus-eluting Resorbable Scaffold(s), Percutaneous Approach, New Technology Group 10
+X27U3NC	1	Dilation of Left Peroneal Artery with Intraluminal Device(s), Small-diameter, Percutaneous Approach, New Technology Group 12
+X27U3TA	1	Dilation of Left Peroneal Artery with Intraluminal Device, Everolimus-eluting Resorbable Scaffold(s), Percutaneous Approach, New Technology Group 10
+X27W39B	1	Dilation of Thoracic Aorta, Descending with Expandable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X27X39B	1	Dilation of Thoracic Aorta, Ascending/Arch with Expandable Intraluminal Device, Percutaneous Approach, New Technology Group 11
+X28	0	New Technology, Cardiovascular System, Division
+X28F3VA	1	Division of Aortic Valve using Intraluminal Bioprosthetic Valve Leaflet Splitting Technology in Existing Valve, Percutaneous Approach, New Technology Group 10
+X28F3WB	1	Division of Aortic Valve using Leaflet Laceration, Radiofrequency Energy, Percutaneous Approach, New Technology Group 11
+X28M3DC	1	Division of Ventricular Septum using Transcatheter Septal Scoring Technique, Percutaneous Approach, New Technology Group 12
+X2A	0	New Technology, Cardiovascular System, Assistance
+X2A7358	1	Intermittent Coronary Sinus Occlusion, Percutaneous Approach, New Technology Group 8
+X2AH34B	1	Right Common Carotid Artery Cerebral Embolic Filtration, Single Integrated Distal Filter, Percutaneous Approach, New Technology Group 11
+X2AJ34B	1	Left Common Carotid Artery Cerebral Embolic Filtration, Single Integrated Distal Filter, Percutaneous Approach, New Technology Group 11
+X2AK34B	1	Right Internal Carotid Artery Cerebral Embolic Filtration, Single Integrated Distal Filter, Percutaneous Approach, New Technology Group 11
+X2AL34B	1	Left Internal Carotid Artery Cerebral Embolic Filtration, Single Integrated Distal Filter, Percutaneous Approach, New Technology Group 11
+X2C	0	New Technology, Cardiovascular System, Extirpation
+X2CP3T7	1	Extirpation of Matter from Abdominal Aorta using Computer-aided Mechanical Aspiration, Percutaneous Approach, New Technology Group 7
+X2CQ3T7	1	Extirpation of Matter from Right Upper Extremity Vein using Computer-aided Mechanical Aspiration, Percutaneous Approach, New Technology Group 7
+X2CR3T7	1	Extirpation of Matter from Left Upper Extremity Vein using Computer-aided Mechanical Aspiration, Percutaneous Approach, New Technology Group 7
+X2CS3T7	1	Extirpation of Matter from Right Lower Extremity Artery using Computer-aided Mechanical Aspiration, Percutaneous Approach, New Technology Group 7
+X2CT3T7	1	Extirpation of Matter from Left Lower Extremity Artery using Computer-aided Mechanical Aspiration, Percutaneous Approach, New Technology Group 7
+X2CU3T7	1	Extirpation of Matter from Right Lower Extremity Vein using Computer-aided Mechanical Aspiration, Percutaneous Approach, New Technology Group 7
+X2CV3T7	1	Extirpation of Matter from Left Lower Extremity Vein using Computer-aided Mechanical Aspiration, Percutaneous Approach, New Technology Group 7
+X2CY3T7	1	Extirpation of Matter from Great Vessel using Computer-aided Mechanical Aspiration, Percutaneous Approach, New Technology Group 7
+X2F	0	New Technology, Cardiovascular System, Fragmentation
+X2F63QC	1	Fragmentation of Right Common Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12
+X2F73QC	1	Fragmentation of Left Common Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12
+X2F83QC	1	Fragmentation of Right Internal Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12
+X2F93QC	1	Fragmentation of Left Internal Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12
+X2FA3QC	1	Fragmentation of Right External Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12
+X2FB3QC	1	Fragmentation of Left External Carotid Artery using Intravascular Lithotripsy, Percutaneous Approach, New Technology Group 12
+X2H	0	New Technology, Cardiovascular System, Insertion
+X2H03BB	1	Insertion of Volume Sensor Management Device into Inferior Vena Cava, Percutaneous Approach, New Technology Group 11
+X2H03R9	1	Insertion of Intraluminal Device, Bioprosthetic Valve into Inferior Vena Cava, Percutaneous Approach, New Technology Group 9
+X2H13R9	1	Insertion of Intraluminal Device, Bioprosthetic Valve into Superior Vena Cava, Percutaneous Approach, New Technology Group 9
+X2H13XB	1	Insertion of Temporary Phrenic Nerve/Diaphragm Stimulation Electrodes into Superior Vena Cava, Percutaneous Approach, New Technology Group 11
+X2H20R9	1	Insertion of Intraluminal Device, Bioprosthetic Valve into Right Femoral Vein, Open Approach, New Technology Group 9
+X2H30R9	1	Insertion of Intraluminal Device, Bioprosthetic Valve into Left Femoral Vein, Open Approach, New Technology Group 9
+X2H43MC	1	Insertion of Temporary Intraluminal Device, Venous Angle Decompression using Impeller Pump into Left Innominate Vein, Percutaneous Approach, New Technology Group 12
+X2H63V9	1	Insertion of Dual-Chamber Intracardiac Pacemaker into Right Atrium, Percutaneous Approach, New Technology Group 9
+X2HK3V9	1	Insertion of Dual-Chamber Intracardiac Pacemaker into Right Ventricle, Percutaneous Approach, New Technology Group 9
+X2HL0F9	1	Insertion of Conduit to Short-term External Heart Assist System into Right Axillary Artery, Open Approach, New Technology Group 9
+X2HM0F9	1	Insertion of Conduit to Short-term External Heart Assist System into Left Axillary Artery, Open Approach, New Technology Group 9
+X2HM3GB	1	Insertion of Lumenless Small-diameter Defibrillator Lead into Ventricular Septum, Percutaneous Approach, New Technology Group 11
+X2HN37B	1	Insertion of Endocardiac Pacing Electrode into Left Ventricle, Percutaneous Approach, New Technology Group 11
+X2HP38B	1	Insertion of Temporary Intraluminal Device into Right Anterior Tibial Artery, Percutaneous Approach, New Technology Group 11
+X2HQ38B	1	Insertion of Temporary Intraluminal Device into Left Anterior Tibial Artery, Percutaneous Approach, New Technology Group 11
+X2HR38B	1	Insertion of Temporary Intraluminal Device into Right Posterior Tibial Artery, Percutaneous Approach, New Technology Group 11
+X2HS38B	1	Insertion of Temporary Intraluminal Device into Left Posterior Tibial Artery, Percutaneous Approach, New Technology Group 11
+X2HT38B	1	Insertion of Temporary Intraluminal Device into Right Peroneal Artery, Percutaneous Approach, New Technology Group 11
+X2HU38B	1	Insertion of Temporary Intraluminal Device into Left Peroneal Artery, Percutaneous Approach, New Technology Group 11
+X2HV3GB	1	Insertion of Lumenless Small-diameter Defibrillator Lead into Right Ventricle, Percutaneous Approach, New Technology Group 11
+X2HX0F9	1	Insertion of Conduit to Short-term External Heart Assist System into Thoracic Aorta, Ascending, Open Approach, New Technology Group 9
+X2J	0	New Technology, Cardiovascular System, Inspection
+X2JAX47	1	Inspection of Heart using Transthoracic Echocardiography, Computer-aided Guidance, New Technology Group 7
+X2K	0	New Technology, Cardiovascular System, Bypass
+X2K00FB	1	Bypass Inferior Vena Cava using Autologous Cell Seeded Tissue Engineered Resorbable Scaffold to Pulmonary Artery, Open Approach, New Technology Group 11
+X2KA30A	1	Bypass Left Atrium using Conduit through Coronary Sinus to Right Atrium, Percutaneous Approach, New Technology Group 10
+X2KG0FB	1	Bypass Hepatic Vein using Autologous Cell Seeded Tissue Engineered Resorbable Scaffold to Pulmonary Artery, Open Approach, New Technology Group 11
+X2KH3D9	1	Bypass Right Femoral Artery using Conduit through Femoral Vein to Superficial Femoral Artery, Percutaneous Approach, New Technology Group 9
+X2KH3E9	1	Bypass Right Femoral Artery using Conduit through Femoral Vein to Popliteal Artery, Percutaneous Approach, New Technology Group 9
+X2KJ3D9	1	Bypass Left Femoral Artery using Conduit through Femoral Vein to Superficial Femoral Artery, Percutaneous Approach, New Technology Group 9
+X2KJ3E9	1	Bypass Left Femoral Artery using Conduit through Femoral Vein to Popliteal Artery, Percutaneous Approach, New Technology Group 9
+X2R	0	New Technology, Cardiovascular System, Replacement
+X2R50WA	1	Replacement of Right Upper Extremity Artery using Bioengineered Human Acellular Vessel, Open Approach, New Technology Group 10
+X2R60WA	1	Replacement of Left Upper Extremity Artery using Bioengineered Human Acellular Vessel, Open Approach, New Technology Group 10
+X2R70WA	1	Replacement of Right Lower Extremity Artery using Bioengineered Human Acellular Vessel, Open Approach, New Technology Group 10
+X2R80WA	1	Replacement of Left Lower Extremity Artery using Bioengineered Human Acellular Vessel, Open Approach, New Technology Group 10
+X2RF3LC	1	Replacement of Aortic Valve using Zooplastic Tissue, with Integrated Native Leaflet Clipping Locators, Percutaneous Approach, New Technology Group 12
+X2RG3FC	1	Replacement of Mitral Valve with Balloon-expandable Bioprosthetic Valve with Dock, Percutaneous Approach, New Technology Group 12
+X2RH0GC	1	Replacement of Pulmonary Valve using Size-Adjustable Synthetic Substitute, Open Approach, New Technology Group 12
+X2RJ3RA	1	Replacement of Tricuspid Valve with Multi-plane Flex Technology Bioprosthetic Valve, Percutaneous Approach, New Technology Group 10
+X2RX0N7	1	Replacement of Thoracic Aorta, Arch using Branched Synthetic Substitute with Intraluminal Device, Open Approach, New Technology Group 7
+X2U	0	New Technology, Cardiovascular System, Supplement
+X2U4079	1	Supplement Coronary Artery/Arteries with Vein Graft Extraluminal Support Device(s), Open Approach, New Technology Group 9
+X2U93YA	1	Supplement Right Atrium with Intraluminal Device, Heterotopic Bioprosthetic Valve(s), Percutaneous Approach, New Technology Group 10
+X2UQ0P9	1	Supplement Right Upper Extremity Vein with Synthetic Substitute, Extraluminal Support Device, Open Approach, New Technology Group 9
+X2UR0P9	1	Supplement Left Upper Extremity Vein with Synthetic Substitute, Extraluminal Support Device, Open Approach, New Technology Group 9
+X2V	0	New Technology, Cardiovascular System, Restriction
+X2V73Q7	1	Restriction of Coronary Sinus with Reduction Device, Percutaneous Approach, New Technology Group 7
+X2VE3SA	1	Restriction of Descending Thoracic Aorta and Abdominal Aorta using Branched Intraluminal Device, Manufactured Integrated System, Four or More Arteries, Percutaneous Approach, New Technology Group 10
+X2VJ3HC	1	Restriction of Thoracic Aorta, Ascending and Arch using Branched Intraluminal Device, Integrated System with Innominate Branch, Percutaneous Approach, New Technology Group 12
+X2VW0N7	1	Restriction of Thoracic Aorta, Descending using Branched Synthetic Substitute with Intraluminal Device, Open Approach, New Technology Group 7
+X2VW3JC	1	Restriction of Thoracic Aorta, Descending using Branched Intraluminal Device, Integrated System Extension, Percutaneous Approach, New Technology Group 12
+X2VX0KC	1	Restriction of Thoracic Aorta, Arch using Branched Intraluminal Device, with Conical Collar, Open Approach, New Technology Group 12
+X2VY06B	1	Restriction of Thoracic Aortic Arch and Descending Thoracic Aorta using Uncovered Intraluminal Device with Support Cuff, Open Approach, New Technology Group 11
+X9H	0	New Technology, Ear, Nose, Sinus, Insertion
+X9HD01B	1	Insertion of Temporary Infusion Device into Right Inner Ear, Open Approach, New Technology Group 11
+X9HE01B	1	Insertion of Temporary Infusion Device into Left Inner Ear, Open Approach, New Technology Group 11
+X9HF01B	1	Insertion of Temporary Infusion Device into Bilateral Inner Ear, Open Approach, New Technology Group 11
+XDJ	0	New Technology, Gastrointestinal System, Inspection
+XDJ07LB	1	Inspection of Upper Intestinal Tract using Ingestible Capsule with Light Absorption Sensor, Via Natural or Artificial Opening, New Technology Group 11
+XDP	0	New Technology, Gastrointestinal System, Irrigation
+XDPH8K7	1	Irrigation of Lower GI using Intraoperative Single-use Oversleeve, Via Natural or Artificial Opening Endoscopic, New Technology Group 7
+XEZ	0	New Technology, Physiological Systems and Anatomical Regions
+XEZ5XKC	1	Computer-Aided Triage and Notification for Imaging Abnormalities in Computed Tomography of Chest, Abdomen and Pelvis, New Technology Group 12
+XEZD3QC	1	Pericardial Cavity Access using Blunt-tip Concealed Needle with Mechanical Gripping Mechanism, Percutaneous Approach, New Technology Group 12
+XEZJ3NC	1	Coronary Artery Access using Image-Guided Crossing and Re-entry System, Percutaneous Approach, New Technology Group 12
+XEZU3HC	1	Computer-Aided Guidance for Intraprocedural Navigation using Ultrasound Imaging with Continuous Needle Tracking in Spinal Canal, Percutaneous Approach, New Technology Group 12
+XEZZXJC	1	High Dimensional Mixture-of-Experts Computer-aided Assessment of Inflammatory Response and Organ Function, for Notification and Triage, New Technology Group 12
+XEZZXLC	1	Computer-Aided Detection and Notification for Imaging Abnormalities in Echocardiography, New Technology Group 12
+XEZZXMC	1	Computer-Aided Detection and Notification for Abnormalities in Electrocardiogram, New Technology Group 12
+XEZZXPC	1	Cardiac Conduction Mechanism, Computer-aided Guidance for Three Dimensional Intraprocedural Navigation using Fluoroscopic Imaging, New Technology Group 12
+XEZZXRC	1	Computer-Aided Detection and Notification of Cardiac Abnormalities using Vital Signs, New Technology Group 12
+XEZZXSC	1	Cardiac Conduction Mechanism, Computer-aided Intraprocedural Visualization for Guidance, New Technology Group 12
+XF5	0	New Technology, Hepatobiliary System and Pancreas, Destruction
+XF50X08	1	Destruction of Liver using Ultrasound-guided Cavitation, External Approach, New Technology Group 8
+XF51X08	1	Destruction of Right Lobe Liver using Ultrasound-guided Cavitation, External Approach, New Technology Group 8
+XF52X08	1	Destruction of Left Lobe Liver using Ultrasound-guided Cavitation, External Approach, New Technology Group 8
+XFJ	0	New Technology, Hepatobiliary System and Pancreas, Inspection
+XFJB3CC	1	Inspection of Hepatobiliary Duct using Single-use Choledochoscope, Percutaneous Approach, New Technology Group 12
+XFJB4CC	1	Inspection of Hepatobiliary Duct using Single-use Choledochoscope, Percutaneous Endoscopic Approach, New Technology Group 12
+XFJB8A7	1	Inspection of Hepatobiliary Duct using Single-use Duodenoscope, New Technology Group 7
+XFJB8BC	1	Inspection of Hepatobiliary Duct using Single-use Cholangioscope, Via Natural or Artificial Opening Endoscopic Approach, New Technology Group 12
+XFJD3CC	1	Inspection of Pancreatic Duct using Single-use Choledochoscope, Percutaneous Approach, New Technology Group 12
+XFJD4CC	1	Inspection of Pancreatic Duct using Single-use Choledochoscope, Percutaneous Endoscopic Approach, New Technology Group 12
+XFJD8A7	1	Inspection of Pancreatic Duct using Single-use Duodenoscope, New Technology Group 7
+XFJD8BC	1	Inspection of Pancreatic Duct using Single-use Cholangioscope, Via Natural or Artificial Opening Endoscopic Approach, New Technology Group 12
+XHH	0	New Technology, Skin, Subcutaneous Tissue, Fascia and Breast, Insertion
+XHH80HB	1	Insertion of Ultrasound Transmitter and Battery for Endocardiac Pacing Electrode into Chest Subcutaneous Tissue and Fascia, Open Approach, New Technology Group 11
+XHH80JC	1	Insertion of Contractility Modulation Device with Defibrillator Generator into Chest Subcutaneous Tissue and Fascia, Open Approach, New Technology Group 12
+XHR	0	New Technology, Skin, Subcutaneous Tissue, Fascia and Breast, Replacement
+XHR0XGA	1	Replacement of Head and Neck Skin with Prademagene Zamikeracel, Genetically Engineered Autologous Cell Therapy, External Approach, New Technology Group 10
+XHR1XGA	1	Replacement of Chest Skin with Prademagene Zamikeracel, Genetically Engineered Autologous Cell Therapy, External Approach, New Technology Group 10
+XHR2XGA	1	Replacement of Abdomen Skin with Prademagene Zamikeracel, Genetically Engineered Autologous Cell Therapy, External Approach, New Technology Group 10
+XHR3XGA	1	Replacement of Back Skin with Prademagene Zamikeracel, Genetically Engineered Autologous Cell Therapy, External Approach, New Technology Group 10
+XHR4XGA	1	Replacement of Right Upper Extremity Skin with Prademagene Zamikeracel, Genetically Engineered Autologous Cell Therapy, External Approach, New Technology Group 10
+XHR5XGA	1	Replacement of Left Upper Extremity Skin with Prademagene Zamikeracel, Genetically Engineered Autologous Cell Therapy, External Approach, New Technology Group 10
+XHR6XGA	1	Replacement of Right Lower Extremity Skin with Prademagene Zamikeracel, Genetically Engineered Autologous Cell Therapy, External Approach, New Technology Group 10
+XHR7XGA	1	Replacement of Left Lower Extremity Skin with Prademagene Zamikeracel, Genetically Engineered Autologous Cell Therapy, External Approach, New Technology Group 10
+XHRPXF7	1	Replacement of Skin with Bioengineered Allogeneic Construct, External Approach, New Technology Group 7
+XKU	0	New Technology, Muscles, Tendons, Bursae and Ligaments, Supplement
+XKUC068	1	Supplement Upper Spine Bursa and Ligament with Posterior Vertebral Tether, Open Approach, New Technology Group 8
+XKUD068	1	Supplement Lower Spine Bursa and Ligament with Posterior Vertebral Tether, Open Approach, New Technology Group 8
+XNH	0	New Technology, Bones, Insertion
+XNH10JC	1	Insertion of Brain-Computer Interface Device into Skull, Open Approach, New Technology Group 12
+XNH6058	1	Insertion of Internal Fixation Device with Tulip Connector into Right Pelvic Bone, Open Approach, New Technology Group 8
+XNH60HB	1	Insertion of Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device into Right Pelvic Bone, Open Approach, New Technology Group 11
+XNH6358	1	Insertion of Internal Fixation Device with Tulip Connector into Right Pelvic Bone, Percutaneous Approach, New Technology Group 8
+XNH63HB	1	Insertion of Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device into Right Pelvic Bone, Percutaneous Approach, New Technology Group 11
+XNH7058	1	Insertion of Internal Fixation Device with Tulip Connector into Left Pelvic Bone, Open Approach, New Technology Group 8
+XNH70HB	1	Insertion of Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device into Left Pelvic Bone, Open Approach, New Technology Group 11
+XNH7358	1	Insertion of Internal Fixation Device with Tulip Connector into Left Pelvic Bone, Percutaneous Approach, New Technology Group 8
+XNH73HB	1	Insertion of Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device into Left Pelvic Bone, Percutaneous Approach, New Technology Group 11
+XNHG0F9	1	Insertion of Tibial Extension with Motion Sensors into Right Tibia, Open Approach, New Technology Group 9
+XNHH0F9	1	Insertion of Tibial Extension with Motion Sensors into Left Tibia, Open Approach, New Technology Group 9
+XNR	0	New Technology, Bones, Replacement
+XNR80D9	1	Replacement of Skull with Ultrasound Penetrable Synthetic Substitute, Open Approach, New Technology Group 9
+XNRL099	1	Replacement of Right Tarsal with Talar Prosthesis Synthetic Substitute, Open Approach, New Technology Group 9
+XNRM099	1	Replacement of Left Tarsal with Talar Prosthesis Synthetic Substitute, Open Approach, New Technology Group 9
+XNS	0	New Technology, Bones, Reposition
+XNS0032	1	Reposition of Lumbar Vertebra using Magnetically Controlled Growth Rod(s), Open Approach, New Technology Group 2
+XNS00C7	1	Reposition of Lumbar Vertebra using Posterior (Dynamic) Distraction Device, Open Approach, New Technology Group 7
+XNS0332	1	Reposition of Lumbar Vertebra using Magnetically Controlled Growth Rod(s), Percutaneous Approach, New Technology Group 2
+XNS03C7	1	Reposition of Lumbar Vertebra using Posterior (Dynamic) Distraction Device, Percutaneous Approach, New Technology Group 7
+XNS3032	1	Reposition of Cervical Vertebra using Magnetically Controlled Growth Rod(s), Open Approach, New Technology Group 2
+XNS3332	1	Reposition of Cervical Vertebra using Magnetically Controlled Growth Rod(s), Percutaneous Approach, New Technology Group 2
+XNS4032	1	Reposition of Thoracic Vertebra using Magnetically Controlled Growth Rod(s), Open Approach, New Technology Group 2
+XNS40C7	1	Reposition of Thoracic Vertebra using Posterior (Dynamic) Distraction Device, Open Approach, New Technology Group 7
+XNS40GA	1	Reposition Right Humeral Shaft with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNS4332	1	Reposition of Thoracic Vertebra using Magnetically Controlled Growth Rod(s), Percutaneous Approach, New Technology Group 2
+XNS43C7	1	Reposition of Thoracic Vertebra using Posterior (Dynamic) Distraction Device, Percutaneous Approach, New Technology Group 7
+XNS43GA	1	Reposition Right Humeral Shaft with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNS50GA	1	Reposition Left Humeral Shaft with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNS53GA	1	Reposition Left Humeral Shaft with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNS60GA	1	Reposition Right Radius with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNS63GA	1	Reposition Right Radius with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNS70GA	1	Reposition Left Radius with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNS73GA	1	Reposition Left Radius with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNS80GA	1	Reposition Right Ulna with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNS83GA	1	Reposition Right Ulna with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNS90GA	1	Reposition Left Ulna with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNS93GA	1	Reposition Left Ulna with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSA0GA	1	Reposition Right Upper Femur with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNSA3GA	1	Reposition Right Upper Femur with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSB0GA	1	Reposition Left Upper Femur with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNSB3GA	1	Reposition Left Upper Femur with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSC0GA	1	Reposition Right Lower Femur with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNSC3GA	1	Reposition Right Lower Femur with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSD0GA	1	Reposition Left Lower Femur with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNSD3GA	1	Reposition Left Lower Femur with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSE0GA	1	Reposition Right Femoral Shaft with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNSE3GA	1	Reposition Right Femoral Shaft with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSF0GA	1	Reposition Left Femoral Shaft with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNSF3GA	1	Reposition Left Femoral Shaft with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSG0GA	1	Reposition Right Tibia with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNSG3GA	1	Reposition Right Tibia with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSH0GA	1	Reposition Left Tibia with Ring External Fixation Device with Automated Strut Adjustment, Open Approach, New Technology Group 10
+XNSH3GA	1	Reposition Left Tibia with Ring External Fixation Device with Automated Strut Adjustment, Percutaneous Approach, New Technology Group 10
+XNSN0HB	1	Reposition Right Pelvic Bone with Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device, Open Approach, New Technology Group 11
+XNSN3HB	1	Reposition Right Pelvic Bone with Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device, Percutaneous Approach, New Technology Group 11
+XNSP0HB	1	Reposition Left Pelvic Bone with Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device, Open Approach, New Technology Group 11
+XNSP3HB	1	Reposition Left Pelvic Bone with Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device, Percutaneous Approach, New Technology Group 11
+XNU	0	New Technology, Bones, Supplement
+XNU0356	1	Supplement Lumbar Vertebra with Mechanically Expandable (Paired) Synthetic Substitute, Percutaneous Approach, New Technology Group 6
+XNU4356	1	Supplement Thoracic Vertebra with Mechanically Expandable (Paired) Synthetic Substitute, Percutaneous Approach, New Technology Group 6
+XRG	0	New Technology, Joints, Fusion
+XRG10RB	1	Fusion of Cervical Vertebral Joint using Custom-Made Anatomically Designed Interbody Fusion Device, Open Approach, New Technology Group 11
+XRG13RB	1	Fusion of Cervical Vertebral Joint using Custom-Made Anatomically Designed Interbody Fusion Device, Percutaneous Approach, New Technology Group 11
+XRG14RB	1	Fusion of Cervical Vertebral Joint using Custom-Made Anatomically Designed Interbody Fusion Device, Percutaneous Endoscopic Approach, New Technology Group 11
+XRG20RB	1	Fusion of 2 or more Cervical Vertebral Joints using Custom-Made Anatomically Designed Interbody Fusion Device, Open Approach, New Technology Group 11
+XRG23RB	1	Fusion of 2 or more Cervical Vertebral Joints using Custom-Made Anatomically Designed Interbody Fusion Device, Percutaneous Approach, New Technology Group 11
+XRG24RB	1	Fusion of 2 or more Cervical Vertebral Joints using Custom-Made Anatomically Designed Interbody Fusion Device, Percutaneous Endoscopic Approach, New Technology Group 11
+XRG40RB	1	Fusion of Cervicothoracic Vertebral Joint using Custom-Made Anatomically Designed Interbody Fusion Device, Open Approach, New Technology Group 11
+XRG43RB	1	Fusion of Cervicothoracic Vertebral Joint using Custom-Made Anatomically Designed Interbody Fusion Device, Percutaneous Approach, New Technology Group 11
+XRG44RB	1	Fusion of Cervicothoracic Vertebral Joint using Custom-Made Anatomically Designed Interbody Fusion Device, Percutaneous Endoscopic Approach, New Technology Group 11
+XRGA0EA	1	Fusion of Thoracolumbar Vertebral Joint using Facet Joint Fusion Device, Paired Titanium Cages, Open Approach, New Technology Group 10
+XRGB0EA	1	Fusion of Lumbar Vertebral Joint using Facet Joint Fusion Device, Paired Titanium Cages, Open Approach, New Technology Group 10
+XRGC0EA	1	Fusion of 2 or more Lumbar Vertebral Joints using Facet Joint Fusion Device, Paired Titanium Cages, Open Approach, New Technology Group 10
+XRGD0EA	1	Fusion of Lumbosacral Joint using Facet Joint Fusion Device, Paired Titanium Cages, Open Approach, New Technology Group 10
+XRGE058	1	Fusion of Right Sacroiliac Joint using Internal Fixation Device with Tulip Connector, Open Approach, New Technology Group 8
+XRGE0HB	1	Fusion of Right Sacroiliac Joint using Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device, Open Approach, New Technology Group 11
+XRGE358	1	Fusion of Right Sacroiliac Joint using Internal Fixation Device with Tulip Connector, Percutaneous Approach, New Technology Group 8
+XRGE3HB	1	Fusion of Right Sacroiliac Joint using Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device, Percutaneous Approach, New Technology Group 11
+XRGF058	1	Fusion of Left Sacroiliac Joint using Internal Fixation Device with Tulip Connector, Open Approach, New Technology Group 8
+XRGF0HB	1	Fusion of Left Sacroiliac Joint using Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device, Open Approach, New Technology Group 11
+XRGF358	1	Fusion of Left Sacroiliac Joint using Internal Fixation Device with Tulip Connector, Percutaneous Approach, New Technology Group 8
+XRGF3HB	1	Fusion of Left Sacroiliac Joint using Bone-Density-Specific Thread and Porosity Pattern Internal Fixation Device, Percutaneous Approach, New Technology Group 11
+XRGJ0B9	1	Fusion of Right Ankle Joint using Open-truss Design Internal Fixation Device, Open Approach, New Technology Group 9
+XRGJ0CA	1	Fusion of Right Ankle Joint using Gyroid-Sheet Lattice Design Internal Fixation Device, Open Approach, New Technology Group 10
+XRGK0B9	1	Fusion of Left Ankle Joint using Open-truss Design Internal Fixation Device, Open Approach, New Technology Group 9
+XRGK0CA	1	Fusion of Left Ankle Joint using Gyroid-Sheet Lattice Design Internal Fixation Device, Open Approach, New Technology Group 10
+XRGL0B9	1	Fusion of Right Tarsal Joint using Open-truss Design Internal Fixation Device, Open Approach, New Technology Group 9
+XRGL0CA	1	Fusion of Right Tarsal Joint using Gyroid-Sheet Lattice Design Internal Fixation Device, Open Approach, New Technology Group 10
+XRGM0B9	1	Fusion of Left Tarsal Joint using Open-truss Design Internal Fixation Device, Open Approach, New Technology Group 9
+XRGM0CA	1	Fusion of Left Tarsal Joint using Gyroid-Sheet Lattice Design Internal Fixation Device, Open Approach, New Technology Group 10
+XRH	0	New Technology, Joints, Insertion
+XRH10GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Cervical Vertebral Joint, Open Approach, New Technology Group 11
+XRH10NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Cervical Vertebral Joint, Open Approach, New Technology Group 12
+XRH13GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Cervical Vertebral Joint, Percutaneous Approach, New Technology Group 11
+XRH13NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Cervical Vertebral Joint, Percutaneous Approach, New Technology Group 12
+XRH14GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Cervical Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 11
+XRH14NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Cervical Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 12
+XRH20GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into 2 or more Cervical Vertebral Joints, Open Approach, New Technology Group 11
+XRH20NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into 2 or more Cervical Vertebral Joints, Open Approach, New Technology Group 12
+XRH23GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into 2 or more Cervical Vertebral Joints, Percutaneous Approach, New Technology Group 11
+XRH23NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into 2 or more Cervical Vertebral Joints, Percutaneous Approach, New Technology Group 12
+XRH24GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into 2 or more Cervical Vertebral Joints, Percutaneous Endoscopic Approach, New Technology Group 11
+XRH24NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into 2 or more Cervical Vertebral Joints, Percutaneous Endoscopic Approach, New Technology Group 12
+XRH40GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Cervicothoracic Vertebral Joint, Open Approach, New Technology Group 11
+XRH40NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Cervicothoracic Vertebral Joint, Open Approach, New Technology Group 12
+XRH43GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Cervicothoracic Vertebral Joint, Percutaneous Approach, New Technology Group 11
+XRH43NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Cervicothoracic Vertebral Joint, Percutaneous Approach, New Technology Group 12
+XRH44GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Cervicothoracic Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 11
+XRH44NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Cervicothoracic Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 12
+XRH60FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Thoracic Vertebral Joint, Open Approach, New Technology Group 10
+XRH60GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Thoracic Vertebral Joint, Open Approach, New Technology Group 11
+XRH60NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Thoracic Vertebral Joint, Open Approach, New Technology Group 12
+XRH63FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Thoracic Vertebral Joint, Percutaneous Approach, New Technology Group 10
+XRH63GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Thoracic Vertebral Joint, Percutaneous Approach, New Technology Group 11
+XRH63NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Thoracic Vertebral Joint, Percutaneous Approach, New Technology Group 12
+XRH64FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Thoracic Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 10
+XRH64GB	1	Insertion of Molybdenum Rhenium Alloy Spinal Stabilization Device into Thoracic Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 11
+XRH64NC	1	Insertion of Carbon/PEEK Spinal Stabilization Device into Thoracic Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 12
+XRH70FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 2 to 7 Thoracic Vertebral Joints, Open Approach, New Technology Group 10
+XRH73FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 2 to 7 Thoracic Vertebral Joints, Percutaneous Approach, New Technology Group 10
+XRH74FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 2 to 7 Thoracic Vertebral Joints, Percutaneous Endoscopic Approach, New Technology Group 10
+XRH80FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 8 or more Thoracic Vertebral Joints, Open Approach, New Technology Group 10
+XRH83FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 8 or more Thoracic Vertebral Joints, Percutaneous Approach, New Technology Group 10
+XRH84FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 8 or more Thoracic Vertebral Joints, Percutaneous Endoscopic Approach, New Technology Group 10
+XRHA0FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Thoracolumbar Vertebral Joint, Open Approach, New Technology Group 10
+XRHA3FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Thoracolumbar Vertebral Joint, Percutaneous Approach, New Technology Group 10
+XRHA4FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Thoracolumbar Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 10
+XRHB018	1	Insertion of Posterior Spinal Motion Preservation Device into Lumbar Vertebral Joint, Open Approach, New Technology Group 8
+XRHB0FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Lumbar Vertebral Joint, Open Approach, New Technology Group 10
+XRHB3FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Lumbar Vertebral Joint, Percutaneous Approach, New Technology Group 10
+XRHB4FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Lumbar Vertebral Joint, Percutaneous Endoscopic Approach, New Technology Group 10
+XRHC0FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 2 or more Lumbar Vertebral Joints, Open Approach, New Technology Group 10
+XRHC3FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 2 or more Lumbar Vertebral Joints, Percutaneous Approach, New Technology Group 10
+XRHC4FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into 2 or more Lumbar Vertebral Joints, Percutaneous Endoscopic Approach, New Technology Group 10
+XRHD018	1	Insertion of Posterior Spinal Motion Preservation Device into Lumbosacral Joint, Open Approach, New Technology Group 8
+XRHD0FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Lumbosacral Joint, Open Approach, New Technology Group 10
+XRHD3FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Lumbosacral Joint, Percutaneous Approach, New Technology Group 10
+XRHD4FA	1	Insertion of Pedicle Based Carbon/PEEK Spinal Stabilization Device into Lumbosacral Joint, Percutaneous Endoscopic Approach, New Technology Group 10
+XRR	0	New Technology, Joints, Replacement
+XRRG0L8	1	Replacement of Right Knee Joint with Synthetic Substitute, Lateral Meniscus, Open Approach, New Technology Group 8
+XRRG0M8	1	Replacement of Right Knee Joint with Synthetic Substitute, Medial Meniscus, Open Approach, New Technology Group 8
+XRRH0L8	1	Replacement of Left Knee Joint with Synthetic Substitute, Lateral Meniscus, Open Approach, New Technology Group 8
+XRRH0M8	1	Replacement of Left Knee Joint with Synthetic Substitute, Medial Meniscus, Open Approach, New Technology Group 8
+XT2	0	New Technology, Urinary System, Monitoring
+XT25XE5	1	Monitoring of Kidney using Fluorescent Pyrazine, External Approach, New Technology Group 5
+XU7	0	New Technology, Female Reproductive System, Dilation
+XU7G71B	1	Dilation of Vagina with Temporary Electromechanical Intraluminal Device, Via Natural or Artificial Opening, New Technology Group 11
+XW0	0	New Technology, Anatomical Regions, Introduction
+XW01318	1	Introduction of Daratumumab and Hyaluronidase-fihj into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 8
+XW01329	1	Introduction of Talquetamab Antineoplastic into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 9
+XW01348	1	Introduction of Teclistamab Antineoplastic into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 8
+XW0134C	1	Introduction of Elamipretide into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 12
+XW0136A	1	Introduction of Dasiglucagon into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 10
+XW013F5	1	Introduction of Other New Technology Therapeutic Substance into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 5
+XW013G6	1	Introduction of REGN-COV2 Monoclonal Antibody into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 6
+XW013H6	1	Introduction of Other New Technology Monoclonal Antibody into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 6
+XW013K6	1	Introduction of Leronlimab Monoclonal Antibody into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 6
+XW013L9	1	Introduction of Elranatamab Antineoplastic into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 9
+XW013S6	1	Introduction of COVID-19 Vaccine Dose 1 into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 6
+XW013S9	1	Introduction of Epcoritamab Monoclonal Antibody into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 9
+XW013T6	1	Introduction of COVID-19 Vaccine Dose 2 into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 6
+XW013TB	1	Introduction of Rozanolixizumab-noli Monoclonal Antibody into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 11
+XW013U6	1	Introduction of COVID-19 Vaccine into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 6
+XW013V7	1	Introduction of COVID-19 Vaccine Dose 3 into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 7
+XW013W5	1	Introduction of Caplacizumab into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 5
+XW013W7	1	Introduction of COVID-19 Vaccine Booster into Subcutaneous Tissue, Percutaneous Approach, New Technology Group 7
+XW020D8	1	Introduction of Engineered Allogeneic Thymus Tissue into Muscle, Open Approach, New Technology Group 8
+XW023S6	1	Introduction of COVID-19 Vaccine Dose 1 into Muscle, Percutaneous Approach, New Technology Group 6
+XW023T6	1	Introduction of COVID-19 Vaccine Dose 2 into Muscle, Percutaneous Approach, New Technology Group 6
+XW023U6	1	Introduction of COVID-19 Vaccine into Muscle, Percutaneous Approach, New Technology Group 6
+XW023V7	1	Introduction of COVID-19 Vaccine Dose 3 into Muscle, Percutaneous Approach, New Technology Group 7
+XW023W7	1	Introduction of COVID-19 Vaccine Booster into Muscle, Percutaneous Approach, New Technology Group 7
+XW023Y7	1	Introduction of Other New Technology Monoclonal Antibody into Muscle, Percutaneous Approach, New Technology Group 7
+XW03308	1	Introduction of Spesolimab Monoclonal Antibody into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW0330B	1	Introduction of Alpha1-proteinase Inhibitor into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW0331B	1	Introduction of Anitocabtagene Autoleucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW0333A	1	Introduction of Bentracimab, Ticagrelor Reversal Agent into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW0334A	1	Introduction of Cefepime-taniborbactam Anti-infective into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW03357	1	Introduction of Narsoplimab Monoclonal Antibody into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW03358	1	Introduction of Mosunetuzumab Antineoplastic into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW0335A	1	Introduction of Ceftobiprole Medocaril Anti-infective into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW03368	1	Introduction of Afamitresgene Autoleucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW0336C	1	Introduction of Landiolol Antiarrhythmic into Peripheral Vein, Percutaneous Approach, New Technology Group 12
+XW03372	1	Introduction of Inactivated Coagulation Factor Xa into Peripheral Vein, Percutaneous Approach, New Technology Group 2
+XW03378	1	Introduction of Tabelecleucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW0337C	1	Introduction of Zimislecel Allogeneic Stem Cell-Derived Islet Cell Therapy into Peripheral Vein, Percutaneous Approach, New Technology Group 12
+XW03388	1	Introduction of Treosulfan into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW0338A	1	Introduction of Obecabtagene Autoleucel into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW03396	1	Introduction of Ceftolozane/Tazobactam Anti-infective into Peripheral Vein, Percutaneous Approach, New Technology Group 6
+XW03398	1	Introduction of Inebilizumab-cdon into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW0339A	1	Introduction of Odronextamab Antineoplastic into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW033A7	1	Introduction of Ciltacabtagene Autoleucel into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033B3	1	Introduction of Cytarabine and Daunorubicin Liposome Antineoplastic into Peripheral Vein, Percutaneous Approach, New Technology Group 3
+XW033BA	1	Introduction of Orca-T Allogeneic T-cell Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW033C7	1	Introduction of Autologous Engineered Chimeric Antigen Receptor T-cell Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033CA	1	Introduction of Zanidatamab Antineoplastic into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW033DA	1	Introduction of Donislecel-jujn Allogeneic Pancreatic Islet Cellular Suspension into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW033DC	1	Introduction of Cefepime-zidebactam Anti-infective into Peripheral Vein, Percutaneous Approach, New Technology Group 12
+XW033E5	1	Introduction of Remdesivir Anti-infective into Peripheral Vein, Percutaneous Approach, New Technology Group 5
+XW033F3	1	Introduction of Other New Technology Therapeutic Substance into Peripheral Vein, Percutaneous Approach, New Technology Group 3
+XW033F5	1	Introduction of Other New Technology Therapeutic Substance into Peripheral Vein, Percutaneous Approach, New Technology Group 5
+XW033FA	1	Introduction of Non-Chimeric Antigen Receptor T-cell Immune Effector Cell Therapy into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW033FB	1	Introduction of Valoctocogene Roxaparvovec-rvox into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW033FC	1	Introduction of Tanruprubart Complement Inhibitor into Peripheral Vein, Percutaneous Approach, New Technology Group 12
+XW033G5	1	Introduction of Sarilumab into Peripheral Vein, Percutaneous Approach, New Technology Group 5
+XW033G6	1	Introduction of REGN-COV2 Monoclonal Antibody into Peripheral Vein, Percutaneous Approach, New Technology Group 6
+XW033G7	1	Introduction of Allogeneic Engineered Chimeric Antigen Receptor T-cell Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033H5	1	Introduction of Tocilizumab into Peripheral Vein, Percutaneous Approach, New Technology Group 5
+XW033H6	1	Introduction of Other New Technology Monoclonal Antibody into Peripheral Vein, Percutaneous Approach, New Technology Group 6
+XW033H7	1	Introduction of Axicabtagene Ciloleucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033HC	1	Introduction of Mivocabtagene Autoleucel into Peripheral Vein, Percutaneous Approach, New Technology Group 12
+XW033J7	1	Introduction of Tisagenlecleucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033JC	1	Introduction of Imlifidase into Peripheral Vein, Percutaneous Approach, New Technology Group 12
+XW033K7	1	Introduction of Idecabtagene Vicleucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033K9	1	Introduction of Sulbactam-Durlobactam into Peripheral Vein, Percutaneous Approach, New Technology Group 9
+XW033L6	1	Introduction of CD24Fc Immunomodulator into Peripheral Vein, Percutaneous Approach, New Technology Group 6
+XW033L7	1	Introduction of Lifileucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033M7	1	Introduction of Brexucabtagene Autoleucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033MA	1	Introduction of Emapalumab-lzsg Anti-IFNy Monoclonal Antibody into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW033N7	1	Introduction of Lisocabtagene Maraleucel Immunotherapy into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW033NA	1	Introduction of Tarlatamab-dlle Antineoplastic into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW033P9	1	Introduction of Glofitamab Antineoplastic into Peripheral Vein, Percutaneous Approach, New Technology Group 9
+XW033PB	1	Introduction of Aztreonam-avibactam Anti-infective into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW033Q5	1	Introduction of Tagraxofusp-erzs Antineoplastic into Peripheral Vein, Percutaneous Approach, New Technology Group 5
+XW033Q9	1	Introduction of Posoleucel into Peripheral Vein, Percutaneous Approach, New Technology Group 9
+XW033QB	1	Introduction of Iloprost into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW033R9	1	Introduction of Rezafungin into Peripheral Vein, Percutaneous Approach, New Technology Group 9
+XW033RB	1	Introduction of Letetresgene Autoleucel into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW033S5	1	Introduction of Iobenguane I-131 Antineoplastic into Peripheral Vein, Percutaneous Approach, New Technology Group 5
+XW033W5	1	Introduction of Caplacizumab into Peripheral Vein, Percutaneous Approach, New Technology Group 5
+XW033WB	1	Introduction of Fosfomycin Anti-infective into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW04308	1	Introduction of Spesolimab Monoclonal Antibody into Central Vein, Percutaneous Approach, New Technology Group 8
+XW0430B	1	Introduction of Alpha1-proteinase Inhibitor into Central Vein, Percutaneous Approach, New Technology Group 11
+XW0431B	1	Introduction of Anitocabtagene Autoleucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 11
+XW0433A	1	Introduction of Bentracimab, Ticagrelor Reversal Agent into Central Vein, Percutaneous Approach, New Technology Group 10
+XW0434A	1	Introduction of Cefepime-taniborbactam Anti-infective into Central Vein, Percutaneous Approach, New Technology Group 10
+XW04357	1	Introduction of Narsoplimab Monoclonal Antibody into Central Vein, Percutaneous Approach, New Technology Group 7
+XW04358	1	Introduction of Mosunetuzumab Antineoplastic into Central Vein, Percutaneous Approach, New Technology Group 8
+XW0435A	1	Introduction of Ceftobiprole Medocaril Anti-infective into Central Vein, Percutaneous Approach, New Technology Group 10
+XW04368	1	Introduction of Afamitresgene Autoleucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 8
+XW0436C	1	Introduction of Landiolol Antiarrhythmic into Central Vein, Percutaneous Approach, New Technology Group 12
+XW04372	1	Introduction of Inactivated Coagulation Factor Xa into Central Vein, Percutaneous Approach, New Technology Group 2
+XW04378	1	Introduction of Tabelecleucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 8
+XW04388	1	Introduction of Treosulfan into Central Vein, Percutaneous Approach, New Technology Group 8
+XW0438A	1	Introduction of Obecabtagene Autoleucel into Central Vein, Percutaneous Approach, New Technology Group 10
+XW04396	1	Introduction of Ceftolozane/Tazobactam Anti-infective into Central Vein, Percutaneous Approach, New Technology Group 6
+XW04398	1	Introduction of Inebilizumab-cdon into Central Vein, Percutaneous Approach, New Technology Group 8
+XW0439A	1	Introduction of Odronextamab Antineoplastic into Central Vein, Percutaneous Approach, New Technology Group 10
+XW043A7	1	Introduction of Ciltacabtagene Autoleucel into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043B3	1	Introduction of Cytarabine and Daunorubicin Liposome Antineoplastic into Central Vein, Percutaneous Approach, New Technology Group 3
+XW043BA	1	Introduction of Orca-T Allogeneic T-cell Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 10
+XW043C7	1	Introduction of Autologous Engineered Chimeric Antigen Receptor T-cell Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043CA	1	Introduction of Zanidatamab Antineoplastic into Central Vein, Percutaneous Approach, New Technology Group 10
+XW043DC	1	Introduction of Cefepime-zidebactam Anti-infective into Central Vein, Percutaneous Approach, New Technology Group 12
+XW043E5	1	Introduction of Remdesivir Anti-infective into Central Vein, Percutaneous Approach, New Technology Group 5
+XW043F3	1	Introduction of Other New Technology Therapeutic Substance into Central Vein, Percutaneous Approach, New Technology Group 3
+XW043F5	1	Introduction of Other New Technology Therapeutic Substance into Central Vein, Percutaneous Approach, New Technology Group 5
+XW043FA	1	Introduction of Non-Chimeric Antigen Receptor T-cell Immune Effector Cell Therapy into Central Vein, Percutaneous Approach, New Technology Group 10
+XW043FB	1	Introduction of Valoctocogene Roxaparvovec-rvox into Central Vein, Percutaneous Approach, New Technology Group 11
+XW043FC	1	Introduction of Tanruprubart Complement Inhibitor into Central Vein, Percutaneous Approach, New Technology Group 12
+XW043G5	1	Introduction of Sarilumab into Central Vein, Percutaneous Approach, New Technology Group 5
+XW043G6	1	Introduction of REGN-COV2 Monoclonal Antibody into Central Vein, Percutaneous Approach, New Technology Group 6
+XW043G7	1	Introduction of Allogeneic Engineered Chimeric Antigen Receptor T-cell Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043H5	1	Introduction of Tocilizumab into Central Vein, Percutaneous Approach, New Technology Group 5
+XW043H6	1	Introduction of Other New Technology Monoclonal Antibody into Central Vein, Percutaneous Approach, New Technology Group 6
+XW043H7	1	Introduction of Axicabtagene Ciloleucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043HC	1	Introduction of Mivocabtagene Autoleucel into Central Vein, Percutaneous Approach, New Technology Group 12
+XW043J7	1	Introduction of Tisagenlecleucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043JC	1	Introduction of Imlifidase into Central Vein, Percutaneous Approach, New Technology Group 12
+XW043K7	1	Introduction of Idecabtagene Vicleucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043K9	1	Introduction of Sulbactam-Durlobactam into Central Vein, Percutaneous Approach, New Technology Group 9
+XW043L6	1	Introduction of CD24Fc Immunomodulator into Central Vein, Percutaneous Approach, New Technology Group 6
+XW043L7	1	Introduction of Lifileucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043M7	1	Introduction of Brexucabtagene Autoleucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043MA	1	Introduction of Emapalumab-lzsg Anti-IFNy Monoclonal Antibody into Central Vein, Percutaneous Approach, New Technology Group 10
+XW043N7	1	Introduction of Lisocabtagene Maraleucel Immunotherapy into Central Vein, Percutaneous Approach, New Technology Group 7
+XW043NA	1	Introduction of Tarlatamab-dlle Antineoplastic into Central Vein, Percutaneous Approach, New Technology Group 10
+XW043P9	1	Introduction of Glofitamab Antineoplastic into Central Vein, Percutaneous Approach, New Technology Group 9
+XW043PB	1	Introduction of Aztreonam-avibactam Anti-infective into Central Vein, Percutaneous Approach, New Technology Group 11
+XW043Q5	1	Introduction of Tagraxofusp-erzs Antineoplastic into Central Vein, Percutaneous Approach, New Technology Group 5
+XW043Q9	1	Introduction of Posoleucel into Central Vein, Percutaneous Approach, New Technology Group 9
+XW043QB	1	Introduction of Iloprost into Central Vein, Percutaneous Approach, New Technology Group 11
+XW043R9	1	Introduction of Rezafungin into Central Vein, Percutaneous Approach, New Technology Group 9
+XW043RB	1	Introduction of Letetresgene Autoleucel into Central Vein, Percutaneous Approach, New Technology Group 11
+XW043S5	1	Introduction of Iobenguane I-131 Antineoplastic into Central Vein, Percutaneous Approach, New Technology Group 5
+XW043W5	1	Introduction of Caplacizumab into Central Vein, Percutaneous Approach, New Technology Group 5
+XW043WB	1	Introduction of Fosfomycin Anti-infective into Central Vein, Percutaneous Approach, New Technology Group 11
+XW0534B	1	Introduction of Somatic Stem Cells into Peripheral Artery, Percutaneous Approach, New Technology Group 11
+XW053T9	1	Introduction of Melphalan Hydrochloride Antineoplastic into Peripheral Artery, Percutaneous Approach, New Technology Group 9
+XW0632B	1	Introduction of CPI-601 Enzyme Replacement Therapy into Cerebral Ventricle, Percutaneous Approach, New Technology Group 11
+XW0DX38	1	Introduction of Maribavir Anti-infective into Mouth and Pharynx, External Approach, New Technology Group 8
+XW0DX82	1	Introduction of Uridine Triacetate into Mouth and Pharynx, External Approach, New Technology Group 2
+XW0DXF5	1	Introduction of Other New Technology Therapeutic Substance into Mouth and Pharynx, External Approach, New Technology Group 5
+XW0DXJ9	1	Introduction of Quizartinib Antineoplastic into Mouth and Pharynx, External Approach, New Technology Group 9
+XW0DXK8	1	Introduction of Sabizabulin into Mouth and Pharynx, External Approach, New Technology Group 8
+XW0DXM6	1	Introduction of Baricitinib into Mouth and Pharynx, External Approach, New Technology Group 6
+XW0DXN9	1	Introduction of SER-109 into Mouth and Pharynx, External Approach, New Technology Group 9
+XW0DXVB	1	Introduction of Xanomeline and Trospium Chloride into Mouth and Pharynx, External Approach, New Technology Group 11
+XW0E33B	1	Introduction of Lunsotogene Parvec-cwha via Intracochlear Infusion into Ear(s), Percutaneous Approach, New Technology Group 11
+XW0G738	1	Introduction of Maribavir Anti-infective into Upper GI, Via Natural or Artificial Opening, New Technology Group 8
+XW0G7K8	1	Introduction of Sabizabulin into Upper GI, Via Natural or Artificial Opening, New Technology Group 8
+XW0G7M6	1	Introduction of Baricitinib into Upper GI, Via Natural or Artificial Opening, New Technology Group 6
+XW0G886	1	Introduction of Mineral-based Topical Hemostatic Agent into Upper GI, Via Natural or Artificial Opening Endoscopic, New Technology Group 6
+XW0H738	1	Introduction of Maribavir Anti-infective into Lower GI, Via Natural or Artificial Opening, New Technology Group 8
+XW0H7K8	1	Introduction of Sabizabulin into Lower GI, Via Natural or Artificial Opening, New Technology Group 8
+XW0H7M6	1	Introduction of Baricitinib into Lower GI, Via Natural or Artificial Opening, New Technology Group 6
+XW0H7X8	1	Introduction of Broad Consortium Microbiota-based Live Biotherapeutic Suspension into Lower GI, Via Natural or Artificial Opening, New Technology Group 8
+XW0H886	1	Introduction of Mineral-based Topical Hemostatic Agent into Lower GI, Via Natural or Artificial Opening Endoscopic, New Technology Group 6
+XW0J3HA	1	Introduction of Paclitaxel-Coated Balloon Technology, One Balloon into Coronary Artery, One Artery, Percutaneous Approach, New Technology Group 10
+XW0J3JA	1	Introduction of Paclitaxel-Coated Balloon Technology, Two Balloons into Coronary Artery, One Artery, Percutaneous Approach, New Technology Group 10
+XW0J3KA	1	Introduction of Paclitaxel-Coated Balloon Technology, Three Balloons into Coronary Artery, One Artery, Percutaneous Approach, New Technology Group 10
+XW0J3LA	1	Introduction of Paclitaxel-Coated Balloon Technology, Four or More Balloons into Coronary Artery, One Artery, Percutaneous Approach, New Technology Group 10
+XW0J3MC	1	Introduction of Sirolimus-Eluting Balloon Technology into Coronary Artery, One Artery, Percutaneous Approach, New Technology Group 12
+XW0K3HA	1	Introduction of Paclitaxel-Coated Balloon Technology, One Balloon into Coronary Artery, Two Arteries, Percutaneous Approach, New Technology Group 10
+XW0K3JA	1	Introduction of Paclitaxel-Coated Balloon Technology, Two Balloons into Coronary Artery, Two Arteries, Percutaneous Approach, New Technology Group 10
+XW0K3KA	1	Introduction of Paclitaxel-Coated Balloon Technology, Three Balloons into Coronary Artery, Two Arteries, Percutaneous Approach, New Technology Group 10
+XW0K3LA	1	Introduction of Paclitaxel-Coated Balloon Technology, Four or More Balloons into Coronary Artery, Two Arteries, Percutaneous Approach, New Technology Group 10
+XW0K3MC	1	Introduction of Sirolimus-Eluting Balloon Technology into Coronary Artery, Two Arteries, Percutaneous Approach, New Technology Group 12
+XW0L3HA	1	Introduction of Paclitaxel-Coated Balloon Technology, One Balloon into Coronary Artery, Three Arteries, Percutaneous Approach, New Technology Group 10
+XW0L3JA	1	Introduction of Paclitaxel-Coated Balloon Technology, Two Balloons into Coronary Artery, Three Arteries, Percutaneous Approach, New Technology Group 10
+XW0L3KA	1	Introduction of Paclitaxel-Coated Balloon Technology, Three Balloons into Coronary Artery, Three Arteries, Percutaneous Approach, New Technology Group 10
+XW0L3LA	1	Introduction of Paclitaxel-Coated Balloon Technology, Four or More Balloons into Coronary Artery, Three Arteries, Percutaneous Approach, New Technology Group 10
+XW0L3MC	1	Introduction of Sirolimus-Eluting Balloon Technology into Coronary Artery, Three Arteries, Percutaneous Approach, New Technology Group 12
+XW0M3HA	1	Introduction of Paclitaxel-Coated Balloon Technology, One Balloon into Coronary Artery, Four or More Arteries, Percutaneous Approach, New Technology Group 10
+XW0M3JA	1	Introduction of Paclitaxel-Coated Balloon Technology, Two Balloons into Coronary Artery, Four or More Arteries, Percutaneous Approach, New Technology Group 10
+XW0M3KA	1	Introduction of Paclitaxel-Coated Balloon Technology, Three Balloons into Coronary Artery, Four or More Arteries, Percutaneous Approach, New Technology Group 10
+XW0M3LA	1	Introduction of Paclitaxel-Coated Balloon Technology, Four or More Balloons into Coronary Artery, Four or More Arteries, Percutaneous Approach, New Technology Group 10
+XW0M3MC	1	Introduction of Sirolimus-Eluting Balloon Technology into Coronary Artery, Four or More Arteries, Percutaneous Approach, New Technology Group 12
+XW0Q316	1	Introduction of Eladocagene exuparvovec into Cranial Cavity and Brain, Percutaneous Approach, New Technology Group 6
+XW0Q35C	1	Introduction of Ifezuntirgene Inilparvovec into Cranial Cavity and Brain, Percutaneous Approach, New Technology Group 12
+XW0U0CC	1	Introduction of Recombinant Human Bone Morphogenetic Protein-2 with Collagen Scaffold into Joints, Open Approach, New Technology Group 12
+XW0U0GA	1	Introduction of Vancomycin Hydrochloride and Tobramycin Sulfate Anti-Infective, Temporary Irrigation Spacer System into Joints, Open Approach, New Technology Group 10
+XW0U0XB	1	Introduction of Peptide Enhanced Bone Void Filler into Joints, Open Approach, New Technology Group 11
+XW0U3CC	1	Introduction of Recombinant Human Bone Morphogenetic Protein-2 with Collagen Scaffold into Joints, Percutaneous Approach, New Technology Group 12
+XW0U3XB	1	Introduction of Peptide Enhanced Bone Void Filler into Joints, Percutaneous Approach, New Technology Group 11
+XW0U4CC	1	Introduction of Recombinant Human Bone Morphogenetic Protein-2 with Collagen Scaffold into Joints, Percutaneous Endoscopic Approach, New Technology Group 12
+XW0U4XB	1	Introduction of Peptide Enhanced Bone Void Filler into Joints, Percutaneous Endoscopic Approach, New Technology Group 11
+XW0V0BC	1	Introduction of Vancomycin-eluting Bone Void Filler into Bones, Open Approach, New Technology Group 12
+XW0V0P7	1	Introduction of Gentamicin-eluting Bone Void Filler into Bones, Open Approach, New Technology Group 7
+XW0V3WA	1	Introduction of AGN1 Bone Void Filler into Bones, Percutaneous Approach, New Technology Group 10
+XW1	0	New Technology, Anatomical Regions, Transfusion
+XW13325	1	Transfusion of Convalescent Plasma (Nonautologous) into Peripheral Vein, Percutaneous Approach, New Technology Group 5
+XW1337A	1	Transfusion of Marnetegragene Autotemcel into Peripheral Vein, Percutaneous Approach, New Technology Group 10
+XW133B8	1	Transfusion of Betibeglogene Autotemcel into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW133C8	1	Transfusion of Omidubicel into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW133E7	1	Transfusion of Hyperimmune Globulin into Peripheral Vein, Percutaneous Approach, New Technology Group 7
+XW133EC	1	Transfusion of Bone Marrow, Cryopreserved Organ Donor-derived into Peripheral Vein, Percutaneous Approach, New Technology Group 12
+XW133G8	1	Transfusion of Atidarsagene Autotemcel into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW133GC	1	Transfusion of Ristoglogene Autogetemcel into Peripheral Vein, Percutaneous Approach, New Technology Group 12
+XW133H9	1	Transfusion of Lovotibeglogene Autotemcel into Peripheral Vein, Percutaneous Approach, New Technology Group 9
+XW133J8	1	Transfusion of Exagamglogene Autotemcel into Peripheral Vein, Percutaneous Approach, New Technology Group 8
+XW133SB	1	Transfusion of Mozafancogene Autotemcel into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW133YB	1	Transfusion of Nonautologous (Human) Fibrinogen Concentrate, Shelf-stable into Peripheral Vein, Percutaneous Approach, New Technology Group 11
+XW14325	1	Transfusion of Convalescent Plasma (Nonautologous) into Central Vein, Percutaneous Approach, New Technology Group 5
+XW1437A	1	Transfusion of Marnetegragene Autotemcel into Central Vein, Percutaneous Approach, New Technology Group 10
+XW143B8	1	Transfusion of Betibeglogene Autotemcel into Central Vein, Percutaneous Approach, New Technology Group 8
+XW143C8	1	Transfusion of Omidubicel into Central Vein, Percutaneous Approach, New Technology Group 8
+XW143E7	1	Transfusion of Hyperimmune Globulin into Central Vein, Percutaneous Approach, New Technology Group 7
+XW143EC	1	Transfusion of Bone Marrow, Cryopreserved Organ Donor-derived into Central Vein, Percutaneous Approach, New Technology Group 12
+XW143F8	1	Transfusion of Etuvetidigene Autotemcel into Central Vein, Percutaneous Approach, New Technology Group 8
+XW143G8	1	Transfusion of Atidarsagene Autotemcel into Central Vein, Percutaneous Approach, New Technology Group 8
+XW143GC	1	Transfusion of Ristoglogene Autogetemcel into Central Vein, Percutaneous Approach, New Technology Group 12
+XW143H9	1	Transfusion of Lovotibeglogene Autotemcel into Central Vein, Percutaneous Approach, New Technology Group 9
+XW143J8	1	Transfusion of Exagamglogene Autotemcel into Central Vein, Percutaneous Approach, New Technology Group 8
+XW143SB	1	Transfusion of Mozafancogene Autotemcel into Central Vein, Percutaneous Approach, New Technology Group 11
+XW143YB	1	Transfusion of Nonautologous (Human) Fibrinogen Concentrate, Shelf-stable into Central Vein, Percutaneous Approach, New Technology Group 11
+XWH	0	New Technology, Anatomical Regions, Insertion
+XWHD7Q7	1	Insertion of Neurostimulator Lead into Mouth and Pharynx, Via Natural or Artificial Opening, New Technology Group 7
+XX2	0	New Technology, Physiological Systems, Monitoring
+XX20X89	1	Monitoring of Brain Electrical Activity, Computer-aided Detection and Notification, New Technology Group 9
+XX25X0A	1	Monitoring of Blood Flow, Adhesive Ultrasound Patch Technology, New Technology Group 10
+XX2F3W9	1	Monitoring of Musculoskeletal Muscle Compartment Pressure, Micro-Electro-Mechanical System, Percutaneous Approach, New Technology Group 9
+XX2KXDB	1	Monitoring of Interstitial Glucose, Wearable Sensor, External Approach, New Technology Group 11
+XX2KXP9	1	Monitoring of Interstitial Fluid Volume, Sub-Epidermal Moisture using Electrical Biocapacitance, External Approach, New Technology Group 9
+XXA	0	New Technology, Physiological Systems, Assistance
+XXA536A	1	Circulatory Filtration, Blood Pathogens, Percutaneous Approach, New Technology Group 10
+XXA539B	1	Circulatory Filtration, Ticagrelor, Percutaneous Approach, New Technology Group 11
+XXE	0	New Technology, Physiological Systems, Measurement
+XXE0X07	1	Measurement of Intracranial Vascular Activity, Computer-aided Assessment, New Technology Group 7
+XXE0X1A	1	Measurement of Intracranial Cerebrospinal Fluid Flow, Computer-aided Triage and Notification, New Technology Group 10
+XXE0X48	1	Measurement of Brain Electrical Activity, Computer-aided Semiologic Analysis, New Technology Group 8
+XXE2X19	1	Measurement of Cardiac Output, Computer-aided Assessment, New Technology Group 9
+XXE2XHC	1	Measurement of Cardiac Conduction Mechanism, Computer-aided Mapping for Planning, New Technology Group 12
+XXE3X27	1	Measurement of Pulmonary Artery Flow, Computer-aided Triage and Notification, New Technology Group 7
+XXE3X58	1	Measurement of Coronary Artery Flow, Quantitative Flow Ratio Analysis, New Technology Group 8
+XXE3X68	1	Measurement of Coronary Artery Flow, Computer-aided Valve Modeling and Notification, New Technology Group 8
+XXE5X2A	1	Measurement of Infection, Phenotypic Fully Automated Rapid Susceptibility Technology with Controlled Inoculum, New Technology Group 10
+XXE5X38	1	Measurement of Infection, Whole Blood Reverse Transcription and Quantitative Real-time Polymerase Chain Reaction, New Technology Group 8
+XXE5X4A	1	Measurement of Infection, Positive Blood Culture Small Molecule Sensor Array Technology, New Technology Group 10
+XXE5X5A	1	Measurement of Immune Response, Whole Blood Cellular Assessment via Microfluidic Deformability, New Technology Group 10
+XXE5XBB	1	Measurement of Infection and Immune Response, Gene Expression Testing System, New Technology Group 11
+XXE5XV7	1	Measurement of Infection, Serum/Plasma Nanoparticle Fluorescence SARS-CoV-2 Antibody Detection, New Technology Group 7
+XXE5XY9	1	Measurement of Infection, Other Positive Blood/Isolated Colonies Bimodal Phenotypic Susceptibility Technology, New Technology Group 9
+XXE97U7	1	Measurement of Infection, Nasopharyngeal Fluid SARS-CoV-2 Polymerase Chain Reaction, New Technology Group 7
+XXEZXAB	1	Measurement of Macronutrient Content, Computer-aided Assessment for Nutrition Management, New Technology Group 11
+XXEZXCB	1	Measurement of Infection, Computer-aided Triage and Notification, New Technology Group 11
+XY0	0	New Technology, Extracorporeal, Introduction
+XY0VX83	1	Extracorporeal Introduction of Endothelial Damage Inhibitor to Vein Graft, New Technology Group 3
+XY0YX28	1	Extracorporeal Introduction of Taurolidine Anti-infective and Heparin Anticoagulant, New Technology Group 8
+XY0YX37	1	Extracorporeal Introduction of Nafamostat Anticoagulant, New Technology Group 7

@@ -1,0 +1,2052 @@
+001	0	Central Nervous System and Cranial Nerves, Bypass
+0016070	1	Bypass Cerebral Ventricle to Nasopharynx with Autologous Tissue Substitute, Open Approach
+0016071	1	Bypass Cerebral Ventricle to Mastoid Sinus with Autologous Tissue Substitute, Open Approach
+0016072	1	Bypass Cerebral Ventricle to Atrium with Autologous Tissue Substitute, Open Approach
+0016073	1	Bypass Cerebral Ventricle to Blood Vessel with Autologous Tissue Substitute, Open Approach
+0016074	1	Bypass Cerebral Ventricle to Pleural Cavity with Autologous Tissue Substitute, Open Approach
+0016075	1	Bypass Cerebral Ventricle to Intestine with Autologous Tissue Substitute, Open Approach
+0016076	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Autologous Tissue Substitute, Open Approach
+0016077	1	Bypass Cerebral Ventricle to Urinary Tract with Autologous Tissue Substitute, Open Approach
+0016078	1	Bypass Cerebral Ventricle to Bone Marrow with Autologous Tissue Substitute, Open Approach
+001607A	1	Bypass Cerebral Ventricle to Subgaleal Space with Autologous Tissue Substitute, Open Approach
+001607B	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Autologous Tissue Substitute, Open Approach
+00160J0	1	Bypass Cerebral Ventricle to Nasopharynx with Synthetic Substitute, Open Approach
+00160J1	1	Bypass Cerebral Ventricle to Mastoid Sinus with Synthetic Substitute, Open Approach
+00160J2	1	Bypass Cerebral Ventricle to Atrium with Synthetic Substitute, Open Approach
+00160J3	1	Bypass Cerebral Ventricle to Blood Vessel with Synthetic Substitute, Open Approach
+00160J4	1	Bypass Cerebral Ventricle to Pleural Cavity with Synthetic Substitute, Open Approach
+00160J5	1	Bypass Cerebral Ventricle to Intestine with Synthetic Substitute, Open Approach
+00160J6	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Synthetic Substitute, Open Approach
+00160J7	1	Bypass Cerebral Ventricle to Urinary Tract with Synthetic Substitute, Open Approach
+00160J8	1	Bypass Cerebral Ventricle to Bone Marrow with Synthetic Substitute, Open Approach
+00160JA	1	Bypass Cerebral Ventricle to Subgaleal Space with Synthetic Substitute, Open Approach
+00160JB	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Synthetic Substitute, Open Approach
+00160K0	1	Bypass Cerebral Ventricle to Nasopharynx with Nonautologous Tissue Substitute, Open Approach
+00160K1	1	Bypass Cerebral Ventricle to Mastoid Sinus with Nonautologous Tissue Substitute, Open Approach
+00160K2	1	Bypass Cerebral Ventricle to Atrium with Nonautologous Tissue Substitute, Open Approach
+00160K3	1	Bypass Cerebral Ventricle to Blood Vessel with Nonautologous Tissue Substitute, Open Approach
+00160K4	1	Bypass Cerebral Ventricle to Pleural Cavity with Nonautologous Tissue Substitute, Open Approach
+00160K5	1	Bypass Cerebral Ventricle to Intestine with Nonautologous Tissue Substitute, Open Approach
+00160K6	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Nonautologous Tissue Substitute, Open Approach
+00160K7	1	Bypass Cerebral Ventricle to Urinary Tract with Nonautologous Tissue Substitute, Open Approach
+00160K8	1	Bypass Cerebral Ventricle to Bone Marrow with Nonautologous Tissue Substitute, Open Approach
+00160KA	1	Bypass Cerebral Ventricle to Subgaleal Space with Nonautologous Tissue Substitute, Open Approach
+00160KB	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Nonautologous Tissue Substitute, Open Approach
+00160ZB	1	Bypass Cerebral Ventricle to Cerebral Cisterns, Open Approach
+0016370	1	Bypass Cerebral Ventricle to Nasopharynx with Autologous Tissue Substitute, Percutaneous Approach
+0016371	1	Bypass Cerebral Ventricle to Mastoid Sinus with Autologous Tissue Substitute, Percutaneous Approach
+0016372	1	Bypass Cerebral Ventricle to Atrium with Autologous Tissue Substitute, Percutaneous Approach
+0016373	1	Bypass Cerebral Ventricle to Blood Vessel with Autologous Tissue Substitute, Percutaneous Approach
+0016374	1	Bypass Cerebral Ventricle to Pleural Cavity with Autologous Tissue Substitute, Percutaneous Approach
+0016375	1	Bypass Cerebral Ventricle to Intestine with Autologous Tissue Substitute, Percutaneous Approach
+0016376	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Autologous Tissue Substitute, Percutaneous Approach
+0016377	1	Bypass Cerebral Ventricle to Urinary Tract with Autologous Tissue Substitute, Percutaneous Approach
+0016378	1	Bypass Cerebral Ventricle to Bone Marrow with Autologous Tissue Substitute, Percutaneous Approach
+001637A	1	Bypass Cerebral Ventricle to Subgaleal Space with Autologous Tissue Substitute, Percutaneous Approach
+001637B	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Autologous Tissue Substitute, Percutaneous Approach
+00163J0	1	Bypass Cerebral Ventricle to Nasopharynx with Synthetic Substitute, Percutaneous Approach
+00163J1	1	Bypass Cerebral Ventricle to Mastoid Sinus with Synthetic Substitute, Percutaneous Approach
+00163J2	1	Bypass Cerebral Ventricle to Atrium with Synthetic Substitute, Percutaneous Approach
+00163J3	1	Bypass Cerebral Ventricle to Blood Vessel with Synthetic Substitute, Percutaneous Approach
+00163J4	1	Bypass Cerebral Ventricle to Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+00163J5	1	Bypass Cerebral Ventricle to Intestine with Synthetic Substitute, Percutaneous Approach
+00163J6	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Synthetic Substitute, Percutaneous Approach
+00163J7	1	Bypass Cerebral Ventricle to Urinary Tract with Synthetic Substitute, Percutaneous Approach
+00163J8	1	Bypass Cerebral Ventricle to Bone Marrow with Synthetic Substitute, Percutaneous Approach
+00163JA	1	Bypass Cerebral Ventricle to Subgaleal Space with Synthetic Substitute, Percutaneous Approach
+00163JB	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Synthetic Substitute, Percutaneous Approach
+00163K0	1	Bypass Cerebral Ventricle to Nasopharynx with Nonautologous Tissue Substitute, Percutaneous Approach
+00163K1	1	Bypass Cerebral Ventricle to Mastoid Sinus with Nonautologous Tissue Substitute, Percutaneous Approach
+00163K2	1	Bypass Cerebral Ventricle to Atrium with Nonautologous Tissue Substitute, Percutaneous Approach
+00163K3	1	Bypass Cerebral Ventricle to Blood Vessel with Nonautologous Tissue Substitute, Percutaneous Approach
+00163K4	1	Bypass Cerebral Ventricle to Pleural Cavity with Nonautologous Tissue Substitute, Percutaneous Approach
+00163K5	1	Bypass Cerebral Ventricle to Intestine with Nonautologous Tissue Substitute, Percutaneous Approach
+00163K6	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Nonautologous Tissue Substitute, Percutaneous Approach
+00163K7	1	Bypass Cerebral Ventricle to Urinary Tract with Nonautologous Tissue Substitute, Percutaneous Approach
+00163K8	1	Bypass Cerebral Ventricle to Bone Marrow with Nonautologous Tissue Substitute, Percutaneous Approach
+00163KA	1	Bypass Cerebral Ventricle to Subgaleal Space with Nonautologous Tissue Substitute, Percutaneous Approach
+00163KB	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Nonautologous Tissue Substitute, Percutaneous Approach
+00163ZB	1	Bypass Cerebral Ventricle to Cerebral Cisterns, Percutaneous Approach
+0016470	1	Bypass Cerebral Ventricle to Nasopharynx with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0016471	1	Bypass Cerebral Ventricle to Mastoid Sinus with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0016472	1	Bypass Cerebral Ventricle to Atrium with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0016473	1	Bypass Cerebral Ventricle to Blood Vessel with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0016474	1	Bypass Cerebral Ventricle to Pleural Cavity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0016475	1	Bypass Cerebral Ventricle to Intestine with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0016476	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0016477	1	Bypass Cerebral Ventricle to Urinary Tract with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+0016478	1	Bypass Cerebral Ventricle to Bone Marrow with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+001647A	1	Bypass Cerebral Ventricle to Subgaleal Space with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+001647B	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164J0	1	Bypass Cerebral Ventricle to Nasopharynx with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164J1	1	Bypass Cerebral Ventricle to Mastoid Sinus with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164J2	1	Bypass Cerebral Ventricle to Atrium with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164J3	1	Bypass Cerebral Ventricle to Blood Vessel with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164J4	1	Bypass Cerebral Ventricle to Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164J5	1	Bypass Cerebral Ventricle to Intestine with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164J6	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164J7	1	Bypass Cerebral Ventricle to Urinary Tract with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164J8	1	Bypass Cerebral Ventricle to Bone Marrow with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164JA	1	Bypass Cerebral Ventricle to Subgaleal Space with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164JB	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Synthetic Substitute, Percutaneous Endoscopic Approach
+00164K0	1	Bypass Cerebral Ventricle to Nasopharynx with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164K1	1	Bypass Cerebral Ventricle to Mastoid Sinus with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164K2	1	Bypass Cerebral Ventricle to Atrium with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164K3	1	Bypass Cerebral Ventricle to Blood Vessel with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164K4	1	Bypass Cerebral Ventricle to Pleural Cavity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164K5	1	Bypass Cerebral Ventricle to Intestine with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164K6	1	Bypass Cerebral Ventricle to Peritoneal Cavity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164K7	1	Bypass Cerebral Ventricle to Urinary Tract with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164K8	1	Bypass Cerebral Ventricle to Bone Marrow with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164KA	1	Bypass Cerebral Ventricle to Subgaleal Space with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164KB	1	Bypass Cerebral Ventricle to Cerebral Cisterns with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00164ZB	1	Bypass Cerebral Ventricle to Cerebral Cisterns, Percutaneous Endoscopic Approach
+001U072	1	Bypass Spinal Canal to Atrium with Autologous Tissue Substitute, Open Approach
+001U074	1	Bypass Spinal Canal to Pleural Cavity with Autologous Tissue Substitute, Open Approach
+001U076	1	Bypass Spinal Canal to Peritoneal Cavity with Autologous Tissue Substitute, Open Approach
+001U077	1	Bypass Spinal Canal to Urinary Tract with Autologous Tissue Substitute, Open Approach
+001U079	1	Bypass Spinal Canal to Fallopian Tube with Autologous Tissue Substitute, Open Approach
+001U0J2	1	Bypass Spinal Canal to Atrium with Synthetic Substitute, Open Approach
+001U0J4	1	Bypass Spinal Canal to Pleural Cavity with Synthetic Substitute, Open Approach
+001U0J6	1	Bypass Spinal Canal to Peritoneal Cavity with Synthetic Substitute, Open Approach
+001U0J7	1	Bypass Spinal Canal to Urinary Tract with Synthetic Substitute, Open Approach
+001U0J9	1	Bypass Spinal Canal to Fallopian Tube with Synthetic Substitute, Open Approach
+001U0K2	1	Bypass Spinal Canal to Atrium with Nonautologous Tissue Substitute, Open Approach
+001U0K4	1	Bypass Spinal Canal to Pleural Cavity with Nonautologous Tissue Substitute, Open Approach
+001U0K6	1	Bypass Spinal Canal to Peritoneal Cavity with Nonautologous Tissue Substitute, Open Approach
+001U0K7	1	Bypass Spinal Canal to Urinary Tract with Nonautologous Tissue Substitute, Open Approach
+001U0K9	1	Bypass Spinal Canal to Fallopian Tube with Nonautologous Tissue Substitute, Open Approach
+001U372	1	Bypass Spinal Canal to Atrium with Autologous Tissue Substitute, Percutaneous Approach
+001U374	1	Bypass Spinal Canal to Pleural Cavity with Autologous Tissue Substitute, Percutaneous Approach
+001U376	1	Bypass Spinal Canal to Peritoneal Cavity with Autologous Tissue Substitute, Percutaneous Approach
+001U377	1	Bypass Spinal Canal to Urinary Tract with Autologous Tissue Substitute, Percutaneous Approach
+001U379	1	Bypass Spinal Canal to Fallopian Tube with Autologous Tissue Substitute, Percutaneous Approach
+001U3J2	1	Bypass Spinal Canal to Atrium with Synthetic Substitute, Percutaneous Approach
+001U3J4	1	Bypass Spinal Canal to Pleural Cavity with Synthetic Substitute, Percutaneous Approach
+001U3J6	1	Bypass Spinal Canal to Peritoneal Cavity with Synthetic Substitute, Percutaneous Approach
+001U3J7	1	Bypass Spinal Canal to Urinary Tract with Synthetic Substitute, Percutaneous Approach
+001U3J9	1	Bypass Spinal Canal to Fallopian Tube with Synthetic Substitute, Percutaneous Approach
+001U3K2	1	Bypass Spinal Canal to Atrium with Nonautologous Tissue Substitute, Percutaneous Approach
+001U3K4	1	Bypass Spinal Canal to Pleural Cavity with Nonautologous Tissue Substitute, Percutaneous Approach
+001U3K6	1	Bypass Spinal Canal to Peritoneal Cavity with Nonautologous Tissue Substitute, Percutaneous Approach
+001U3K7	1	Bypass Spinal Canal to Urinary Tract with Nonautologous Tissue Substitute, Percutaneous Approach
+001U3K9	1	Bypass Spinal Canal to Fallopian Tube with Nonautologous Tissue Substitute, Percutaneous Approach
+001U472	1	Bypass Spinal Canal to Atrium with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U474	1	Bypass Spinal Canal to Pleural Cavity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U476	1	Bypass Spinal Canal to Peritoneal Cavity with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U477	1	Bypass Spinal Canal to Urinary Tract with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U479	1	Bypass Spinal Canal to Fallopian Tube with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U4J2	1	Bypass Spinal Canal to Atrium with Synthetic Substitute, Percutaneous Endoscopic Approach
+001U4J4	1	Bypass Spinal Canal to Pleural Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+001U4J6	1	Bypass Spinal Canal to Peritoneal Cavity with Synthetic Substitute, Percutaneous Endoscopic Approach
+001U4J7	1	Bypass Spinal Canal to Urinary Tract with Synthetic Substitute, Percutaneous Endoscopic Approach
+001U4J9	1	Bypass Spinal Canal to Fallopian Tube with Synthetic Substitute, Percutaneous Endoscopic Approach
+001U4K2	1	Bypass Spinal Canal to Atrium with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U4K4	1	Bypass Spinal Canal to Pleural Cavity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U4K6	1	Bypass Spinal Canal to Peritoneal Cavity with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U4K7	1	Bypass Spinal Canal to Urinary Tract with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+001U4K9	1	Bypass Spinal Canal to Fallopian Tube with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+002	0	Central Nervous System and Cranial Nerves, Change
+0020X0Z	1	Change Drainage Device in Brain, External Approach
+0020XYZ	1	Change Other Device in Brain, External Approach
+002EX0Z	1	Change Drainage Device in Cranial Nerve, External Approach
+002EXYZ	1	Change Other Device in Cranial Nerve, External Approach
+002UX0Z	1	Change Drainage Device in Spinal Canal, External Approach
+002UXYZ	1	Change Other Device in Spinal Canal, External Approach
+005	0	Central Nervous System and Cranial Nerves, Destruction
+00500Z3	1	Destruction of Brain using Laser Interstitial Thermal Therapy, Open Approach
+00500ZZ	1	Destruction of Brain, Open Approach
+00503Z3	1	Destruction of Brain using Laser Interstitial Thermal Therapy, Percutaneous Approach
+00503Z4	1	Destruction of Brain using Stereoelectroencephalographic Radiofrequency Ablation, Percutaneous Approach
+00503ZZ	1	Destruction of Brain, Percutaneous Approach
+00504Z3	1	Destruction of Brain using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+00504ZZ	1	Destruction of Brain, Percutaneous Endoscopic Approach
+00510ZZ	1	Destruction of Cerebral Meninges, Open Approach
+00513ZZ	1	Destruction of Cerebral Meninges, Percutaneous Approach
+00514ZZ	1	Destruction of Cerebral Meninges, Percutaneous Endoscopic Approach
+00520ZZ	1	Destruction of Dura Mater, Open Approach
+00523ZZ	1	Destruction of Dura Mater, Percutaneous Approach
+00524ZZ	1	Destruction of Dura Mater, Percutaneous Endoscopic Approach
+00560ZZ	1	Destruction of Cerebral Ventricle, Open Approach
+00563ZZ	1	Destruction of Cerebral Ventricle, Percutaneous Approach
+00564ZZ	1	Destruction of Cerebral Ventricle, Percutaneous Endoscopic Approach
+00570ZZ	1	Destruction of Cerebral Hemisphere, Open Approach
+00573ZZ	1	Destruction of Cerebral Hemisphere, Percutaneous Approach
+00574ZZ	1	Destruction of Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00580ZZ	1	Destruction of Basal Ganglia, Open Approach
+00583ZZ	1	Destruction of Basal Ganglia, Percutaneous Approach
+00584ZZ	1	Destruction of Basal Ganglia, Percutaneous Endoscopic Approach
+00590ZZ	1	Destruction of Thalamus, Open Approach
+00593ZZ	1	Destruction of Thalamus, Percutaneous Approach
+00594ZZ	1	Destruction of Thalamus, Percutaneous Endoscopic Approach
+005A0ZZ	1	Destruction of Hypothalamus, Open Approach
+005A3ZZ	1	Destruction of Hypothalamus, Percutaneous Approach
+005A4ZZ	1	Destruction of Hypothalamus, Percutaneous Endoscopic Approach
+005B0ZZ	1	Destruction of Pons, Open Approach
+005B3ZZ	1	Destruction of Pons, Percutaneous Approach
+005B4ZZ	1	Destruction of Pons, Percutaneous Endoscopic Approach
+005C0ZZ	1	Destruction of Cerebellum, Open Approach
+005C3ZZ	1	Destruction of Cerebellum, Percutaneous Approach
+005C4ZZ	1	Destruction of Cerebellum, Percutaneous Endoscopic Approach
+005D0ZZ	1	Destruction of Medulla Oblongata, Open Approach
+005D3ZZ	1	Destruction of Medulla Oblongata, Percutaneous Approach
+005D4ZZ	1	Destruction of Medulla Oblongata, Percutaneous Endoscopic Approach
+005F0ZZ	1	Destruction of Olfactory Nerve, Open Approach
+005F3ZZ	1	Destruction of Olfactory Nerve, Percutaneous Approach
+005F4ZZ	1	Destruction of Olfactory Nerve, Percutaneous Endoscopic Approach
+005G0ZZ	1	Destruction of Optic Nerve, Open Approach
+005G3ZZ	1	Destruction of Optic Nerve, Percutaneous Approach
+005G4ZZ	1	Destruction of Optic Nerve, Percutaneous Endoscopic Approach
+005H0ZZ	1	Destruction of Oculomotor Nerve, Open Approach
+005H3ZZ	1	Destruction of Oculomotor Nerve, Percutaneous Approach
+005H4ZZ	1	Destruction of Oculomotor Nerve, Percutaneous Endoscopic Approach
+005J0ZZ	1	Destruction of Trochlear Nerve, Open Approach
+005J3ZZ	1	Destruction of Trochlear Nerve, Percutaneous Approach
+005J4ZZ	1	Destruction of Trochlear Nerve, Percutaneous Endoscopic Approach
+005K0ZZ	1	Destruction of Trigeminal Nerve, Open Approach
+005K3ZZ	1	Destruction of Trigeminal Nerve, Percutaneous Approach
+005K4ZZ	1	Destruction of Trigeminal Nerve, Percutaneous Endoscopic Approach
+005L0ZZ	1	Destruction of Abducens Nerve, Open Approach
+005L3ZZ	1	Destruction of Abducens Nerve, Percutaneous Approach
+005L4ZZ	1	Destruction of Abducens Nerve, Percutaneous Endoscopic Approach
+005M0ZZ	1	Destruction of Facial Nerve, Open Approach
+005M3ZZ	1	Destruction of Facial Nerve, Percutaneous Approach
+005M4ZZ	1	Destruction of Facial Nerve, Percutaneous Endoscopic Approach
+005N0ZZ	1	Destruction of Acoustic Nerve, Open Approach
+005N3ZZ	1	Destruction of Acoustic Nerve, Percutaneous Approach
+005N4ZZ	1	Destruction of Acoustic Nerve, Percutaneous Endoscopic Approach
+005P0ZZ	1	Destruction of Glossopharyngeal Nerve, Open Approach
+005P3ZZ	1	Destruction of Glossopharyngeal Nerve, Percutaneous Approach
+005P4ZZ	1	Destruction of Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+005Q0ZZ	1	Destruction of Vagus Nerve, Open Approach
+005Q3ZZ	1	Destruction of Vagus Nerve, Percutaneous Approach
+005Q4ZZ	1	Destruction of Vagus Nerve, Percutaneous Endoscopic Approach
+005R0ZZ	1	Destruction of Accessory Nerve, Open Approach
+005R3ZZ	1	Destruction of Accessory Nerve, Percutaneous Approach
+005R4ZZ	1	Destruction of Accessory Nerve, Percutaneous Endoscopic Approach
+005S0ZZ	1	Destruction of Hypoglossal Nerve, Open Approach
+005S3ZZ	1	Destruction of Hypoglossal Nerve, Percutaneous Approach
+005S4ZZ	1	Destruction of Hypoglossal Nerve, Percutaneous Endoscopic Approach
+005T0ZZ	1	Destruction of Spinal Meninges, Open Approach
+005T3ZZ	1	Destruction of Spinal Meninges, Percutaneous Approach
+005T4ZZ	1	Destruction of Spinal Meninges, Percutaneous Endoscopic Approach
+005W0Z3	1	Destruction of Cervical Spinal Cord using Laser Interstitial Thermal Therapy, Open Approach
+005W0ZZ	1	Destruction of Cervical Spinal Cord, Open Approach
+005W3Z3	1	Destruction of Cervical Spinal Cord using Laser Interstitial Thermal Therapy, Percutaneous Approach
+005W3ZZ	1	Destruction of Cervical Spinal Cord, Percutaneous Approach
+005W4Z3	1	Destruction of Cervical Spinal Cord using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+005W4ZZ	1	Destruction of Cervical Spinal Cord, Percutaneous Endoscopic Approach
+005X0Z3	1	Destruction of Thoracic Spinal Cord using Laser Interstitial Thermal Therapy, Open Approach
+005X0ZZ	1	Destruction of Thoracic Spinal Cord, Open Approach
+005X3Z3	1	Destruction of Thoracic Spinal Cord using Laser Interstitial Thermal Therapy, Percutaneous Approach
+005X3ZZ	1	Destruction of Thoracic Spinal Cord, Percutaneous Approach
+005X4Z3	1	Destruction of Thoracic Spinal Cord using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+005X4ZZ	1	Destruction of Thoracic Spinal Cord, Percutaneous Endoscopic Approach
+005Y0Z3	1	Destruction of Lumbar Spinal Cord using Laser Interstitial Thermal Therapy, Open Approach
+005Y0ZZ	1	Destruction of Lumbar Spinal Cord, Open Approach
+005Y3Z3	1	Destruction of Lumbar Spinal Cord using Laser Interstitial Thermal Therapy, Percutaneous Approach
+005Y3ZZ	1	Destruction of Lumbar Spinal Cord, Percutaneous Approach
+005Y4Z3	1	Destruction of Lumbar Spinal Cord using Laser Interstitial Thermal Therapy, Percutaneous Endoscopic Approach
+005Y4ZZ	1	Destruction of Lumbar Spinal Cord, Percutaneous Endoscopic Approach
+007	0	Central Nervous System and Cranial Nerves, Dilation
+00760ZZ	1	Dilation of Cerebral Ventricle, Open Approach
+00763ZZ	1	Dilation of Cerebral Ventricle, Percutaneous Approach
+00764ZZ	1	Dilation of Cerebral Ventricle, Percutaneous Endoscopic Approach
+008	0	Central Nervous System and Cranial Nerves, Division
+00800ZZ	1	Division of Brain, Open Approach
+00803ZZ	1	Division of Brain, Percutaneous Approach
+00804ZZ	1	Division of Brain, Percutaneous Endoscopic Approach
+00870ZZ	1	Division of Cerebral Hemisphere, Open Approach
+00873ZZ	1	Division of Cerebral Hemisphere, Percutaneous Approach
+00874ZZ	1	Division of Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00880ZZ	1	Division of Basal Ganglia, Open Approach
+00883ZZ	1	Division of Basal Ganglia, Percutaneous Approach
+00884ZZ	1	Division of Basal Ganglia, Percutaneous Endoscopic Approach
+008F0ZZ	1	Division of Olfactory Nerve, Open Approach
+008F3ZZ	1	Division of Olfactory Nerve, Percutaneous Approach
+008F4ZZ	1	Division of Olfactory Nerve, Percutaneous Endoscopic Approach
+008G0ZZ	1	Division of Optic Nerve, Open Approach
+008G3ZZ	1	Division of Optic Nerve, Percutaneous Approach
+008G4ZZ	1	Division of Optic Nerve, Percutaneous Endoscopic Approach
+008H0ZZ	1	Division of Oculomotor Nerve, Open Approach
+008H3ZZ	1	Division of Oculomotor Nerve, Percutaneous Approach
+008H4ZZ	1	Division of Oculomotor Nerve, Percutaneous Endoscopic Approach
+008J0ZZ	1	Division of Trochlear Nerve, Open Approach
+008J3ZZ	1	Division of Trochlear Nerve, Percutaneous Approach
+008J4ZZ	1	Division of Trochlear Nerve, Percutaneous Endoscopic Approach
+008K0ZZ	1	Division of Trigeminal Nerve, Open Approach
+008K3ZZ	1	Division of Trigeminal Nerve, Percutaneous Approach
+008K4ZZ	1	Division of Trigeminal Nerve, Percutaneous Endoscopic Approach
+008L0ZZ	1	Division of Abducens Nerve, Open Approach
+008L3ZZ	1	Division of Abducens Nerve, Percutaneous Approach
+008L4ZZ	1	Division of Abducens Nerve, Percutaneous Endoscopic Approach
+008M0ZZ	1	Division of Facial Nerve, Open Approach
+008M3ZZ	1	Division of Facial Nerve, Percutaneous Approach
+008M4ZZ	1	Division of Facial Nerve, Percutaneous Endoscopic Approach
+008N0ZZ	1	Division of Acoustic Nerve, Open Approach
+008N3ZZ	1	Division of Acoustic Nerve, Percutaneous Approach
+008N4ZZ	1	Division of Acoustic Nerve, Percutaneous Endoscopic Approach
+008P0ZZ	1	Division of Glossopharyngeal Nerve, Open Approach
+008P3ZZ	1	Division of Glossopharyngeal Nerve, Percutaneous Approach
+008P4ZZ	1	Division of Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+008Q0ZZ	1	Division of Vagus Nerve, Open Approach
+008Q3ZZ	1	Division of Vagus Nerve, Percutaneous Approach
+008Q4ZZ	1	Division of Vagus Nerve, Percutaneous Endoscopic Approach
+008R0ZZ	1	Division of Accessory Nerve, Open Approach
+008R3ZZ	1	Division of Accessory Nerve, Percutaneous Approach
+008R4ZZ	1	Division of Accessory Nerve, Percutaneous Endoscopic Approach
+008S0ZZ	1	Division of Hypoglossal Nerve, Open Approach
+008S3ZZ	1	Division of Hypoglossal Nerve, Percutaneous Approach
+008S4ZZ	1	Division of Hypoglossal Nerve, Percutaneous Endoscopic Approach
+008W0ZZ	1	Division of Cervical Spinal Cord, Open Approach
+008W3ZZ	1	Division of Cervical Spinal Cord, Percutaneous Approach
+008W4ZZ	1	Division of Cervical Spinal Cord, Percutaneous Endoscopic Approach
+008X0ZZ	1	Division of Thoracic Spinal Cord, Open Approach
+008X3ZZ	1	Division of Thoracic Spinal Cord, Percutaneous Approach
+008X4ZZ	1	Division of Thoracic Spinal Cord, Percutaneous Endoscopic Approach
+008Y0ZZ	1	Division of Lumbar Spinal Cord, Open Approach
+008Y3ZZ	1	Division of Lumbar Spinal Cord, Percutaneous Approach
+008Y4ZZ	1	Division of Lumbar Spinal Cord, Percutaneous Endoscopic Approach
+009	0	Central Nervous System and Cranial Nerves, Drainage
+009000Z	1	Drainage of Brain with Drainage Device, Open Approach
+00900ZX	1	Drainage of Brain, Open Approach, Diagnostic
+00900ZZ	1	Drainage of Brain, Open Approach
+009030Z	1	Drainage of Brain with Drainage Device, Percutaneous Approach
+00903ZX	1	Drainage of Brain, Percutaneous Approach, Diagnostic
+00903ZZ	1	Drainage of Brain, Percutaneous Approach
+009040Z	1	Drainage of Brain with Drainage Device, Percutaneous Endoscopic Approach
+00904ZX	1	Drainage of Brain, Percutaneous Endoscopic Approach, Diagnostic
+00904ZZ	1	Drainage of Brain, Percutaneous Endoscopic Approach
+009100Z	1	Drainage of Cerebral Meninges with Drainage Device, Open Approach
+00910ZX	1	Drainage of Cerebral Meninges, Open Approach, Diagnostic
+00910ZZ	1	Drainage of Cerebral Meninges, Open Approach
+009130Z	1	Drainage of Cerebral Meninges with Drainage Device, Percutaneous Approach
+00913ZX	1	Drainage of Cerebral Meninges, Percutaneous Approach, Diagnostic
+00913ZZ	1	Drainage of Cerebral Meninges, Percutaneous Approach
+009140Z	1	Drainage of Cerebral Meninges with Drainage Device, Percutaneous Endoscopic Approach
+00914ZX	1	Drainage of Cerebral Meninges, Percutaneous Endoscopic Approach, Diagnostic
+00914ZZ	1	Drainage of Cerebral Meninges, Percutaneous Endoscopic Approach
+009200Z	1	Drainage of Dura Mater with Drainage Device, Open Approach
+00920ZX	1	Drainage of Dura Mater, Open Approach, Diagnostic
+00920ZZ	1	Drainage of Dura Mater, Open Approach
+009230Z	1	Drainage of Dura Mater with Drainage Device, Percutaneous Approach
+00923ZX	1	Drainage of Dura Mater, Percutaneous Approach, Diagnostic
+00923ZZ	1	Drainage of Dura Mater, Percutaneous Approach
+009240Z	1	Drainage of Dura Mater with Drainage Device, Percutaneous Endoscopic Approach
+00924ZX	1	Drainage of Dura Mater, Percutaneous Endoscopic Approach, Diagnostic
+00924ZZ	1	Drainage of Dura Mater, Percutaneous Endoscopic Approach
+009300Z	1	Drainage of Intracranial Epidural Space with Drainage Device, Open Approach
+00930ZX	1	Drainage of Intracranial Epidural Space, Open Approach, Diagnostic
+00930ZZ	1	Drainage of Intracranial Epidural Space, Open Approach
+009330Z	1	Drainage of Intracranial Epidural Space with Drainage Device, Percutaneous Approach
+00933ZX	1	Drainage of Intracranial Epidural Space, Percutaneous Approach, Diagnostic
+00933ZZ	1	Drainage of Intracranial Epidural Space, Percutaneous Approach
+009340Z	1	Drainage of Intracranial Epidural Space with Drainage Device, Percutaneous Endoscopic Approach
+00934ZX	1	Drainage of Intracranial Epidural Space, Percutaneous Endoscopic Approach, Diagnostic
+00934ZZ	1	Drainage of Intracranial Epidural Space, Percutaneous Endoscopic Approach
+009400Z	1	Drainage of Intracranial Subdural Space with Drainage Device, Open Approach
+00940ZX	1	Drainage of Intracranial Subdural Space, Open Approach, Diagnostic
+00940ZZ	1	Drainage of Intracranial Subdural Space, Open Approach
+009430Z	1	Drainage of Intracranial Subdural Space with Drainage Device, Percutaneous Approach
+00943ZX	1	Drainage of Intracranial Subdural Space, Percutaneous Approach, Diagnostic
+00943ZZ	1	Drainage of Intracranial Subdural Space, Percutaneous Approach
+009440Z	1	Drainage of Intracranial Subdural Space with Drainage Device, Percutaneous Endoscopic Approach
+00944ZX	1	Drainage of Intracranial Subdural Space, Percutaneous Endoscopic Approach, Diagnostic
+00944ZZ	1	Drainage of Intracranial Subdural Space, Percutaneous Endoscopic Approach
+009500Z	1	Drainage of Intracranial Subarachnoid Space with Drainage Device, Open Approach
+00950ZX	1	Drainage of Intracranial Subarachnoid Space, Open Approach, Diagnostic
+00950ZZ	1	Drainage of Intracranial Subarachnoid Space, Open Approach
+009530Z	1	Drainage of Intracranial Subarachnoid Space with Drainage Device, Percutaneous Approach
+00953ZX	1	Drainage of Intracranial Subarachnoid Space, Percutaneous Approach, Diagnostic
+00953ZZ	1	Drainage of Intracranial Subarachnoid Space, Percutaneous Approach
+009540Z	1	Drainage of Intracranial Subarachnoid Space with Drainage Device, Percutaneous Endoscopic Approach
+00954ZX	1	Drainage of Intracranial Subarachnoid Space, Percutaneous Endoscopic Approach, Diagnostic
+00954ZZ	1	Drainage of Intracranial Subarachnoid Space, Percutaneous Endoscopic Approach
+009600Z	1	Drainage of Cerebral Ventricle with Drainage Device, Open Approach
+00960ZX	1	Drainage of Cerebral Ventricle, Open Approach, Diagnostic
+00960ZZ	1	Drainage of Cerebral Ventricle, Open Approach
+009630Z	1	Drainage of Cerebral Ventricle with Drainage Device, Percutaneous Approach
+00963ZX	1	Drainage of Cerebral Ventricle, Percutaneous Approach, Diagnostic
+00963ZZ	1	Drainage of Cerebral Ventricle, Percutaneous Approach
+009640Z	1	Drainage of Cerebral Ventricle with Drainage Device, Percutaneous Endoscopic Approach
+00964ZX	1	Drainage of Cerebral Ventricle, Percutaneous Endoscopic Approach, Diagnostic
+00964ZZ	1	Drainage of Cerebral Ventricle, Percutaneous Endoscopic Approach
+009700Z	1	Drainage of Cerebral Hemisphere with Drainage Device, Open Approach
+00970ZX	1	Drainage of Cerebral Hemisphere, Open Approach, Diagnostic
+00970ZZ	1	Drainage of Cerebral Hemisphere, Open Approach
+009730Z	1	Drainage of Cerebral Hemisphere with Drainage Device, Percutaneous Approach
+00973ZX	1	Drainage of Cerebral Hemisphere, Percutaneous Approach, Diagnostic
+00973ZZ	1	Drainage of Cerebral Hemisphere, Percutaneous Approach
+009740Z	1	Drainage of Cerebral Hemisphere with Drainage Device, Percutaneous Endoscopic Approach
+00974ZX	1	Drainage of Cerebral Hemisphere, Percutaneous Endoscopic Approach, Diagnostic
+00974ZZ	1	Drainage of Cerebral Hemisphere, Percutaneous Endoscopic Approach
+009800Z	1	Drainage of Basal Ganglia with Drainage Device, Open Approach
+00980ZX	1	Drainage of Basal Ganglia, Open Approach, Diagnostic
+00980ZZ	1	Drainage of Basal Ganglia, Open Approach
+009830Z	1	Drainage of Basal Ganglia with Drainage Device, Percutaneous Approach
+00983ZX	1	Drainage of Basal Ganglia, Percutaneous Approach, Diagnostic
+00983ZZ	1	Drainage of Basal Ganglia, Percutaneous Approach
+009840Z	1	Drainage of Basal Ganglia with Drainage Device, Percutaneous Endoscopic Approach
+00984ZX	1	Drainage of Basal Ganglia, Percutaneous Endoscopic Approach, Diagnostic
+00984ZZ	1	Drainage of Basal Ganglia, Percutaneous Endoscopic Approach
+009900Z	1	Drainage of Thalamus with Drainage Device, Open Approach
+00990ZX	1	Drainage of Thalamus, Open Approach, Diagnostic
+00990ZZ	1	Drainage of Thalamus, Open Approach
+009930Z	1	Drainage of Thalamus with Drainage Device, Percutaneous Approach
+00993ZX	1	Drainage of Thalamus, Percutaneous Approach, Diagnostic
+00993ZZ	1	Drainage of Thalamus, Percutaneous Approach
+009940Z	1	Drainage of Thalamus with Drainage Device, Percutaneous Endoscopic Approach
+00994ZX	1	Drainage of Thalamus, Percutaneous Endoscopic Approach, Diagnostic
+00994ZZ	1	Drainage of Thalamus, Percutaneous Endoscopic Approach
+009A00Z	1	Drainage of Hypothalamus with Drainage Device, Open Approach
+009A0ZX	1	Drainage of Hypothalamus, Open Approach, Diagnostic
+009A0ZZ	1	Drainage of Hypothalamus, Open Approach
+009A30Z	1	Drainage of Hypothalamus with Drainage Device, Percutaneous Approach
+009A3ZX	1	Drainage of Hypothalamus, Percutaneous Approach, Diagnostic
+009A3ZZ	1	Drainage of Hypothalamus, Percutaneous Approach
+009A40Z	1	Drainage of Hypothalamus with Drainage Device, Percutaneous Endoscopic Approach
+009A4ZX	1	Drainage of Hypothalamus, Percutaneous Endoscopic Approach, Diagnostic
+009A4ZZ	1	Drainage of Hypothalamus, Percutaneous Endoscopic Approach
+009B00Z	1	Drainage of Pons with Drainage Device, Open Approach
+009B0ZX	1	Drainage of Pons, Open Approach, Diagnostic
+009B0ZZ	1	Drainage of Pons, Open Approach
+009B30Z	1	Drainage of Pons with Drainage Device, Percutaneous Approach
+009B3ZX	1	Drainage of Pons, Percutaneous Approach, Diagnostic
+009B3ZZ	1	Drainage of Pons, Percutaneous Approach
+009B40Z	1	Drainage of Pons with Drainage Device, Percutaneous Endoscopic Approach
+009B4ZX	1	Drainage of Pons, Percutaneous Endoscopic Approach, Diagnostic
+009B4ZZ	1	Drainage of Pons, Percutaneous Endoscopic Approach
+009C00Z	1	Drainage of Cerebellum with Drainage Device, Open Approach
+009C0ZX	1	Drainage of Cerebellum, Open Approach, Diagnostic
+009C0ZZ	1	Drainage of Cerebellum, Open Approach
+009C30Z	1	Drainage of Cerebellum with Drainage Device, Percutaneous Approach
+009C3ZX	1	Drainage of Cerebellum, Percutaneous Approach, Diagnostic
+009C3ZZ	1	Drainage of Cerebellum, Percutaneous Approach
+009C40Z	1	Drainage of Cerebellum with Drainage Device, Percutaneous Endoscopic Approach
+009C4ZX	1	Drainage of Cerebellum, Percutaneous Endoscopic Approach, Diagnostic
+009C4ZZ	1	Drainage of Cerebellum, Percutaneous Endoscopic Approach
+009D00Z	1	Drainage of Medulla Oblongata with Drainage Device, Open Approach
+009D0ZX	1	Drainage of Medulla Oblongata, Open Approach, Diagnostic
+009D0ZZ	1	Drainage of Medulla Oblongata, Open Approach
+009D30Z	1	Drainage of Medulla Oblongata with Drainage Device, Percutaneous Approach
+009D3ZX	1	Drainage of Medulla Oblongata, Percutaneous Approach, Diagnostic
+009D3ZZ	1	Drainage of Medulla Oblongata, Percutaneous Approach
+009D40Z	1	Drainage of Medulla Oblongata with Drainage Device, Percutaneous Endoscopic Approach
+009D4ZX	1	Drainage of Medulla Oblongata, Percutaneous Endoscopic Approach, Diagnostic
+009D4ZZ	1	Drainage of Medulla Oblongata, Percutaneous Endoscopic Approach
+009F00Z	1	Drainage of Olfactory Nerve with Drainage Device, Open Approach
+009F0ZX	1	Drainage of Olfactory Nerve, Open Approach, Diagnostic
+009F0ZZ	1	Drainage of Olfactory Nerve, Open Approach
+009F30Z	1	Drainage of Olfactory Nerve with Drainage Device, Percutaneous Approach
+009F3ZX	1	Drainage of Olfactory Nerve, Percutaneous Approach, Diagnostic
+009F3ZZ	1	Drainage of Olfactory Nerve, Percutaneous Approach
+009F40Z	1	Drainage of Olfactory Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009F4ZX	1	Drainage of Olfactory Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009F4ZZ	1	Drainage of Olfactory Nerve, Percutaneous Endoscopic Approach
+009G00Z	1	Drainage of Optic Nerve with Drainage Device, Open Approach
+009G0ZX	1	Drainage of Optic Nerve, Open Approach, Diagnostic
+009G0ZZ	1	Drainage of Optic Nerve, Open Approach
+009G30Z	1	Drainage of Optic Nerve with Drainage Device, Percutaneous Approach
+009G3ZX	1	Drainage of Optic Nerve, Percutaneous Approach, Diagnostic
+009G3ZZ	1	Drainage of Optic Nerve, Percutaneous Approach
+009G40Z	1	Drainage of Optic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009G4ZX	1	Drainage of Optic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009G4ZZ	1	Drainage of Optic Nerve, Percutaneous Endoscopic Approach
+009H00Z	1	Drainage of Oculomotor Nerve with Drainage Device, Open Approach
+009H0ZX	1	Drainage of Oculomotor Nerve, Open Approach, Diagnostic
+009H0ZZ	1	Drainage of Oculomotor Nerve, Open Approach
+009H30Z	1	Drainage of Oculomotor Nerve with Drainage Device, Percutaneous Approach
+009H3ZX	1	Drainage of Oculomotor Nerve, Percutaneous Approach, Diagnostic
+009H3ZZ	1	Drainage of Oculomotor Nerve, Percutaneous Approach
+009H40Z	1	Drainage of Oculomotor Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009H4ZX	1	Drainage of Oculomotor Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009H4ZZ	1	Drainage of Oculomotor Nerve, Percutaneous Endoscopic Approach
+009J00Z	1	Drainage of Trochlear Nerve with Drainage Device, Open Approach
+009J0ZX	1	Drainage of Trochlear Nerve, Open Approach, Diagnostic
+009J0ZZ	1	Drainage of Trochlear Nerve, Open Approach
+009J30Z	1	Drainage of Trochlear Nerve with Drainage Device, Percutaneous Approach
+009J3ZX	1	Drainage of Trochlear Nerve, Percutaneous Approach, Diagnostic
+009J3ZZ	1	Drainage of Trochlear Nerve, Percutaneous Approach
+009J40Z	1	Drainage of Trochlear Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009J4ZX	1	Drainage of Trochlear Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009J4ZZ	1	Drainage of Trochlear Nerve, Percutaneous Endoscopic Approach
+009K00Z	1	Drainage of Trigeminal Nerve with Drainage Device, Open Approach
+009K0ZX	1	Drainage of Trigeminal Nerve, Open Approach, Diagnostic
+009K0ZZ	1	Drainage of Trigeminal Nerve, Open Approach
+009K30Z	1	Drainage of Trigeminal Nerve with Drainage Device, Percutaneous Approach
+009K3ZX	1	Drainage of Trigeminal Nerve, Percutaneous Approach, Diagnostic
+009K3ZZ	1	Drainage of Trigeminal Nerve, Percutaneous Approach
+009K40Z	1	Drainage of Trigeminal Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009K4ZX	1	Drainage of Trigeminal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009K4ZZ	1	Drainage of Trigeminal Nerve, Percutaneous Endoscopic Approach
+009L00Z	1	Drainage of Abducens Nerve with Drainage Device, Open Approach
+009L0ZX	1	Drainage of Abducens Nerve, Open Approach, Diagnostic
+009L0ZZ	1	Drainage of Abducens Nerve, Open Approach
+009L30Z	1	Drainage of Abducens Nerve with Drainage Device, Percutaneous Approach
+009L3ZX	1	Drainage of Abducens Nerve, Percutaneous Approach, Diagnostic
+009L3ZZ	1	Drainage of Abducens Nerve, Percutaneous Approach
+009L40Z	1	Drainage of Abducens Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009L4ZX	1	Drainage of Abducens Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009L4ZZ	1	Drainage of Abducens Nerve, Percutaneous Endoscopic Approach
+009M00Z	1	Drainage of Facial Nerve with Drainage Device, Open Approach
+009M0ZX	1	Drainage of Facial Nerve, Open Approach, Diagnostic
+009M0ZZ	1	Drainage of Facial Nerve, Open Approach
+009M30Z	1	Drainage of Facial Nerve with Drainage Device, Percutaneous Approach
+009M3ZX	1	Drainage of Facial Nerve, Percutaneous Approach, Diagnostic
+009M3ZZ	1	Drainage of Facial Nerve, Percutaneous Approach
+009M40Z	1	Drainage of Facial Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009M4ZX	1	Drainage of Facial Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009M4ZZ	1	Drainage of Facial Nerve, Percutaneous Endoscopic Approach
+009N00Z	1	Drainage of Acoustic Nerve with Drainage Device, Open Approach
+009N0ZX	1	Drainage of Acoustic Nerve, Open Approach, Diagnostic
+009N0ZZ	1	Drainage of Acoustic Nerve, Open Approach
+009N30Z	1	Drainage of Acoustic Nerve with Drainage Device, Percutaneous Approach
+009N3ZX	1	Drainage of Acoustic Nerve, Percutaneous Approach, Diagnostic
+009N3ZZ	1	Drainage of Acoustic Nerve, Percutaneous Approach
+009N40Z	1	Drainage of Acoustic Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009N4ZX	1	Drainage of Acoustic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009N4ZZ	1	Drainage of Acoustic Nerve, Percutaneous Endoscopic Approach
+009P00Z	1	Drainage of Glossopharyngeal Nerve with Drainage Device, Open Approach
+009P0ZX	1	Drainage of Glossopharyngeal Nerve, Open Approach, Diagnostic
+009P0ZZ	1	Drainage of Glossopharyngeal Nerve, Open Approach
+009P30Z	1	Drainage of Glossopharyngeal Nerve with Drainage Device, Percutaneous Approach
+009P3ZX	1	Drainage of Glossopharyngeal Nerve, Percutaneous Approach, Diagnostic
+009P3ZZ	1	Drainage of Glossopharyngeal Nerve, Percutaneous Approach
+009P40Z	1	Drainage of Glossopharyngeal Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009P4ZX	1	Drainage of Glossopharyngeal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009P4ZZ	1	Drainage of Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+009Q00Z	1	Drainage of Vagus Nerve with Drainage Device, Open Approach
+009Q0ZX	1	Drainage of Vagus Nerve, Open Approach, Diagnostic
+009Q0ZZ	1	Drainage of Vagus Nerve, Open Approach
+009Q30Z	1	Drainage of Vagus Nerve with Drainage Device, Percutaneous Approach
+009Q3ZX	1	Drainage of Vagus Nerve, Percutaneous Approach, Diagnostic
+009Q3ZZ	1	Drainage of Vagus Nerve, Percutaneous Approach
+009Q40Z	1	Drainage of Vagus Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009Q4ZX	1	Drainage of Vagus Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009Q4ZZ	1	Drainage of Vagus Nerve, Percutaneous Endoscopic Approach
+009R00Z	1	Drainage of Accessory Nerve with Drainage Device, Open Approach
+009R0ZX	1	Drainage of Accessory Nerve, Open Approach, Diagnostic
+009R0ZZ	1	Drainage of Accessory Nerve, Open Approach
+009R30Z	1	Drainage of Accessory Nerve with Drainage Device, Percutaneous Approach
+009R3ZX	1	Drainage of Accessory Nerve, Percutaneous Approach, Diagnostic
+009R3ZZ	1	Drainage of Accessory Nerve, Percutaneous Approach
+009R40Z	1	Drainage of Accessory Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009R4ZX	1	Drainage of Accessory Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009R4ZZ	1	Drainage of Accessory Nerve, Percutaneous Endoscopic Approach
+009S00Z	1	Drainage of Hypoglossal Nerve with Drainage Device, Open Approach
+009S0ZX	1	Drainage of Hypoglossal Nerve, Open Approach, Diagnostic
+009S0ZZ	1	Drainage of Hypoglossal Nerve, Open Approach
+009S30Z	1	Drainage of Hypoglossal Nerve with Drainage Device, Percutaneous Approach
+009S3ZX	1	Drainage of Hypoglossal Nerve, Percutaneous Approach, Diagnostic
+009S3ZZ	1	Drainage of Hypoglossal Nerve, Percutaneous Approach
+009S40Z	1	Drainage of Hypoglossal Nerve with Drainage Device, Percutaneous Endoscopic Approach
+009S4ZX	1	Drainage of Hypoglossal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+009S4ZZ	1	Drainage of Hypoglossal Nerve, Percutaneous Endoscopic Approach
+009T00Z	1	Drainage of Spinal Meninges with Drainage Device, Open Approach
+009T0ZX	1	Drainage of Spinal Meninges, Open Approach, Diagnostic
+009T0ZZ	1	Drainage of Spinal Meninges, Open Approach
+009T30Z	1	Drainage of Spinal Meninges with Drainage Device, Percutaneous Approach
+009T3ZX	1	Drainage of Spinal Meninges, Percutaneous Approach, Diagnostic
+009T3ZZ	1	Drainage of Spinal Meninges, Percutaneous Approach
+009T40Z	1	Drainage of Spinal Meninges with Drainage Device, Percutaneous Endoscopic Approach
+009T4ZX	1	Drainage of Spinal Meninges, Percutaneous Endoscopic Approach, Diagnostic
+009T4ZZ	1	Drainage of Spinal Meninges, Percutaneous Endoscopic Approach
+009U00Z	1	Drainage of Spinal Canal with Drainage Device, Open Approach
+009U0ZX	1	Drainage of Spinal Canal, Open Approach, Diagnostic
+009U0ZZ	1	Drainage of Spinal Canal, Open Approach
+009U30Z	1	Drainage of Spinal Canal with Drainage Device, Percutaneous Approach
+009U3ZX	1	Drainage of Spinal Canal, Percutaneous Approach, Diagnostic
+009U3ZZ	1	Drainage of Spinal Canal, Percutaneous Approach
+009U40Z	1	Drainage of Spinal Canal with Drainage Device, Percutaneous Endoscopic Approach
+009U4ZX	1	Drainage of Spinal Canal, Percutaneous Endoscopic Approach, Diagnostic
+009U4ZZ	1	Drainage of Spinal Canal, Percutaneous Endoscopic Approach
+009W00Z	1	Drainage of Cervical Spinal Cord with Drainage Device, Open Approach
+009W0ZX	1	Drainage of Cervical Spinal Cord, Open Approach, Diagnostic
+009W0ZZ	1	Drainage of Cervical Spinal Cord, Open Approach
+009W30Z	1	Drainage of Cervical Spinal Cord with Drainage Device, Percutaneous Approach
+009W3ZX	1	Drainage of Cervical Spinal Cord, Percutaneous Approach, Diagnostic
+009W3ZZ	1	Drainage of Cervical Spinal Cord, Percutaneous Approach
+009W40Z	1	Drainage of Cervical Spinal Cord with Drainage Device, Percutaneous Endoscopic Approach
+009W4ZX	1	Drainage of Cervical Spinal Cord, Percutaneous Endoscopic Approach, Diagnostic
+009W4ZZ	1	Drainage of Cervical Spinal Cord, Percutaneous Endoscopic Approach
+009X00Z	1	Drainage of Thoracic Spinal Cord with Drainage Device, Open Approach
+009X0ZX	1	Drainage of Thoracic Spinal Cord, Open Approach, Diagnostic
+009X0ZZ	1	Drainage of Thoracic Spinal Cord, Open Approach
+009X30Z	1	Drainage of Thoracic Spinal Cord with Drainage Device, Percutaneous Approach
+009X3ZX	1	Drainage of Thoracic Spinal Cord, Percutaneous Approach, Diagnostic
+009X3ZZ	1	Drainage of Thoracic Spinal Cord, Percutaneous Approach
+009X40Z	1	Drainage of Thoracic Spinal Cord with Drainage Device, Percutaneous Endoscopic Approach
+009X4ZX	1	Drainage of Thoracic Spinal Cord, Percutaneous Endoscopic Approach, Diagnostic
+009X4ZZ	1	Drainage of Thoracic Spinal Cord, Percutaneous Endoscopic Approach
+009Y00Z	1	Drainage of Lumbar Spinal Cord with Drainage Device, Open Approach
+009Y0ZX	1	Drainage of Lumbar Spinal Cord, Open Approach, Diagnostic
+009Y0ZZ	1	Drainage of Lumbar Spinal Cord, Open Approach
+009Y30Z	1	Drainage of Lumbar Spinal Cord with Drainage Device, Percutaneous Approach
+009Y3ZX	1	Drainage of Lumbar Spinal Cord, Percutaneous Approach, Diagnostic
+009Y3ZZ	1	Drainage of Lumbar Spinal Cord, Percutaneous Approach
+009Y40Z	1	Drainage of Lumbar Spinal Cord with Drainage Device, Percutaneous Endoscopic Approach
+009Y4ZX	1	Drainage of Lumbar Spinal Cord, Percutaneous Endoscopic Approach, Diagnostic
+009Y4ZZ	1	Drainage of Lumbar Spinal Cord, Percutaneous Endoscopic Approach
+00B	0	Central Nervous System and Cranial Nerves, Excision
+00B00ZX	1	Excision of Brain, Open Approach, Diagnostic
+00B00ZZ	1	Excision of Brain, Open Approach
+00B03ZX	1	Excision of Brain, Percutaneous Approach, Diagnostic
+00B03ZZ	1	Excision of Brain, Percutaneous Approach
+00B04ZX	1	Excision of Brain, Percutaneous Endoscopic Approach, Diagnostic
+00B04ZZ	1	Excision of Brain, Percutaneous Endoscopic Approach
+00B10ZX	1	Excision of Cerebral Meninges, Open Approach, Diagnostic
+00B10ZZ	1	Excision of Cerebral Meninges, Open Approach
+00B13ZX	1	Excision of Cerebral Meninges, Percutaneous Approach, Diagnostic
+00B13ZZ	1	Excision of Cerebral Meninges, Percutaneous Approach
+00B14ZX	1	Excision of Cerebral Meninges, Percutaneous Endoscopic Approach, Diagnostic
+00B14ZZ	1	Excision of Cerebral Meninges, Percutaneous Endoscopic Approach
+00B20ZX	1	Excision of Dura Mater, Open Approach, Diagnostic
+00B20ZZ	1	Excision of Dura Mater, Open Approach
+00B23ZX	1	Excision of Dura Mater, Percutaneous Approach, Diagnostic
+00B23ZZ	1	Excision of Dura Mater, Percutaneous Approach
+00B24ZX	1	Excision of Dura Mater, Percutaneous Endoscopic Approach, Diagnostic
+00B24ZZ	1	Excision of Dura Mater, Percutaneous Endoscopic Approach
+00B60ZX	1	Excision of Cerebral Ventricle, Open Approach, Diagnostic
+00B60ZZ	1	Excision of Cerebral Ventricle, Open Approach
+00B63ZX	1	Excision of Cerebral Ventricle, Percutaneous Approach, Diagnostic
+00B63ZZ	1	Excision of Cerebral Ventricle, Percutaneous Approach
+00B64ZX	1	Excision of Cerebral Ventricle, Percutaneous Endoscopic Approach, Diagnostic
+00B64ZZ	1	Excision of Cerebral Ventricle, Percutaneous Endoscopic Approach
+00B70ZX	1	Excision of Cerebral Hemisphere, Open Approach, Diagnostic
+00B70ZZ	1	Excision of Cerebral Hemisphere, Open Approach
+00B73ZX	1	Excision of Cerebral Hemisphere, Percutaneous Approach, Diagnostic
+00B73ZZ	1	Excision of Cerebral Hemisphere, Percutaneous Approach
+00B74ZX	1	Excision of Cerebral Hemisphere, Percutaneous Endoscopic Approach, Diagnostic
+00B74ZZ	1	Excision of Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00B80ZX	1	Excision of Basal Ganglia, Open Approach, Diagnostic
+00B80ZZ	1	Excision of Basal Ganglia, Open Approach
+00B83ZX	1	Excision of Basal Ganglia, Percutaneous Approach, Diagnostic
+00B83ZZ	1	Excision of Basal Ganglia, Percutaneous Approach
+00B84ZX	1	Excision of Basal Ganglia, Percutaneous Endoscopic Approach, Diagnostic
+00B84ZZ	1	Excision of Basal Ganglia, Percutaneous Endoscopic Approach
+00B90ZX	1	Excision of Thalamus, Open Approach, Diagnostic
+00B90ZZ	1	Excision of Thalamus, Open Approach
+00B93ZX	1	Excision of Thalamus, Percutaneous Approach, Diagnostic
+00B93ZZ	1	Excision of Thalamus, Percutaneous Approach
+00B94ZX	1	Excision of Thalamus, Percutaneous Endoscopic Approach, Diagnostic
+00B94ZZ	1	Excision of Thalamus, Percutaneous Endoscopic Approach
+00BA0ZX	1	Excision of Hypothalamus, Open Approach, Diagnostic
+00BA0ZZ	1	Excision of Hypothalamus, Open Approach
+00BA3ZX	1	Excision of Hypothalamus, Percutaneous Approach, Diagnostic
+00BA3ZZ	1	Excision of Hypothalamus, Percutaneous Approach
+00BA4ZX	1	Excision of Hypothalamus, Percutaneous Endoscopic Approach, Diagnostic
+00BA4ZZ	1	Excision of Hypothalamus, Percutaneous Endoscopic Approach
+00BB0ZX	1	Excision of Pons, Open Approach, Diagnostic
+00BB0ZZ	1	Excision of Pons, Open Approach
+00BB3ZX	1	Excision of Pons, Percutaneous Approach, Diagnostic
+00BB3ZZ	1	Excision of Pons, Percutaneous Approach
+00BB4ZX	1	Excision of Pons, Percutaneous Endoscopic Approach, Diagnostic
+00BB4ZZ	1	Excision of Pons, Percutaneous Endoscopic Approach
+00BC0ZX	1	Excision of Cerebellum, Open Approach, Diagnostic
+00BC0ZZ	1	Excision of Cerebellum, Open Approach
+00BC3ZX	1	Excision of Cerebellum, Percutaneous Approach, Diagnostic
+00BC3ZZ	1	Excision of Cerebellum, Percutaneous Approach
+00BC4ZX	1	Excision of Cerebellum, Percutaneous Endoscopic Approach, Diagnostic
+00BC4ZZ	1	Excision of Cerebellum, Percutaneous Endoscopic Approach
+00BD0ZX	1	Excision of Medulla Oblongata, Open Approach, Diagnostic
+00BD0ZZ	1	Excision of Medulla Oblongata, Open Approach
+00BD3ZX	1	Excision of Medulla Oblongata, Percutaneous Approach, Diagnostic
+00BD3ZZ	1	Excision of Medulla Oblongata, Percutaneous Approach
+00BD4ZX	1	Excision of Medulla Oblongata, Percutaneous Endoscopic Approach, Diagnostic
+00BD4ZZ	1	Excision of Medulla Oblongata, Percutaneous Endoscopic Approach
+00BF0ZX	1	Excision of Olfactory Nerve, Open Approach, Diagnostic
+00BF0ZZ	1	Excision of Olfactory Nerve, Open Approach
+00BF3ZX	1	Excision of Olfactory Nerve, Percutaneous Approach, Diagnostic
+00BF3ZZ	1	Excision of Olfactory Nerve, Percutaneous Approach
+00BF4ZX	1	Excision of Olfactory Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BF4ZZ	1	Excision of Olfactory Nerve, Percutaneous Endoscopic Approach
+00BG0ZX	1	Excision of Optic Nerve, Open Approach, Diagnostic
+00BG0ZZ	1	Excision of Optic Nerve, Open Approach
+00BG3ZX	1	Excision of Optic Nerve, Percutaneous Approach, Diagnostic
+00BG3ZZ	1	Excision of Optic Nerve, Percutaneous Approach
+00BG4ZX	1	Excision of Optic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BG4ZZ	1	Excision of Optic Nerve, Percutaneous Endoscopic Approach
+00BH0ZX	1	Excision of Oculomotor Nerve, Open Approach, Diagnostic
+00BH0ZZ	1	Excision of Oculomotor Nerve, Open Approach
+00BH3ZX	1	Excision of Oculomotor Nerve, Percutaneous Approach, Diagnostic
+00BH3ZZ	1	Excision of Oculomotor Nerve, Percutaneous Approach
+00BH4ZX	1	Excision of Oculomotor Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BH4ZZ	1	Excision of Oculomotor Nerve, Percutaneous Endoscopic Approach
+00BJ0ZX	1	Excision of Trochlear Nerve, Open Approach, Diagnostic
+00BJ0ZZ	1	Excision of Trochlear Nerve, Open Approach
+00BJ3ZX	1	Excision of Trochlear Nerve, Percutaneous Approach, Diagnostic
+00BJ3ZZ	1	Excision of Trochlear Nerve, Percutaneous Approach
+00BJ4ZX	1	Excision of Trochlear Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BJ4ZZ	1	Excision of Trochlear Nerve, Percutaneous Endoscopic Approach
+00BK0ZX	1	Excision of Trigeminal Nerve, Open Approach, Diagnostic
+00BK0ZZ	1	Excision of Trigeminal Nerve, Open Approach
+00BK3ZX	1	Excision of Trigeminal Nerve, Percutaneous Approach, Diagnostic
+00BK3ZZ	1	Excision of Trigeminal Nerve, Percutaneous Approach
+00BK4ZX	1	Excision of Trigeminal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BK4ZZ	1	Excision of Trigeminal Nerve, Percutaneous Endoscopic Approach
+00BL0ZX	1	Excision of Abducens Nerve, Open Approach, Diagnostic
+00BL0ZZ	1	Excision of Abducens Nerve, Open Approach
+00BL3ZX	1	Excision of Abducens Nerve, Percutaneous Approach, Diagnostic
+00BL3ZZ	1	Excision of Abducens Nerve, Percutaneous Approach
+00BL4ZX	1	Excision of Abducens Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BL4ZZ	1	Excision of Abducens Nerve, Percutaneous Endoscopic Approach
+00BM0ZX	1	Excision of Facial Nerve, Open Approach, Diagnostic
+00BM0ZZ	1	Excision of Facial Nerve, Open Approach
+00BM3ZX	1	Excision of Facial Nerve, Percutaneous Approach, Diagnostic
+00BM3ZZ	1	Excision of Facial Nerve, Percutaneous Approach
+00BM4ZX	1	Excision of Facial Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BM4ZZ	1	Excision of Facial Nerve, Percutaneous Endoscopic Approach
+00BN0ZX	1	Excision of Acoustic Nerve, Open Approach, Diagnostic
+00BN0ZZ	1	Excision of Acoustic Nerve, Open Approach
+00BN3ZX	1	Excision of Acoustic Nerve, Percutaneous Approach, Diagnostic
+00BN3ZZ	1	Excision of Acoustic Nerve, Percutaneous Approach
+00BN4ZX	1	Excision of Acoustic Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BN4ZZ	1	Excision of Acoustic Nerve, Percutaneous Endoscopic Approach
+00BP0ZX	1	Excision of Glossopharyngeal Nerve, Open Approach, Diagnostic
+00BP0ZZ	1	Excision of Glossopharyngeal Nerve, Open Approach
+00BP3ZX	1	Excision of Glossopharyngeal Nerve, Percutaneous Approach, Diagnostic
+00BP3ZZ	1	Excision of Glossopharyngeal Nerve, Percutaneous Approach
+00BP4ZX	1	Excision of Glossopharyngeal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BP4ZZ	1	Excision of Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00BQ0ZX	1	Excision of Vagus Nerve, Open Approach, Diagnostic
+00BQ0ZZ	1	Excision of Vagus Nerve, Open Approach
+00BQ3ZX	1	Excision of Vagus Nerve, Percutaneous Approach, Diagnostic
+00BQ3ZZ	1	Excision of Vagus Nerve, Percutaneous Approach
+00BQ4ZX	1	Excision of Vagus Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BQ4ZZ	1	Excision of Vagus Nerve, Percutaneous Endoscopic Approach
+00BR0ZX	1	Excision of Accessory Nerve, Open Approach, Diagnostic
+00BR0ZZ	1	Excision of Accessory Nerve, Open Approach
+00BR3ZX	1	Excision of Accessory Nerve, Percutaneous Approach, Diagnostic
+00BR3ZZ	1	Excision of Accessory Nerve, Percutaneous Approach
+00BR4ZX	1	Excision of Accessory Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BR4ZZ	1	Excision of Accessory Nerve, Percutaneous Endoscopic Approach
+00BS0ZX	1	Excision of Hypoglossal Nerve, Open Approach, Diagnostic
+00BS0ZZ	1	Excision of Hypoglossal Nerve, Open Approach
+00BS3ZX	1	Excision of Hypoglossal Nerve, Percutaneous Approach, Diagnostic
+00BS3ZZ	1	Excision of Hypoglossal Nerve, Percutaneous Approach
+00BS4ZX	1	Excision of Hypoglossal Nerve, Percutaneous Endoscopic Approach, Diagnostic
+00BS4ZZ	1	Excision of Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00BT0ZX	1	Excision of Spinal Meninges, Open Approach, Diagnostic
+00BT0ZZ	1	Excision of Spinal Meninges, Open Approach
+00BT3ZX	1	Excision of Spinal Meninges, Percutaneous Approach, Diagnostic
+00BT3ZZ	1	Excision of Spinal Meninges, Percutaneous Approach
+00BT4ZX	1	Excision of Spinal Meninges, Percutaneous Endoscopic Approach, Diagnostic
+00BT4ZZ	1	Excision of Spinal Meninges, Percutaneous Endoscopic Approach
+00BW0ZX	1	Excision of Cervical Spinal Cord, Open Approach, Diagnostic
+00BW0ZZ	1	Excision of Cervical Spinal Cord, Open Approach
+00BW3ZX	1	Excision of Cervical Spinal Cord, Percutaneous Approach, Diagnostic
+00BW3ZZ	1	Excision of Cervical Spinal Cord, Percutaneous Approach
+00BW4ZX	1	Excision of Cervical Spinal Cord, Percutaneous Endoscopic Approach, Diagnostic
+00BW4ZZ	1	Excision of Cervical Spinal Cord, Percutaneous Endoscopic Approach
+00BX0ZX	1	Excision of Thoracic Spinal Cord, Open Approach, Diagnostic
+00BX0ZZ	1	Excision of Thoracic Spinal Cord, Open Approach
+00BX3ZX	1	Excision of Thoracic Spinal Cord, Percutaneous Approach, Diagnostic
+00BX3ZZ	1	Excision of Thoracic Spinal Cord, Percutaneous Approach
+00BX4ZX	1	Excision of Thoracic Spinal Cord, Percutaneous Endoscopic Approach, Diagnostic
+00BX4ZZ	1	Excision of Thoracic Spinal Cord, Percutaneous Endoscopic Approach
+00BY0ZX	1	Excision of Lumbar Spinal Cord, Open Approach, Diagnostic
+00BY0ZZ	1	Excision of Lumbar Spinal Cord, Open Approach
+00BY3ZX	1	Excision of Lumbar Spinal Cord, Percutaneous Approach, Diagnostic
+00BY3ZZ	1	Excision of Lumbar Spinal Cord, Percutaneous Approach
+00BY4ZX	1	Excision of Lumbar Spinal Cord, Percutaneous Endoscopic Approach, Diagnostic
+00BY4ZZ	1	Excision of Lumbar Spinal Cord, Percutaneous Endoscopic Approach
+00C	0	Central Nervous System and Cranial Nerves, Extirpation
+00C00ZZ	1	Extirpation of Matter from Brain, Open Approach
+00C03ZZ	1	Extirpation of Matter from Brain, Percutaneous Approach
+00C04ZZ	1	Extirpation of Matter from Brain, Percutaneous Endoscopic Approach
+00C10ZZ	1	Extirpation of Matter from Cerebral Meninges, Open Approach
+00C13ZZ	1	Extirpation of Matter from Cerebral Meninges, Percutaneous Approach
+00C14ZZ	1	Extirpation of Matter from Cerebral Meninges, Percutaneous Endoscopic Approach
+00C20ZZ	1	Extirpation of Matter from Dura Mater, Open Approach
+00C23ZZ	1	Extirpation of Matter from Dura Mater, Percutaneous Approach
+00C24ZZ	1	Extirpation of Matter from Dura Mater, Percutaneous Endoscopic Approach
+00C30ZZ	1	Extirpation of Matter from Intracranial Epidural Space, Open Approach
+00C33ZZ	1	Extirpation of Matter from Intracranial Epidural Space, Percutaneous Approach
+00C34ZZ	1	Extirpation of Matter from Intracranial Epidural Space, Percutaneous Endoscopic Approach
+00C40ZZ	1	Extirpation of Matter from Intracranial Subdural Space, Open Approach
+00C43ZZ	1	Extirpation of Matter from Intracranial Subdural Space, Percutaneous Approach
+00C44ZZ	1	Extirpation of Matter from Intracranial Subdural Space, Percutaneous Endoscopic Approach
+00C50ZZ	1	Extirpation of Matter from Intracranial Subarachnoid Space, Open Approach
+00C53ZZ	1	Extirpation of Matter from Intracranial Subarachnoid Space, Percutaneous Approach
+00C54ZZ	1	Extirpation of Matter from Intracranial Subarachnoid Space, Percutaneous Endoscopic Approach
+00C60ZZ	1	Extirpation of Matter from Cerebral Ventricle, Open Approach
+00C63ZZ	1	Extirpation of Matter from Cerebral Ventricle, Percutaneous Approach
+00C64ZZ	1	Extirpation of Matter from Cerebral Ventricle, Percutaneous Endoscopic Approach
+00C70ZZ	1	Extirpation of Matter from Cerebral Hemisphere, Open Approach
+00C73ZZ	1	Extirpation of Matter from Cerebral Hemisphere, Percutaneous Approach
+00C74ZZ	1	Extirpation of Matter from Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00C80ZZ	1	Extirpation of Matter from Basal Ganglia, Open Approach
+00C83ZZ	1	Extirpation of Matter from Basal Ganglia, Percutaneous Approach
+00C84ZZ	1	Extirpation of Matter from Basal Ganglia, Percutaneous Endoscopic Approach
+00C90ZZ	1	Extirpation of Matter from Thalamus, Open Approach
+00C93ZZ	1	Extirpation of Matter from Thalamus, Percutaneous Approach
+00C94ZZ	1	Extirpation of Matter from Thalamus, Percutaneous Endoscopic Approach
+00CA0ZZ	1	Extirpation of Matter from Hypothalamus, Open Approach
+00CA3ZZ	1	Extirpation of Matter from Hypothalamus, Percutaneous Approach
+00CA4ZZ	1	Extirpation of Matter from Hypothalamus, Percutaneous Endoscopic Approach
+00CB0ZZ	1	Extirpation of Matter from Pons, Open Approach
+00CB3ZZ	1	Extirpation of Matter from Pons, Percutaneous Approach
+00CB4ZZ	1	Extirpation of Matter from Pons, Percutaneous Endoscopic Approach
+00CC0ZZ	1	Extirpation of Matter from Cerebellum, Open Approach
+00CC3ZZ	1	Extirpation of Matter from Cerebellum, Percutaneous Approach
+00CC4ZZ	1	Extirpation of Matter from Cerebellum, Percutaneous Endoscopic Approach
+00CD0ZZ	1	Extirpation of Matter from Medulla Oblongata, Open Approach
+00CD3ZZ	1	Extirpation of Matter from Medulla Oblongata, Percutaneous Approach
+00CD4ZZ	1	Extirpation of Matter from Medulla Oblongata, Percutaneous Endoscopic Approach
+00CF0ZZ	1	Extirpation of Matter from Olfactory Nerve, Open Approach
+00CF3ZZ	1	Extirpation of Matter from Olfactory Nerve, Percutaneous Approach
+00CF4ZZ	1	Extirpation of Matter from Olfactory Nerve, Percutaneous Endoscopic Approach
+00CG0ZZ	1	Extirpation of Matter from Optic Nerve, Open Approach
+00CG3ZZ	1	Extirpation of Matter from Optic Nerve, Percutaneous Approach
+00CG4ZZ	1	Extirpation of Matter from Optic Nerve, Percutaneous Endoscopic Approach
+00CH0ZZ	1	Extirpation of Matter from Oculomotor Nerve, Open Approach
+00CH3ZZ	1	Extirpation of Matter from Oculomotor Nerve, Percutaneous Approach
+00CH4ZZ	1	Extirpation of Matter from Oculomotor Nerve, Percutaneous Endoscopic Approach
+00CJ0ZZ	1	Extirpation of Matter from Trochlear Nerve, Open Approach
+00CJ3ZZ	1	Extirpation of Matter from Trochlear Nerve, Percutaneous Approach
+00CJ4ZZ	1	Extirpation of Matter from Trochlear Nerve, Percutaneous Endoscopic Approach
+00CK0ZZ	1	Extirpation of Matter from Trigeminal Nerve, Open Approach
+00CK3ZZ	1	Extirpation of Matter from Trigeminal Nerve, Percutaneous Approach
+00CK4ZZ	1	Extirpation of Matter from Trigeminal Nerve, Percutaneous Endoscopic Approach
+00CL0ZZ	1	Extirpation of Matter from Abducens Nerve, Open Approach
+00CL3ZZ	1	Extirpation of Matter from Abducens Nerve, Percutaneous Approach
+00CL4ZZ	1	Extirpation of Matter from Abducens Nerve, Percutaneous Endoscopic Approach
+00CM0ZZ	1	Extirpation of Matter from Facial Nerve, Open Approach
+00CM3ZZ	1	Extirpation of Matter from Facial Nerve, Percutaneous Approach
+00CM4ZZ	1	Extirpation of Matter from Facial Nerve, Percutaneous Endoscopic Approach
+00CN0ZZ	1	Extirpation of Matter from Acoustic Nerve, Open Approach
+00CN3ZZ	1	Extirpation of Matter from Acoustic Nerve, Percutaneous Approach
+00CN4ZZ	1	Extirpation of Matter from Acoustic Nerve, Percutaneous Endoscopic Approach
+00CP0ZZ	1	Extirpation of Matter from Glossopharyngeal Nerve, Open Approach
+00CP3ZZ	1	Extirpation of Matter from Glossopharyngeal Nerve, Percutaneous Approach
+00CP4ZZ	1	Extirpation of Matter from Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00CQ0ZZ	1	Extirpation of Matter from Vagus Nerve, Open Approach
+00CQ3ZZ	1	Extirpation of Matter from Vagus Nerve, Percutaneous Approach
+00CQ4ZZ	1	Extirpation of Matter from Vagus Nerve, Percutaneous Endoscopic Approach
+00CR0ZZ	1	Extirpation of Matter from Accessory Nerve, Open Approach
+00CR3ZZ	1	Extirpation of Matter from Accessory Nerve, Percutaneous Approach
+00CR4ZZ	1	Extirpation of Matter from Accessory Nerve, Percutaneous Endoscopic Approach
+00CS0ZZ	1	Extirpation of Matter from Hypoglossal Nerve, Open Approach
+00CS3ZZ	1	Extirpation of Matter from Hypoglossal Nerve, Percutaneous Approach
+00CS4ZZ	1	Extirpation of Matter from Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00CT0ZZ	1	Extirpation of Matter from Spinal Meninges, Open Approach
+00CT3ZZ	1	Extirpation of Matter from Spinal Meninges, Percutaneous Approach
+00CT4ZZ	1	Extirpation of Matter from Spinal Meninges, Percutaneous Endoscopic Approach
+00CU0ZZ	1	Extirpation of Matter from Spinal Canal, Open Approach
+00CU3ZZ	1	Extirpation of Matter from Spinal Canal, Percutaneous Approach
+00CU4ZZ	1	Extirpation of Matter from Spinal Canal, Percutaneous Endoscopic Approach
+00CW0ZZ	1	Extirpation of Matter from Cervical Spinal Cord, Open Approach
+00CW3ZZ	1	Extirpation of Matter from Cervical Spinal Cord, Percutaneous Approach
+00CW4ZZ	1	Extirpation of Matter from Cervical Spinal Cord, Percutaneous Endoscopic Approach
+00CX0ZZ	1	Extirpation of Matter from Thoracic Spinal Cord, Open Approach
+00CX3ZZ	1	Extirpation of Matter from Thoracic Spinal Cord, Percutaneous Approach
+00CX4ZZ	1	Extirpation of Matter from Thoracic Spinal Cord, Percutaneous Endoscopic Approach
+00CY0ZZ	1	Extirpation of Matter from Lumbar Spinal Cord, Open Approach
+00CY3ZZ	1	Extirpation of Matter from Lumbar Spinal Cord, Percutaneous Approach
+00CY4ZZ	1	Extirpation of Matter from Lumbar Spinal Cord, Percutaneous Endoscopic Approach
+00D	0	Central Nervous System and Cranial Nerves, Extraction
+00D00ZZ	1	Extraction of Brain, Open Approach
+00D03ZZ	1	Extraction of Brain, Percutaneous Approach
+00D04ZZ	1	Extraction of Brain, Percutaneous Endoscopic Approach
+00D10ZZ	1	Extraction of Cerebral Meninges, Open Approach
+00D13ZZ	1	Extraction of Cerebral Meninges, Percutaneous Approach
+00D14ZZ	1	Extraction of Cerebral Meninges, Percutaneous Endoscopic Approach
+00D20ZZ	1	Extraction of Dura Mater, Open Approach
+00D23ZZ	1	Extraction of Dura Mater, Percutaneous Approach
+00D24ZZ	1	Extraction of Dura Mater, Percutaneous Endoscopic Approach
+00D70ZZ	1	Extraction of Cerebral Hemisphere, Open Approach
+00D73ZZ	1	Extraction of Cerebral Hemisphere, Percutaneous Approach
+00D74ZZ	1	Extraction of Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00DC0ZZ	1	Extraction of Cerebellum, Open Approach
+00DC3ZZ	1	Extraction of Cerebellum, Percutaneous Approach
+00DC4ZZ	1	Extraction of Cerebellum, Percutaneous Endoscopic Approach
+00DF0ZZ	1	Extraction of Olfactory Nerve, Open Approach
+00DF3ZZ	1	Extraction of Olfactory Nerve, Percutaneous Approach
+00DF4ZZ	1	Extraction of Olfactory Nerve, Percutaneous Endoscopic Approach
+00DG0ZZ	1	Extraction of Optic Nerve, Open Approach
+00DG3ZZ	1	Extraction of Optic Nerve, Percutaneous Approach
+00DG4ZZ	1	Extraction of Optic Nerve, Percutaneous Endoscopic Approach
+00DH0ZZ	1	Extraction of Oculomotor Nerve, Open Approach
+00DH3ZZ	1	Extraction of Oculomotor Nerve, Percutaneous Approach
+00DH4ZZ	1	Extraction of Oculomotor Nerve, Percutaneous Endoscopic Approach
+00DJ0ZZ	1	Extraction of Trochlear Nerve, Open Approach
+00DJ3ZZ	1	Extraction of Trochlear Nerve, Percutaneous Approach
+00DJ4ZZ	1	Extraction of Trochlear Nerve, Percutaneous Endoscopic Approach
+00DK0ZZ	1	Extraction of Trigeminal Nerve, Open Approach
+00DK3ZZ	1	Extraction of Trigeminal Nerve, Percutaneous Approach
+00DK4ZZ	1	Extraction of Trigeminal Nerve, Percutaneous Endoscopic Approach
+00DL0ZZ	1	Extraction of Abducens Nerve, Open Approach
+00DL3ZZ	1	Extraction of Abducens Nerve, Percutaneous Approach
+00DL4ZZ	1	Extraction of Abducens Nerve, Percutaneous Endoscopic Approach
+00DM0ZZ	1	Extraction of Facial Nerve, Open Approach
+00DM3ZZ	1	Extraction of Facial Nerve, Percutaneous Approach
+00DM4ZZ	1	Extraction of Facial Nerve, Percutaneous Endoscopic Approach
+00DN0ZZ	1	Extraction of Acoustic Nerve, Open Approach
+00DN3ZZ	1	Extraction of Acoustic Nerve, Percutaneous Approach
+00DN4ZZ	1	Extraction of Acoustic Nerve, Percutaneous Endoscopic Approach
+00DP0ZZ	1	Extraction of Glossopharyngeal Nerve, Open Approach
+00DP3ZZ	1	Extraction of Glossopharyngeal Nerve, Percutaneous Approach
+00DP4ZZ	1	Extraction of Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00DQ0ZZ	1	Extraction of Vagus Nerve, Open Approach
+00DQ3ZZ	1	Extraction of Vagus Nerve, Percutaneous Approach
+00DQ4ZZ	1	Extraction of Vagus Nerve, Percutaneous Endoscopic Approach
+00DR0ZZ	1	Extraction of Accessory Nerve, Open Approach
+00DR3ZZ	1	Extraction of Accessory Nerve, Percutaneous Approach
+00DR4ZZ	1	Extraction of Accessory Nerve, Percutaneous Endoscopic Approach
+00DS0ZZ	1	Extraction of Hypoglossal Nerve, Open Approach
+00DS3ZZ	1	Extraction of Hypoglossal Nerve, Percutaneous Approach
+00DS4ZZ	1	Extraction of Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00DT0ZZ	1	Extraction of Spinal Meninges, Open Approach
+00DT3ZZ	1	Extraction of Spinal Meninges, Percutaneous Approach
+00DT4ZZ	1	Extraction of Spinal Meninges, Percutaneous Endoscopic Approach
+00F	0	Central Nervous System and Cranial Nerves, Fragmentation
+00F30ZZ	1	Fragmentation in Intracranial Epidural Space, Open Approach
+00F33ZZ	1	Fragmentation in Intracranial Epidural Space, Percutaneous Approach
+00F34ZZ	1	Fragmentation in Intracranial Epidural Space, Percutaneous Endoscopic Approach
+00F3XZZ	1	Fragmentation in Intracranial Epidural Space, External Approach
+00F40ZZ	1	Fragmentation in Intracranial Subdural Space, Open Approach
+00F43ZZ	1	Fragmentation in Intracranial Subdural Space, Percutaneous Approach
+00F44ZZ	1	Fragmentation in Intracranial Subdural Space, Percutaneous Endoscopic Approach
+00F4XZZ	1	Fragmentation in Intracranial Subdural Space, External Approach
+00F50ZZ	1	Fragmentation in Intracranial Subarachnoid Space, Open Approach
+00F53ZZ	1	Fragmentation in Intracranial Subarachnoid Space, Percutaneous Approach
+00F54ZZ	1	Fragmentation in Intracranial Subarachnoid Space, Percutaneous Endoscopic Approach
+00F5XZZ	1	Fragmentation in Intracranial Subarachnoid Space, External Approach
+00F60ZZ	1	Fragmentation in Cerebral Ventricle, Open Approach
+00F63ZZ	1	Fragmentation in Cerebral Ventricle, Percutaneous Approach
+00F64ZZ	1	Fragmentation in Cerebral Ventricle, Percutaneous Endoscopic Approach
+00F6XZZ	1	Fragmentation in Cerebral Ventricle, External Approach
+00FU0ZZ	1	Fragmentation in Spinal Canal, Open Approach
+00FU3ZZ	1	Fragmentation in Spinal Canal, Percutaneous Approach
+00FU4ZZ	1	Fragmentation in Spinal Canal, Percutaneous Endoscopic Approach
+00FUXZZ	1	Fragmentation in Spinal Canal, External Approach
+00H	0	Central Nervous System and Cranial Nerves, Insertion
+00H001Z	1	Insertion of Radioactive Element into Brain, Open Approach
+00H002Z	1	Insertion of Monitoring Device into Brain, Open Approach
+00H003Z	1	Insertion of Infusion Device into Brain, Open Approach
+00H004Z	1	Insertion of Radioactive Element, Cesium-131 Collagen Implant into Brain, Open Approach
+00H005Z	1	Insertion of Radioactive Element, Palladium-103 Collagen Implant into Brain, Open Approach
+00H00MZ	1	Insertion of Neurostimulator Lead into Brain, Open Approach
+00H00YZ	1	Insertion of Other Device into Brain, Open Approach
+00H031Z	1	Insertion of Radioactive Element into Brain, Percutaneous Approach
+00H032Z	1	Insertion of Monitoring Device into Brain, Percutaneous Approach
+00H033J	1	Insertion of Infusion Device into Brain, Temporary, Percutaneous Approach
+00H033Z	1	Insertion of Infusion Device into Brain, Percutaneous Approach
+00H03MZ	1	Insertion of Neurostimulator Lead into Brain, Percutaneous Approach
+00H03YZ	1	Insertion of Other Device into Brain, Percutaneous Approach
+00H041Z	1	Insertion of Radioactive Element into Brain, Percutaneous Endoscopic Approach
+00H042Z	1	Insertion of Monitoring Device into Brain, Percutaneous Endoscopic Approach
+00H043Z	1	Insertion of Infusion Device into Brain, Percutaneous Endoscopic Approach
+00H04MZ	1	Insertion of Neurostimulator Lead into Brain, Percutaneous Endoscopic Approach
+00H04YZ	1	Insertion of Other Device into Brain, Percutaneous Endoscopic Approach
+00H601Z	1	Insertion of Radioactive Element into Cerebral Ventricle, Open Approach
+00H602Z	1	Insertion of Monitoring Device into Cerebral Ventricle, Open Approach
+00H603Z	1	Insertion of Infusion Device into Cerebral Ventricle, Open Approach
+00H60MZ	1	Insertion of Neurostimulator Lead into Cerebral Ventricle, Open Approach
+00H60YZ	1	Insertion of Other Device into Cerebral Ventricle, Open Approach
+00H631Z	1	Insertion of Radioactive Element into Cerebral Ventricle, Percutaneous Approach
+00H632Z	1	Insertion of Monitoring Device into Cerebral Ventricle, Percutaneous Approach
+00H633Z	1	Insertion of Infusion Device into Cerebral Ventricle, Percutaneous Approach
+00H63MZ	1	Insertion of Neurostimulator Lead into Cerebral Ventricle, Percutaneous Approach
+00H63YZ	1	Insertion of Other Device into Cerebral Ventricle, Percutaneous Approach
+00H641Z	1	Insertion of Radioactive Element into Cerebral Ventricle, Percutaneous Endoscopic Approach
+00H642Z	1	Insertion of Monitoring Device into Cerebral Ventricle, Percutaneous Endoscopic Approach
+00H643Z	1	Insertion of Infusion Device into Cerebral Ventricle, Percutaneous Endoscopic Approach
+00H64MZ	1	Insertion of Neurostimulator Lead into Cerebral Ventricle, Percutaneous Endoscopic Approach
+00H64YZ	1	Insertion of Other Device into Cerebral Ventricle, Percutaneous Endoscopic Approach
+00HE01Z	1	Insertion of Radioactive Element into Cranial Nerve, Open Approach
+00HE02Z	1	Insertion of Monitoring Device into Cranial Nerve, Open Approach
+00HE03Z	1	Insertion of Infusion Device into Cranial Nerve, Open Approach
+00HE0MZ	1	Insertion of Neurostimulator Lead into Cranial Nerve, Open Approach
+00HE0YZ	1	Insertion of Other Device into Cranial Nerve, Open Approach
+00HE31Z	1	Insertion of Radioactive Element into Cranial Nerve, Percutaneous Approach
+00HE32Z	1	Insertion of Monitoring Device into Cranial Nerve, Percutaneous Approach
+00HE33Z	1	Insertion of Infusion Device into Cranial Nerve, Percutaneous Approach
+00HE3MZ	1	Insertion of Neurostimulator Lead into Cranial Nerve, Percutaneous Approach
+00HE3YZ	1	Insertion of Other Device into Cranial Nerve, Percutaneous Approach
+00HE41Z	1	Insertion of Radioactive Element into Cranial Nerve, Percutaneous Endoscopic Approach
+00HE42Z	1	Insertion of Monitoring Device into Cranial Nerve, Percutaneous Endoscopic Approach
+00HE43Z	1	Insertion of Infusion Device into Cranial Nerve, Percutaneous Endoscopic Approach
+00HE4MZ	1	Insertion of Neurostimulator Lead into Cranial Nerve, Percutaneous Endoscopic Approach
+00HE4YZ	1	Insertion of Other Device into Cranial Nerve, Percutaneous Endoscopic Approach
+00HU01Z	1	Insertion of Radioactive Element into Spinal Canal, Open Approach
+00HU02Z	1	Insertion of Monitoring Device into Spinal Canal, Open Approach
+00HU03Z	1	Insertion of Infusion Device into Spinal Canal, Open Approach
+00HU0MZ	1	Insertion of Neurostimulator Lead into Spinal Canal, Open Approach
+00HU0YZ	1	Insertion of Other Device into Spinal Canal, Open Approach
+00HU31Z	1	Insertion of Radioactive Element into Spinal Canal, Percutaneous Approach
+00HU32Z	1	Insertion of Monitoring Device into Spinal Canal, Percutaneous Approach
+00HU33Z	1	Insertion of Infusion Device into Spinal Canal, Percutaneous Approach
+00HU3MZ	1	Insertion of Neurostimulator Lead into Spinal Canal, Percutaneous Approach
+00HU3YZ	1	Insertion of Other Device into Spinal Canal, Percutaneous Approach
+00HU41Z	1	Insertion of Radioactive Element into Spinal Canal, Percutaneous Endoscopic Approach
+00HU42Z	1	Insertion of Monitoring Device into Spinal Canal, Percutaneous Endoscopic Approach
+00HU43Z	1	Insertion of Infusion Device into Spinal Canal, Percutaneous Endoscopic Approach
+00HU4MZ	1	Insertion of Neurostimulator Lead into Spinal Canal, Percutaneous Endoscopic Approach
+00HU4YZ	1	Insertion of Other Device into Spinal Canal, Percutaneous Endoscopic Approach
+00HV01Z	1	Insertion of Radioactive Element into Spinal Cord, Open Approach
+00HV02Z	1	Insertion of Monitoring Device into Spinal Cord, Open Approach
+00HV03Z	1	Insertion of Infusion Device into Spinal Cord, Open Approach
+00HV0MZ	1	Insertion of Neurostimulator Lead into Spinal Cord, Open Approach
+00HV0YZ	1	Insertion of Other Device into Spinal Cord, Open Approach
+00HV31Z	1	Insertion of Radioactive Element into Spinal Cord, Percutaneous Approach
+00HV32Z	1	Insertion of Monitoring Device into Spinal Cord, Percutaneous Approach
+00HV33Z	1	Insertion of Infusion Device into Spinal Cord, Percutaneous Approach
+00HV3MZ	1	Insertion of Neurostimulator Lead into Spinal Cord, Percutaneous Approach
+00HV3YZ	1	Insertion of Other Device into Spinal Cord, Percutaneous Approach
+00HV41Z	1	Insertion of Radioactive Element into Spinal Cord, Percutaneous Endoscopic Approach
+00HV42Z	1	Insertion of Monitoring Device into Spinal Cord, Percutaneous Endoscopic Approach
+00HV43Z	1	Insertion of Infusion Device into Spinal Cord, Percutaneous Endoscopic Approach
+00HV4MZ	1	Insertion of Neurostimulator Lead into Spinal Cord, Percutaneous Endoscopic Approach
+00HV4YZ	1	Insertion of Other Device into Spinal Cord, Percutaneous Endoscopic Approach
+00J	0	Central Nervous System and Cranial Nerves, Inspection
+00J00ZZ	1	Inspection of Brain, Open Approach
+00J03ZZ	1	Inspection of Brain, Percutaneous Approach
+00J04ZZ	1	Inspection of Brain, Percutaneous Endoscopic Approach
+00JE0ZZ	1	Inspection of Cranial Nerve, Open Approach
+00JE3ZZ	1	Inspection of Cranial Nerve, Percutaneous Approach
+00JE4ZZ	1	Inspection of Cranial Nerve, Percutaneous Endoscopic Approach
+00JU0ZZ	1	Inspection of Spinal Canal, Open Approach
+00JU3ZZ	1	Inspection of Spinal Canal, Percutaneous Approach
+00JU4ZZ	1	Inspection of Spinal Canal, Percutaneous Endoscopic Approach
+00JV0ZZ	1	Inspection of Spinal Cord, Open Approach
+00JV3ZZ	1	Inspection of Spinal Cord, Percutaneous Approach
+00JV4ZZ	1	Inspection of Spinal Cord, Percutaneous Endoscopic Approach
+00K	0	Central Nervous System and Cranial Nerves, Map
+00K00ZZ	1	Map Brain, Open Approach
+00K03ZZ	1	Map Brain, Percutaneous Approach
+00K04ZZ	1	Map Brain, Percutaneous Endoscopic Approach
+00K0XZ1	1	Map Brain using Connectomic Analysis, External Approach
+00K70ZZ	1	Map Cerebral Hemisphere, Open Approach
+00K73ZZ	1	Map Cerebral Hemisphere, Percutaneous Approach
+00K74ZZ	1	Map Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00K80ZZ	1	Map Basal Ganglia, Open Approach
+00K83ZZ	1	Map Basal Ganglia, Percutaneous Approach
+00K84ZZ	1	Map Basal Ganglia, Percutaneous Endoscopic Approach
+00K90ZZ	1	Map Thalamus, Open Approach
+00K93ZZ	1	Map Thalamus, Percutaneous Approach
+00K94ZZ	1	Map Thalamus, Percutaneous Endoscopic Approach
+00KA0ZZ	1	Map Hypothalamus, Open Approach
+00KA3ZZ	1	Map Hypothalamus, Percutaneous Approach
+00KA4ZZ	1	Map Hypothalamus, Percutaneous Endoscopic Approach
+00KB0ZZ	1	Map Pons, Open Approach
+00KB3ZZ	1	Map Pons, Percutaneous Approach
+00KB4ZZ	1	Map Pons, Percutaneous Endoscopic Approach
+00KC0ZZ	1	Map Cerebellum, Open Approach
+00KC3ZZ	1	Map Cerebellum, Percutaneous Approach
+00KC4ZZ	1	Map Cerebellum, Percutaneous Endoscopic Approach
+00KD0ZZ	1	Map Medulla Oblongata, Open Approach
+00KD3ZZ	1	Map Medulla Oblongata, Percutaneous Approach
+00KD4ZZ	1	Map Medulla Oblongata, Percutaneous Endoscopic Approach
+00N	0	Central Nervous System and Cranial Nerves, Release
+00N00ZZ	1	Release Brain, Open Approach
+00N03ZZ	1	Release Brain, Percutaneous Approach
+00N04ZZ	1	Release Brain, Percutaneous Endoscopic Approach
+00N10ZZ	1	Release Cerebral Meninges, Open Approach
+00N13ZZ	1	Release Cerebral Meninges, Percutaneous Approach
+00N14ZZ	1	Release Cerebral Meninges, Percutaneous Endoscopic Approach
+00N20ZZ	1	Release Dura Mater, Open Approach
+00N23ZZ	1	Release Dura Mater, Percutaneous Approach
+00N24ZZ	1	Release Dura Mater, Percutaneous Endoscopic Approach
+00N60ZZ	1	Release Cerebral Ventricle, Open Approach
+00N63ZZ	1	Release Cerebral Ventricle, Percutaneous Approach
+00N64ZZ	1	Release Cerebral Ventricle, Percutaneous Endoscopic Approach
+00N70ZZ	1	Release Cerebral Hemisphere, Open Approach
+00N73ZZ	1	Release Cerebral Hemisphere, Percutaneous Approach
+00N74ZZ	1	Release Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00N80ZZ	1	Release Basal Ganglia, Open Approach
+00N83ZZ	1	Release Basal Ganglia, Percutaneous Approach
+00N84ZZ	1	Release Basal Ganglia, Percutaneous Endoscopic Approach
+00N90ZZ	1	Release Thalamus, Open Approach
+00N93ZZ	1	Release Thalamus, Percutaneous Approach
+00N94ZZ	1	Release Thalamus, Percutaneous Endoscopic Approach
+00NA0ZZ	1	Release Hypothalamus, Open Approach
+00NA3ZZ	1	Release Hypothalamus, Percutaneous Approach
+00NA4ZZ	1	Release Hypothalamus, Percutaneous Endoscopic Approach
+00NB0ZZ	1	Release Pons, Open Approach
+00NB3ZZ	1	Release Pons, Percutaneous Approach
+00NB4ZZ	1	Release Pons, Percutaneous Endoscopic Approach
+00NC0ZZ	1	Release Cerebellum, Open Approach
+00NC3ZZ	1	Release Cerebellum, Percutaneous Approach
+00NC4ZZ	1	Release Cerebellum, Percutaneous Endoscopic Approach
+00ND0ZZ	1	Release Medulla Oblongata, Open Approach
+00ND3ZZ	1	Release Medulla Oblongata, Percutaneous Approach
+00ND4ZZ	1	Release Medulla Oblongata, Percutaneous Endoscopic Approach
+00NF0ZZ	1	Release Olfactory Nerve, Open Approach
+00NF3ZZ	1	Release Olfactory Nerve, Percutaneous Approach
+00NF4ZZ	1	Release Olfactory Nerve, Percutaneous Endoscopic Approach
+00NG0ZZ	1	Release Optic Nerve, Open Approach
+00NG3ZZ	1	Release Optic Nerve, Percutaneous Approach
+00NG4ZZ	1	Release Optic Nerve, Percutaneous Endoscopic Approach
+00NH0ZZ	1	Release Oculomotor Nerve, Open Approach
+00NH3ZZ	1	Release Oculomotor Nerve, Percutaneous Approach
+00NH4ZZ	1	Release Oculomotor Nerve, Percutaneous Endoscopic Approach
+00NJ0ZZ	1	Release Trochlear Nerve, Open Approach
+00NJ3ZZ	1	Release Trochlear Nerve, Percutaneous Approach
+00NJ4ZZ	1	Release Trochlear Nerve, Percutaneous Endoscopic Approach
+00NK0ZZ	1	Release Trigeminal Nerve, Open Approach
+00NK3ZZ	1	Release Trigeminal Nerve, Percutaneous Approach
+00NK4ZZ	1	Release Trigeminal Nerve, Percutaneous Endoscopic Approach
+00NL0ZZ	1	Release Abducens Nerve, Open Approach
+00NL3ZZ	1	Release Abducens Nerve, Percutaneous Approach
+00NL4ZZ	1	Release Abducens Nerve, Percutaneous Endoscopic Approach
+00NM0ZZ	1	Release Facial Nerve, Open Approach
+00NM3ZZ	1	Release Facial Nerve, Percutaneous Approach
+00NM4ZZ	1	Release Facial Nerve, Percutaneous Endoscopic Approach
+00NN0ZZ	1	Release Acoustic Nerve, Open Approach
+00NN3ZZ	1	Release Acoustic Nerve, Percutaneous Approach
+00NN4ZZ	1	Release Acoustic Nerve, Percutaneous Endoscopic Approach
+00NP0ZZ	1	Release Glossopharyngeal Nerve, Open Approach
+00NP3ZZ	1	Release Glossopharyngeal Nerve, Percutaneous Approach
+00NP4ZZ	1	Release Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00NQ0ZZ	1	Release Vagus Nerve, Open Approach
+00NQ3ZZ	1	Release Vagus Nerve, Percutaneous Approach
+00NQ4ZZ	1	Release Vagus Nerve, Percutaneous Endoscopic Approach
+00NR0ZZ	1	Release Accessory Nerve, Open Approach
+00NR3ZZ	1	Release Accessory Nerve, Percutaneous Approach
+00NR4ZZ	1	Release Accessory Nerve, Percutaneous Endoscopic Approach
+00NS0ZZ	1	Release Hypoglossal Nerve, Open Approach
+00NS3ZZ	1	Release Hypoglossal Nerve, Percutaneous Approach
+00NS4ZZ	1	Release Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00NT0ZZ	1	Release Spinal Meninges, Open Approach
+00NT3ZZ	1	Release Spinal Meninges, Percutaneous Approach
+00NT4ZZ	1	Release Spinal Meninges, Percutaneous Endoscopic Approach
+00NW0ZZ	1	Release Cervical Spinal Cord, Open Approach
+00NW3ZZ	1	Release Cervical Spinal Cord, Percutaneous Approach
+00NW4ZZ	1	Release Cervical Spinal Cord, Percutaneous Endoscopic Approach
+00NX0ZZ	1	Release Thoracic Spinal Cord, Open Approach
+00NX3ZZ	1	Release Thoracic Spinal Cord, Percutaneous Approach
+00NX4ZZ	1	Release Thoracic Spinal Cord, Percutaneous Endoscopic Approach
+00NY0ZZ	1	Release Lumbar Spinal Cord, Open Approach
+00NY3ZZ	1	Release Lumbar Spinal Cord, Percutaneous Approach
+00NY4ZZ	1	Release Lumbar Spinal Cord, Percutaneous Endoscopic Approach
+00P	0	Central Nervous System and Cranial Nerves, Removal
+00P000Z	1	Removal of Drainage Device from Brain, Open Approach
+00P002Z	1	Removal of Monitoring Device from Brain, Open Approach
+00P003Z	1	Removal of Infusion Device from Brain, Open Approach
+00P007Z	1	Removal of Autologous Tissue Substitute from Brain, Open Approach
+00P00JZ	1	Removal of Synthetic Substitute from Brain, Open Approach
+00P00KZ	1	Removal of Nonautologous Tissue Substitute from Brain, Open Approach
+00P00MZ	1	Removal of Neurostimulator Lead from Brain, Open Approach
+00P00YZ	1	Removal of Other Device from Brain, Open Approach
+00P030Z	1	Removal of Drainage Device from Brain, Percutaneous Approach
+00P032Z	1	Removal of Monitoring Device from Brain, Percutaneous Approach
+00P033Z	1	Removal of Infusion Device from Brain, Percutaneous Approach
+00P037Z	1	Removal of Autologous Tissue Substitute from Brain, Percutaneous Approach
+00P03JZ	1	Removal of Synthetic Substitute from Brain, Percutaneous Approach
+00P03KZ	1	Removal of Nonautologous Tissue Substitute from Brain, Percutaneous Approach
+00P03MZ	1	Removal of Neurostimulator Lead from Brain, Percutaneous Approach
+00P03YZ	1	Removal of Other Device from Brain, Percutaneous Approach
+00P040Z	1	Removal of Drainage Device from Brain, Percutaneous Endoscopic Approach
+00P042Z	1	Removal of Monitoring Device from Brain, Percutaneous Endoscopic Approach
+00P043Z	1	Removal of Infusion Device from Brain, Percutaneous Endoscopic Approach
+00P047Z	1	Removal of Autologous Tissue Substitute from Brain, Percutaneous Endoscopic Approach
+00P04JZ	1	Removal of Synthetic Substitute from Brain, Percutaneous Endoscopic Approach
+00P04KZ	1	Removal of Nonautologous Tissue Substitute from Brain, Percutaneous Endoscopic Approach
+00P04MZ	1	Removal of Neurostimulator Lead from Brain, Percutaneous Endoscopic Approach
+00P04YZ	1	Removal of Other Device from Brain, Percutaneous Endoscopic Approach
+00P0X0Z	1	Removal of Drainage Device from Brain, External Approach
+00P0X2Z	1	Removal of Monitoring Device from Brain, External Approach
+00P0X3Z	1	Removal of Infusion Device from Brain, External Approach
+00P0XMZ	1	Removal of Neurostimulator Lead from Brain, External Approach
+00P207Z	1	Removal of Autologous Tissue Substitute from Dura Mater, Open Approach
+00P20JZ	1	Removal of Synthetic Substitute from Dura Mater, Open Approach
+00P20KZ	1	Removal of Nonautologous Tissue Substitute from Dura Mater, Open Approach
+00P600Z	1	Removal of Drainage Device from Cerebral Ventricle, Open Approach
+00P602Z	1	Removal of Monitoring Device from Cerebral Ventricle, Open Approach
+00P603Z	1	Removal of Infusion Device from Cerebral Ventricle, Open Approach
+00P60JZ	1	Removal of Synthetic Substitute from Cerebral Ventricle, Open Approach
+00P60MZ	1	Removal of Neurostimulator Lead from Cerebral Ventricle, Open Approach
+00P60YZ	1	Removal of Other Device from Cerebral Ventricle, Open Approach
+00P630Z	1	Removal of Drainage Device from Cerebral Ventricle, Percutaneous Approach
+00P632Z	1	Removal of Monitoring Device from Cerebral Ventricle, Percutaneous Approach
+00P633Z	1	Removal of Infusion Device from Cerebral Ventricle, Percutaneous Approach
+00P63JZ	1	Removal of Synthetic Substitute from Cerebral Ventricle, Percutaneous Approach
+00P63MZ	1	Removal of Neurostimulator Lead from Cerebral Ventricle, Percutaneous Approach
+00P63YZ	1	Removal of Other Device from Cerebral Ventricle, Percutaneous Approach
+00P640Z	1	Removal of Drainage Device from Cerebral Ventricle, Percutaneous Endoscopic Approach
+00P642Z	1	Removal of Monitoring Device from Cerebral Ventricle, Percutaneous Endoscopic Approach
+00P643Z	1	Removal of Infusion Device from Cerebral Ventricle, Percutaneous Endoscopic Approach
+00P64JZ	1	Removal of Synthetic Substitute from Cerebral Ventricle, Percutaneous Endoscopic Approach
+00P64MZ	1	Removal of Neurostimulator Lead from Cerebral Ventricle, Percutaneous Endoscopic Approach
+00P64YZ	1	Removal of Other Device from Cerebral Ventricle, Percutaneous Endoscopic Approach
+00P6X0Z	1	Removal of Drainage Device from Cerebral Ventricle, External Approach
+00P6X2Z	1	Removal of Monitoring Device from Cerebral Ventricle, External Approach
+00P6X3Z	1	Removal of Infusion Device from Cerebral Ventricle, External Approach
+00P6XMZ	1	Removal of Neurostimulator Lead from Cerebral Ventricle, External Approach
+00PE00Z	1	Removal of Drainage Device from Cranial Nerve, Open Approach
+00PE02Z	1	Removal of Monitoring Device from Cranial Nerve, Open Approach
+00PE03Z	1	Removal of Infusion Device from Cranial Nerve, Open Approach
+00PE07Z	1	Removal of Autologous Tissue Substitute from Cranial Nerve, Open Approach
+00PE0MZ	1	Removal of Neurostimulator Lead from Cranial Nerve, Open Approach
+00PE0YZ	1	Removal of Other Device from Cranial Nerve, Open Approach
+00PE30Z	1	Removal of Drainage Device from Cranial Nerve, Percutaneous Approach
+00PE32Z	1	Removal of Monitoring Device from Cranial Nerve, Percutaneous Approach
+00PE33Z	1	Removal of Infusion Device from Cranial Nerve, Percutaneous Approach
+00PE37Z	1	Removal of Autologous Tissue Substitute from Cranial Nerve, Percutaneous Approach
+00PE3MZ	1	Removal of Neurostimulator Lead from Cranial Nerve, Percutaneous Approach
+00PE3YZ	1	Removal of Other Device from Cranial Nerve, Percutaneous Approach
+00PE40Z	1	Removal of Drainage Device from Cranial Nerve, Percutaneous Endoscopic Approach
+00PE42Z	1	Removal of Monitoring Device from Cranial Nerve, Percutaneous Endoscopic Approach
+00PE43Z	1	Removal of Infusion Device from Cranial Nerve, Percutaneous Endoscopic Approach
+00PE47Z	1	Removal of Autologous Tissue Substitute from Cranial Nerve, Percutaneous Endoscopic Approach
+00PE4MZ	1	Removal of Neurostimulator Lead from Cranial Nerve, Percutaneous Endoscopic Approach
+00PE4YZ	1	Removal of Other Device from Cranial Nerve, Percutaneous Endoscopic Approach
+00PEX0Z	1	Removal of Drainage Device from Cranial Nerve, External Approach
+00PEX2Z	1	Removal of Monitoring Device from Cranial Nerve, External Approach
+00PEX3Z	1	Removal of Infusion Device from Cranial Nerve, External Approach
+00PEXMZ	1	Removal of Neurostimulator Lead from Cranial Nerve, External Approach
+00PT07Z	1	Removal of Autologous Tissue Substitute from Spinal Meninges, Open Approach
+00PT0JZ	1	Removal of Synthetic Substitute from Spinal Meninges, Open Approach
+00PT0KZ	1	Removal of Nonautologous Tissue Substitute from Spinal Meninges, Open Approach
+00PU00Z	1	Removal of Drainage Device from Spinal Canal, Open Approach
+00PU02Z	1	Removal of Monitoring Device from Spinal Canal, Open Approach
+00PU03Z	1	Removal of Infusion Device from Spinal Canal, Open Approach
+00PU0JZ	1	Removal of Synthetic Substitute from Spinal Canal, Open Approach
+00PU0MZ	1	Removal of Neurostimulator Lead from Spinal Canal, Open Approach
+00PU0YZ	1	Removal of Other Device from Spinal Canal, Open Approach
+00PU30Z	1	Removal of Drainage Device from Spinal Canal, Percutaneous Approach
+00PU32Z	1	Removal of Monitoring Device from Spinal Canal, Percutaneous Approach
+00PU33Z	1	Removal of Infusion Device from Spinal Canal, Percutaneous Approach
+00PU3JZ	1	Removal of Synthetic Substitute from Spinal Canal, Percutaneous Approach
+00PU3MZ	1	Removal of Neurostimulator Lead from Spinal Canal, Percutaneous Approach
+00PU3YZ	1	Removal of Other Device from Spinal Canal, Percutaneous Approach
+00PU40Z	1	Removal of Drainage Device from Spinal Canal, Percutaneous Endoscopic Approach
+00PU42Z	1	Removal of Monitoring Device from Spinal Canal, Percutaneous Endoscopic Approach
+00PU43Z	1	Removal of Infusion Device from Spinal Canal, Percutaneous Endoscopic Approach
+00PU4JZ	1	Removal of Synthetic Substitute from Spinal Canal, Percutaneous Endoscopic Approach
+00PU4MZ	1	Removal of Neurostimulator Lead from Spinal Canal, Percutaneous Endoscopic Approach
+00PU4YZ	1	Removal of Other Device from Spinal Canal, Percutaneous Endoscopic Approach
+00PUX0Z	1	Removal of Drainage Device from Spinal Canal, External Approach
+00PUX2Z	1	Removal of Monitoring Device from Spinal Canal, External Approach
+00PUX3Z	1	Removal of Infusion Device from Spinal Canal, External Approach
+00PUXMZ	1	Removal of Neurostimulator Lead from Spinal Canal, External Approach
+00PV00Z	1	Removal of Drainage Device from Spinal Cord, Open Approach
+00PV02Z	1	Removal of Monitoring Device from Spinal Cord, Open Approach
+00PV03Z	1	Removal of Infusion Device from Spinal Cord, Open Approach
+00PV07Z	1	Removal of Autologous Tissue Substitute from Spinal Cord, Open Approach
+00PV0JZ	1	Removal of Synthetic Substitute from Spinal Cord, Open Approach
+00PV0KZ	1	Removal of Nonautologous Tissue Substitute from Spinal Cord, Open Approach
+00PV0MZ	1	Removal of Neurostimulator Lead from Spinal Cord, Open Approach
+00PV0YZ	1	Removal of Other Device from Spinal Cord, Open Approach
+00PV30Z	1	Removal of Drainage Device from Spinal Cord, Percutaneous Approach
+00PV32Z	1	Removal of Monitoring Device from Spinal Cord, Percutaneous Approach
+00PV33Z	1	Removal of Infusion Device from Spinal Cord, Percutaneous Approach
+00PV37Z	1	Removal of Autologous Tissue Substitute from Spinal Cord, Percutaneous Approach
+00PV3JZ	1	Removal of Synthetic Substitute from Spinal Cord, Percutaneous Approach
+00PV3KZ	1	Removal of Nonautologous Tissue Substitute from Spinal Cord, Percutaneous Approach
+00PV3MZ	1	Removal of Neurostimulator Lead from Spinal Cord, Percutaneous Approach
+00PV3YZ	1	Removal of Other Device from Spinal Cord, Percutaneous Approach
+00PV40Z	1	Removal of Drainage Device from Spinal Cord, Percutaneous Endoscopic Approach
+00PV42Z	1	Removal of Monitoring Device from Spinal Cord, Percutaneous Endoscopic Approach
+00PV43Z	1	Removal of Infusion Device from Spinal Cord, Percutaneous Endoscopic Approach
+00PV47Z	1	Removal of Autologous Tissue Substitute from Spinal Cord, Percutaneous Endoscopic Approach
+00PV4JZ	1	Removal of Synthetic Substitute from Spinal Cord, Percutaneous Endoscopic Approach
+00PV4KZ	1	Removal of Nonautologous Tissue Substitute from Spinal Cord, Percutaneous Endoscopic Approach
+00PV4MZ	1	Removal of Neurostimulator Lead from Spinal Cord, Percutaneous Endoscopic Approach
+00PV4YZ	1	Removal of Other Device from Spinal Cord, Percutaneous Endoscopic Approach
+00PVX0Z	1	Removal of Drainage Device from Spinal Cord, External Approach
+00PVX2Z	1	Removal of Monitoring Device from Spinal Cord, External Approach
+00PVX3Z	1	Removal of Infusion Device from Spinal Cord, External Approach
+00PVXMZ	1	Removal of Neurostimulator Lead from Spinal Cord, External Approach
+00Q	0	Central Nervous System and Cranial Nerves, Repair
+00Q00ZZ	1	Repair Brain, Open Approach
+00Q03ZZ	1	Repair Brain, Percutaneous Approach
+00Q04ZZ	1	Repair Brain, Percutaneous Endoscopic Approach
+00Q10ZZ	1	Repair Cerebral Meninges, Open Approach
+00Q13ZZ	1	Repair Cerebral Meninges, Percutaneous Approach
+00Q14ZZ	1	Repair Cerebral Meninges, Percutaneous Endoscopic Approach
+00Q20ZZ	1	Repair Dura Mater, Open Approach
+00Q23ZZ	1	Repair Dura Mater, Percutaneous Approach
+00Q24ZZ	1	Repair Dura Mater, Percutaneous Endoscopic Approach
+00Q60ZZ	1	Repair Cerebral Ventricle, Open Approach
+00Q63ZZ	1	Repair Cerebral Ventricle, Percutaneous Approach
+00Q64ZZ	1	Repair Cerebral Ventricle, Percutaneous Endoscopic Approach
+00Q70ZZ	1	Repair Cerebral Hemisphere, Open Approach
+00Q73ZZ	1	Repair Cerebral Hemisphere, Percutaneous Approach
+00Q74ZZ	1	Repair Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00Q80ZZ	1	Repair Basal Ganglia, Open Approach
+00Q83ZZ	1	Repair Basal Ganglia, Percutaneous Approach
+00Q84ZZ	1	Repair Basal Ganglia, Percutaneous Endoscopic Approach
+00Q90ZZ	1	Repair Thalamus, Open Approach
+00Q93ZZ	1	Repair Thalamus, Percutaneous Approach
+00Q94ZZ	1	Repair Thalamus, Percutaneous Endoscopic Approach
+00QA0ZZ	1	Repair Hypothalamus, Open Approach
+00QA3ZZ	1	Repair Hypothalamus, Percutaneous Approach
+00QA4ZZ	1	Repair Hypothalamus, Percutaneous Endoscopic Approach
+00QB0ZZ	1	Repair Pons, Open Approach
+00QB3ZZ	1	Repair Pons, Percutaneous Approach
+00QB4ZZ	1	Repair Pons, Percutaneous Endoscopic Approach
+00QC0ZZ	1	Repair Cerebellum, Open Approach
+00QC3ZZ	1	Repair Cerebellum, Percutaneous Approach
+00QC4ZZ	1	Repair Cerebellum, Percutaneous Endoscopic Approach
+00QD0ZZ	1	Repair Medulla Oblongata, Open Approach
+00QD3ZZ	1	Repair Medulla Oblongata, Percutaneous Approach
+00QD4ZZ	1	Repair Medulla Oblongata, Percutaneous Endoscopic Approach
+00QF0ZZ	1	Repair Olfactory Nerve, Open Approach
+00QF3ZZ	1	Repair Olfactory Nerve, Percutaneous Approach
+00QF4ZZ	1	Repair Olfactory Nerve, Percutaneous Endoscopic Approach
+00QG0ZZ	1	Repair Optic Nerve, Open Approach
+00QG3ZZ	1	Repair Optic Nerve, Percutaneous Approach
+00QG4ZZ	1	Repair Optic Nerve, Percutaneous Endoscopic Approach
+00QH0ZZ	1	Repair Oculomotor Nerve, Open Approach
+00QH3ZZ	1	Repair Oculomotor Nerve, Percutaneous Approach
+00QH4ZZ	1	Repair Oculomotor Nerve, Percutaneous Endoscopic Approach
+00QJ0ZZ	1	Repair Trochlear Nerve, Open Approach
+00QJ3ZZ	1	Repair Trochlear Nerve, Percutaneous Approach
+00QJ4ZZ	1	Repair Trochlear Nerve, Percutaneous Endoscopic Approach
+00QK0ZZ	1	Repair Trigeminal Nerve, Open Approach
+00QK3ZZ	1	Repair Trigeminal Nerve, Percutaneous Approach
+00QK4ZZ	1	Repair Trigeminal Nerve, Percutaneous Endoscopic Approach
+00QL0ZZ	1	Repair Abducens Nerve, Open Approach
+00QL3ZZ	1	Repair Abducens Nerve, Percutaneous Approach
+00QL4ZZ	1	Repair Abducens Nerve, Percutaneous Endoscopic Approach
+00QM0ZZ	1	Repair Facial Nerve, Open Approach
+00QM3ZZ	1	Repair Facial Nerve, Percutaneous Approach
+00QM4ZZ	1	Repair Facial Nerve, Percutaneous Endoscopic Approach
+00QN0ZZ	1	Repair Acoustic Nerve, Open Approach
+00QN3ZZ	1	Repair Acoustic Nerve, Percutaneous Approach
+00QN4ZZ	1	Repair Acoustic Nerve, Percutaneous Endoscopic Approach
+00QP0ZZ	1	Repair Glossopharyngeal Nerve, Open Approach
+00QP3ZZ	1	Repair Glossopharyngeal Nerve, Percutaneous Approach
+00QP4ZZ	1	Repair Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00QQ0ZZ	1	Repair Vagus Nerve, Open Approach
+00QQ3ZZ	1	Repair Vagus Nerve, Percutaneous Approach
+00QQ4ZZ	1	Repair Vagus Nerve, Percutaneous Endoscopic Approach
+00QR0ZZ	1	Repair Accessory Nerve, Open Approach
+00QR3ZZ	1	Repair Accessory Nerve, Percutaneous Approach
+00QR4ZZ	1	Repair Accessory Nerve, Percutaneous Endoscopic Approach
+00QS0ZZ	1	Repair Hypoglossal Nerve, Open Approach
+00QS3ZZ	1	Repair Hypoglossal Nerve, Percutaneous Approach
+00QS4ZZ	1	Repair Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00QT0ZZ	1	Repair Spinal Meninges, Open Approach
+00QT3ZZ	1	Repair Spinal Meninges, Percutaneous Approach
+00QT4ZZ	1	Repair Spinal Meninges, Percutaneous Endoscopic Approach
+00QW0ZZ	1	Repair Cervical Spinal Cord, Open Approach
+00QW3ZZ	1	Repair Cervical Spinal Cord, Percutaneous Approach
+00QW4ZZ	1	Repair Cervical Spinal Cord, Percutaneous Endoscopic Approach
+00QX0ZZ	1	Repair Thoracic Spinal Cord, Open Approach
+00QX3ZZ	1	Repair Thoracic Spinal Cord, Percutaneous Approach
+00QX4ZZ	1	Repair Thoracic Spinal Cord, Percutaneous Endoscopic Approach
+00QY0ZZ	1	Repair Lumbar Spinal Cord, Open Approach
+00QY3ZZ	1	Repair Lumbar Spinal Cord, Percutaneous Approach
+00QY4ZZ	1	Repair Lumbar Spinal Cord, Percutaneous Endoscopic Approach
+00R	0	Central Nervous System and Cranial Nerves, Replacement
+00R107Z	1	Replacement of Cerebral Meninges with Autologous Tissue Substitute, Open Approach
+00R10JZ	1	Replacement of Cerebral Meninges with Synthetic Substitute, Open Approach
+00R10KZ	1	Replacement of Cerebral Meninges with Nonautologous Tissue Substitute, Open Approach
+00R147Z	1	Replacement of Cerebral Meninges with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00R14JZ	1	Replacement of Cerebral Meninges with Synthetic Substitute, Percutaneous Endoscopic Approach
+00R14KZ	1	Replacement of Cerebral Meninges with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00R207Z	1	Replacement of Dura Mater with Autologous Tissue Substitute, Open Approach
+00R20JZ	1	Replacement of Dura Mater with Synthetic Substitute, Open Approach
+00R20KZ	1	Replacement of Dura Mater with Nonautologous Tissue Substitute, Open Approach
+00R247Z	1	Replacement of Dura Mater with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00R24JZ	1	Replacement of Dura Mater with Synthetic Substitute, Percutaneous Endoscopic Approach
+00R24KZ	1	Replacement of Dura Mater with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00R607Z	1	Replacement of Cerebral Ventricle with Autologous Tissue Substitute, Open Approach
+00R60JZ	1	Replacement of Cerebral Ventricle with Synthetic Substitute, Open Approach
+00R60KZ	1	Replacement of Cerebral Ventricle with Nonautologous Tissue Substitute, Open Approach
+00R647Z	1	Replacement of Cerebral Ventricle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00R64JZ	1	Replacement of Cerebral Ventricle with Synthetic Substitute, Percutaneous Endoscopic Approach
+00R64KZ	1	Replacement of Cerebral Ventricle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RF07Z	1	Replacement of Olfactory Nerve with Autologous Tissue Substitute, Open Approach
+00RF0JZ	1	Replacement of Olfactory Nerve with Synthetic Substitute, Open Approach
+00RF0KZ	1	Replacement of Olfactory Nerve with Nonautologous Tissue Substitute, Open Approach
+00RF47Z	1	Replacement of Olfactory Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RF4JZ	1	Replacement of Olfactory Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RF4KZ	1	Replacement of Olfactory Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RG07Z	1	Replacement of Optic Nerve with Autologous Tissue Substitute, Open Approach
+00RG0JZ	1	Replacement of Optic Nerve with Synthetic Substitute, Open Approach
+00RG0KZ	1	Replacement of Optic Nerve with Nonautologous Tissue Substitute, Open Approach
+00RG47Z	1	Replacement of Optic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RG4JZ	1	Replacement of Optic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RG4KZ	1	Replacement of Optic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RH07Z	1	Replacement of Oculomotor Nerve with Autologous Tissue Substitute, Open Approach
+00RH0JZ	1	Replacement of Oculomotor Nerve with Synthetic Substitute, Open Approach
+00RH0KZ	1	Replacement of Oculomotor Nerve with Nonautologous Tissue Substitute, Open Approach
+00RH47Z	1	Replacement of Oculomotor Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RH4JZ	1	Replacement of Oculomotor Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RH4KZ	1	Replacement of Oculomotor Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RJ07Z	1	Replacement of Trochlear Nerve with Autologous Tissue Substitute, Open Approach
+00RJ0JZ	1	Replacement of Trochlear Nerve with Synthetic Substitute, Open Approach
+00RJ0KZ	1	Replacement of Trochlear Nerve with Nonautologous Tissue Substitute, Open Approach
+00RJ47Z	1	Replacement of Trochlear Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RJ4JZ	1	Replacement of Trochlear Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RJ4KZ	1	Replacement of Trochlear Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RK07Z	1	Replacement of Trigeminal Nerve with Autologous Tissue Substitute, Open Approach
+00RK0JZ	1	Replacement of Trigeminal Nerve with Synthetic Substitute, Open Approach
+00RK0KZ	1	Replacement of Trigeminal Nerve with Nonautologous Tissue Substitute, Open Approach
+00RK47Z	1	Replacement of Trigeminal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RK4JZ	1	Replacement of Trigeminal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RK4KZ	1	Replacement of Trigeminal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RL07Z	1	Replacement of Abducens Nerve with Autologous Tissue Substitute, Open Approach
+00RL0JZ	1	Replacement of Abducens Nerve with Synthetic Substitute, Open Approach
+00RL0KZ	1	Replacement of Abducens Nerve with Nonautologous Tissue Substitute, Open Approach
+00RL47Z	1	Replacement of Abducens Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RL4JZ	1	Replacement of Abducens Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RL4KZ	1	Replacement of Abducens Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RM07Z	1	Replacement of Facial Nerve with Autologous Tissue Substitute, Open Approach
+00RM0JZ	1	Replacement of Facial Nerve with Synthetic Substitute, Open Approach
+00RM0KZ	1	Replacement of Facial Nerve with Nonautologous Tissue Substitute, Open Approach
+00RM47Z	1	Replacement of Facial Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RM4JZ	1	Replacement of Facial Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RM4KZ	1	Replacement of Facial Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RN07Z	1	Replacement of Acoustic Nerve with Autologous Tissue Substitute, Open Approach
+00RN0JZ	1	Replacement of Acoustic Nerve with Synthetic Substitute, Open Approach
+00RN0KZ	1	Replacement of Acoustic Nerve with Nonautologous Tissue Substitute, Open Approach
+00RN47Z	1	Replacement of Acoustic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RN4JZ	1	Replacement of Acoustic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RN4KZ	1	Replacement of Acoustic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RP07Z	1	Replacement of Glossopharyngeal Nerve with Autologous Tissue Substitute, Open Approach
+00RP0JZ	1	Replacement of Glossopharyngeal Nerve with Synthetic Substitute, Open Approach
+00RP0KZ	1	Replacement of Glossopharyngeal Nerve with Nonautologous Tissue Substitute, Open Approach
+00RP47Z	1	Replacement of Glossopharyngeal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RP4JZ	1	Replacement of Glossopharyngeal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RP4KZ	1	Replacement of Glossopharyngeal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RQ07Z	1	Replacement of Vagus Nerve with Autologous Tissue Substitute, Open Approach
+00RQ0JZ	1	Replacement of Vagus Nerve with Synthetic Substitute, Open Approach
+00RQ0KZ	1	Replacement of Vagus Nerve with Nonautologous Tissue Substitute, Open Approach
+00RQ47Z	1	Replacement of Vagus Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RQ4JZ	1	Replacement of Vagus Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RQ4KZ	1	Replacement of Vagus Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RR07Z	1	Replacement of Accessory Nerve with Autologous Tissue Substitute, Open Approach
+00RR0JZ	1	Replacement of Accessory Nerve with Synthetic Substitute, Open Approach
+00RR0KZ	1	Replacement of Accessory Nerve with Nonautologous Tissue Substitute, Open Approach
+00RR47Z	1	Replacement of Accessory Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RR4JZ	1	Replacement of Accessory Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RR4KZ	1	Replacement of Accessory Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RS07Z	1	Replacement of Hypoglossal Nerve with Autologous Tissue Substitute, Open Approach
+00RS0JZ	1	Replacement of Hypoglossal Nerve with Synthetic Substitute, Open Approach
+00RS0KZ	1	Replacement of Hypoglossal Nerve with Nonautologous Tissue Substitute, Open Approach
+00RS47Z	1	Replacement of Hypoglossal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RS4JZ	1	Replacement of Hypoglossal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RS4KZ	1	Replacement of Hypoglossal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RT07Z	1	Replacement of Spinal Meninges with Autologous Tissue Substitute, Open Approach
+00RT0JZ	1	Replacement of Spinal Meninges with Synthetic Substitute, Open Approach
+00RT0KZ	1	Replacement of Spinal Meninges with Nonautologous Tissue Substitute, Open Approach
+00RT47Z	1	Replacement of Spinal Meninges with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00RT4JZ	1	Replacement of Spinal Meninges with Synthetic Substitute, Percutaneous Endoscopic Approach
+00RT4KZ	1	Replacement of Spinal Meninges with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00S	0	Central Nervous System and Cranial Nerves, Reposition
+00SF0ZZ	1	Reposition Olfactory Nerve, Open Approach
+00SF3ZZ	1	Reposition Olfactory Nerve, Percutaneous Approach
+00SF4ZZ	1	Reposition Olfactory Nerve, Percutaneous Endoscopic Approach
+00SG0ZZ	1	Reposition Optic Nerve, Open Approach
+00SG3ZZ	1	Reposition Optic Nerve, Percutaneous Approach
+00SG4ZZ	1	Reposition Optic Nerve, Percutaneous Endoscopic Approach
+00SH0ZZ	1	Reposition Oculomotor Nerve, Open Approach
+00SH3ZZ	1	Reposition Oculomotor Nerve, Percutaneous Approach
+00SH4ZZ	1	Reposition Oculomotor Nerve, Percutaneous Endoscopic Approach
+00SJ0ZZ	1	Reposition Trochlear Nerve, Open Approach
+00SJ3ZZ	1	Reposition Trochlear Nerve, Percutaneous Approach
+00SJ4ZZ	1	Reposition Trochlear Nerve, Percutaneous Endoscopic Approach
+00SK0ZZ	1	Reposition Trigeminal Nerve, Open Approach
+00SK3ZZ	1	Reposition Trigeminal Nerve, Percutaneous Approach
+00SK4ZZ	1	Reposition Trigeminal Nerve, Percutaneous Endoscopic Approach
+00SL0ZZ	1	Reposition Abducens Nerve, Open Approach
+00SL3ZZ	1	Reposition Abducens Nerve, Percutaneous Approach
+00SL4ZZ	1	Reposition Abducens Nerve, Percutaneous Endoscopic Approach
+00SM0ZZ	1	Reposition Facial Nerve, Open Approach
+00SM3ZZ	1	Reposition Facial Nerve, Percutaneous Approach
+00SM4ZZ	1	Reposition Facial Nerve, Percutaneous Endoscopic Approach
+00SN0ZZ	1	Reposition Acoustic Nerve, Open Approach
+00SN3ZZ	1	Reposition Acoustic Nerve, Percutaneous Approach
+00SN4ZZ	1	Reposition Acoustic Nerve, Percutaneous Endoscopic Approach
+00SP0ZZ	1	Reposition Glossopharyngeal Nerve, Open Approach
+00SP3ZZ	1	Reposition Glossopharyngeal Nerve, Percutaneous Approach
+00SP4ZZ	1	Reposition Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00SQ0ZZ	1	Reposition Vagus Nerve, Open Approach
+00SQ3ZZ	1	Reposition Vagus Nerve, Percutaneous Approach
+00SQ4ZZ	1	Reposition Vagus Nerve, Percutaneous Endoscopic Approach
+00SR0ZZ	1	Reposition Accessory Nerve, Open Approach
+00SR3ZZ	1	Reposition Accessory Nerve, Percutaneous Approach
+00SR4ZZ	1	Reposition Accessory Nerve, Percutaneous Endoscopic Approach
+00SS0ZZ	1	Reposition Hypoglossal Nerve, Open Approach
+00SS3ZZ	1	Reposition Hypoglossal Nerve, Percutaneous Approach
+00SS4ZZ	1	Reposition Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00SW0ZZ	1	Reposition Cervical Spinal Cord, Open Approach
+00SW3ZZ	1	Reposition Cervical Spinal Cord, Percutaneous Approach
+00SW4ZZ	1	Reposition Cervical Spinal Cord, Percutaneous Endoscopic Approach
+00SX0ZZ	1	Reposition Thoracic Spinal Cord, Open Approach
+00SX3ZZ	1	Reposition Thoracic Spinal Cord, Percutaneous Approach
+00SX4ZZ	1	Reposition Thoracic Spinal Cord, Percutaneous Endoscopic Approach
+00SY0ZZ	1	Reposition Lumbar Spinal Cord, Open Approach
+00SY3ZZ	1	Reposition Lumbar Spinal Cord, Percutaneous Approach
+00SY4ZZ	1	Reposition Lumbar Spinal Cord, Percutaneous Endoscopic Approach
+00T	0	Central Nervous System and Cranial Nerves, Resection
+00T70ZZ	1	Resection of Cerebral Hemisphere, Open Approach
+00T73ZZ	1	Resection of Cerebral Hemisphere, Percutaneous Approach
+00T74ZZ	1	Resection of Cerebral Hemisphere, Percutaneous Endoscopic Approach
+00U	0	Central Nervous System and Cranial Nerves, Supplement
+00U107Z	1	Supplement Cerebral Meninges with Autologous Tissue Substitute, Open Approach
+00U10JZ	1	Supplement Cerebral Meninges with Synthetic Substitute, Open Approach
+00U10KZ	1	Supplement Cerebral Meninges with Nonautologous Tissue Substitute, Open Approach
+00U137Z	1	Supplement Cerebral Meninges with Autologous Tissue Substitute, Percutaneous Approach
+00U13JZ	1	Supplement Cerebral Meninges with Synthetic Substitute, Percutaneous Approach
+00U13KZ	1	Supplement Cerebral Meninges with Nonautologous Tissue Substitute, Percutaneous Approach
+00U147Z	1	Supplement Cerebral Meninges with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00U14JZ	1	Supplement Cerebral Meninges with Synthetic Substitute, Percutaneous Endoscopic Approach
+00U14KZ	1	Supplement Cerebral Meninges with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00U207Z	1	Supplement Dura Mater with Autologous Tissue Substitute, Open Approach
+00U20JZ	1	Supplement Dura Mater with Synthetic Substitute, Open Approach
+00U20KZ	1	Supplement Dura Mater with Nonautologous Tissue Substitute, Open Approach
+00U237Z	1	Supplement Dura Mater with Autologous Tissue Substitute, Percutaneous Approach
+00U23JZ	1	Supplement Dura Mater with Synthetic Substitute, Percutaneous Approach
+00U23KZ	1	Supplement Dura Mater with Nonautologous Tissue Substitute, Percutaneous Approach
+00U247Z	1	Supplement Dura Mater with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00U24JZ	1	Supplement Dura Mater with Synthetic Substitute, Percutaneous Endoscopic Approach
+00U24KZ	1	Supplement Dura Mater with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00U607Z	1	Supplement Cerebral Ventricle with Autologous Tissue Substitute, Open Approach
+00U60JZ	1	Supplement Cerebral Ventricle with Synthetic Substitute, Open Approach
+00U60KZ	1	Supplement Cerebral Ventricle with Nonautologous Tissue Substitute, Open Approach
+00U637Z	1	Supplement Cerebral Ventricle with Autologous Tissue Substitute, Percutaneous Approach
+00U63JZ	1	Supplement Cerebral Ventricle with Synthetic Substitute, Percutaneous Approach
+00U63KZ	1	Supplement Cerebral Ventricle with Nonautologous Tissue Substitute, Percutaneous Approach
+00U647Z	1	Supplement Cerebral Ventricle with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00U64JZ	1	Supplement Cerebral Ventricle with Synthetic Substitute, Percutaneous Endoscopic Approach
+00U64KZ	1	Supplement Cerebral Ventricle with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UF07Z	1	Supplement Olfactory Nerve with Autologous Tissue Substitute, Open Approach
+00UF0JZ	1	Supplement Olfactory Nerve with Synthetic Substitute, Open Approach
+00UF0KZ	1	Supplement Olfactory Nerve with Nonautologous Tissue Substitute, Open Approach
+00UF37Z	1	Supplement Olfactory Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UF3JZ	1	Supplement Olfactory Nerve with Synthetic Substitute, Percutaneous Approach
+00UF3KZ	1	Supplement Olfactory Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UF47Z	1	Supplement Olfactory Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UF4JZ	1	Supplement Olfactory Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UF4KZ	1	Supplement Olfactory Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UG07Z	1	Supplement Optic Nerve with Autologous Tissue Substitute, Open Approach
+00UG0JZ	1	Supplement Optic Nerve with Synthetic Substitute, Open Approach
+00UG0KZ	1	Supplement Optic Nerve with Nonautologous Tissue Substitute, Open Approach
+00UG37Z	1	Supplement Optic Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UG3JZ	1	Supplement Optic Nerve with Synthetic Substitute, Percutaneous Approach
+00UG3KZ	1	Supplement Optic Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UG47Z	1	Supplement Optic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UG4JZ	1	Supplement Optic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UG4KZ	1	Supplement Optic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UH07Z	1	Supplement Oculomotor Nerve with Autologous Tissue Substitute, Open Approach
+00UH0JZ	1	Supplement Oculomotor Nerve with Synthetic Substitute, Open Approach
+00UH0KZ	1	Supplement Oculomotor Nerve with Nonautologous Tissue Substitute, Open Approach
+00UH37Z	1	Supplement Oculomotor Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UH3JZ	1	Supplement Oculomotor Nerve with Synthetic Substitute, Percutaneous Approach
+00UH3KZ	1	Supplement Oculomotor Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UH47Z	1	Supplement Oculomotor Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UH4JZ	1	Supplement Oculomotor Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UH4KZ	1	Supplement Oculomotor Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UJ07Z	1	Supplement Trochlear Nerve with Autologous Tissue Substitute, Open Approach
+00UJ0JZ	1	Supplement Trochlear Nerve with Synthetic Substitute, Open Approach
+00UJ0KZ	1	Supplement Trochlear Nerve with Nonautologous Tissue Substitute, Open Approach
+00UJ37Z	1	Supplement Trochlear Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UJ3JZ	1	Supplement Trochlear Nerve with Synthetic Substitute, Percutaneous Approach
+00UJ3KZ	1	Supplement Trochlear Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UJ47Z	1	Supplement Trochlear Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UJ4JZ	1	Supplement Trochlear Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UJ4KZ	1	Supplement Trochlear Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UK07Z	1	Supplement Trigeminal Nerve with Autologous Tissue Substitute, Open Approach
+00UK0JZ	1	Supplement Trigeminal Nerve with Synthetic Substitute, Open Approach
+00UK0KZ	1	Supplement Trigeminal Nerve with Nonautologous Tissue Substitute, Open Approach
+00UK37Z	1	Supplement Trigeminal Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UK3JZ	1	Supplement Trigeminal Nerve with Synthetic Substitute, Percutaneous Approach
+00UK3KZ	1	Supplement Trigeminal Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UK47Z	1	Supplement Trigeminal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UK4JZ	1	Supplement Trigeminal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UK4KZ	1	Supplement Trigeminal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UL07Z	1	Supplement Abducens Nerve with Autologous Tissue Substitute, Open Approach
+00UL0JZ	1	Supplement Abducens Nerve with Synthetic Substitute, Open Approach
+00UL0KZ	1	Supplement Abducens Nerve with Nonautologous Tissue Substitute, Open Approach
+00UL37Z	1	Supplement Abducens Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UL3JZ	1	Supplement Abducens Nerve with Synthetic Substitute, Percutaneous Approach
+00UL3KZ	1	Supplement Abducens Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UL47Z	1	Supplement Abducens Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UL4JZ	1	Supplement Abducens Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UL4KZ	1	Supplement Abducens Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UM07Z	1	Supplement Facial Nerve with Autologous Tissue Substitute, Open Approach
+00UM0JZ	1	Supplement Facial Nerve with Synthetic Substitute, Open Approach
+00UM0KZ	1	Supplement Facial Nerve with Nonautologous Tissue Substitute, Open Approach
+00UM37Z	1	Supplement Facial Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UM3JZ	1	Supplement Facial Nerve with Synthetic Substitute, Percutaneous Approach
+00UM3KZ	1	Supplement Facial Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UM47Z	1	Supplement Facial Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UM4JZ	1	Supplement Facial Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UM4KZ	1	Supplement Facial Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UN07Z	1	Supplement Acoustic Nerve with Autologous Tissue Substitute, Open Approach
+00UN0JZ	1	Supplement Acoustic Nerve with Synthetic Substitute, Open Approach
+00UN0KZ	1	Supplement Acoustic Nerve with Nonautologous Tissue Substitute, Open Approach
+00UN37Z	1	Supplement Acoustic Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UN3JZ	1	Supplement Acoustic Nerve with Synthetic Substitute, Percutaneous Approach
+00UN3KZ	1	Supplement Acoustic Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UN47Z	1	Supplement Acoustic Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UN4JZ	1	Supplement Acoustic Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UN4KZ	1	Supplement Acoustic Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UP07Z	1	Supplement Glossopharyngeal Nerve with Autologous Tissue Substitute, Open Approach
+00UP0JZ	1	Supplement Glossopharyngeal Nerve with Synthetic Substitute, Open Approach
+00UP0KZ	1	Supplement Glossopharyngeal Nerve with Nonautologous Tissue Substitute, Open Approach
+00UP37Z	1	Supplement Glossopharyngeal Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UP3JZ	1	Supplement Glossopharyngeal Nerve with Synthetic Substitute, Percutaneous Approach
+00UP3KZ	1	Supplement Glossopharyngeal Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UP47Z	1	Supplement Glossopharyngeal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UP4JZ	1	Supplement Glossopharyngeal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UP4KZ	1	Supplement Glossopharyngeal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UQ07Z	1	Supplement Vagus Nerve with Autologous Tissue Substitute, Open Approach
+00UQ0JZ	1	Supplement Vagus Nerve with Synthetic Substitute, Open Approach
+00UQ0KZ	1	Supplement Vagus Nerve with Nonautologous Tissue Substitute, Open Approach
+00UQ37Z	1	Supplement Vagus Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UQ3JZ	1	Supplement Vagus Nerve with Synthetic Substitute, Percutaneous Approach
+00UQ3KZ	1	Supplement Vagus Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UQ47Z	1	Supplement Vagus Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UQ4JZ	1	Supplement Vagus Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UQ4KZ	1	Supplement Vagus Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UR07Z	1	Supplement Accessory Nerve with Autologous Tissue Substitute, Open Approach
+00UR0JZ	1	Supplement Accessory Nerve with Synthetic Substitute, Open Approach
+00UR0KZ	1	Supplement Accessory Nerve with Nonautologous Tissue Substitute, Open Approach
+00UR37Z	1	Supplement Accessory Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00UR3JZ	1	Supplement Accessory Nerve with Synthetic Substitute, Percutaneous Approach
+00UR3KZ	1	Supplement Accessory Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00UR47Z	1	Supplement Accessory Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UR4JZ	1	Supplement Accessory Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UR4KZ	1	Supplement Accessory Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00US07Z	1	Supplement Hypoglossal Nerve with Autologous Tissue Substitute, Open Approach
+00US0JZ	1	Supplement Hypoglossal Nerve with Synthetic Substitute, Open Approach
+00US0KZ	1	Supplement Hypoglossal Nerve with Nonautologous Tissue Substitute, Open Approach
+00US37Z	1	Supplement Hypoglossal Nerve with Autologous Tissue Substitute, Percutaneous Approach
+00US3JZ	1	Supplement Hypoglossal Nerve with Synthetic Substitute, Percutaneous Approach
+00US3KZ	1	Supplement Hypoglossal Nerve with Nonautologous Tissue Substitute, Percutaneous Approach
+00US47Z	1	Supplement Hypoglossal Nerve with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00US4JZ	1	Supplement Hypoglossal Nerve with Synthetic Substitute, Percutaneous Endoscopic Approach
+00US4KZ	1	Supplement Hypoglossal Nerve with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UT07Z	1	Supplement Spinal Meninges with Autologous Tissue Substitute, Open Approach
+00UT0JZ	1	Supplement Spinal Meninges with Synthetic Substitute, Open Approach
+00UT0KZ	1	Supplement Spinal Meninges with Nonautologous Tissue Substitute, Open Approach
+00UT37Z	1	Supplement Spinal Meninges with Autologous Tissue Substitute, Percutaneous Approach
+00UT3JZ	1	Supplement Spinal Meninges with Synthetic Substitute, Percutaneous Approach
+00UT3KZ	1	Supplement Spinal Meninges with Nonautologous Tissue Substitute, Percutaneous Approach
+00UT47Z	1	Supplement Spinal Meninges with Autologous Tissue Substitute, Percutaneous Endoscopic Approach
+00UT4JZ	1	Supplement Spinal Meninges with Synthetic Substitute, Percutaneous Endoscopic Approach
+00UT4KZ	1	Supplement Spinal Meninges with Nonautologous Tissue Substitute, Percutaneous Endoscopic Approach
+00W	0	Central Nervous System and Cranial Nerves, Revision
+00W000Z	1	Revision of Drainage Device in Brain, Open Approach
+00W002Z	1	Revision of Monitoring Device in Brain, Open Approach
+00W003Z	1	Revision of Infusion Device in Brain, Open Approach
+00W007Z	1	Revision of Autologous Tissue Substitute in Brain, Open Approach
+00W00JZ	1	Revision of Synthetic Substitute in Brain, Open Approach
+00W00KZ	1	Revision of Nonautologous Tissue Substitute in Brain, Open Approach
+00W00MZ	1	Revision of Neurostimulator Lead in Brain, Open Approach
+00W00YZ	1	Revision of Other Device in Brain, Open Approach
+00W030Z	1	Revision of Drainage Device in Brain, Percutaneous Approach
+00W032Z	1	Revision of Monitoring Device in Brain, Percutaneous Approach
+00W033Z	1	Revision of Infusion Device in Brain, Percutaneous Approach
+00W037Z	1	Revision of Autologous Tissue Substitute in Brain, Percutaneous Approach
+00W03JZ	1	Revision of Synthetic Substitute in Brain, Percutaneous Approach
+00W03KZ	1	Revision of Nonautologous Tissue Substitute in Brain, Percutaneous Approach
+00W03MZ	1	Revision of Neurostimulator Lead in Brain, Percutaneous Approach
+00W03YZ	1	Revision of Other Device in Brain, Percutaneous Approach
+00W040Z	1	Revision of Drainage Device in Brain, Percutaneous Endoscopic Approach
+00W042Z	1	Revision of Monitoring Device in Brain, Percutaneous Endoscopic Approach
+00W043Z	1	Revision of Infusion Device in Brain, Percutaneous Endoscopic Approach
+00W047Z	1	Revision of Autologous Tissue Substitute in Brain, Percutaneous Endoscopic Approach
+00W04JZ	1	Revision of Synthetic Substitute in Brain, Percutaneous Endoscopic Approach
+00W04KZ	1	Revision of Nonautologous Tissue Substitute in Brain, Percutaneous Endoscopic Approach
+00W04MZ	1	Revision of Neurostimulator Lead in Brain, Percutaneous Endoscopic Approach
+00W04YZ	1	Revision of Other Device in Brain, Percutaneous Endoscopic Approach
+00W0X0Z	1	Revision of Drainage Device in Brain, External Approach
+00W0X2Z	1	Revision of Monitoring Device in Brain, External Approach
+00W0X3Z	1	Revision of Infusion Device in Brain, External Approach
+00W0X7Z	1	Revision of Autologous Tissue Substitute in Brain, External Approach
+00W0XJZ	1	Revision of Synthetic Substitute in Brain, External Approach
+00W0XKZ	1	Revision of Nonautologous Tissue Substitute in Brain, External Approach
+00W0XMZ	1	Revision of Neurostimulator Lead in Brain, External Approach
+00W207Z	1	Revision of Autologous Tissue Substitute in Dura Mater, Open Approach
+00W20JZ	1	Revision of Synthetic Substitute in Dura Mater, Open Approach
+00W20KZ	1	Revision of Nonautologous Tissue Substitute in Dura Mater, Open Approach
+00W600Z	1	Revision of Drainage Device in Cerebral Ventricle, Open Approach
+00W602Z	1	Revision of Monitoring Device in Cerebral Ventricle, Open Approach
+00W603Z	1	Revision of Infusion Device in Cerebral Ventricle, Open Approach
+00W60JZ	1	Revision of Synthetic Substitute in Cerebral Ventricle, Open Approach
+00W60MZ	1	Revision of Neurostimulator Lead in Cerebral Ventricle, Open Approach
+00W60YZ	1	Revision of Other Device in Cerebral Ventricle, Open Approach
+00W630Z	1	Revision of Drainage Device in Cerebral Ventricle, Percutaneous Approach
+00W632Z	1	Revision of Monitoring Device in Cerebral Ventricle, Percutaneous Approach
+00W633Z	1	Revision of Infusion Device in Cerebral Ventricle, Percutaneous Approach
+00W63JZ	1	Revision of Synthetic Substitute in Cerebral Ventricle, Percutaneous Approach
+00W63MZ	1	Revision of Neurostimulator Lead in Cerebral Ventricle, Percutaneous Approach
+00W63YZ	1	Revision of Other Device in Cerebral Ventricle, Percutaneous Approach
+00W640Z	1	Revision of Drainage Device in Cerebral Ventricle, Percutaneous Endoscopic Approach
+00W642Z	1	Revision of Monitoring Device in Cerebral Ventricle, Percutaneous Endoscopic Approach
+00W643Z	1	Revision of Infusion Device in Cerebral Ventricle, Percutaneous Endoscopic Approach
+00W64JZ	1	Revision of Synthetic Substitute in Cerebral Ventricle, Percutaneous Endoscopic Approach
+00W64MZ	1	Revision of Neurostimulator Lead in Cerebral Ventricle, Percutaneous Endoscopic Approach
+00W64YZ	1	Revision of Other Device in Cerebral Ventricle, Percutaneous Endoscopic Approach
+00W6X0Z	1	Revision of Drainage Device in Cerebral Ventricle, External Approach
+00W6X2Z	1	Revision of Monitoring Device in Cerebral Ventricle, External Approach
+00W6X3Z	1	Revision of Infusion Device in Cerebral Ventricle, External Approach
+00W6XJZ	1	Revision of Synthetic Substitute in Cerebral Ventricle, External Approach
+00W6XMZ	1	Revision of Neurostimulator Lead in Cerebral Ventricle, External Approach
+00WE00Z	1	Revision of Drainage Device in Cranial Nerve, Open Approach
+00WE02Z	1	Revision of Monitoring Device in Cranial Nerve, Open Approach
+00WE03Z	1	Revision of Infusion Device in Cranial Nerve, Open Approach
+00WE07Z	1	Revision of Autologous Tissue Substitute in Cranial Nerve, Open Approach
+00WE0MZ	1	Revision of Neurostimulator Lead in Cranial Nerve, Open Approach
+00WE0YZ	1	Revision of Other Device in Cranial Nerve, Open Approach
+00WE30Z	1	Revision of Drainage Device in Cranial Nerve, Percutaneous Approach
+00WE32Z	1	Revision of Monitoring Device in Cranial Nerve, Percutaneous Approach
+00WE33Z	1	Revision of Infusion Device in Cranial Nerve, Percutaneous Approach
+00WE37Z	1	Revision of Autologous Tissue Substitute in Cranial Nerve, Percutaneous Approach
+00WE3MZ	1	Revision of Neurostimulator Lead in Cranial Nerve, Percutaneous Approach
+00WE3YZ	1	Revision of Other Device in Cranial Nerve, Percutaneous Approach
+00WE40Z	1	Revision of Drainage Device in Cranial Nerve, Percutaneous Endoscopic Approach
+00WE42Z	1	Revision of Monitoring Device in Cranial Nerve, Percutaneous Endoscopic Approach
+00WE43Z	1	Revision of Infusion Device in Cranial Nerve, Percutaneous Endoscopic Approach
+00WE47Z	1	Revision of Autologous Tissue Substitute in Cranial Nerve, Percutaneous Endoscopic Approach
+00WE4MZ	1	Revision of Neurostimulator Lead in Cranial Nerve, Percutaneous Endoscopic Approach
+00WE4YZ	1	Revision of Other Device in Cranial Nerve, Percutaneous Endoscopic Approach
+00WEX0Z	1	Revision of Drainage Device in Cranial Nerve, External Approach
+00WEX2Z	1	Revision of Monitoring Device in Cranial Nerve, External Approach
+00WEX3Z	1	Revision of Infusion Device in Cranial Nerve, External Approach
+00WEX7Z	1	Revision of Autologous Tissue Substitute in Cranial Nerve, External Approach
+00WEXMZ	1	Revision of Neurostimulator Lead in Cranial Nerve, External Approach
+00WT07Z	1	Revision of Autologous Tissue Substitute in Spinal Meninges, Open Approach
+00WT0JZ	1	Revision of Synthetic Substitute in Spinal Meninges, Open Approach
+00WT0KZ	1	Revision of Nonautologous Tissue Substitute in Spinal Meninges, Open Approach
+00WU00Z	1	Revision of Drainage Device in Spinal Canal, Open Approach
+00WU02Z	1	Revision of Monitoring Device in Spinal Canal, Open Approach
+00WU03Z	1	Revision of Infusion Device in Spinal Canal, Open Approach
+00WU0JZ	1	Revision of Synthetic Substitute in Spinal Canal, Open Approach
+00WU0MZ	1	Revision of Neurostimulator Lead in Spinal Canal, Open Approach
+00WU0YZ	1	Revision of Other Device in Spinal Canal, Open Approach
+00WU30Z	1	Revision of Drainage Device in Spinal Canal, Percutaneous Approach
+00WU32Z	1	Revision of Monitoring Device in Spinal Canal, Percutaneous Approach
+00WU33Z	1	Revision of Infusion Device in Spinal Canal, Percutaneous Approach
+00WU3JZ	1	Revision of Synthetic Substitute in Spinal Canal, Percutaneous Approach
+00WU3MZ	1	Revision of Neurostimulator Lead in Spinal Canal, Percutaneous Approach
+00WU3YZ	1	Revision of Other Device in Spinal Canal, Percutaneous Approach
+00WU40Z	1	Revision of Drainage Device in Spinal Canal, Percutaneous Endoscopic Approach
+00WU42Z	1	Revision of Monitoring Device in Spinal Canal, Percutaneous Endoscopic Approach
+00WU43Z	1	Revision of Infusion Device in Spinal Canal, Percutaneous Endoscopic Approach
+00WU4JZ	1	Revision of Synthetic Substitute in Spinal Canal, Percutaneous Endoscopic Approach
+00WU4MZ	1	Revision of Neurostimulator Lead in Spinal Canal, Percutaneous Endoscopic Approach
+00WU4YZ	1	Revision of Other Device in Spinal Canal, Percutaneous Endoscopic Approach
+00WUX0Z	1	Revision of Drainage Device in Spinal Canal, External Approach
+00WUX2Z	1	Revision of Monitoring Device in Spinal Canal, External Approach
+00WUX3Z	1	Revision of Infusion Device in Spinal Canal, External Approach
+00WUXJZ	1	Revision of Synthetic Substitute in Spinal Canal, External Approach
+00WUXMZ	1	Revision of Neurostimulator Lead in Spinal Canal, External Approach
+00WV00Z	1	Revision of Drainage Device in Spinal Cord, Open Approach
+00WV02Z	1	Revision of Monitoring Device in Spinal Cord, Open Approach
+00WV03Z	1	Revision of Infusion Device in Spinal Cord, Open Approach
+00WV07Z	1	Revision of Autologous Tissue Substitute in Spinal Cord, Open Approach
+00WV0JZ	1	Revision of Synthetic Substitute in Spinal Cord, Open Approach
+00WV0KZ	1	Revision of Nonautologous Tissue Substitute in Spinal Cord, Open Approach
+00WV0MZ	1	Revision of Neurostimulator Lead in Spinal Cord, Open Approach
+00WV0YZ	1	Revision of Other Device in Spinal Cord, Open Approach
+00WV30Z	1	Revision of Drainage Device in Spinal Cord, Percutaneous Approach
+00WV32Z	1	Revision of Monitoring Device in Spinal Cord, Percutaneous Approach
+00WV33Z	1	Revision of Infusion Device in Spinal Cord, Percutaneous Approach
+00WV37Z	1	Revision of Autologous Tissue Substitute in Spinal Cord, Percutaneous Approach
+00WV3JZ	1	Revision of Synthetic Substitute in Spinal Cord, Percutaneous Approach
+00WV3KZ	1	Revision of Nonautologous Tissue Substitute in Spinal Cord, Percutaneous Approach
+00WV3MZ	1	Revision of Neurostimulator Lead in Spinal Cord, Percutaneous Approach
+00WV3YZ	1	Revision of Other Device in Spinal Cord, Percutaneous Approach
+00WV40Z	1	Revision of Drainage Device in Spinal Cord, Percutaneous Endoscopic Approach
+00WV42Z	1	Revision of Monitoring Device in Spinal Cord, Percutaneous Endoscopic Approach
+00WV43Z	1	Revision of Infusion Device in Spinal Cord, Percutaneous Endoscopic Approach
+00WV47Z	1	Revision of Autologous Tissue Substitute in Spinal Cord, Percutaneous Endoscopic Approach
+00WV4JZ	1	Revision of Synthetic Substitute in Spinal Cord, Percutaneous Endoscopic Approach
+00WV4KZ	1	Revision of Nonautologous Tissue Substitute in Spinal Cord, Percutaneous Endoscopic Approach
+00WV4MZ	1	Revision of Neurostimulator Lead in Spinal Cord, Percutaneous Endoscopic Approach
+00WV4YZ	1	Revision of Other Device in Spinal Cord, Percutaneous Endoscopic Approach
+00WVX0Z	1	Revision of Drainage Device in Spinal Cord, External Approach
+00WVX2Z	1	Revision of Monitoring Device in Spinal Cord, External Approach
+00WVX3Z	1	Revision of Infusion Device in Spinal Cord, External Approach
+00WVX7Z	1	Revision of Autologous Tissue Substitute in Spinal Cord, External Approach
+00WVXJZ	1	Revision of Synthetic Substitute in Spinal Cord, External Approach
+00WVXKZ	1	Revision of Nonautologous Tissue Substitute in Spinal Cord, External Approach
+00WVXMZ	1	Revision of Neurostimulator Lead in Spinal Cord, External Approach
+00X	0	Central Nervous System and Cranial Nerves, Transfer
+00XF0ZF	1	Transfer Olfactory Nerve to Olfactory Nerve, Open Approach
+00XF0ZG	1	Transfer Olfactory Nerve to Optic Nerve, Open Approach
+00XF0ZH	1	Transfer Olfactory Nerve to Oculomotor Nerve, Open Approach
+00XF0ZJ	1	Transfer Olfactory Nerve to Trochlear Nerve, Open Approach
+00XF0ZK	1	Transfer Olfactory Nerve to Trigeminal Nerve, Open Approach
+00XF0ZL	1	Transfer Olfactory Nerve to Abducens Nerve, Open Approach
+00XF0ZM	1	Transfer Olfactory Nerve to Facial Nerve, Open Approach
+00XF0ZN	1	Transfer Olfactory Nerve to Acoustic Nerve, Open Approach
+00XF0ZP	1	Transfer Olfactory Nerve to Glossopharyngeal Nerve, Open Approach
+00XF0ZQ	1	Transfer Olfactory Nerve to Vagus Nerve, Open Approach
+00XF0ZR	1	Transfer Olfactory Nerve to Accessory Nerve, Open Approach
+00XF0ZS	1	Transfer Olfactory Nerve to Hypoglossal Nerve, Open Approach
+00XF4ZF	1	Transfer Olfactory Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XF4ZG	1	Transfer Olfactory Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XF4ZH	1	Transfer Olfactory Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XF4ZJ	1	Transfer Olfactory Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XF4ZK	1	Transfer Olfactory Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XF4ZL	1	Transfer Olfactory Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XF4ZM	1	Transfer Olfactory Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XF4ZN	1	Transfer Olfactory Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XF4ZP	1	Transfer Olfactory Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XF4ZQ	1	Transfer Olfactory Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XF4ZR	1	Transfer Olfactory Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XF4ZS	1	Transfer Olfactory Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XG0ZF	1	Transfer Optic Nerve to Olfactory Nerve, Open Approach
+00XG0ZG	1	Transfer Optic Nerve to Optic Nerve, Open Approach
+00XG0ZH	1	Transfer Optic Nerve to Oculomotor Nerve, Open Approach
+00XG0ZJ	1	Transfer Optic Nerve to Trochlear Nerve, Open Approach
+00XG0ZK	1	Transfer Optic Nerve to Trigeminal Nerve, Open Approach
+00XG0ZL	1	Transfer Optic Nerve to Abducens Nerve, Open Approach
+00XG0ZM	1	Transfer Optic Nerve to Facial Nerve, Open Approach
+00XG0ZN	1	Transfer Optic Nerve to Acoustic Nerve, Open Approach
+00XG0ZP	1	Transfer Optic Nerve to Glossopharyngeal Nerve, Open Approach
+00XG0ZQ	1	Transfer Optic Nerve to Vagus Nerve, Open Approach
+00XG0ZR	1	Transfer Optic Nerve to Accessory Nerve, Open Approach
+00XG0ZS	1	Transfer Optic Nerve to Hypoglossal Nerve, Open Approach
+00XG4ZF	1	Transfer Optic Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XG4ZG	1	Transfer Optic Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XG4ZH	1	Transfer Optic Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XG4ZJ	1	Transfer Optic Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XG4ZK	1	Transfer Optic Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XG4ZL	1	Transfer Optic Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XG4ZM	1	Transfer Optic Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XG4ZN	1	Transfer Optic Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XG4ZP	1	Transfer Optic Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XG4ZQ	1	Transfer Optic Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XG4ZR	1	Transfer Optic Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XG4ZS	1	Transfer Optic Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XH0ZF	1	Transfer Oculomotor Nerve to Olfactory Nerve, Open Approach
+00XH0ZG	1	Transfer Oculomotor Nerve to Optic Nerve, Open Approach
+00XH0ZH	1	Transfer Oculomotor Nerve to Oculomotor Nerve, Open Approach
+00XH0ZJ	1	Transfer Oculomotor Nerve to Trochlear Nerve, Open Approach
+00XH0ZK	1	Transfer Oculomotor Nerve to Trigeminal Nerve, Open Approach
+00XH0ZL	1	Transfer Oculomotor Nerve to Abducens Nerve, Open Approach
+00XH0ZM	1	Transfer Oculomotor Nerve to Facial Nerve, Open Approach
+00XH0ZN	1	Transfer Oculomotor Nerve to Acoustic Nerve, Open Approach
+00XH0ZP	1	Transfer Oculomotor Nerve to Glossopharyngeal Nerve, Open Approach
+00XH0ZQ	1	Transfer Oculomotor Nerve to Vagus Nerve, Open Approach
+00XH0ZR	1	Transfer Oculomotor Nerve to Accessory Nerve, Open Approach
+00XH0ZS	1	Transfer Oculomotor Nerve to Hypoglossal Nerve, Open Approach
+00XH4ZF	1	Transfer Oculomotor Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XH4ZG	1	Transfer Oculomotor Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XH4ZH	1	Transfer Oculomotor Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XH4ZJ	1	Transfer Oculomotor Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XH4ZK	1	Transfer Oculomotor Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XH4ZL	1	Transfer Oculomotor Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XH4ZM	1	Transfer Oculomotor Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XH4ZN	1	Transfer Oculomotor Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XH4ZP	1	Transfer Oculomotor Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XH4ZQ	1	Transfer Oculomotor Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XH4ZR	1	Transfer Oculomotor Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XH4ZS	1	Transfer Oculomotor Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XJ0ZF	1	Transfer Trochlear Nerve to Olfactory Nerve, Open Approach
+00XJ0ZG	1	Transfer Trochlear Nerve to Optic Nerve, Open Approach
+00XJ0ZH	1	Transfer Trochlear Nerve to Oculomotor Nerve, Open Approach
+00XJ0ZJ	1	Transfer Trochlear Nerve to Trochlear Nerve, Open Approach
+00XJ0ZK	1	Transfer Trochlear Nerve to Trigeminal Nerve, Open Approach
+00XJ0ZL	1	Transfer Trochlear Nerve to Abducens Nerve, Open Approach
+00XJ0ZM	1	Transfer Trochlear Nerve to Facial Nerve, Open Approach
+00XJ0ZN	1	Transfer Trochlear Nerve to Acoustic Nerve, Open Approach
+00XJ0ZP	1	Transfer Trochlear Nerve to Glossopharyngeal Nerve, Open Approach
+00XJ0ZQ	1	Transfer Trochlear Nerve to Vagus Nerve, Open Approach
+00XJ0ZR	1	Transfer Trochlear Nerve to Accessory Nerve, Open Approach
+00XJ0ZS	1	Transfer Trochlear Nerve to Hypoglossal Nerve, Open Approach
+00XJ4ZF	1	Transfer Trochlear Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XJ4ZG	1	Transfer Trochlear Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XJ4ZH	1	Transfer Trochlear Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XJ4ZJ	1	Transfer Trochlear Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XJ4ZK	1	Transfer Trochlear Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XJ4ZL	1	Transfer Trochlear Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XJ4ZM	1	Transfer Trochlear Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XJ4ZN	1	Transfer Trochlear Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XJ4ZP	1	Transfer Trochlear Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XJ4ZQ	1	Transfer Trochlear Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XJ4ZR	1	Transfer Trochlear Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XJ4ZS	1	Transfer Trochlear Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XK0ZF	1	Transfer Trigeminal Nerve to Olfactory Nerve, Open Approach
+00XK0ZG	1	Transfer Trigeminal Nerve to Optic Nerve, Open Approach
+00XK0ZH	1	Transfer Trigeminal Nerve to Oculomotor Nerve, Open Approach
+00XK0ZJ	1	Transfer Trigeminal Nerve to Trochlear Nerve, Open Approach
+00XK0ZK	1	Transfer Trigeminal Nerve to Trigeminal Nerve, Open Approach
+00XK0ZL	1	Transfer Trigeminal Nerve to Abducens Nerve, Open Approach
+00XK0ZM	1	Transfer Trigeminal Nerve to Facial Nerve, Open Approach
+00XK0ZN	1	Transfer Trigeminal Nerve to Acoustic Nerve, Open Approach
+00XK0ZP	1	Transfer Trigeminal Nerve to Glossopharyngeal Nerve, Open Approach
+00XK0ZQ	1	Transfer Trigeminal Nerve to Vagus Nerve, Open Approach
+00XK0ZR	1	Transfer Trigeminal Nerve to Accessory Nerve, Open Approach
+00XK0ZS	1	Transfer Trigeminal Nerve to Hypoglossal Nerve, Open Approach
+00XK4ZF	1	Transfer Trigeminal Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XK4ZG	1	Transfer Trigeminal Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XK4ZH	1	Transfer Trigeminal Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XK4ZJ	1	Transfer Trigeminal Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XK4ZK	1	Transfer Trigeminal Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XK4ZL	1	Transfer Trigeminal Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XK4ZM	1	Transfer Trigeminal Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XK4ZN	1	Transfer Trigeminal Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XK4ZP	1	Transfer Trigeminal Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XK4ZQ	1	Transfer Trigeminal Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XK4ZR	1	Transfer Trigeminal Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XK4ZS	1	Transfer Trigeminal Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XL0ZF	1	Transfer Abducens Nerve to Olfactory Nerve, Open Approach
+00XL0ZG	1	Transfer Abducens Nerve to Optic Nerve, Open Approach
+00XL0ZH	1	Transfer Abducens Nerve to Oculomotor Nerve, Open Approach
+00XL0ZJ	1	Transfer Abducens Nerve to Trochlear Nerve, Open Approach
+00XL0ZK	1	Transfer Abducens Nerve to Trigeminal Nerve, Open Approach
+00XL0ZL	1	Transfer Abducens Nerve to Abducens Nerve, Open Approach
+00XL0ZM	1	Transfer Abducens Nerve to Facial Nerve, Open Approach
+00XL0ZN	1	Transfer Abducens Nerve to Acoustic Nerve, Open Approach
+00XL0ZP	1	Transfer Abducens Nerve to Glossopharyngeal Nerve, Open Approach
+00XL0ZQ	1	Transfer Abducens Nerve to Vagus Nerve, Open Approach
+00XL0ZR	1	Transfer Abducens Nerve to Accessory Nerve, Open Approach
+00XL0ZS	1	Transfer Abducens Nerve to Hypoglossal Nerve, Open Approach
+00XL4ZF	1	Transfer Abducens Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XL4ZG	1	Transfer Abducens Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XL4ZH	1	Transfer Abducens Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XL4ZJ	1	Transfer Abducens Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XL4ZK	1	Transfer Abducens Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XL4ZL	1	Transfer Abducens Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XL4ZM	1	Transfer Abducens Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XL4ZN	1	Transfer Abducens Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XL4ZP	1	Transfer Abducens Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XL4ZQ	1	Transfer Abducens Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XL4ZR	1	Transfer Abducens Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XL4ZS	1	Transfer Abducens Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XM0ZF	1	Transfer Facial Nerve to Olfactory Nerve, Open Approach
+00XM0ZG	1	Transfer Facial Nerve to Optic Nerve, Open Approach
+00XM0ZH	1	Transfer Facial Nerve to Oculomotor Nerve, Open Approach
+00XM0ZJ	1	Transfer Facial Nerve to Trochlear Nerve, Open Approach
+00XM0ZK	1	Transfer Facial Nerve to Trigeminal Nerve, Open Approach
+00XM0ZL	1	Transfer Facial Nerve to Abducens Nerve, Open Approach
+00XM0ZM	1	Transfer Facial Nerve to Facial Nerve, Open Approach
+00XM0ZN	1	Transfer Facial Nerve to Acoustic Nerve, Open Approach
+00XM0ZP	1	Transfer Facial Nerve to Glossopharyngeal Nerve, Open Approach
+00XM0ZQ	1	Transfer Facial Nerve to Vagus Nerve, Open Approach
+00XM0ZR	1	Transfer Facial Nerve to Accessory Nerve, Open Approach
+00XM0ZS	1	Transfer Facial Nerve to Hypoglossal Nerve, Open Approach
+00XM4ZF	1	Transfer Facial Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XM4ZG	1	Transfer Facial Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XM4ZH	1	Transfer Facial Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XM4ZJ	1	Transfer Facial Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XM4ZK	1	Transfer Facial Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XM4ZL	1	Transfer Facial Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XM4ZM	1	Transfer Facial Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XM4ZN	1	Transfer Facial Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XM4ZP	1	Transfer Facial Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XM4ZQ	1	Transfer Facial Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XM4ZR	1	Transfer Facial Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XM4ZS	1	Transfer Facial Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XN0ZF	1	Transfer Acoustic Nerve to Olfactory Nerve, Open Approach
+00XN0ZG	1	Transfer Acoustic Nerve to Optic Nerve, Open Approach
+00XN0ZH	1	Transfer Acoustic Nerve to Oculomotor Nerve, Open Approach
+00XN0ZJ	1	Transfer Acoustic Nerve to Trochlear Nerve, Open Approach
+00XN0ZK	1	Transfer Acoustic Nerve to Trigeminal Nerve, Open Approach
+00XN0ZL	1	Transfer Acoustic Nerve to Abducens Nerve, Open Approach
+00XN0ZM	1	Transfer Acoustic Nerve to Facial Nerve, Open Approach
+00XN0ZN	1	Transfer Acoustic Nerve to Acoustic Nerve, Open Approach
+00XN0ZP	1	Transfer Acoustic Nerve to Glossopharyngeal Nerve, Open Approach
+00XN0ZQ	1	Transfer Acoustic Nerve to Vagus Nerve, Open Approach
+00XN0ZR	1	Transfer Acoustic Nerve to Accessory Nerve, Open Approach
+00XN0ZS	1	Transfer Acoustic Nerve to Hypoglossal Nerve, Open Approach
+00XN4ZF	1	Transfer Acoustic Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XN4ZG	1	Transfer Acoustic Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XN4ZH	1	Transfer Acoustic Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XN4ZJ	1	Transfer Acoustic Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XN4ZK	1	Transfer Acoustic Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XN4ZL	1	Transfer Acoustic Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XN4ZM	1	Transfer Acoustic Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XN4ZN	1	Transfer Acoustic Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XN4ZP	1	Transfer Acoustic Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XN4ZQ	1	Transfer Acoustic Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XN4ZR	1	Transfer Acoustic Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XN4ZS	1	Transfer Acoustic Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XP0ZF	1	Transfer Glossopharyngeal Nerve to Olfactory Nerve, Open Approach
+00XP0ZG	1	Transfer Glossopharyngeal Nerve to Optic Nerve, Open Approach
+00XP0ZH	1	Transfer Glossopharyngeal Nerve to Oculomotor Nerve, Open Approach
+00XP0ZJ	1	Transfer Glossopharyngeal Nerve to Trochlear Nerve, Open Approach
+00XP0ZK	1	Transfer Glossopharyngeal Nerve to Trigeminal Nerve, Open Approach
+00XP0ZL	1	Transfer Glossopharyngeal Nerve to Abducens Nerve, Open Approach
+00XP0ZM	1	Transfer Glossopharyngeal Nerve to Facial Nerve, Open Approach
+00XP0ZN	1	Transfer Glossopharyngeal Nerve to Acoustic Nerve, Open Approach
+00XP0ZP	1	Transfer Glossopharyngeal Nerve to Glossopharyngeal Nerve, Open Approach
+00XP0ZQ	1	Transfer Glossopharyngeal Nerve to Vagus Nerve, Open Approach
+00XP0ZR	1	Transfer Glossopharyngeal Nerve to Accessory Nerve, Open Approach
+00XP0ZS	1	Transfer Glossopharyngeal Nerve to Hypoglossal Nerve, Open Approach
+00XP4ZF	1	Transfer Glossopharyngeal Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XP4ZG	1	Transfer Glossopharyngeal Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XP4ZH	1	Transfer Glossopharyngeal Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XP4ZJ	1	Transfer Glossopharyngeal Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XP4ZK	1	Transfer Glossopharyngeal Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XP4ZL	1	Transfer Glossopharyngeal Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XP4ZM	1	Transfer Glossopharyngeal Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XP4ZN	1	Transfer Glossopharyngeal Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XP4ZP	1	Transfer Glossopharyngeal Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XP4ZQ	1	Transfer Glossopharyngeal Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XP4ZR	1	Transfer Glossopharyngeal Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XP4ZS	1	Transfer Glossopharyngeal Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XQ0ZF	1	Transfer Vagus Nerve to Olfactory Nerve, Open Approach
+00XQ0ZG	1	Transfer Vagus Nerve to Optic Nerve, Open Approach
+00XQ0ZH	1	Transfer Vagus Nerve to Oculomotor Nerve, Open Approach
+00XQ0ZJ	1	Transfer Vagus Nerve to Trochlear Nerve, Open Approach
+00XQ0ZK	1	Transfer Vagus Nerve to Trigeminal Nerve, Open Approach
+00XQ0ZL	1	Transfer Vagus Nerve to Abducens Nerve, Open Approach
+00XQ0ZM	1	Transfer Vagus Nerve to Facial Nerve, Open Approach
+00XQ0ZN	1	Transfer Vagus Nerve to Acoustic Nerve, Open Approach
+00XQ0ZP	1	Transfer Vagus Nerve to Glossopharyngeal Nerve, Open Approach
+00XQ0ZQ	1	Transfer Vagus Nerve to Vagus Nerve, Open Approach
+00XQ0ZR	1	Transfer Vagus Nerve to Accessory Nerve, Open Approach
+00XQ0ZS	1	Transfer Vagus Nerve to Hypoglossal Nerve, Open Approach
+00XQ4ZF	1	Transfer Vagus Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XQ4ZG	1	Transfer Vagus Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XQ4ZH	1	Transfer Vagus Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XQ4ZJ	1	Transfer Vagus Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XQ4ZK	1	Transfer Vagus Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XQ4ZL	1	Transfer Vagus Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XQ4ZM	1	Transfer Vagus Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XQ4ZN	1	Transfer Vagus Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XQ4ZP	1	Transfer Vagus Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XQ4ZQ	1	Transfer Vagus Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XQ4ZR	1	Transfer Vagus Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XQ4ZS	1	Transfer Vagus Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XR0ZF	1	Transfer Accessory Nerve to Olfactory Nerve, Open Approach
+00XR0ZG	1	Transfer Accessory Nerve to Optic Nerve, Open Approach
+00XR0ZH	1	Transfer Accessory Nerve to Oculomotor Nerve, Open Approach
+00XR0ZJ	1	Transfer Accessory Nerve to Trochlear Nerve, Open Approach
+00XR0ZK	1	Transfer Accessory Nerve to Trigeminal Nerve, Open Approach
+00XR0ZL	1	Transfer Accessory Nerve to Abducens Nerve, Open Approach
+00XR0ZM	1	Transfer Accessory Nerve to Facial Nerve, Open Approach
+00XR0ZN	1	Transfer Accessory Nerve to Acoustic Nerve, Open Approach
+00XR0ZP	1	Transfer Accessory Nerve to Glossopharyngeal Nerve, Open Approach
+00XR0ZQ	1	Transfer Accessory Nerve to Vagus Nerve, Open Approach
+00XR0ZR	1	Transfer Accessory Nerve to Accessory Nerve, Open Approach
+00XR0ZS	1	Transfer Accessory Nerve to Hypoglossal Nerve, Open Approach
+00XR4ZF	1	Transfer Accessory Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XR4ZG	1	Transfer Accessory Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XR4ZH	1	Transfer Accessory Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XR4ZJ	1	Transfer Accessory Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XR4ZK	1	Transfer Accessory Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XR4ZL	1	Transfer Accessory Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XR4ZM	1	Transfer Accessory Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XR4ZN	1	Transfer Accessory Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XR4ZP	1	Transfer Accessory Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XR4ZQ	1	Transfer Accessory Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XR4ZR	1	Transfer Accessory Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XR4ZS	1	Transfer Accessory Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
+00XS0ZF	1	Transfer Hypoglossal Nerve to Olfactory Nerve, Open Approach
+00XS0ZG	1	Transfer Hypoglossal Nerve to Optic Nerve, Open Approach
+00XS0ZH	1	Transfer Hypoglossal Nerve to Oculomotor Nerve, Open Approach
+00XS0ZJ	1	Transfer Hypoglossal Nerve to Trochlear Nerve, Open Approach
+00XS0ZK	1	Transfer Hypoglossal Nerve to Trigeminal Nerve, Open Approach
+00XS0ZL	1	Transfer Hypoglossal Nerve to Abducens Nerve, Open Approach
+00XS0ZM	1	Transfer Hypoglossal Nerve to Facial Nerve, Open Approach
+00XS0ZN	1	Transfer Hypoglossal Nerve to Acoustic Nerve, Open Approach
+00XS0ZP	1	Transfer Hypoglossal Nerve to Glossopharyngeal Nerve, Open Approach
+00XS0ZQ	1	Transfer Hypoglossal Nerve to Vagus Nerve, Open Approach
+00XS0ZR	1	Transfer Hypoglossal Nerve to Accessory Nerve, Open Approach
+00XS0ZS	1	Transfer Hypoglossal Nerve to Hypoglossal Nerve, Open Approach
+00XS4ZF	1	Transfer Hypoglossal Nerve to Olfactory Nerve, Percutaneous Endoscopic Approach
+00XS4ZG	1	Transfer Hypoglossal Nerve to Optic Nerve, Percutaneous Endoscopic Approach
+00XS4ZH	1	Transfer Hypoglossal Nerve to Oculomotor Nerve, Percutaneous Endoscopic Approach
+00XS4ZJ	1	Transfer Hypoglossal Nerve to Trochlear Nerve, Percutaneous Endoscopic Approach
+00XS4ZK	1	Transfer Hypoglossal Nerve to Trigeminal Nerve, Percutaneous Endoscopic Approach
+00XS4ZL	1	Transfer Hypoglossal Nerve to Abducens Nerve, Percutaneous Endoscopic Approach
+00XS4ZM	1	Transfer Hypoglossal Nerve to Facial Nerve, Percutaneous Endoscopic Approach
+00XS4ZN	1	Transfer Hypoglossal Nerve to Acoustic Nerve, Percutaneous Endoscopic Approach
+00XS4ZP	1	Transfer Hypoglossal Nerve to Glossopharyngeal Nerve, Percutaneous Endoscopic Approach
+00XS4ZQ	1	Transfer Hypoglossal Nerve to Vagus Nerve, Percutaneous Endoscopic Approach
+00XS4ZR	1	Transfer Hypoglossal Nerve to Accessory Nerve, Percutaneous Endoscopic Approach
+00XS4ZS	1	Transfer Hypoglossal Nerve to Hypoglossal Nerve, Percutaneous Endoscopic Approach
