@@ -1,0 +1,87 @@
+---
+// Map with a year slider, two states to compare and a trend line. One per page. Drawn at build time; /js/data/state-compare.js
+// turns on the controls. The first measure colors the map. A null is a year without data.
+import outlines from '../data/us-states-map.json';
+import raw from '../data/federal-spending.json';
+import { smallStates } from '../data/spending';
+import { u } from '../lib/url';
+
+type Series = (number | null)[];
+interface Props {
+  label: string; title: string; mapLabel: string; periods: string[];
+  us: Series[]; states: Record<string, Series[]>;                                // [measure][period]
+  measures: { name: string; unit: '%' | 'people' }[];
+  cuts: number[]; bands: string[]; start: [string, string]; top: number; grid: number[];
+  trend: string; mark?: { at: string; text: string };                            // a dashed line on the trend, before that period
+}
+const { label, title, mapLabel, periods, us, states, measures, cuts, bands, start, top, grid, trend, mark } = Astro.props;
+const names: Record<string, string> = Object.fromEntries(raw.medicaid.states.map((r) => [r[0], r[1]]));
+const codes = Object.keys(states).sort((a, b) => names[a].localeCompare(names[b]));
+const shapes = outlines as Record<string, { x: number; y: number; d: string }>;
+const end = periods.length - 1;
+const band = (v: number) => cuts.filter((c) => v >= c).length;
+const show = (v: number | null, unit: string) => v === null ? 'n/a' : unit === '%' ? `${v.toFixed(1)}%` : v >= 1e6 ? `${(v / 1e6).toFixed(2)}M` : `${Math.round(v / 1000).toLocaleString('en-US')}K`;
+const width = (m: number, i: number) => {
+  const pair = start.map((c) => states[c][m][end] ?? 0);
+  return `${(100 * pair[i] / Math.max(...pair, 0.1)).toFixed(1)}%`;
+};
+const X = (i: number) => +(100 * i / end).toFixed(2);
+const line = (s: Series) => s.reduce((d, v, i) => v === null ? d : `${d}${d && s[i - 1] !== null ? 'L' : 'M'}${X(i)},${(100 - 100 * v / top).toFixed(2)}`, '');
+const data = { periods, us, measures, cuts, top, states: Object.fromEntries(codes.map((c) => [c, { n: names[c], x: shapes[c].x, y: shapes[c].y, v: states[c] }])) };
+const cut = mark ? periods.indexOf(mark.at) : -1;
+---
+<div class="data-one">
+  <article class="dchart mcaid" id="sc" aria-labelledby="sc-h">
+    <div class="dc-head"><div><div class="dc-name">{label}</div><h2 id="sc-h">{title}</h2></div></div>
+    <div class="map-grid">
+      <div>
+        <p class="sc-map-t"><b>{mapLabel}, <span id="sc-y">{periods[end]}</span></b><span>U.S.: <span id="sc-us">{show(us[0][end], '%')}</span></span></p>
+        <div class="map-box">
+          <svg viewBox="0 0 975 610" role="img" aria-label={`Map of the United States: ${mapLabel}. The data table below lists every state.`}>
+            <g class="st">{codes.map((c) => <path id={`st-${c}`} data-st={c} class={`b${band(states[c][0][end]!)}`} d={shapes[c].d} />)}</g>
+            <g class="rings"><path id="ring-b" class="ring-b" d={shapes[start[1]].d} /><path id="ring-a" class="ring-a" d={shapes[start[0]].d} /></g>
+          </svg>
+          <div class="map-tip" hidden><b></b><span></span></div>
+        </div>
+        <ul class="scale" aria-label="Color scale">{bands.map((t, i) => <li><i class={`b${i}`}></i>{t}</li>)}</ul>
+        <div class="slide sc-slide" hidden><label for="sc-year">Slide to pick a year</label><input id="sc-year" type="range" min="0" max={end} step="1" value={end} autocomplete="off" /></div>
+        <div class="small-st" hidden><span>Small on the map:</span>{smallStates.map((c) => <button type="button" data-st={c} class={`b${band(states[c][0][end]!)}`} aria-label={`Compare ${names[c]}`}>{c}</button>)}</div>
+      </div>
+      <div>
+        <p class="pick-hint" hidden>Pick two states here, or click them on the map.</p>
+        <div class="cmp-pick" hidden>{start.map((own, i) => (
+          <div><label for={`pick-${'ab'[i]}`}><i class={`k${'ab'[i]}`}></i>{['First state', 'Second state'][i]}</label>
+            <select id={`pick-${'ab'[i]}`} autocomplete="off">{codes.map((c) => <option value={c} selected={c === own}>{names[c]}</option>)}</select></div>
+        ))}</div>
+        <div class="cmp-two sc-cmp" aria-live="polite">{measures.map((m, k) => (
+          <div data-cmp={k}><h3>{m.name}<span>U.S. <b>{show(us[k][end], m.unit)}</b></span></h3>
+            {start.map((c, i) => <div class="r"><em>{c}</em><span class={`k${'ab'[i]}`} style={`width:${width(k, i)}`}></span><b>{show(states[c][k][end], m.unit)}</b></div>)}</div>
+        ))}</div>
+      </div>
+    </div>
+    <h3 class="sc-trend-t">{trend}</h3>
+    <ul class="sc-key"><li><i class="ka"></i><span id="key-a">{names[start[0]]}</span></li><li><i class="kb"></i><span id="key-b">{names[start[1]]}</span></li><li><i class="ku"></i>United States</li></ul>
+    <div class="sc-trend" aria-hidden="true">
+      {grid.map((g) => <div class="gl" style={`bottom:${100 * g / top}%`}><span>{g}%</span></div>)}
+      <svg viewBox="0 0 100 100" preserveAspectRatio="none">
+        <path id="tr-u" class="u" d={line(us[0])} /><path id="tr-b" class="b" d={line(states[start[1]][0])} /><path id="tr-a" class="a" d={line(states[start[0]][0])} />
+      </svg>
+      <div class="now" id="sc-now" style="left:100%"></div>
+      {mark && <div class="brk" style={`left:${X(cut - 0.5)}%`}><span>{mark.text}</span></div>}
+    </div>
+    <div class="xax sc-x" aria-hidden="true">{periods.map((p, i) => (i % 3 === 0 && i < end - 2 || i === end) && <span style={`left:${X(i)}%`}>{p.slice(-4)}</span>)}</div>
+    <div class="dsrc"><slot name="source" /></div>
+    <details class="dtab">
+      <summary>Show the data table</summary>
+      <div class="tw" tabindex="0" role="region" aria-label={`${mapLabel} and more, ${periods[end]}`}><table>
+        <thead><tr><th scope="col">{periods[end]}</th>{measures.map((m) => <th scope="col">{m.name}</th>)}</tr></thead>
+        <tbody>
+          <tr><th scope="row">United States</th>{measures.map((m, k) => <td>{show(us[k][end], m.unit)}</td>)}</tr>
+          {codes.map((c) => <tr><th scope="row">{names[c]}</th>{measures.map((m, k) => <td>{show(states[c][k][end], m.unit)}</td>)}</tr>)}
+        </tbody>
+      </table></div>
+    </details>
+  </article>
+  <script is:inline type="application/json" id="sc-data" set:html={JSON.stringify(data).replace(/</g, '\\u003c')} />
+  <script is:inline src={u('/js/data/state-compare.js')} defer></script>
+</div>

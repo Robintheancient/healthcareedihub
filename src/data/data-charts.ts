@@ -1,6 +1,6 @@
 // Interactive data pages, in the order they are listed. `path` pages use layouts/DataPage.astro.
 export interface DataChart {
-  path: string; name: string; blurb: string; years: string; source: string; thumb: 'dollar' | 'stack' | 'denials' | 'bars' | 'map';
+  path: string; name: string; blurb: string; years: string; source: string; thumb: 'dollar' | 'stack' | 'denials' | 'bars' | 'map' | 'causes' | 'lines' | 'cover' | 'drugs' | 'deaths';
   tag: string;          // browser title, 41 characters at most
   description: string;  // search description, 160 at most
   lede: string; updated: string;
@@ -40,5 +40,40 @@ export const dataCharts: DataChart[] = [
     description: 'Interactive map of Medicaid spending by state for fiscal year 2025: total, per resident and federal share. Compare any two states. Official CMS data.',
     lede: 'Click a state on the map, or pick two states to compare.',
     name: 'Medicaid spending by state', blurb: 'Click a state on the map and compare two states on total, per resident and federal share.',
+  },
+  {
+    path: '/research/data/improper-medicare-payments/', thumb: 'causes', source: 'CMS', years: '2016 to 2026', updated: 'December 1, 2026',
+    name: 'Improper Medicare payments', tag: 'Improper Medicare Payments by Year',
+    blurb: 'Switch years to see how much of Original Medicare’s spending didn’t meet the rules, and why.',
+    description: 'Interactive chart: improper Medicare payment rate and causes by year, 2016 to 2026, plus the settings with the most errors. Official CMS data.',
+    lede: 'Slide through the years to see the improper payment rate and what caused it.',
+  },
+  {
+    path: '/research/data/medicare-advantage-by-state/', thumb: 'lines', source: 'CMS', years: '2013 to 2026', updated: 'November 24, 2026',
+    name: 'Medicare Advantage vs. Original Medicare', tag: 'Medicare Advantage Enrollment by State',
+    blurb: 'Compare how many people chose a private plan in any two states, year by year.',
+    description: 'Interactive map: Medicare Advantage vs. Original Medicare enrollment by state, 2013 to 2026. Compare any two states and see the trend. CMS data.',
+    lede: 'Slide through the years on the map, or pick two states to compare their enrollment.',
+  },
+  {
+    path: '/research/data/health-insurance-coverage-by-state/', thumb: 'cover', source: 'Census Bureau', years: '2008 to 2025', updated: 'October 29, 2026',
+    name: 'How Americans are insured', tag: 'Uninsured Rate and Coverage by State',
+    blurb: 'Compare states on the uninsured rate, employer plans, Medicaid, Medicare and more.',
+    description: 'Interactive map: uninsured rate and health insurance coverage by state, 2008 to 2025. Compare employer plans, Medicaid and Medicare. Census data.',
+    lede: 'See the uninsured rate for every state, and compare any two on the type of coverage people have.',
+  },
+  {
+    path: '/research/data/highest-cost-medicare-drugs/', thumb: 'drugs', source: 'CMS', years: '2020 to 2024', updated: 'June 25, 2026',
+    name: 'Highest-cost Medicare drugs', tag: 'Highest-Cost Medicare Drugs, 2020–2024',
+    blurb: 'Sort the top drugs by total cost or by cost per patient, in Part D and Part B.',
+    description: 'Interactive ranking: the highest-cost Medicare drugs by total spending or cost per patient, Part D and Part B, 2020 to 2024. Official CMS data.',
+    lede: 'Sort by total cost or cost per patient. Switch between pharmacy drugs and drugs given in a doctor’s office.',
+  },
+  {
+    path: '/research/data/leading-causes-of-death/', thumb: 'deaths', source: 'CDC', years: '2011 to 2024', updated: 'September 29, 2026',
+    name: 'Leading causes of death', tag: 'Leading Causes of Death by Year',
+    blurb: 'Slide through the years to see the top ten change, including COVID-19’s rise and fall.',
+    description: 'Interactive chart: the ten leading causes of death in the United States each year, 2011 to 2024, by number of deaths and death rate. CDC data.',
+    lede: 'Slide through the years to see the top ten causes change, and pick one to see its trend.',
   },
 ];
