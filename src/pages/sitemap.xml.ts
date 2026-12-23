@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { execFileSync } from 'node:child_process';
 import { readFileSync } from 'node:fs';
 import companions from '../data/companions.json';
+import { transactions } from '../data/transactions';
 
 // Every static .astro page except 404 and the noindex pages (email thank-yous, sign-in, account) becomes a sitemap entry automatically;
 // dynamic routes ([param].astro) are added from their data source.
@@ -28,6 +29,8 @@ const entries: { path: string; mod: string }[] = files
 const chSrc = 'src/pages/b/1/[ch].astro';
 const chMod = lastmod([chSrc, ...dataImports(chSrc), 'src/data/companion-overrides.json']);
 entries.push(...companions.map((c) => ({ path: `/b/1/${c.ch}/`, mod: chMod })));
+const txMod = lastmod(['src/pages/transactions/[tx].astro', 'src/data/transactions.ts']);
+entries.push(...transactions.map((t) => ({ path: `/transactions/${t.slug}/`, mod: txMod })));
 entries.sort((a, b) => a.path.localeCompare(b.path));
 
 export const GET: APIRoute = ({ site }) => {
