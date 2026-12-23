@@ -352,6 +352,8 @@ ol.comp-list .num { flex: none; width: 32px; height: 32px; border-radius: 50%; b
 .hero-copy h1 span { color: var(--a-dark); }
 .hero-copy p { font-size: 19.5px; color: #d4dfea; margin: 0 0 18px; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 0; }
+.hero-copy p.hero-more { font-size: 16px; margin: 10px 0 0; }
+.hero-copy p.hero-more a { color: #fff; display: inline-block; padding: 6px 0; }
 /* Medium screens (768-1179px): the art stays behind the text, as on wide screens. It is shifted right by its
    empty filler strip (100/1300 = 7.7%) so the 835 box meets the edge, and a left shade keeps the text readable. */
 @media (min-width: 768px) and (max-width: 1179px) {
