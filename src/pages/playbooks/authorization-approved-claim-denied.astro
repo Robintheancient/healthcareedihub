@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
 import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
@@ -54,6 +55,8 @@ const steps = [
       <li>Put the approval number on the claim.</li>
       <li>Read a denial's reason before choosing a route: a decision problem needs an appeal, not a corrected claim.</li>
     </ul>
+
+    <HandoffNote symptom="Authorization approved, claim denied" evidence="approval, claim, 835 reason codes" confirm="the claim is paid, or the denial is confirmed with a reason" />
 
     <div class="notice">"An approval covers only the provider named on it" is the fictional Lone Peak's rule. Real plans differ; check the plan's authorization policy. Related: <a href={u('/playbooks/active-271-claim-denied/')}>eligibility said active, but the claim denied</a>. For how often denied requests are overturned, see our <a href={u('/research/medicare-advantage-prior-authorization-paradox/')}>Medicare Advantage prior authorization article</a>.</div>
   </article>

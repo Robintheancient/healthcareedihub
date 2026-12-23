@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
 import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
@@ -63,6 +64,8 @@ const steps = [
       <li>Count rejections by reason. The same reason every day points to a registration problem, not a billing one.</li>
       <li>Resend only the rejected claims, never the whole file, to avoid duplicates.</li>
     </ul>
+
+    <HandoffNote symptom="Claim rejected on the 277CA, member not found" evidence="clearinghouse report, 999, 277CA, member card" confirm="the new claim is accepted on a 277CA" />
 
     <div class="notice">Rejection wording and routes vary by payer and clearinghouse; check the companion guide. Related: <a href={u('/playbooks/999-accepted-member-not-loaded/')}>999 accepted, member not loaded</a> · <a href={u('/book/prologue/')}>Prologue</a></div>
   </article>

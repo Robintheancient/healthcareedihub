@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import PlaybookHead from '../../components/PlaybookHead.astro';
 import Triage from '../../components/Triage.astro';
+import HandoffNote from '../../components/HandoffNote.astro';
 import PlaybookJump from '../../components/PlaybookJump.astro';
 import StackTable from '../../components/StackTable.astro';
 import Term from '../../components/Term.astro';
@@ -51,6 +52,8 @@ const steps = [
       <li>Route every paid claim inside a backdated gap to review; never recover automatically.</li>
       <li>Always link a recovery to the original claim so the provider can post it.</li>
     </ul>
+
+    <HandoffNote symptom="Coverage ended retroactively after claims were paid" evidence="end date and who authorized it, paid claims, notice rules" confirm="each affected payment is recovered or kept, with the reason recorded" />
 
     <div class="notice warn">Retroactive cancellation of coverage is restricted by federal and state rules, and overpayment recovery from providers is governed by contracts and state law. This page is general education, not legal advice. Related: <a href={u('/playbooks/835-received-deposit-unmatched/')}>835 received, deposit doesn't match</a></div>
   </article>
