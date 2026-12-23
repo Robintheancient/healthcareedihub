@@ -1,6 +1,5 @@
 ---
-// Medicare by year (home page and its own page) and Medicaid by state (its own page), one per page.
-// `home` wraps the Medicare chart in the home page band.
+// Medicare by year and Medicaid by state: both on the home page, one each (`only`) on their pages under /research/data/.
 // Everything is drawn here at build time, so the charts and
 // tables show without JavaScript; /js/spending-charts.js then switches on the controls (hidden until it runs).
 import '../styles/spending-charts.css';
@@ -8,8 +7,9 @@ import { band, measures, medicare, rank, smallStates, states, us } from '../data
 import { dataCharts } from '../data/data-charts';
 import { u } from '../lib/url';
 
-interface Props { only: 'medicare' | 'medicaid'; home?: boolean }
-const { only, home = false } = Astro.props;
+interface Props { only?: 'medicare' | 'medicaid' }
+const { only } = Astro.props;
+const home = !only;
 const H = home ? 'h3' : 'h2';
 const Wrap = home ? 'section' : 'div';
 
@@ -25,13 +25,13 @@ const ranks = (i: number) => `${start[0].name} ranks ${rank(start[0].code, i)} o
 const notes = [ranks(0), others[0] + ranks(1), others[1]];
 const width = (v: number, i: number) => `${(100 * v / (i === 2 ? 100 : Math.max(start[0].values[i], start[1].values[i]))).toFixed(1)}%`;
 
-// What the script needs, from the same source as the markup. The Medicare chart doesn't need the states.
+// What the script needs, from the same source as the markup. The Medicare page doesn't need the states.
 const data = {
   first: medicare.first,
   views: medicare.views,
   us: others,
   measures: measures.map(({ title }) => ({ title })),
-  states: Object.fromEntries((only === 'medicaid' ? states : []).map((s) => [s.code, {
+  states: Object.fromEntries((only === 'medicare' ? [] : states).map((s) => [s.code, {
     name: s.name, x: s.x, y: s.y,
     v: s.values.map((v) => +v.toFixed(3)), t: s.values.map((v, i) => measures[i].show(v)), b: s.values.map(band), r: s.values.map((_, i) => rank(s.code, i)),
   }])),
@@ -42,7 +42,7 @@ const data = {
     {home && <h2 id="data-h">U.S. healthcare by the numbers</h2>}
     {home && <p>Official federal figures you can explore. <a href={u('/research/data/')}>See all {dataCharts.length} interactive charts</a></p>}
 
-    {only === 'medicare' && (
+    {only !== 'medicaid' && (
       <article class="dchart mcare" id="mcare" aria-labelledby="mcare-h">
         <div class="dc-head">
           <div><div class="dc-name">Medicare spending by year, {medicare.first} to {medicare.last}</div><H id="mcare-h">{view.title}</H></div>
@@ -82,7 +82,7 @@ const data = {
       </article>
     )}
 
-    {only === 'medicaid' && (
+    {only !== 'medicare' && (
       <article class="dchart mcaid" id="mcaid" aria-labelledby="mcaid-h">
         <div class="dc-head">
           <div><div class="dc-name">Medicaid spending by state, fiscal year 2025</div><H id="mcaid-h">{measures[0].title}</H></div>
