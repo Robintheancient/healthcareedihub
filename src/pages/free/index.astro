@@ -25,7 +25,7 @@ const start = [
   <div class="page wide">
     <div class="kicker">Free · no sign-up needed</div>
     <h1>Learn</h1>
-    <p class="lede">Everything here is free, with no sign-in. Read about each transaction, look up a term, watch a short video, test yourself with the quiz, or jump to a playbook when you have a problem in front of you. Looking for the code lookup or the EDI file checker? They are under <a href={u('/tools/')}>Tools</a>.</p>
+    <p class="lede">Choose a goal or pick a transaction. Everything here is free. EDI (electronic data interchange) is how health plans, providers and employers send each other standard files, such as claims and payments. To check a file or look up a code, go to <a href={u('/tools/')}>Tools</a>.</p>
     <h2 id="start">Where do I start?</h2>
     <ul class="start-row">
       {start.map((s) => <li><h3>{s.who}</h3><ol>{s.steps.map(([text, href]) => <li><a href={u(href)}>{text}</a></li>)}</ol></li>)}
