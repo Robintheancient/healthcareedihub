@@ -1,0 +1,71 @@
+---
+import DataPage from '../../../layouts/DataPage.astro';
+import raw from '../../../data/improper-payments.json';
+import { u } from '../../../lib/url';
+
+const RATES = 'https://www.cms.gov/data-research/monitoring-programs/improper-payment-measurement-programs/comprehensive-error-rate-testing-cert/improper-payment-rates-and-additional-data';
+const REPORT = 'https://www.cms.gov/data-research/monitoring-programs/improper-payment-measurement-programs/comprehensive-error-rate-testing-cert/cert-reports/2026-medicare-fee-service-supplemental-improper-payment-data';
+const causes = [   // drawn bottom up, in this order
+  { name: 'Records were incomplete', color: '#22659c', about: 'The provider sent records, but they didn’t support the payment. A missing signature or order is a common example.' },
+  { name: 'No records were sent', color: '#b45a24', about: 'The provider didn’t answer the request for records, or said it had none.' },
+  { name: 'Not medically necessary', color: '#00897b', about: 'The records didn’t show that the service met Medicare’s coverage rules.' },
+  { name: 'Coded incorrectly', color: '#b8862b', about: 'The records supported a different code from the one billed.' },
+  { name: 'Other', color: '#8494a6', about: 'Anything else, such as a duplicate payment or a service that isn’t covered.' },
+];
+const pick = [1, 0, 2, 3, 4];   // the data file follows the CMS table order
+const rows = raw.years.map((r) => ({ year: r[0], paid: r[1], rate: r[2], amount: r[3], parts: pick.map((i) => r[4 + i]) }));
+const end = rows.length - 1, now = rows[end], prev = rows[end - 1], first = rows[0];
+const top = 12;
+const paper = 100 * (raw.causes2026[0] + raw.causes2026[1]) / raw.total2026;
+const big = Math.max(...now.parts);
+const data = { rows };
+---
+<DataPage path="/research/data/improper-medicare-payments/" citation={[RATES, REPORT]} stats={[
+  [`${now.rate.toFixed(2)}%`, `of Original Medicare payments were improper in ${now.year}`],
+  [`$${now.amount.toFixed(1)} billion`, `out of $${now.paid.toFixed(0)} billion paid`],
+  [`${paper.toFixed(0)}%`, 'of that was missing or incomplete records'],
+  [`${first.rate.toFixed(0)}%`, `was the rate in ${first.year}`],
+]}>
+  <p class="data-note"><b>Improper doesn’t mean fraud.</b> It means a payment didn’t meet Medicare’s rules, or the records didn’t prove that it did. CMS says this estimate isn’t a fraud rate. Underpayments count too.</p>
+  <article class="dchart" id="imp" aria-labelledby="imp-h">
+    <div class="dc-head"><div><div class="dc-name">Improper payments in Original Medicare, by cause, {first.year} to {now.year}</div><h2 id="imp-h">The improper payment rate rose to {now.rate.toFixed(2)}% in {now.year}, but it is well below the {first.rate.toFixed(0)}% of {first.year}</h2></div></div>
+    <div class="stack wide-cols" aria-hidden="true">
+      {[0, 3, 6, 9, 12].map((v) => <div class="gl" style={`bottom:${100 * v / top}%`}><span>{v}%</span></div>)}
+      <div class="cols">{rows.map((r, i) => <div class:list={['sc', { on: i === end }]}>{r.parts.map((p, k) => <i style={`--c:${causes[k].color};height:${(100 * p / top).toFixed(2)}%`}></i>)}</div>)}</div>
+    </div>
+    <div class="xax even" aria-hidden="true">{rows.map((r) => <span>{r.year}</span>)}</div>
+    <div class="slide" hidden><label for="imp-year">Slide to pick a year</label><input id="imp-year" type="range" min={first.year} max={now.year} step="1" value={now.year} autocomplete="off" /></div>
+    <div class="pay-now" aria-live="polite">
+      <div class="yr-read"><div class="y" id="imp-y">{now.year}</div><div class="v" id="imp-r">{now.rate.toFixed(2)}%</div><div class="u" id="imp-a">${now.amount.toFixed(1)} billion of ${now.paid.toFixed(1)} billion paid</div></div>
+      <ul class="pay-list three">{causes.map((c, k) => <li style={`--c:${c.color}`}><span><i class="swatch"></i>{c.name}</span><em style={`width:${(100 * now.parts[k] / big).toFixed(1)}%`}></em><b>{now.parts[k].toFixed(1)}%</b></li>)}</ul>
+    </div>
+    <div class="dsrc">
+      <p><b>Source:</b> CMS, <a href={RATES}>Comprehensive Error Rate Testing (CERT) program</a> and its <a href={REPORT}>{now.year} supplemental data</a>. <b>Data:</b> report years {first.year} to {now.year}. <b>Last updated by CMS:</b> December 1, 2026.</p>
+      <p>Each cause is a share of all payments. CMS rounds each one, so they may not add up exactly. The {now.year} report covers claims submitted from July {now.year - 2} to June {now.year - 1}.</p>
+    </div>
+    <details class="dtab">
+      <summary>Show the data table</summary>
+      <div class="tw" tabindex="0" role="region" aria-label="Improper Medicare payments by year and cause"><table>
+        <thead><tr><th scope="col">Report year</th><th scope="col">Rate</th><th scope="col">Amount ($ billions)</th>{causes.map((c) => <th scope="col">{c.name}</th>)}</tr></thead>
+        <tbody>{rows.map((r) => <tr><th scope="row">{r.year}</th><td>{r.rate.toFixed(2)}%</td><td>{r.amount.toFixed(2)}</td>{r.parts.map((p) => <td>{p.toFixed(1)}%</td>)}</tr>).reverse()}</tbody>
+      </table></div>
+    </details>
+  </article>
+
+  <article class="dchart" aria-labelledby="set-h">
+    <div class="dc-head"><div><div class="dc-name">Improper payments by setting, {now.year}</div><h2 id="set-h">Physician services and hospital outpatient departments account for {(100 * (raw.settings2026[0][1] as number + (raw.settings2026[1][1] as number)) / raw.total2026).toFixed(0)}% of improper dollars</h2></div></div>
+    <div class="pbars why">{raw.settings2026.map(([name, v], i) => <div style={`--c:${i < 2 ? '#b45a24' : '#22659c'}`}><span>{name}</span><i style={`width:${(100 * (v as number) / (raw.settings2026[0][1] as number)).toFixed(1)}%`}></i><b>${(v as number).toFixed(1)}B</b></div>)}</div>
+  </article>
+
+  <h2>What each cause means</h2>
+  <dl class="defs">{causes.map((c) => <><dt><i class="swatch" style={`--c:${c.color}`}></i>{c.name}</dt><dd>{c.about}</dd></>)}</dl>
+  <h2>How to read it</h2>
+  <ul>
+    <li><b>These are estimates from a sample.</b> CMS reviews a sample of claims each year and projects the result to all Original Medicare payments.</li>
+    <li><b>Most of the problem is paperwork.</b> Missing or incomplete records made up {paper.toFixed(0)}% of improper dollars in {now.year}. Better records might have supported many of those payments.</li>
+    <li><b>Medicare Advantage and Part D aren’t included.</b> CMS measures those programs separately.</li>
+  </ul>
+  <p>Read the full analysis in <a href={u('/research/medicare-payment-integrity/')}>Missing Paperwork, Billions at Stake: Where Medicare’s Improper Payments Come From</a>.</p>
+  <script is:inline type="application/json" id="imp-data" set:html={JSON.stringify(data)} />
+  <script is:inline src={u('/js/data/improper-payments.js')} defer></script>
+</DataPage>

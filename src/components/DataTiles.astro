@@ -12,6 +12,9 @@ const denial = [86, 64, 58, 47, 33];
 const bars = [8, 11, 14, 18, 24, 33, 43, 56, 72];
 const map = ['..1....2.', '321.24331', '43112.322', '.4231431.', '..344.32.'];
 const mapColors = ['#d5ebe7', '#93cbc2', '#4f9f95', '#1f6b64', '#0c2f38'];
+const errors = [[62, 2], [52, 3], [41, 4], [37, 5], [34, 6], [40, 7], [30, 13], [35, 18]];
+const cover = [[53, '#22659c'], [20, '#b8862b'], [17, '#00897b'], [9, '#8494a6'], [8, '#b45a24']] as const;
+const deaths = [90, 82, 30, 25, 21, 17];
 let x = 0;
 ---
 <div class="tiles data-tiles">
@@ -23,6 +26,11 @@ let x = 0;
         {c.thumb === 'denials' && denial.map((v, i) => <><rect x="0" y={i * 20} width="240" height="14" rx="2" fill="#e8edf1" /><rect x="0" y={i * 20} width={v * 2.2} height="14" rx="2" fill={i ? '#22659c' : '#b45a24'} /></>)}
         {c.thumb === 'bars' && bars.map((v, i) => <rect x={i * 27} y={96 - v * 1.3} width="22" height={v * 1.3} rx="2" fill={i === 8 ? '#0c1b2a' : '#7f9cb8'} />)}
         {c.thumb === 'map' && map.flatMap((r, i) => [...r].map((v, k) => v !== '.' && <rect x={k * 20 + 30} y={i * 19} width="18" height="17" rx="2" fill={mapColors[+v]} />))}
+        {c.thumb === 'causes' && errors.map(([a, b], i) => <><rect x={i * 30} y={96 - a} width="24" height={a} fill="#22659c" /><rect x={i * 30} y={94 - a - b} width="24" height={b} fill="#b45a24" /></>)}
+        {c.thumb === 'lines' && <><path d="M0 95H240" stroke="#c3ccd5" stroke-width="2" /><path d="M4 22 60 27 120 36 180 47 236 51" fill="none" stroke="#8494a6" stroke-width="5" stroke-linecap="round" /><path d="M4 80 60 73 120 63 180 52 236 46" fill="none" stroke="#1f6b64" stroke-width="5" stroke-linecap="round" /><circle cx="236" cy="46" r="6" fill="#1f6b64" /></>}
+        {c.thumb === 'cover' && cover.map(([w, f], i) => <rect x="0" y={i * 20} width={w * 4.4} height="14" rx="2" fill={f} />)}
+        {c.thumb === 'drugs' && [0, 1, 2, 3, 4, 5, 6].map((i) => <><rect x={i * 35} y={i * 11} width="26" height={96 - i * 11} rx="13" fill={i ? '#22659c' : '#b45a24'} /><rect x={i * 35} y={(96 + i * 11) / 2} width="26" height={(96 - i * 11) / 2} rx="13" fill="#c3d3e2" /></>)}
+        {c.thumb === 'deaths' && deaths.map((v, i) => <rect x="0" y={i * 17} width={v * 2.6} height="11" rx="2" fill={i === 2 ? '#b45a24' : '#3b5b7a'} />)}
       </svg>
       <span class="tile-body"><H class="tile-title">{c.name}</H><span class="tile-text">{c.blurb}</span><span class="tag a">{c.source} · {c.years}</span></span>
     </a>
