@@ -702,7 +702,7 @@ details.video-chapters a:hover .vc-name, details.video-chapters a:hover { text-d
 .member .signup-note { margin-top: 12px; }
 .release { display: grid; grid-template-columns: 180px 1fr; gap: 22px; align-items: start; border: 1px solid var(--line); border-top: 4px solid var(--a); border-radius: 0 0 12px 12px; padding: 18px 20px; }
 .release img { width: 100%; height: auto; border: 1px solid var(--line); }
-.page .release h3 { margin: 0 0 8px; font-size: 21px; } .release p { margin: 0 0 8px; } .release ul { margin: 0; }
+.page .release h3 { margin: 0 0 8px; font-size: 21px; } .release p { margin: 0 0 8px; } .release ul { margin: 0; } .release .release-go { margin: 14px 0 0; }
 @media (max-width: 600px) { .release { grid-template-columns: 1fr; } .release img { max-width: 180px; } }
 .member-list { list-style: none; margin: 0; padding: 0; }
 .member-list li { padding: 12px 0; border-top: 1px solid var(--line); }
