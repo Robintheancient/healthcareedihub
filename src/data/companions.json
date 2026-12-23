@@ -2,7 +2,7 @@
  {
   "ch": "01",
   "title": "U.S. Health Insurance and Payment Models",
-  "summary": null,
+  "summary": "Where a person's coverage comes from, and how the plan pays for care, changes what a claim means and who carries the cost. Chapter 1 follows Jane Rivera as she picks a plan at open enrollment, then compares HMOs, PPOs, Medicare, Medicaid, fully insured and self-funded plans.",
   "sources": {
    "chapter": "ch01-insurance-payment-models-v0.5.html",
    "extras": "ch01-online-extras-v0.1.html"
@@ -95,7 +95,7 @@
  {
   "ch": "02",
   "title": "Stakeholders, Provider Data and Payer Architecture",
-  "summary": null,
+  "summary": "A claim passes through many hands, and the payer has to recognize every one of them. Chapter 2 explains who is who, what sits in a payer's provider record, and how two correct records can still disagree and stop Jane's MRI claim.",
   "sources": {
    "chapter": "ch02-stakeholders-provider-data-v0.4.html",
    "extras": "ch02-online-extras-v0.1.html"
@@ -188,7 +188,7 @@
  {
   "ch": "03",
   "title": "HIPAA and the Layers of \"Standard\"",
-  "summary": null,
+  "summary": "\"Standard\" means several layers, from federal law down to one payer's system limits. Chapter 3 separates them, shows who owns a fix when a test file passes one check and fails the next, and covers how to handle files that hold health information.",
   "sources": {
    "chapter": "ch03-hipaa-layers-of-standard-v0.5.html",
    "extras": "ch03-online-extras-v0.1.html"
@@ -281,7 +281,7 @@
  {
   "ch": "04",
   "title": "Anatomy of an X12 File & Connectivity",
-  "summary": null,
+  "summary": "An X12 file is one long line of text wrapped in three envelopes. Chapter 4 opens Jane's claim file piece by piece, then covers how trading partners connect, test and send files safely.",
   "sources": {
    "chapter": "ch04-x12-anatomy-connectivity-v0.5.html",
    "extras": "ch04-online-extras-v0.1.html"
@@ -324,7 +324,7 @@
    },
    {
     "track": "B",
-    "q": "In NM1* IL* 1* RIVERA* JANE**** MI* 900000123, why are there four * between JANE and MI?",
+    "q": "In NM1*IL*1*RIVERA*JANE****MI*900000123, why are there four * between JANE and MI?",
     "a": "Elements are identified by position. In JANE****MI the four separators surround three empty fields (NM105 to NM107), which keeps MI in NM108 and the ID in NM109. Leave the delimiters in place; only trailing empty elements are dropped."
    }
   ],
@@ -374,7 +374,7 @@
  {
   "ch": "05",
   "title": "Front-End Gatekeepers: TA1, 999 and 277CA",
-  "summary": null,
+  "summary": "Three replies can answer a claim file, and \"accepted\" on one says nothing about the next. Chapter 5 follows Jane's claim through the TA1, the 999 and the 277CA, which rejects it because one digit of her member ID is missing.",
   "sources": {
    "chapter": "ch05-front-end-gatekeepers-v0.5.html",
    "extras": "ch05-online-extras-v0.1.html"
@@ -565,7 +565,7 @@
  {
   "ch": "07",
   "title": "Eligibility & Benefits (270/271)",
-  "summary": null,
+  "summary": "An eligibility answer is a snapshot of the payer's records, not a promise to pay. Chapter 7 starts at a pediatric front desk, where a check on Jane's son Leo first fails and then works, and shows how to read what comes back.",
   "sources": {
    "chapter": "ch07-eligibility-270-271-v0.7.html",
    "extras": "ch07-online-extras-v0.1.html"
@@ -658,7 +658,7 @@
  {
   "ch": "08",
   "title": "Prior Authorization (278 and FHIR)",
-  "summary": null,
+  "summary": "An approval covers a specific service, for a specific patient, from a specific provider, on specific dates. Chapter 8 follows the approval for Jane's MRI, including the change of imaging center that later gets the claim denied, and explains the new federal deadlines and APIs.",
   "sources": {
    "chapter": "ch08-prior-authorization-278-v0.6.html",
    "extras": "ch08-online-extras-v0.1.html"
@@ -751,7 +751,7 @@
  {
   "ch": "09",
   "title": "Paper First: What a Claim Carries, and the Codes Inside",
-  "summary": null,
+  "summary": "Every claim answers the same questions: who was treated, by whom, for what, why, where, when and for how much. Chapter 9 uses the two main paper forms to show where each answer goes, and what the codes on them mean.",
   "sources": {
    "chapter": "ch09-paper-first-v0.6.html",
    "extras": "ch09-online-extras-v0.1.html"
@@ -862,7 +862,7 @@
  {
   "ch": "10",
   "title": "Pharmacy vs. Medical Claims",
-  "summary": null,
+  "summary": "A pharmacy claim is decided at the counter in seconds, by different companies and in a different format from a medical claim. Chapter 10 follows Leo's antibiotic, first rejected and then paid, and shows how the money and the running totals catch up later.",
   "sources": {
    "chapter": "ch10-pharmacy-vs-medical-v0.6.html",
    "extras": "ch10-online-extras-v0.1.html"
@@ -945,7 +945,7 @@
  {
   "ch": "11",
   "title": "Electronic Claims (837P, 837I, 837D)",
-  "summary": null,
+  "summary": "The 837 is the electronic claim, with one version each for professional, institutional and dental care. Chapter 11 follows Dana, the biller, as Jane's first claim is rejected and the second is accepted, and shows when to send a new claim, a replacement or a void.",
   "sources": {
    "chapter": "ch11-electronic-claims-837-v0.6.html",
    "extras": "ch11-online-extras-v0.1.html"
@@ -1038,7 +1038,7 @@
  {
   "ch": "12",
   "title": "The Adjudication Engine",
-  "summary": null,
+  "summary": "Adjudication is a series of checkpoints that ends in a decision to pay or deny. Chapter 12 follows Jane's MRI claim through them until it stops at the approval check, and explains why a pended claim is not a denied one.",
   "sources": {
    "chapter": "ch12-adjudication-engine-v0.7.html",
    "extras": "ch12-online-extras-v0.1.html"
@@ -1131,7 +1131,7 @@
  {
   "ch": "13",
   "title": "Pricing, Reimbursement & the No Surprises Act",
-  "summary": null,
+  "summary": "Jane's MRI has a list price of $1,850 and a contract price of $612.40, and only one of them drives the payment. Chapter 13 explains how payers price services, how to check the math on a remittance, and what the No Surprises Act protects.",
   "sources": {
    "chapter": "ch13-pricing-reimbursement-nsa-v0.6.html",
    "extras": "ch13-online-extras-v0.1.html"
@@ -1224,7 +1224,7 @@
  {
   "ch": "14",
   "title": "Coordination of Benefits & Crossovers",
-  "summary": null,
+  "summary": "When a person has two plans, rules decide which one pays first. Chapter 14 follows a claim for Jane's husband Marcus that was paid in the wrong order and then fixed, and explains how Medicare passes claims on to other payers.",
   "sources": {
    "chapter": "ch14-cob-crossovers-v0.6.html",
    "extras": "ch14-online-extras-v0.1.html"
@@ -1317,7 +1317,7 @@
  {
   "ch": "15",
   "title": "Claim Status (276/277)",
-  "summary": null,
+  "summary": "A claim status check works like a tracking number: it says where the claim is, not always why. Chapter 15 shows when to ask, which numbers to send, and what \"pending\", \"finalized\" and \"not found\" each tell you to do next.",
   "sources": {
    "chapter": "ch15-claim-status-276-277-v0.6.html",
    "extras": "ch15-online-extras-v0.1.html"
@@ -1410,7 +1410,7 @@
  {
   "ch": "16",
   "title": "EOB vs ERA (835) & Reconciliation",
-  "summary": null,
+  "summary": "The member's explanation, the provider's remittance and the bank deposit describe the same payment in three ways. Chapter 16 reconciles all three for Jane's MRI, including a deposit that comes in $25 short for a reason that has nothing to do with her.",
   "sources": {
    "chapter": "ch16-eob-era-835-v0.7.html",
    "extras": "ch16-online-extras-v0.1.html"
@@ -1503,7 +1503,7 @@
  {
   "ch": "17",
   "title": "Corrections, Appeals, Grievances & Audits",
-  "summary": null,
+  "summary": "Some problems need a corrected claim, some an appeal, and some a grievance. Chapter 17 shows how to choose, and follows the appeal that overturns Jane's MRI denial with three documents.",
   "sources": {
    "chapter": "ch17-corrections-appeals-grievances-audits-v0.7.html",
    "extras": "ch17-online-extras-v0.1.html"
@@ -1596,7 +1596,7 @@
  {
   "ch": "18",
   "title": "Medicare Advantage Encounters and the Plan's Reports from Medicare",
-  "summary": null,
+  "summary": "Medicare Advantage plans report the care they paid for to Medicare, which uses those records to set later payments. Chapter 18 follows one visit by Walter Haines, a member with diabetes, from paid claim to Medicare's reports.",
   "sources": {
    "chapter": "ch18-ma-encounters-mao-v0.6.html",
    "extras": "ch18-online-extras-v0.1.html"
@@ -1689,7 +1689,7 @@
  {
   "ch": "19",
   "title": "Medicaid Encounters and the State's Report to Washington",
-  "summary": null,
+  "summary": "Medicaid plans send the state a record of every visit, even when the visit itself earns no payment. Chapter 19 follows a checkup for six-year-old Maya Torres from her pediatrician to the state and on to Washington.",
   "sources": {
    "chapter": "ch19-medicaid-encounters-tmsis-v0.6.html",
    "extras": "ch19-online-extras-v0.1.html"
@@ -1782,7 +1782,7 @@
  {
   "ch": "20",
   "title": "The Interoperability Picture: Files, APIs and What Comes Next",
-  "summary": null,
+  "summary": "X12 files still carry most claims and payments, while newer FHIR interfaces give members, providers and plans direct access to the same facts. Chapter 20 starts with Jane opening an app to see her denied claim, then sorts out which rules apply, to whom and when.",
   "sources": {
    "chapter": "ch20-interoperability-v0.7.html",
    "extras": "ch20-online-extras-v0.1.html"

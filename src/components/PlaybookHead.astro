@@ -1,9 +1,10 @@
 ---
 import { SITE } from '../config';
+import { longDate } from '../lib/date';
 interface Props { title: string; area: string; chapter: string }
 const { title, area, chapter } = Astro.props;
 ---
 <div class="kicker">Playbook · {area}</div>
 <h1>{title}</h1>
 <slot />
-<p class="meta">Last reviewed {SITE.lastReviewed} · Based on {chapter} of the book · All names and data are fictional.</p>
+<p class="meta">Last reviewed {longDate(SITE.lastReviewed)} · Based on {chapter} of the book · All names and data are fictional.</p>

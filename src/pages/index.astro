@@ -5,6 +5,7 @@ import HubIcon from '../components/HubIcon.astro';
 import SpendingCharts from '../components/SpendingCharts.astro';
 import SignupForm from '../components/SignupForm.astro';
 import { SITE } from '../config';
+import { playbooks } from '../data/playbooks';
 import { u } from '../lib/url';
 
 const ld = [{
@@ -12,6 +13,7 @@ const ld = [{
   url: new URL(u('/'), Astro.site).href, description: SITE.tagline,
   publisher: { '@type': 'Organization', name: SITE.owner }, copyrightHolder: { '@type': 'Organization', name: SITE.owner },
 }];
+const popular = ['999-accepted', '277ca-rejected', '835-received'].map((s) => playbooks.find((p) => p.path.includes(s))!);
 const tiles = [
   { icon: 'free', title: 'Research', href: '/research/', text: 'Free articles and interactive charts on U.S. healthcare spending, payment and operations.', link: 'Browse research' },
   { icon: 'tools', title: 'Tools', href: '/tools/', text: 'Free code lookup, EDI file checker and EDI file compare that run in your browser.', link: 'Open the tools' },
@@ -51,6 +53,17 @@ const tiles = [
   <SpendingCharts />
 
   <div class="page wide">
+    <h2 id="playbooks">Popular playbooks</h2>
+    <p>Start from the problem you can see, and find who acts next. <a href={u('/playbooks/')}>See all {playbooks.length} playbooks</a></p>
+    <div class="cards">
+      {popular.map((p) => (
+        <a class="card b" href={u(p.path)} style="text-decoration:none;color:inherit">
+          <span class="tag b">{p.area}</span>
+          <h3 class="card-title">{p.title}</h3>
+          <p>{p.blurb}</p>
+        </a>
+      ))}
+    </div>
     <section class="signup-band" aria-labelledby="updates-h">
       <div>
         <h2 id="updates-h">Get the updates</h2>

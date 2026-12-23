@@ -244,7 +244,7 @@ export const quizTopics: QuizTopic[] = [
         ],
         answer: 3,
         explain: 'The 835 carries a reassociation trace number that also travels with the electronic funds transfer. Matching the two links the money to the claim detail.',
-        learn: { href: '/playbooks/835-received-deposit-unmatched/', text: 'Playbook: 835 received, deposit unmatched' },
+        learn: { href: '/playbooks/835-received-deposit-unmatched/', text: 'Playbook: 835 received, deposit doesn’t match' },
       },
     ],
   },

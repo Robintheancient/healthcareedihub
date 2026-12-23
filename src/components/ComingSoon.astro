@@ -13,7 +13,7 @@ const { title, path, description, kicker, lede, points, interest, teaser, member
 const open = SITE.accountsApi ? available : undefined;
 ---
 <Base title={title} description={description} crumbs={[...(parent ? [parent] : []), { name: title, path }]}>
-  <div class="page">
+  <div class="page wide prose">
     <div class="kicker">{kicker}{!open && <> <span class="tag soon">Coming soon</span></>}</div>
     <h1>{title}</h1>
     <p class="lede">{lede}</p>

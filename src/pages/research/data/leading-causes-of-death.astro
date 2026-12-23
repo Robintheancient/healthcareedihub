@@ -23,6 +23,18 @@ const data = { causes, years: years.map((y) => ({ y: y.year, all: y.deaths, top:
   [n(of('acc')[1]), `deaths from accidents, down from ${n(of('acc', years[end - 1])[1])} in ${now.year - 1}`],
   [n(of('covid', years.find((y) => y.year === 2021))[1]), 'deaths from COVID-19 at its 2021 peak'],
 ]}>
+  <article class="dchart" aria-labelledby="cost-h">
+    <div class="dc-head"><div><div class="dc-name">What treatment costs, adults living in the community</div><h2 id="cost-h">Diabetes costs more to treat than heart disease, though heart disease causes about seven times as many deaths</h2></div></div>
+    <div class="pbars why">
+      <div style="--c:#b45a24"><span>Diabetes, yearly average 2021 to 2022</span><i style="width:100%"></i><b>$151B</b></div>
+      <div style="--c:#22659c"><span>Heart disease, 2022</span><i style={`width:${(10000 / 151).toFixed(1)}%`}></i><b>$100B</b></div>
+    </div>
+    <div class="dsrc">
+      <p><b>Source:</b> Agency for Healthcare Research and Quality, Medical Expenditure Panel Survey, <a href={DIET}>Statistical Brief 561</a> (diabetes) and <a href={HEART}>Statistical Brief 562</a> (heart disease).</p>
+      <p>These cover adults outside nursing homes and other institutions, and are before drug rebates. We found no official cost figure that matches CDC’s definition for the other causes, so we left them out.</p>
+    </div>
+  </article>
+
   <article class="dchart" id="lcd" aria-labelledby="lcd-h">
     <div class="dc-head">
       <div><div class="dc-name">Ten leading causes of death, United States, {first.year} to {now.year}</div><h2 id="lcd-h">Heart disease has been the leading cause every year, and COVID-19 left the top ten in {now.year}</h2></div>
@@ -59,18 +71,6 @@ const data = { causes, years: years.map((y) => ({ y: y.year, all: y.deaths, top:
       </table></div>
       <p>A dash means the cause wasn’t in the top ten that year.</p>
     </details>
-  </article>
-
-  <article class="dchart" aria-labelledby="cost-h">
-    <div class="dc-head"><div><div class="dc-name">What treatment costs, adults living in the community</div><h2 id="cost-h">Diabetes costs more to treat than heart disease, though heart disease causes about seven times as many deaths</h2></div></div>
-    <div class="pbars why">
-      <div style="--c:#b45a24"><span>Diabetes, yearly average 2021 to 2022</span><i style="width:100%"></i><b>$151B</b></div>
-      <div style="--c:#22659c"><span>Heart disease, 2022</span><i style={`width:${(10000 / 151).toFixed(1)}%`}></i><b>$100B</b></div>
-    </div>
-    <div class="dsrc">
-      <p><b>Source:</b> Agency for Healthcare Research and Quality, Medical Expenditure Panel Survey, <a href={DIET}>Statistical Brief 561</a> (diabetes) and <a href={HEART}>Statistical Brief 562</a> (heart disease).</p>
-      <p>These cover adults outside nursing homes and other institutions, and are before drug rebates. We found no official cost figure that matches CDC’s definition for the other causes, so we left them out.</p>
-    </div>
   </article>
 
   <h2>How to read it</h2>

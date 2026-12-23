@@ -2,6 +2,8 @@
 import Base from '../../layouts/Base.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
+import { longDate } from '../../lib/date';
+import Term from '../../components/Term.astro';
 
 const ld = [{
   '@context': 'https://schema.org', '@type': 'TechArticle',
@@ -15,11 +17,11 @@ const ld = [{
   <article class="page">
     <div class="kicker">Playbook · Enrollment (834)</div>
     <h1>999 accepted, but the member never loaded</h1>
-    <p class="lede"><b>The 999 says the transaction passed format checks. It does not say any member was added.</b> Start with the payer's enrollment load and exception reports. If the member posted successfully, verify the coverage details, file sequence, source election and the eligibility response a provider receives.</p>
-    <p class="meta">Last reviewed {SITE.lastReviewed} · Based on Chapter 6 of the book · All names and data are fictional.</p>
+    <p class="lede"><b>The <Term slug="999" /> says the transaction passed format checks. It does not say any member was added.</b> Start with the payer's enrollment load and exception reports. If the member posted successfully, verify the coverage details, file sequence, source election and the eligibility response a provider receives.</p>
+    <p class="meta">Last reviewed {longDate(SITE.lastReviewed)} · Based on Chapter 6 of the book · All names and data are fictional.</p>
 
     <h2>The symptom</h2>
-    <p>An employer (the plan sponsor) sends the health plan an enrollment file, the 834 Benefit Enrollment and Maintenance transaction. The plan sends back a 999, the implementation acknowledgment, marked accepted. Days later a provider's eligibility check says the member is not covered, or a claim is rejected because the member can't be found.</p>
+    <p>An employer (the <Term slug="plan-sponsor">plan sponsor</Term>) sends the health plan an enrollment file, the <Term slug="834" /> Benefit Enrollment and Maintenance transaction. The plan sends back a 999, the implementation acknowledgment, marked accepted. Days later a provider's eligibility check says the member is not covered, or a claim is rejected because the member can't be found.</p>
 
     <h2>Why "accepted" is not "loaded"</h2>
     <div class="table-wrap"><table class="stack">
@@ -32,7 +34,7 @@ const ld = [{
         <tr><td data-label="What you have">A 271 eligibility response for the date of service</td><td data-label="What it proves">What a provider will see</td><td data-label="What it does not prove">Why it looks that way</td></tr>
       </tbody>
     </table></div>
-    <p>Enrollment has no claim-level acknowledgment like the 277CA used for claims. Load errors usually come back as the payer's own reports or a call from enrollment operations, so the evidence you need lives inside the payer.</p>
+    <p>Enrollment has no claim-level acknowledgment like the <Term slug="277ca" /> used for claims. Load errors usually come back as the payer's own reports or a call from enrollment operations, so the evidence you need lives inside the payer.</p>
 
     <h2>Walk down until the first "no"</h2>
     <p>A yes moves you to the next check. A no tells you who acts. If you don't know, the "If unknown" line says where to look.</p>
@@ -58,7 +60,7 @@ const ld = [{
     </table></div>
 
     <h2>Jane's near miss</h2>
-    <p>On December 15, Cedar Ridge Logistics sent Lone Peak Health Plan an enrollment file with Jane Rivera's new PPO GOLD election. Lone Peak's 999 said accepted. On December 16, Jane was still not in the member file. Lone Peak's enrollment exception report showed why: PPO GOLD had not been set up for Jane's subgroup for 2027, so the record was held. Enrollment operations confirmed the election with Cedar Ridge, configuration mapped the plan, and the held record was reprocessed. Proof that it was fixed: the member file showed coverage from January 1, and an eligibility check returned active.</p>
+    <p>On December 15, Cedar Ridge Logistics sent Lone Peak Health Plan an enrollment file with Jane Rivera's new PPO GOLD election. Lone Peak's 999 said accepted. On December 16, Jane was still not in the member file. Lone Peak's enrollment <Term slug="exception-report">exception report</Term> showed why: PPO GOLD had not been set up for Jane's subgroup for 2027, so the record was held. Enrollment operations confirmed the election with Cedar Ridge, configuration mapped the plan, and the held record was reprocessed. Proof that it was fixed: the member file showed coverage from January 1, and an eligibility check returned active.</p>
 
     <h2>Prevent it next time</h2>
     <ul>
@@ -67,6 +69,6 @@ const ld = [{
       <li>For QA and UAT, test an unmapped plan option: confirm it is held, fix the mapping, and confirm it posts exactly once.</li>
     </ul>
 
-    <div class="notice">Payers differ in how they name and route load exceptions. Check your trading-partner agreement and companion guide. <a href={u('/b/1/06/')}>Chapter 6 companion</a> · <a href={u('/book/prologue/')}>Prologue</a></div>
+    <div class="notice">Payers differ in how they name and route load exceptions. Check your trading-partner agreement and <Term slug="companion-guide">companion guide</Term>. <a href={u('/b/1/06/')}>Chapter 6 companion</a> · <a href={u('/book/prologue/')}>Prologue</a></div>
   </article>
 </Base>

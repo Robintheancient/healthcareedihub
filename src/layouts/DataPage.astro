@@ -12,6 +12,7 @@ import { u } from '../lib/url';
 interface Props { path: string; stats: [string, string][]; citation: string[] }
 const { path, stats, citation } = Astro.props;
 const c = dataCharts.find((x) => x.path === path)!;
+const related = c.related.map((s) => dataCharts.find((x) => x.path === `/research/data/${s}/`)!);
 const url = new URL(u(path), Astro.site).href;
 const og = `/og/research/data-${path.split('/').at(-2)}.png`;
 const ld = [{
@@ -31,8 +32,9 @@ const ld = [{
     <ul class="stat-row" aria-label="Key figures">{stats.map(([b, s]) => <li><b>{b}</b><span>{s}</span></li>)}</ul>
     <slot />
     <ShareBar title={c.name} path={path} summary={c.description} where="end" />
-    <h2>More interactive data</h2>
-    <DataTiles charts={dataCharts.filter((x) => x.path !== path).slice(0, 3)} level={3} />
+    <p class="stat-note">Found an error? <a href={u('/contact/')}>Tell us</a>. Corrections are dated on the page they affect.</p>
+    <h2>Related charts</h2>
+    <DataTiles charts={related} level={3} />
     <p><a href={u('/research/data/')}>See all interactive data</a></p>
   </div>
 </Base>

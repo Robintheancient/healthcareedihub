@@ -20,9 +20,9 @@ const offers = [
     who: 'Leaders, analysts and anyone who needs the numbers behind a decision.',
     how: 'Every figure is sourced (federal rules, CMS data, published industry indexes), and every article carries its date.' },
   { id: 'free', icon: 'gift', name: 'Free resources', href: '/free/', status: 'Live',
-    what: `${playbooks.length} troubleshooting playbooks, short videos, a ${quiz.length}-question quiz and a plain-English glossary. Book readers also get a free sample chapter and online companions for all 20 chapters on the book page.`,
+    what: `${playbooks.length} troubleshooting playbooks, short videos, a ${quiz.length}-question quiz and a plain-English glossary. Book readers also get the free Prologue and online companions for all 20 chapters on the book page.`,
     who: 'Anyone starting out, and anyone with a live problem to solve today.',
-    how: 'No email needed. Playbooks start from the symptom you can see and walk the checks in order until you find who acts next.' },
+    how: 'No sign-up needed. Playbooks start from the symptom you can see and walk the checks in order until you find who acts next.' },
   { id: 'tools', icon: 'wrench', name: 'Tools', href: '/tools/', status: 'Live',
     what: 'A code lookup, an EDI file checker and an EDI file compare, all free.',
     who: 'Analysts, testers and billers who need a quick answer while they work.',
@@ -42,12 +42,12 @@ const offers = [
   { id: 'book', icon: 'book', name: 'The book', href: '/book/', status: 'In progress',
     what: `${SITE.bookTitle}: ${SITE.bookSubtitle}.`,
     who: 'Readers who want the whole lifecycle in one place, in print or eBook.',
-    how: 'Contents, a free sample and the author are on the book page. Publication is planned for 2027.' },
+    how: 'Contents, the free Prologue and the author are on the book page. Publication is planned for 2027.' },
 ] as const;
 const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b' : 'soon');
 ---
 <Base jsonLd={ld} title="About" description={`${SITE.name} is a learning platform for U.S. healthcare EDI from the payer's perspective: research, free resources and tools, a book, courses and training.`} crumbs={[{ name: 'About', path: '/about/' }]}>
-  <div class="page">
+  <div class="page wide prose">
     <h1>About {SITE.name}</h1>
     <p class="lede">{SITE.name} is a learning platform for U.S. healthcare EDI, explained from the payer's perspective. Through research, free resources and tools, a reference book, and upcoming courses and corporate training, we decode how enrollment, eligibility, prior authorization, claims, payment and encounter reporting work, and how the X12 transactions carry them.</p>
 
@@ -76,7 +76,7 @@ const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b'
       <li><b>Plain English first, then X12.</b> Each topic explains the business process before the transaction that carries it.</li>
       <li><b>One running case.</b> A fictional family is followed from enrollment to payment, so each step connects to the last.</li>
       <li><b>Vendor-neutral.</b> Standards and rules, not any one company's screens, systems or data.</li>
-      <li><b>Synthetic data only.</b> Every member, provider, ID and file on the site is made up for teaching.</li>
+      <li><b>Synthetic data only.</b> Every member, provider, ID and file in our teaching examples is made up.</li>
     </ul>
 
     <h2 id="contact">Corrections and contact</h2>

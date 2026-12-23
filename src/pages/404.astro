@@ -6,6 +6,11 @@ import { u } from '../lib/url';
   <div class="page">
     <h1>Page not found</h1>
     <p>This address does not exist (yet). If you followed a QR code from the book, try the <a href={u('/b/')}>chapter companions list</a>.</p>
-    <p><a href={u('/')}>Go to the home page</a></p>
+    <p><a class="btn primary" href={u('/search/')}>Search the site</a></p>
+    <ul>
+      <li><a href={u('/free/')}>Free resources</a>: playbooks, videos, a quiz and the glossary</li>
+      <li><a href={u('/tools/')}>Tools</a>: code lookup, EDI file checker and EDI file compare</li>
+      <li><a href={u('/')}>Home page</a></li>
+    </ul>
   </div>
 </Base>

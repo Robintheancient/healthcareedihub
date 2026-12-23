@@ -12,12 +12,12 @@ const items = [
   { icon: 'play', title: 'Videos', href: '/free/videos/', tag: `${videos.length} videos`, text: 'Short videos that explain one EDI topic at a time: claims, the 999 and 277CA acknowledgments, and adjudication.' },
   { icon: 'quiz', title: 'Quiz', href: '/free/quiz/', tag: `${quiz.length} questions`, text: 'Test what you know about EDI transactions, acknowledgments and claim outcomes, with every answer explained.' },
   { icon: 'wrench', title: 'Troubleshooting playbooks', href: '/playbooks/', tag: `${playbooks.length} playbooks`, text: 'Start from the symptom you can see, walk the checks in order, and find who acts next.' },
-  { icon: 'open-book', title: 'From the book', href: '/book/#readers', tag: 'Free sample + companions', text: 'The free Prologue, chapter companions with full answer keys, and trace exercises.' },
+  { icon: 'open-book', title: 'From the book', href: '/book/#readers', tag: 'Prologue + companions', text: 'The free Prologue, chapter companions with full answer keys, and trace exercises.' },
 ] as const;
 ---
-<Base title="Free Healthcare EDI Resources" description="Free healthcare EDI resources from the payer\'s perspective: glossary, short videos, a quiz and troubleshooting playbooks. No email needed." crumbs={[{ name: 'Free resources', path: '/free/' }]}>
+<Base title="Free Healthcare EDI Resources" description="Free healthcare EDI resources from the payer\'s perspective: glossary, short videos, a quiz and troubleshooting playbooks. No sign-up needed." crumbs={[{ name: 'Free resources', path: '/free/' }]}>
   <div class="page wide">
-    <div class="kicker">Free · no email needed</div>
+    <div class="kicker">Free · no sign-up needed</div>
     <h1>Free resources</h1>
     <p class="lede">Everything here is free to use. Look up a term, watch a short video, test yourself with the quiz, or jump to a playbook when you have a problem in front of you. Looking for the code lookup or the EDI file checker? They are under <a href={u('/tools/')}>Tools</a>.</p>
     <div class="tiles tiles-3">
