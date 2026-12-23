@@ -21,18 +21,18 @@ const start = [
   { who: 'I have an interview', steps: [['Practice interview questions by chapter', '/b/'], ['Take the quiz', '/free/quiz/'], ['Trace three cases', '/b/1/practice/']] },
 ] as const;
 ---
-<Base title="Free Healthcare EDI Resources" description="Free healthcare EDI resources from the payer\'s perspective: glossary, short videos, a quiz and troubleshooting playbooks. No sign-up needed." crumbs={[{ name: 'Free resources', path: '/free/' }]}>
+<Base title="Learn Healthcare EDI for Free" description="Learn healthcare EDI for free, from the payer's perspective: X12 transactions one by one, playbooks, short videos, a glossary and a quiz. No sign-up needed." crumbs={[{ name: 'Learn', path: '/free/' }]}>
   <div class="page wide">
     <div class="kicker">Free · no sign-up needed</div>
-    <h1>Free resources</h1>
-    <p class="lede">Everything here is free to use. Look up a term, watch a short video, test yourself with the quiz, or jump to a playbook when you have a problem in front of you. Looking for the code lookup or the EDI file checker? They are under <a href={u('/tools/')}>Tools</a>.</p>
+    <h1>Learn</h1>
+    <p class="lede">Everything here is free, with no sign-in. Read about each transaction, look up a term, watch a short video, test yourself with the quiz, or jump to a playbook when you have a problem in front of you. Looking for the code lookup or the EDI file checker? They are under <a href={u('/tools/')}>Tools</a>.</p>
     <h2 id="start">Where do I start?</h2>
     <ul class="start-row">
       {start.map((s) => <li><h3>{s.who}</h3><ol>{s.steps.map(([text, href]) => <li><a href={u(href)}>{text}</a></li>)}</ol></li>)}
     </ul>
     <h2 id="tx">Browse by transaction</h2>
     <TransactionFlow />
-    <h2 id="all">Everything free</h2>
+    <h2 id="all">All the ways to learn</h2>
     <div class="tiles tiles-3">
       {items.map((i) => (
         <a class="tile" href={u(i.href)}>

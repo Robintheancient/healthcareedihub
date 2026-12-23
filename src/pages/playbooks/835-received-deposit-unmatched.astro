@@ -21,7 +21,7 @@ const steps = [
   { q: 'Is only the patient\'s share billed to the patient?', evidence: 'which adjustments are the patient\'s responsibility.', no: 'fix the posting map; refund the patient.', unknown: 'review how each adjustment group is posted.' },
 ];
 ---
-<Base fiction title={title} description="The 835 arrived but the bank deposit is a different amount. How to find the provider-level adjustment, reversal or split payment that explains the gap." crumbs={[{ name: 'Free resources', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
+<Base fiction title={title} description="The 835 arrived but the bank deposit is a different amount. How to find the provider-level adjustment, reversal or split payment that explains the gap." crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Playbooks', path: '/playbooks/' }, { name: title, path }]} jsonLd={ld} ogType="article">
   <article class="page">
     <PlaybookHead title={title} area="Remittance (835) and payment" chapter="Chapter 16">
       <p class="lede"><b>One deposit can pay many claims, and it can also take money back.</b> When the <Term slug="eft">deposit</Term> and the claim you expected don't match, start from the deposit, find its <Term slug="835" />, and walk down until the first number that disagrees.</p>
