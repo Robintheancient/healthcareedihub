@@ -30,6 +30,7 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
       <div class="no"><b>It does not</b><ul><li>Check either file for errors</li><li>Match up claims listed in a different order</li><li>Explain what a segment or code means</li></ul></div>
     </div>
 
+    <p class="search-try edi-try">No files handy? Try <button type="button" class="code-eg" data-sample="fix">before and after a fix</button> or <button type="button" class="code-eg" data-sample="rerun">the same claims sent twice</button>.</p>
     <form id="cmp-form" class="edi-form cmp-form" autocomplete="off" translate="no">
       <fieldset id="cmp-controls" disabled>
         <legend class="sr-only">Your two test files</legend>
@@ -49,7 +50,6 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
         </div>
       </fieldset>
     </form>
-    <p class="search-try">No files handy? Try <button type="button" class="code-eg" data-sample="fix">before and after a fix</button> or <button type="button" class="code-eg" data-sample="rerun">the same claims sent twice</button>.</p>
     <noscript><p class="notice">The compare needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
 
     <p class="edi-status" id="cmp-status" role="status" aria-live="polite"></p>

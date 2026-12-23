@@ -232,7 +232,7 @@
     if (next && more.hidden) { next.tabIndex = -1; next.focus({ preventScroll: true }); }
   });
   $('cmp-clear').addEventListener('click', function () { clearAll(); say('Cleared.'); sides[0].box.focus(); });
-  Array.prototype.forEach.call(document.querySelectorAll('[data-sample]'), function (b) { b.addEventListener('click', function () { load(b.getAttribute('data-sample')); }); });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-sample]'), function (b) { b.addEventListener('click', function () { load(b.getAttribute('data-sample')); $('cmp-status').scrollIntoView({ block: 'start' }); }); });
   // A dropped file goes to the box it lands on, or else to the first empty one. Two files fill both.
   // Without this, the browser would open the file and show its path.
   window.addEventListener('dragover', function (e) { e.preventDefault(); });

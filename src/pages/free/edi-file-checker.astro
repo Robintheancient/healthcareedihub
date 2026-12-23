@@ -29,6 +29,7 @@ const ld = [{
       <div class="no"><b>It does not check</b><ul><li>Required segments or elements that are missing</li><li>Wrong codes, dates or IDs</li><li>A payer's own companion guide rules</li><li>Amounts another insurer paid on an 837</li></ul></div>
     </div>
 
+    <p class="search-try edi-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">wrong counts</button>, <button type="button" class="code-eg" data-sample="claim">a claim that doesn't add up</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
     <form id="edi-form" class="edi-form" autocomplete="off" translate="no">
       <fieldset id="edi-controls" disabled>
         <legend class="sr-only">Your test file</legend>
@@ -41,7 +42,6 @@ const ld = [{
         </div>
       </fieldset>
     </form>
-    <p class="search-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">wrong counts</button>, <button type="button" class="code-eg" data-sample="claim">a claim that doesn't add up</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
     <noscript><p class="notice">The checker needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
 
     <p class="edi-status" id="edi-status" role="status" aria-live="polite"></p>
