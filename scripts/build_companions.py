@@ -6,7 +6,7 @@ Usage (local, not in CI):
 Reads, for each chapter NN:
   - the newest chapters/chNN-*-vX.Y.html     -> practice question text (x.4.1)
   - online-extras/chNN-online-extras-v*.html -> answer key + interview Q&As
-  - src/data/companion-overrides.json        -> plain-English answers we wrote
+  - src/data/companion-overrides.json        -> answers we wrote or checked, and added questions
 Writes src/data/companions.json, rendered by src/pages/b/1/[ch].astro.
 
 Publishing rules applied here, so every rebuild enforces them:
@@ -137,6 +137,9 @@ def main(project):
             else:
                 item["a"] = a
             interview.append(item)
+        # Questions that exist only as overrides (NN-qK past the last one in the extras file).
+        while (extra_q := overrides.get(f"{nn}-q{len(interview) + 1}")):
+            interview.append({"q": extra_q["q"], "a": extra_q["a"]})
 
         out.append({
             "ch": nn, "title": title, "summary": overrides.get(f"{nn}-summary"),
