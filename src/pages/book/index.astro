@@ -22,7 +22,7 @@ const parts = [
 ];
 import AuthorCard from '../../components/AuthorCard.astro';
 ---
-<Base title={SITE.bookTitle} description={`${SITE.bookTitle}: ${SITE.bookSubtitle}. Contents, the free Prologue and chapter companions.`} crumbs={[{ name: 'Book', path: '/book/' }]} jsonLd={ld} ogType="book">
+<Base fiction title={SITE.bookTitle} description={`${SITE.bookTitle}: ${SITE.bookSubtitle}. Contents, the free Prologue and chapter companions.`} crumbs={[{ name: 'Book', path: '/book/' }]} jsonLd={ld} ogType="book">
   <div class="page">
     <div class="book-hero">
       <div>

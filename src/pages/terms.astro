@@ -3,14 +3,16 @@ import Base from '../layouts/Base.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
 ---
-<Base search={false} title="Terms of use" description={`Terms of use for ${SITE.name}: educational content, fictional data, no professional advice.`} crumbs={[{ name: 'Terms of use', path: '/terms/' }]}>
+<Base search={false} title="Terms of use" description={`Terms of use for ${SITE.name}: educational content, fictional teaching examples, no professional advice.`} crumbs={[{ name: 'Terms of use', path: '/terms/' }]}>
   <div class="page">
     <h1>Terms of use</h1>
     <p class="meta">Effective {SITE.termsUpdated}</p>
     <h2>Educational use only</h2>
     <p>Content on this site is general education about U.S. healthcare administration and EDI. It is not legal, coding, billing, compliance or professional advice. Plan rules, trading-partner requirements and regulations vary and change; always confirm against the governing implementation guide, companion guide, contract and regulation.</p>
-    <h2>Fictional data</h2>
-    <p>All people, organizations, identifiers and transaction excerpts are fictional and synthetic. Do not send them to a live system.</p>
+    <h2>Fictional teaching examples</h2>
+    <p>The running case (Jane Rivera and her family), the providers and health plans in it, and every identifier and transaction excerpt used as a teaching example are fictional and synthetic. Do not send them to a live system.</p>
+    <p>Research articles and data pages are different: they use real, published figures and name real organizations, with sources cited on each page.</p>
+    <p>Never paste or type real patient, member or claim data into any page of this site.</p>
     <h2>Independence and trademarks</h2>
     <p>This site is independent and is not affiliated with or endorsed by X12, CMS, any health plan, clearinghouse or software vendor. Product and organization names are trademarks of their respective owners and are used only to identify them. No X12 implementation guide text is reproduced here.</p>
     {SITE.accountsApi && <>

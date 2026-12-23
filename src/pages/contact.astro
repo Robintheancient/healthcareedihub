@@ -10,7 +10,7 @@ const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined
   <div class="page">
     <h1>Contact</h1>
     <p class="contact-intro">Found an error, have a question about permissions, or want to talk about corporate training or the book? Send a message below.</p>
-    <p class="meta contact-intro"><b>Never include patient, member or claim data.</b> All examples on this site are fictional; please keep yours that way too.</p>
+    <p class="meta contact-intro"><b>Never include patient, member or claim data.</b> Our teaching examples are fictional; please keep yours that way too.</p>
     <form class="contact-form" id="contact-form" method="post" action={action}>
       <label for="c-name">Name</label>
       <input id="c-name" name="name" type="text" autocomplete="name" required disabled={!live} />
