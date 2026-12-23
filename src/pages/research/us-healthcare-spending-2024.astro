@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import { SITE } from '../../config';
 import { u } from '../../lib/url';
 import { articles } from '../../data/research';
@@ -112,6 +113,8 @@ const fig5 = [
         <li><b>Medicaid spent $66 billion more</b> with 8.1 million fewer enrollees, because the people who stayed cost more on average. <a href="#medicaid">Jump to the Medicaid puzzle</a></li>
       </ul>
     </div>
+
+    <ArticleToc path={a.path} />
 
     <p>For every additional dollar the United States spent on health care in 2024, about 39 cents went to hospitals, 24 cents to physician and clinical services and 11 cents to retail prescription drugs. Together, those three categories accounted for about 74 cents of the increase. <a href="#src-1">[1]</a></p>
     <p>The pharmacy figures show why it pays to look beyond the national total. Retail prescription drug spending climbed by $45 billion, while the amount consumers paid directly for those medicines rose by only about $0.3 billion. Both trends appear in the same set of accounts.</p>

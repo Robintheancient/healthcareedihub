@@ -163,6 +163,11 @@ code { font: 600 .92em var(--font-mono); }
 .role-set ol > li { counter-increment: rq; border: 1px solid var(--line); border-left: 6px solid var(--rc); border-radius: 0 10px 10px 0; background: #fff; padding: 14px 18px 12px; }
 .role-set h3 { margin: 0 0 6px; font-size: 19px; line-height: 1.35; } .role-set h3::before { content: counter(rq) ". "; color: var(--rc); }
 .role-ev { font-size: 16px; margin: 0 0 8px; } .role-ev b { color: var(--rc); } .role-src { font-size: 14.5px; margin: 2px 0 0; }
+.article-toc { margin: 22px auto 30px; padding: 14px 18px 12px; border: 1px solid var(--line); border-top: 3px solid var(--navy); border-radius: 0 0 10px 10px; background: #fff; }
+.article-toc p { margin: 0 0 4px; font-weight: 700; } .article-toc ol { margin: 0; padding: 0; list-style: none; columns: 2; column-gap: 28px; }
+.article-toc li { break-inside: avoid; margin: 0; } .article-toc a { display: block; padding: 6px 0; font-size: 16px; line-height: 1.4; }
+@media (max-width: 640px) { .article-toc ol { columns: 1; } .article-toc a { padding: 9px 0; } }
+@media print { .article-toc { display: none; } }
 .handoff { border: 1px solid var(--line); border-top: 4px solid var(--a); border-radius: 10px; background: #fff; padding: 14px 18px; }
 .handoff pre { margin: 0; font: 15px/1.7 var(--font-body); color: var(--ink); background: none; white-space: pre-wrap; overflow-wrap: anywhere; }
 .handoff-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 10px; }

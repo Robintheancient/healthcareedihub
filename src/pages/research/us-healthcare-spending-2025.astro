@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import ShareBar from '../../components/ShareBar.astro';
+import ArticleToc from '../../components/ArticleToc.astro';
 import Callout from '../../components/Callout.astro';
 import BarChart from '../../components/BarChart.astro';
 import PairBars from '../../components/PairBars.astro';
@@ -106,6 +107,8 @@ const rx = [
         <li><b>Hospitals took 40 cents of each added dollar,</b> and almost half of the increase in what private plans paid for care.</li>
       </ul>
     </Callout>
+
+    <ArticleToc path={a.path} />
 
     <p>This article covers what changed in 2025. For the year before, including why Medicaid costs rose as enrollment fell, see <a href={u('/research/us-healthcare-spending-2024/')}>our article on 2024 health spending</a>.</p>
 
