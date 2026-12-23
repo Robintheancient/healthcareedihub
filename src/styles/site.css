@@ -848,6 +848,12 @@ main > .page.wide:not(.crumbs) ~ .next-step { max-width: 1140px; }
 .next-step h2 { font-size: 22px; margin: 0 0 10px; padding-top: 18px; border-top: 3px solid var(--navy); }
 .next-step ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; }
 .next-step a { display: block; height: 100%; border: 1px solid var(--line); border-left: 5px solid var(--a); border-radius: 0 10px 10px 0; padding: 12px 16px; text-decoration: none; color: var(--ink); background: #fff; }
+/* With three steps, the first is the main one: full width and filled. */
+.next-step li:first-child:nth-last-child(3) { grid-column: 1 / -1; }
+.next-step li:first-child:nth-last-child(3) a { background: var(--navy); border-color: var(--navy); border-left-color: var(--a-dark); }
+.next-step li:first-child:nth-last-child(3) a:hover { background: #1c3550; }
+.next-step li:first-child:nth-last-child(3) b { color: #fff; font-size: 19px; }
+.next-step li:first-child:nth-last-child(3) a > span { color: #d4dfea; }
 .next-step li:nth-child(2) a { border-left-color: var(--b); }
 .next-step a:hover { background: var(--wash); }
 .next-step b { display: block; font: 700 17px/1.35 var(--font-head); color: var(--a); }

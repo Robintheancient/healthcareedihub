@@ -46,7 +46,7 @@ const rules: [string, Next[]][] = [
     ]];
   }),
   ['/b/', [n('Read the free Prologue', '/book/prologue/', 'Start with the story the questions follow.'), n('Practice on three cases', '/b/1/practice/', 'Trace a problem from start to finish.')]],
-  ['/book/prologue/', [n('See what the book covers', '/book/', 'All 20 chapters at a glance.'), n('Transactions, one by one', '/transactions/', 'The six files behind the story.')]],
+  ['/book/prologue/', [n('Investigate Jane\'s rejected claim', '/playbooks/277ca-rejected-member-not-found/', 'Trace where it stopped, and see the usual causes of "member not found".'), n('See what the book covers', '/book/', 'All 20 chapters at a glance.'), n('Transactions, one by one', '/transactions/', 'The six files behind the story.')]],
   ['/book/', [n('Read the free Prologue', '/book/prologue/', 'Follow one claim through seven hand-offs.'), n('Chapter companions', '/b/', 'Try the practice questions before you buy.')]],
   ['/about/', [n('Where do I start?', '/free/#start', 'Pick the path that fits you.'), n('Research', '/research/', 'Articles and interactive charts.')]],
 ];

@@ -1,9 +1,13 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { SITE } from '../../config';
-import { u } from '../../lib/url';
 import '../../styles/chapters/prologue.css';
-import body from '../../content/prologue.html?raw';
+import raw from '../../content/prologue.html?raw';
+
+// Website only: say that the story is fictional before the dated opening scene.
+const h1 = '<h1>Follow One Claim</h1>';
+if (!raw.includes(h1)) throw new Error('Prologue heading changed: update the fictional-story line in prologue.astro');
+const body = raw.replace(h1, `${h1}\n<p class="fiction-line">A fictional story. The people, companies and claim are made up; the process is real.</p>`);
 
 const ld = [{
   '@context': 'https://schema.org', '@type': 'Article',
@@ -17,11 +21,9 @@ const ld = [{
   <div class="chapter-doc">
     <Fragment set:html={body} />
   </div>
-  <div class="page">
-    <p><a href={u('/book/')}>About the book</a> · <a href={u('/playbooks/999-accepted-member-not-loaded/')}>Next: a troubleshooting playbook</a></p>
-  </div>
 </Base>
 <style is:global>
+  .chapter-doc .fiction-line { font-size: 16px; color: var(--soft); margin: 6px 0 16px; }
   .chapter-doc .book { box-shadow: none; margin: 0 auto; padding-top: 24px; }
   @media (max-width: 760px) { .chapter-doc .book { padding: 20px; } }
 </style>
