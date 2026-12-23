@@ -33,10 +33,10 @@ def number(v):
     return int(s) if s.isdigit() else None
 
 
-def read(path):
+def read(path, sheet="Ind QHP"):
     import openpyxl
     book = openpyxl.load_workbook(path, read_only=True, data_only=True)
-    rows = book[next(n for n in book.sheetnames if n.endswith("Ind QHP"))].iter_rows(values_only=True)
+    rows = book[next(n for n in book.sheetnames if n.endswith(sheet))].iter_rows(values_only=True)
     head = next([str(h or "").strip() for h in r] for r in rows if "Issuer_ID" in r)
     return head, [r for r in rows if r[head.index("Issuer_ID")]]
 
@@ -45,20 +45,34 @@ def col(head, *words):
     return next(i for i, h in enumerate(head) if all(w.lower() in h.lower() for w in words))
 
 
+def dental_claims(path):
+    """In-network claims under each insurer's stand-alone dental plans. An insurer's own total covers all its plans, dental included."""
+    head, rows = read(path, "Ind SADP")
+    st, iid = head.index("State"), head.index("Issuer_ID")
+    cols = [i for i, h in enumerate(head) if h.startswith("Plan_Number_Claims_Received") and "in_network" in h.lower()]
+    assert cols, path
+    n = {}
+    for r in rows:
+        n[r[st], str(r[iid])] = n.get((r[st], str(r[iid])), 0) + sum(number(r[i]) or 0 for i in cols)
+    return n
+
+
 def main(args):
     files = dict(a.split("=", 1) for a in args)
     years = sorted(int(y) for y in files)
-    insurers, out, left_out = {}, {}, [0] * len(years)
+    insurers, out, left_out, dental_only = {}, {}, [0] * len(years), set()
     for n, year in enumerate(years):
         head, rows = read(files[str(year)])
         st, name, iid = head.index("State"), head.index("Issuer_Name"), head.index("Issuer_ID")
         got, no, ogot, ono = (col(head, w) for w in ("Issuer_Claims_Received_In", "Issuer_Claims_Denied_In", "Issuer_Claims_Received_Out", "Issuer_Claims_Denied_Out"))
-        seen, dropped = {}, set()
+        seen, dropped, dental = {}, set(), dental_claims(files[str(year)])
         for r in rows:   # insurer totals repeat on every plan row
             key, v = (r[st], str(r[iid])), tuple(number(r[i]) for i in (got, no, ogot, ono))
             assert seen.setdefault(key, v) == v, (year, key)
             label = " ".join(str(r[name]).split())
-            if v[0] and v[0] > MIN_CLAIMS and v[1] is not None and v[1] / v[0] > MAX_RATE:
+            if v[0] and dental.get(key, 0) >= v[0]:
+                dental_only.add((year, *key))   # sells medical plans too, but every claim it reported was dental
+            elif v[0] and v[0] > MIN_CLAIMS and v[1] is not None and v[1] / v[0] > MAX_RATE:
                 dropped.add(key)
             elif v[0] and v[0] > MIN_CLAIMS and v[1] is not None:
                 insurers.setdefault(key, {"v": [None] * len(years)}).update(name=label.title() if label.isupper() else label)
@@ -86,6 +100,7 @@ def main(args):
     for n, y in enumerate(years):
         v = [i["v"][n] for i in insurers.values() if i["v"][n]]
         print(y, len(v), "insurers", sum(a for a, _ in v), "received", f"{100 * sum(b for _, b in v) / sum(a for a, _ in v):.2f}% denied")
+    print("left out, dental claims only:", sorted(dental_only))
     print(data["reasons"], data["appeals"], data["outOfNetwork"])
 
 
