@@ -26,6 +26,12 @@ const ld = [{
       <li><b>Not tracked.</b> Google Analytics is not loaded on this page.</li>
     </ul>
 
+    <div class="edi-scope" id="edi-scope">
+      <p class="lead"><b>This is a quick first check. It won't catch everything.</b> A file can pass here and still be rejected by a payer.</p>
+      <div class="yes"><b>It checks</b><ul><li>Segment and group counts</li><li>Control numbers and envelopes</li><li>837: claim total against line charges</li><li>835: billed, adjusted and paid amounts</li></ul></div>
+      <div class="no"><b>It does not check</b><ul><li>Required segments or elements that are missing</li><li>Wrong codes, dates or IDs</li><li>A payer's own companion guide rules</li><li>Amounts another insurer paid on an 837</li></ul></div>
+    </div>
+
     <form id="edi-form" class="edi-form" autocomplete="off" translate="no">
       <fieldset id="edi-controls" disabled>
         <legend class="sr-only">Your test file</legend>
@@ -39,10 +45,6 @@ const ld = [{
       </fieldset>
     </form>
     <p class="search-try">No file handy? Try <button type="button" class="code-eg" data-sample="bad">wrong counts</button>, <button type="button" class="code-eg" data-sample="claim">a claim that doesn't add up</button> or <button type="button" class="code-eg" data-sample="good">a clean sample</button>.</p>
-    <div class="edi-scope" id="edi-scope">
-      <p class="yes"><b>Checks the structure and the math</b>Counts, control numbers, envelope segments and ISA length. In an 837, line charges against the claim total. In an 835, billed amounts, adjustments and payments.</p>
-      <p class="no"><b>Does not check the 5010 guide rules</b>It won't tell you that a required segment or element is missing, or that a code is wrong.</p>
-    </div>
     <noscript><p class="notice">The checker needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
 
     <p class="edi-status" id="edi-status" role="status" aria-live="polite"></p>

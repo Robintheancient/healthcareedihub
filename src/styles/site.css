@@ -762,8 +762,13 @@ ol.code-results summary:hover { background: #f4f6f8; }
 .edi-lines .is-error { background: #f6dede; box-shadow: inset 4px 0 0 var(--bad); }
 .edi-lines .is-warn { background: #f5ead4; box-shadow: inset 4px 0 0 var(--warn); }
 .edi-lines li:focus { outline: 2px solid var(--navy); outline-offset: -2px; }
-.edi-scope { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
-.edi-scope p { margin: 0; padding: 10px 14px; font-size: 15px; line-height: 1.45; background: var(--wash); border-left: 5px solid var(--ok); border-radius: 0 8px 8px 0; }
-.edi-scope .no { border-left-color: var(--soft); }
-.edi-scope b { display: block; font-family: var(--font-head); }
+.edi-scope { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0 20px; font-size: 15px; line-height: 1.45; }
+.edi-scope .lead { grid-column: 1 / -1; margin: 0; font-size: 16px; }
+.edi-scope > div { padding: 10px 14px; background: var(--wash); border-left: 5px solid var(--ok); border-radius: 0 8px 8px 0; }
+.edi-scope > .no { border-left-color: var(--bad); }
+.edi-scope div b { font-family: var(--font-head); }
+.edi-scope ul { list-style: none; margin: 4px 0 0; padding: 0; }
+.edi-scope li { padding-left: 22px; position: relative; }
+.edi-scope li::before { content: "✓"; position: absolute; left: 0; font-weight: 700; color: var(--ok); }
+.edi-scope .no li::before { content: "✕"; color: var(--bad); }
 @media (max-width: 600px) { .edi-scope { grid-template-columns: 1fr; } }

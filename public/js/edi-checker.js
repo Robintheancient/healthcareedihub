@@ -57,7 +57,7 @@
     if (bad) say(EdiCheck.plural(bad, 'problem') + ' found' + also + '.', 'is-bad');
     else {
       var sums = r.balanced.claims || r.balanced.payments;
-      say((sums ? 'All counts and control numbers match, and the dollar amounts balance.' : 'All counts and control numbers match.') + (warn ? ' ' + EdiCheck.plural(warn, 'thing') + ' to look at.' : '') + ' Required segments were not checked.', warn ? 'is-warn' : 'is-ok');
+      say((sums ? 'All counts and control numbers match, and the dollar amounts balance.' : 'All counts and control numbers match.') + (warn ? ' ' + EdiCheck.plural(warn, 'thing') + ' to look at.' : '') + ' This is not a full 5010 check, so a payer could still reject the file.', warn ? 'is-warn' : 'is-ok');
     }
 
     r.issues.slice(0, MAX_ISSUES).forEach(function (x) {
