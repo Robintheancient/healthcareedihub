@@ -2,7 +2,7 @@
 import ComingSoon from '../components/ComingSoon.astro';
 import { u } from '../lib/url';
 ---
-<ComingSoon title="Corporate training" path="/corporate-training/" interest="corporate" sends="news about corporate training"
+<ComingSoon title="Corporate training" path="/corporate-training/"
   kicker="For healthcare teams"
   description="Healthcare EDI training for health plans, providers, clearinghouses and vendors: team licenses and instructor-led sessions from the payer side. Coming soon."
   lede="Training for health plans, provider organizations, clearinghouses and vendors. Operations, analysts, QA and IT staff learn one shared picture of the process."
@@ -15,9 +15,7 @@ import { u } from '../lib/url';
     { text: 'See what the book covers', href: '/book/' },
     { text: 'Start with the free Learn section', href: '/free/' },
   ]}>
-  <Fragment slot="before-signup">
-    <h2>Planning a team session?</h2>
-    <p>Tell us about your team and the transactions you work with. It helps us plan the first sessions.</p>
-    <p><a class="btn primary" href={u('/contact/?topic=corporate-training')}>Describe your training needs</a></p>
-  </Fragment>
+  <h2>Planning a team session?</h2>
+  <p>Tell us about your team and the transactions you work with. It helps us plan the first sessions.</p>
+  <p><a class="btn primary" href={u('/contact/?topic=corporate-training')}>Describe your training needs</a></p>
 </ComingSoon>
