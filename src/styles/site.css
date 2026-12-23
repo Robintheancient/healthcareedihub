@@ -156,6 +156,13 @@ code { font: 600 .92em var(--font-mono); }
 .pb-jump .btn:hover { background: #eef3f8; }
 @media (max-width: 560px) { .pb-jump .btn { flex: 1 1 100%; } }
 #causes, #check { scroll-margin-top: 16px; }
+.role-set { --rc: var(--a); scroll-margin-top: 16px; margin: 34px 0 0; }
+.role-set.is-analyst { --rc: var(--b); } .role-set.is-testing { --rc: #3b5b7a; }
+.role-set h2 { margin-bottom: 2px; } .role-who { color: var(--soft); margin: 0 0 12px; }
+.role-set ol { list-style: none; counter-reset: rq; margin: 0; padding: 0; display: grid; gap: 14px; }
+.role-set ol > li { counter-increment: rq; border: 1px solid var(--line); border-left: 6px solid var(--rc); border-radius: 0 10px 10px 0; background: #fff; padding: 14px 18px 12px; }
+.role-set h3 { margin: 0 0 6px; font-size: 19px; line-height: 1.35; } .role-set h3::before { content: counter(rq) ". "; color: var(--rc); }
+.role-ev { font-size: 16px; margin: 0 0 8px; } .role-ev b { color: var(--rc); } .role-src { font-size: 14.5px; margin: 2px 0 0; }
 .handoff { border: 1px solid var(--line); border-top: 4px solid var(--a); border-radius: 10px; background: #fff; padding: 14px 18px; }
 .handoff pre { margin: 0; font: 15px/1.7 var(--font-body); color: var(--ink); background: none; white-space: pre-wrap; overflow-wrap: anywhere; }
 .handoff-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 10px; }
