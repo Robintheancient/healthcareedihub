@@ -21,6 +21,7 @@ const parts = [
   ['VII · Government reporting', '18–19', 'Medicare Advantage and Medicaid encounters'],
   ['VIII · Modern context', '20 + capstone', 'APIs and FHIR, then a full trace of a claim problem'],
 ];
+import companions from '../../data/companions.json';
 import AuthorCard from '../../components/AuthorCard.astro';
 ---
 <Base fiction title={SITE.bookTitle} description={`${SITE.bookTitle}: ${SITE.bookSubtitle}. Contents, the free Prologue and chapter companions.`} crumbs={[{ name: 'Book', path: '/book/' }]} jsonLd={ld} ogType="book">
@@ -39,6 +40,7 @@ import AuthorCard from '../../components/AuthorCard.astro';
       <div class="book-cta">
         <a class="btn primary light" href={u('/book/prologue/')}>Read the free Prologue</a>
         <a class="btn outline" href="#contents">See what's inside</a>
+        <p class="cta-now"><a href={u('/b/')}>{companions.length} free chapter companions are ready now</a></p>
         <p class="cta-note">The Prologue follows one claim through seven hand-offs and two different "no" answers.</p>
       </div>
     </div>
