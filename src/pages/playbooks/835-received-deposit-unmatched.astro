@@ -42,6 +42,8 @@ const steps = [
     <h2>Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, the posting is right." />
 
+    <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> checks that an 835's lines, claims and payment total add up. It runs in your browser, so nothing is sent or saved.</p>
+
     <h2>Jane's claim</h2>
     <p>Dana expected {money(jane.paid)} from Lone Peak for Jane's MRI on April 23 and found a deposit of {money(jane.deposit)}. The deposit and the 835 carried the same trace number. The 835 showed the reversal of the denied claim, the new paid claim for {money(jane.paid)}, and a <Term slug="provider-level-adjustment" /> taking back {money(jane.recovery)} for an earlier overpayment on another Capitol patient's claim, which Lone Peak had notified Capitol about in writing on March 2. {money(jane.paid)} minus {money(jane.recovery)} is {money(jane.deposit)}. Dana posted the {money(jane.paid)} to Jane's claim and the {money(jane.recovery)} recovery to the other patient's claim.</p>
 

@@ -2,6 +2,7 @@
 import '../styles/site.css';
 import { SITE } from '../config';
 import LogoMark from '../components/LogoMark.astro';
+import NextStep from '../components/NextStep.astro';
 import { u } from '../lib/url';
 
 interface Crumb { name: string; path: string }
@@ -28,7 +29,7 @@ const path = Astro.url.pathname;
 
 // `match` = extra sections that light up the same menu item.
 const nav = [
-  { name: 'Free resources', path: '/free/', match: ['/playbooks/', '/glossary/'] },
+  { name: 'Free resources', path: '/free/', match: ['/playbooks/', '/glossary/', '/transactions/'] },
   { name: 'Tools', path: '/tools/', match: ['/free/code-lookup/', '/free/edi-file-checker/', '/free/edi-file-compare/'] },
   { name: 'Research', path: '/research/' },
   ...(SITE.coursesInLibrary ? [] : [{ name: 'Courses', path: '/courses/' }]),
@@ -43,6 +44,7 @@ const indexed = search && !noindex && !SITE.noindex;
 const p0 = path.replace(/^\/+/, '/');
 const section = p0.startsWith(u('/glossary/')) ? 'Glossary'
   : p0.startsWith(u('/playbooks/')) ? 'Playbooks'
+  : p0.startsWith(u('/transactions/')) ? 'Transactions'
   : p0.startsWith(u('/research/')) ? 'Research'
   : p0.startsWith(u('/b/')) || p0.startsWith(u('/book/')) ? 'Book'
   : p0.startsWith(u('/free/videos/')) ? 'Videos'
@@ -175,6 +177,7 @@ const csp = privatePage ? [
       </nav>
     )}
     <slot />
+    {!noindex && <NextStep path={path.slice(u('/').length - 1)} />}
   </main>
   <footer class="site-footer">
     <div class="wrap">

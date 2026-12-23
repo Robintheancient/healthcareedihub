@@ -40,6 +40,8 @@ const steps = [
     <h2>Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, the claim is in adjudication: track it to a decision with claim status (276/277)." />
 
+    <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> lays out an 837 one segment per line, so you can compare the member ID with the card. It runs in your browser, so nothing is sent or saved.</p>
+
     <h2>The usual causes of "member not found"</h2>
     <StackTable caption="Causes" head={['Cause', 'What you see', 'Usual fix']} rows={[
       ['ID keyed wrong at registration', 'The claim ID differs from the card by a digit or a prefix', 'Correct the ID from the card; fix front-desk capture'],

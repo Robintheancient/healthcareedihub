@@ -1,5 +1,6 @@
 ---
 import ComingSoon from '../components/ComingSoon.astro';
+import { u } from '../lib/url';
 ---
 <ComingSoon title="Corporate training" path="/corporate-training/" interest="corporate"
   kicker="For healthcare teams"
@@ -13,4 +14,8 @@ import ComingSoon from '../components/ComingSoon.astro';
   meanwhile={[
     { text: 'See what the book covers', href: '/book/' },
     { text: 'Browse the free resources', href: '/free/' },
-  ]} />
+  ]}>
+  <h2>Talk to us</h2>
+  <p>Tell us about your team and the transactions you work with. It helps us plan the first sessions.</p>
+  <p><a class="btn primary" href={u('/contact/?topic=corporate-training')}>Talk to us</a></p>
+</ComingSoon>

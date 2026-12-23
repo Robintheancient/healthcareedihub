@@ -92,6 +92,8 @@ const ld = [...(chVideos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Reco
       </>
     )}
 
+    {['04', '05'].includes(c.ch) && <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> shows the envelopes one segment per line and finds wrong counts and control numbers. It runs in your browser, so nothing is sent or saved.</p>}
+
     <section class="practice" aria-labelledby="practice-key">
       <h2 id="practice-key">Practice answer key</h2>
       <div class="comp-tools">

@@ -1,0 +1,12 @@
+---
+// The six core transactions in the order a claim's life follows. `current` marks the page you are on.
+import { transactions } from '../data/transactions';
+import { u } from '../lib/url';
+interface Props { current?: string }
+const { current } = Astro.props;
+---
+<nav class="tx-flow" aria-label="Core transactions, in order">
+  <ol>{transactions.map((t) => (
+    <li><a href={u(`/transactions/${t.slug}/`)} aria-current={t.slug === current ? 'page' : undefined}><b>{t.num}</b><span>{t.name}</span></a></li>
+  ))}</ol>
+</nav>
