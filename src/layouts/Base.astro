@@ -17,10 +17,11 @@ interface Props {
   ogImageAlt?: string;
   ogTitle?: string;     // social-card title (can be longer than the <title> tag)
   search?: boolean;     // false = leave this page out of the site search index
+  fiction?: boolean; // true = page uses the fictional running case or synthetic transaction examples: footer shows the fictional-data note
   privatePage?: boolean; // true = no analytics, no account script, and the browser blocks every connection, form post and frame
 }
 
-const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false, ogImage = '/og-default.png', ogImageAlt = 'HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded.', ogTitle, search = true, privatePage = false } = Astro.props;
+const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false, ogImage = '/og-default.png', ogImageAlt = 'HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded.', ogTitle, search = true, privatePage = false, fiction = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = title.startsWith(SITE.name) ? title : `${title} | ${SITE.name}`;   // home page leads with the brand
 const path = Astro.url.pathname;
@@ -184,7 +185,7 @@ const csp = privatePage ? [
           <li><a href={u('/contact/')}>Contact</a></li>
         <li><a href="https://www.youtube.com/@HealthcareEDIHub" rel="me noopener">YouTube</a></li>
       </ul>
-      <p><b>Fictional data.</b> Jane Rivera, her family, the providers and the health plans on this site are fictional. All identifiers and transaction excerpts are synthetic teaching examples: do not send them to a live system, and never paste real patient data into this site.</p>
+      {fiction && <p><b>Fictional data.</b> The people, providers, health plans, identifiers and transaction excerpts on this page are fictional teaching examples: do not send them to a live system, and never paste real patient data into this site.</p>}
       <p>Independent educational site. Not affiliated with or endorsed by X12, the Centers for Medicare &amp; Medicaid Services (CMS), any health plan, clearinghouse or software vendor. X12 and other product names are trademarks of their respective owners. Not legal, coding or compliance advice.</p>
       <p>© 2026 {SITE.owner}. All rights reserved.</p>
     </div>
