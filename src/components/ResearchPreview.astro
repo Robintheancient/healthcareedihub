@@ -36,7 +36,7 @@ const page = '/research/data/marketplace-claim-denials/';
           <p><a class="btn primary" href={u(page)}>Look up your state or insurer</a></p>
         </div>
       </div>
-      <div class="dsrc"><p><b>Source:</b> CMS, Transparency in Coverage public use files. The rates are our calculation. One claim can have more than one reason, and reasons under 1% are left out.</p></div>
+      <div class="dsrc"><p><b>Source:</b> CMS, Transparency in Coverage public use files. The rates are our calculation, from insurers with more than {raw.minClaims.toLocaleString('en-US')} claims. One insurer’s {years[end]} figure was left out, from the totals too, as a likely reporting error. One claim can have more than one reason, and reasons under 1% are left out.</p></div>
     </article>
   </div>
 </section>
