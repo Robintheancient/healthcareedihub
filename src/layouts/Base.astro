@@ -19,10 +19,11 @@ interface Props {
   ogTitle?: string;     // social-card title (can be longer than the <title> tag)
   search?: boolean;     // false = leave this page out of the site search index
   fiction?: boolean; // true = page uses the fictional running case or synthetic transaction examples: footer shows the fictional-data note
+  crumbsInPage?: boolean; // true = the page draws its own breadcrumb line (search engines still get the label)
   privatePage?: boolean; // true = no analytics, no account script, and the browser blocks every connection, form post and frame
 }
 
-const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false, ogImage = '/og-default.png', ogImageAlt = 'HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded.', ogTitle, search = true, privatePage = false, fiction = false } = Astro.props;
+const { title, description, crumbs = [], jsonLd = [], ogType = 'website', author = SITE.author, noindex = false, ogImage = '/og-default.png', ogImageAlt = 'HealthcareEDIHub logo and tagline: From enrollment to payment. Healthcare EDI, decoded.', ogTitle, search = true, privatePage = false, crumbsInPage = false, fiction = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const fullTitle = title.startsWith(SITE.name) ? title : `${title} | ${SITE.name}`;   // home page leads with the brand
 const path = Astro.url.pathname;
@@ -166,7 +167,7 @@ const csp = privatePage ? [
   </header>
   <main id="content" data-pagefind-body={indexed ? '' : undefined}>
     {indexed && <span hidden data-pagefind-filter={`section:${section}`}></span>}
-    {crumbs.length > 0 && (
+    {crumbs.length > 0 && !crumbsInPage && (
       <nav class="crumbs page wide" data-pagefind-ignore aria-label="Breadcrumb" style="padding-bottom:0">
         <ol>
           <li><a href={u('/')}>Home</a></li>

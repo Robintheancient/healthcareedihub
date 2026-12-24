@@ -16,98 +16,121 @@ const jsonLd = [{
   provider: { '@type': 'Organization', name: SITE.name, legalName: SITE.owner, url: new URL(u('/'), Astro.site).href },
 }];
 ---
-<Base fiction title="Healthcare EDI Training for Teams" description={description} jsonLd={jsonLd} crumbs={[{ name: 'Training inquiry', path }]}>
-  <div class="page wide prose">
-    <div class="tr-hero">
-      <div>
-        <div class="kicker">For healthcare teams <span class="tag a">Now taking inquiries for 2027</span></div>
-        <h1>Healthcare EDI training for your team</h1>
-        <p class="lede">Help your operations, QA and IT teams trace a claim, find where it went wrong and know who acts next. They practice together in live sessions built around your team's work.</p>
-        <p class="tr-go"><a class="btn primary" href="#inquiry">Request a quote</a> <a class="btn outline" href="#agendas">View sample agendas</a></p>
-        <p class="tr-by">Taught by <a href="#instructors">{SITE.author}</a>, with two decades in U.S. healthcare payer IT, and a team of experienced healthcare EDI professionals.</p>
+<Base fiction crumbsInPage title="Healthcare EDI Training for Teams" description={description} jsonLd={jsonLd} crumbs={[{ name: 'Training inquiry', path }]}>
+  <div class="ta">
+    <section class="hero-t">
+      <div class="w split">
+        <div>
+          <nav class="crumb" aria-label="Breadcrumb" data-pagefind-ignore><a href={u('/')}>Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Training inquiry</span></nav>
+          <p class="eyebrow">Taking inquiries for 2027</p>
+          <h1>Healthcare EDI training <span>for your team</span></h1>
+          <p class="intro">Help operations, QA and IT teams trace a claim, find where it went wrong and decide who acts next. Practice together in live sessions tailored to your work.</p>
+          <p class="buttons"><a class="go" href="#inquiry">Request a quote <span aria-hidden="true">→</span></a><a class="go second" href="#agendas">View sample agendas</a></p>
+          <p class="by">Led by <a href="#instructors">{SITE.author}</a>, 20 years in U.S. healthcare payer IT, with a team of experienced healthcare EDI professionals</p>
+        </div>
+        <TrainingArt />
       </div>
-      <TrainingArt />
-    </div>
-    <ul class="stat-row">
-      <li><b>Live remote</b><span>On-site on request</span></li>
-      <li><b>4 formats</b><span>90 minutes to 6 weeks</span></li>
-      <li><b>12 topics</b><span>Pick one or combine</span></li>
-      <li class="key"><b>2 business days</b><span>To get a response</span></li>
+    </section>
+
+    <ul class="facts w">
+      <li><b>Live remote training</b>On-site by request</li>
+      <li><b>4 formats</b>90 minutes to six weeks</li>
+      <li><b>12 topics</b>Choose one or combine</li>
+      <li><b>2 business days</b>To receive a response</li>
     </ul>
 
-    <h2 id="who">What your team will learn to do</h2>
-    <p>For health plans, provider organizations, clearinghouses and vendors. The introductory sessions need no EDI background.</p>
-    <ul class="tr-roles">{roles.map(([who, can]) => <li><h3>{who}</h3><p>{can}</p></li>)}</ul>
+    <section class="block tint" id="who"><div class="w">
+      <p class="eyebrow">Who we train</p>
+      <h2>What your team will learn to do</h2>
+      <p>For health plans, providers, clearinghouses and vendors. Introductory sessions assume no prior EDI experience.</p>
+      <ul class="roles">{roles.map(([who, can]) => <li><h3>{who}</h3>{can}</li>)}</ul>
+    </div></section>
 
-    <h2 id="formats">Choose a format</h2>
-    <div class="tr-table"><table class="stack">
-      <thead><tr><th scope="col">Format</th><th scope="col">Length</th><th scope="col">Best for</th></tr></thead>
-      <tbody>{formats.map((f) => <tr><td data-label="Format"><b>{f.name}</b></td><td data-label="Length">{f.length}</td><td data-label="Best for">{f.best}</td></tr>)}</tbody>
-    </table></div>
-    <p id="remote"><b>Every format runs live and remote.</b> A remote full day can be split over two days. We also come on-site on request, which needs more notice and is quoted separately.</p>
-
-    <h2 id="agendas">Sample agendas</h2>
-    <p>These are starting points. We adjust the topics and the pace to your team.</p>
-    <div class="tr-agendas">{agendas.map((a) => (
-      <details class="opt">
-        <summary>{a.title} <span>{a.format}</span></summary>
-        <table><thead><tr>{a.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
-          <tbody>{a.rows.map(([t, x]) => <tr><td>{t}</td><td>{x}</td></tr>)}</tbody></table>
-      </details>
-    ))}</div>
-    <div class="tr-cta">
-      <div><b>Not sure which format fits?</b><span>Tell us what your team needs to do better, and we'll suggest a plan.</span></div>
-      <a class="btn primary" href="#inquiry">Discuss your training needs</a>
-    </div>
-
-    <h2 id="topics">Topics</h2>
-    <p>Each one starts with the business process in plain English, then opens the file that carries it. How deep we go into the file depends on who is in the room.</p>
-    <div class="tr-topics">{topicGroups.map((g) => (
-      <details open data-fold>
-        <summary><h3>{g.name}</h3><span>{g.topics.length} topics</span></summary>
-        <ul>{g.topics.map((t) => <li><b>{t.name}</b>{t.codes && <span class="tr-code">{t.codes}</span>}<p>{t.text}</p></li>)}</ul>
-      </details>
-    ))}</div>
-
-    <h2 id="instructors">Who teaches</h2>
-    <div class="tr-who">
-      <img src={u('/mohan-bhupathiraju.webp')} width="480" height="640" alt={SITE.author} loading="lazy" decoding="async" />
-      <div>
-        <p><b>{SITE.author} and a team of experienced healthcare EDI professionals</b> who do this work, not only teach it.</p>
-        <p>Mohan has spent two decades in U.S. healthcare payer IT, testing and delivering enrollment, claims and payment workflows for more than a dozen payers.</p>
-        <p><a href={u('/about/#mohan')}>Read more about Mohan and the team</a></p>
+    <section class="block"><div class="w">
+      <div class="pair">
+        <div id="formats">
+          <p class="eyebrow">Delivery options</p>
+          <h2>Choose a format</h2>
+          <table>
+            <thead><tr><th scope="col">Format</th><th scope="col">Duration</th><th scope="col">Best for</th></tr></thead>
+            <tbody>{formats.map((f) => <tr><td>{f.name}</td><td>{f.length}</td><td>{f.best}</td></tr>)}</tbody>
+          </table>
+          <p class="note">All formats run live and remote. The full day includes breaks, and a remote one can be split over two days. On-site workshops need more notice and are quoted separately, with travel included.</p>
+        </div>
+        <div id="agendas">
+          <p class="eyebrow">Inside a session</p>
+          <h2>Sample agendas</h2>
+          {agendas.map((a) => (
+            <details><summary><span>{a.title}<small>{a.format}</small></span></summary>
+              <ol>{a.rows.map(([t, x]) => <li><b>{t}</b><span>{x}</span></li>)}</ol></details>
+          ))}
+        </div>
       </div>
-    </div>
+      <div class="banner">
+        <div><h3>Not sure which format fits?</h3>Tell us what your team needs to do better. We'll suggest a plan.</div>
+        <a class="go" href="#inquiry">Discuss your training needs <span aria-hidden="true">→</span></a>
+      </div>
+    </div></section>
 
-    <h2 id="samples">See how we teach</h2>
-    <p>Try two free samples before you contact us. No sign-up needed.</p>
-    <ul class="tr-samples">
-      <li><h3><a href={u('/book/prologue/')}>Read the free Prologue</a></h3><p>Follow Jane's claim through seven hand-offs, in plain English.</p></li>
-      <li><h3><a href={u('/free/edi-file-exercise/')}>Find and fix a claim file</a></h3><p>Find the errors in a fictional file, the kind of practice we use in a session.</p></li>
-    </ul>
-
-    <h2 id="questions">Common questions</h2>
-    <div class="tr-faq">{faqs.map((f) => <details class="opt"><summary>{f.q}</summary><p>{f.a}</p></details>)}</div>
-
-    <h2 id="inquiry">Request a training quote</h2>
-    <p class="contact-intro">Only three boxes are required, and asking doesn't commit you to anything.</p>
-    <div class="tr-ask">
-      <ol class="tr-steps contact-intro">{steps.map(([h, t]) => <li><h3>{h}</h3><p>{t}</p></li>)}</ol>
+    <section class="block tint" id="topics"><div class="w pair">
       <div>
-        <form class="contact-form tr-form" id="contact-form" method="post" action={action}>
-          <div class="tr-two">
+        <p class="eyebrow">Build your program</p>
+        <h2>Explore all 12 topics</h2>
+        <p>Start with the business process in plain English. Then open the file that carries it. We tailor the technical depth to the people in the room.</p>
+      </div>
+      <div>{topicGroups.map((g) => (
+        <details><summary><span>{g.name}<small>{g.short}</small></span></summary>
+          {g.topics.map((t) => <p><strong>{t.name}</strong>{t.codes && <code>{t.codes}</code>}<br />{t.text}</p>)}</details>
+      ))}</div>
+    </div></section>
+
+    <section class="block dark"><div class="w pair">
+      <div id="instructors">
+        <p class="eyebrow">Meet your instructors</p>
+        <h2>{SITE.author} and team</h2>
+        <div class="bio">
+          <img src={u('/mohan-bhupathiraju.webp')} width="480" height="640" alt={SITE.author} loading="lazy" decoding="async" />
+          <div>
+            <p>Mohan brings 20 years of experience in U.S. healthcare payer IT. He teaches with a team of experienced healthcare EDI professionals who do this work, not only teach it.</p>
+            <p><a href={u('/about/#mohan')}>More about Mohan and the team</a></p>
+          </div>
+        </div>
+      </div>
+      <div id="samples">
+        <p class="eyebrow">Try a lesson</p>
+        <h2>See how we teach</h2>
+        <p>Follow one claim across seven hand-offs, or try finding and fixing a problem in a sample claim file. Both are free, with no sign-up.</p>
+        <p class="links"><a href={u('/book/prologue/')}>Read the free Prologue</a><a href={u('/free/edi-file-exercise/')}>Try the exercise</a></p>
+      </div>
+    </div></section>
+
+    <section class="block" id="questions"><div class="w pair">
+      <div><p class="eyebrow">Planning a session</p><h2>Common questions</h2></div>
+      <div>{faqs.map((f) => <details><summary><span>{f.q}</span></summary><p>{f.a}</p></details>)}</div>
+    </div></section>
+
+    <section class="block tint" id="inquiry"><div class="w pair ask">
+      <div>
+        <p class="eyebrow">Get started</p>
+        <h2>Request a training quote</h2>
+        <p class="contact-intro">Only three fields are required. A rough idea is enough, and there's no obligation to book.</p>
+        <ol class="steps contact-intro">{steps.map(([h, t], i) => <li><b>{i + 1}. {h}</b>{t}</li>)}</ol>
+      </div>
+      <div>
+        <form class="contact-form" id="contact-form" method="post" action={action}>
+          <div class="two">
             <div><label for="t-name">Name *</label><input id="t-name" name="name" type="text" autocomplete="name" required disabled={!live} /></div>
             <div><label for="t-email">Work email *</label><input id="t-email" name="email" type="email" autocomplete="email" required disabled={!live} /></div>
             <div><label for="t-org">Organization *</label><input id="t-org" name="organization" type="text" autocomplete="organization" required disabled={!live} /></div>
-            <div><label for="t-size">How many people?</label>
+            <div><label for="t-size">Team size</label>
               <select id="t-size" name="team_size" disabled={!live}><option>Not sure yet</option><option>1 to 10</option><option>11 to 25</option><option>26 to 50</option><option>More than 50</option></select></div>
           </div>
           <label for="t-msg">What would you like your team to do better?</label>
           <textarea id="t-msg" name="message" rows="4" aria-describedby="t-warn" disabled={!live}></textarea>
-          <p class="tr-warn" id="t-warn"><b>Never include patient, member or claim data.</b></p>
-          <details class="opt tr-prefs">
-            <summary>Add preferences (optional)</summary>
-            <div class="tr-two">
+          <p class="warn" id="t-warn"><b>Never include patient, member or claim data.</b></p>
+          <details class="prefs">
+            <summary>Add training preferences (optional)</summary>
+            <div class="two">
               <div><label for="t-format">Format</label>
                 <select id="t-format" name="format" disabled={!live}><option>Not sure yet</option>{formats.map((f) => <option>{f.name}</option>)}</select></div>
               <div><label for="t-place">Remote or on-site?</label>
@@ -117,12 +140,12 @@ const jsonLd = [{
             </div>
             <fieldset disabled={!live}>
               <legend>Topics you're interested in</legend>
-              <div class="tr-checks">{topicGroups.flatMap((g) => g.topics).map((t) => <label><input type="checkbox" name="topics" value={t.name} /> <span>{t.name}</span></label>)}</div>
+              <div class="checks">{topicGroups.flatMap((g) => g.topics).map((t) => <label><input type="checkbox" name="topics" value={t.name} /> <span>{t.name}</span></label>)}</div>
             </fieldset>
           </details>
           <div class="hp" aria-hidden="true"><label for="t-gotcha">Leave this empty</label><input id="t-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
           <input type="hidden" name="_subject" value="HealthcareEDIHub training inquiry" />
-          <button type="submit" class="btn primary" disabled={!live}>Request my quote</button>
+          <button type="submit" class="go" disabled={!live}>Request my quote <span aria-hidden="true">→</span></button>
           <p class="signup-note">{live
             ? <>We reply within 2 business days, with a quote or a few questions. Formspree, our form provider, delivers your message. See the <a href={u('/privacy/#contact')}>privacy policy</a>.</>
             : <>The inquiry form opens shortly.</>}</p>
@@ -133,77 +156,81 @@ const jsonLd = [{
         </div>
         <p class="contact-error" id="contact-error" role="alert" hidden></p>
       </div>
-    </div>
+    </div></section>
   </div>
   <script src={u('/js/training.js')} defer></script>
   {live && <script src={u('/js/contact.js')} defer></script>}
 </Base>
 
 <style>
-  .tr-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 24px 40px; align-items: center; }
-  .page .tr-hero h1 { font-size: clamp(30px, 4.4vw, 44px); line-height: 1.12; }
-  .tr-hero .tr-go { margin: 18px 0 14px; }
-  .tr-by { margin: 0; font-size: 16px; color: var(--soft); }
-  @media (max-width: 960px) { .stat-row b { font-size: 22px; } }
-  @media (max-width: 860px) { .tr-hero { grid-template-columns: minmax(0, 1fr); } }
-  @media (max-width: 560px) { .stat-row { grid-template-columns: 1fr 1fr; } .stat-row b { font-size: 20px; } .tr-hero .btn { font-size: 15px; padding: 12px 13px; margin-right: 6px; } }
-  .tr-roles, .tr-samples, .tr-steps { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 14px; }
-  .page :is(.tr-roles, .tr-samples, .tr-steps) h3 { margin: 0 0 4px; font-size: 18px; }
-  :is(.tr-roles, .tr-samples, .tr-steps) p { margin: 0; font-size: 16px; }
-  .tr-roles { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
-  .tr-roles li { --rc: #0f5f5a; border-left: 4px solid var(--rc); background: #f2f7f6; border-radius: 0 10px 10px 0; padding: 12px 16px; }
-  .tr-roles li:nth-child(3n + 2) { --rc: #3b5b7a; background: #f3f6f9; } .tr-roles li:nth-child(3n) { --rc: #9a4a1c; background: #fbf6f1; }
-  .page.wide > :is(.tr-table, .tr-agendas, .tr-faq, .tr-cta, .tr-who) { max-width: 1100px; margin: 16px 0 !important; }
-  .tr-table table { margin: 0; font-size: 16px; }
-  .tr-table tbody tr { --fc: #0f5f5a; } .tr-table tbody tr:nth-child(2) { --fc: #3b5b7a; } .tr-table tbody tr:nth-child(3) { --fc: #9a4a1c; } .tr-table tbody tr:nth-child(4) { --fc: #8a5a12; }
-  .tr-table td { white-space: nowrap; } .tr-table td:last-child { white-space: normal; }
-  .tr-table td:first-child { border-left: 5px solid var(--fc); color: var(--fc); }
-  @media (max-width: 760px) {
-    .tr-table tr { border-left: 5px solid var(--fc); } .tr-table td:first-child { border-left: 0; font-size: 18px; }
-    .tr-table td::before { display: none !important; } .tr-table table.stack td { padding: 2px 0; white-space: normal; }
+  /* This page has its own full-width bands. Colors come from the site palette. */
+  .ta { --ink: #0c2338; color: #405669; font-size: 17px; line-height: 1.55; }
+  .ta :is(h1, h2, h3, p, ul, ol) { margin: 0; }
+  .ta :is(ul, ol) { list-style: none; padding: 0; }
+  .ta :is(h1, h2, h3, strong, summary, th, b) { color: var(--ink); }
+  .ta :is(h1, h2, h3) { line-height: 1.13; letter-spacing: -.03em; font-family: var(--font-head); }
+  .ta h1 { font-size: clamp(33px, 4.1vw, 54px); margin: 0 0 20px; } .ta h1 span { color: var(--a); }
+  .ta h2 { font-size: clamp(28px, 2.7vw, 40px); margin-bottom: 17px; }
+  .ta a { color: var(--a); text-underline-offset: 4px; }
+  .ta :is(a, summary, button):focus-visible { outline: 3px solid #db8238; outline-offset: 3px; }
+  .w { width: min(1100px, 100% - 40px); margin-inline: auto !important; }
+  .hero-t { background: linear-gradient(112deg, #f8fcfb 28%, #e4f5f3); }
+  .split, .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; }
+  .split { grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); align-items: center; padding: 32px 0 46px; }
+  .pair { gap: 6%; align-items: start; }
+  .crumb { font-size: 14.5px; margin-bottom: 26px; } .crumb > span[aria-hidden] { margin: 0 5px; }
+  .ta .eyebrow { display: flex; align-items: center; gap: 9px; margin-bottom: 14px; font: 700 12.5px/1.4 var(--font-head); letter-spacing: 1.4px; text-transform: uppercase; color: var(--a); }
+  .eyebrow::before { content: ""; width: 24px; height: 3px; background: #db8148; }
+  .intro { max-width: 530px; font-size: 19px; }
+  .ta .buttons { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 26px; }
+  .ta .go { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 12px 20px; border: 1px solid var(--a); border-radius: 7px; background: var(--a); color: #fff; font: 700 16px var(--font-head); text-decoration: none; cursor: pointer; }
+  .ta .go:hover { background: #084843; } .ta .second { background: transparent; border-color: #7f9ea4; color: var(--ink); } .ta .second:hover { background: #dcecea; }
+  .ta .by { margin-top: 22px; font-size: 15.5px; max-width: 530px; } .by a { font-weight: 700; }
+  .ta .facts { display: grid; grid-template-columns: repeat(4, 1fr); padding: 25px 0; font-size: 15px; }
+  .facts li { padding: 0 20px; border-left: 1px solid var(--line); } .facts li:first-child { padding-left: 0; border: 0; }
+  .facts b { display: block; font-size: 20px; letter-spacing: -.4px; }
+  .block { padding: 58px 0; border-top: 1px solid var(--line); scroll-margin-top: 0; } .tint { background: #f4f8f9; }
+  .ta .roles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 25px 38px; margin-top: 30px; }
+  .roles li { padding-left: 17px; border-left: 3px solid #50afa5; font-size: 16px; } .roles h3 { font-size: 19px; margin-bottom: 7px; letter-spacing: -.015em; }
+  .ta table { width: 100%; border-collapse: collapse; text-align: left; font-size: 16px; }
+  .ta :is(th, td) { padding: 14px 8px; border-bottom: 1px solid var(--line); } .ta th { font-size: 14px; background: #e3efef; } .ta td:first-child { font-weight: 700; color: var(--ink); }
+  .ta .note { margin-top: 14px; font-size: 14.5px; }
+  .ta details { border-bottom: 1px solid #cbdcdf; }
+  .ta summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; padding: 15px 0; font-weight: 700; list-style: none; cursor: pointer; }
+  .ta summary::-webkit-details-marker { display: none; }
+  .ta summary::after { content: "+"; font-size: 24px; line-height: 1; color: var(--a); } .ta details[open] > summary::after { content: "\2212"; }
+  .ta summary small { display: block; margin-top: 2px; font-size: 14px; font-weight: 600; color: var(--a); }
+  .ta details > :is(p, ol) { margin: 0 0 17px; font-size: 16px; }
+  .ta details ol li { display: grid; grid-template-columns: 70px 1fr; margin: 7px 0; } .ta details ol b { color: var(--a); }
+  .ta code { margin-left: 8px; padding: 1px 7px; border: 1px solid #a9c8c6; border-radius: 6px; background: #fff; color: var(--a); font: 600 13px var(--font-mono); }
+  .banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-top: 36px; padding: 22px 28px; border-radius: 10px; background: #daefeb; }
+  .banner h3 { font-size: 21px; margin-bottom: 4px; }
+  .dark { background: var(--navy); border: 0; } .ta .dark :is(h2, strong) { color: #fff; } .ta .dark p { color: #d3e4ea; } .ta .dark :is(.eyebrow, a) { color: #8ae1d5; }
+  .bio { display: grid; grid-template-columns: 116px 1fr; gap: 20px; } .bio img { width: 116px; height: 146px; object-fit: cover; object-position: 50% 15%; border-radius: 10px; }
+  .bio p + p, .ta .links { margin-top: 14px; } .links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+  .dark .pair > div + div { padding-left: 10%; border-left: 1px solid #365267; }
+  .ask { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); }
+  .steps li { margin: 20px 0 0; } .steps b { display: block; color: var(--a); } .ta [hidden] { display: none; }
+  .ta form.contact-form { gap: 12px; margin: 0; padding: 26px 28px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
+  .ta form.contact-form > * { max-width: none; } .ta form.contact-form label { margin: 0; color: var(--ink); }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px; } .two > div { display: grid; gap: 6px; align-content: start; }
+  .warn { font-size: 14.5px; } .prefs summary { padding: 8px 0; } .prefs[open] { padding-bottom: 12px; }
+  .ta fieldset { border: 0; padding: 0; margin: 16px 0 0; min-width: 0; } .ta legend { padding: 0; margin-bottom: 4px; font: 700 15px var(--font-head); color: var(--ink); }
+  .checks { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  .ta form.contact-form .checks label { display: flex; align-items: center; gap: 10px; min-height: 44px; font: 16px/1.3 var(--font-body); cursor: pointer; }
+  .ta form.contact-form .checks input { width: 20px; height: 20px; min-height: 0; margin: 0; flex: none; accent-color: var(--a); }
+  .ta form.contact-form .go { justify-self: stretch; margin: 4px 0 0; } .ta .signup-note { font-size: 14px; }
+  .ta .contact-sent { margin: 0; background: #fff; } .ta .contact-sent h2 { font-size: 26px; }
+  @media (max-width: 860px) {
+    .split, .pair, .ask { grid-template-columns: minmax(0, 1fr); } .split { gap: 22px; padding: 22px 0 28px; } .pair { gap: 34px; } .crumb { margin-bottom: 18px; }
+    .ta .roles, .ta .facts { grid-template-columns: 1fr 1fr; } .ta .facts { gap: 16px 0; } .facts li:nth-child(odd) { padding-left: 0; border: 0; }
+    .block { padding: 38px 0; } .dark .pair > div + div { border: 0; padding: 0; } #topics .pair, #questions .pair { gap: 8px; }
   }
-  .tr-agendas summary span { display: block; padding-left: 18px; font-weight: 400; font-size: 15px; color: var(--soft); }
-  .tr-agendas table { margin: 0; } .tr-agendas td:first-child { width: 112px; font-weight: 700; color: var(--a); white-space: nowrap; }
-  .tr-agendas, .tr-faq { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 10px 18px; align-items: start; }
-  :is(.tr-agendas, .tr-faq) details { overflow: hidden; margin: 0; }
-  .tr-agendas details[open], .tr-faq details[open] { border-color: var(--a); background: #fff; }
-  .tr-cta { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding: 16px 20px; border-radius: 12px; background: #e6f2f0; }
-  .tr-cta b, .tr-cta span { display: block; } .tr-cta b { font-size: 18px; } .tr-cta .btn { margin: 0; }
-  .tr-topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px 18px; margin: 18px 0; align-items: start; }
-  .tr-topics details { --gc: #0f5f5a; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
-  .tr-topics details:nth-child(2) { --gc: #9a4a1c; } .tr-topics details:nth-child(3) { --gc: #7a4f10; } .tr-topics details:nth-child(4) { --gc: #3b5b7a; }
-  .tr-topics summary { display: flex; align-items: center; gap: 12px; min-height: 48px; padding: 8px 18px; background: var(--gc); color: #fff; cursor: pointer; list-style: none; }
-  .tr-topics summary::-webkit-details-marker { display: none; }
-  .tr-topics summary span { margin-left: auto; font-size: 14.5px; white-space: nowrap; }
-  .tr-topics summary::after { content: "+"; font: 700 22px/1 var(--font-head); width: 14px; text-align: center; } .tr-topics details[open] summary::after { content: "\2212"; }
-  .tr-topics summary:focus-visible { outline: 3px solid #fff; outline-offset: -5px; }
-  .page .tr-topics h3 { margin: 0; font-size: 18px; color: #fff; }
-  .tr-topics ul { list-style: none; margin: 0; padding: 4px 18px; }
-  .tr-topics li { padding: 12px 0; border-top: 1px solid var(--line); } .tr-topics li:first-child { border-top: 0; }
-  .tr-topics p { margin: 4px 0 0; font-size: 16px; color: var(--soft); }
-  .tr-code { display: inline-block; margin-left: 8px; padding: 1px 8px; border: 1px solid var(--gc); border-radius: 6px; color: var(--gc); font: 600 13px/1.5 var(--font-mono); }
-  .tr-who { display: grid; grid-template-columns: 150px 1fr; gap: 22px; align-items: center; }
-  .tr-who img { width: 150px; height: 180px; object-fit: cover; object-position: 50% 15%; border-radius: 12px; }
-  .tr-who p { margin: 0 0 10px; }
-  @media (max-width: 560px) { .tr-who { grid-template-columns: 1fr; gap: 14px; } }
-  .tr-samples { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
-  .tr-samples li { border: 1px solid var(--line); border-top: 5px solid var(--a); border-radius: 0 0 12px 12px; padding: 14px 18px; } .tr-samples li:nth-child(2) { border-top-color: var(--b); }
-  .tr-ask { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 32px; align-items: start; }
-  .tr-ask:has(> .tr-steps[hidden]) { grid-template-columns: minmax(0, 1fr); }
-  .tr-steps { counter-reset: s; gap: 18px; } .tr-steps[hidden] { display: none; }
-  .tr-steps li { counter-increment: s; position: relative; padding-left: 50px; min-height: 36px; }
-  .tr-steps li::before { content: counter(s); position: absolute; left: 0; top: 0; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
-  @media (max-width: 860px) { .tr-ask { grid-template-columns: minmax(0, 1fr); gap: 8px; } .tr-steps { gap: 12px; } }
-  form.tr-form { margin: 0; border: 1px solid var(--line); border-top: 5px solid var(--a); border-radius: 0 0 12px 12px; padding: 14px 22px 20px; }
-  form.tr-form > * { max-width: none; }
-  .tr-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 6px 20px; }
-  .tr-two > div { display: grid; gap: 6px; align-content: start; }
-  .tr-warn { margin: 0; font-size: 15px; }
-  details.tr-prefs { margin: 12px 0 0; } details.tr-prefs[open] { border-color: var(--a); background: #fff; }
-  .tr-prefs > .tr-two { margin: 0 14px; }
-  .tr-form fieldset { border: 0; padding: 0; margin: 14px 14px 10px; min-width: 0; }
-  .tr-form legend { font: 700 15px var(--font-head); padding: 0; margin-bottom: 6px; }
-  .tr-checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 0 20px; }
-  form.tr-form .tr-checks label { display: flex; align-items: center; gap: 10px; min-height: 44px; margin: 0; font: 16px/1.3 var(--font-body); cursor: pointer; }
-  form.tr-form .tr-checks input { width: 20px; height: 20px; min-height: 0; margin: 0; flex: none; accent-color: var(--a); }
+  @media (max-width: 580px) {
+    .ta { font-size: 16px; } .intro { font-size: 17px; } .ta .buttons { gap: 9px; } .ta .buttons .go { flex: 1 1 auto; padding: 12px 8px; font-size: 15px; gap: 6px; }
+    .ta .facts { font-size: 14px; } .facts li { padding: 0 0 0 12px; } .facts b { font-size: 16.5px; }
+    .ta .roles { grid-template-columns: 1fr; gap: 18px; margin-top: 22px; } .roles h3 { font-size: 17.5px; margin-bottom: 3px; }
+    .ta :is(th, td) { padding: 11px 6px; font-size: 15px; } .ta form.contact-form, .banner { padding: 18px; } .banner .go { width: 100%; }
+    .two, .checks { grid-template-columns: 1fr; } .bio { grid-template-columns: 92px 1fr; gap: 16px; } .bio img { width: 92px; height: 118px; }
+  }
 </style>
