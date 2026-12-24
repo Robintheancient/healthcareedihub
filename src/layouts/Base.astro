@@ -37,7 +37,7 @@ const nav = [
   { name: 'Book', path: '/book/', match: ['/b/'] },
   ...(SITE.coursesInLibrary ? [] : [{ name: 'Courses', path: '/courses/' }]),
 ];
-const training = { name: 'Training inquiry', path: '/corporate-training/' };
+const training = { name: 'Corporate training', path: '/corporate-training/' };
 
 // Site search (Pagefind, built after Astro into /pagefind/). Only <main> of indexed pages is searched.
 const indexed = search && !noindex && !SITE.noindex;
