@@ -1,6 +1,16 @@
 ---
 // Opening picture on /corporate-training/, from the page mock-up Mohan approved on 2026-12-24.
 // The three buttons (public/js/training.js) change the file number, the sender and the question. Facts match src/data/jane.ts.
+import { u } from '../lib/url';
+const steps = [
+  { tab: 'Enrollment', code: '834', sender: 'Employer', q: "Jane's employer sends her enrollment, and the file is accepted. How do you check that her coverage really loaded?",
+    a: "Not with the 999, which covers only the file's format. First check the plan's exception report for members that didn't load. Then run an eligibility check (270/271): Jane should come back active, with the right plan and start date." },
+  { tab: 'Claim', code: '837', sender: 'Provider', q: "Capitol Imaging sends Jane's MRI claim. Which reply tells you whether it made it past the first checks?",
+    a: "The 277CA, which accepts or rejects each claim. The 999 covers only the file's format. In Jane's case the 999 accepted the file, then the 277CA rejected her claim because her member ID was missing a digit." },
+  { tab: 'Payment', code: '835', sender: 'Provider', q: 'The remittance shows $89.92 paid, but only $64.92 reached the bank. Where did the other $25 go?',
+    a: "The plan took it back for an overpayment on another patient's earlier claim. It's in the 835's PLB segment, not in Jane's claim lines: $89.92 − $25.00 = $64.92. Someone who reads only Jane's claim won't find it." },
+];
+const first = 1;   // the page opens on the claim
 ---
 <div class="ta-demo">
 <svg viewBox="0 0 560 285" class="art" role="img" aria-label="A provider and a health plan, linked by an electronic file"><defs>
@@ -27,9 +37,16 @@
 <text id="ta-code" x="278" y="113" font-size="38" font-weight="700" text-anchor="middle" fill="#102c43">837</text><circle cx="325" cy="183" r="21" fill="#0c8078" stroke="white" stroke-width="3"/><path d="m316 183 6 6 12-13" stroke="white" stroke-width="3" fill="none"/>
 <g text-anchor="middle" fill="#163c52" font-weight="700" font-size="16"><text id="ta-sender" x="110" y="266">Provider</text><text x="450" y="266">Health plan</text></g></svg>
 <div class="tabs" role="group" aria-label="Follow Jane's case">
-  <button type="button" aria-pressed="false">Enrollment</button><button type="button" aria-pressed="true">Claim</button><button type="button" aria-pressed="false">Payment</button>
+  {steps.map((s, i) => <button type="button" aria-pressed={String(i === first)} data-code={s.code} data-sender={s.sender}>{s.tab}</button>)}
 </div>
-<p id="ta-lesson" aria-live="polite">Capitol Imaging sends Jane's MRI claim. Which reply tells you whether it made it past the first checks?</p>
+<div class="lessons" aria-live="polite">
+  {steps.map((s, i) => (
+    <div class="lesson" hidden={i !== first}>
+      <p>{s.q}</p>
+      <details><summary>Reveal the answer</summary><p>{s.a} <a href={u(`/transactions/${s.code}/`)}>See how the {s.code} works</a></p></details>
+    </div>
+  ))}
+</div>
 </div>
 
 <style>
@@ -39,6 +56,11 @@
   .tabs button { flex: 1; min-height: 44px; border: 0; border-radius: 7px; background: none; color: #334b5e; font: 700 15px var(--font-head); cursor: pointer; }
   .tabs button[aria-pressed="true"] { background: #fff; color: var(--a); box-shadow: 0 2px 6px #0b27341a; }
   .tabs button:focus-visible { outline: 3px solid #db8238; outline-offset: 2px; }
-  #ta-lesson { font-size: 15.5px; text-align: center; margin: 12px auto 0; min-height: 3.2em; max-width: 440px; }
+.lesson { max-width: 460px; margin: 12px auto 0; font-size: 15.5px; text-align: center; } .lesson[hidden] { display: none; } .lesson p { margin: 0; }
+  .lesson summary { display: flex; align-items: center; justify-content: center; gap: 8px; width: fit-content; min-height: 44px; margin: 0 auto; padding: 0 12px; font: 700 15px var(--font-head); color: var(--a); cursor: pointer; list-style: none; }
+  .lesson summary::-webkit-details-marker { display: none; }
+  .lesson summary::after { content: ""; width: 7px; height: 7px; margin-top: -4px; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); } .lesson details[open] summary::after { margin-top: 4px; transform: rotate(225deg); }
+  .lesson :is(summary, a):focus-visible { outline: 3px solid #db8238; outline-offset: 2px; }
+  .lesson details p { padding: 12px 16px; border-left: 3px solid #50afa5; border-radius: 0 8px 8px 0; background: #fff; text-align: left; } .lesson a { font-weight: 700; color: var(--a); text-underline-offset: 4px; }
   @media (max-width: 860px) { .ta-demo { width: 100%; max-width: 560px; margin: 0 auto; } }
 </style>
