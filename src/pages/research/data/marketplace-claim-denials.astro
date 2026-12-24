@@ -16,6 +16,10 @@ const total = years.map((_, y) => sum(insurers.map((i) => i[2][y])));
 const codes = [...new Set(insurers.map((i) => i[0]))].sort((a, b) => names[a].localeCompare(names[b]));
 const states = codes.map((code) => ({ code, name: names[code], v: years.map((_, y) => sum(insurers.filter((i) => i[0] === code).map((i) => i[2][y]))) }));
 const now = states.filter((s) => s.v[end][0]).sort((a, b) => rate(b.v[end]) - rate(a.v[end]));
+// States with no figures at all, then those whose figures stop early. All run their own marketplace: scripts/test-research-data.mjs checks both against CMS's list.
+const list = (a: string[]) => `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`;
+const missing = medicaid.states.filter((s) => !codes.includes(s[0] as string)).map((s) => s[1] as string).sort();
+const stopped = states.filter((s) => !s.v[end][0]).map((s) => `${years[s.v.findLastIndex((v) => v[0])]} for ${s.name}`);
 const latest = insurers.filter((i) => i[2][end]).map((i) => ({ state: i[0], name: i[1], v: i[2][end]! })).sort((a, b) => rate(b.v) - rate(a.v));
 const pct = (v: number) => `${v.toFixed(1)}%`;
 const mil = (v: number) => `${(v / 1e6).toFixed(1)} million`;
@@ -41,6 +45,7 @@ const data = { years, insurers, names: Object.fromEntries(codes.map((c) => [c, n
       <div><label for="den-state">State</label><select id="den-state" autocomplete="off"><option value="">All HealthCare.gov states</option>{states.map((s) => <option value={s.code}>{s.name}</option>)}</select></div>
       <div><label for="den-find">Find an insurer</label><input id="den-find" type="search" placeholder="Try Oscar or Blue Cross" autocomplete="off" /></div>
     </div>
+    <p class="den-miss"><b>Don’t see your state?</b> It runs its own marketplace, so its claims aren’t in this federal data: {list(missing)}. The figures stop after {list(stopped)}, because those states moved to their own marketplaces.</p>
     <div class="den">
       <div class="yr-read" aria-live="polite">
         <div class="y" id="den-w">All HealthCare.gov states, {last}</div><div class="v" id="den-v">{pct(rate(total[end]))}</div><div class="u" id="den-u">of in-network claims denied</div>
@@ -58,7 +63,7 @@ const data = { years, insurers, names: Object.fromEntries(codes.map((c) => [c, n
     </div>
     <div class="dsrc">
       <p><b>Source:</b> CMS, <a href={PUF}>Transparency in Coverage public use files</a>, plan years {years[0] + 2} to {last + 2}. <b>Data:</b> claims from calendar years {years[0]} to {last}. <b>Last updated by CMS:</b> October 22, 2026.</p>
-      <p>Individual medical plans, insurers with more than {raw.minClaims.toLocaleString('en-US')} in-network claims. The rates are our calculation: claims denied divided by claims received. One insurer’s {last} in-network figure was left out, from the totals too, as a likely reporting error.</p>
+      <p>Insurers that sell medical plans to individuals, with more than {raw.minClaims.toLocaleString('en-US')} in-network claims. The rates are our calculation: claims denied divided by claims received. One insurer’s {last} in-network figure was left out, from the totals too, as a likely reporting error, and one insurer’s 2024 figure because it covered only dental claims.</p>
     </div>
     <details class="dtab">
       <summary>Show the state table</summary>
@@ -85,7 +90,9 @@ const data = { years, insurers, names: Object.fromEntries(codes.map((c) => [c, n
   <h2>How to read it</h2>
   <ul>
     <li><b>A high rate doesn’t prove a bad plan.</b> CMS says denials “are not necessarily indicative of issuer strength or plan quality.” Duplicate claims, missing information and coverage that had ended all count as denials.</li>
-    <li><b>Only HealthCare.gov states are here.</b> States that run their own marketplace, such as California and New York, report elsewhere. Employer plans, Medicare and Medicaid aren’t included.</li>
+    <li><b>Only HealthCare.gov states are here.</b> States that run their own marketplace, such as California and New York, report elsewhere. Medicare, Medicaid and most employer plans aren’t included.</li>
+    <li><b>A few dental and small-business claims are mixed in.</b> Insurers that sell only dental plans are left out. But 18 insurers in the 2025 data also sold dental or small-business plans and reported one combined total. Those extra claims are about 2% of all claims and barely move the overall rate. For two of the insurers, in Alabama and Michigan, we estimate the rate would be 2 to 3 points higher without them.</li>
+    <li><b>Pharmacy claims count too.</b> The totals cover claims from hospitals, doctors and pharmacies.</li>
     <li><b>The list of states and insurers changes.</b> A year covers only insurers still selling on HealthCare.gov two years later, so Georgia, Illinois and Oregon drop out before {last}. Among insurers in both the {years[end - 1]} and {last} files, the rate still fell.</li>
     <li><b>Insurers report these numbers themselves.</b> They may count claims differently, so treat small gaps between insurers with care.</li>
     <li><b>Few people appeal.</b> Insurers received {appeals.filed.toLocaleString('en-US')} appeals of denied claims in {last}, and reversed about {(100 * appeals.overturned / appeals.decidedFiled).toFixed(0)}% of them.</li>

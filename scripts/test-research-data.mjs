@@ -21,6 +21,14 @@ test('national spending: the parts add up to the total, every year', () => {
   });
 });
 
+test('claim denials: states without current figures are the ones CMS lists as running their own marketplace', () => {
+  // https://www.cms.gov/cciio/resources/fact-sheets-and-faqs/state-marketplaces, plan year 2027, updated November 6, 2026
+  const own = 'CA CO CT DC GA ID IL KY ME MD MA MN NV NJ NM NY OR PA RI VT VA WA'.split(' ');
+  const states = JSON.parse(file('src/data/federal-spending.json')).medicaid.states.map((s) => s[0]);
+  const end = denials.years.length - 1, now = new Set(denials.insurers.filter((r) => r[2][end]).map((r) => r[0]));
+  assert.deepEqual(states.filter((s) => !now.has(s)).sort(), own.sort());
+});
+
 test('claim denials: every row is usable and matches the published 2024 totals', () => {
   const end = denials.years.length - 1;
   for (const [st, name, v] of denials.insurers) {
@@ -31,7 +39,7 @@ test('claim denials: every row is usable and matches the published 2024 totals',
   const sum = (y, rows = denials.insurers) => rows.reduce((n, r) => (r[2][y] ? [n[0] + r[2][y][0], n[1] + r[2][y][1]] : n), [0, 0]);
   // KFF's 2024 analysis of the same file: 157 insurers, about 451 million claims, 85 million denied, 19%.
   const y = denials.years.indexOf(2024), [got, no] = sum(y);
-  assert.equal(denials.insurers.filter((r) => r[2][y]).length, 157);
+  assert.equal(denials.insurers.filter((r) => r[2][y]).length, 157 - 1);   // we also leave out one Oregon insurer whose 2024 claims were all dental
   assert.deepEqual([Math.round(got / 1e6), Math.round(no / 1e6), Math.round(100 * no / got)], [451, 85, 19]);
   assert.deepEqual(denials.leftOut, [0, 0, 0, 1]);   // the page says "one insurer's 2025 figure"
   // "Among insurers in both files, the rate still fell", and the states that drop out.

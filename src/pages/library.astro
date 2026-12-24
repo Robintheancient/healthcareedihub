@@ -25,6 +25,13 @@ const open = SITE.accountsApi !== '';
       'Side 2: six questions to trace "no coverage", which date is which, and ten common problems with fixes.',
     ],
     image: '/834-field-guide-preview.webp', imageAlt: 'Small preview of side 1 of the 834 Field Guide',
+  }}
+  sample={{
+    title: 'Coverage ended after the claim was paid', format: '1-page PDF',
+    text: 'A test scenario you can print and fill in. An employer reports an end date late, and the plan has already paid for a visit after it.',
+    points: ['Five steps, each with the result you should see.', 'Three ways to try to break it.', 'A list of the proof to keep.'],
+    image: '/samples/coverage-ended-after-payment.png', imageAlt: 'Small preview of the sample test scenario worksheet',
+    href: '/samples/coverage-ended-after-payment.pdf',
   }}>
   {SITE.coursesInLibrary && (
     <p id="courses"><b>Video courses are on the way too.</b> They follow the same path as the book, from enrollment to payment. <a href={u('/courses/')}>See what the courses will cover <span aria-hidden="true">→</span></a></p>

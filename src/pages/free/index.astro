@@ -42,6 +42,7 @@ const start = [
         </a>
       ))}
     </div>
+    <p><b>Teaching a class?</b> The <a href={u('/free/classroom-kit/')}>free classroom kit</a> has a 50-minute lesson plan, a student worksheet and an answer key.</p>
     <h2>Popular playbooks</h2>
     <ul>{playbooks.slice(0, 4).map((p) => <li><a href={u(p.path)}>{p.title}</a></li>)}</ul>
   </div>

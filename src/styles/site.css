@@ -702,7 +702,7 @@ details.video-chapters a:hover .vc-name, details.video-chapters a:hover { text-d
 .member .signup-note { margin-top: 12px; }
 .release { display: grid; grid-template-columns: 180px 1fr; gap: 22px; align-items: start; border: 1px solid var(--line); border-top: 4px solid var(--a); border-radius: 0 0 12px 12px; padding: 18px 20px; }
 .release img { width: 100%; height: auto; border: 1px solid var(--line); }
-.page .release h3 { margin: 0 0 8px; font-size: 21px; } .release p { margin: 0 0 8px; } .release ul { margin: 0; }
+.page .release h3 { margin: 0 0 8px; font-size: 21px; } .release p { margin: 0 0 8px; } .release ul { margin: 0; } .release .release-go { margin: 14px 0 0; }
 @media (max-width: 600px) { .release { grid-template-columns: 1fr; } .release img { max-width: 180px; } }
 .member-list { list-style: none; margin: 0; padding: 0; }
 .member-list li { padding: 12px 0; border-top: 1px solid var(--line); }
@@ -854,6 +854,9 @@ ol.code-results summary:hover { background: #f4f6f8; }
 
 /* Wide pages that are mostly text (About, Book, Premium Library, Courses, Corporate training):
    same left edge as the index pages, text kept to a readable line length. */
+.kit-files { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } .page > .kit-files { max-width: 1100px; } .kit-files .release { grid-template-columns: 150px 1fr; } .kit-files .release:nth-child(2) { border-top-color: var(--b); }
+.kit-terms { table-layout: fixed; } .kit-terms ul { margin: 0; padding-left: 20px; } .kit-terms li { margin: 6px 0; }
+@media (max-width: 860px) { .kit-files { grid-template-columns: 1fr; } }
 .page.wide.prose > :is(ul:not([class]), .timeline, .demo, .author-card, .notice, .release, .member) { max-width: 760px; margin-left: 0 !important; }
 .page.wide.prose > .book-hero { width: auto; margin-left: auto !important; }
 @media (min-width: 1000px) { .page.wide.prose > ul.offer-list { grid-template-columns: 1fr 1fr; } }

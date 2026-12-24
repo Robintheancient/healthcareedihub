@@ -21,7 +21,7 @@ export const SITE = {
   bookTitle: 'U.S. Healthcare EDI & Payer Operations',
   bookSubtitle: 'A Payer-Side Guide to Enrollment, Claims Adjudication, and Payment',
   // Inbox behind the contact form (not shown on the site; the /contact/ form is the public route).
-  contactEmail: 'healthcareedihub@indusvectorllc.com',
+  contactEmail: 'hello@healthcareedihub.com',
   // Formspree form ID for /contact/ (the part after formspree.io/f/). '' = form shows but is off.
   contactFormId: 'maejjbrz',
   // false = search engines may index (HTTPS enforced on healthcareedihub.com, 2026-12-11).
@@ -29,14 +29,14 @@ export const SITE = {
   lastReviewed: '2026-12-23',
   // Google Analytics 4 measurement ID ('' turns analytics off site-wide).
   gaId: 'G-K5Q6R3XDTB',
-  privacyUpdated: '2026-12-23',
-  // Also change TERMS_VERSION in accounts/src/terms.mjs to the same date (check-dist fails if they differ).
+  privacyUpdated: '2026-12-24',
   termsUpdated: '2026-12-23',
   // Email sign-ups (Kit free plan). Paste the form's number from Kit, e.g. '1234567'.
   // While empty, sign-up boxes show but the button is off with "opens soon".
   signup: { provider: 'Kit', formId: '10334928' },
   // Member accounts (Google sign-in, see accounts/README.md). Live since 2026-12-22. Set to '' to switch sign-in off:
   // then there are no sign-in links anywhere, and the Privacy page says the site has no accounts.
+  // When termsUpdated (above) changes, set TERMS_VERSION in accounts/src/terms.mjs to the same date (check-dist fails if they differ).
   accountsApi: 'https://api.healthcareedihub.com',
   // true = Courses sits inside Premium Library (no top-menu item; /courses/ still works, under Premium Library).
   // false = Courses is its own top-menu item again (Mohan, 2026-12-23: "for now").

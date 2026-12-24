@@ -1,4 +1,4 @@
-// Contact form: send to Formspree in the background and show the thank-you on this page.
+// Contact form and training inquiry form: send to Formspree in the background and show the thank-you on this page.
 // Without JavaScript the form still posts normally (Formspree's own page).
 (function () {
   // /contact/?topic=corporate-training opens with that topic picked.
@@ -15,7 +15,13 @@
     var btn = form.querySelector('button[type="submit"]');
     btn.disabled = true;
     err.hidden = true;
-    fetch(form.action, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } })
+    // Several ticked boxes with one name (training topics) go out as one readable line.
+    var data = new FormData(form);
+    Array.from(new Set(data.keys())).forEach(function (k) {
+      var all = data.getAll(k);
+      if (all.length > 1) data.set(k, all.join('; '));
+    });
+    fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
       .then(function (r) {
         if (r.ok) {
           form.hidden = true;

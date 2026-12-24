@@ -9,7 +9,7 @@ const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined
 <Base search={false} title="Contact" description="Contact HealthcareEDIHub about corrections, permissions, corporate training or the book. Messages go straight to the team." crumbs={[{ name: 'Contact', path: '/contact/' }]}>
   <div class="page">
     <h1>Contact</h1>
-    <p class="contact-intro">Found an error, have a question about permissions, or want to talk about corporate training or the book? Send a message below.</p>
+    <p class="contact-intro">Found an error, have a question about permissions, or want to talk about the book? Send a message below. For team training, the <a href={u('/corporate-training/#inquiry')}>training inquiry form</a> gets you a quote faster.</p>
     <p class="meta contact-intro"><b>Never include patient, member or claim data.</b> Our teaching examples are fictional; please keep yours that way too.</p>
     <form class="contact-form" id="contact-form" method="post" action={action}>
       <label for="c-name">Name</label>
