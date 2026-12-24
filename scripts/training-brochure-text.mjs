@@ -20,7 +20,7 @@ export const text = {
   formatNote: 'All formats are live online. We can split a virtual full day across two days. On-site workshops are available.',
   credentials: 'PMP, PMI-ACP and AHIP credentials',
   bio: 'Mohan has spent 20 years in U.S. healthcare payer IT, working across software quality, project delivery and operations. He helped deliver the HIPAA 5010 and ICD-10 migrations and teaches alongside experienced healthcare EDI professionals.',
-  specialties: 'Enrollment, claims, payments, requirements, QA and UAT, Medicare Advantage and Medicaid encounters.',
+  specialties: 'Enrollment, claims, payments, QA and UAT, Medicare Advantage and Medicaid encounters.',
   topics: [
     ['Before the visit', 'Enrollment (834), eligibility (270/271) and prior authorization (278)'],
     ['Claims', 'Submission and replies (837, TA1, 999, 277CA), status (276/277) and coordination of benefits'],
