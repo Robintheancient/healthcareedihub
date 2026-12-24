@@ -37,8 +37,8 @@ const jsonLd = [{
 
     <h3 id="remote">Remote or on-site</h3>
     <ul class="tr-where">
-      <li><h4>Live remote <span class="tag a">Main option</span></h4><p>A live video session with the instructor, not a recording. It works for teams in different places, any format can be taught this way, and there is no travel to pay for.</p></li>
-      <li><h4>On-site <span class="tag b solid">On request</span></h4><p>The instructor comes to your office. It suits half-day and full-day workshops with the whole team in one room. Dates need more notice.</p></li>
+      <li><h4>Live remote <span class="tag a">Main option</span></h4><p>A live video session where your team can ask questions, not a recording. It works for teams in different places, any format can be taught this way, and there is no travel to pay for.</p></li>
+      <li><h4>On-site <span class="tag b solid">On request</span></h4><p>We come to your office. It suits half-day and full-day workshops with the whole team in one room. Dates need more notice.</p></li>
     </ul>
     <p>The two are priced differently. Not sure which fits? Ask for both, and we'll quote each one.</p>
 
@@ -61,13 +61,15 @@ const jsonLd = [{
       </details>
     ))}</div>
 
+    <h2 id="instructors">Who teaches</h2>
+    <p>Taught by {SITE.author} and a team of experienced healthcare EDI professionals who do this work, not only teach it. Mohan has spent two decades in U.S. healthcare payer IT. <a href={u('/about/#mohan')}>Read more about Mohan</a>.</p>
+
     <h2 id="how">How it works</h2>
     <ol class="tr-steps">{steps.map(([h, t]) => <li><h3>{h}</h3><p>{t}</p></li>)}</ol>
 
     <h2 id="questions">Common questions</h2>
     <div class="tr-faq">
       <details class="opt"><summary>What does it cost?</summary><p>It depends on the format, the number of people and how much we tailor. Remote and on-site sessions are priced differently, and on-site quotes include travel. Send the form and we'll reply within 2 business days.</p></details>
-      <details class="opt"><summary>Who teaches the sessions?</summary><p>{SITE.author}, who has spent two decades in U.S. healthcare payer IT. <a href={u('/about/#mohan')}>Read more about Mohan</a>.</p></details>
       <details class="opt"><summary>Can you use our own files or cases?</summary><p>We build examples that match your situations, using made-up data. Please don't send real member, patient or claim data, on this form or later.</p></details>
       <details class="opt"><summary>Do you teach our claims system?</summary><p>No. We teach the standards and the business process, which apply whichever system you use. Your team brings the knowledge of its own screens.</p></details>
       <details class="opt"><summary>Do we need the X12 implementation guides?</summary><p>Not for the training. We explain the files in our own words. If your team builds or tests these files, it should have its own licensed copy of the guides.</p></details>

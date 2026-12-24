@@ -80,9 +80,10 @@ const statusCls = (s: string) => (s === 'Live' || s === 'Taking inquiries' ? 'a'
       <li><b>Synthetic data only.</b> Every member, provider, ID and file in our teaching examples is made up.</li>
     </ul>
 
-    <h2 id="mohan">About {SITE.author}</h2>
+    <h2 id="mohan">Our team</h2>
+    <p>{SITE.name} is run by {SITE.author} and a team of experienced healthcare EDI professionals. The same team teaches our <a href={u('/corporate-training/')}>live training</a>.</p>
     <AuthorCard />
-    <p class="about-train">Mohan teaches our <a href={u('/corporate-training/')}>live team training</a> and is writing <a href={u('/book/')}>the book</a>.</p>
+    <p>Mohan is also writing <a href={u('/book/')}>the book</a>.</p>
 
     <h2 id="contact">Corrections and contact</h2>
     <p>Found an error, or have a question about rights or permissions? Use the <a href={u('/contact/')}>contact form</a>. Corrections are dated on the page they affect. Never include patient or member information.</p>
