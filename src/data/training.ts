@@ -1,10 +1,10 @@
 // Content for /corporate-training/: formats, topics, sample agendas and common questions. The inquiry form's topic boxes come from here too.
 // No prices, client names, testimonials or results on this page (Mohan, 2026-12-24).
-export const formats = [
-  { name: 'Briefing', length: '90 minutes', best: 'New hires, managers, or one topic the whole team needs to hear the same way.' },
-  { name: 'Half-day workshop', length: 'About 4 hours', best: 'One transaction in depth, with hands-on practice.' },
-  { name: 'Full-day workshop', length: 'About 7 hours, with breaks', best: 'The whole path from enrollment to payment. Held remotely, it can be split over two days.' },
-  { name: 'Weekly series', length: '60 minutes a week, usually 6 weeks', best: 'Teams that can\'t leave the queue for a day, and new topics that need time to sink in.' },
+export const formats: { name: string; length: string; best: string }[] = [
+  { name: 'Briefing', length: '90 minutes', best: 'New hires, managers, or one topic everyone needs to hear' },
+  { name: 'Half-day workshop', length: 'About 4 hours', best: 'One transaction in depth, with hands-on practice' },
+  { name: 'Full-day workshop', length: 'About 7 hours, with breaks', best: 'The whole path from enrollment to payment' },
+  { name: 'Weekly series', length: 'Usually 6 weeks, 60 minutes each', best: 'Teams that can\'t leave the queue for a day' },
 ];
 
 export interface Topic { name: string; codes?: string; text: string }
@@ -24,20 +24,20 @@ export const topicGroups: { name: string; topics: Topic[] }[] = [
     { name: 'Encounters', text: 'How Medicare Advantage and Medicaid plans report care to CMS and the states, and what happens to rejected records.' },
     { name: 'Attachments and electronic prior authorization', text: 'What the new federal rules ask for, who they cover, and the dates to plan around.' },
   ] },
-  { name: 'The whole picture', topics: [
+  { name: 'End-to-end training', topics: [
     { name: 'One claim, from enrollment to payment', text: 'The same fictional member followed through every file, so each team sees where it fits.' },
     { name: 'New-hire introduction', text: 'How health plans work and what the files do, for people with no EDI background.' },
-    { name: 'EDI testing for QA and UAT teams', text: 'Test scenarios, made-up data with planted defects, and tracing a failure to its cause.' },
+    { name: 'EDI testing for QA and UAT teams', text: 'Test scenarios, fictional data with planted defects, and tracing a failure to its cause.' },
   ] },
 ];
 
 export const roles: [string, string][] = [
-  ['Claims, enrollment and member services', 'Read what a file or reply is telling them, and know which team acts next.'],
-  ['Nurses and utilization management', 'Follow an authorization from the request to the claim, and see why the two may not match.'],
-  ['Provider billing and revenue cycle', 'Tell a rejection from a denial, and fix the right thing the first time.'],
-  ['EDI analysts and business analysts', 'Trace a problem across files, and write requirements that hold up.'],
-  ['QA and UAT testers', 'Build scenarios that go past "file accepted" to "processed correctly".'],
-  ['IT, support and vendor teams', 'Understand the business reason behind the data they move.'],
+  ['Claims, enrollment and member services', 'Read a file or reply, and send the issue to the team that can fix it.'],
+  ['Nurses and utilization management', 'Follow an authorization to the claim, and spot where the two differ.'],
+  ['Provider billing and revenue cycle', 'Tell a rejection from a denial, and choose the right fix.'],
+  ['EDI and business analysts', 'Trace a problem across files, and write clearer requirements.'],
+  ['QA and UAT testers', 'Check that an accepted file updated the right record.'],
+  ['IT, support and vendor teams', 'Explain how a data problem affects a member, a provider or a payment.'],
 ];
 
 export const agendas: { title: string; format: string; head: [string, string]; rows: [string, string][] }[] = [
@@ -53,7 +53,7 @@ export const agendas: { title: string; format: string; head: [string, string]; r
     ['0:30', 'Read a professional claim (837P) piece by piece'],
     ['1:15', 'TA1, 999 and 277CA: what each reply proves'],
     ['1:45', 'Break'],
-    ['2:00', 'Practice: find and fix the errors in a made-up claim file'],
+    ['2:00', 'Practice: find and fix the errors in a fictional claim file'],
     ['2:45', 'Rejected or denied: who fixes it, and how'],
     ['3:15', 'Work through situations your team sees, described without real data'],
     ['3:45', 'Recap and questions'],
@@ -76,8 +76,20 @@ export const agendas: { title: string; format: string; head: [string, string]; r
 ];
 
 export const steps: [string, string][] = [
-  ['Tell us what you need', 'Send the short form below. A rough idea is enough.'],
-  ['Get a quote', 'We reply by email within 2 business days, with a quote or the few questions we need answered first.'],
+  ['Tell us what you need', 'A rough idea is enough.'],
+  ['Hear back within 2 business days', 'We email a quote, or a few questions if we need them first.'],
   ['Agree on the plan', 'We settle the agenda, the examples and the date with you.'],
-  ['Hold the session', 'Live, remote or at your office, with practice and time for questions.'],
+  ['Hold the session', 'Live, with practice and time for questions.'],
+];
+
+export const faqs: { q: string; a: string }[] = [
+  { q: 'What does it cost?', a: 'We quote one price for the group, not per person. It depends on the format, the group size and how much we tailor. Remote and on-site sessions are priced differently, and on-site quotes include travel.' },
+  { q: 'How many people can join?', a: 'Up to 25 in a session, so everyone gets to practice. For a larger team, we can run more than one session.' },
+  { q: 'How far ahead should we book?', a: 'Usually at least 2 weeks for a remote session and 4 weeks for an on-site one.' },
+  { q: 'What do people take away?', a: 'PDF handouts to keep, and a certificate of attendance on request. The sessions don\'t carry continuing education credit.' },
+  { q: 'Can we record the session?', a: 'Not by default. If some of your team can\'t attend, tell us and we\'ll suggest another way to include them.' },
+  { q: 'Can you use our own files or cases?', a: 'We build examples that match your situations, using realistic fictional data. Please don\'t send real member, patient or claim data, on this form or later.' },
+  { q: 'Do you teach our claims system?', a: 'No. We teach the standards and the business process, which apply whichever system you use. Your team brings the knowledge of its own screens.' },
+  { q: 'Do we need the X12 implementation guides?', a: 'Not for the training. We explain the files in our own words. If your team builds or tests these files, it should have its own licensed copy of the guides.' },
+  { q: 'Is it right for people who aren\'t technical?', a: 'Yes. The introduction and the business side of every topic need no technical background. For a mixed group, we cover the process together first and leave file details for the second half.' },
 ];

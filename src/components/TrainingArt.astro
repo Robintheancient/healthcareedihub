@@ -1,0 +1,40 @@
+---
+// Opening picture on /corporate-training/: Jane's MRI claim, from enrollment to payment. Facts match src/data/jane.ts.
+// Text is large on purpose: the picture shrinks to about 350 px wide on phones.
+const w = 164, h = 128;
+const stops = [
+  { x: 18, y: 20, c: '#0f5f5a', t: '#e6f2f0', name: 'Enrollment', code: '834', icon: 'M-9 8c0-6 4-9 9-9s9 3 9 9M0-3a5 5 0 1 0 0-10 5 5 0 0 0 0 10z' },
+  { x: 218, y: 20, c: '#3b5b7a', t: '#e8eef4', name: 'Eligibility', code: '270/271', icon: 'M-2 6a8 8 0 1 0 0-16 8 8 0 0 0 0 16zM4 4l7 7' },
+  { x: 418, y: 20, c: '#8a5a12', t: '#f7efdf', name: 'Approval', code: '278', icon: 'M-8-11h16v22h-16zM-4-1l3 3 5-6' },
+  { x: 418, y: 212, c: '#9a4a1c', t: '#fbeee4', name: 'Claim', code: '837', icon: 'M-8-11h11l5 5v17h-16zM-4 0h8M-4 5h8' },
+  { x: 218, y: 212, c: '#9b2c2c', t: '#fbe9e9', name: 'Rejected', code: '277CA', icon: 'M-7-7L7 7M7-7L-7 7', bad: true },
+  { x: 18, y: 212, c: '#2f6b4f', t: '#e6f3eb', name: 'Payment', code: '835', icon: 'M0-11v22M6-6c-2-3-12-3-12 1s12 3 12 7-10 4-12 1' },
+];
+---
+<figure class="tr-art">
+  <svg viewBox="0 0 600 360" role="img" aria-label="Jane's claim in six stops: enrollment (834), eligibility (270/271), approval (278), claim (837), rejected (277CA) and payment (835). The path breaks at the rejection.">
+    <g fill="none" stroke-width="4" stroke-linecap="round">
+      <path d="M182 84h26M382 84h26M500 150v50" stroke="#0f5f5a" />
+      <path d="M200 77l9 7-9 7M400 77l9 7-9 7M493 193l7 9 7-9" stroke="#0f5f5a" />
+      <path d="M418 276h-26M400 269l-9 7 9 7" stroke="#9b2c2c" />
+      <path d="M216 276h-24" stroke="#7b8ea3" stroke-dasharray="2 9" />
+    </g>
+    {stops.map((s) => (
+      <g transform={`translate(${s.x} ${s.y})`}>
+        <rect width={w} height={h} rx="14" fill={s.t} stroke={s.c} stroke-width={s.bad ? 4 : 2} />
+        <circle cx={w / 2} cy="33" r="22" fill={s.c} />
+        <path transform={`translate(${w / 2} 33)`} d={s.icon} fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+        <text x={w / 2} y="82" text-anchor="middle" font-size="23" font-weight="700" fill="#0c1b2a">{s.name}</text>
+        <text x={w / 2} y="110" text-anchor="middle" font-size="21" font-weight="600" fill={s.c}>{s.code}</text>
+      </g>
+    ))}
+  </svg>
+  <figcaption>Jane's MRI claim came back rejected. <b>Where did it stop, and who fixes it?</b> That is the kind of question your team will practice.</figcaption>
+</figure>
+
+<style>
+  .tr-art { margin: 0; padding: 16px; border-radius: 16px; background: #f4f7f9; border: 1px solid var(--line); }
+  .tr-art svg { display: block; width: 100%; height: auto; font-family: var(--font-head); }
+  .tr-art figcaption { margin: 10px 4px 2px; font-size: 16px; }
+  @media (max-width: 560px) { .tr-art { padding: 10px; } }
+</style>
