@@ -21,7 +21,7 @@ export const SITE = {
   bookTitle: 'U.S. Healthcare EDI & Payer Operations',
   bookSubtitle: 'A Payer-Side Guide to Enrollment, Claims Adjudication, and Payment',
   // Inbox behind the contact form (not shown on the site; the /contact/ form is the public route).
-  contactEmail: 'healthcareedihub@indusvectorllc.com',
+  contactEmail: 'hello@healthcareedihub.com',
   // Formspree form ID for /contact/ (the part after formspree.io/f/). '' = form shows but is off.
   contactFormId: 'maejjbrz',
   // false = search engines may index (HTTPS enforced on healthcareedihub.com, 2026-12-11).
