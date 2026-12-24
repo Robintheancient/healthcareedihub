@@ -1,21 +1,158 @@
 ---
-import ComingSoon from '../components/ComingSoon.astro';
+// Team training: what we offer, then an inquiry form. The form posts to the same Formspree inbox as /contact/ and uses the same script.
+import Base from '../layouts/Base.astro';
+import { SITE } from '../config';
 import { u } from '../lib/url';
+import { agendas, formats, roles, steps, topicGroups } from '../data/training';
+const path = '/corporate-training/';
+const description = 'Live healthcare EDI training for health plans, providers, clearinghouses and vendors. Remote or on-site, from 90 minutes to a weekly series. Ask for a quote.';
+const live = SITE.contactFormId !== '';
+const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined;
+const jsonLd = [{
+  '@context': 'https://schema.org', '@type': 'Service', name: 'Healthcare EDI training for teams', serviceType: 'Corporate training',
+  description, url: new URL(u(path), Astro.site).href, areaServed: { '@type': 'Country', name: 'United States' },
+  audience: { '@type': 'BusinessAudience', audienceType: 'Health plans, provider organizations, clearinghouses and healthcare vendors' },
+  provider: { '@type': 'Organization', name: SITE.name, legalName: SITE.owner, url: new URL(u('/'), Astro.site).href },
+}];
 ---
-<ComingSoon title="Corporate training" path="/corporate-training/"
-  kicker="For healthcare teams"
-  description="Healthcare EDI training for health plans, providers, clearinghouses and vendors: team licenses and instructor-led sessions from the payer side. Coming soon."
-  lede="Training for health plans, provider organizations, clearinghouses and vendors. Operations, analysts, QA and IT staff learn one shared picture of the process."
-  points={[
-    'Team licenses for the courses and the Premium Library.',
-    'Live sessions shaped around your transactions and your roles.',
-    'A common vocabulary for operations and technical staff, using one running case.',
-  ]}
-  meanwhile={[
-    { text: 'See what the book covers', href: '/book/' },
-    { text: 'Start with the free Learn section', href: '/free/' },
-  ]}>
-  <h2>Planning a team session?</h2>
-  <p>Tell us about your team and the transactions you work with. It helps us plan the first sessions.</p>
-  <p><a class="btn primary" href={u('/contact/?topic=corporate-training')}>Describe your training needs</a></p>
-</ComingSoon>
+<Base title="Healthcare EDI Training for Teams" description={description} jsonLd={jsonLd} crumbs={[{ name: 'Training inquiry', path }]}>
+  <div class="page wide prose">
+    <div class="kicker">For healthcare teams <span class="tag a">Now taking inquiries for 2027</span></div>
+    <h1>Healthcare EDI training for your team</h1>
+    <p class="lede">Learn how enrollment, claims and payment really move between providers and health plans. We teach live and remotely, and come on-site on request. Your operations, QA and IT staff leave with the same picture and the same words for it.</p>
+    <p class="tr-go"><a class="btn primary" href="#inquiry">Ask for a quote</a> <a class="btn outline" href="#topics">See the topics</a></p>
+    <ul class="stat-row">
+      <li><b>Live and remote</b><span>On-site is available on request</span></li>
+      <li><b>4 formats</b><span>From 90 minutes to a weekly series</span></li>
+      <li><b>12 topics</b><span>Pick one, or combine several</span></li>
+      <li class="key"><b>2 business days</b><span>To hear back with a quote</span></li>
+    </ul>
+
+    <h2 id="who">Who it's for</h2>
+    <p>Health plans, provider organizations, clearinghouses and vendors. No EDI background is needed for the introductory sessions.</p>
+    <ul class="tr-roles">{roles.map(([who, can]) => <li><h3>{who}</h3><p>{can}</p></li>)}</ul>
+
+    <h2 id="formats">Choose a format</h2>
+    <ul class="tr-formats">{formats.map((f) => <li><h3>{f.name}</h3><b>{f.length}</b><p>{f.best}</p></li>)}</ul>
+
+    <h3 id="remote">Remote or on-site</h3>
+    <ul class="tr-where">
+      <li><h4>Live remote <span class="tag a">Main option</span></h4><p>A live video session with the instructor, not a recording. It works for teams in different places, any format can be taught this way, and there is no travel to pay for.</p></li>
+      <li><h4>On-site <span class="tag b solid">On request</span></h4><p>The instructor comes to your office. It suits half-day and full-day workshops with the whole team in one room. Dates need more notice.</p></li>
+    </ul>
+    <p>The two are priced differently. Not sure which fits? Ask for both, and we'll quote each one.</p>
+
+    <h2 id="topics">Topics</h2>
+    <p>Each one starts with the business process in plain English, then opens the file that carries it. How deep we go into the file depends on who is in the room.</p>
+    <div class="tr-topics">{topicGroups.map((g) => (
+      <section>
+        <h3>{g.name}</h3>
+        <ul>{g.topics.map((t) => <li><b>{t.name}</b>{t.codes && <span class="tr-code">{t.codes}</span>}<p>{t.text}</p></li>)}</ul>
+      </section>
+    ))}</div>
+
+    <h2 id="agendas">Sample agendas</h2>
+    <p>These are starting points. We adjust the topics and the pace to your team.</p>
+    <div class="tr-agendas">{agendas.map((a, i) => (
+      <details class="opt" open={i === 0}>
+        <summary>{a.title} <span>{a.format}</span></summary>
+        <table><thead><tr>{a.head.map((h) => <th scope="col">{h}</th>)}</tr></thead>
+          <tbody>{a.rows.map(([t, x]) => <tr><td>{t}</td><td>{x}</td></tr>)}</tbody></table>
+      </details>
+    ))}</div>
+
+    <h2 id="how">How it works</h2>
+    <ol class="tr-steps">{steps.map(([h, t]) => <li><h3>{h}</h3><p>{t}</p></li>)}</ol>
+
+    <h2 id="questions">Common questions</h2>
+    <div class="tr-faq">
+      <details class="opt"><summary>What does it cost?</summary><p>It depends on the format, the number of people and how much we tailor. Remote and on-site sessions are priced differently, and on-site quotes include travel. Send the form and we'll reply within 2 business days.</p></details>
+      <details class="opt"><summary>Who teaches the sessions?</summary><p>{SITE.author}, who has spent two decades in U.S. healthcare payer IT. <a href={u('/about/#mohan')}>Read more about Mohan</a>.</p></details>
+      <details class="opt"><summary>Can you use our own files or cases?</summary><p>We build examples that match your situations, using made-up data. Please don't send real member, patient or claim data, on this form or later.</p></details>
+      <details class="opt"><summary>Do you teach our claims system?</summary><p>No. We teach the standards and the business process, which apply whichever system you use. Your team brings the knowledge of its own screens.</p></details>
+      <details class="opt"><summary>Do we need the X12 implementation guides?</summary><p>Not for the training. We explain the files in our own words. If your team builds or tests these files, it should have its own licensed copy of the guides.</p></details>
+      <details class="opt"><summary>Is it right for people who aren't technical?</summary><p>Yes. The introduction and the business side of every topic need no technical background. For a mixed group, we cover the process together first and leave file details for the second half.</p></details>
+    </div>
+
+    <h2 id="inquiry">Tell us about your team</h2>
+    <p class="contact-intro">It takes about two minutes. Only the starred boxes are required, and asking doesn't commit you to anything.</p>
+    <p class="meta contact-intro"><b>Never include patient, member or claim data.</b></p>
+    <form class="contact-form tr-form" id="contact-form" method="post" action={action}>
+      <div class="tr-two">
+        <div><label for="t-name">Name *</label><input id="t-name" name="name" type="text" autocomplete="name" required disabled={!live} /></div>
+        <div><label for="t-email">Work email *</label><input id="t-email" name="email" type="email" autocomplete="email" required disabled={!live} /></div>
+        <div><label for="t-org">Organization *</label><input id="t-org" name="organization" type="text" autocomplete="organization" required disabled={!live} /></div>
+        <div><label for="t-size">How many people?</label>
+          <select id="t-size" name="team_size" disabled={!live}><option>Not sure yet</option><option>1 to 10</option><option>11 to 25</option><option>26 to 50</option><option>More than 50</option></select></div>
+        <div><label for="t-format">Format</label>
+          <select id="t-format" name="format" disabled={!live}><option>Not sure yet</option>{formats.map((f) => <option>{f.name}</option>)}</select></div>
+        <div><label for="t-place">Remote or on-site?</label>
+          <select id="t-place" name="remote_or_onsite" disabled={!live}><option>Live remote</option><option>On-site</option><option>Quote both</option></select></div>
+        <div><label for="t-when">When?</label>
+          <select id="t-when" name="timing" disabled={!live}><option>Just exploring</option><option>Within a month</option><option>In 1 to 3 months</option><option>Later in the year</option></select></div>
+      </div>
+      <fieldset disabled={!live}>
+        <legend>Topics you're interested in</legend>
+        <div class="tr-checks">{topicGroups.flatMap((g) => g.topics).map((t) => <label><input type="checkbox" name="topics" value={t.name} /> <span>{t.name}</span></label>)}</div>
+      </fieldset>
+      <label for="t-msg">What would you like your team to do better?</label>
+      <textarea id="t-msg" name="message" rows="5" disabled={!live}></textarea>
+      <div class="hp" aria-hidden="true"><label for="t-gotcha">Leave this empty</label><input id="t-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></div>
+      <input type="hidden" name="_subject" value="HealthcareEDIHub training inquiry" />
+      <button type="submit" class="btn primary" disabled={!live}>Send inquiry</button>
+      <p class="signup-note">{live
+        ? <>Your inquiry is delivered by Formspree, our form provider. We use it only to answer you. See the <a href={u('/privacy/#contact')}>privacy policy</a>.</>
+        : <>The inquiry form opens shortly.</>}</p>
+    </form>
+    <div class="contact-sent" id="contact-sent" role="status" tabindex="-1" hidden>
+      <h2>Thanks, your inquiry is on its way</h2>
+      <p>We'll reply by email within 2 business days, with a quote or a few questions.</p>
+    </div>
+    <p class="contact-error" id="contact-error" role="alert" hidden></p>
+  </div>
+  {live && <script src={u('/js/contact.js')} defer></script>}
+</Base>
+
+<style>
+  .page.wide > .tr-go { margin: 18px 0 24px !important; }
+  .tr-roles, .tr-formats, .tr-steps { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 14px; }
+  .tr-roles { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+  .tr-roles li { border-left: 4px solid var(--a); background: #f2f7f6; border-radius: 0 10px 10px 0; padding: 14px 16px; }
+  .tr-roles li:nth-child(even) { border-color: #3b5b7a; background: #f3f6f9; }
+  .page :is(.tr-roles, .tr-formats, .tr-steps) h3 { margin: 0 0 4px; font-size: 18px; }
+  :is(.tr-roles, .tr-formats, .tr-steps) p { margin: 0; font-size: 16px; }
+  .tr-where { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); }
+  .tr-where li { border: 1px solid var(--line); border-left: 5px solid var(--a); border-radius: 0 12px 12px 0; padding: 16px 18px; background: #f2f7f6; }
+  .tr-where li:nth-child(2) { border-left-color: var(--b); background: #fbf6f1; }
+  .tr-where h4 { margin: 0 0 6px; font-size: 18px; } .tr-where p { margin: 0; font-size: 16px; }
+  .tr-formats { grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+  .tr-formats li { --fc: #0f5f5a; border: 1px solid var(--line); border-top: 5px solid var(--fc); border-radius: 0 0 12px 12px; padding: 16px 18px; }
+  .tr-formats li:nth-child(2) { --fc: #3b5b7a; } .tr-formats li:nth-child(3) { --fc: #9a4a1c; } .tr-formats li:nth-child(4) { --fc: #8a5a12; }
+  .tr-formats b { display: block; color: var(--fc); margin-bottom: 8px; }
+  .tr-topics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 18px; margin: 18px 0; }
+  .tr-topics section { --gc: #0f5f5a; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .tr-topics section:nth-child(2) { --gc: #9a4a1c; } .tr-topics section:nth-child(3) { --gc: #7a4f10; } .tr-topics section:nth-child(4) { --gc: #3b5b7a; }
+  .page .tr-topics h3 { margin: 0; padding: 10px 18px; background: var(--gc); color: #fff; font-size: 18px; }
+  .tr-topics ul { list-style: none; margin: 0; padding: 4px 18px; }
+  .tr-topics li { padding: 12px 0; border-top: 1px solid var(--line); } .tr-topics li:first-child { border-top: 0; }
+  .tr-topics p { margin: 4px 0 0; font-size: 16px; color: var(--soft); }
+  .tr-code { display: inline-block; margin-left: 8px; padding: 1px 8px; border: 1px solid var(--gc); border-radius: 6px; color: var(--gc); font: 600 13px/1.5 var(--font-mono); }
+  .page.wide > :is(.tr-agendas, .tr-faq) { max-width: 860px; margin: 16px 0 !important; }
+  .tr-agendas summary span { display: block; padding-left: 18px; font-weight: 400; font-size: 15px; color: var(--soft); }
+  .tr-agendas table { margin: 0; } .tr-agendas td:first-child { width: 112px; font-weight: 700; color: var(--a); white-space: nowrap; }
+  .tr-agendas details, .tr-faq details { overflow: hidden; }
+  .tr-agendas details[open], .tr-faq details[open] { border-color: var(--a); background: #fff; }
+  .tr-steps { counter-reset: s; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
+  .tr-steps li { counter-increment: s; background: var(--wash); border-radius: 12px; padding: 16px 18px; }
+  .tr-steps li::before { content: counter(s); display: grid; place-items: center; width: 36px; height: 36px; margin-bottom: 10px; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 700; }
+  .page.wide > form.tr-form { max-width: 860px; margin: 16px 0 !important; border: 1px solid var(--line); border-top: 5px solid var(--a); border-radius: 0 0 12px 12px; padding: 14px 22px 20px; }
+  form.tr-form > * { max-width: none; }
+  .tr-two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 6px 20px; }
+  .tr-two > div { display: grid; gap: 6px; align-content: start; }
+  .tr-form fieldset { border: 0; padding: 0; margin: 14px 0 0; min-width: 0; }
+  .tr-form legend { font: 700 15px var(--font-head); padding: 0; margin-bottom: 6px; }
+  .tr-checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0 20px; }
+  form.tr-form .tr-checks label { display: flex; align-items: center; gap: 10px; min-height: 44px; margin: 0; font: 16px/1.3 var(--font-body); cursor: pointer; }
+  form.tr-form .tr-checks input { width: 20px; height: 20px; min-height: 0; margin: 0; flex: none; accent-color: var(--a); }
+  .page.wide > .contact-sent { max-width: 860px; margin-left: 0 !important; }
+</style>
