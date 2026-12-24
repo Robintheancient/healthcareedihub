@@ -6,7 +6,7 @@ import { SITE } from '../config';
 import { u } from '../lib/url';
 import { agendas, faqs, formats, roles, steps, topicGroups } from '../data/training';
 const path = '/corporate-training/';
-const description = 'Live healthcare EDI training for health plans, providers, clearinghouses and vendors. Remote or on-site, from 90 minutes to a weekly series. Ask for a quote.';
+const description = 'Live healthcare EDI training for health plans, providers, clearinghouses and vendors. Virtual or on-site, from 90 minutes to a weekly series. Ask for a quote.';
 const live = SITE.contactFormId !== '';
 const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined;
 const jsonLd = [{
@@ -33,7 +33,7 @@ const jsonLd = [{
     </section>
 
     <ul class="facts w">
-      <li><b>Live remote training</b>On-site by request</li>
+      <li><b>Live virtual training</b>On-site by request</li>
       <li><b>4 formats</b>90 minutes to six weeks</li>
       <li><b>12 topics</b>Choose one or combine</li>
       <li><b>2 business days</b>To receive a response</li>
@@ -55,7 +55,7 @@ const jsonLd = [{
             <thead><tr><th scope="col">Format</th><th scope="col">Duration</th><th scope="col">Best for</th></tr></thead>
             <tbody>{formats.map((f) => <tr><td>{f.name}</td><td>{f.length}</td><td>{f.best}</td></tr>)}</tbody>
           </table>
-          <p class="note">All formats run live and remote. The full day includes breaks, and a remote one can be split over two days. On-site workshops need more notice and are quoted separately, with travel included.</p>
+          <p class="note">Every format is available as live virtual training. The full day includes breaks, and a virtual one can be split over two days. On-site workshops need more notice and are quoted separately, with travel included.</p>
         </div>
         <div id="agendas">
           <p class="eyebrow">Inside a session</p>
@@ -133,8 +133,8 @@ const jsonLd = [{
             <div class="two">
               <div><label for="t-format">Format</label>
                 <select id="t-format" name="format" disabled={!live}><option>Not sure yet</option>{formats.map((f) => <option>{f.name}</option>)}</select></div>
-              <div><label for="t-place">Remote or on-site?</label>
-                <select id="t-place" name="remote_or_onsite" disabled={!live}><option>Not sure yet</option><option>Live remote</option><option>On-site</option><option>Quote both</option></select></div>
+              <div><label for="t-place">Virtual or on-site?</label>
+                <select id="t-place" name="virtual_or_onsite" disabled={!live}><option>Not sure yet</option><option>Live virtual</option><option>On-site</option><option>Quote both</option></select></div>
               <div><label for="t-when">When?</label>
                 <select id="t-when" name="timing" disabled={!live}><option>Not sure yet</option><option>Within a month</option><option>In 1 to 3 months</option><option>Later in the year</option></select></div>
             </div>
