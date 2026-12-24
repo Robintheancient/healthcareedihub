@@ -4,9 +4,11 @@ import Base from '../layouts/Base.astro';
 import TrainingArt from '../components/TrainingArt.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
-import { agendas, faqs, formats, roles, steps, topicGroups } from '../data/training';
+import { agendas, audience, faqs, formatNote, formats, intro, roles, specialties, steps, teamLine, topicGroups, topicNote } from '../data/training';
+import brochure from '../data/training-brochure.json';
 const path = '/corporate-training/';
 const description = 'Live healthcare EDI training for health plans, providers, clearinghouses and vendors. Virtual or on-site, from 90 minutes to a weekly series. Ask for a quote.';
+const pdf = u(brochure.file);
 const live = SITE.contactFormId !== '';
 const action = live ? `https://formspree.io/f/${SITE.contactFormId}` : undefined;
 const jsonLd = [{
@@ -16,17 +18,17 @@ const jsonLd = [{
   provider: { '@type': 'Organization', name: SITE.name, legalName: SITE.owner, url: new URL(u('/'), Astro.site).href },
 }];
 ---
-<Base fiction crumbsInPage title="Healthcare EDI Training for Teams" description={description} jsonLd={jsonLd} crumbs={[{ name: 'Training inquiry', path }]}>
+<Base fiction crumbsInPage title="Healthcare EDI Training for Teams" description={description} jsonLd={jsonLd} crumbs={[{ name: 'Corporate training', path }]}>
   <div class="ta">
     <section class="hero-t">
       <div class="w split">
         <div>
-          <nav class="crumb" aria-label="Breadcrumb" data-pagefind-ignore><a href={u('/')}>Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Training inquiry</span></nav>
+          <nav class="crumb" aria-label="Breadcrumb" data-pagefind-ignore><a href={u('/')}>Home</a> <span aria-hidden="true">›</span> <span aria-current="page">Corporate training</span></nav>
           <p class="eyebrow">Taking inquiries for 2027</p>
           <h1>Healthcare EDI training <span>for your team</span></h1>
-          <p class="intro">Help operations, QA and IT teams trace a claim, find where it went wrong and decide who acts next. Practice together in live sessions tailored to your work.</p>
+          <p class="intro">{intro}</p>
           <p class="buttons"><a class="go" href="#inquiry">Request a quote <span aria-hidden="true">→</span></a><a class="go second" href="#agendas">View sample agendas</a></p>
-          <p class="by">Led by <a href="#instructors">{SITE.author}</a>, 20 years in U.S. healthcare payer IT, with a team of experienced healthcare EDI professionals</p>
+          <p class="by">Led by <a href="#instructors">{SITE.author}</a>, with 20 years in U.S. healthcare payer IT, and a team of EDI professionals.</p>
         </div>
         <TrainingArt />
       </div>
@@ -42,7 +44,7 @@ const jsonLd = [{
     <section class="block tint" id="who"><div class="w">
       <p class="eyebrow">Who we train</p>
       <h2>What your team will learn to do</h2>
-      <p>For health plans, providers, clearinghouses and vendors. Introductory sessions assume no prior EDI experience.</p>
+      <p>{audience}</p>
       <ul class="roles">{roles.map(([who, can]) => <li><h3>{who}</h3>{can}</li>)}</ul>
     </div></section>
 
@@ -55,7 +57,8 @@ const jsonLd = [{
             <thead><tr><th scope="col">Format</th><th scope="col">Duration</th><th scope="col">Best for</th></tr></thead>
             <tbody>{formats.map((f) => <tr><td>{f.name}</td><td>{f.length}</td><td>{f.best}</td></tr>)}</tbody>
           </table>
-          <p class="note">Every format is available as live virtual training. The full day includes breaks, and a virtual one can be split over two days. On-site workshops need more notice and are quoted separately, with travel included.</p>
+          <p class="note">{formatNote}</p>
+          <p class="note"><a href={pdf}>Download the training overview (PDF)</a>, two pages to share with your team</p>
         </div>
         <div id="agendas">
           <p class="eyebrow">Inside a session</p>
@@ -76,7 +79,7 @@ const jsonLd = [{
       <div>
         <p class="eyebrow">Build your program</p>
         <h2>Explore all 12 topics</h2>
-        <p>Start with the business process in plain English. Then open the file that carries it. We tailor the technical depth to the people in the room.</p>
+        <p>{topicNote}</p>
       </div>
       <div>{topicGroups.map((g) => (
         <details><summary><span>{g.name}<small>{g.short}</small></span></summary>
@@ -91,7 +94,9 @@ const jsonLd = [{
         <div class="bio">
           <img src={u('/mohan-bhupathiraju.webp')} width="480" height="640" alt={SITE.author} loading="lazy" decoding="async" />
           <div>
-            <p>Mohan brings 20 years of experience in U.S. healthcare payer IT. He teaches with a team of experienced healthcare EDI professionals who do this work, not only teach it.</p>
+            <p>Mohan brings 20 years of experience in U.S. healthcare payer IT. {teamLine}</p>
+            <p><strong>Mohan's specialties</strong></p>
+            <ul class="spec">{specialties.map((s) => <li>{s}</li>)}</ul>
             <p><a href={u('/about/#mohan')}>More about Mohan and the team</a></p>
           </div>
         </div>
@@ -113,10 +118,9 @@ const jsonLd = [{
       <div>
         <p class="eyebrow">Get started</p>
         <h2>Request a training quote</h2>
-        <p class="contact-intro">Only three fields are required. A rough idea is enough, and there's no obligation to book.</p>
-        <ol class="steps contact-intro">{steps.map(([h, t], i) => <li><b>{i + 1}. {h}</b>{t}</li>)}</ol>
+        <p class="contact-intro">Only three fields are required. <span class="wide">A rough idea is enough, and there's no obligation to book.</span><span class="narrow">We reply within 2 business days.</span></p>
       </div>
-      <div>
+      <div class="ask-form">
         <form class="contact-form" id="contact-form" method="post" action={action}>
           <div class="two">
             <div><label for="t-name">Name *</label><input id="t-name" name="name" type="text" autocomplete="name" required disabled={!live} /></div>
@@ -156,6 +160,11 @@ const jsonLd = [{
         </div>
         <p class="contact-error" id="contact-error" role="alert" hidden></p>
       </div>
+      <div class="ask-steps">
+        <h3 class="narrow contact-intro">What happens next</h3>
+        <ol class="steps contact-intro">{steps.map(([h, t], i) => <li><b>{i + 1}. {h}</b>{t}</li>)}</ol>
+        <p class="note contact-intro">Not ready yet? <a href={pdf}>Download the overview (PDF)</a> and share it with your team.</p>
+      </div>
     </div></section>
   </div>
   <script src={u('/js/training.js')} defer></script>
@@ -176,7 +185,7 @@ const jsonLd = [{
   .w { width: min(1100px, 100% - 40px); margin-inline: auto !important; }
   .hero-t { background: linear-gradient(112deg, #f8fcfb 28%, #e4f5f3); }
   .split, .pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 36px; }
-  .split { grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); align-items: center; padding: 32px 0 46px; }
+  .split { grid-template-columns: minmax(0, 1.06fr) minmax(0, 1fr); align-items: start; padding: 32px 0 46px; }
   .pair { gap: 6%; align-items: start; }
   .crumb { font-size: 14.5px; margin-bottom: 26px; } .crumb > span[aria-hidden] { margin: 0 5px; }
   .ta .eyebrow { display: flex; align-items: center; gap: 9px; margin-bottom: 14px; font: 700 12.5px/1.4 var(--font-head); letter-spacing: 1.4px; text-transform: uppercase; color: var(--a); }
@@ -208,8 +217,11 @@ const jsonLd = [{
   .dark { background: var(--navy); border: 0; } .ta .dark :is(h2, strong) { color: #fff; } .ta .dark p { color: #d3e4ea; } .ta .dark :is(.eyebrow, a) { color: #8ae1d5; }
   .bio { display: grid; grid-template-columns: 116px 1fr; gap: 20px; } .bio img { width: 116px; height: 146px; object-fit: cover; object-position: 50% 15%; border-radius: 10px; }
   .bio p + p, .ta .links { margin-top: 14px; } .links { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+  .ta .spec li { position: relative; padding-left: 16px; color: #d3e4ea; } .spec li::before { content: ""; position: absolute; left: 0; top: .65em; width: 7px; height: 3px; background: #db8148; } .spec + p { margin-top: 14px; }
   .dark .pair > div + div { padding-left: 10%; border-left: 1px solid #365267; }
-  .ask { grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr); }
+  /* The steps come after the form in the page order, so phones show the form first; computers put them under the heading. */
+  .ask { grid-template: "head form" auto "steps form" 1fr / minmax(0, .78fr) minmax(0, 1.22fr); row-gap: 0; }
+  .ask-form { grid-area: form; } .ask-steps { grid-area: steps; } .ta .narrow { display: none; }
   .steps li { margin: 20px 0 0; } .steps b { display: block; color: var(--a); } .ta [hidden] { display: none; }
   .ta form.contact-form { gap: 12px; margin: 0; padding: 26px 28px; border: 1px solid var(--line); border-radius: 14px; background: #fff; }
   .ta form.contact-form > * { max-width: none; } .ta form.contact-form label { margin: 0; color: var(--ink); }
@@ -222,7 +234,7 @@ const jsonLd = [{
   .ta form.contact-form .go { justify-self: stretch; margin: 4px 0 0; } .ta .signup-note { font-size: 14px; }
   .ta .contact-sent { margin: 0; background: #fff; } .ta .contact-sent h2 { font-size: 26px; }
   @media (max-width: 860px) {
-    .split, .pair, .ask { grid-template-columns: minmax(0, 1fr); } .split { gap: 22px; padding: 22px 0 28px; } .pair { gap: 34px; } .crumb { margin-bottom: 18px; }
+    .split, .pair { grid-template-columns: minmax(0, 1fr); } .ask { grid-template: none / minmax(0, 1fr); row-gap: 20px; } .ask > * { grid-area: auto; } .ta .wide { display: none; } .ta .narrow:not([hidden]) { display: revert; } .split { gap: 22px; padding: 22px 0 28px; } .pair { gap: 34px; } .crumb { margin-bottom: 18px; }
     .ta .roles, .ta .facts { grid-template-columns: 1fr 1fr; } .ta .facts { gap: 16px 0; } .facts li:nth-child(odd) { padding-left: 0; border: 0; }
     .block { padding: 38px 0; } .dark .pair > div + div { border: 0; padding: 0; } #topics .pair, #questions .pair { gap: 8px; }
   }
