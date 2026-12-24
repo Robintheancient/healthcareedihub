@@ -1,5 +1,14 @@
 // Content for /corporate-training/: formats, topics, sample agendas and common questions. The inquiry form's topic boxes come from here too.
 // No prices, client names, testimonials or results on this page (Mohan, 2026-12-24).
+// The page and the PDF brochure both read this file. After any change here, run: node scripts/make-training-brochure.mjs
+export const intro = 'Help operations, QA and IT teams trace a claim, find where it went wrong and decide who acts next. Practice together in live sessions tailored to your work.';
+export const audience = 'For health plans, providers, clearinghouses and vendors. Introductory sessions assume no prior EDI experience.';
+export const formatNote = 'Every format is available as live virtual training. The full day includes breaks, and a virtual one can be split over two days. On-site workshops need more notice and are quoted separately, with travel included.';
+export const topicNote = 'Start with the business process in plain English. Then open the file that carries it. We tailor the technical depth to the people in the room.';
+// Mohan's own specialties, confirmed 2026-12-24. Three at most.
+export const specialties = ['Claims, enrollment and payment workflows', 'Requirements analysis and QA/UAT testing', 'Medicare Advantage and Medicaid encounters'];
+export const teamLine = 'He teaches with a team of experienced healthcare EDI professionals who do this work, not only teach it.';
+
 export const formats: { name: string; length: string; best: string }[] = [
   { name: 'Briefing', length: '90 min', best: 'New hires or managers' },
   { name: 'Half day', length: '4 hours', best: 'One transaction in depth' },
