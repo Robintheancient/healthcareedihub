@@ -86,7 +86,7 @@ export const faqs: { q: string; a: string }[] = [
   { q: 'What does it cost?', a: 'We quote one price for the group, not per person. It depends on the format, the group size and how much we tailor. Virtual and on-site sessions are priced differently, and on-site quotes include travel.' },
   { q: 'How many people can join?', a: 'Up to 25 in a session, so everyone gets to practice. For a larger team, we can run more than one session.' },
   { q: 'How far ahead should we book?', a: 'Usually at least 2 weeks for a virtual session and 4 weeks for an on-site one.' },
-  { q: 'What do people take away?', a: 'PDF handouts to keep, and a certificate of attendance on request. The sessions don\'t carry continuing education credit.' },
+  { q: 'What do people take away?', a: 'Everyone who attends gets PDF handouts to keep and a certificate of attendance. The sessions don\'t carry continuing education credit.' },
   { q: 'Can we record the session?', a: 'Not by default. If some of your team can\'t attend, tell us and we\'ll suggest another way to include them.' },
   { q: 'Can you use our own files or cases?', a: 'We build examples that match your situations, using realistic fictional data. Please don\'t send real member, patient or claim data, on this form or later.' },
   { q: 'Do you teach our claims system?', a: 'No. We teach the standards and the business process, which apply whichever system you use. Your team brings the knowledge of its own screens.' },
