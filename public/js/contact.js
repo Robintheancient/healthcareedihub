@@ -26,7 +26,10 @@
         if (r.ok) {
           form.hidden = true;
           document.querySelectorAll('.contact-intro').forEach(function (el) { el.hidden = true; });
-          sent.hidden = false; sent.focus(); return;
+          sent.hidden = false; sent.focus();
+          // ga.js counts this. Only the fact that a form was sent, never what is in it. A filled _gotcha is a bot.
+          if (!data.get('_gotcha')) document.dispatchEvent(new Event('form-sent'));
+          return;
         }
         return r.json().then(function (d) {
           var msg = d && d.errors && d.errors.length ? d.errors.map(function (x) { return x.message; }).join(' ') : '';

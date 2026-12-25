@@ -1,15 +1,15 @@
-// public/js/ga.js: clicks on links to the EDI file tools are counted, and the opt-outs stop everything.
+// public/js/ga.js: clicks on links to the EDI file tools and sent forms are counted, and the opt-outs stop everything.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import vm from 'node:vm';
 
 const code = readFileSync(new URL('../public/js/ga.js', import.meta.url), 'utf8');
-function page({ optout = null, gpc = false } = {}) {
+function page({ optout = null, gpc = false, pathname = '/' } = {}) {
   const on = {}, store = { 'ga-optout': optout }, added = [];
   const window = {};
   vm.runInNewContext(code, {
-    window, location: { origin: 'https://site.test' }, navigator: { globalPrivacyControl: gpc },
+    window, location: { origin: 'https://site.test', pathname }, navigator: { globalPrivacyControl: gpc },
     localStorage: { getItem: (k) => store[k] },
     document: {
       currentScript: { getAttribute: () => 'G-TEST' }, createElement: () => ({}), head: { appendChild: (s) => added.push(s) },
@@ -20,9 +20,10 @@ function page({ optout = null, gpc = false } = {}) {
     const url = new URL(href, 'https://site.test');
     on[type]?.({ type, button, target: { closest: () => ({ origin: url.origin, pathname: url.pathname }) } });
   };
+  const sent = () => on['form-sent']?.();
   const events = () => Array.from(window.dataLayer ?? [])
     .map((a) => [...a]).filter((a) => a[0] === 'event');
-  return { click, events, store, added };
+  return { click, sent, events, store, added };
 }
 
 test('counts a click on a link to each tool, with nothing but the event name', () => {
@@ -53,5 +54,25 @@ test('opting out stops the count at once, before the next page', () => {
   const p = page();
   p.store['ga-optout'] = '1';
   p.click('/free/edi-file-checker/');
+  assert.deepEqual(p.events(), []);
+});
+
+test('counts a sent form by page, with nothing but the event name', () => {
+  for (const [pathname, name] of [['/corporate-training/', 'send_training_inquiry'], ['/contact/', 'send_contact_form']]) {
+    const p = page({ pathname });
+    p.sent();
+    assert.deepEqual(p.events(), [['event', name]]);
+  }
+});
+
+test('the opt-outs stop the sent-form count too', () => {
+  for (const o of [{ optout: '1' }, { gpc: true }]) {
+    const p = page(o);
+    p.sent();
+    assert.deepEqual(p.events(), []);
+  }
+  const p = page();
+  p.store['ga-optout'] = '1';
+  p.sent();
   assert.deepEqual(p.events(), []);
 });
