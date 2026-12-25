@@ -21,12 +21,23 @@ jobs:
     name: build
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      # Betterleaks v2.0.3 (free, MIT), pinned by digest. Dependabot can't update this line, so do it by hand.
+      # It has no network access, gets a read-only copy of the repo, and hides the secret itself in the log.
+      SECRET_SCAN: >-
+        docker run --rm --network=none -v ${{ github.workspace }}:/repo:ro
+        ghcr.io/betterleaks/betterleaks@sha256:71cbc4c4a4e5778ee99f178c0ddd1cfd5c7df2619c95b159fe3514e0dab27cf3
+        --redact --no-banner --no-color --no-allow-signatures --ignore-file=/repo/.github/secret-scan-ignore
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
           # Full history so the sitemap can date each page from its last commit.
           fetch-depth: 0
+      # Stops the build, and so the merge and the deploy, if a password, key or token was committed.
+      # Reads every commit behind this build, so a secret deleted in a later commit is still caught.
+      - name: Scan commits for secrets
+        run: $SECRET_SCAN git /repo --revision=HEAD --include=merges
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 24
@@ -36,6 +47,8 @@ jobs:
       - run: npm run build
       - name: Check build output
         run: node scripts/check-dist.mjs
+      - name: Scan the built site for secrets
+        run: $SECRET_SCAN fs /repo/dist
       - name: Upload Pages artifact
         if: github.event_name != 'pull_request'
         uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
