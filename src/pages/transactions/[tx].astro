@@ -24,8 +24,9 @@ const books = t.playbooks.map((s) => need(playbooks.find((p) => p.path === `/pla
 const vids = t.videos.map((s) => need(videos.find((v) => v.slug === s), s));
 const questions = t.quiz.map((s) => need(quiz.find((q) => q.id === s), s));
 const ch = String(t.chapter).padStart(2, '0');
+const h1 = t.h1 ?? `EDI ${t.num}: ${t.official}`;
 const ld = [{
-  '@context': 'https://schema.org', '@type': 'TechArticle', headline: `EDI ${t.num}: ${t.official}`, description: t.description, inLanguage: 'en-US',
+  '@context': 'https://schema.org', '@type': 'TechArticle', headline: h1, description: t.description, inLanguage: 'en-US',
   url: new URL(u(path), Astro.site).href, dateModified: SITE.lastReviewed, about: `X12 ${t.num}`,
   author: { '@type': 'Person', name: SITE.author }, publisher: { '@type': 'Organization', name: SITE.owner },
 }];
@@ -34,7 +35,7 @@ const ld = [{
   <div class="page wide prose tx-page">
     <TransactionFlow current={t.slug} />
     <div class="kicker">{t.stage} · {t.name}</div>
-    <h1>EDI {t.num}: {t.official}</h1>
+    <h1>{h1}</h1>
     <p class="lede">{t.lede}</p>
 
     <dl class="tx-facts">
@@ -59,9 +60,10 @@ const ld = [{
       <ol class="tx-map">
         {t.layout.parts.map((p) => <li class={`is-${p.kind} d${p.depth}`}>
           <b class="tx-loop">{p.id}</b>
-          <div><b>{p.name}</b><code translate="no">{p.segs}</code><p>{p.note}</p></div>
+          <div><b>{p.name}</b><code translate="no">{p.segs}</code>{p.parent && <span class="tx-parent">Inside {p.parent}</span>}<p>{p.note}</p></div>
         </li>)}
       </ol>
+      <p>{t.layout.more}</p>
       <div class="notice"><b>{t.layout.note[0]}</b> {t.layout.note[1]}</div>
     </>}
 
@@ -75,12 +77,11 @@ const ld = [{
           <p>{l.note}</p>
         </li>)}
       </ol>
-      {t.sample.full && <details class="answer tx-full"><summary>{t.sample.full.summary}</summary><pre translate="no" tabindex="0">{t.sample.full.x12.join('\n')}</pre></details>}
       <div class="notice"><b>{t.sample.after.title}</b> {t.sample.after.text} <a href={u(t.sample.after.href)}>{t.sample.after.link}</a>.</div>
     </>}
 
     {t.layout && <>
-      <h2 id="full-or-change">{t.layout.modes.title}</h2>
+      <h2 id="missing-member">{t.layout.modes.title}</h2>
       <p>{t.layout.modes.intro}</p>
       <StackTable head={t.layout.modes.head} rows={t.layout.modes.rows} caption={t.layout.modes.title} />
       <h2 id="companion-guides">{t.layout.partners.title}</h2>

@@ -946,13 +946,13 @@ ol.tx-list .tile-text { display: block; }
 .tx-map .tx-loop { display: grid; place-items: center; background: var(--sc); color: #fff; font: 700 16px/1.2 var(--font-head); }
 .tx-map li > div { padding: 9px 16px; }
 .tx-map code { margin-left: 10px; font: 600 14.5px var(--font-mono); background: none; padding: 0; color: var(--sc); }
+.tx-parent { float: right; margin-left: 10px; padding: 1px 8px; border-radius: 999px; background: var(--wash); color: var(--soft); font: 600 13px/1.6 var(--font-head); }
 .tx-map p { margin: 2px 0 0; font-size: 16px; line-height: 1.5; }
-@media (max-width: 640px) { .tx-map li { grid-template-columns: 78px minmax(0, 1fr); } .tx-map .d1 { margin-left: 16px; } .tx-map .d2 { margin-left: 32px; } .tx-map .tx-loop { font-size: 14px; } .tx-map li > div { padding: 8px 12px; } .tx-map code { display: block; margin: 0; } }
-.tx-full pre { margin: 8px 0 0; padding: 12px 14px; overflow-x: auto; background: var(--wash); border: 1px solid var(--line); border-radius: 8px; font: 14px/1.6 var(--font-mono); }
+@media (max-width: 640px) { .tx-map li { grid-template-columns: 78px minmax(0, 1fr); } .tx-map .d1 { margin-left: 16px; } .tx-map .d2 { margin-left: 32px; } .tx-map .tx-loop { font-size: 14px; } .tx-map li > div { padding: 8px 12px; } .tx-map code { display: block; margin: 0; } .tx-parent { float: none; display: inline-block; margin: 4px 0 0; } }
 .tx-mix, .tx-terms { margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr)); gap: 12px; }
 .tx-mix > div, .tx-terms > div { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; }
 .tx-mix > div { border-top: 4px solid #8a5a12; }
-.tx-partners { grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); }
+.tx-partners { grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); }
 .tx-partners > div { border-top-color: #3b5b7a; }
 .tx-mix dt, .tx-terms dt { font: 700 17px/1.3 var(--font-head); }
 .tx-terms dt span { font: 500 14.5px var(--font-body); color: var(--soft); }
