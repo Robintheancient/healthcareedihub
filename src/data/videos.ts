@@ -1,5 +1,6 @@
 // Free videos from the HealthcareEDIHub YouTube channel. Newest first.
 // id = the 11-character YouTube video ID (from the share link youtu.be/<id>).
+import { SITE } from '../config';
 export interface Video { id: string; slug: string; title: string; description: string; uploadDate: string; duration: string; durationLabel: string; chapter?: string; chapters?: [string, string][] }
 export const videos: Video[] = [
   {
@@ -47,7 +48,7 @@ export const videos: Video[] = [
     chapter: '11',
   },
 ];
-export const ytChannel = 'https://www.youtube.com/@HealthcareEDIHub';
+export const ytChannel = SITE.social.find((s) => s.name === 'YouTube')!.url;
 export const embedUrl = (id: string) => `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
 export const watchUrl = (id: string) => (id ? `https://www.youtube.com/watch?v=${id}` : ytChannel);
 export const secs = (t: string) => t.split(':').reduce((a, x) => a * 60 + Number(x), 0);

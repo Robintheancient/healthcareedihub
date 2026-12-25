@@ -22,6 +22,12 @@ export const SITE = {
   bookSubtitle: 'A Payer-Side Guide to Enrollment, Claims Adjudication, and Payment',
   // Inbox behind the contact form (not shown on the site; the /contact/ form is the public route).
   contactEmail: 'hello@healthcareedihub.com',
+  // Official profiles: footer links on every page, and "sameAs" in the Organization data on About.
+  social: [
+    { name: 'LinkedIn', url: 'https://www.linkedin.com/company/healthcareedihub' },
+    { name: 'X', url: 'https://x.com/Healthcareedi' },
+    { name: 'YouTube', url: 'https://www.youtube.com/@HealthcareEDIHub' },
+  ],
   // Formspree form ID for /contact/ (the part after formspree.io/f/). '' = form shows but is off.
   contactFormId: 'maejjbrz',
   // false = search engines may index (HTTPS enforced on healthcareedihub.com, 2026-12-11).

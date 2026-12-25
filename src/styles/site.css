@@ -210,6 +210,8 @@ details.answer summary { cursor: pointer; font: 700 15px var(--font-head); color
 .site-footer a { color: var(--a-dark) !important; }
 .site-footer p { margin: 0; }
 .site-footer ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 0; }
+.footer-social { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 18px; }
+.footer-social a { display: inline-flex; align-items: center; gap: 7px; min-height: 32px; }
 
 @media print {
   .site-header, .site-footer, .draft-ribbon, .skip-link { display: none; }
