@@ -9,23 +9,94 @@ export interface Transaction {
   steps: string[]; mixups: [string, string][];
   check: { q: string; a: string }; // one question a reader can answer from this page
   chapter: number; terms: string[]; playbooks: string[]; videos: string[]; quiz: string[]; checker: string;
+  h1?: string;            // page heading, when it should say more than the official name
+  layout?: Layout;
   sample?: Sample;
   numbers?: [string, string, string]; // a research page that fits: address, link text, why
 }
 // A short annotated excerpt. `x12` marks the part each note explains with |bars|. Facts come from the master Jane case file. Own words only.
-export interface Sample { intro: string; lines: { kind: 'who' | 'what' | 'why' | 'when'; label: string; x12: string; note: string }[]; after: { title: string; text: string; href: string; link: string } }
+// The order of a file, loop by loop. `depth` indents a part, `parent` names the loop it sits inside. Values shown were checked against public companion guides.
+export interface Layout {
+  title: string; intro: string;
+  parts: { kind: 'env' | 'who' | 'what' | 'why' | 'when'; depth: 0 | 1 | 2; id: string; parent?: string; name: string; segs: string; note: string }[];
+  more: string;           // loops the map leaves out
+  note: [string, string];
+  modes: { title: string; intro: string; head: string[]; rows: string[][] };
+  partners: { title: string; intro: string; items: { who: string; text: string; href: string; link: string }[] };
+}
+export interface Sample { title?: string; intro: string; lines: { kind: 'who' | 'what' | 'why' | 'when'; label: string; x12: string; note: string }[]; after: { title: string; text: string; href: string; link: string } }
 export const transactions: Transaction[] = [
   {
     slug: '834', num: '834', name: 'Enrollment', official: 'Benefit Enrollment and Maintenance', version: '005010X220A1', stage: 'Before the visit',
-    tag: 'EDI 834: Enrollment File Explained', description: 'The 834 enrollment file in plain English: who sends it, what comes back, common mix-ups, and the playbook, glossary terms and practice that go with it.',
+    h1: 'EDI 834 File Layout for Benefit Enrollment and Maintenance',
+    tag: 'EDI 834 File Layout and Example', description: 'Follow a subscriber and child through an EDI 834 example. Learn to read INS, HD and DTP segments and tell changes, audits and replacements apart.',
     lede: 'The 834 tells a health plan who is covered, on which plan and from when. A mistake here can surface later as a failed eligibility check or a denied claim.',
-    sender: 'A plan sponsor: an employer or its benefits vendor, a union, a state Medicaid agency or a Marketplace', receiver: 'The health plan or its administrator',
-    question: 'Who is covered, on which plan, and from when?', reply: 'A 999 for the file. Members that don\'t load usually show up only in the plan\'s own exception report.',
-    proves: 'What the sponsor told the plan about each member.', notProve: 'That the member was loaded. A 999 "accepted" only covers the file\'s format.',
-    steps: ['The sponsor sends new members, changes and end dates.', 'The plan checks the format, then matches each person to a group, a plan and a subscriber.', 'Records that match are posted. The rest wait in an exception report until someone fixes them.'],
-    mixups: [['834 or 820?', 'The 834 says who is covered. The 820 says which premiums were paid.'], ['Change file or full file?', 'In a change file, a missing member means no change. In a full file, it can mean the member has left.']],
-    check: { q: 'A plan gets a full enrollment file, and a member who was in the last one is missing. Should the plan end the coverage?', a: 'Not yet. In a full file, a missing member can mean the person has left, but it can also be a mistake in the sponsor\'s file. Confirm with the sponsor first. In a change file, the same gap would mean no change at all.' },
+    sender: 'A plan sponsor, or a vendor sending for it: an employer, a union, a state Medicaid agency or a Marketplace', receiver: 'The health plan or its administrator',
+    question: 'Who is covered, on which plan, and from when?', reply: 'Often a 999, depending on what the two partners agreed. It reports format checks only. What was actually enrolled shows up in the plan\'s own results.',
+    proves: 'What the sender submitted about each member.', notProve: 'That anyone was enrolled. An accepted 999 does not show that. Check the plan\'s enrollment results, exception report or reconciliation to see what posted.',
+    steps: ['The sponsor or its administrator sends enrollment instructions.', 'The plan checks the format, then applies its business rules, such as whether that group can have that benefit on that date. A record can match an existing person and still fail one of these checks.', 'The plan posts, rejects or holds each request, and reports the result the way the two partners agreed.'],
+    mixups: [['834 or 820?', 'The 834 sends enrollment and benefit changes. The 820 can start a premium payment, send the payment details, or both. A premium amount on an 834 does not prove anyone paid it.'], ['Change file or full file?', '"Full file" alone does not tell you what a missing member means. Check BGN08: 2 is a change file, 4 is a list to compare, and RX is a replacement.']],
+    check: { q: 'A plan gets a full enrollment file, and a member who was in the last one is missing. Should the plan end the coverage?', a: 'You can\'t decide from "full file" alone. Check BGN08. For 4, investigate the difference. For RX, check the effective date, who the file is meant to cover, and the agreed rule for missing members before ending coverage. If the file looks incomplete or the agreement is unclear, contact the sponsor. For 2, a missing member means no change was requested.' },
     chapter: 6, terms: ['834', '820', 'plan-sponsor', 'exception-report', 'retro-termination', 'cobra'], playbooks: ['999-accepted-member-not-loaded', 'retro-termination-after-payment'], videos: [], quiz: ['q-834', 'q-820', 'q-retro-term'], checker: 'an 834',
+    layout: {
+      title: '834 file format: common loops and segments',
+      intro: 'Start with loop 2000 for the person and loop 2300 for one benefit. A person can have several 2300 loops, such as one for medical and one for dental. Some updates change only the person\'s details and have no 2300 at all. A segment is one line of data, and a loop is a group of segments that belong together. This map shows the common loops, not every one.',
+      parts: [
+        { kind: 'env', depth: 0, id: 'Envelope', name: 'Who sent it, and to whom', segs: 'ISA, GS', note: 'ISA wraps everything being sent. GS starts a group of transactions inside it and names the version, 005010X220A1.' },
+        { kind: 'env', depth: 0, id: 'Header', name: 'What kind of file this is', segs: 'ST, BGN, REF, DTP', note: 'ST starts one 834. BGN08 gives the action: change, verify or replace. REF*38 is the master policy number, and DTP*007 is the date the file takes effect.' },
+        { kind: 'who', depth: 0, id: '1000A', name: 'The sponsor', segs: 'N1*P5', note: 'The employer, agency or other sponsor. A vendor may send the file for it.' },
+        { kind: 'who', depth: 0, id: '1000B', name: 'The insurer', segs: 'N1*IN', note: 'The health plan. The company that receives the file for it can be a different one.' },
+        { kind: 'who', depth: 0, id: '1000C', name: 'A broker or administrator', segs: 'N1', note: 'Only when one is involved.' },
+        { kind: 'what', depth: 0, id: '2000', name: 'One person', segs: 'INS, REF, DTP', note: 'Starts with INS and repeats for each person. REF*0F ties a family to its subscriber. It is not a separate ID for each dependent.' },
+        { kind: 'who', depth: 1, id: '2100A', parent: '2000', name: 'Name and contact details', segs: 'NM1, PER, N3, N4, DMG', note: 'DMG can carry the birth date and gender. Each plan has its own rules for matching a person to its records.' },
+        { kind: 'why', depth: 1, id: '2300', parent: '2000', name: 'One benefit', segs: 'HD, DTP', note: 'HD03 is the type of coverage, HD04 can name the plan, and HD05 is the coverage level when it is needed. DTP gives the dates.' },
+        { kind: 'when', depth: 2, id: '2310', parent: '2300', name: 'Provider', segs: 'LX, NM1', note: 'Such as the primary care provider the person picked.' },
+        { kind: 'when', depth: 2, id: '2320', parent: '2300', name: 'Other coverage', segs: 'COB', note: 'Describes other insurance and which plan pays first. Loop 2330 inside it can name the other insurer.' },
+        { kind: 'when', depth: 1, id: '2700', parent: '2000', name: 'Extra reporting fields', segs: 'LS, LX, LE', note: 'Belongs to the person, not to a benefit. LS opens the section and LE closes it.' },
+        { kind: 'when', depth: 2, id: '2750', parent: '2700', name: 'One reporting field', segs: 'N1, REF, DTP', note: 'N1 names the field and REF carries its value. A date is added when it applies.' },
+        { kind: 'env', depth: 0, id: 'Trailer', name: 'Counts that close the file', segs: 'SE, GE, IEA', note: 'SE01 counts the segments from ST through SE. GE01 counts the transactions and IEA01 counts the groups. A wrong count can get the file rejected.' },
+      ],
+      more: 'Loop 2000 can also hold loops 2100B to 2100H and 2200. They cover things like a corrected name, a mailing address, a custodial parent or a disability.',
+      note: ['INS and HD each have their own action code.', 'INS03 acts on the person. HD01 acts on one benefit. When someone drops dental and keeps medical, INS03 is 001 (change), HD01 on the dental line is 024 (end), and DTP*349 gives the last day of dental. Medical stays in force.'],
+      modes: {
+        title: 'What if a member is missing?',
+        intro: 'Check BGN08 before you load anything. The same missing name means different things.',
+        head: ['BGN08', 'Purpose', 'What the plan does', 'If a member is missing'],
+        rows: [
+          ['2', 'Change', 'Checks and applies the adds, changes and end dates it was sent.', 'No change was requested. Leave the coverage alone.'],
+          ['4', 'Verify', 'Compares the list with its own records. Code 030 in INS03 and HD01 marks the records as an audit.', 'Investigate the difference. The audit itself does not tell you to update anything.'],
+          ['RX', 'Replace', 'Compares its records with everyone active on the file\'s effective date (DTP*007 in the header).', 'End coverage only if the two partners agreed to that rule. First check the date, who the file covers, and that the file is complete.'],
+        ],
+      },
+      partners: {
+        title: 'Same layout, different rules',
+        intro: 'The 834 layout is shared, but a sponsor or plan often has a companion guide with its own rules. Read the guide before you build or test a file.',
+        items: [
+          { who: 'State employees', text: 'Wisconsin\'s employee trust agency sends plans a daily file, and the plans send back a full file to compare each month. BGN08 is 2 or 4, and HD05 is IND or FAM.', href: 'https://etf.wi.gov/sites/default/files/2024-07/Appendix%201%20-%20834%20Companion%20Guide.pdf', link: 'Wisconsin guide (PDF)' },
+          { who: 'Medicaid', text: 'Virginia puts its benefit package code in HD04. For its managed care plans, an AMT*P3 line in loop 2300 carries the monthly payment to the plan.', href: 'https://vamedicaid.dmas.virginia.gov/sites/default/files/2024-10/MES-EDI-834-Companion-Guide_SEP2024.pdf', link: 'Virginia guide, 2024 (PDF)' },
+          { who: 'Marketplace', text: 'In an early CMS guide for HealthCare.gov, loop 2750 on the subscriber\'s record carries the family\'s total premium (PRE AMT TOT) and advance tax credit (APTC AMT).', href: 'https://www.cms.gov/cciio/resources/regulations-and-guidance/downloads/companion-guide-for-ffe-enrollment-transaction-v15.pdf', link: 'CMS guide, March 2013 (PDF)' },
+          { who: 'Complete files', text: 'X12, the group that maintains the standard, publishes its own 834 examples, such as adding a dependent.', href: 'https://x12.org/examples/005010x220', link: 'X12\'s 834 examples' },
+        ],
+      },
+    },
+    sample: {
+      title: 'EDI 834 file format example',
+      intro: 'In this fictional example, Cedar Ridge Logistics adds Jane Rivera and her son Leo to its health plan for January 1, 2027. These are excerpts, so other segments are left out. An asterisk separates the fields and a tilde ends each segment.',
+      lines: [
+        { kind: 'why', label: 'The file', x12: 'BGN*|00|*|CR20261215A|*20261215*1030****|2|~', note: '00 means an original submission. CR20261215A is the sender\'s reference number. The 2 at the end, BGN08, makes this a change file.' },
+        { kind: 'who', label: 'The sponsor', x12: 'N1*|P5|*|CEDAR RIDGE LOGISTICS LLC|*FI*070000001~', note: 'P5 marks the plan sponsor. FI means the number is a federal tax ID, made up here.' },
+        { kind: 'what', label: 'Person 1: Jane', x12: 'INS*|Y|*|18|*|021|*|28|*A***FT~', note: 'Y and 18 mean Jane is the subscriber herself. 021 adds her. 28 gives the reason: initial enrollment. A means her benefits are active and FT means she works full-time.' },
+        { kind: 'who', label: 'Family link', x12: 'REF*|0F|*|900000123|~', note: '0F (zero, then F) marks the subscriber ID.' },
+        { kind: 'why', label: 'Employee group', x12: 'REF*|17|*|AUS-HRLY|~', note: '17 marks a reporting category. What goes in it is up to the two partners. Here they agreed that AUS-HRLY means Austin hourly staff.' },
+        { kind: 'when', label: 'Eligible from', x12: 'DTP*|356|*D8*|20270101|~', note: '356 marks the day the person becomes eligible. 357 would mark the last day.' },
+        { kind: 'who', label: 'Her name', x12: 'NM1*|IL|*1*|RIVERA*JANE|****|34|*999000123~', note: 'IL marks an insured person. 34 says the last number is a Social Security number. This one is made up: real ones never start with 999.' },
+        { kind: 'what', label: 'Her benefit', x12: 'HD*|021|**|HLT|*|PPO GOLD|*|ECH|~', note: '021 adds this benefit. HLT means health, PPO GOLD is the plan, and ECH means employee and children.' },
+        { kind: 'when', label: 'Benefit starts', x12: 'DTP*|348|*D8*|20270101|~', note: '348 marks the first day of this benefit, and 349 would mark the last covered day. The two starts can differ: someone eligible on December 1 may pick a benefit that starts January 1.' },
+        { kind: 'what', label: 'Person 2: Leo', x12: 'INS*|N|*|19|*|021|*28*A~', note: 'N means a dependent and 19 means a child. Leo gets his own name, benefit and dates.' },
+        { kind: 'who', label: 'Leo\'s family link', x12: 'REF*|0F|*|900000123|~', note: 'The same number as Jane\'s. This is what ties Leo to her.' },
+      ],
+      after: { title: 'The 999 said accepted. Jane still didn\'t load.', text: 'The plan accepted the file\'s structure, but its system couldn\'t match PPO GOLD to the AUS-HRLY group for January 1, so it held both records. The plan confirmed the group was entitled to PPO GOLD, corrected its setup and reprocessed the records. Then it checked Jane\'s and Leo\'s coverage dates.', href: '/playbooks/999-accepted-member-not-loaded/', link: 'Trace a member who didn\'t load' },
+    },
     numbers: ['/research/data/health-insurance-coverage-by-state/', 'How Americans are insured', 'Compare states on employer plans, Medicaid and the uninsured rate.'],
   },
   {
