@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import AuthorCard from '../components/AuthorCard.astro';
 import Icon from '../components/Icon.astro';
 import { SITE } from '../config';
 import { u } from '../lib/url';
@@ -39,17 +40,17 @@ const offers = [
     what: 'Field guides for each core transaction, lab packs with synthetic files and defects to find, and QA/UAT test scenarios you can adapt.' + (SITE.coursesInLibrary ? ' Self-paced video courses that follow the same path as the book are part of it too.' : ''),
     who: 'Practitioners who want ready-to-use reference and test material.',
     how: 'Built from the same checked content as the book and courses; all data is synthetic.' },
-  { id: 'corporate', icon: 'building', name: 'Corporate training', href: '/corporate-training/', status: 'Coming soon',
-    what: 'Team licenses for courses and the library, and live sessions shaped around your transactions and roles.',
+  { id: 'corporate', icon: 'building', name: 'Corporate training', href: '/corporate-training/', status: 'Taking inquiries',
+    what: 'Live virtual sessions, or on-site on request, from a 90-minute briefing to a weekly series, shaped around your transactions and roles.',
     who: 'Health plans, provider organizations, clearinghouses and vendors onboarding or upskilling teams.',
-    how: 'One shared picture of the process, so operations and technical staff use the same words for the same problem.' },
+    how: 'Send a short inquiry with your topics and team size, and we reply within 2 business days.' },
 ] as const;
-const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b' : 'soon');
+const statusCls = (s: string) => (s === 'Live' || s === 'Taking inquiries' ? 'a' : s === 'In progress' ? 'b' : 'soon');
 ---
 <Base jsonLd={ld} title="About" description={`${SITE.name} is a learning platform for U.S. healthcare EDI from the payer's perspective: free tools and guides, research, a book, courses and training.`} crumbs={[{ name: 'About', path: '/about/' }]}>
   <div class="page wide prose">
     <h1>About {SITE.name}</h1>
-    <p class="lede">{SITE.name} is a learning platform for U.S. healthcare EDI, explained from the payer's perspective. Through free tools and guides, research, a reference book, and upcoming courses and corporate training, we decode how enrollment, eligibility, prior authorization, claims, payment and encounter reporting work, and how the X12 transactions carry them.</p>
+    <p class="lede">{SITE.name} is a learning platform for U.S. healthcare EDI, explained from the payer's perspective. Through free tools and guides, research, a reference book, live team training and upcoming courses, we decode how enrollment, eligibility, prior authorization, claims, payment and encounter reporting work, and how the X12 transactions carry them.</p>
 
     <h2 id="offer">What we offer</h2>
     <ul class="offer-list">
@@ -78,6 +79,11 @@ const statusCls = (s: string) => (s === 'Live' ? 'a' : s === 'In progress' ? 'b'
       <li><b>Vendor-neutral.</b> Standards and rules, not any one company's screens, systems or data.</li>
       <li><b>Synthetic data only.</b> Every member, provider, ID and file in our teaching examples is made up.</li>
     </ul>
+
+    <h2 id="mohan">Our team</h2>
+    <p>{SITE.name} is run by {SITE.author} and a team of experienced healthcare EDI professionals. The same team teaches our <a href={u('/corporate-training/')}>live training</a>.</p>
+    <AuthorCard />
+    <p>Mohan is also writing <a href={u('/book/')}>the book</a>.</p>
 
     <h2 id="contact">Corrections and contact</h2>
     <p>Found an error, or have a question about rights or permissions? Use the <a href={u('/contact/')}>contact form</a>. Corrections are dated on the page they affect. Never include patient or member information.</p>

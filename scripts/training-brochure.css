@@ -1,0 +1,13 @@
+/* Two fixed Letter pages in points. Every text block is placed by t() in make-training-brochure.mjs. */
+@page { size: Letter; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Selawik, "Segoe UI", sans-serif; color: #102b40; }
+.sheet { position: relative; width: 612pt; height: 792pt; overflow: hidden; break-after: page; } .sheet:last-child { break-after: auto; }
+.sheet > * { position: absolute; font-weight: 400; } .t { white-space: normal; } a { color: inherit; text-decoration: none; }
+.b { font-weight: 700 !important; } .s { font-weight: 600 !important; } .g { color: #086961; } .m { color: #425c6d; } .w { color: #fff; } .l { color: #93e1d2; } .r { text-align: right; }
+.u a { border-bottom: .7pt solid currentColor; }
+.logo { left: 37.4pt; top: 14.2pt; width: 24pt; height: 24pt; } .logo svg { width: 100%; height: 100%; }
+.word { left: 71.3pt; top: 10.7pt; font: 700 14.35pt/17pt Inter, Arial, sans-serif; letter-spacing: -.3pt; color: #fff; } .word i { font-style: normal; color: #6cc5b9; }
+.tag { left: 71.3pt; top: 30.7pt; font: 400 7.93pt/10pt Inter, Arial, sans-serif !important; color: #d3e4ea; }
+.art { left: 320pt; top: 77pt; width: 250pt; } .art svg { display: block; width: 100%; font-family: Inter, Arial, sans-serif; }
+.photo { object-fit: cover; object-position: 50% 50%; }

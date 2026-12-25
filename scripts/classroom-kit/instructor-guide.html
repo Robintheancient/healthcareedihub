@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Find and fix a broken claim file: instructor guide and answer key</title><link rel="stylesheet" href="kit.css"></head><body>
+<section class="sheet">
+<header><div><small>INSTRUCTOR GUIDE</small><h1>Find and fix a broken claim file</h1></div><span class="tag">50 MINUTES</span></header>
+<main>
+<p>Students find two errors in a made-up claim file, decide how to fix them from the clinic's billing record, prove what they changed, and explain what a clean check does and doesn't mean.</p>
+<div class="two"><div class="box a"><h2>Students will be able to</h2><ol><li>Find a wrong claim total and a wrong segment count in an 837P file.</li><li>Use a source record to decide which value is wrong.</li><li>Compare two versions of a file and explain each difference.</li><li>Explain why a clean check is not the same as an accepted claim.</li></ol></div>
+<div class="box b"><h2>Before class</h2><ul><li>Print one worksheet per student, front and back.</li><li>Plan one computer for each student or pair. A phone screen is too small for comfort.</li><li>Open the exercise, the checker and the compare on the classroom network to be sure they load.</li><li>Students need no software and no accounts.</li></ul></div></div>
+<div class="step c"><h2>What students should know first</h2><p>What a medical claim is, and that a claim can have more than one service line. These three words help too:</p>
+<table><tr><td style="width:120px"><b>837P</b></td><td>The electronic claim file for professional services, such as an office visit.</td></tr><tr><td><b>Segment</b></td><td>One line of the file in this exercise. It ends with a tilde (~).</td></tr><tr><td><b>Element</b></td><td>One value inside a segment. Asterisks (*) separate them. SE01 means the first element of the SE segment.</td></tr></table></div>
+<div class="step d"><h2>Lesson plan</h2>
+<table><tr><th style="width:74px">Minutes</th><th style="width:158px">Part</th><th>What happens</th></tr>
+<tr><td class="n">0 to 5</td><td><b>Set the scene</b></td><td>Read the story aloud. Ask: "If a claim's total doesn't match its lines, which one is wrong?" Take guesses, don't answer yet.</td></tr>
+<tr><td class="n">5 to 15</td><td><b>Step 1: find two errors</b></td><td>Pairs run the broken file through the checker and write both errors in their own words.</td></tr>
+<tr><td class="n">15 to 25</td><td><b>Step 2: decide the fix</b></td><td>Pairs use the billing record. Come back to the opening question: the file alone can't tell you.</td></tr>
+<tr><td class="n">25 to 35</td><td><b>Step 3: show what changed</b></td><td>Pairs compare the broken file with the page's corrected file and explain the skipped values.</td></tr>
+<tr><td class="n">35 to 45</td><td><b>Step 4: what it proves</b></td><td>Each student writes alone first. Then two or three read their answer to "the manager".</td></tr>
+<tr><td class="n">45 to 50</td><td><b>Before you leave</b></td><td>Students answer the last question and hand in the worksheet.</td></tr></table></div>
+<div class="box d"><p><b>Short on time?</b> Do steps 1 and 2 in class and set steps 3 and 4 as homework. The exercise page works the same way at home.</p></div>
+</main>
+<footer><span><b>Fictional data.</b> Never paste real patient data into the tools.</span><span>Page 1 of 2 · HealthcareEDIHub · © 2026 Indusvector LLC</span></footer>
+</section>
+<section class="sheet">
+<header><div><small>INSTRUCTOR GUIDE</small><p class="t">Answer key and scoring</p></div><span class="tag">20 POINTS</span></header>
+<main>
+<div class="box d"><p><b>The answers are public.</b> The exercise page has "Show" buttons so people can teach themselves. Give most of the points for the reasons students write, as below.</p></div>
+<table><tr><th style="width:56px">Step</th><th>Correct answer</th><th style="width:196px">Points</th></tr>
+<tr class="a"><td class="n">1</td><td><b>Line 20, claim total.</b> CLM02 says 250, but the two service lines add up to 240 (200 + 40).<br><b>Line 28, segment count.</b> SE01 says 25, but there are 26 segments from ST to SE, counting both.</td><td><b>4.</b> For each error: 1 for the line, 1 for a clear explanation</td></tr>
+<tr class="b"><td class="n">2</td><td><b>Line 26:</b> change SV102 from 40 to 50.<br><b>Line 28:</b> change SE01 from 25 to 26.<br><b>Is 240 a good fix? No.</b> The billing record shows $50 for the second service and $250 in total. With 240, the file would balance, but the clinic would bill $10 less than its own record shows.</td><td><b>8.</b> 2 for each fix, 4 for a reason that uses the billing record</td></tr>
+<tr class="c"><td class="n">3</td><td><b>Two segments are different:</b> SV1 on the second service line (40 to 50) and SE (25 to 26).<br><b>Eleven values are skipped:</b> control numbers, dates and times. They change every time a file is created, so a difference there is expected.</td><td><b>4.</b> 2 for the two segments, 2 for the reason</td></tr>
+<tr class="d"><td class="n">4</td><td><b>"Not yet. The counts, control numbers and dollar amounts agree, but that's all this check covers."</b> It didn't look at whether every required segment and element is there, the member is on file with the payer, the codes, dates and provider numbers are right, or the payer's own companion guide rules are met.</td><td><b>4.</b> 1 for "not yet", 1 for each of three things not checked</td></tr></table>
+<div class="step b"><h2>Where students get stuck</h2>
+<table><tr><th style="width:270px">What you may see</th><th>What to say</th></tr>
+<tr><td>They change the claim total to 240 and the checker shows no errors.</td><td>"The file balances. Does it match what the clinic did?" Send them back to the billing record.</td></tr>
+<tr><td>They count 24 or 25 segments.</td><td>The count includes the ST line and the SE line. Lines 3 to 28 make 26.</td></tr>
+<tr><td>They expect the count to change after they fix line 26.</td><td>Changing a value doesn't add or remove a segment. The count was wrong from the start.</td></tr>
+<tr><td>Their compare shows no skipped values.</td><td>They compared the broken file with their own fixed copy, so the control numbers and dates still match. Use the corrected file from the page to see all eleven.</td></tr></table></div>
+<div class="box c"><h3>If the class asks what happens next</h3><p>The replies tell you the rest: the 999 for the file's structure, then the 277CA for whether each claim was accepted. More practice: healthcareedihub.com/playbooks/277ca-rejected-member-not-found/</p></div>
+</main>
+<footer><span><b>Fictional data.</b> Do not send this file to a live system.</span><span>Page 2 of 2 · Classroom use: healthcareedihub.com/free/classroom-kit/</span></footer>
+</section></body></html>

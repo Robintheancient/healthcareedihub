@@ -20,6 +20,7 @@ npm run build && npm run check:links
 | `src/layouts/Base.astro` | Head (SEO, canonical, CSP meta, JSON-LD), header, footer notices |
 | `src/pages/` | One file per page. `b/1/[ch].astro` renders every chapter companion at the permanent `/b/1/NN/` addresses used by the book's QR codes |
 | `src/data/transactions.ts` | The six pages under `/transactions/` (one per core transaction) |
+| `src/data/training.ts` | Formats, topics, sample agendas, questions and steps on `/corporate-training/`. The inquiry form there posts to the same Formspree form as `/contact/` |
 | `src/data/next-steps.ts` | The "Next step" links at the bottom of each page |
 | `scripts/build_companions.py` | Generates `src/data/companions.json` (all chapter companions) from the newest chapter + online-extras drafts, merged with `src/data/companion-overrides.json`. Holds any answer with `[VERIFY]` or a question/answer count mismatch; see `scripts/companions-report.txt` |
 | `src/pages/robots.txt.ts` | Asks AI training and bulk-data crawlers to stay out; search engines, AI search and link previews stay allowed. The list is at the top of the file, and `check-dist.mjs` fails the build if Google, Bing or a link preview bot gets blocked |

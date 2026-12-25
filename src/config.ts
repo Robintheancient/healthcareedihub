@@ -21,7 +21,7 @@ export const SITE = {
   bookTitle: 'U.S. Healthcare EDI & Payer Operations',
   bookSubtitle: 'A Payer-Side Guide to Enrollment, Claims Adjudication, and Payment',
   // Inbox behind the contact form (not shown on the site; the /contact/ form is the public route).
-  contactEmail: 'healthcareedihub@indusvectorllc.com',
+  contactEmail: 'hello@healthcareedihub.com',
   // Formspree form ID for /contact/ (the part after formspree.io/f/). '' = form shows but is off.
   contactFormId: 'maejjbrz',
   // false = search engines may index (HTTPS enforced on healthcareedihub.com, 2026-12-11).
@@ -29,7 +29,7 @@ export const SITE = {
   lastReviewed: '2026-12-23',
   // Google Analytics 4 measurement ID ('' turns analytics off site-wide).
   gaId: 'G-K5Q6R3XDTB',
-  privacyUpdated: '2026-12-23',
+  privacyUpdated: '2026-12-24',
   termsUpdated: '2026-12-23',
   // Email sign-ups (Kit free plan). Paste the form's number from Kit, e.g. '1234567'.
   // While empty, sign-up boxes show but the button is off with "opens soon".

@@ -854,6 +854,9 @@ ol.code-results summary:hover { background: #f4f6f8; }
 
 /* Wide pages that are mostly text (About, Book, Premium Library, Courses, Corporate training):
    same left edge as the index pages, text kept to a readable line length. */
+.kit-files { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; } .page > .kit-files { max-width: 1100px; } .kit-files .release { grid-template-columns: 150px 1fr; } .kit-files .release:nth-child(2) { border-top-color: var(--b); }
+.kit-terms { table-layout: fixed; } .kit-terms ul { margin: 0; padding-left: 20px; } .kit-terms li { margin: 6px 0; }
+@media (max-width: 860px) { .kit-files { grid-template-columns: 1fr; } }
 .page.wide.prose > :is(ul:not([class]), .timeline, .demo, .author-card, .notice, .release, .member) { max-width: 760px; margin-left: 0 !important; }
 .page.wide.prose > .book-hero { width: auto; margin-left: auto !important; }
 @media (min-width: 1000px) { .page.wide.prose > ul.offer-list { grid-template-columns: 1fr 1fr; } }
