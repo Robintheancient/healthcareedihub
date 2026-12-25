@@ -123,6 +123,11 @@ for (const [page, own] of [['edi-file-checker', ['edi-check-core.js', 'edi-check
   }
 }
 
+// The date on the Terms page and the version saved on each member's record must be the same.
+const termsUpdated = readFileSync('src/config.ts', 'utf8').match(/^\s*termsUpdated: '([\d-]+)'/m)?.[1];
+const termsVersion = readFileSync('accounts/src/terms.mjs', 'utf8').match(/^export const TERMS_VERSION = '([\d-]+)'/m)?.[1];
+if (!termsUpdated || termsUpdated !== termsVersion) errors.push(`terms dates differ: termsUpdated ${termsUpdated} in src/config.ts, TERMS_VERSION ${termsVersion} in accounts/src/terms.mjs`);
+
 // robots.txt: AI training crawlers are asked to stay out; search engines, AI search and link previews must stay welcome.
 {
   const groups = [];
