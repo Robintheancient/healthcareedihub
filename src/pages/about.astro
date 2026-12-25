@@ -12,6 +12,7 @@ const ld = [{
   '@context': 'https://schema.org', '@type': 'Organization', name: SITE.name, legalName: SITE.owner,
   url: new URL(u('/'), Astro.site).href, logo: new URL(u('/favicon.svg'), Astro.site).href,
   description: 'Payer-side training and reference content on U.S. healthcare EDI: free tools and guides, research, a book, a premium library and corporate training.',
+  sameAs: SITE.social.map((s) => s.url),
   founder: { '@type': 'Person', name: SITE.author, url: new URL(u('/book/#author'), Astro.site).href },
 }];
 
