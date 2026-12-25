@@ -25,4 +25,9 @@
   }
   document.addEventListener('click', count);
   document.addEventListener('auxclick', count);
+
+  // Count forms that were sent (contact.js says when). The event carries a name only, never anything from the form.
+  document.addEventListener('form-sent', function () {
+    if (!optedOut()) window.gtag('event', /\/corporate-training\//.test(location.pathname) ? 'send_training_inquiry' : 'send_contact_form');
+  });
 })();
