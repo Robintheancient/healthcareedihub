@@ -25,6 +25,7 @@ const ld = [{
 
     <h2 id="trace">Trace exercises</h2>
     <p>Three new cases, separate from Jane's story. The evidence is shuffled. Write down your four answers, then open the key.</p>
+    <p>Prefer paper? <a href={u('/samples/claim-trace-worksheet.pdf')}>Print the blank claim trace worksheet</a> (PDF, 1 page). It keeps what you see apart from what you infer. It works for the book's capstone too.</p>
     {traceExercises.map((x, i) => (
       <section class="trace-ex" id={`trace-${x.id}`} aria-labelledby={`trace-${x.id}-h`}>
         <h3 id={`trace-${x.id}-h`}>{i + 1}. {x.title}</h3>
