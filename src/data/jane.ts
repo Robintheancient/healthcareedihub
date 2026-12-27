@@ -82,7 +82,7 @@ export const events: ClaimEvent[] = [
   },
   {
     id: 'apr-16', key: 'Overturned', date: 'Apr 16', label: 'Overturned, reprocessed', outcome: 'ok',
-    happened: 'The appeal is overturned. The approval is updated to Capitol and the claim is reprocessed under a new claim number; the old one is reversed.',
+    happened: 'The appeal is granted and the denial is overturned. The approval is updated to Capitol and the claim is reprocessed under a new claim number; the old one is reversed.',
     impact: 'Some payers adjust the original claim instead. Either way, the history is kept.',
     evidence: 'The appeal decision letter and the new claim number.',
     next: 'Lone Peak pays.',

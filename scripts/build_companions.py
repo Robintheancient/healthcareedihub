@@ -117,6 +117,10 @@ def main(project):
                 item["a"] = a
             practice.append(item)
 
+        # Practice questions that exist only as overrides (NN-pK past the last one in the extras file).
+        while (extra_p := overrides.get(f"{nn}-p{len(practice) + 1}")):
+            practice.append({"track": extra_p["track"], "q": extra_p["q"], "a": extra_p["a"]})
+
         interview = []
         for i, qd in enumerate(es.select("div.q")):
             k = f"{nn}-q{i + 1}"

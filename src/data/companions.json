@@ -16,7 +16,7 @@
    {
     "track": "A",
     "q": "A 70-year-old shows a Medicare card at check-in for a routine office visit but is enrolled in a Medicare Advantage plan. Where should the claim go?",
-    "a": "First verify Medicare Advantage enrollment on the service date. For a routine office visit the plan covers, bill the Medicare Advantage plan through its submission route, not Original Medicare."
+    "a": "First verify Medicare Advantage enrollment on the service date. For a routine office visit the plan covers, bill the Medicare Advantage plan through its submission route, not Original Medicare. Exceptions: hospice care and routine costs in a qualifying clinical trial go to Original Medicare."
    },
    {
     "track": "A",
@@ -202,7 +202,7 @@
    {
     "track": "A",
     "q": "A colleague sends a full 837 batch of 2,000 claims to a vendor's general support mailbox, which is not an approved channel, to ask about one claim. What two things are wrong?",
-    "a": "The full batch went to a mailbox that is not an approved channel, and 2,000 claims were sent to ask about one. Check the recipient, the purpose they may use it for and whether a BAA covers them; send only the segments needed, ideally rebuilt with fake values. Whether it is a reportable breach depends on facts the question does not give, so report it to the privacy officer."
+    "a": "The full batch went to a mailbox that is not an approved channel, and 2,000 claims were sent to ask about one. Check the recipient, the purpose they may use it for and whether a BAA covers them; send only the segments needed, ideally rebuilt with fake values. Report it to the privacy officer right away. Under HIPAA it is presumed to be a breach unless a risk assessment shows a low probability that the data was compromised."
    },
    {
     "track": "A",
@@ -584,7 +584,7 @@
    {
     "track": "A",
     "q": "A Medicare patient's check comes back naming a Medicare Advantage plan. Where does the office send the claim?",
-    "a": "To the Medicare Advantage plan named in the answer, after checking eligibility with that plan. Traditional Medicare does not pay claims for its members."
+    "a": "Check Medicare Advantage enrollment on the service date, then bill the plan named in the answer. Original Medicare pays only in special cases for its members, such as hospice care."
    },
    {
     "track": "A",
@@ -603,8 +603,8 @@
    },
    {
     "track": "B",
-    "q": "Leo's 271 carries EB*A*IND*62*PR****.2***Y*Y. What does it tell Jane's orthopedic office in February?",
-    "a": "For MRI and CT scans (service type 62), coinsurance is 20% in network, and EB11 = Y means authorization is required. Bluebonnet Orthopedics knows to request approval before Jane's MRI (Chapter 8)."
+    "q": "Leo's 271 carries EB*A*IND*62*PR****.2***Y*Y. What does it say about Leo, and what must Bluebonnet do before Jane's MRI?",
+    "a": "For Leo: 20% in-network coinsurance for MRI and CT scans (service type 62), and EB11 = Y means prior authorization is required. It is not Jane's answer. Bluebonnet Orthopedics runs its own 270 for Jane, the service and the date, then confirms the approval rules (Chapter 8)."
    },
    {
     "track": "B",
@@ -672,7 +672,7 @@
    {
     "track": "A",
     "q": "A Medicare Advantage member's standard request for a medical item (not a drug) arrives on a Monday, and no extension applies. By when must the plan decide?",
-    "a": "Within 7 calendar days of receiving it, under CMS-0057-F (72 hours if expedited), and with a specific reason if denied."
+    "a": "Within 7 calendar days of receiving it, under CMS-0057-F (72 hours if expedited), and with a specific reason if denied. These timeframes cover non-drug items and services."
    },
    {
     "track": "A",
@@ -702,7 +702,7 @@
    {
     "track": "B",
     "q": "Which federal rule requires a FHIR prior authorization API, for which payers, from when?",
-    "a": "CMS-0057-F, for Medicare Advantage organizations, Medicaid and CHIP programs and their managed care plans, and qualified health plans on the federally facilitated exchanges, from January 1, 2027, excluding drugs."
+    "a": "CMS-0057-F, for Medicare Advantage organizations, Medicaid and CHIP programs and their managed care plans, and issuers of qualified health plans on the federally facilitated exchanges, with dates starting January 1, 2027 (rating period or plan year for some). Drugs are excluded."
    }
   ],
   "interview": [
@@ -897,6 +897,11 @@
     "track": "B",
     "q": "Where does the NDC go on an 837P line for a drug given in a clinic?",
     "a": "In loop 2410: LIN with qualifier N4 and the 11-digit NDC, and CTP with the quantity and unit of the NDC product."
+   },
+   {
+    "track": "A+B",
+    "q": "The 834 posted and the 271 shows active coverage. At the pharmacy counter, the PBM says the member is unknown. What do you check, and in what order? (Companion case: a new Cedar Ridge employee, not Jane's family.)",
+    "a": "Active in one system does not prove active in the next, so follow the record from the card to the PBM. 1. Right person? Compare the member ID, person code and birth date the pharmacy sent. 2. Right dates? Payer enrollment checks the start dates for both medical and drug coverage. 3. Was the member sent? The payer's EDI team looks for the member, and the date, in the eligibility file that went to the PBM. 4. Did it arrive? The PBM checks its receipt or load report for that file. 5. Did the record load? The PBM checks its exception list. 6. Is it fixed? The pharmacy sends the same claim again and it pays."
    }
   ],
   "interview": [
@@ -1170,7 +1175,7 @@
    {
     "track": "B",
     "q": "Which 835 element tells an out-of-network provider that it may start federal IDR?",
-    "a": "The remark code in the 2110 LQ*HE segment, for example N877 or N876."
+    "a": "The remark code in the 2110 LQ*HE segment: N877 or N876. Federal IDR comes only after open negotiation, and only if the dispute is eligible."
    },
    {
     "track": "B",
@@ -1209,7 +1214,7 @@
    },
    {
     "q": "How does an 835 signal NSA status?",
-    "a": "Through required remark codes in the 2110 LQ segment, such as N877 for an initial payment that may go to federal IDR, or N871 when state law applies."
+    "a": "Through required remark codes in the 2110 LQ segment, such as N877 for an initial payment that may go to federal IDR after open negotiation, if eligible, or N871 when state law applies."
    },
    {
     "q": "What is the HCP segment?",
@@ -1302,7 +1307,7 @@
    },
    {
     "q": "When is Medicare secondary?",
-    "a": "Common cases: the beneficiary or spouse is still working at an employer with 20 or more employees; disability with a large group plan; the end-stage renal disease coordination period; and accident, liability, no-fault or workers' compensation claims."
+    "a": "Common cases: the person is 65 or older and covered through their own or a spouse's current job at an employer with 20 or more employees; the person is under 65 with a disability and covered through their own or a family member's current job at an employer with 100 or more employees; the end-stage renal disease coordination period; and accident, liability, no-fault or workers' compensation claims. In a multi-employer plan, one employer of that size is enough. Coverage from a former job (retiree or COBRA) does not count: Medicare then pays first, except during the end-stage renal disease period."
    },
    {
     "q": "What is the difference between cost avoidance and pay and chase?",
@@ -1362,6 +1367,11 @@
     "track": "B",
     "q": "A 276 sends AMT*T3*1800 for a $1,850 claim. What might happen?",
     "a": "Many payers use the charge as a search key, so the claim may come back \"not found.\" Send the exact total charge from the claim."
+   },
+   {
+    "track": "A+B",
+    "q": "Exercise 15.4.3: three records carry Capitol's claim ID CIC2703030081. Record 1 is a 277CA with status A3 and no payer claim number. Record 2 is a 277 with status P2. Record 3 is a 277 with status F2. Which work queue does each belong in: fix, wait or decide?",
+    "a": "Record 1, fix: check the member ID against the card or a 271, correct it, and send a new original claim. There is nothing to appeal, because the payer never took the claim in. Record 2, wait: read the pend reason if the payer gives one, answer any request, and set the next review date. Sending the claim again may create a duplicate. Record 3, decide: read the 835 for the reason, then compare the claim with the approval. If the claim is wrong, send a replacement. If the claim is right but the approval is wrong, dispute the decision (Chapter 17). The claim ID alone does not pick the queue: the first letter of the status and the payer claim number do."
    }
   ],
   "interview": [
@@ -1434,7 +1444,7 @@
    {
     "track": "A",
     "q": "Why should a payment poster bother with a remittance that pays $0?",
-    "a": "It records the denial and its reason, updates accounts receivable, and starts the appeal clock. Ignoring $0 remittances hides denials."
+    "a": "It records the denial and its reason, updates accounts receivable, and alerts staff that an appeal deadline may be running. The contract or rule sets the date, not the posting. Ignoring $0 remittances hides denials."
    },
    {
     "track": "A",
@@ -1791,7 +1801,7 @@
    {
     "track": "A",
     "q": "Is Jane's employer plan required to offer the Patient Access API?",
-    "a": "No. CMS-0057-F covers Medicare Advantage, Medicaid and CHIP programs and plans, and exchange plans. Employer plans are not covered; Lone Peak offers it by choice."
+    "a": "No. CMS-0057-F covers Medicare Advantage, Medicaid, CHIP and issuers of qualified health plans on the federally facilitated exchanges, not employer plans. Lone Peak offers it by choice."
    },
    {
     "track": "A",
@@ -1848,7 +1858,7 @@
    },
    {
     "q": "Is the X12 278 still required?",
-    "a": "HIPAA names the 278, but HHS announced enforcement discretion in 2024 for covered entities that use a FHIR prior authorization process instead."
+    "a": "Yes, the regulation still names it. HHS announced enforcement discretion in 2024 only for covered entities that use the FHIR Prior Authorization API described in CMS-0057-F. A 2026 proposal would replace the 278, but it is not final."
    },
    {
     "q": "Which FHIR resource carries claim payment details for members?",
