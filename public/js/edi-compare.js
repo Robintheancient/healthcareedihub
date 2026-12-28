@@ -6,8 +6,8 @@
   var form = document.getElementById('cmp-form');
   if (!form || !window.EdiCompare) return;
   var $ = function (id) { return document.getElementById(id); };
-  var status = $('cmp-status'), out = $('cmp-out'), facts = $('cmp-facts'), list = $('cmp-list'), more = $('cmp-more'), notes = $('cmp-notes'), prod = $('cmp-prod'), skip = $('cmp-skip');
-  var MAX_FILE = 10 * 1024 * 1024, MAX_BOX = 300000, NEAR = 2, STEP = 100, MAX_SAME = 300;
+  var status = $('cmp-status'), out = $('cmp-out'), facts = $('cmp-facts'), list = $('cmp-list'), more = $('cmp-more'), notes = $('cmp-notes'), skippedEl = $('cmp-skipped'), prod = $('cmp-prod'), skip = $('cmp-skip');
+  var MAX_FILE = 10 * 1024 * 1024, MAX_BOX = 300000, NEAR = 2, STEP = 100, MAX_SAME = 300, MAX_SKIPPED = 200;
   var plural = EdiCheck.plural;
   var result = null, groups = [], drawn = 0, run = 0;
   // `big` holds a file that is too long to show in its box.
@@ -15,7 +15,7 @@
 
   function node(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
   function say(text, cls) { status.textContent = text; status.className = 'edi-status' + (cls ? ' ' + cls : ''); }
-  function wipeResults() { run++; result = null; groups = []; drawn = 0; out.hidden = true; prod.hidden = true; more.hidden = true; [facts, list, notes].forEach(function (e) { e.textContent = ''; }); }
+  function wipeResults() { run++; result = null; groups = []; drawn = 0; out.hidden = true; prod.hidden = true; more.hidden = true; [facts, list, notes, skippedEl].forEach(function (e) { e.textContent = ''; }); }
   function clearSide(s) { s.turn++; s.box.value = ''; s.file.value = ''; s.big = ''; s.info.textContent = ''; }
   function clearAll() { sides.forEach(clearSide); wipeResults(); say(''); }
   function fact(name, value) { var d = node('div'); d.appendChild(node('dt', '', name)); d.appendChild(node('dd', '', value)); facts.appendChild(d); }
@@ -53,6 +53,24 @@
     c.appendChild(code);
     return c;
   }
+  function fill(e, d) {
+    e.appendChild(node('b', '', d.at));
+    e.appendChild(document.createTextNode(' ' + value(d.a, d.b)));
+    e.appendChild(node('span', 'cmp-to', ' → '));
+    e.appendChild(document.createTextNode(value(d.b, d.a)));
+  }
+  function problems(r) { return r.issues.filter(function (i) { return i.sev === 'error'; }).length; }
+  // A match says nothing about whether the files are sound, so the headline names what was ignored or is wrong.
+  function flawed() {
+    var says = [['File A', result.a], ['File B', result.b]].map(function (x) {
+      var bad = problems(x[1]), l = x[1].layout, has = [];
+      if (bad) has.push(plural(bad, 'problem'));
+      if (l.empty) has.push(plural(l.empty, 'empty segment'));
+      if (l.indented) has.push('spaces before ' + plural(l.indented, 'segment'));
+      return has.length ? x[0] + ' has ' + has.join(' and ') : '';
+    }).filter(Boolean);
+    return says.join(' and ');
+  }
   var TAG = { change: 'Changed', run: 'Changed', a: 'Only in File A', b: 'Only in File B' };
   function drawRow(row, before) {
     var on = shown(row), li = node('li', 'cmp-row' + (on ? ' is-' + (row.t === 'run' ? 'change' : row.t) : ''));
@@ -64,10 +82,7 @@
       top.appendChild(node('span', 'edi-sev', TAG[row.t]));
       diffs.forEach(function (d) {
         var p = node('span', 'cmp-diff');
-        p.appendChild(node('b', '', d.at));
-        p.appendChild(document.createTextNode(' ' + value(d.a, d.b)));
-        p.appendChild(node('span', 'cmp-to', ' → '));
-        p.appendChild(document.createTextNode(value(d.b, d.a)));
+        fill(p, d);
         top.appendChild(p);
       });
       li.appendChild(top);
@@ -76,17 +91,16 @@
     li.appendChild(cell('File B', result.b, row.b, marks));
     return li;
   }
-  function placeOf(row) { return row.a >= 0 ? result.placeA[row.a] : result.placeB[row.b]; }
-
   // Differences that sit close together in the same claim or member are shown as one group.
   function group() {
     groups = [];
     var rows = result.rows, g = null;
     for (var i = 0; i < rows.length; i++) {
       if (!shown(rows[i])) continue;
-      var place = placeOf(rows[i]);
-      if (g && g.place === place && i - g.last <= 2 * NEAR + 1) g.last = i;
-      else { g = { place: place, first: i, last: i }; groups.push(g); }
+      var place = result.place(rows[i]), joined = g && i === g.last + 1 && result.joined(rows[g.last], rows[i]);
+      if (joined) { g.title = joined + place.slice('Claim'.length); g.place = place; g.last = i; }
+      else if (g && g.place === place && i - g.last <= 2 * NEAR + 1) g.last = i;
+      else { g = { place: place, title: place, first: i, last: i }; groups.push(g); }
     }
   }
   function same(from, to) {
@@ -110,7 +124,7 @@
       g.to = Math.min(rows.length, g.last + 1 + NEAR, next ? next.first : rows.length);
       if (from - at < 3) from = at;
       if (from > at) frag.appendChild(same(at, from));
-      frag.appendChild(node('h3', 'cmp-place', g.place));
+      frag.appendChild(node('h3', 'cmp-place', g.title));
       var ol = node('ol', 'cmp-rows');
       for (var i = from; i < g.to; i++, left--) ol.appendChild(drawRow(rows[i], i > from && rows[i - 1]));
       frag.appendChild(ol);
@@ -119,24 +133,27 @@
     if (drawn === groups.length && at < rows.length) frag.appendChild(same(at, rows.length));
     list.appendChild(frag);
     more.hidden = drawn >= groups.length;
-    more.textContent = 'Show more differences (' + (groups.length - drawn) + ' places left)';
+    var rest = groups.length - drawn;
+    more.textContent = rest === 1 ? 'Show the last place with a difference' : rest <= STEP ? 'Show the last ' + rest + ' places with differences' : 'Show more differences (' + rest + ' places left)';
   }
 
   function draw() {
-    [facts, list, notes].forEach(function (e) { e.textContent = ''; });
+    [facts, list, notes, skippedEl].forEach(function (e) { e.textContent = ''; });
     drawn = 0;
-    var n = { change: 0, a: 0, b: 0, same: 0 }, skipped = 0, ids = {};
+    var n = { change: 0, a: 0, b: 0, same: 0 }, skipped = [], ids = {};
     result.rows.forEach(function (r) {
       var on = shown(r);
-      if (skip.checked) r.diffs.forEach(function (d) { if (d.skip) skipped++; });
+      if (skip.checked) r.diffs.forEach(function (d) { if (d.skip) skipped.push([r, d]); });
       if (!on) { n.same++; return; }
       n[r.t === 'run' ? 'change' : r.t]++;
       var id = (r.a >= 0 ? result.a.segments[r.a] : result.b.segments[r.b]).id;
       ids['$' + id] = (ids['$' + id] || 0) + 1;
     });
-    var total = n.change + n.a + n.b, aside = skipped ? ' ' + plural(skipped, 'control number, date or time').replace('number, date or times', 'numbers, dates or times') + (skipped === 1 ? ' was' : ' were') + ' different and skipped.' : '';
+    var total = n.change + n.a + n.b, aside = skipped.length ? ' ' + plural(skipped.length, 'run value') + (skipped.length === 1 ? ' was' : ' were') + ' different and skipped.' : '';
+    var flaws = flawed();
     if (total) say(plural(total, 'segment') + (total === 1 ? ' is' : ' are') + ' different.' + aside, 'is-warn');
-    else say((skipped ? 'Everything else matches.' : 'The two files match.') + aside, 'is-ok');
+    else if (flaws) say('The segment values match, but ' + flaws + '.' + aside, 'is-warn');
+    else say((skipped.length ? 'Everything else matches.' : 'The two files match.') + aside, 'is-ok');
     fact('Changed', String(n.change));
     fact('Only in File A', String(n.a));
     fact('Only in File B', String(n.b));
@@ -147,12 +164,36 @@
     function note(text) { notes.appendChild(node('li', '', text)); }
     if (result.moved) note(plural(result.moved, 'segment') + (result.moved === 1 ? ' is' : ' are') + ' in both files but in a different place, so ' + (result.moved === 1 ? 'it is' : 'they are') + ' listed once under File A and once under File B.');
     if (result.trailing) note(plural(result.trailing, 'segment') + (result.trailing === 1 ? ' differs' : ' differ') + ' only in empty elements at the end. They count as matching.');
+    if (result.byPosition) note(plural(result.byPosition, 'member') + (result.byPosition === 1 ? ' shares an ID with others and has' : ' share IDs with others and have') + ' a different name in each file, so ' + (result.byPosition === 1 ? 'it was' : 'they were') + ' paired by position. Check that it is the same person.');
     if (result.rough) note('These files have very little in common, so some segments may be paired up poorly.');
     [['File A', result.a], ['File B', result.b]].forEach(function (x) {
-      var bad = x[1].issues.filter(function (i) { return i.sev === 'error'; }).length;
-      if (bad) note(x[0] + ' has ' + plural(bad, 'problem') + ' of its own, such as a wrong count. Run it through the EDI file checker to see ' + (bad === 1 ? 'it.' : 'them.'));
+      var bad = problems(x[1]), l = x[1].layout;
+      if (l.empty) note(x[0] + ' has ' + plural(l.empty, 'empty segment') + ', where two segment endings sit next to each other. ' + (l.empty === 1 ? 'It was' : 'They were') + ' left out.');
+      if (l.indented) note(x[0] + ' has spaces before ' + plural(l.indented, 'segment') + '. They were ignored here, but a receiver may reject them.');
+      if (l.wrapped) note(x[0] + ' has line breaks inside ' + plural(l.wrapped, 'segment') + '. They were ignored here.');
+      if (bad) {
+        note(x[0] + ' has ' + plural(bad, 'problem') + ' of its own, such as a wrong count. To see ' + (bad === 1 ? 'it' : 'them') + ', paste the file into the ');
+        // Opens in a new tab, because leaving this page clears both files. Nothing is passed along.
+        var link = node('a', '', 'EDI file checker (new tab)');
+        link.href = $('cmp-checker').href; link.target = '_blank'; link.rel = 'noopener';
+        notes.lastChild.appendChild(link);
+        notes.lastChild.appendChild(document.createTextNode('.'));
+      }
     });
     notes.hidden = !notes.children.length;
+    if (skipped.length) {
+      var d = node('details', 'cmp-same'), ul = node('ul', 'cmp-skips');
+      d.appendChild(node('summary', '', skipped.length === 1 ? 'See the skipped value' : 'See the ' + skipped.length + ' skipped values'));
+      skipped.slice(0, MAX_SKIPPED).forEach(function (x) {
+        var li = node('li', 'cmp-diff');
+        fill(li, x[1]);
+        li.appendChild(node('span', 'meta', x[0].a === x[0].b ? '  line ' + (x[0].a + 1) : '  line ' + (x[0].a + 1) + ' in File A, ' + (x[0].b + 1) + ' in File B'));
+        ul.appendChild(li);
+      });
+      if (skipped.length > MAX_SKIPPED) ul.appendChild(node('li', 'meta', 'And ' + (skipped.length - MAX_SKIPPED) + ' more. Untick the skip box to see them all.'));
+      d.appendChild(ul);
+      skippedEl.appendChild(d);
+    }
     group();
     list.hidden = $('cmp-title').hidden = !groups.length;
     if (groups.length) drawGroups(); else more.hidden = true;
@@ -169,6 +210,7 @@
       if (mine !== run) return;
       var r = EdiCompare.compare(text[0], text[1]);
       for (var k = 0; k < 2; k++) if ((k ? r.b : r.a).notEdi) return say(sides[k].name + ' does not look like an X12 file. It should start with ISA, or with GS or ST if you only have part of one.', 'is-bad');
+      for (k = 0; k < 2; k++) if (r.unsure[k]) return say(sides[k].name + ' has no ISA line, and this page cannot tell which character ends each segment. Add the ISA line from the original file, then compare again.', 'is-bad');
       result = r;
       prod.hidden = !(r.a.production || r.b.production);
       draw();

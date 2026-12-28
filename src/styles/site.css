@@ -843,6 +843,8 @@ ol.code-results summary:hover { background: #f4f6f8; }
 .cmp-cell mark { background: #f1d9a6; color: inherit; font-weight: 700; border-radius: 3px; padding: 0 2px; }
 .cmp-same { margin: 10px 0; }
 .cmp-same summary { cursor: pointer; font-size: 14.5px; color: var(--soft); padding: 6px 0; }
+.cmp-skips { list-style: none; margin: 0 0 12px; padding: 10px 14px; background: var(--wash); border-radius: 8px; }
+.cmp-skips li { margin: 3px 0; }
 .cmp-more { cursor: pointer; background: #fff; margin-top: 16px; }
 @media (max-width: 700px) {
   .cmp-boxes, .cmp-row { grid-template-columns: 1fr; }

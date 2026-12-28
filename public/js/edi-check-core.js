@@ -48,12 +48,33 @@
     return { sep: sep, comp: comp, term: term, end: t, els: body.replace(/\n/g, '').split(sep), wrapped: body.indexOf('\n') >= 0 };
   }
 
-  // Splits the text into segments. Each ISA sets its own separators.
-  function split(text, issues) {
-    var segs = [], pos = 0, d = null, wrapped = 0, empty = 0;
+  // Segments that usually follow another one. Used only to find the segment ending when there is no ISA to say what it is.
+  var KNOWN = 'GS|GE|IEA|ST|SE|TA1|AK[1-9]|IK[345]|CTX|OTI|TED|BHT|BGN|BPR|TRN|CUR|REF|DTM|DTP|DMG|NM1|N[1-4]|PER|PRV|PAT|SBR|HL|CLM|CL1|HI|HCP|LX|SV[1-7]|SVC|SVD|CAS|AMT|QTY|MOA|MIA|OI|LQ|NTE|K3|PWK|CN1|CR[1-8]|CRC|LIN|CTP|TOO|INS|HD|COB|EB|EQ|III|AAA|HSD|MSG|LS|LE|UM|HCR|STC|CLP|TS[23]|PLB|RDM|ACT|ICM|LUI|DSB|EC|HLH|IDC|LE|RMR|ENT|ADX';
+  // No ISA: the segment ending is the character found most often right before a segment ID. `unsure` = no clear winner.
+  function guessEnd(text, sep) {
+    var part = text.slice(0, 200000), q = '\\' + sep, found = {}, best = '', tie = false, m;
+    var after = new RegExp('([^A-Za-z0-9\\s])\\s*(?=(?:' + KNOWN + ')' + q + ')', 'g'), lines = part.match(new RegExp('\\n[ \\t]*(?:' + KNOWN + ')' + q, 'g'));
+    while ((m = after.exec(part))) if (m[1] !== sep) found[m[1]] = (found[m[1]] || 0) + 1;
+    Object.keys(found).forEach(function (c) {
+      if (!best || found[c] > found[best]) { best = c; tie = false; }
+      else if (found[c] === found[best]) { tie = true; if (c === '~') best = c; }
+    });
+    if (best && found[best] >= (lines ? lines.length : 0)) return { term: best, unsure: tie && best !== '~' };
+    if (lines) return { term: '\n', unsure: false };
+    if (text.indexOf('~') >= 0) return { term: '~', unsure: false };
+    return { term: '\n', unsure: text.indexOf('\n') < 0 && new RegExp('.(?:SE|GE)' + q).test(part.slice(3)) };
+  }
+
+  // Splits the text into segments. Each ISA sets its own separators. With `lenient`, spaces before a segment are dropped and counted.
+  function split(text, issues, lenient) {
+    var segs = [], pos = 0, d = null, wrapped = 0, empty = 0, indented = 0;
     function add(raw, line) { segs.push({ raw: raw, els: line || raw.split(d.sep), id: (line || raw.split(d.sep))[0], d: d }); }
     while (pos < text.length) {
       while (text[pos] === '\n' || (/\s/.test(text[pos] || '') && !text.slice(pos).trim())) pos++;
+      if (lenient && (text[pos] === ' ' || text[pos] === '\t')) {
+        var gap = /^[ \t]+(?=[A-Z][A-Z0-9]{1,2}[^A-Za-z0-9\s])/.exec(text.substr(pos, 200));
+        if (gap) { indented++; pos += gap[0].length; }
+      }
       if (pos >= text.length) break;
       if (text.substr(pos, 3) === 'ISA' && /[^A-Za-z0-9\s]/.test(text[pos + 3] || ' ')) {
         var isa = readIsa(text, pos);
@@ -68,7 +89,8 @@
       }
       if (!d) {
         var sep = text.substr(pos, 4).match(FIRST);
-        d = { sep: sep[2], comp: '', term: text.indexOf('~') >= 0 ? '~' : '\n', guessed: true };
+        var guess = guessEnd(text, sep[2]);
+        d = { sep: sep[2], comp: '', term: guess.term, guessed: true, unsure: guess.unsure };
       }
       var end = text.indexOf(d.term, pos), last = end < 0;
       if (last) end = text.length;
@@ -86,7 +108,7 @@
     }
     if (empty) issues.push({ sev: 'warn', line: 0, title: plural(empty, 'empty segment'), detail: 'Two segment ending characters sit next to each other. Empty segments are left out of the counts here.' });
     if (wrapped) issues.push({ sev: 'warn', line: 0, title: 'Line breaks inside ' + plural(wrapped, 'segment'), detail: 'They were ignored here. Some systems wrap long lines, but a receiver may read the breaks as data.' });
-    return { segs: segs, d: d };
+    return { segs: segs, d: d, empty: empty, wrapped: wrapped, indented: indented };
   }
 
   // Money is kept in whole ten-thousandths of a dollar, so sums are exact (0.10 + 0.20 is 0.30).
@@ -194,7 +216,7 @@
     };
   }
 
-  function check(input) {
+  function check(input, lenient) {
     var text = String(input).replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').replace(/^\s+/, '');
     var out = { ok: false, segments: [], issues: [], totals: { isa: 0, gs: 0, st: 0 }, types: {}, production: false, balanced: { claims: 0, payments: 0, skipped: 0, skippedPayments: 0, patient: 0 }, separators: [] };
     if (!text.trim()) { out.empty = true; return out; }
@@ -205,7 +227,8 @@
       issues.push({ sev: 'error', line: 1, title: 'There is text before the ISA segment', detail: 'An X12 file has to begin with ISA. The first ' + plural(at, 'character') + ' were skipped.' });
       text = text.slice(at);
     }
-    var parts = split(text, issues), segs = parts.segs;
+    var parts = split(text, issues, lenient), segs = parts.segs;
+    out.layout = { empty: parts.empty, wrapped: parts.wrapped, indented: parts.indented };
     out.d = parts.d;
     if (parts.d.guessed) issues.push({ sev: 'warn', line: 1, title: 'No ISA segment at the start', detail: 'This looks like part of a file, so the separators are a best guess and the outer envelope was not checked.' });
 

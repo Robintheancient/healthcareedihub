@@ -43,7 +43,7 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
             </div>
           ))}
         </div>
-        <label class="cmp-check"><input type="checkbox" id="cmp-skip" checked /> <span>Skip control numbers, run dates and run times, which change every time a file is created</span></label>
+        <label class="cmp-check"><input type="checkbox" id="cmp-skip" checked /> <span>Skip run values: control numbers, run references, run dates and run times, which change every time a file is created</span></label>
         <div class="edi-actions">
           <button type="submit" class="btn primary">Compare files</button>
           <button type="button" class="btn outline" id="cmp-clear">Clear both</button>
@@ -57,6 +57,7 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
     <div id="cmp-out" class="edi-out" translate="no" hidden>
       <dl class="edi-facts" id="cmp-facts"></dl>
       <ul class="cmp-notes" id="cmp-notes"></ul>
+      <div id="cmp-skipped"></div>
       <h2 id="cmp-title">What changed</h2>
       <div id="cmp-list"></div>
       <button type="button" class="btn outline cmp-more" id="cmp-more" hidden></button>
@@ -65,9 +66,10 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
     <h2>How it compares</h2>
     <StackTable head={['Situation', 'What you see']} rows={[
       ['Line breaks or separators differ', 'Counts as matching. One file can use * and ~ while the other uses different characters.'],
-      ['Extra empty elements at the end of a segment', 'Counts as matching, with a note that says how many.'],
-      ['Control numbers, run dates and run times', 'Skipped while the box above is ticked, and the result says how many were different. These are ISA09, ISA10, ISA13, IEA02, GS04 to GS06, GE02, ST02, SE02, BHT03 to BHT05 and BGN02 to BGN04.'],
-      ['A claim or member was added or removed', 'Listed as only in one file. Claims are matched by claim number (CLM01 or CLP01) and members by member ID (REF*0F). Later HL numbers and the SE01 count change too, so they are listed as well.'],
+      ['Extra empty elements, empty segments, or spaces before a segment', 'Counts as matching, with a note that says how many.'],
+      ['Part of a file, with no ISA', 'The page works out the segment ending from the text. If it cannot tell, it asks for the ISA line and does not guess.'],
+      ['Run values: control numbers, run references, dates and times', 'Skipped while the box above is ticked, and you can open the list of skipped values. A value that is empty in only one file is never skipped. Run values are ISA09, ISA10, ISA13, IEA02, GS04 to GS06, GE02, ST02, SE02, BHT03 to BHT05 and BGN02 to BGN04.'],
+      ['A claim or member was added or removed', 'Listed as only in one file. Claims are matched by claim number (CLM01 or CLP01) and members by member ID (REF*0F). If a family shares one member ID, the name tells them apart. Later HL numbers and the SE01 count change too, so they are listed as well.'],
       ['Same content in a different order', 'Listed as only in File A and again as only in File B, with a note that it is in both.'],
       ['Same amount written two ways', 'Listed as changed. 250 and 250.00 are different text, even though the amount is the same.'],
     ]} />
@@ -79,7 +81,7 @@ const boxes = [{ k: 'a', name: 'File A', hint: 'such as before the fix' }, { k: 
       <li><b>What we can't control:</b> browser extensions, clipboard history and screen-sharing tools on your device can still see what you paste.</li>
       <li><b>Your employer's rules still apply.</b> Many companies don't allow work files in outside websites, even ones that send nothing.</li>
     </ul>
-    <p class="meta">For education and testing. See the <a href={u('/privacy/')}>privacy policy</a>. Next: look for wrong counts and totals in one file with the <a href={u('/free/edi-file-checker/')}>EDI file checker</a>, or work a rejected file with the <a href={u('/playbooks/')}>playbooks</a>.</p>
+    <p class="meta">For education and testing. See the <a href={u('/privacy/')}>privacy policy</a>. Next: look for wrong counts and totals in one file with the <a id="cmp-checker" href={u('/free/edi-file-checker/')}>EDI file checker</a>, or work a rejected file with the <a href={u('/playbooks/')}>playbooks</a>.</p>
   </div>
   <script is:inline src={u('/js/edi-check-core.js')} defer></script>
   <script is:inline src={u('/js/edi-compare-core.js')} defer></script>
