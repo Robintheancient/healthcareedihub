@@ -1,0 +1,96 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { u } from '../../lib/url';
+import { SITE } from '../../config';
+
+const pageUrl = new URL(u('/free/who-pays-what/'), Astro.site).href;
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Who pays what? calculator', url: pageUrl,
+  description: 'Split a medical claim into what the health plan pays, what the member owes and what the provider writes off.',
+  applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+const examples = [['visit', 'Office visit, copay'], ['mri', 'MRI, deductible not met'], ['met', 'MRI, deductible met'], ['limit', 'MRI, near the yearly limit'], ['out', 'Out of network']];
+---
+<Base fiction privatePage title="Who Pays What? Medical Claim Calculator" description="Free medical claim calculator. See what the health plan pays, what the member owes and what the provider writes off, step by step."
+  crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'Who pays what?', path: '/free/who-pays-what/' }]} jsonLd={ld}>
+  <div class="page wide">
+    <div class="kicker">Free · no sign-up needed</div>
+    <h1>Who pays what?</h1>
+    <p class="lede">See how a health plan splits a medical bill between the plan, the member and the provider, one step at a time.</p>
+
+    <div class="wp-examples" role="group" aria-label="Examples">
+      <span>Try an example:</span>
+      {examples.map(([k, t]) => <button type="button" data-example={k} aria-pressed="false">{t}</button>)}
+    </div>
+
+    <div class="wp-grid">
+      <form id="wp-form" autocomplete="off">
+        <fieldset id="wp-controls" disabled>
+          <legend class="sr-only">Claim and plan details</legend>
+          <h2>The claim</h2>
+          <div class="wp-pair">
+            <div class="wp-field"><label for="wp-billed">Billed amount</label><div class="wp-in"><i>$</i><input id="wp-billed" inputmode="decimal" aria-describedby="wp-billed-h" /></div><small id="wp-billed-h">What the provider charged</small></div>
+            <div class="wp-field"><label for="wp-allowed">Allowed amount</label><div class="wp-in"><i>$</i><input id="wp-allowed" inputmode="decimal" aria-describedby="wp-allowed-h" /></div><small id="wp-allowed-h">The most the plan will count</small></div>
+          </div>
+          <div class="wp-choice" role="radiogroup" aria-label="Provider network">
+            <label><input type="radio" name="network" value="in" checked /><span>In network</span></label>
+            <label><input type="radio" name="network" value="out" /><span>Out of network</span></label>
+          </div>
+          <h2>The plan's rules</h2>
+          <div class="wp-choice stack" role="radiogroup" aria-label="What the member pays for this service">
+            <label><input type="radio" name="rule" value="copay" /><span>Copay only</span></label>
+            <label><input type="radio" name="rule" value="deductible" checked /><span>Deductible, then coinsurance</span></label>
+            <label><input type="radio" name="rule" value="both" /><span>Deductible, copay, then coinsurance</span></label>
+          </div>
+          <div class="wp-pair">
+            <div class="wp-field"><label for="wp-ded">Deductible left</label><div class="wp-in"><i>$</i><input id="wp-ded" inputmode="decimal" aria-describedby="wp-ded-h" /></div><small id="wp-ded-h">Still to pay this year</small></div>
+            <div class="wp-field"><label for="wp-copay">Copay</label><div class="wp-in"><i>$</i><input id="wp-copay" inputmode="decimal" aria-describedby="wp-copay-h" /></div><small id="wp-copay-h">Flat amount per visit</small></div>
+            <div class="wp-field"><label for="wp-coins">Coinsurance</label><div class="wp-in end"><input id="wp-coins" inputmode="decimal" aria-describedby="wp-coins-h" /><i>%</i></div><small id="wp-coins-h">The member's share</small></div>
+            <div class="wp-field"><label for="wp-limit">Out-of-pocket limit left</label><div class="wp-in"><i>$</i><input id="wp-limit" inputmode="decimal" aria-describedby="wp-limit-h" /></div><small id="wp-limit-h">Leave blank to ignore it</small></div>
+          </div>
+        </fieldset>
+      </form>
+
+      <section class="wp-out" aria-label="Result">
+        <p id="wp-error" class="notice warn" role="status" hidden></p>
+        <div id="wp-result">
+          <p class="wp-total">Who pays the <b id="wp-billed-total"></b> bill</p>
+          <div class="wp-bar" aria-hidden="true"><span id="wp-bar-plan" class="plan"></span><span id="wp-bar-member" class="mem"></span><span id="wp-bar-above" class="above"></span></div>
+          <dl class="wp-figures" aria-live="polite">
+            <div class="plan"><dt>Plan pays</dt><dd id="wp-plan"></dd><dd class="note">Usually goes to the provider</dd></div>
+            <div class="mem"><dt>Member owes</dt><dd id="wp-member"></dd><dd class="note">Includes any copay paid at the desk</dd></div>
+            <div class="above"><dt id="wp-above-label"></dt><dd id="wp-above"></dd><dd class="note" id="wp-above-note"></dd></div>
+          </dl>
+          <h2>Step by step</h2>
+          <ol class="wp-steps" id="wp-steps"></ol>
+        </div>
+      </section>
+    </div>
+    <noscript><p class="notice">The calculator needs JavaScript, because the math is done in your browser and not on a server.</p></noscript>
+    <p class="notice warn"><b>This is a teaching estimate, not a bill.</b> It assumes the plan covers the service and approves the claim. The plan's documents and the explanation of benefits (EOB) have the real answer.</p>
+
+    <h2>How it looks on the 835</h2>
+    <p>The 835 is the electronic payment file the plan sends the provider. Each dollar the plan doesn't pay gets a group code, which says who is responsible, and a reason code. Together with the payment, they add back up to the bill.</p>
+    <div class="table-wrap"><table class="wp-codes">
+      <thead><tr><th scope="col">Part of the bill</th><th scope="col">Code</th><th scope="col" class="num">Amount</th></tr></thead>
+      <tbody id="wp-codes"></tbody>
+      <tfoot><tr><th scope="row" colspan="2">Adds up to the billed amount</th><td class="num" id="wp-codes-total"></td></tr></tfoot>
+    </table></div>
+    <p class="meta">CO means the provider can't bill the member for it. PR means the member is responsible.</p>
+
+    <h2>What it leaves out</h2>
+    <StackTable head={['Situation', 'Why the real answer can differ']} rows={[
+      ['Order of the steps', 'Plans differ on whether a copay comes before or after the deductible. This tool takes the deductible first.'],
+      ['Out-of-network protections', 'The federal No Surprises Act bars extra billing for most emergency care, for some out-of-network care at in-network facilities and for air ambulances. State laws can add more.'],
+      ['Out-of-network limits', 'Many plans keep a separate deductible and yearly limit for out-of-network care, or have no limit at all. Enter the out-of-network numbers.'],
+      ['Two health plans', 'When a second plan also covers the member, it may pay part of what is left.'],
+      ['Contract terms', 'Some contracts pay a set amount per stay or per day, even when it is more than the bill. This tool never goes above the bill.'],
+    ]} />
+    <p class="meta">Sources: HealthCare.gov, <a href="https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/">out-of-pocket maximum</a>; CMS, <a href="https://www.cms.gov/newsroom/fact-sheets/no-surprises-understand-your-rights-against-surprise-medical-bills">No Surprises: your rights against surprise medical bills</a>. The numbers you type stay in your browser. See the <a href={u('/privacy/')}>privacy policy</a>.</p>
+  </div>
+  <script is:inline src={u('/js/who-pays-core.js')} defer></script>
+  <script is:inline src={u('/js/who-pays-what.js')} defer></script>
+</Base>
