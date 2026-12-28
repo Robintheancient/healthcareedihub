@@ -1,0 +1,103 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { u } from '../../lib/url';
+import { SITE } from '../../config';
+
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Rejection reader', url: new URL(u('/free/rejection-reader/'), Astro.site).href,
+  description: 'Paste a test TA1, 999, 997, 277CA, 824, 271 or 278 to see in plain English what was rejected, who usually fixes it and what to do next. The file stays in your browser.',
+  applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+const samples = [['mixed', '277CA: seven claims'], ['jane', 'Jane\'s claim: TA1, 999, 277CA'], ['envelope', 'TA1: rejected'], ['format', '999: rejected'], ['passed', '999: accepted'], ['older', '997: rejected'], ['advice', '824: enrollment'], ['eligibility', '271: eligibility'], ['authorization', '278: authorization']];
+const quiet = { autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', spellcheck: 'false', 'data-gramm': 'false', 'data-gramm_editor': 'false', 'data-enable-grammarly': 'false', 'data-lt-active': 'false' } as Record<string, string>;
+---
+<Base fiction privatePage title="999 and 277CA Rejection Reader" description="Free 999, 277CA, 271, 278, TA1, 997 and 824 reader. Paste a test file to see in plain English what failed and what to do next. Nothing leaves your browser."
+  crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'Rejection reader', path: '/free/rejection-reader/' }]} jsonLd={ld}>
+  <div class="page wide">
+    <div class="kicker">Free · no sign-up needed</div>
+    <h1>Rejection reader</h1>
+    <p class="lede">Paste the answer you got back to see what was rejected, why, and what to do next, in plain English.</p>
+    <ul class="rr-types" aria-label="Files it reads"><li><b>TA1</b> Envelope</li><li><b>999</b> File format</li><li><b>997</b> File format, older</li><li><b>277CA</b> Claims</li><li><b>824</b> Enrollment and other records</li><li><b>271</b> Eligibility</li><li><b>278</b> Authorization</li></ul>
+    <div class="notice warn" id="rr-rule"><b>Use test data only.</b> Don't paste real patient, member or claim data, even though this page keeps the file on your device.</div>
+
+    <div class="wp-examples" role="group" aria-label="Samples"><span>Try a sample:</span>{samples.map(([k, t]) => <button type="button" data-sample={k} aria-pressed="false">{t}</button>)}</div>
+    <form id="rr-form" class="edi-form rr-form" autocomplete="off" translate="no">
+      <fieldset id="rr-controls" disabled>
+        <legend class="sr-only">Your test files</legend>
+        <label for="rr-in">Paste the test file you got back</label>
+        <textarea id="rr-in" rows="6" {...quiet} aria-describedby="rr-rule" placeholder="ISA*00*          *00*          *ZZ*…"></textarea>
+        <details id="rr-more" class="rr-more">
+          <summary>Add the file you sent <span id="rr-sent-on">Optional</span></summary>
+          <p class="meta">Then each rejection also shows the line it points at in your own file.</p>
+          <label for="rr-sent">Paste the test file you sent, such as an 837, 834 or 270</label>
+          <textarea id="rr-sent" rows="5" {...quiet} aria-describedby="rr-rule"></textarea>
+          <label class="btn outline edi-open">Open the file you sent<input id="rr-sent-file" type="file" class="sr-only" /></label>
+        </details>
+        <div class="edi-actions">
+          <button type="submit" class="btn primary">Explain it</button>
+          <label class="btn outline edi-open">Open a file<input id="rr-file" type="file" class="sr-only" /></label>
+          <button type="button" class="btn outline" id="rr-clear">Clear</button>
+        </div>
+      </fieldset>
+    </form>
+    <noscript><p class="notice">The reader needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
+
+    <p class="edi-status" id="rr-status" role="status" aria-live="polite"></p>
+    <div id="rr-prod" class="notice warn" hidden><b>This file is marked as production (ISA15 is P).</b> If it holds real patient data, press Clear now and use a test file.</div>
+    <div id="rr-out" class="rr-out" translate="no" hidden>
+      <ol class="rr-gates" id="rr-gates" aria-label="The answers in this file"></ol>
+      <ul class="edi-issues" id="rr-warnings"></ul>
+      <section id="rr-reasons-box">
+        <h2>What went wrong</h2>
+        <p class="meta">Select a reason to see only those.</p>
+        <ol class="rr-reasons" id="rr-reasons"></ol>
+      </section>
+      <section id="rr-fix">
+        <div class="x8-bar">
+          <h2 id="rr-fix-title">What to fix</h2>
+          <div class="x8-get"><span id="rr-copied" role="status"></span><button type="button" class="btn primary" id="rr-copy">Copy the fix list</button></div>
+        </div>
+        <p id="rr-resend"></p>
+        <label class="cmp-check"><input type="checkbox" id="rr-who" /><span>Show patient names, member IDs and other personal details</span></label>
+        <p id="rr-filter" class="x8-filter" hidden>Showing only <b id="rr-filter-name"></b> <button type="button" class="code-eg" id="rr-unfilter">Show all</button></p>
+        <ol class="rr-list" id="rr-list"></ol>
+        <div class="edi-pager" id="rr-pager" hidden><button type="button" class="btn outline" id="rr-prev">Previous</button><span id="rr-range"></span><button type="button" class="btn outline" id="rr-next">Next</button></div>
+      </section>
+      <section id="rr-ok-box">
+        <h2>Accepted or answered (<span id="rr-ok-count"></span>)</h2>
+        <div class="table-wrap"><table class="stack"><thead><tr><th scope="col">Claim or record</th><th scope="col">Answer</th><th scope="col">Amount</th><th scope="col">Payer claim number</th></tr></thead><tbody id="rr-ok"></tbody></table></div>
+        <p class="meta" id="rr-ok-more"></p>
+      </section>
+    </div>
+
+    <h2>What each answer does and doesn't tell you</h2>
+    <StackTable head={['Answer', 'It covers', 'Accepted or answered means', 'It does not mean']} rows={[
+      ['TA1', 'The envelope around the file', 'The envelope could be read', 'That anything inside it was right'],
+      ['999', 'How the file is built', 'The format passed', 'That any claim got in, or that any member was enrolled'],
+      ['997', 'Basic X12 format', 'The basic format passed', 'That it met the HIPAA guide rules. The 999 covers those'],
+      ['277CA', 'Each claim', 'The claim is in the payer\'s system', 'That it will be paid'],
+      ['824', 'Each record, after the format checks', 'The receiver\'s system took the record', 'That everything on the record is right'],
+      ['271', 'Each eligibility check', 'The payer answered the question', 'That the patient is covered. Read the benefits'],
+      ['278', 'Each authorization request', 'The payer answered with a decision', 'That the care is approved. It may be pended or not approved'],
+    ]} />
+    <p>A rejection is not a denial. A denied claim was reviewed and turned down. A rejected claim was never reviewed. See <a href={u('/playbooks/277ca-rejected-member-not-found/')}>277CA rejected: member not found</a> for a full example.</p>
+    <h2>What it leaves out</h2>
+    <ul>
+      <li><b>Less common codes.</b> It explains the codes listed below. For any other, it shows the number, and for a 277CA a link to <a href="https://x12.org/codes/claim-status-codes">X12's own list</a>.</li>
+      <li><b>Who fixes it.</b> "Usually fixed by" is our own suggestion. Every office divides the work differently.</li>
+      <li><b>Official wording.</b> The explanations are ours, not X12's. The payer's own guide has the final say.</li>
+      <li><b>824 error codes.</b> It shows the code and the payer's own message. The receiver's guide says what each code means.</li>
+      <li><b>Other kinds of "no".</b> It does not read pharmacy claim rejections, or Medicare and Medicaid encounter reports.</li>
+      <li><b>Clearinghouse reports.</b> It reads the X12 files, not reports written in words.</li>
+    </ul>
+    <p class="meta" id="rr-codes">Claim status codes explained here: 21, 33, 116, 125, 126, 128, 145, 153, 158, 164, 178, 187, 249, 254, 255, 453, 455, 496, 500, 507, 511, 512 and 562. Eligibility and authorization error codes: 15, 33, 35, 41, 42, 43, 44, 50, 51, 52, 56, 57, 58, 60, 62, 63, 64, 65, 67, 68, 71, 72, 73, 75, 76, 77, 78, 79, 80, 95, 97, AA, AF, AG, T4 and T5.</p>
+    <h2>How your files stay private</h2>
+    <p>Both files are read in your browser, and this page is blocked from sending data. Names, member IDs and birth dates are hidden in the results until you ask for them, and the fix list never includes them. A message written by the payer is shown as it was sent. That does not make real data safe to use here, because claim numbers can still identify a person. See the <a href={u('/privacy/')}>privacy policy</a>.</p>
+  </div>
+  <script is:inline src={u('/js/edi-check-core.js')} defer></script>
+  <script is:inline src={u('/js/edi-ack-core.js')} defer></script>
+  <script is:inline src={u('/js/edi-ack.js')} defer></script>
+</Base>

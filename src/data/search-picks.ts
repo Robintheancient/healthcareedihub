@@ -40,4 +40,6 @@ export const picks: Pick[] = [
     title: '835 to spreadsheet', text: 'Turn a test 835 into an Excel workbook with rows for claims, service lines, adjustments and payments.' },
   { q: ['test file', 'test files', 'test file maker', 'test data', 'sample 834', 'sample 837', 'sample 835', 'sample edi file', 'edi test file', 'edi test data', 'edi file generator', '837 generator', '834 generator', '835 generator'], href: '/free/test-file-maker/',
     title: 'Test file maker', text: 'Make matched 834, 837 and 835 test files with made-up people, plant one mistake and get an answer key.' },
+  { q: ['rejection reader', '999 reader', '277ca reader', '277ca', '999 rejection', 'ta1', '997', '824', 'aaa', 'aaa error', '271 error', '278 error', 'aaa 75', 'aaa 72', 'aaa 71', 'aaa 73', 'read 999', 'read 277ca'], href: '/free/rejection-reader/',
+    title: 'Rejection reader', text: 'Paste a test 999, 277CA, TA1, 271 or 278 to see what was rejected, who usually fixes it and what to do next.' },
 ];

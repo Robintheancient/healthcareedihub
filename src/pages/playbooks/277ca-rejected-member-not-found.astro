@@ -44,7 +44,7 @@ const steps = [
     <h2 id="check">Walk down until the first "no"</h2>
     <Triage steps={steps} allYes="If every answer is yes, the claim is in adjudication: track it to a decision with claim status (276/277)." />
 
-    <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> lays out an 837 one segment per line, so you can compare the member ID with the card. It runs in your browser, so nothing is sent or saved.</p>
+    <p class="tool-note"><b>Have a test file?</b> The <a href={u('/free/edi-file-checker/')}>EDI file checker</a> lays out an 837 one segment per line, so you can compare the member ID with the card. The <a href={u('/free/rejection-reader/')}>Rejection reader</a> explains a 277CA in plain English. Both run in your browser, so nothing is sent or saved.</p>
 
     <h2 id="causes">The usual causes of "member not found"</h2>
     <StackTable caption="Causes" head={['Cause', 'What you see', 'Usual fix']} rows={[
