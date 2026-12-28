@@ -38,4 +38,6 @@ export const picks: Pick[] = [
     title: 'Who pays what? Split a bill yourself', text: 'Enter the bill, the allowed amount and the plan rules. See the plan payment, the member share and the write-off, step by step.' },
   { q: ['835 to excel', '835 to spreadsheet', '835 to csv', '835 converter', 'convert 835', '835 parser', '835 viewer', '835 reader', 'era to excel'], href: '/free/835-to-spreadsheet/',
     title: '835 to spreadsheet', text: 'Turn a test 835 into an Excel workbook with rows for claims, service lines, adjustments and payments.' },
+  { q: ['test file', 'test files', 'test file maker', 'test data', 'sample 834', 'sample 837', 'sample 835', 'sample edi file', 'edi test file', 'edi test data', 'edi file generator', '837 generator', '834 generator', '835 generator'], href: '/free/test-file-maker/',
+    title: 'Test file maker', text: 'Make matched 834, 837 and 835 test files with made-up people, plant one mistake and get an answer key.' },
 ];

@@ -31,6 +31,7 @@ const rules: [string, Next[]][] = [
   ['/free/edi-file-compare/', [checker, exercise]],
   ['/free/who-pays-what/', [tx('835'), n('835 received, deposit doesn\'t match', '/playbooks/835-received-deposit-unmatched/', 'What to do when the payment and the file disagree.')]],
   ['/free/835-to-spreadsheet/', [tx('835'), n('835 received, deposit doesn\'t match', '/playbooks/835-received-deposit-unmatched/', 'What to do when the payment and the file disagree.')]],
+  ['/free/test-file-maker/', [checker, n('Trace a rejected claim', '/playbooks/277ca-rejected-member-not-found/', 'What to do when the 277CA says no.')]],
   ['/free/classroom-kit/', [n('Open the exercise', '/free/edi-file-exercise/', 'Try the four steps yourself before class.'), n('Glossary', '/glossary/', 'Short definitions your students can look up.')]],
   ['/free/edi-file-exercise/', [n('Trace a rejected claim', '/playbooks/277ca-rejected-member-not-found/', 'What to do when the 277CA says no.'), quiz]],
   ['/tools/', [books, n('Transactions, one by one', '/transactions/', 'Know what the file should say before you check it.')]],
