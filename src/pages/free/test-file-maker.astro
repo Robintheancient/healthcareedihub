@@ -1,0 +1,100 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { u } from '../../lib/url';
+import { SITE } from '../../config';
+
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Test file maker', url: new URL(u('/free/test-file-maker/'), Astro.site).href,
+  description: 'Make matched 834, 837 and 835 test files with made-up people, plant one mistake and download an answer key. Everything is made in your browser.',
+  featureList: ['Matched 834, 837 and 835 files for 1 to 50 made-up people', 'Six mistakes to plant, with the reply to expect', 'Answer key as a .csv file'],
+  applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+const starts = [['clean', 'Six people, no mistakes'], ['member', 'Mistyped member ID'], ['payment', 'Payment that doesn\'t add up'], ['big', 'Fifty people']];
+const files = [['834', 'Enrollment'], ['837', 'Claims'], ['835', 'Payment']];
+---
+<Base fiction privatePage title="Test File Maker: 834, 837, 835" description="Make matched 834, 837 and 835 test files with made-up people, plant a mistake and get an answer key. Free, and it runs in your browser."
+  crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'Test file maker', path: '/free/test-file-maker/' }]} jsonLd={ld}>
+  <div class="page wide">
+    <div class="kicker">Free · no sign-up needed</div>
+    <h1>Test file maker</h1>
+    <p class="lede">Make an 834, an 837 and an 835 that follow the same made-up people from enrollment to payment, with an answer key for your test.</p>
+    <div class="wp-examples" role="group" aria-label="Starting points"><span>Start with:</span>{starts.map(([k, t]) => <button type="button" data-start={k} aria-pressed={String(k === 'clean')}>{t}</button>)}</div>
+
+    <noscript><p class="notice">The test file maker needs JavaScript, because the files are made in your browser and not on a server.</p></noscript>
+    <div class="wp-grid tf-grid">
+      <form id="tf-form" autocomplete="off">
+        <h2>Your test set</h2>
+        <div class="wp-pair">
+          <div class="wp-field"><label for="tf-members">People</label><div class="wp-in"><input id="tf-members" type="number" min="1" max="50" value="6" inputmode="numeric" /></div><small>1 to 50, one claim each</small></div>
+          <div class="wp-field"><label for="tf-start">Coverage starts</label><div class="wp-in"><input id="tf-start" type="date" value="2027-01-01" /></div><small>Other dates follow from it</small></div>
+        </div>
+        <label class="cmp-check"><input type="checkbox" id="tf-children" checked /><span>Include children on a parent's plan</span></label>
+        <fieldset class="tf-set"><legend>How the claims turn out</legend>
+          <div class="wp-choice tf-three">
+            <label><input type="radio" name="tf-outcome" value="paid" />All paid</label>
+            <label><input type="radio" name="tf-outcome" value="mix" checked />Mix</label>
+            <label><input type="radio" name="tf-outcome" value="denied" />All denied</label>
+          </div>
+        </fieldset>
+        <div class="wp-field"><label for="tf-mistake">Plant one mistake</label>
+          <select id="tf-mistake">
+            <option value="">None, keep all three clean</option>
+            <optgroup label="In the 834"><option value="date">Birth date that doesn't exist (February 30)</option></optgroup>
+            <optgroup label="In the 837"><option value="member">One digit missing from a member ID</option><option value="total">Claim total $10 more than its lines</option><option value="count">Segment count one too high</option><option value="control">Closing interchange number doesn't match</option></optgroup>
+            <optgroup label="In the 835"><option value="payment">Payment $10 more than its claims</option></optgroup>
+          </select>
+          <small>The other two files stay clean, as if the mistake had been fixed.</small>
+        </div>
+        <div class="wp-field tf-no"><label for="tf-set">Set number</label>
+          <div class="tf-row"><div class="wp-in"><input id="tf-set" type="number" min="1" max="9999" value="1024" inputmode="numeric" /></div><button type="button" class="btn outline" id="tf-new">New people</button></div>
+          <small>The same number and choices always make the same files, so a teammate can repeat your test.</small>
+        </div>
+        <p id="tf-error" class="contact-error" role="alert" hidden></p>
+      </form>
+
+      <div class="tf-out">
+        <div id="tf-tabs" class="tf-tabs" role="tablist" aria-label="Files">{files.map(([k, t]) => <button type="button" role="tab" id={`tf-tab-${k}`} data-file={k} aria-controls="tf-panel" aria-selected="false"><b>{k}</b> <span class="tf-name">{t}</span><span class="tf-n" id={`tf-n-${k}`}></span></button>)}</div>
+        <div id="tf-panel" class="tf-panel" role="tabpanel" translate="no">
+          <p id="tf-check" class="tf-check"></p>
+          <div class="edi-scroll" id="tf-scroll" tabindex="0" aria-label="File contents"><ol class="edi-lines" id="tf-lines"></ol></div>
+          <div class="tf-get"><button type="button" class="btn primary" id="tf-one">Download</button><button type="button" class="btn outline" id="tf-copy">Copy</button><button type="button" class="btn outline" id="tf-csv">Download the answer key (.csv)</button></div>
+          <label class="cmp-check"><input type="checkbox" id="tf-oneline" /><span>Put the whole file on one line, without line breaks</span></label>
+          <span id="tf-saved" class="tf-saved" role="status"></span>
+        </div>
+      </div>
+    </div>
+
+    <section id="tf-bad" class="tf-bad" hidden translate="no">
+      <h2 id="tf-bad-title"></h2>
+      <dl><dt>Correct</dt><dd><code id="tf-was"></code></dd><dt>In your file</dt><dd><code id="tf-now"></code></dd><dt>What to expect</dt><dd id="tf-expect"></dd></dl>
+    </section>
+
+    <h2>Answer key</h2>
+    <p>What a clean run should show. Select a person to highlight them in the file, then switch files to follow them.</p>
+    <div class="table-wrap"><table class="stack" id="tf-key">
+      <thead><tr><th scope="col">Person</th><th scope="col">Member ID</th><th scope="col">Claim ID</th><th scope="col" class="num">Billed</th><th scope="col" class="num">Member owes</th><th scope="col" class="num">Plan pays</th><th scope="col">Expected result</th></tr></thead>
+      <tbody></tbody>
+    </table></div>
+
+    <h2>What's made up, and how to tell</h2>
+    <StackTable head={['In the files', 'What you get']} rows={[
+      ['Test marker', 'ISA15 is always T, for test'],
+      ['Member and claim IDs', 'Start with TM and TC. There are no Social Security numbers'],
+      ['Procedure codes', 'Public HCPCS codes such as G0108. There are no CPT codes'],
+      ['Bank and tax ID numbers', 'Made-up numbers, for testing only'],
+    ]} />
+    <h2>What it doesn't do</h2>
+    <ul>
+      <li><b>Match your payer's rules.</b> Each trading partner has a companion guide with its own IDs and required fields. Change those before you send a file to a test system.</li>
+      <li><b>Prove a file is fully 5010 compliant.</b> It checks counts, control numbers and amounts, the same as the <a href={u('/free/edi-file-checker/')}>EDI file checker</a>.</li>
+      <li><b>Cover every case.</b> The 834 only adds people. The claims are professional office visits, with no hospital or dental claims and no second plan.</li>
+    </ul>
+    <p>Your choices stay in your browser, and this page is blocked from sending data. See the <a href={u('/privacy/')}>privacy policy</a>.</p>
+  </div>
+  <script is:inline src={u('/js/edi-check-core.js')} defer></script>
+  <script is:inline src={u('/js/test-files-core.js')} defer></script>
+  <script is:inline src={u('/js/test-files.js')} defer></script>
+</Base>

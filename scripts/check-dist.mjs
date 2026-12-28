@@ -81,7 +81,7 @@ for (const slug of readdirSync(join(root, 'research/data'), { withFileTypes: tru
   if (!/^\d{4}(-\d\d){0,2}\/\d{4}(-\d\d){0,2}$/.test(d.temporalCoverage)) errors.push(`${f}: Dataset dates are not ISO 8601: ${d.temporalCoverage}`);
   if (!d.isBasedOn?.length || !d.variableMeasured?.length) errors.push(`${f}: Dataset needs its sources and measures`);
 }
-for (const tool of ['code-lookup', 'edi-file-checker', 'edi-file-compare', 'who-pays-what', '835-to-spreadsheet']) {
+for (const tool of ['code-lookup', 'edi-file-checker', 'edi-file-compare', 'who-pays-what', '835-to-spreadsheet', 'test-file-maker']) {
   const f = join(root, 'free', tool, 'index.html');
   const apps = labels(f).filter((x) => x['@type'] === 'WebApplication');
   if (apps.length !== 1 || !apps[0].description) errors.push(`${f}: expected one WebApplication label with a description`);
@@ -108,8 +108,8 @@ for (const [set, list] of Object.entries(releases)) for (const r of list) {
 // The taxonomy may only be shown with its copyright notice.
 if (releases.taxonomy && !/American Medical Association/.test(readFileSync(join(root, 'free/code-lookup/index.html'), 'utf8'))) errors.push('code lookup: taxonomy copyright notice is missing');
 
-// EDI file checker, EDI file compare, Who pays what? and 835 to spreadsheet: pasted files and typed amounts must stay in the browser. No analytics, no connections, no storage, no logging.
-for (const [page, own] of [['edi-file-checker', ['edi-check-core.js', 'edi-checker.js']], ['edi-file-compare', ['edi-check-core.js', 'edi-compare-core.js', 'edi-compare.js']], ['who-pays-what', ['who-pays-core.js', 'who-pays-what.js']], ['835-to-spreadsheet', ['edi-check-core.js', 'edi-835-core.js', 'edi-835.js']]]) {
+// EDI file checker, EDI file compare, Who pays what?, 835 to spreadsheet and Test file maker: pasted files and typed amounts must stay in the browser. No analytics, no connections, no storage, no logging.
+for (const [page, own] of [['edi-file-checker', ['edi-check-core.js', 'edi-checker.js']], ['edi-file-compare', ['edi-check-core.js', 'edi-compare-core.js', 'edi-compare.js']], ['who-pays-what', ['who-pays-core.js', 'who-pays-what.js']], ['835-to-spreadsheet', ['edi-check-core.js', 'edi-835-core.js', 'edi-835.js']], ['test-file-maker', ['edi-check-core.js', 'test-files-core.js', 'test-files.js']]]) {
   const f = join(root, 'free', page, 'index.html');
   const html = readFileSync(f, 'utf8');
   const csp = (html.match(/http-equiv="Content-Security-Policy" content="([^"]*)"/) || [, ''])[1].replace(/&#39;|&#x27;/g, "'");
