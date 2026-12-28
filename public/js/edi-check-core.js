@@ -8,10 +8,24 @@
   function show(c) { return c === '\n' ? 'line break' : c === ' ' ? 'space' : c < ' ' || c === '\x7f' ? 'control character 0x' + two(c.charCodeAt(0).toString(16)) : c; }
   function plural(n, word) { return n + ' ' + word + (n === 1 ? '' : 's'); }
 
+  // The repetition separator is ISA11, but only from version 00402 on. Before that ISA11 held a plain code.
+  function repOf(els) { var r = els[11] || ''; return r.length === 1 && !/[A-Za-z0-9\s]/.test(r) ? r : ''; }
+  // Cuts a full-width ISA at its fixed positions, so a separator used twice cannot shift the elements.
+  function fixedIsa(raw, sep) {
+    if (raw.length !== 106 || /[A-Za-z0-9]/.test(raw[105]) || raw.slice(0, 105).indexOf('\n') >= 0) return null;
+    for (var i = 0, at = 3, els = ['ISA']; i < 16; i++) {
+      if (raw[at] !== sep) return null;
+      els.push(raw.substr(at + 1, ISA_WIDTH[i]));
+      at += 1 + ISA_WIDTH[i];
+    }
+    return els;
+  }
+
   // Reads the separators from the fixed-width ISA. Returns null when there are not 16 ISA elements.
   function readIsa(text, pos) {
     var sep = text[pos + 3];
-    var raw = text.substr(pos, 106);
+    var raw = text.substr(pos, 106), fixed = fixedIsa(raw, sep);
+    if (fixed) return { sep: sep, comp: raw[104], term: raw[105], end: pos + 105, els: fixed, wrapped: false };
     if (raw.length === 106 && raw[103] === sep && raw.slice(0, 105).split(sep).length === 17 && !/[A-Za-z0-9]/.test(raw[105])) {
       return { sep: sep, comp: raw[104], term: raw[105], end: pos + 105, els: raw.slice(0, 105).split(sep), wrapped: raw.slice(0, 105).indexOf('\n') >= 0 };
     }
@@ -76,10 +90,13 @@
   }
 
   // Money is kept in whole ten-thousandths of a dollar, so sums are exact (0.10 + 0.20 is 0.30).
+  // Above 10 billion dollars the sums could lose a cent, so such an amount is not read at all.
+  var MAX_MONEY = 1e14, AMOUNT = /^([+-]?)(\d*)(?:\.(\d{0,4}))?$/;
   function money(s) {
-    var m = /^([+-]?)(\d*)(?:\.(\d{0,4}))?$/.exec(s);
+    var m = AMOUNT.exec(s);
     if (!m || !(m[2] || m[3])) return null;
-    return (m[1] === '-' ? -1 : 1) * (Number(m[2] || 0) * 10000 + Number(((m[3] || '') + '0000').slice(0, 4)));
+    var v = Number(m[2] || 0) * 10000 + Number(((m[3] || '') + '0000').slice(0, 4));
+    return v > MAX_MONEY ? null : m[1] === '-' ? -v : v;
   }
   function cash(v) {
     var a = Math.abs(v), c = ('000' + a % 10000).slice(-4).replace(/00$/, '');
@@ -87,13 +104,15 @@
   }
 
   // Balancing for one ST to SE. 837: claim total = sum of its line charges. 835: billed minus adjustments = paid,
-  // for each service line and each claim, and payment = claims paid minus provider-level adjustments.
-  function balancer(type, err, done) {
+  // for each service line and each claim, and payment = claims paid minus provider-level adjustments. Also for each 835
+  // claim, the patient responsibility in CLP05 = its PR adjustments. X12 RFI 2548 makes reversals the exception.
+  function balancer(type, err, done, stLine) {
     var claim = null, svc = null, bpr = null, paid = 0, plb = 0, plbs = 0, payOk = true;
     var CHARGE = { SV1: 2, SV2: 3, SV3: 2 };
     function amount(s, i, line) {
       var raw = s.els[i] === undefined ? '' : s.els[i], v = money(raw);
-      if (v === null) err(line, s.id + two(i) + ' is not a dollar amount', 'It is ' + (raw || 'empty') + ', so the totals that depend on it were not checked.');
+      if (v === null && AMOUNT.test(raw) && /\d/.test(raw)) err(line, s.id + two(i) + ' is too large to check', 'It is ' + raw + '. Amounts above 10 billion dollars cannot be added to the exact cent here, so the totals that depend on it were not checked.', 'warn');
+      else if (v === null) err(line, s.id + two(i) + ' is not a dollar amount', 'It is ' + (raw || 'empty') + ', so the totals that depend on it were not checked.');
       return v;
     }
     // Amounts sit at every third element of CAS (03, 06, ...) and every second one of PLB (04, 06, ...).
@@ -116,14 +135,20 @@
       closeSvc();
       if (!claim) return;
       if (type === '837') {
+        if (!claim.lines || !claim.ok) done.skipped++;
         if (!claim.lines) err(claim.line, 'This claim has no service lines', 'There are no line charges to compare with its total.', 'warn');
         else if (claim.ok) {
           done.claims++;
           if (claim.total !== claim.sum) err(claim.line, 'The claim total does not match its line charges', 'CLM02 is ' + cash(claim.total) + ', but the ' + plural(claim.lines, 'service line') + (claim.lines === 1 ? ' adds' : ' add') + ' up to ' + cash(claim.sum) + '. The difference is ' + cash(Math.abs(claim.total - claim.sum)) + '.');
         }
-      } else if (claim.ok) {
+      } else if (!claim.ok) done.skipped++;
+      else {
         done.claims++;
         if (claim.total - claim.adj !== claim.paid) err(claim.line, 'This claim payment does not balance', 'Billed ' + cash(claim.total) + ' minus all claim and line adjustments ' + cash(claim.adj) + ' is ' + cash(claim.total - claim.adj) + ', but CLP04 says ' + cash(claim.paid) + ' was paid.');
+        if (!claim.reversal && claim.patient !== null && claim.patient !== claim.pr) {
+          done.patient++;
+          err(claim.line, 'Patient responsibility does not match the PR adjustments', 'CLP05 ' + (claim.noPatient ? 'is empty' : 'is ' + cash(claim.patient)) + ', but the claim and line adjustments with group code PR add up to ' + cash(claim.pr) + '. The difference is ' + cash(Math.abs(claim.patient - claim.pr)) + '. The payment math does not use CLP05, so it can still balance.', 'warn');
+        }
       }
       claim = null;
     }
@@ -141,7 +166,7 @@
         else if (s.id === 'CLP') {
           closeClaim();
           v = amount(s, 3, line); w = amount(s, 4, line);
-          claim = { line: line, total: v, paid: w, ok: v !== null && w !== null, adj: 0 };
+          claim = { line: line, total: v, paid: w, ok: v !== null && w !== null, adj: 0, pr: 0, noPatient: !s.els[5], patient: s.els[5] ? amount(s, 5, line) : 0, reversal: s.els[2] === '22' };
           if (w === null) payOk = false; else paid += w;
         } else if (s.id === 'SVC') {
           closeSvc();
@@ -150,6 +175,7 @@
         } else if (s.id === 'CAS') {
           v = sum(s, 3, 3, line);
           [svc, claim].forEach(function (x) { if (x) { if (v === null) x.ok = false; else x.adj += v; } });
+          if (claim && v !== null && s.els[1] === 'PR') claim.pr += v;
         } else if (s.id === 'PLB') {
           closeClaim();
           v = sum(s, 4, 2, line); plbs++;
@@ -159,7 +185,9 @@
       // Only called when SE closes the transaction. A cut-off one is reported as such and not balanced.
       end: function () {
         closeClaim();
-        if (type !== '835' || !bpr || !bpr.ok || !payOk) return;
+        if (type !== '835') return;
+        if (!bpr) err(stLine, 'The payment total was not checked', 'This 835 has no BPR segment, so there is no payment amount (BPR02) to compare with its claims.', 'warn');
+        if (!bpr || !bpr.ok || !payOk) { done.skippedPayments++; return; }
         done.payments++;
         if (paid - plb !== bpr.total) err(bpr.line, 'The payment total does not balance', 'Claims paid ' + cash(paid) + (plbs ? ' minus provider-level adjustments ' + cash(plb) + ' is ' + cash(paid - plb) : '') + ', but BPR02 says the payment is ' + cash(bpr.total) + '.');
       }
@@ -168,7 +196,7 @@
 
   function check(input) {
     var text = String(input).replace(/^\uFEFF/, '').replace(/\r\n?/g, '\n').replace(/^\s+/, '');
-    var out = { ok: false, segments: [], issues: [], totals: { isa: 0, gs: 0, st: 0 }, types: {}, production: false, balanced: { claims: 0, payments: 0 } };
+    var out = { ok: false, segments: [], issues: [], totals: { isa: 0, gs: 0, st: 0 }, types: {}, production: false, balanced: { claims: 0, payments: 0, skipped: 0, skippedPayments: 0, patient: 0 }, separators: [] };
     if (!text.trim()) { out.empty = true; return out; }
     var issues = out.issues;
     if (!FIRST.test(text)) {
@@ -182,7 +210,8 @@
     if (parts.d.guessed) issues.push({ sev: 'warn', line: 1, title: 'No ISA segment at the start', detail: 'This looks like part of a file, so the separators are a best guess and the outer envelope was not checked.' });
 
     var isa = null, gs = null, st = null, seenIsa = {}, seenGs, seenSt, stray = false, bal = null;
-    function err(line, title, detail, sev) { issues.push({ sev: sev || 'error', line: line, title: title, detail: detail }); }
+    function err(line, title, detail, sev, also) { issues.push({ sev: sev || 'error', line: line, also: also, title: title, detail: detail }); }
+    function blank(v) { return !v.trim(); }
     function el(s, i) { return s.els[i] === undefined ? '' : s.els[i]; }
 
     function count(line, name, given, actual, what) {
@@ -190,15 +219,28 @@
       if (Number(given) !== actual) err(line, name + ' has the wrong count', 'It says ' + given + ', but there ' + (actual === 1 ? 'is 1' : 'are ' + actual) + ' (' + what + ').');
     }
     function control(line, name, given, headName, expected, headLine) {
+      if (blank(given) && blank(expected)) return err(line, name + ' and ' + headName + ' are both empty', 'Each pair needs a control number. ' + headName + ' on line ' + headLine + ' and ' + name + ' on this line have none, so there is nothing to match.', 'error', headLine);
       if (given === expected) return;
       if (/^\d+$/.test(given) && /^\d+$/.test(expected) && Number(given) === Number(expected)) {
-        return err(line, name + ' and ' + headName + ' differ only in leading zeros', name + ' is ' + given + ' and ' + headName + ' on line ' + headLine + ' is ' + expected + '. Some systems compare them character by character.', 'warn');
+        return err(line, name + ' and ' + headName + ' differ only in leading zeros', name + ' is ' + given + ' and ' + headName + ' on line ' + headLine + ' is ' + expected + '. Some systems compare them character by character.', 'warn', headLine);
       }
-      err(line, name + ' does not match ' + headName, name + ' is ' + (given || 'empty') + ', but ' + headName + ' on line ' + headLine + ' is ' + (expected || 'empty') + '. The two control numbers must be the same.');
+      err(line, name + ' does not match ' + headName, name + ' is ' + (blank(given) ? 'empty' : given) + ', but ' + headName + ' on line ' + headLine + ' is ' + (blank(expected) ? 'empty' : expected) + '. The two control numbers must be the same.', 'error', headLine);
     }
     function closeSt(where) { if (st) { err(st.line, 'ST has no matching SE', 'Transaction ' + (st.no || '(no number)') + ' starts here, but ' + where + ' before an SE segment closes it.'); st = null; } }
     function closeGs(where) { closeSt(where); if (gs) { err(gs.line, 'GS has no matching GE', 'Group ' + (gs.no || '(no number)') + ' starts here, but ' + where + ' before a GE segment closes it.'); gs = null; } }
     function closeIsa(where) { closeGs(where); if (isa) { err(isa.line, 'ISA has no matching IEA', 'Interchange ' + (isa.no || '(no number)') + ' starts here, but ' + where + ' before an IEA segment closes it.'); isa = null; } }
+
+    // Each separator needs its own character, or the values between them cannot be told apart.
+    function separators(d, line) {
+      var rep = repOf(d.els), roles = [['element separator', d.sep], ['component separator (ISA16)', d.comp], ['segment ending', d.term]];
+      if (rep) roles.splice(1, 0, ['repetition separator (ISA11)', rep]);
+      out.separators.push({ line: line, sep: d.sep, rep: rep, comp: d.comp, term: d.term });
+      roles.forEach(function (a, i) {
+        roles.slice(i + 1).forEach(function (b) {
+          if (a[1] === b[1]) err(line, 'Two separators use the same character', 'The ' + a[0] + ' and the ' + b[0] + ' are both ' + show(a[1]) + '. Each one needs its own character, so the rest of this file may be read wrongly.');
+        });
+      });
+    }
 
     for (var i = 0; i < segs.length; i++) {
       var s = segs[i], n = i + 1;
@@ -208,11 +250,14 @@
           closeIsa('another ISA comes');
           isa = { line: n, no: el(s, 13), groups: 0 };
           seenGs = {}; out.totals.isa++;
+          if (el(s, 15) === 'P') out.production = true;
+          if (s.d.els) separators(s.d, n);
           for (var k = 0, bad = []; k < 16; k++) if (el(s, k + 1).length !== ISA_WIDTH[k]) bad.push('ISA' + two(k + 1) + ' has ' + el(s, k + 1).length + ' of ' + ISA_WIDTH[k]);
-          if (s.els.length === 17 && bad.length) err(n, 'The ISA segment is not 106 characters long', 'Every ISA element has a fixed length. ' + bad.join(', ') + ' characters. Padding spaces are often lost when text is copied from an email or a web page.');
+          if (s.els.length === 17 && bad.length && s.raw.length === 105) err(n, 'ISA elements have the wrong length', 'The segment is 106 characters long as it should be, but its elements are not: ' + bad.join(', ') + ' characters. A space may have moved from one element to another.');
+          else if (s.els.length === 17 && bad.length) err(n, 'The ISA segment is not 106 characters long', 'Every ISA element has a fixed length. ' + bad.join(', ') + ' characters. Padding spaces are often lost when text is copied from an email or a web page.');
+          if (blank(isa.no)) break;
           if (seenIsa[isa.no]) err(n, 'ISA13 is used twice', 'Control number ' + isa.no + ' is also on line ' + seenIsa[isa.no] + '. A receiver may treat the second one as a duplicate.', 'warn');
           else seenIsa[isa.no] = n;
-          if (el(s, 15) === 'P') out.production = true;
           break;
         case 'IEA':
           closeGs('IEA comes');
@@ -229,6 +274,7 @@
           seenSt = {}; out.totals.gs++;
           if (isa) isa.groups++;
           seenGs = seenGs || {};
+          if (blank(gs.no)) break;
           if (seenGs[gs.no]) err(n, 'GS06 is used twice', 'Control number ' + gs.no + ' is also on line ' + seenGs[gs.no] + ' in this interchange.', 'warn');
           else seenGs[gs.no] = n;
           break;
@@ -245,12 +291,13 @@
           s.level = 2;
           if (!gs && (out.totals.isa || out.totals.gs)) err(n, 'ST is outside a group', 'A transaction has to sit between GS and GE.');
           st = { line: n, no: el(s, 2) };
-          bal = /^83[57]$/.test(el(s, 1)) ? balancer(el(s, 1), err, out.balanced) : null;
+          bal = /^83[57]$/.test(el(s, 1)) ? balancer(el(s, 1), err, out.balanced, n) : null;
           out.totals.st++;
           var t = el(s, 1) || '?';
           out.types['$' + t] = (out.types['$' + t] || 0) + 1;
           if (gs) gs.sets++;
           seenSt = seenSt || {};
+          if (blank(st.no)) break;
           if (seenSt['$' + st.no]) err(n, 'ST02 is used twice', 'Control number ' + st.no + ' is also on line ' + seenSt['$' + st.no] + '. Each transaction in a group needs its own.');
           else seenSt['$' + st.no] = n;
           break;
