@@ -71,7 +71,7 @@ test('271: a dependent is one check with its policyholder', () => {
   assert.equal(r.asks[0].asks.length, 1); assert.equal(A.problems(r)[0].title, 'Eligibility check T9');
 });
 test('271: a provider error covers every check in the file', () => { const p = A.problems(A.read('ST*271*0001*005010X279A1~BHT*0022*11*B1~HL*1**20*1~HL*2*1*21*0~NM1*1P*2*CLINIC~AAA*N**51*C~SE*7*0001~')); assert.equal(p[0].title, 'Every eligibility check in this answer'); assert.match(p[0].reasons[0].head, /no record of this provider/); });
-test('278: a pended request is not approved and not an error', () => { const r = A.read(auth('HL*4*3*EV*0~TRN*2*R1*9~HCR*A4~')); assert.equal(A.problems(r).length, 0); assert.match(r.asks[0].asks[0].answer, /Pended/); });
+test('278: a pended request is not approved and not an error', () => { const r = A.read(auth('HL*4*3*EV*0~TRN*2*R1*9~HCR*A4~')); const p = A.problems(r); assert.equal(p.length, 1); assert.equal(p[0].hold, true); assert.match(p[0].reasons[0].next, /Don't send it again/); assert.match(r.asks[0].asks[0].answer, /Pended/); });
 test('278: a refusal is a decision, and one refused service is listed', () => {
   assert.deepEqual(states(auth('HL*4*3*EV*0~TRN*2*R1*9~HCR*A3~')), ['refused']);
   const r = A.read(auth('HL*4*3*EV*1~TRN*2*R1*9~HCR*A2~HL*5*4*SS*0~HCR*A1*N1~HL*6*4*SS*0~HCR*A3~'));
@@ -163,3 +163,36 @@ test('a member\'s name in a sent file that does not fit the 999 is still persona
   assert.equal(A.problems(A.read(advice('OTI*IR*IX*1***20261216*0900*901*0001*834*V~TED*024*****999999999~')))[0].reasons[0].personal, true);
 });
 test('277CA: a refused batch keeps its own number', () => assert.equal(A.problems(A.read(ca('HL*9*1*21*1~TRN*2*B2~STC*A1:19:PR*20261214*WQ*10~').replace('STC*A1:19:PR*20261214*WQ*100', 'STC*A3:496*20261214*U')))[0].title, 'Whole claim file B1'));
+
+// ---- Cases from the product review of December 27, 2026 ----
+test('277CA: conflicting statuses are held, not rejected, and never told to resend', () => {
+  const r = A.read(ca(pt('C1', 'STC*A2:20:PR*20270305*WQ*1850******A3:33:IL'))), p = A.problems(r);
+  assert.equal(r.cas[0].claims[0].state, 'conflict'); assert.equal(p.length, 1); assert.equal(p[0].hold, true);
+  assert.match(p[0].reasons[0].where, /A2:20:PR, A3:33:IL/); assert.match(A.fixList(p), /Don't send it again yet/);
+});
+test('277CA: an unknown category is unclear, not received', () => {
+  const r = A.read(ca(pt('C1', 'STC*ZZ:9999:PR*20270305*WQ*1850') + pt('C2', 'STC*A1:19:PR*20270305*WQ*10')));
+  assert.deepEqual(r.cas[0].claims.map((c) => c.state), ['unclear', 'received']);
+  const x = A.problems(r)[0].reasons[0]; assert.match(x.head, /ZZ/); assert.match(x.link, /category/);
+});
+for (const [name, seg] of [['997', 'AK5'], ['999', 'IK5']]) test(`${name}: totals come from AK9 when a transaction is not listed`, () => {
+  const file = (ak9, one = '') => `ST*${name}*0001~AK1*HS*801~${one}AK2*270*0002~${seg}*R*1~AK2*270*0003~${seg}*R*1~${ak9}~SE*8*0001~`;
+  const n = A.read(file('AK9*P*3*3*1')).nines[0]; assert.deepEqual([n.total, n.off, n.passed], [3, 2, 1]); assert.match(n.warnings.join(), /3 received and 1 accepted, but it gives details for only 2/);
+  assert.match(A.read(file('AK9*P*3*3*2')).nines[0].warnings.join(), /don't add up/);
+  assert.equal(A.read(file('AK9*P*3*3*1', `AK2*270*0001~${seg}*A~`)).nines[0].warnings.length, 0);
+});
+test('278: every request has exactly one outcome, and a partial approval gets its own card', () => {
+  const ev = (id, rest) => `HL*4*3*EV*0~TRN*2*${id}*9~${rest}`;
+  const r = A.read(auth(ev('R1', 'HCR*A2*N1~') + ev('R2', 'AAA*N**AF*C~') + ev('R3', 'HCR*A3~') + ev('R4', 'HCR*A4~') + ev('R5', 'HCR*A1*N5~') + ev('R6', 'HL*9*4*SS*0~HCR*A1*N~HL*10*4*SS*0~HCR*A4~')));
+  assert.deepEqual(r.asks[0].asks.map((q) => q.outcome), ['partial', 'error', 'refused', 'pending', 'approved', 'partial']);
+  const p = A.problems(r); assert.equal(p.find((x) => x.id === 'R1').reasons[0].short, 'Partly approved'); assert.equal(p.find((x) => x.id === 'R4').hold, true); assert.ok(!p.some((x) => x.id === 'R5'));
+});
+test('999: AK9 decides how many were rejected, even when fewer are listed', () => {
+  const n = (ak9, sets) => { const x = A.read(`ST*999*0001~AK1*HC*7~${sets.map((c, i) => `AK2*837*${i}~IK5*${c}~`).join('')}${ak9}~SE*8*0001~`).nines[0]; return [x.off, x.total, x.passed]; };
+  assert.deepEqual(n('AK9*P*3*3*1', ['R*5']), [2, 3, 1]); assert.deepEqual(n('AK9*R*3*3*0', ['R*5']), [3, 3, 0]);
+  assert.deepEqual(n('AK9*R*3*3*0*4', ['R*5', 'A', 'A']), [3, 3, 0]); assert.deepEqual(n('AK9*P*5*5*3', []), [2, 5, 3]);
+  assert.deepEqual(n('AK9*A*2*2*2', ['R*5', 'A']), [1, 2, 1]); assert.deepEqual(n('AK9*A*2*2*2', ['A', 'A']), [0, 2, 2]);
+});
+test('278: refused plus pending is never called partly approved', () => assert.equal(one(auth(EV + 'HL*5*4*SS*0~HCR*A3~HL*6*4*SS*0~HCR*A4~')).outcome, 'mixed'));
+test('271: an error the payer is holding is marked as wait, not fix', () => assert.equal(A.problems(A.read(elig(sub('T1', 'AAA*N**42*Y~'))))[0].reasons[0].ask, 'wait'));
+test('277CA: a rejection in the last status part is explained', () => assert.match(heads(ca(pt('C1', 'STC*A1:19:PR*20261214**10******A3:33:IL'))).join(), /could not find this member/));
