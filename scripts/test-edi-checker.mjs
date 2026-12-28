@@ -121,7 +121,7 @@ test('837: no lines, or an amount that is not a number', () => {
 test('835: balanced payments of every shape', () => {
   // Line and claim adjustments, a claim without lines, a reversal, and provider-level adjustments both ways.
   assert.deepEqual(titles(run('835', 'BPR*I*175*C*ACH', 'LX*1',
-    'CLP*A*1*200*120*30*12*X', 'CAS*PR*1*10', 'SVC*HC:X*150*100', 'CAS*CO*45*30**253*10', 'CAS*PR*2*10', 'SVC*HC:X*50*30', 'CAS*CO*45*20',
+    'CLP*A*1*200*120*20*12*X', 'CAS*PR*1*10', 'SVC*HC:X*150*100', 'CAS*CO*45*30**253*10', 'CAS*PR*2*10', 'SVC*HC:X*50*30', 'CAS*CO*45*20',
     'CLP*B*1*1000*100*0*12*Y', 'CAS*CO*45*900', 'CLP*C*22*-100*-60', 'CAS*CO*45*-40', 'PLB*1*20261231*WO:Z*5*L6*-20')), []);
   // Notice with no payment: the balance is carried forward.
   assert.deepEqual(titles(run('835', 'BPR*H*0*C*NON', 'LX*1', 'CLP*A*22*-100*-60', 'CAS*CO*45*-40', 'PLB*1*20261231*FB:Z*-60')), []);
@@ -138,4 +138,66 @@ test('balancing is skipped where it does not apply', () => {
   const cut = check(good()[0] + '~GS*HP*A*B*20261222*0900*101*X*V~ST*835*0001~BPR*I*80*C*ACH~CLP*A*1*100*80~');
   assert.ok(!titles(cut).some((t) => /balance/.test(t)));
   assert.deepEqual(titles(run('278', 'SV1*HC:X*5', 'CLM*A*100')), []);
+});
+
+// ---- Points from the December 2026 QA review ----
+test('two empty control numbers are not a match', () => {
+  const blank = (at, v) => { const g = good(); at.forEach(([i, s]) => { g[i] = s; }); return check(file(g)); };
+  for (const v of ['', '  ']) {
+    const r = blank([[2, `ST*270*${v}*005010X279A1`], [4, `SE*3*${v}`]]);
+    assert.deepEqual(titles(r), ['error:5:SE02 and ST02 are both empty']);
+    assert.equal(r.issues[0].also, 3);
+  }
+  assert.deepEqual(titles(blank([[1, 'GS*HS*A*B*20261222*0900**X*V'], [5, 'GE*1*']])), ['error:6:GE02 and GS06 are both empty']);
+  assert.deepEqual(titles(blank([[0, isa(p('', 9))], [6, 'IEA*1*' + p('', 9)]])), ['error:7:IEA02 and ISA13 are both empty']);
+  assert.deepEqual(titles(blank([[2, 'ST*270**005010X279A1']])), ['error:5:SE02 does not match ST02']);
+  // Two empty numbers are not "used twice" either.
+  const g = good(); g.splice(2, 3, 'ST*270*', 'SE*2*', 'ST*270*', 'SE*2*'); g[6] = 'GE*2*101';
+  assert.deepEqual(titles(check(file(g))), ['error:4:SE02 and ST02 are both empty', 'error:6:SE02 and ST02 are both empty']);
+});
+test('835: patient responsibility against PR adjustments', () => {
+  const pr = 'warn:5:Patient responsibility does not match the PR adjustments';
+  const one = (clp, ...cas) => run('835', 'BPR*I*70*C*ACH', clp, ...cas);
+  const r = one('CLP*A*1*100*70*20', 'SVC*HC:X*100*70', 'CAS*CO*45*20', 'CAS*PR*1*10');
+  assert.deepEqual(titles(r), [pr]);
+  assert.match(r.issues[0].detail, /CLP05 is 20\.00.*add up to 10\.00.*difference is 10\.00/);
+  assert.deepEqual([r.ok, r.balanced.patient, r.balanced.claims], [true, 1, 1]);
+  assert.deepEqual(titles(one('CLP*A*1*100*70*15', 'CAS*PR*1*4', 'SVC*HC:X*96*70', 'CAS*CO*45*20', 'CAS*PR*2*3**3*3')), [pr]);
+  assert.deepEqual(titles(one('CLP*A*1*100*70*10', 'CAS*PR*1*4', 'SVC*HC:X*96*70', 'CAS*CO*45*20', 'CAS*PR*2*3**3*3')), []);
+  assert.match(one('CLP*A*1*100*70', 'CAS*CO*45*20', 'CAS*PR*1*10').issues[0].detail, /CLP05 is empty/);
+  assert.deepEqual(titles(one('CLP*A*1*100*70', 'CAS*OA*23*30')), []);
+  assert.deepEqual(titles(run('835', 'BPR*H*0*C*NON', 'CLP*A*22*-100*-70*0', 'CAS*PR*1*-30', 'PLB*1*20261231*FB*-70')), []);
+});
+test('835: no BPR means the payment was not checked', () => {
+  const r = run('835', 'CLP*A*1*100*80', 'CAS*CO*45*20');
+  assert.deepEqual(titles(r), ['warn:3:The payment total was not checked']);
+  assert.deepEqual([r.balanced.claims, r.balanced.payments, r.balanced.skippedPayments], [1, 0, 1]);
+  assert.equal(run('837', 'CLM*A*100').balanced.skipped, 1);
+});
+test('separators that share a character', () => {
+  const swap = (from, to) => check(file(good()).replace(from, to));
+  const same = 'error:1:Two separators use the same character';
+  assert.deepEqual(titles(swap('*T*:~', '*T**~')), [same]);
+  assert.match(swap('*T*:~', '*T**~').issues[0].detail, /element separator and the component separator \(ISA16\) are both \*/);
+  assert.match(swap('*^*', '*:*').issues[0].detail, /repetition separator \(ISA11\) and the component separator/);
+  assert.deepEqual(titles(swap('*^*', '*:*')), [same]);
+  assert.deepEqual(titles(swap('*^*', '***')), [same]);
+  assert.deepEqual(titles(swap('*T*:~', '*T*~~')), [same]);
+  assert.deepEqual(titles(swap('*^*00501', '*U*00401')), []);
+  assert.deepEqual(titles(check(file(good()).replaceAll('*', '|').replace('|:~', '|^~').replace('|^|', '|!|'))), []);
+});
+test('each interchange keeps its own separators', () => {
+  const second = file([isa('000000102'), ...good().slice(1, 6), 'IEA*1*000000102'], '!').replaceAll('*', '|');
+  assert.deepEqual(check(file(good()) + second).separators.map((d) => [d.line, d.sep, d.term]), [[1, '*', '~'], [8, '|', '!']]);
+});
+test('ISA of the right length with a space in the wrong element', () => {
+  const r = check(file(good()).replace(p('SENDER', 15) + '*ZZ*' + p('RECEIVER', 15), p('SENDER', 14) + '*ZZ*' + p('RECEIVER', 16)));
+  assert.deepEqual(titles(r), ['error:1:ISA elements have the wrong length']);
+  assert.match(r.issues[0].detail, /ISA06 has 14 of 15, ISA08 has 16 of 15/);
+});
+test('an amount too large to add exactly is not checked', () => {
+  const r = run('837', 'CLM*A*999999999999999.99', 'LX*1', 'SV1*HC:X*999999999999999.98', 'LX*2', 'SV1*HC:X*0');
+  assert.deepEqual(titles(r), ['warn:4:CLM02 is too large to check', 'warn:6:SV102 is too large to check']);
+  assert.deepEqual([r.balanced.claims, r.balanced.skipped], [0, 1]);
+  assert.deepEqual(titles(run('837', 'CLM*A*9999999999.99', 'LX*1', 'SV1*HC:X*9999999999.98')), ['error:4:The claim total does not match its line charges']);
 });

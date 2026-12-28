@@ -8,7 +8,7 @@ const pageUrl = new URL(u('/free/edi-file-checker/'), Astro.site).href;
 const ld = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'EDI file checker', url: pageUrl,
   description: 'Paste an X12 file to see it one segment per line, with wrong counts, control numbers that do not match and claim totals that do not add up pointed out. The file stays in your browser.',
-  featureList: ['Segment and group counts', 'Control numbers and envelopes', '837: claim total against line charges', '835: billed, adjusted and paid amounts'],
+  featureList: ['Segment and group counts', 'Control numbers and envelopes', '837: claim total against line charges', '835: billed, adjusted, paid and patient amounts'],
   applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
   isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   publisher: { '@type': 'Organization', name: SITE.owner },
@@ -25,7 +25,7 @@ const ld = [{
 
     <div class="edi-scope" id="edi-scope">
       <p class="lead"><b>This is a quick first check. It won't catch everything.</b> A file can pass here and still be rejected by a payer.</p>
-      <div class="yes"><b>It checks</b><ul><li>Segment and group counts</li><li>Control numbers and envelopes</li><li>837: claim total against line charges</li><li>835: billed, adjusted and paid amounts</li></ul></div>
+      <div class="yes"><b>It checks</b><ul><li>Segment and group counts</li><li>Control numbers and envelopes</li><li>837: claim total against line charges</li><li>835: billed, adjusted, paid and patient amounts</li></ul></div>
       <div class="no"><b>It does not check</b><ul><li>Required segments or elements that are missing</li><li>Wrong codes, dates or IDs</li><li>A payer's own companion guide rules</li><li>Amounts another insurer paid on an 837</li></ul></div>
     </div>
 
@@ -63,12 +63,14 @@ const ld = [{
       ['Segment count', 'SE01 equals the number of segments from ST to SE, counting both.'],
       ['Transaction count', 'GE01 equals the number of ST transactions in the group.'],
       ['Group count', 'IEA01 equals the number of GS groups in the interchange.'],
-      ['Control numbers', 'SE02 matches ST02, GE02 matches GS06, and IEA02 matches ISA13. Repeated numbers are pointed out too.'],
+      ['Control numbers', 'SE02 matches ST02, GE02 matches GS06, and IEA02 matches ISA13. None of them can be empty. Repeated numbers are pointed out too.'],
       ['Envelopes', 'Every ISA, GS and ST has its closing IEA, GE and SE, in the right order.'],
-      ['ISA length', 'The ISA segment is exactly 106 characters. Copying from an email often drops its padding spaces.'],
+      ['ISA length', 'The ISA segment is exactly 106 characters, and each of its elements has its fixed length. Copying from an email often drops the padding spaces.'],
+      ['Separators', 'The element, repetition, component and segment ending characters are all different.'],
       ['Claim total (837)', 'The claim total (CLM02) equals the sum of its service line charges. Works for professional, institutional and dental claims.'],
       ['Line and claim payment (835)', 'Billed minus adjustments (CAS) equals paid, for each service line and each claim. Claims paid without service lines are checked at claim level only.'],
-      ['Payment total (835)', 'The payment (BPR02) equals all claim payments minus the provider-level adjustments (PLB).'],
+      ['Payment total (835)', 'The payment (BPR02) equals all claim payments minus the provider-level adjustments (PLB). If BPR is missing, the page says the payment was not checked.'],
+      ['Patient responsibility (835)', 'CLP05 equals the claim and line adjustments with group code PR. Reversals are skipped, because X12 treats them as an exception.'],
     ]} />
 
     <h2>What it does not check</h2>
@@ -79,7 +81,7 @@ const ld = [{
       <li><b>Values.</b> It does not check codes, dates, IDs or a plan's own companion guide rules.</li>
     </ul>
 
-    <p class="meta">Balancing sources: CMS, <a href="https://cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c22_remit_phase3_apr24-03_r2.pdf">Medicare Claims Processing Manual, Chapter 22 (remittance advice)</a>; CGS Medicare, <a href="https://cgsmedicare.com/pdf/edi/277CA_999_dental.pdf">claim rejection edits</a>.</p>
+    <p class="meta">Balancing sources: CMS, <a href="https://cms.gov/regulations-and-guidance/guidance/manuals/downloads/clm104c22_remit_phase3_apr24-03_r2.pdf">Medicare Claims Processing Manual, Chapter 22 (remittance advice)</a>; CGS Medicare, <a href="https://cgsmedicare.com/pdf/edi/277CA_999_dental.pdf">claim rejection edits</a>; X12, <a href="https://x12.org/resources/requests-for-interpretation/rfi-2548-clp05-has-different-value-sum-pr-cas-segments">interpretation 2548 (patient responsibility)</a>.</p>
 
     <h2>How your file stays private</h2>
     <ul>

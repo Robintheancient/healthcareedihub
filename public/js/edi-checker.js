@@ -7,7 +7,7 @@
   if (!form || !window.EdiCheck) return;
   var $ = function (id) { return document.getElementById(id); };
   var box = $('edi-in'), file = $('edi-file'), status = $('edi-status'), out = $('edi-out'), issuesEl = $('edi-issues'), linesEl = $('edi-lines'), facts = $('edi-facts'), pager = $('edi-pager'), prod = $('edi-prod');
-  var PAGE = 500, MAX_FILE = 25 * 1024 * 1024, MAX_BOX = 300000, MAX_ISSUES = 50;
+  var PAGE = 500, MAX_FILE = 25 * 1024 * 1024, MAX_BOX = 300000, MAX_ISSUES = 50, MAX_SETS = 10;
   var result = null, page = 0, run = 0;
 
   function node(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; }
@@ -18,7 +18,7 @@
   function drawLines() {
     var from = page * PAGE, segs = result.segments, to = Math.min(from + PAGE, segs.length), frag = document.createDocumentFragment();
     var flagged = {};
-    result.issues.forEach(function (x) { if (x.line && flagged[x.line] !== 'error') flagged[x.line] = x.sev; });
+    result.issues.forEach(function (x) { if (x.line && flagged[x.line] !== 'error') flagged[x.line] = x.sev; if (x.also && !flagged[x.also]) flagged[x.also] = x.sev; });
     for (var i = from; i < to; i++) {
       var s = segs[i], li = node('li', 'lv' + s.level + (flagged[i + 1] ? ' is-' + flagged[i + 1] : ''));
       li.value = i + 1;
@@ -45,6 +45,24 @@
   }
   function fact(name, value) { var d = node('div'); d.appendChild(node('dt', '', name)); d.appendChild(node('dd', '', value)); facts.appendChild(d); }
 
+  // Says which dollar checks ran, so a skipped one never reads as a pass. Only used when nothing is wrong.
+  function money(b) {
+    var plural = EdiCheck.plural, left = [];
+    if (b.skipped) left.push(plural(b.skipped, 'claim'));
+    if (b.skippedPayments) left.push(plural(b.skippedPayments, 'payment total'));
+    var done = [];
+    if (b.claims) done.push(plural(b.claims, 'claim'));
+    if (b.payments) done.push(plural(b.payments, 'payment'));
+    if (!done.length && !left.length) return '.';
+    if (!left.length && b.patient) return ', and the payments balance, but patient responsibility disagrees on ' + plural(b.patient, 'claim') + '.';
+    var one = b.claims + b.payments === 1;
+    return (!left.length ? ', and the dollar amounts balance.' : '.' + (done.length ? ' ' + done.join(' and ') + (one ? ' balances.' : ' balance.') : '') + ' ' + left.join(' and ') + ' could not be checked.') +
+      (b.patient ? ' Patient responsibility disagrees on ' + plural(b.patient, 'claim') + '.' : '');
+  }
+  function separatorText(d) {
+    return 'element ' + EdiCheck.show(d.sep) + (d.rep ? '  repetition ' + EdiCheck.show(d.rep) : '') + '  component ' + (d.comp ? EdiCheck.show(d.comp) : 'unknown') + '  segment end ' + EdiCheck.show(d.term);
+  }
+
   function runCheck(text) {
     wipeResults();
     var r = EdiCheck.check(text);
@@ -56,20 +74,20 @@
     var also = warn ? ', and ' + EdiCheck.plural(warn, 'thing') + ' to look at' : '';
     if (bad) say(EdiCheck.plural(bad, 'problem') + ' found' + also + '.', 'is-bad');
     else {
-      var sums = r.balanced.claims || r.balanced.payments;
-      say((sums ? 'All counts and control numbers match, and the dollar amounts balance.' : 'All counts and control numbers match.') + (warn ? ' ' + EdiCheck.plural(warn, 'thing') + ' to look at.' : '') + ' This is not a full 5010 check, so a payer could still reject the file.', warn ? 'is-warn' : 'is-ok');
+      say('All counts and control numbers match' + money(r.balanced) + (warn ? ' ' + EdiCheck.plural(warn, 'thing') + ' to look at.' : '') + ' This is not a full 5010 check, so a payer could still reject the file.', warn ? 'is-warn' : 'is-ok');
     }
 
     r.issues.slice(0, MAX_ISSUES).forEach(function (x) {
       var li = node('li', 'is-' + x.sev);
       li.appendChild(node('span', 'edi-sev', x.sev === 'error' ? 'Problem' : 'Check'));
       li.appendChild(node('b', '', x.title));
-      if (x.line && x.line <= r.segments.length) {
-        var b = node('button', 'code-eg', 'Go to line ' + x.line);
+      [x.also, x.line].forEach(function (line) {
+        if (!line || line > r.segments.length) return;
+        var b = node('button', 'code-eg', 'Go to line ' + line);
         b.type = 'button';
-        b.addEventListener('click', function () { goTo(x.line); });
+        b.addEventListener('click', function () { goTo(line); });
         li.appendChild(b);
-      }
+      });
       li.appendChild(node('p', '', x.detail));
       issuesEl.appendChild(li);
     });
@@ -81,7 +99,10 @@
     fact('Groups (GS)', String(r.totals.gs));
     fact('Transactions (ST)', r.totals.st + (types.length ? ': ' + types.slice(0, 6).join(', ') : ''));
     if (r.types.$837 || r.types.$835) fact('Balancing checked', EdiCheck.plural(r.balanced.claims, 'claim') + (r.types.$835 ? ', ' + EdiCheck.plural(r.balanced.payments, 'payment') : ''));
-    fact('Separators', 'element ' + EdiCheck.show(r.d.sep) + '  component ' + (r.d.comp ? EdiCheck.show(r.d.comp) : 'unknown') + '  segment end ' + EdiCheck.show(r.d.term));
+    // One row when every interchange uses the same separators, otherwise one row per ISA.
+    var sets = r.separators.length ? r.separators : [r.d];
+    var mixed = sets.some(function (d) { return separatorText(d) !== separatorText(sets[0]); });
+    fact(mixed ? 'Mixed separators' : 'Separators', !mixed ? separatorText(sets[0]) : sets.slice(0, MAX_SETS).map(function (d) { return 'ISA on line ' + d.line + ':  ' + separatorText(d); }).join('\n') + (sets.length > MAX_SETS ? '\nand ' + (sets.length - MAX_SETS) + ' more' : ''));
     drawLines();
     out.hidden = false;
   }
