@@ -299,7 +299,7 @@ def main():
             new[kind].append(build(kind, rid, label, start, url, data))
         keep = {r['id'] for r in new[kind]}
         for d in sorted((OUT / kind).iterdir()):
-            if d.name not in keep:
+            if d.is_dir() and d.name not in keep:
                 shutil.rmtree(d)
     new['pos'] = build_pos(old.get('pos'), a.today)
     new['taxonomy'] = build_taxonomy(old.get('taxonomy'), a.today)

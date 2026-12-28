@@ -248,5 +248,21 @@
   "anesthesiologist": ["anesthesiology"],
   "surgeon": ["surgery physician"],
   "allergist": ["allergy immunology"],
-  "physical therapy": ["physical therapist", "physical therapy"]
+  "physical therapy": ["physical therapist", "physical therapy"],
+  "asthma": ["unspecified asthma uncomplicated", "asthma"],
+  "covid-19": ["covid-19"],
+  "htn": ["essential primary hypertension", "hypertension"],
+  "mi": ["acute myocardial infarction", "myocardial infarction"],
+  "cad": ["atherosclerotic heart disease native coronary artery", "coronary artery disease"],
+  "cva": ["cerebral infarction"],
+  "hld": ["hyperlipidemia"],
+  "bph": ["benign prostatic hyperplasia"],
+  "esrd": ["end stage renal disease"],
+  "aki": ["acute kidney failure"],
+  "osa": ["obstructive sleep apnea"],
+  "ibs": ["irritable bowel syndrome"],
+  "tbi": ["traumatic brain injury", "intracranial injury"],
+  "t2dm": ["type 2 diabetes mellitus"],
+  "t1dm": ["type 1 diabetes mellitus"],
+  "rsv": ["respiratory syncytial virus"]
 }
