@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import '../public/js/edi-check-core.js';
 import '../public/js/edi-835-core.js';
 import '../public/js/test-files-core.js';
-const { make, text, key, MISTAKES } = globalThis.TestFiles, { check } = globalThis.EdiCheck, { read } = globalThis.Edi835;
+const { make, problem, text, key, stem, bundle, manifest, MISTAKES } = globalThis.TestFiles, { check } = globalThis.EdiCheck, { read } = globalThis.Edi835;
 const base = { members: 6, set: 1024, start: '2027-01-01', children: true, outcome: 'mix', mistake: '' };
 
 test('every clean set passes the file checker and the 835 reader agrees with the answer key', () => {
@@ -36,9 +36,43 @@ test('each mistake changes one segment in one file', () => {
   for (const [m, def] of Object.entries(MISTAKES)) {
     const s = make({ ...base, mistake: m });
     let changed = 0;
-    for (const k of ['834', '837', '835']) s.files[k].forEach((g, i) => { if (g.t !== clean.files[k][i].t) { changed++; assert.equal(k, def.file); assert.equal(i + 1, s.bad.line); } });
+    for (const k of ['834', '837', '835']) s.files[k].forEach((g, i) => { if (g.t !== clean.files[k][i].t) { changed++; assert.equal(k, def.file); assert.equal(i + 1, s.bad.segment); } });
     assert.equal(changed, 1, m);
     assert.equal(check(text(s.files[def.file])).issues.length, caught[m], m);
-    assert.match(key(s), new RegExp(`${def.file} line ${s.bad.line}`));
+    assert.equal(s.bad.now.split('*')[s.bad.el], s.bad.after); assert.notEqual(s.bad.before, s.bad.after);
+    assert.equal(s.bad.at, s.bad.now.split('*')[0] + String(s.bad.el).padStart(2, '0'));
+    const rows = key(s).trim().split('\r\n').map((r) => r.split(','));
+    assert.equal(rows.length, 1 + base.members, 'one row for each person');
+    rows.slice(1).forEach((r) => { assert.ok(r[0] && r[5]); assert.equal(r[18], s.bad.at); });
+    assert.equal(rows.filter((r) => r[15] === 'Yes').length, s.bad.who === null ? 0 : 1);
+    assert.match(manifest(s), new RegExp(`Segment: ${s.bad.segment}, element ${s.bad.at}`));
   }
+});
+test('bad settings make nothing', () => {
+  for (const [k, vals] of Object.entries({ members: [NaN, 0, 1.4, 51, -1], set: [NaN, 0, 2.5, 10000], start: ['', '2019-12-31', '2050-01-01', '2027-02-30', '2027-13-01'] })) for (const v of vals) {
+    assert.equal(problem({ ...base, [k]: v }).field, k, k + v);
+    assert.throws(() => make({ ...base, [k]: v }));
+  }
+});
+test('the payment mistake needs a paid claim, and moves the total by exactly $10', () => {
+  assert.equal(problem({ ...base, outcome: 'denied', mistake: 'payment' }).fix, 'paid');
+  for (const members of [1, 2, 3, 50]) for (const outcome of ['paid', 'mix']) {
+    const s = make({ ...base, members, outcome, mistake: 'payment' });
+    assert.match(s.bad.now, /^BPR\*I\*/);
+    assert.equal(Math.round(s.bad.after * 100) - Math.round(s.bad.before * 100), 1000);
+  }
+});
+test('the totals add up, and every setting is in the file names', () => {
+  const s = make(base);
+  assert.deepEqual([s.billed, s.off, s.owes, s.paid], [83000, 47245, 11857, 23898]);
+  const names = [base, { ...base, members: 7 }, { ...base, children: false }, { ...base, outcome: 'paid' }, { ...base, start: '2027-02-01' }, { ...base, set: 5 }].map(stem);
+  assert.equal(new Set(names).size, names.length);
+});
+test('the whole set can be made again from its settings', () => {
+  const s = make({ ...base, mistake: 'total' }), all = bundle(s, true);
+  assert.equal(all.length, 5);
+  assert.deepEqual(bundle(make({ ...s.settings }), true), all);
+  const z = globalThis.Edi835.zip(all);
+  assert.equal(String.fromCharCode(z[0], z[1]), 'PK');
+  for (const l of ['Set number: 1024', 'People: 6', 'Coverage starts: 2027-01-01', 'Include children: Yes', 'Claims: Mix', 'ISA15 = T']) assert.ok(all[4][1].includes(l), l);
 });

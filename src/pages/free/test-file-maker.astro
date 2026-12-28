@@ -6,23 +6,24 @@ import { SITE } from '../../config';
 
 const ld = [{
   '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Test file maker', url: new URL(u('/free/test-file-maker/'), Astro.site).href,
-  description: 'Make matched 834, 837 and 835 test files with made-up people, plant one mistake and download an answer key. Everything is made in your browser.',
-  featureList: ['Matched 834, 837 and 835 files for 1 to 50 made-up people', 'Six mistakes to plant, with the reply to expect', 'Answer key as a .csv file'],
+  description: 'Make matched 834, 837P and 835 test files with made-up people, plant one mistake and download an answer key. Everything is made in your browser.',
+  featureList: ['Matched 834, 837P and 835 files for 1 to 50 made-up people', 'Six mistakes to plant, with the reply to expect', 'Answer key as a .csv file'],
   applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
   isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
   publisher: { '@type': 'Organization', name: SITE.owner },
 }];
-const starts = [['clean', 'Six people, no mistakes'], ['member', 'Mistyped member ID'], ['payment', 'Payment that doesn\'t add up'], ['big', 'Fifty people']];
-const files = [['834', 'Enrollment'], ['837', 'Claims'], ['835', 'Payment']];
+const starts = [['clean', 'Six people, no mistakes'], ['member', 'Mistyped subscriber ID'], ['payment', 'Payment that doesn\'t add up'], ['big', 'Fifty people']];
+const files = [['834', '834', 'Enrollment'], ['837', '837P', 'Claims'], ['835', '835', 'Payment']];
 ---
-<Base fiction privatePage title="Test File Maker: 834, 837, 835" description="Make matched 834, 837 and 835 test files with made-up people, plant a mistake and get an answer key. Free, and it runs in your browser."
+<Base fiction privatePage title="Test File Maker: 834, 837P, 835" description="Make matched X12 test files (834, 837P and 835) with made-up people, plant a mistake and get an answer key. Free, and it runs in your browser."
   crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'Test file maker', path: '/free/test-file-maker/' }]} jsonLd={ld}>
   <div class="page wide">
     <div class="kicker">Free · no sign-up needed</div>
     <h1>Test file maker</h1>
-    <p class="lede">Make an 834, an 837 and an 835 that follow the same made-up people from enrollment to payment, with an answer key for your test.</p>
+    <p class="lede">Make matched X12 test files: an 834, an 837P and an 835 that follow the same made-up people from enrollment to payment, with an answer key for your test.</p>
     <div class="wp-examples" role="group" aria-label="Starting points"><span>Start with:</span>{starts.map(([k, t]) => <button type="button" data-start={k} aria-pressed={String(k === 'clean')}>{t}</button>)}</div>
 
+    <p id="tf-ready-box" class="tf-ready" role="status"><span id="tf-ready" hidden><span id="tf-ready-text"></span> <button type="button" class="code-eg" id="tf-view">View the files</button></span></p>
     <noscript><p class="notice">The test file maker needs JavaScript, because the files are made in your browser and not on a server.</p></noscript>
     <div class="wp-grid tf-grid">
       <form id="tf-form" autocomplete="off">
@@ -38,29 +39,33 @@ const files = [['834', 'Enrollment'], ['837', 'Claims'], ['835', 'Payment']];
             <label><input type="radio" name="tf-outcome" value="mix" checked />Mix</label>
             <label><input type="radio" name="tf-outcome" value="denied" />All denied</label>
           </div>
+          <p id="tf-single" class="meta" hidden>With one person, Mix gives one paid claim and there is no child. Use 2 or more people for both.</p>
         </fieldset>
         <div class="wp-field"><label for="tf-mistake">Plant one mistake</label>
           <select id="tf-mistake">
             <option value="">None, keep all three clean</option>
             <optgroup label="In the 834"><option value="date">Birth date that doesn't exist (February 30)</option></optgroup>
-            <optgroup label="In the 837"><option value="member">One digit missing from a member ID</option><option value="total">Claim total $10 more than its lines</option><option value="count">Segment count one too high</option><option value="control">Closing interchange number doesn't match</option></optgroup>
+            <optgroup label="In the 837P"><option value="member">One character missing from a subscriber ID</option><option value="total">Claim total $10 more than its lines</option><option value="count">Segment count one too high</option><option value="control">Closing interchange number doesn't match</option></optgroup>
             <optgroup label="In the 835"><option value="payment">Payment $10 more than its claims</option></optgroup>
           </select>
           <small>The other two files stay clean, as if the mistake had been fixed.</small>
         </div>
         <div class="wp-field tf-no"><label for="tf-set">Set number</label>
-          <div class="tf-row"><div class="wp-in"><input id="tf-set" type="number" min="1" max="9999" value="1024" inputmode="numeric" /></div><button type="button" class="btn outline" id="tf-new">New people</button></div>
+          <div class="tf-row"><div class="wp-in"><input id="tf-set" type="number" min="1" max="9999" value="1024" inputmode="numeric" /></div><button type="button" class="btn outline" id="tf-new">Random number</button></div>
           <small>The same number and choices always make the same files, so a teammate can repeat your test.</small>
         </div>
-        <p id="tf-error" class="contact-error" role="alert" hidden></p>
+        <div id="tf-error" class="contact-error" role="alert" hidden><span id="tf-error-text"></span> <button type="button" class="code-eg" id="tf-fix" hidden>Switch to All paid</button></div>
       </form>
 
       <div class="tf-out">
-        <div id="tf-tabs" class="tf-tabs" role="tablist" aria-label="Files">{files.map(([k, t]) => <button type="button" role="tab" id={`tf-tab-${k}`} data-file={k} aria-controls="tf-panel" aria-selected="false"><b>{k}</b> <span class="tf-name">{t}</span><span class="tf-n" id={`tf-n-${k}`}></span></button>)}</div>
+        <div id="tf-tabs" class="tf-tabs" role="tablist" aria-label="Files">{files.map(([k, name, t]) => <button type="button" role="tab" id={`tf-tab-${k}`} data-file={k} aria-controls="tf-panel" aria-selected="false"><b>{name}</b> <span class="tf-name">{t}</span><span class="tf-n" id={`tf-n-${k}`}></span></button>)}</div>
         <div id="tf-panel" class="tf-panel" role="tabpanel" translate="no">
+          <p id="tf-stale" class="tf-check is-bad" hidden><b>These are the previous files.</b> Correct the setting marked in the form to update them. Saving is off until then.</p>
           <p id="tf-check" class="tf-check"></p>
+          <div id="tf-person" class="tf-person" hidden><b id="tf-person-name"></b><p id="tf-person-sum"></p><p id="tf-person-find"></p><button type="button" class="code-eg" id="tf-back">Back to this person in the answer key</button></div>
           <div class="edi-scroll" id="tf-scroll" tabindex="0" aria-label="File contents"><ol class="edi-lines" id="tf-lines"></ol></div>
-          <div class="tf-get"><button type="button" class="btn primary" id="tf-one">Download</button><button type="button" class="btn outline" id="tf-copy">Copy</button><button type="button" class="btn outline" id="tf-csv">Download the answer key (.csv)</button></div>
+          <p class="tf-rule"><b>Fictional data.</b> ISA15 is T. For test systems only.</p>
+          <div class="tf-get"><button type="button" class="btn primary" id="tf-all">Download the whole set (.zip)</button><button type="button" class="btn outline" id="tf-one">Download</button><button type="button" class="btn outline" id="tf-copy">Copy</button><button type="button" class="btn outline" id="tf-csv">Answer key (.csv)</button></div>
           <label class="cmp-check"><input type="checkbox" id="tf-oneline" /><span>Put the whole file on one line, without line breaks</span></label>
           <span id="tf-saved" class="tf-saved" role="status"></span>
         </div>
@@ -69,20 +74,28 @@ const files = [['834', 'Enrollment'], ['837', 'Claims'], ['835', 'Payment']];
 
     <section id="tf-bad" class="tf-bad" hidden translate="no">
       <h2 id="tf-bad-title"></h2>
-      <dl><dt>Correct</dt><dd><code id="tf-was"></code></dd><dt>In your file</dt><dd><code id="tf-now"></code></dd><dt>What to expect</dt><dd id="tf-expect"></dd></dl>
+      <dl><dt>Correct</dt><dd><code id="tf-was"></code></dd><dt>In your file</dt><dd><code id="tf-now"></code></dd><div id="tf-sums" class="tf-sums"><dt>The amounts</dt><dd id="tf-sums-text"></dd></div><dt>What to expect</dt><dd id="tf-expect"></dd></dl>
     </section>
 
     <h2>Answer key</h2>
-    <p>What a clean run should show. Select a person to highlight them in the file, then switch files to follow them.</p>
+    <p>What a clean run should show, before any planted mistake. Select a person to highlight them in the file, then switch files to follow them.</p>
+    <dl class="x8-sum tf-total">
+      <div><dt>Billed</dt><dd id="tf-t-billed"></dd></div>
+      <div class="op" data-op="−"><dt>Adjustments (CO)</dt><dd id="tf-t-off"></dd></div>
+      <div class="op" data-op="−"><dt>Member share (PR)</dt><dd id="tf-t-owes"></dd></div>
+      <div class="op total" data-op="="><dt>Plan payment</dt><dd id="tf-t-paid"></dd></div>
+    </dl>
+    <p>A child has the parent's subscriber ID, so match claims on the claim ID. The subscriber ID alone can join the wrong rows.</p>
+    <p id="tf-denied" hidden>The denied claims have status 1 in CLP02, not 4. The payer found the member, processed the claim as primary and paid nothing. The adjustment codes carry the reason. X12 explains this in <a href="https://x12.org/resources/requests-for-interpretation/rfi-1423-835-clp02-claim-status-code-4">its answer on status code 4</a>.</p>
     <div class="table-wrap"><table class="stack" id="tf-key">
-      <thead><tr><th scope="col">Person</th><th scope="col">Member ID</th><th scope="col">Claim ID</th><th scope="col" class="num">Billed</th><th scope="col" class="num">Member owes</th><th scope="col" class="num">Plan pays</th><th scope="col">Expected result</th></tr></thead>
+      <thead><tr><th scope="col">Person</th><th scope="col">Subscriber ID</th><th scope="col">Claim ID</th><th scope="col" class="num">Billed</th><th scope="col" class="num">Adjustments</th><th scope="col" class="num">Member share</th><th scope="col" class="num">Plan payment</th><th scope="col">Clean result</th></tr></thead>
       <tbody></tbody>
     </table></div>
 
     <h2>What's made up, and how to tell</h2>
     <StackTable head={['In the files', 'What you get']} rows={[
       ['Test marker', 'ISA15 is always T, for test'],
-      ['Member and claim IDs', 'Start with TM and TC. There are no Social Security numbers'],
+      ['Subscriber and claim IDs', 'Start with TM and TC. There are no Social Security numbers'],
       ['Procedure codes', 'Public HCPCS codes such as G0108. There are no CPT codes'],
       ['Bank and tax ID numbers', 'Made-up numbers, for testing only'],
     ]} />
@@ -95,6 +108,7 @@ const files = [['834', 'Enrollment'], ['837', 'Claims'], ['835', 'Payment']];
     <p>Your choices stay in your browser, and this page is blocked from sending data. See the <a href={u('/privacy/')}>privacy policy</a>.</p>
   </div>
   <script is:inline src={u('/js/edi-check-core.js')} defer></script>
+  <script is:inline src={u('/js/edi-835-core.js')} defer></script>
   <script is:inline src={u('/js/test-files-core.js')} defer></script>
   <script is:inline src={u('/js/test-files.js')} defer></script>
 </Base>

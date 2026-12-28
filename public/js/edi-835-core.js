@@ -226,5 +226,5 @@
     ].concat(keys.map((k, i) => [`xl/worksheets/sheet${i + 1}.xml`, sheet(columns(k, who), tables[k])])));
   }
 
-  root.Edi835 = { read, locate, byCode, columns, show, csv, xlsx, TABLES, GROUPS };
+  root.Edi835 = { read, locate, byCode, columns, show, csv, xlsx, zip, TABLES, GROUPS };
 })(globalThis);
