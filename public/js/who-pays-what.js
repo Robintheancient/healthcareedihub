@@ -1,7 +1,7 @@
 // Who pays what? page. Reads the form, does the math in the browser, sends nothing.
 (function () {
   'use strict';
-  const { cents, split } = globalThis.WhoPays;
+  const { cents, split, excerpt } = globalThis.WhoPays;
   const $ = (id) => document.getElementById(id);
   const form = $('wp-form');
   if (!form) return;
@@ -26,6 +26,14 @@
     render();
   }
 
+  // One message under each field, shown only while its value can't be used.
+  const messages = { billed: 'Enter a billed amount greater than $0', allowed: 'Enter an allowed amount greater than $0', ded: 'Enter $0 or more', copay: 'Enter $0 or more', coins: 'Enter a percentage from 0 to 100', limit: 'Enter $0 or more, or leave it blank' };
+  fields.forEach((f) => {
+    const note = el('small', 'err', messages[f]);
+    note.id = `wp-${f}-e`; note.hidden = true;
+    $(`wp-${f}-h`).before(note);
+  });
+
   function read() {
     const rule = pick('rule');
     const used = { billed: true, allowed: true, limit: true, copay: rule !== 'deductible', ded: rule !== 'copay', coins: rule !== 'copay' };
@@ -39,6 +47,8 @@
       const required = f === 'billed' || f === 'allowed';
       const wrong = used[f] && (Number.isNaN(n) || (required && !n) || (f === 'coins' && n > 10000));
       input.setAttribute('aria-invalid', wrong ? 'true' : 'false');
+      $(`wp-${f}-e`).hidden = !wrong;
+      input.setAttribute('aria-describedby', wrong ? `wp-${f}-e wp-${f}-h` : `wp-${f}-h`);
       if (wrong && !bad) bad = input;
       if (n === null && f !== 'limit') n = 0;
       v[f] = n;
@@ -46,8 +56,9 @@
     return { v, bad, rule, network: pick('network') };
   }
 
-  function row(list, label, why, amount, cls) {
+  function row(list, label, why, amount, cls, part) {
     const li = el('li', cls);
+    if (part) li.dataset.part = part;
     const text = el('span', 'what', label);
     if (why) text.append(el('small', '', why));
     li.append(text, el('b', '', amount));
@@ -63,9 +74,9 @@
     document.querySelectorAll('[data-example]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.example === key)));
     $('wp-result').hidden = !!bad;
     $('wp-error').hidden = !bad;
+    $('wp-835').hidden = !!bad;
     if (bad) {
-      $('wp-error').textContent = bad.id === 'wp-coins' ? 'Enter a coinsurance from 0 to 100.'
-        : `Enter a dollar amount for "${form.querySelector(`label[for="${bad.id}"]`).textContent}", such as 150.00.`;
+      $('wp-error').textContent = `Check "${form.querySelector(`label[for="${bad.id}"]`).textContent}" to see the result.`;
       return;
     }
     const pct = v.coins / 100;
@@ -77,10 +88,25 @@
     $('wp-plan').textContent = usd(r.plan);
     $('wp-member').textContent = usd(r.member);
     $('wp-above').textContent = usd(above);
-    $('wp-above-label').textContent = out ? 'Above the allowed amount' : 'Provider writes off';
-    $('wp-above-note').textContent = out ? 'The provider may bill the member for this, unless a law bars it' : 'Nobody pays this. The contract rules it out';
+    $('wp-above-label').textContent = out ? 'Possible balance bill' : 'Provider writes off';
+    $('wp-above-note').textContent = out ? 'The part above the allowed amount' : 'Nobody pays this. The contract rules it out';
+    $('wp-member-label').textContent = out ? 'Member cost sharing' : 'Member owes';
     $('wp-result').classList.toggle('out', out);
-    [['plan', r.plan, 'Plan'], ['member', r.member, 'Member'], ['above', above, out ? 'Above allowed' : 'Write-off']].forEach(([k, c, name]) => {
+    $('wp-could').hidden = !(out && above);
+    $('wp-could-share').textContent = usd(r.member);
+    $('wp-could-balance').textContent = usd(above);
+    $('wp-could-total').textContent = usd(r.member + above);
+
+    // The allowed amount on its own, so a large write-off doesn't hide the split.
+    const planPct = Math.round(r.plan / r.base * 1000) / 10;
+    $('wp-split').hidden = !above;
+    $('wp-split-total').textContent = usd(r.base);
+    [['plan', r.plan, planPct, 'Plan'], ['member', r.member, 100 - planPct, 'Member']].forEach(([k, c, p, name]) => {
+      $('wp-split-' + k).style.flexGrow = c;
+      $('wp-split-' + k).hidden = !c;
+      $(`wp-split-${k}-t`).textContent = `${name} ${usd(c)} (${p.toFixed(1)}%)`;
+    });
+    [['plan', r.plan, 'Plan'], ['member', r.member, 'Member'], ['above', above, out ? 'Balance bill' : 'Write-off']].forEach(([k, c, name]) => {
       const s = $('wp-bar-' + k);
       s.style.flexGrow = c;
       s.hidden = !c;
@@ -89,34 +115,75 @@
 
     const steps = $('wp-steps');
     steps.replaceChildren();
-    row(steps, 'Provider bills', '', usd(r.billed));
-    row(steps, out ? 'Take off the part above the allowed amount' : 'Take off the write-off', r.allowedCapped ? 'The allowed amount is higher than the bill, so this uses the bill' : `${usd(r.billed)} billed, ${usd(r.base)} allowed`, minus(above), 'above');
+    row(steps, 'Provider bills', '', usd(r.billed), '', 'billed');
+    row(steps, out ? 'Take off the part above the allowed amount' : 'Take off the write-off', r.allowedCapped ? 'The allowed amount is higher than the bill, so this uses the bill' : `${usd(r.billed)} billed, ${usd(r.base)} allowed`, minus(above), 'above', 'above');
     row(steps, 'Allowed amount', 'The plan and the member split this part', usd(r.base), 'sum');
     let shown = 0;
     if (rule !== 'copay') {
       const d = Math.min(v.ded, r.base); shown += d;
-      row(steps, 'Member pays the deductible', v.ded ? `${usd(v.ded)} left this year` : 'Already met this year', minus(d), 'mem');
+      row(steps, 'Member pays the deductible', v.ded ? `${usd(v.ded)} left this year` : 'Already met this year', minus(d), 'mem', 'deductible');
     }
     if (rule !== 'deductible') {
       const c = Math.min(v.copay, r.base - shown); shown += c;
-      row(steps, 'Member pays the copay', 'A flat amount', minus(c), 'mem');
+      row(steps, 'Member pays the copay', 'A flat amount', minus(c), 'mem', 'copay');
     }
-    if (rule !== 'copay') row(steps, 'Member pays coinsurance', `${pct}% of the ${usd(r.coinsuranceBase)} still left`, minus(r.before - shown), 'mem');
+    if (rule !== 'copay') row(steps, 'Member pays coinsurance', `${pct}% of the ${usd(r.coinsuranceBase)} still left`, minus(r.before - shown), 'mem', 'coinsurance');
     if (r.limitCut) row(steps, 'Yearly limit reached', `The member had ${usd(v.limit)} to go, so the plan picks up the rest`, '+' + usd(r.limitCut), 'plan');
-    row(steps, 'Plan pays', '', usd(r.plan), 'sum plan');
+    row(steps, 'Plan pays', '', usd(r.plan), 'sum plan', 'plan');
 
     const codes = $('wp-codes');
     codes.replaceChildren();
-    const line = (what, code, c) => { const tr = el('tr'); tr.append(el('td', '', what), el('td', 'code', code), el('td', 'num', usd(c))); codes.append(tr); };
-    line('Above the allowed amount', out ? '45, group varies' : 'CO 45', above);
-    if (rule !== 'copay') line('Deductible', 'PR 1', r.share.deductible);
-    if (rule !== 'copay') line('Coinsurance', 'PR 2', r.share.coinsurance);
-    if (rule !== 'deductible') line('Copay', 'PR 3', r.share.copay);
-    line('Plan payment', 'Paid amount', r.plan);
+    const line = (what, code, c, part) => { if (!c && part !== 'plan') return; const tr = el('tr'); tr.dataset.part = part; tr.append(el('td', '', what), el('td', 'code', code), el('td', 'num', usd(c))); codes.append(tr); };
+    line('Above the allowed amount', out ? '45, group varies' : 'CO 45', above, 'above');
+    if (rule !== 'copay') line('Deductible', 'PR 1', r.share.deductible, 'deductible');
+    if (rule !== 'copay') line('Coinsurance', 'PR 2', r.share.coinsurance, 'coinsurance');
+    if (rule !== 'deductible') line('Copay', 'PR 3', r.share.copay, 'copay');
+    line('Plan payment', 'Paid amount', r.plan, 'plan');
     $('wp-codes-total').textContent = usd(above + r.member + r.plan);
+    $('wp-example').hidden = out;
+    $('wp-example-out').hidden = !out;
+    if (!out) showExcerpt(r);
   }
 
-  document.querySelectorAll('[data-example]').forEach((b) => b.addEventListener('click', () => load(b.dataset.example)));
+  function showExcerpt(r) {
+    const owed = [['deductible', 'deductible'], ['copay', 'copay'], ['coinsurance', 'coinsurance']].filter(([k]) => r.share[k]).map(([k, name]) => `${usd(r.share[k])} ${name}`);
+    const about = {
+      billed: ['CLP03', `the billed amount, ${usd(r.billed)}.`],
+      plan: ['CLP04', `what the plan paid, ${usd(r.plan)}.`],
+      member: ['CLP05', `what the member is responsible for, ${usd(r.member)}. It already includes the ${owed.join(' and the ')}, so don't add ${owed.length > 1 ? 'them' : 'it'} again.`],
+      above: ['CAS with CO 45', `the write-off, ${usd(r.writeOff)}.`],
+      deductible: ['CAS with PR 1', `the deductible, ${usd(r.share.deductible)}.`],
+      coinsurance: ['CAS with PR 2', `the coinsurance, ${usd(r.share.coinsurance)}${r.limitCut ? ', after the yearly limit' : ''}.`],
+      copay: ['CAS with PR 3', `the copay, ${usd(r.share.copay)}${r.limitCut ? ', after the yearly limit' : ''}.`],
+    };
+    const select = (part) => {
+      const lit = part === 'member' ? ['deductible', 'copay', 'coinsurance'] : [part];
+      document.querySelectorAll('#wp-steps [data-part], #wp-codes [data-part]').forEach((x) => x.classList.toggle('lit', lit.includes(x.dataset.part)));
+      box.querySelectorAll('button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.part === part)));
+      $('wp-x12-note').replaceChildren(...(part ? [el('b', '', about[part][0] + ': '), about[part][1]] : ['Select an amount to see what it means and highlight it in the table and the steps.']));
+    };
+    const box = $('wp-x12');
+    box.replaceChildren(...excerpt(r).map((seg) => {
+      const line = el('div');
+      seg.forEach((e, i) => {
+        if (i) line.append('*');
+        if (typeof e === 'string') { line.append(e); return; }
+        const b = el('button', '', e.text);
+        b.type = 'button'; b.dataset.part = e.part;
+        b.setAttribute('aria-label', `${e.text}, ${about[e.part][0]}`);
+        b.addEventListener('click', () => select(b.getAttribute('aria-pressed') === 'true' ? '' : e.part));
+        line.append(b);
+      });
+      line.append('~');
+      return line;
+    }));
+    select('');
+  }
+
+  document.querySelectorAll('[data-example]').forEach((b) => b.addEventListener('click', () => {
+    load(b.dataset.example);
+    if (b.closest('.wp-compare')) $('wp-result').scrollIntoView({ block: 'center' });
+  }));
   form.addEventListener('input', render);
   form.addEventListener('submit', (e) => e.preventDefault());
   $('wp-controls').disabled = false;

@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import '../public/js/who-pays-core.js';
-const { cents, split } = globalThis.WhoPays;
+const { cents, split, excerpt } = globalThis.WhoPays;
 const run = (o) => { const r = split({ copay: 0, deductibleLeft: 0, ...o }); assert.equal(r.plan + r.member + r.writeOff + r.balance, r.billed); assert.equal(r.share.deductible + r.share.copay + r.share.coinsurance, r.member); return [r.plan, r.member, r.writeOff, r.balance]; };
 
 test('reads amounts', () => {
@@ -17,4 +18,20 @@ test('deductible, copay, then coinsurance', () => assert.deepEqual(run({ billed:
 test('member never pays more than the allowed amount, and allowed never tops the bill', () => {
   assert.deepEqual(run({ billed: 5000, allowed: 2000, rule: 'copay', copay: 3000 }), [0, 2000, 3000, 0]);
   assert.deepEqual(run({ billed: 5000, allowed: 9000, rule: 'copay', copay: 1000 }), [4000, 1000, 0, 0]);
+});
+
+const mri = { billed: 185000, allowed: 61240, rule: 'deductible', coinsurance: 20 };
+test('the comparison on the page matches the math', () => {
+  const page = readFileSync('src/pages/free/who-pays-what.astro', 'utf8');
+  for (const [key, o] of [['mri', { deductibleLeft: 50000 }], ['met', {}], ['limit', { limitLeft: 5000 }]]) {
+    const r = split({ ...mri, ...o });
+    const [, member, plan] = page.match(new RegExp(`\\['${key}', '[^']+', ([\\d.]+), ([\\d.]+)\\]`));
+    assert.deepEqual([Math.round(member * 100), Math.round(plan * 100)], [r.member, r.plan], key);
+  }
+});
+const text = (r) => excerpt(r).map((s) => s.map((e) => e.text ?? e).join('*') + '~');
+test('835 excerpt matches the case file and leaves out zero adjustments', () => {
+  assert.deepEqual(text(split({ ...mri, deductibleLeft: 50000 })), ['CLP*CLAIM001*1*1850*89.92*522.48*12*ABC123~', 'CAS*CO*45*1237.60~', 'CAS*PR*1*500**2*22.48~']);
+  assert.deepEqual(text(split(mri)).slice(1), ['CAS*CO*45*1237.60~', 'CAS*PR*2*122.48~']);
+  assert.deepEqual(text(split({ billed: 10000, allowed: 10000, rule: 'copay' })), ['CLP*CLAIM001*1*100*100**12*ABC123~']);
 });
