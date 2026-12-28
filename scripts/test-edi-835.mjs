@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import '../public/js/edi-check-core.js';
 import '../public/js/edi-835-core.js';
 
-const { read, byCode, csv, xlsx } = globalThis.Edi835;
+const { read, locate, byCode, csv, xlsx } = globalThis.Edi835;
 const file = (body, set = '835') => [`ST*${set}*0001`, ...body, `SE*${body.length + 2}*0001`].join('~') + '~';
 const D = 10000; // money is kept in ten-thousandths of a dollar
 const paid = [
@@ -16,7 +16,8 @@ const paid = [
 test('a reversal, a corrected claim and a provider-level take-back', () => {
   const r = read(file(paid)), t = r.tables;
   assert.deepEqual([t.claims.length, t.lines.length, t.adjustments.length, t.payments.length, t.provider.length], [2, 2, 4, 1, 1]);
-  assert.deepEqual(r.off, { claims: 0, lines: 0, payments: 0 });
+  assert.equal(r.balanced, true);
+  assert.deepEqual(r.reversed, { count: 1, billed: -1850 * D });
   const c = t.claims[1], l = t.lines[1];
   assert.deepEqual([c.billed, c.CO, c.PR, c.paid, c.resp, c.payerClaim, c.patient, c.member, c.service], [1850 * D, 12376000, 5224800, 899200, 5224800, '0027', 'RIVERA, JANE', 'M1', '20270303']);
   assert.equal(t.claims[0].resp, null); // CLP05 left out is blank, not zero
@@ -32,7 +33,10 @@ test('claim-level adjustments count once, and lines do not leak into the next cl
 });
 test('amounts that do not add up are marked', () => {
   const r = read(file(['BPR*I*90*C', 'CLP*A*1*100*70', 'SVC*HC:G0463*100*70', 'CAS*CO*45*25']));
-  assert.deepEqual(r.off, { claims: 1, lines: 1, payments: 1 });
+  assert.equal(r.balanced, false);
+  assert.deepEqual(r.failed.map((x) => [x.table, x.edi, x.calculated / D, x.reported / D, x.difference / D]), [['payments', 2, 70, 90, 20], ['claims', 3, 75, 70, 5], ['lines', 4, 75, 70, 5]]);
+  // The page shows these in its table and hides the checker's own cards for them, so the two must agree.
+  assert.equal(r.issues.filter((x) => /does not balance$/.test(x.title)).length, r.failed.length);
   assert.match(csv('claims', r.tables.claims, false), /Off by 5\.00/);
 });
 test('only 835 transactions are read', () => {
@@ -49,7 +53,7 @@ test('.csv: names left out unless asked for, quotes and formulas made safe', () 
   const t = read(file(paid)).tables;
   assert.doesNotMatch(csv('claims', t.claims, false), /RIVERA|M1|Member/);
   assert.match(csv('claims', t.claims, true), /"RIVERA, JANE",M1/);
-  assert.match(csv('claims', [{ claim: '=1+1', billed: -D }], false), /\n'=1\+1,.*,-1\.00,/);
+  assert.match(csv('claims', [{ claim: '=1+1', billed: -D }], false), /\n,'=1\+1,.*,-1\.00,/);
 });
 test('.xlsx: names left out unless asked for, text escaped, leading zeros kept', () => {
   const t = read(file(paid)).tables, text = (who) => new TextDecoder().decode(xlsx(t, who));
@@ -59,4 +63,25 @@ test('.xlsx: names left out unless asked for, text escaped, leading zeros kept',
   assert.match(text(false), /t="inlineStr"><is><t xml:space="preserve">0027</);
   t.claims[0].claim = 'A<&\x01B';
   assert.match(text(false), /A&lt;&amp;B/);
+});
+test('every line and adjustment points to one claim row, even when a claim ID repeats', () => {
+  const t = read(file(paid)).tables;
+  assert.deepEqual(t.claims.map((x) => [x.row, x.claim]), [['C1', 'A1'], ['C2', 'A1']]);
+  assert.deepEqual(t.lines.map((x) => x.row), ['C1', 'C2']);
+  assert.deepEqual(t.adjustments.map((x) => x.row), ['C1', 'C2', 'C2', 'C2']);
+  for (const k of ['claims', 'lines', 'adjustments']) assert.match(csv(k, t[k], false), /^\uFEFFClaim row ID,/);
+});
+test('an amount that cannot be read is marked as not checked, not as zero', () => {
+  const r = read(file(['BPR*I*70*C', 'CLP*A*1*1OO*70', 'SVC*HC:G0463*100*70', 'CAS*CO*45*30']));
+  assert.deepEqual([r.failed.length, r.unread, r.balanced], [0, true, false]);
+  assert.deepEqual([r.tables.claims[0].off, r.tables.lines[0].off, r.tables.payments[0].off], [null, 0, 0]);
+  assert.match(csv('claims', r.tables.claims, false), /Not checked/);
+});
+test('a segment is found in the pasted text, wrapped or not', () => {
+  for (const nl of ['', '\n', '\r\n']) {
+    const text = file(paid).replaceAll('~', '~' + nl), r = read(text), at = locate(text, r.segments, 7);
+    assert.equal(text.slice(...at), 'CLP*A1*22*-1850*0**12*OLD');
+  }
+  const wrapped = file(paid).replace('CLP*A1*22', 'CLP*A\n1*22'), at = locate(wrapped, read(wrapped).segments, 7);
+  assert.equal(wrapped.slice(...at), 'CLP*A\n1*22*-1850*0**12*OLD');
 });
