@@ -1,0 +1,94 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { u } from '../../lib/url';
+import { SITE } from '../../config';
+
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: '835 to spreadsheet', url: new URL(u('/free/835-to-spreadsheet/'), Astro.site).href,
+  description: 'Turn a test 835 payment file into an Excel workbook with rows for claims, service lines, adjustment codes and payments. The file stays in your browser.',
+  featureList: ['Excel workbook with up to five tabs', 'One .csv file per tab', 'Checks that billed, adjusted and paid amounts add up'],
+  applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
+const samples = [['mixed', 'Four claims'], ['reversal', 'A claim reversed, then paid'], ['broken', 'Amounts that don\'t add up']];
+const tabs = [['claims', 'Claims'], ['lines', 'Service lines'], ['adjustments', 'Adjustments'], ['payments', 'Payments'], ['provider', 'Provider-level']];
+---
+<Base fiction privatePage title="835 to Spreadsheet Converter" description="Free 835 to Excel converter. Turn a test 835 payment file into rows of claims, service lines, payments and adjustment codes. Nothing leaves your browser."
+  crumbs={[{ name: 'Tools', path: '/tools/' }, { name: '835 to spreadsheet', path: '/free/835-to-spreadsheet/' }]} jsonLd={ld}>
+  <div class="page wide">
+    <div class="kicker">Free · no sign-up needed</div>
+    <h1>835 to spreadsheet</h1>
+    <p class="lede">Turn an 835 payment file into an Excel workbook, with a row for every claim, service line, adjustment and payment.</p>
+    <div class="notice warn" id="x8-rule"><b>Use test data only.</b> Don't paste real patient, member or claim data, even though this page keeps the file on your device.</div>
+
+    <div class="wp-examples" role="group" aria-label="Samples"><span>Try a sample:</span>{samples.map(([k, t]) => <button type="button" data-sample={k} aria-pressed="false">{t}</button>)}</div>
+    <form id="x8-form" class="edi-form x8-form" autocomplete="off" translate="no">
+      <fieldset id="x8-controls" disabled>
+        <legend class="sr-only">Your test 835 file</legend>
+        <label for="x8-in">Paste your test 835</label>
+        <textarea id="x8-in" rows="6" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" data-lt-active="false" aria-describedby="x8-rule" placeholder="ISA*00*          *00*          *ZZ*…"></textarea>
+        <div class="edi-actions">
+          <button type="submit" class="btn primary">Convert</button>
+          <label class="btn outline edi-open">Open a file<input id="x8-file" type="file" class="sr-only" /></label>
+          <button type="button" class="btn outline" id="x8-clear">Clear</button>
+        </div>
+      </fieldset>
+    </form>
+    <noscript><p class="notice">The converter needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
+
+    <p class="edi-status" id="x8-status" role="status" aria-live="polite"></p>
+    <div id="x8-prod" class="notice warn" hidden><b>This file is marked as production (ISA15 is P).</b> If it holds real patient data, press Clear now and use a test file.</div>
+    <div id="x8-out" class="x8-out" translate="no" hidden>
+      <ul class="edi-issues" id="x8-problems"></ul>
+      <dl class="x8-sum">
+        <div><dt>Billed</dt><dd id="x8-billed"></dd></div>
+        <div class="op" data-op="−"><dt>Adjustments</dt><dd id="x8-adj"></dd></div>
+        <div class="op" data-op="="><dt>Paid on claims</dt><dd id="x8-paid"></dd></div>
+        <div class="op" data-op="−"><dt>Provider-level</dt><dd id="x8-plb"></dd></div>
+        <div class="op total" data-op="="><dt>Payment amount</dt><dd id="x8-deposit"></dd><dd class="note" id="x8-deposit-note"></dd></div>
+      </dl>
+
+      <div class="x8-bar">
+        <h2 id="x8-tabs">Your spreadsheet</h2>
+        <div class="x8-get"><button type="button" class="btn primary" id="x8-xlsx">Download Excel file</button><button type="button" class="btn outline" id="x8-csv">This tab as .csv</button></div>
+      </div>
+      <div class="x8-opts"><label class="cmp-check"><input type="checkbox" id="x8-who" /><span>Include patient names and member IDs</span></label><span id="x8-saved" role="status"></span></div>
+      <div class="x8-tabs" role="tablist" aria-label="Spreadsheet tabs">{tabs.map(([k, t]) => <button type="button" role="tab" id={`x8-tab-${k}`} data-tab={k} aria-controls="x8-panel" aria-selected="false">{t} <span></span></button>)}</div>
+      <div id="x8-panel" class="x8-panel" role="tabpanel" tabindex="0">
+        <p id="x8-filter" class="x8-filter" hidden>Showing only <b id="x8-filter-name"></b> <button type="button" class="code-eg" id="x8-unfilter">Show all</button></p>
+        <div class="x8-scroll"><table id="x8-table"></table></div>
+      </div>
+      <div class="edi-pager" id="x8-pager" hidden><button type="button" class="btn outline" id="x8-prev">Previous</button><span id="x8-range"></span><button type="button" class="btn outline" id="x8-next">Next</button></div>
+
+      <section id="x8-codes-box">
+        <h2>Which codes took the most off</h2>
+        <p class="meta">Added up across the file. Select a code to see its rows.</p>
+        <ol class="x8-codes" id="x8-codes"></ol>
+        <p class="meta" id="x8-codes-more"></p>
+        <ul class="x8-key"><li class="g-CO"><b>CO</b> The provider can't bill the member for it</li><li class="g-PR"><b>PR</b> The member is responsible</li><li class="g-OA"><b>OA</b> Other, such as what another plan already paid</li><li class="g-PI"><b>PI</b> The payer lowered it, with no contract behind it</li></ul>
+      </section>
+    </div>
+
+    <h2>What goes in each tab</h2>
+    <StackTable head={['Tab', 'One row for each', 'Read from']} rows={[
+      ['Claims', 'Claim, with billed, adjusted and paid amounts', 'CLP, plus the CAS segments under it'],
+      ['Service lines', 'Service line, with its procedure code, amounts and remark codes', 'SVC, DTM, CAS, AMT and LQ'],
+      ['Adjustments', 'Adjustment code. A CAS segment with three codes becomes three rows', 'CAS'],
+      ['Payments', 'Payment, with its trace number, date, payer and payee', 'BPR, TRN and N1'],
+      ['Provider-level', 'Amount added or taken back outside any one claim', 'PLB'],
+    ]} />
+    <h2>What it leaves out</h2>
+    <ul>
+      <li><b>What the codes mean.</b> It shows status, reason and remark code numbers only. X12 keeps the <a href="https://x12.org/codes/claim-adjustment-reason-codes">official reason code list</a>.</li>
+      <li><b>Some segments.</b> Addresses, contacts, bank account numbers, inpatient details and extra reference numbers are not copied.</li>
+      <li><b>A full 5010 check.</b> It checks that the amounts add up. To check counts and control numbers line by line, use the <a href={u('/free/edi-file-checker/')}>EDI file checker</a>.</li>
+    </ul>
+    <h2>How your file stays private</h2>
+    <p>The file is read in your browser, and this page is blocked from sending data. The only copy it makes is the spreadsheet you choose to download. Leaving out names and member IDs does not make real data safe to use here, because claim numbers and dates can still identify a person. See the <a href={u('/privacy/')}>privacy policy</a>.</p>
+  </div>
+  <script is:inline src={u('/js/edi-check-core.js')} defer></script>
+  <script is:inline src={u('/js/edi-835-core.js')} defer></script>
+  <script is:inline src={u('/js/edi-835.js')} defer></script>
+</Base>
