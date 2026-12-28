@@ -3,12 +3,12 @@
 (function (root) {
   'use strict';
   const GROUPS = ['CO', 'PR', 'OA', 'PI'];
-  // Column kinds: t = text, m = money, n = number, d = date (YYYYMMDD in the file), c = balance check (0 = adds up, null = an amount could not be read).
+  // Column kinds: t = text, m = money, n = number, d = date (YYYYMMDD in the file), c = balance check (0 = right, null = an amount is missing or could not be read).
   const TABLES = {
     claims: { name: 'Claims', cols: [
       ['row', 'Claim row ID', 't'], ['claim', 'Claim ID', 't'], ['payerClaim', 'Payer claim no.', 't'], ['status', 'Status code', 't'],
       ['patient', 'Patient', 't', 'who'], ['member', 'Member ID', 't', 'who'], ['service', 'Service date', 'd'],
-      ['billed', 'Billed', 'm'], ['CO', 'CO', 'm'], ['PR', 'PR', 'm'], ['OA', 'OA', 'm'], ['PI', 'PI', 'm'], ['paid', 'Paid', 'm'], ['off', 'Adds up?', 'c'], ['resp', 'Patient share (CLP05)', 'm'], ['trace', 'Payment trace no.', 't']] },
+      ['billed', 'Billed', 'm'], ['CO', 'CO', 'm'], ['PR', 'PR', 'm'], ['OA', 'OA', 'm'], ['PI', 'PI', 'm'], ['paid', 'Paid', 'm'], ['off', 'Adds up?', 'c'], ['resp', 'Patient share (CLP05)', 'm'], ['share', 'Patient share matches PR?', 'c'], ['trace', 'Payment trace no.', 't']] },
     lines: { name: 'Service lines', cols: [
       ['row', 'Claim row ID', 't'], ['claim', 'Claim ID', 't'], ['line', 'Line', 'n'], ['code', 'Procedure code', 't'], ['mods', 'Modifiers', 't'], ['rev', 'Revenue code', 't'], ['units', 'Units paid', 'n'], ['service', 'Service date', 'd'],
       ['billed', 'Billed', 'm'], ['allowed', 'Allowed', 'm'], ['CO', 'CO', 'm'], ['PR', 'PR', 'm'], ['OA', 'OA', 'm'], ['PI', 'PI', 'm'], ['paid', 'Paid', 'm'], ['remarks', 'Remark codes', 't'], ['off', 'Adds up?', 'c']] },
@@ -27,21 +27,31 @@
     const out = { empty: r.empty, notEdi: r.notEdi, production: r.production, issues: r.issues, tables: t, segments: r.segments, other: 0, totals: { billed: 0, adjusted: 0, paid: 0, provider: 0, deposit: 0 } };
     if (r.empty || r.notEdi) return out;
     let pay = null, claim = null, line = null, on = false, nm = '';
-    // An amount that cannot be read counts as 0, and the rows that depend on it are marked as not checked.
-    const amt = (s, i, ...rows) => { const v = money(s.els[i] || ''); if (v === null) rows.forEach((x) => { if (x) x.unread = true; }); return v === null ? 0 : v; };
+    // An amount that is missing or cannot be read stays blank (null), and the rows that depend on it are marked as not checked.
+    const amt = (s, i, ...rows) => { const v = money(s.els[i] || ''); if (v === null) rows.forEach((x) => { if (x) x.unread = true; }); return v; };
     const groups = () => ({ CO: 0, PR: 0, OA: 0, PI: 0, adj: 0 });
     const gap = (x, v) => (x.unread ? null : v);
+    // A sum with an unreadable amount in it is left blank too, so a partial total never looks complete.
+    const lose = (x, k) => { if (x) (x.lost = x.lost || []).push(k); };
+    const blank = (x) => { (x.lost || []).forEach((k) => { x[k] = null; }); };
     const closeClaim = () => {
       if (claim) {
         claim.off = gap(claim, claim.billed - claim.adj - claim.paid);
+        // CLP05 should equal the PR adjustments of the claim and its lines. X12 RFI 2548 makes reversals the exception.
+        claim.share = claim.status === '22' ? 'Reversal' : claim.lost || claim.respUnread ? null : claim.resp - claim.PR;
+        blank(claim);
         if (!claim.service) claim.service = claim.first || '';
       }
       claim = line = null;
     };
-    const closeLine = () => { if (line) line.off = gap(line, line.billed - line.adj - line.paid); line = null; };
+    const closeLine = () => { if (line) { line.off = gap(line, line.billed - line.adj - line.paid); blank(line); } line = null; };
     const closePay = () => {
       closeLine(); closeClaim();
-      if (pay) { pay.off = gap(pay, pay.claimsPaid - pay.provider - pay.paid); out.totals.deposit += pay.paid; }
+      if (pay) {
+        if (!pay.bpr) pay.unread = true;
+        pay.off = gap(pay, pay.claimsPaid - pay.provider - pay.paid); out.totals.deposit += pay.paid;
+        blank(pay);
+      }
       pay = null;
     };
     r.segments.forEach((s, i) => {
@@ -50,14 +60,14 @@
         closePay();
         on = e(1) === '835';
         if (!on) { out.other++; return; }
-        pay = { trace: '', date: '', method: '', payer: '', payee: '', npi: '', count: 0, claimsPaid: 0, provider: 0, paid: 0, edi: i + 1 };
+        pay = { trace: '', date: '', method: '', payer: '', payee: '', npi: '', count: 0, claimsPaid: 0, provider: 0, paid: null, bpr: false, edi: i + 1 };
         t.payments.push(pay);
         return;
       }
       if (s.id === 'SE' || s.id === 'GE' || s.id === 'IEA') { closePay(); on = false; return; }
       if (!on || !pay) return;
       switch (s.id) {
-        case 'BPR': pay.paid = amt(s, 2, pay); pay.edi = i + 1; pay.method = e(4); pay.date = e(16); break;
+        case 'BPR': pay.bpr = true; pay.paid = amt(s, 2, pay); pay.edi = i + 1; pay.method = e(4); pay.date = e(16); break;
         case 'TRN': if (!pay.trace) pay.trace = e(2); break;
         case 'N1':
           if (claim) break;
@@ -67,8 +77,10 @@
         case 'LX': closeLine(); closeClaim(); break;
         case 'CLP':
           closeLine(); closeClaim();
-          claim = Object.assign({ row: 'C' + (t.claims.length + 1), edi: i + 1, trace: pay.trace, claim: e(1), status: e(2), resp: e(5) ? amt(s, 5) : null, payerClaim: e(7), patient: '', member: '', service: '', count: 0 }, groups());
+          claim = Object.assign({ row: 'C' + (t.claims.length + 1), edi: i + 1, trace: pay.trace, claim: e(1), status: e(2), resp: null, payerClaim: e(7), patient: '', member: '', service: '', count: 0 }, groups());
           claim.billed = amt(s, 3, claim); claim.paid = amt(s, 4, claim, pay);
+          if (claim.paid === null) lose(pay, 'claimsPaid');
+          if (e(5)) { claim.resp = amt(s, 5); claim.respUnread = claim.resp === null; }
           t.claims.push(claim);
           pay.count++; pay.claimsPaid += claim.paid; out.totals.billed += claim.billed; out.totals.paid += claim.paid;
           break;
@@ -97,7 +109,7 @@
             if (!e(k) && !e(k + 1)) continue;
             const v = amt(s, k + 1, claim, line), g = e(1);
             out.totals.adjusted += v;
-            [claim, line].forEach((x) => { if (x) { x.adj += v; if (GROUPS.includes(g)) x[g] += v; } });
+            [claim, line].forEach((x) => { if (x) { x.adj += v; if (GROUPS.includes(g)) x[g] += v; if (v === null) lose(x, g); } });
             t.adjustments.push({ row: claim.row, claim: claim.claim, level: line ? 'Line' : 'Claim', line: line ? line.line : '', code: line ? line.code : '', group: g, reason: e(k), amount: v, qty: e(k + 2), edi: i + 1 });
           }
           break;
@@ -108,6 +120,7 @@
             const c = comp(k), v = amt(s, k + 1, pay);
             out.totals.provider += v;
             pay.provider += v;
+            if (v === null) lose(pay, 'provider');
             t.provider.push({ trace: pay.trace, npi: e(1), year: e(2), reason: c[0], ref: c.slice(1).join(':'), amount: v });
           }
       }
@@ -116,8 +129,12 @@
     // Every check that failed: what the file reports, and what its other amounts work out to.
     out.failed = [['payments', 'Payment', 'BPR02'], ['claims', 'Claim', 'CLP04'], ['lines', 'Service line', 'SVC03']].flatMap(([table, name, element]) =>
       t[table].map((x, index) => ({ table, index, name, element, claim: x.claim, line: x.line, edi: x.edi, calculated: x.paid + x.off, reported: x.paid, difference: Math.abs(x.off), off: x.off })).filter((x) => x.off));
-    out.unread = [t.payments, t.claims, t.lines].some((rows) => rows.some((x) => x.unread));
-    out.balanced = !out.failed.length && !out.unread;
+    // The payment can balance while a patient share is wrong, so these do not count against `balanced`.
+    const shares = t.claims.map((x, index) => ({ table: 'claims', index, name: 'Patient share on claim', element: 'CLP05', claim: x.claim, edi: x.edi, calculated: x.PR, reported: x.resp || 0, difference: Math.abs(x.share), off: x.share })).filter((x) => typeof x.off === 'number' && x.off);
+    out.unread = [t.payments, t.claims, t.lines].some((rows) => rows.some((x) => x.unread)) || t.claims.some((x) => x.share === null);
+    out.balanced = !out.failed.length && ![t.payments, t.claims, t.lines].some((rows) => rows.some((x) => x.unread));
+    out.failed.push(...shares);
+    out.nothing = !t.claims.length && !t.provider.length && !t.payments.some((x) => x.bpr);
     const taken = t.claims.filter((x) => x.billed < 0);
     out.reversed = { count: taken.length, billed: taken.reduce((a, x) => a + x.billed, 0) };
     return out;
@@ -162,7 +179,7 @@
     if (v === null || v === undefined || v === '') return '';
     if (kind === 'm') return root.EdiCheck.cash(v);
     if (kind === 'd') return isoDate(v) || v;
-    if (kind === 'c') return v ? 'Off by ' + root.EdiCheck.cash(Math.abs(v)) : 'Yes';
+    if (kind === 'c') return typeof v === 'string' ? v : v ? 'Off by ' + root.EdiCheck.cash(Math.abs(v)) : 'Yes';
     return String(v);
   }
   // A leading = + - @ would run as a formula when a .csv opens, so those text cells get an apostrophe in front.
@@ -203,7 +220,7 @@
       if (kind === 'm') return `<c r="${ref}" s="2"><v>${v / 10000}</v></c>`;
       if (kind === 'n' && /^-?\d+(\.\d+)?$/.test(s)) return `<c r="${ref}"><v>${s}</v></c>`;
       if (kind === 'd' && isoDate(v)) return `<c r="${ref}" s="3"><v>${Date.parse(isoDate(v)) / 86400000 + 25569}</v></c>`;
-      return `<c r="${ref}" s="${kind === 'c' && v !== 0 ? 5 : 4}" t="inlineStr"><is><t xml:space="preserve">${esc(s)}</t></is></c>`;
+      return `<c r="${ref}" s="${kind === 'c' && v !== 0 && typeof v !== 'string' ? 5 : 4}" t="inlineStr"><is><t xml:space="preserve">${esc(s)}</t></is></c>`;
     };
     const wide = cols.map((c) => Math.min(40, 3 + rows.slice(0, 500).reduce((a, r) => Math.max(a, show(r[c[0]], c[2]).length), c[1].length)));
     const last = letter(cols.length - 1);
@@ -222,7 +239,7 @@
       ['_rels/.rels', X + `<Relationships xmlns="${NS}package/2006/relationships"><Relationship Id="rId1" Type="${R}/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
       ['xl/workbook.xml', X + `<workbook xmlns="${M}" xmlns:r="${R}"><sheets>${keys.map((k, i) => `<sheet name="${TABLES[k].name}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets></workbook>`],
       ['xl/_rels/workbook.xml.rels', X + `<Relationships xmlns="${NS}package/2006/relationships">${keys.map((k, i) => `<Relationship Id="rId${i + 1}" Type="${R}/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${keys.length + 1}" Type="${R}/styles" Target="styles.xml"/></Relationships>`],
-      ['xl/styles.xml', X + `<styleSheet xmlns="${M}"><numFmts count="1"><numFmt numFmtId="164" formatCode="yyyy\\-mm\\-dd"/></numFmts><fonts count="3"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FF9B2C2C"/><name val="Calibri"/></font></fonts><fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF0C1B2A"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFF9EEEE"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="6">${xf(0, 0, 0)}${xf(0, 1, 2)}${xf(4, 0, 0)}${xf(164, 0, 0)}${xf(49, 0, 0)}${xf(0, 2, 3)}</cellXfs></styleSheet>`],
+      ['xl/styles.xml', X + `<styleSheet xmlns="${M}"><numFmts count="1"><numFmt numFmtId="164" formatCode="yyyy\\-mm\\-dd"/></numFmts><fonts count="3"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FFFFFFFF"/><name val="Calibri"/></font><font><b/><sz val="11"/><color rgb="FF9B2C2C"/><name val="Calibri"/></font></fonts><fills count="4"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill><fill><patternFill patternType="solid"><fgColor rgb="FF0C1B2A"/></patternFill></fill><fill><patternFill patternType="solid"><fgColor rgb="FFF9EEEE"/></patternFill></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="6">${xf(0, 0, 0)}${xf(0, 1, 2)}${xf(4, 0, 0)}${xf(164, 0, 0)}${xf(49, 0, 0)}${xf(0, 2, 3)}</cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`],
     ].concat(keys.map((k, i) => [`xl/worksheets/sheet${i + 1}.xml`, sheet(columns(k, who), tables[k])])));
   }
 

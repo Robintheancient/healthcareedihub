@@ -13,6 +13,8 @@
   const usd = (v) => (v < 0 ? '−$' : '$') + C.cash(Math.abs(v)).replace(/\B(?=(\d{3})+\.)/g, ',');
   const say = (text, cls) => { status.textContent = text; status.className = 'edi-status' + (cls ? ' ' + cls : ''); };
   const mark = (k) => document.querySelectorAll('[data-sample]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sample === k)));
+  // Names and member IDs are a fresh choice for every file.
+  const fresh = () => { who.checked = false; };
   function wipe() { data = null; only = null; page = 0; marked = -1; out.hidden = true; $('x8-prod').hidden = true; ['x8-table', 'x8-codes', 'x8-problems', 'x8-failed'].forEach((i) => { $(i).textContent = ''; }); $('x8-saved').textContent = ''; }
 
   const rows = () => tab === 'adjustments' && only ? data.tables.adjustments.filter((a) => a.group + '-' + a.reason === only) : data.tables[tab];
@@ -25,10 +27,10 @@
     const head = node('thead'), body = node('tbody');
     head.appendChild(tr);
     part.forEach((r, i) => {
-      const row = node('tr', (r.off || r.off === null ? 'is-off' : '') + (from + i === marked ? ' is-marked' : ''));
+      const row = node('tr', ([r.off, r.share].some((v) => v === null || (typeof v === 'number' && v !== 0)) ? 'is-off' : '') + (from + i === marked ? ' is-marked' : ''));
       if (from + i === marked) row.tabIndex = -1;
       cols.forEach((c) => {
-        const v = r[c[0]], text = E.show(v, c[2]), td = node('td', 'k-' + c[2] + (c[2] === 'm' && v === 0 ? ' zero' : ''));
+        const v = r[c[0]], text = E.show(v, c[2]), td = node('td', 'k-' + c[2] + (c[2] === 'm' && v === 0 ? ' zero' : '') + (c[2] === 'c' && (v === null || (typeof v === 'number' && v !== 0)) ? ' is-bad' : ''));
         if (c[0] === 'group') td.appendChild(node('span', 'x8-chip g-' + v, text)); else td.textContent = text;
         row.appendChild(td);
       });
@@ -121,9 +123,10 @@
       cell('Spreadsheet', b);
       $('x8-failed').appendChild(tr);
     });
-    const both = r.failed.some((x) => x.table === 'lines') && r.failed.some((x) => x.table === 'claims');
+    const both = r.failed.some((x) => x.table === 'lines') && r.failed.some((x) => x.element === 'CLP04');
     $('x8-compare-note').textContent = (r.failed.length > few.length ? `The first ${few.length} of ${r.failed.length} are listed. The rest are marked in red in the spreadsheet. ` : '')
-      + (both ? 'A service line that is off usually makes its claim off too, so don\'t add the differences together.' : '');
+      + (both ? 'A service line that is off usually makes its claim off too, so don\'t add the differences together. ' : '')
+      + (r.failed.some((x) => x.element === 'CLP05') ? 'For a patient share (CLP05), Calculated is the total of the PR adjustments. The payment can add up even when this is off.' : '');
     $('x8-unread').hidden = !r.unread;
   }
 
@@ -132,17 +135,19 @@
     const r = E.read(text), t = r.tables;
     if (r.empty) return say('Paste a file or open one first.', 'is-warn');
     if (r.notEdi) return say('This does not look like an X12 file. It should start with ISA, or with GS or ST if you only have part of one.', 'is-bad');
+    if (t.payments.length && r.nothing) return say('There is nothing to put in a spreadsheet. This 835 has no payment amount (BPR), no claims (CLP) and no provider-level adjustments (PLB).', 'is-warn');
     if (!t.payments.length) return say('There is no 835 in this file. This tool reads only 835 payment files.', 'is-bad');
     data = r; tab = t.claims.length ? 'claims' : 'payments';
     $('x8-prod').hidden = !r.production;
     // Amounts that do not balance go in the comparison table. The other problems are listed as cards.
-    const bad = r.issues.filter((x) => x.sev === 'error' && !/does not balance$/.test(x.title)), failed = bad.length + r.failed.length;
+    const wrong = r.issues.filter((x) => x.sev === 'error' && !/does not balance$/.test(x.title)), failed = wrong.length + r.failed.length;
+    const bad = wrong.concat(r.issues.filter((x) => x.sev === 'warn' && /was not checked$|too large to check$/.test(x.title)));
     const made = `${C.plural(t.claims.length, 'claim')} and ${C.plural(t.lines.length, 'service line')} read.`;
-    say(made + (failed ? ` ${C.plural(failed, 'problem')} found, listed below.` : ' The dollar amounts add up.') + (r.other ? ` ${C.plural(r.other, 'other transaction')} skipped.` : ''), failed ? 'is-bad' : 'is-ok');
+    say(made + (failed ? ` ${C.plural(failed, 'problem')} found, listed below.` : r.unread ? ' Some amounts could not be checked.' : ' The dollar amounts add up.') + (r.other ? ` ${C.plural(r.other, 'other transaction')} skipped.` : ''), failed ? 'is-bad' : r.unread ? 'is-warn' : 'is-ok');
     bad.slice(0, 5).forEach((x) => { const li = node('li'); li.append(node('b', '', x.title + ' '), x.line ? sourceLink(x.line) : '', node('p', '', x.detail)); $('x8-problems').appendChild(li); });
     if (bad.length > 5) $('x8-problems').appendChild(node('li', '', `And ${bad.length - 5} more. The EDI file checker lists them all.`));
-    $('x8-flag').hidden = !failed;
-    $('x8-flag').textContent = C.plural(failed, 'check') + ' failed';
+    $('x8-flag').hidden = !failed && !r.unread;
+    $('x8-flag').textContent = failed ? C.plural(failed, 'check') + ' failed' : 'Not fully checked';
     $('x8-xlsx').textContent = `Download all ${C.plural(Object.values(t).filter((x) => x.length).length, 'sheet')} (.xlsx)`;
     out.hidden = false;
     drawSummary(); drawCodes(); drawTable();
@@ -162,7 +167,7 @@
   function openFile(f) {
     if (!f) return;
     const mine = ++run;
-    box.value = ''; mark(''); wipe();
+    box.value = ''; mark(''); fresh(); wipe();
     if (f.size > MAX_FILE) { file.value = ''; return say('That file is over 25 MB, which is too large for this page.', 'is-bad'); }
     say('Reading the file on your device…');
     const reader = new FileReader();
@@ -200,13 +205,13 @@
       'PLB*1234567836*20271231*WO:CIC2702100044*25']);
   }
   const SAMPLES = { mixed: () => mixed(false), reversal, broken: () => mixed(true) };
-  function sample(k) { run++; mark(k); box.value = SAMPLES[k](); box.scrollTop = 0; convert(box.value); }
+  function sample(k) { run++; fresh(); mark(k); box.value = SAMPLES[k](); box.scrollTop = 0; convert(box.value); }
 
   form.addEventListener('submit', (e) => { e.preventDefault(); run++; convert(box.value); });
-  box.addEventListener('input', () => { run++; mark(''); if (data) wipe(); say(''); });
+  box.addEventListener('input', () => { run++; mark(''); fresh(); if (data) wipe(); say(''); });
   file.addEventListener('change', () => openFile(file.files[0]));
   who.addEventListener('change', () => { if (data) { $('x8-saved').textContent = ''; drawTable(); } });
-  $('x8-clear').addEventListener('click', () => { run++; box.value = ''; file.value = ''; mark(''); wipe(); say('Cleared.'); box.focus(); });
+  $('x8-clear').addEventListener('click', () => { run++; box.value = ''; file.value = ''; mark(''); fresh(); wipe(); say('Cleared.'); box.focus(); });
   $('x8-flag').addEventListener('click', () => status.scrollIntoView({ block: 'start' }));
   $('x8-prev').addEventListener('click', () => { page--; drawTable(); });
   $('x8-next').addEventListener('click', () => { page++; drawTable(); });
@@ -228,6 +233,6 @@
   window.addEventListener('drop', (e) => { const t = e.dataTransfer; if (t && t.files && t.files.length) { e.preventDefault(); openFile(t.files[0]); } else if (e.target !== box) e.preventDefault(); });
   $('x8-controls').disabled = false;
   // Opens on a sample, and never brings back a visitor's own text.
-  window.addEventListener('pagehide', () => { run++; box.value = ''; wipe(); });
-  window.addEventListener('pageshow', () => { file.value = ''; who.checked = false; sample('mixed'); });
+  window.addEventListener('pagehide', () => { run++; box.value = ''; fresh(); wipe(); });
+  window.addEventListener('pageshow', () => { file.value = ''; sample('mixed'); });
 })();

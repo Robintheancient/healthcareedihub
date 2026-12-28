@@ -85,3 +85,30 @@ test('a segment is found in the pasted text, wrapped or not', () => {
   const wrapped = file(paid).replace('CLP*A1*22', 'CLP*A\n1*22'), at = locate(wrapped, read(wrapped).segments, 7);
   assert.equal(wrapped.slice(...at), 'CLP*A\n1*22*-1850*0**12*OLD');
 });
+const claim = (...segs) => read(file(['BPR*I*70*C', ...segs]));
+test('patient share (CLP05) is checked against PR adjustments, apart from the payment math', () => {
+  const at = { claim: ['CAS*CO*45*20', 'CAS*PR*1*10'], line: ['SVC*HC:G0463*100*70', 'CAS*CO*45*20', 'CAS*PR*1*10'], both: ['CAS*PR*1*4', 'SVC*HC:G0463*96*70', 'CAS*CO*45*20', 'CAS*PR*2*6'] };
+  for (const [name, cas] of Object.entries(at)) {
+    const good = claim('CLP*A*1*100*70*10', ...cas), bad = claim('CLP*A*1*100*70*20', ...cas), none = claim('CLP*A*1*100*70', ...cas);
+    assert.deepEqual([good.tables.claims[0].share, good.failed.length, good.balanced], [0, 0, true], name);
+    assert.deepEqual([bad.tables.claims[0].off, bad.tables.claims[0].share, bad.balanced], [0, 10 * D, true], name);
+    assert.deepEqual(bad.failed.map((x) => [x.element, x.calculated / D, x.reported / D]), [['CLP05', 10, 20]], name);
+    assert.equal(none.failed.length, 1, name);
+    assert.equal(bad.issues.filter((x) => /^Patient responsibility/.test(x.title)).length, 1, name); // agrees with the file checker
+  }
+  assert.equal(read(file(paid)).tables.claims[0].share, 'Reversal');
+});
+test('no payment amount is blank and not checked, and a true zero is kept', () => {
+  const none = read(file(['CLP*A*1*70*70*0'])), zero = read(file(['BPR*H*0*C', 'CLP*A*4*10*0', 'CAS*CO*29*10'])), empty = read(file([]));
+  assert.deepEqual([none.tables.payments[0].paid, none.tables.payments[0].off, none.unread, none.balanced, none.nothing], [null, null, true, false, false]);
+  assert.deepEqual([zero.tables.payments[0].paid, zero.tables.payments[0].off, zero.balanced], [0, 0, true]);
+  assert.deepEqual([empty.nothing, empty.balanced], [true, false]);
+});
+test('amounts that cannot be read stay blank, and so do the sums that need them', () => {
+  const t = read(file(['BPR*I*7O*C', 'CLP*A*1*100*7O*1O', 'CAS*CO*45*3O', 'PLB*1*20261231*WO*X'])).tables, c = t.claims[0], p = t.payments[0];
+  assert.deepEqual([c.billed, c.paid, c.CO, c.PR, c.resp, c.off, c.share], [100 * D, null, null, 0, null, null, null]);
+  assert.deepEqual([p.paid, p.claimsPaid, p.provider, p.off, t.adjustments[0].amount], [null, null, null, null, null]);
+});
+test('.xlsx has a default style, which some spreadsheet readers ask for', () => {
+  assert.match(new TextDecoder().decode(xlsx(read(file(paid)).tables, false)), /<cellStyle name="Normal" xfId="0" builtinId="0"\/>/);
+});

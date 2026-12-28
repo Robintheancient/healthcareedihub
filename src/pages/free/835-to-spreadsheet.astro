@@ -59,7 +59,7 @@ const tabs = [['claims', 'Claims'], ['lines', 'Service lines'], ['adjustments', 
         </table></div>
         <p class="meta" id="x8-compare-note"></p>
       </div>
-      <p class="x8-note" id="x8-unread" hidden>Some amounts could not be read, so the totals are left out. The rows that depend on them say "Not checked".</p>
+      <p class="x8-note" id="x8-unread" hidden>Some amounts are missing or could not be read. They are left blank in the spreadsheet, and the rows that depend on them say "Not checked".</p>
 
       <div class="x8-bar">
         <h2 id="x8-tabs">Your spreadsheet</h2>
@@ -91,6 +91,7 @@ const tabs = [['claims', 'Claims'], ['lines', 'Service lines'], ['adjustments', 
       ['Provider-level', 'Amount added or taken back outside any one claim', 'PLB'],
     ]} />
     <p><b>Claim row ID</b> (C1, C2 and so on) is added by this tool. It ties each service line and adjustment to one claim row, even when a reversal and its replacement share a claim ID or you sort the sheet.</p>
+    <p><b>Adds up?</b> compares billed, adjusted and paid amounts only. <b>Patient share matches PR?</b> is a separate check on the Claims tab. It compares CLP05 with the claim's PR adjustments, at claim and line level together. X12 <a href="https://x12.org/resources/requests-for-interpretation/rfi-2548-clp05-has-different-value-sum-pr-cas-segments">expects the two to match</a>, except on reversals.</p>
     <h2>What it leaves out</h2>
     <ul>
       <li><b>What the codes mean.</b> It shows status, reason and remark code numbers only. X12 keeps the <a href="https://x12.org/codes/claim-adjustment-reason-codes">official reason code list</a>.</li>
