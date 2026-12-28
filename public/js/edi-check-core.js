@@ -286,5 +286,5 @@
     return out;
   }
 
-  root.EdiCheck = { check: check, show: show, plural: plural };
+  root.EdiCheck = { check: check, show: show, plural: plural, money: money, cash: cash };
 })(typeof globalThis !== 'undefined' ? globalThis : window);
