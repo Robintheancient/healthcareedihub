@@ -31,7 +31,7 @@
     });
   }
 
-  // Two claims or members with different IDs are never mixed, as long as at least one of them is in both files.
+  // Two claims, members or subscriber blocks with different IDs are never mixed, as long as at least one of them is in both files.
   function clash(a, b) { return a.rec !== b.rec && a.rec !== '' && b.rec !== '' && (a.both || b.both); }
 
   // How well two segments pair up. 0 means they must not be paired.
@@ -91,11 +91,13 @@
     for (i = found.length - 1; i >= 0; i--) pairs.push(found[i]);
   }
 
+  // A claim or member is recognized by its ID, even when the rest of the segment changed.
+  function mark(s) { return s.rec && (s.id === 'CLM' || s.id === 'CLP' || s.id === 'INS') ? '#' + s.rec : s.key; }
   // Segments that appear exactly once in each part, kept in the longest run that is in order in both.
   function anchors(A, a0, a1, B, b0, b1) {
     var seen = new Map(), i, e;
-    for (i = a0; i < a1; i++) if (!NO_ANCHOR[A[i].id]) { e = seen.get(A[i].key); if (e) e.n = 9; else seen.set(A[i].key, { n: 1, a: i, b: -1 }); }
-    for (i = b0; i < b1; i++) { e = seen.get(B[i].key); if (e) { if (e.b >= 0) e.n = 9; e.b = i; } }
+    for (i = a0; i < a1; i++) if (!NO_ANCHOR[A[i].id]) { e = seen.get(mark(A[i])); if (e) e.n = 9; else seen.set(mark(A[i]), { n: 1, a: i, b: -1 }); }
+    for (i = b0; i < b1; i++) { e = seen.get(mark(B[i])); if (e) { if (e.b >= 0) e.n = 9; e.b = i; } }
     var list = [], tails = [], prev = [];
     seen.forEach(function (x) { if (x.n === 1 && x.b >= 0 && !clash(A[x.a], B[x.b])) list.push(x); });
     list.forEach(function (x, k) {
@@ -140,7 +142,8 @@
     for (var i = 1; i < n; i++) {
       var x = a.vals[i] || '', y = b.vals[i] || '', at = a.id + two(i);
       if (x === y) continue;
-      var skip = run.indexOf(i) >= 0;
+      // A value that is there in one file and empty in the other is never just a new run.
+      var skip = run.indexOf(i) >= 0 && !!x.trim() && !!y.trim();
       if (a.id !== 'ISA' && (x + y).indexOf('\x1d') >= 0 && (x + y).indexOf('\x1e') < 0) {
         var p = x.split('\x1d'), q = y.split('\x1d');
         for (var k = 0; k < Math.max(p.length, q.length); k++) if ((p[k] || '') !== (q[k] || '')) out.push({ i: i, at: at + '-' + (k + 1), a: p[k] || '', b: q[k] || '', skip: skip });
@@ -149,42 +152,66 @@
     return out;
   }
 
-  // Names the claim or member each segment belongs to, so a difference can be found again.
+  // Finds the claim, member or subscriber block each segment belongs to, and its ST.
+  // A block that several claims share (from HL to the first CLM) is a record of its own, so losing one claim leaves it alone.
   function places(segs) {
-    var st = '', rec = '';
-    function ahead(i, id, stop, qual) {
-      for (var k = i + 1; k < segs.length && segs[k].id !== stop && segs[k].id !== 'SE'; k++) {
-        if (segs[k].id === id && (!qual || segs[k].els[1] === qual)) return segs[k].els[qual ? 2 : 1] || '';
-      }
-      return '';
-    }
-    return segs.map(function (s, i) {
-      var v;
-      if (s.id === 'ST') { st = (s.els[1] || '?') + ' transaction ' + (s.els[2] || ''); rec = ''; }
-      else if (s.id === 'HL') { v = ahead(i, 'CLM', 'HL'); rec = v && 'Claim ' + v; }
-      else if (s.id === 'CLM' || s.id === 'CLP') rec = 'Claim ' + (s.els[1] || '');
-      else if (s.id === 'INS') { v = ahead(i, 'REF', 'INS', '0F'); rec = v ? 'Member ' + v : ''; }
-      else if (s.id === 'SE' || s.id === 'PLB') rec = '';
-      else if (s.id === 'ISA' || s.id === 'IEA' || s.id === 'GS' || s.id === 'GE') { st = ''; rec = ''; }
-      return { rec: rec, text: st ? (rec ? rec + ' · ' : '') + st : 'File envelope' };
+    var none = { key: '', label: '' }, rec = none, st = -1, members = {};
+    function until(i, stop, take) { for (var k = i + 1; k < segs.length && segs[k].id !== stop && segs[k].id !== 'SE'; k++) take(segs[k]); }
+    var list = segs.map(function (s, i) {
+      if (s.id === 'ST') { st = i; rec = none; }
+      else if (s.id === 'HL') {
+        var claims = [];
+        until(i, 'HL', function (x) { if (x.id === 'CLM' && x.els[1]) claims.push(x.els[1]); });
+        var who = s.els[3] === '22' ? 'Subscriber' : 'Patient';
+        rec = claims.length ? { key: '', claims: claims, who: who, label: who + ' of claim ' + claims[0] + (claims.length > 1 ? ' and ' + (claims.length - 1) + ' more' : '') } : none;
+      } else if (s.id === 'CLM' || s.id === 'CLP') {
+        var no = s.els[1] || '';
+        rec = { key: no && 'C' + no, claim: no, label: ('Claim ' + no).trim() };
+      } else if (s.id === 'INS') {
+        var id = '', person = '';
+        until(i, 'INS', function (x) {
+          if (!id && x.id === 'REF' && x.els[1] === '0F') id = x.els[2] || '';
+          if (!person && x.id === 'NM1' && (x.els[1] === 'IL' || x.els[1] === '74')) person = x.els.slice(3, 6).join('\x1f') || ' ';
+        });
+        rec = id ? { key: '', member: id, person: person, line: i + 1, label: 'Member ' + id } : none;
+        if (id) { var same = members['$' + id] = members['$' + id] || []; same.push(rec); rec.nth = same.length; rec.same = same; }
+      } else if (s.id === 'SE' || s.id === 'PLB') rec = none;
+      else if (s.id === 'ISA' || s.id === 'IEA' || s.id === 'GS' || s.id === 'GE') { st = -1; rec = none; }
+      return { rec: rec, st: st };
     });
+    return { list: list, members: members };
+  }
+
+  // Gives both files' records matching keys, and says which of them are in both files.
+  function link(A, pa, B, pb) {
+    var up = new Map();
+    function top(x) { while (up.has(x) && up.get(x) !== x) x = up.get(x); return x; }
+    function each(p, fn) { var last = null; p.list.forEach(function (x) { if (x.rec !== last) { last = x.rec; fn(last); } }); }
+    [pa, pb].forEach(function (p) { each(p, function (r) { if (r.claims) r.claims.forEach(function (c) { var x = top(c), y = top(r.claims[0]); if (x !== y) up.set(x, y); }); }); });
+    // Family members can share one member ID. Then the name tells them apart.
+    function shared(id) { return [pa, pb].some(function (p) { return (p.members['$' + id] || []).length > 1; }); }
+    var keys = [pa, pb].map(function (p) {
+      var set = new Set();
+      each(p, function (r) {
+        if (r.claims) r.key = 'H' + top(r.claims[0]);
+        else if (r.member) { r.family = shared(r.member); r.key = 'M' + r.member + (r.family ? '\x1f' + r.person : ''); }
+        set.add(r.key);
+      });
+      return set;
+    });
+    [[A, pa, keys[1]], [B, pb, keys[0]]].forEach(function (x) { x[0].forEach(function (s, i) { s.rec = x[1].list[i].rec.key; s.both = x[2].has(s.rec); }); });
   }
 
   function compare(textA, textB) {
-    var a = root.EdiCheck.check(textA), b = root.EdiCheck.check(textB);
-    var out = { a: a, b: b, rows: [], rough: false, moved: 0, trailing: 0 };
-    if (!a.segments.length || !b.segments.length) return out;
+    var a = root.EdiCheck.check(textA, true), b = root.EdiCheck.check(textB, true);
+    var out = { a: a, b: b, rows: [], rough: false, moved: 0, trailing: 0, byPosition: 0, unsure: [a, b].map(function (r) { return !!(r.d && r.d.unsure); }) };
+    if (!a.segments.length || !b.segments.length || out.unsure[0] || out.unsure[1]) return out;
     // A file without an ISA does not say what its inner separators are, so it borrows them from the other file.
     function own(r) { return { comp: r.d.comp, rep: r.d.els && r.d.els[11] }; }
     var fa = own(a), fb = own(b);
     var A = read(a.segments, fb.comp ? fb : { comp: ':', rep: '^' }), B = read(b.segments, fa.comp ? fa : { comp: ':', rep: '^' });
-    var pa = places(a.segments), pb = places(b.segments), recA = new Set(), recB = new Set();
-    pa.forEach(function (p) { recA.add(p.rec); });
-    pb.forEach(function (p) { recB.add(p.rec); });
-    A.forEach(function (x, k) { x.rec = pa[k].rec; x.both = recB.has(x.rec); });
-    B.forEach(function (x, k) { x.rec = pb[k].rec; x.both = recA.has(x.rec); });
-    out.placeA = pa.map(function (p) { return p.text; });
-    out.placeB = pb.map(function (p) { return p.text; });
+    var pa = places(a.segments), pb = places(b.segments), partner = [{}, {}];
+    link(A, pa, B, pb);
     var res = lineUp(A, B), rows = out.rows, i = 0, j = 0, gone = new Map();
     out.rough = res.rough;
     function flush(toA, toB) {
@@ -195,6 +222,8 @@
       flush(p[0], p[1]);
       var x = A[i], y = B[j], diffs = elements(x, y);
       if (!diffs.length && x.size !== y.size) out.trailing++;
+      if (x.id === 'ST') { partner[0][i] = j; partner[1][j] = i; }
+      if (x.id === 'INS' && pa.list[i].rec.family && x.rec !== y.rec) out.byPosition++;
       rows.push({ t: !diffs.length ? 'same' : diffs.every(function (d) { return d.skip; }) ? 'run' : 'change', a: i, b: j, diffs: diffs });
       i++; j++;
     });
@@ -204,6 +233,26 @@
       var n = gone.get(B[r.b].key);
       if (n) { out.moved++; gone.set(B[r.b].key, n - 1); }
     });
+
+    function both(x, y) { return x === y || !y ? x : !x ? y : x + ' in File A, ' + y + ' in File B'; }
+    function recOf(row) { return (row.a >= 0 ? pa.list[row.a] : pb.list[row.b]).rec; }
+    // Tells members with a shared ID apart by where their INS is.
+    function which(r) { return r && r.family ? 'INS ' + r.nth + ' of ' + r.same.length + ' on line ' + r.line : ''; }
+    // Names the place of a row. When a number differs between the files, both are given.
+    out.place = function (row) {
+      var x = row.a >= 0 ? pa.list[row.a] : null, y = row.b >= 0 ? pb.list[row.b] : null;
+      var sa = x ? x.st : y.st >= 0 && y.st in partner[1] ? partner[1][y.st] : -1, sb = y ? y.st : x.st >= 0 && x.st in partner[0] ? partner[0][x.st] : -1;
+      if (sa < 0 && sb < 0) return 'File envelope';
+      function el(r, at, n) { return at < 0 ? '' : r.segments[at].els[n] || (n === 1 ? '?' : ''); }
+      var rec = both(x ? x.rec.label : '', y ? y.rec.label : ''), ins = both(x ? which(x.rec) : '', y ? which(y.rec) : '');
+      var ta = el(a, sa, 1), tb = el(b, sb, 1), word = ' transaction ', na = el(a, sa, 2), nb = el(b, sb, 2);
+      return (rec ? rec + (ins ? ' (' + ins + ')' : '') + ' · ' : '') + (ta && tb && ta !== tb ? both(ta + word + na, tb + word + nb) : (ta || tb) + word + both(na, nb));
+    };
+    // A subscriber who was added or removed along with a claim is named together with it.
+    out.joined = function (before, row) {
+      var r = recOf(before), c = recOf(row);
+      return before.t === row.t && (row.t === 'a' || row.t === 'b') && !!r.claims && !!c.claim && r.claims[0] === c.claim ? r.who + ' and claim' : '';
+    };
     return out;
   }
 
