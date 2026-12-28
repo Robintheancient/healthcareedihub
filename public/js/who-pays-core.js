@@ -1,11 +1,19 @@
 // Who pays what? The math only, in whole cents, so it can be tested without a page.
 (function (root) {
   'use strict';
-  // "$1,850.00" -> 185000. Blank -> null. Anything that is not an amount of 0 or more -> NaN.
-  function cents(text) {
-    const t = String(text).replace(/[$,\s]/g, '');
-    if (t === '') return null;
-    return /^(\d+\.?\d{0,2}|\.\d{1,2})$/.test(t) && Number(t) <= 10000000 ? Math.round(Number(t) * 100) : NaN;
+  const MAX = 1000000000; // $10,000,000.00
+  // Reads a typed amount. Commas must sit in groups of three: "12,50" could mean 12.50 or 1,250, so it is never guessed.
+  // Gives { cents } (null when blank) or { problem: 'grouping' | 'decimals' | 'negative' | 'high' | 'text' }.
+  function read(text) {
+    const t = String(text).trim().replace(/^\$\s*/, '');
+    if (t === '') return { cents: null };
+    if (/^((\d{1,3}(,\d{3})+|\d+)(\.\d{0,2})?|\.\d{1,2})$/.test(t)) {
+      const c = Math.round(Number(t.replace(/,/g, '')) * 100);
+      return c > MAX ? { problem: 'high' } : { cents: c };
+    }
+    if (/^[-−(]\s*\$?\s*[\d.]/.test(t)) return { problem: 'negative' };
+    if (/^(\d{1,3}(,\d{3})+|\d*)\.\d{3,}$/.test(t)) return { problem: 'decimals' };
+    return { problem: /^[\d.,\s]*\d[\d.,\s]*$/.test(t) && /[,\s]/.test(t) ? 'grouping' : 'text' };
   }
 
   // Money in cents. rule: 'copay' | 'deductible' | 'both'. limitLeft: null = no yearly limit entered.
@@ -45,5 +53,5 @@
     if (pr.length) segs.push(['CAS', 'PR', ...pr.flatMap(([code, k], i) => [...(i ? [''] : []), code, money(r.share[k], k)])]);
     return segs;
   }
-  root.WhoPays = { cents, split, excerpt };
+  root.WhoPays = { read, split, excerpt };
 })(globalThis);
