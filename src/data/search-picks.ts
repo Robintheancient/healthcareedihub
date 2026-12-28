@@ -34,4 +34,6 @@ export const picks: Pick[] = [
     title: 'Retroactive termination after payment', text: 'Confirm the end date, then review by date of service, then give notice.' },
   { q: ['interview questions', 'interview', 'EDI interview questions', 'EDI interview', 'EDI analyst interview questions', 'EDI tester interview questions'], href: '/free/interview/',
     title: 'Interview questions by role', text: 'Five questions each for operations, EDI analyst and testing roles, with model answers sized for a spoken reply.' },
+  { q: ['who pays', 'who pays what', 'claim calculator', 'copay calculator', 'deductible calculator', 'coinsurance calculator', 'deductible coinsurance', 'copay deductible coinsurance'], href: '/free/who-pays-what/',
+    title: 'Who pays what? Split a bill yourself', text: 'Enter the bill, the allowed amount and the plan rules. See the plan payment, the member share and the write-off, step by step.' },
 ];
