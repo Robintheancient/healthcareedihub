@@ -24,15 +24,15 @@
   // ---- The three gates ----
   function gates() {
     const worst = (a) => (a.includes('rejected') ? 'bad' : a.includes('partial') ? 'part' : a.includes('unclear') ? 'none' : a.length ? 'ok' : 'none');
-    const { bad, sent } = totals(), claims = data.cas.flatMap((c) => c.claims);
+    const { bad, sent, conflicts, unread } = totals(), claims = data.cas.flatMap((c) => c.claims);
     const no = claims.filter((c) => c.state === 'rejected').length, yes = claims.filter((c) => c.state === 'accepted').length, wait = claims.filter((c) => c.state === 'received').length;
     const refused = data.cas.some((c) => c.refused.length), noted = data.nines.some((n) => n.state === 'noted' || n.sets.some((s) => s.state === 'noted'));
-    const nine = data.nines.map((n) => (n.off && n.passed ? 'partial' : n.off ? 'rejected' : n.state));
+    const nine = data.nines.map((n) => (n.conflict ? 'unclear' : n.off && n.passed ? 'partial' : n.off ? 'rejected' : n.unread.length ? 'unclear' : n.state));
     const names = (a, all) => { const u = [...new Set(a)]; return u.length ? u.join(' and ') : all; };
     const recs = data.advice.flatMap((a) => a.records), recNo = recs.filter((x) => x.state === 'rejected').length, total = claims.length + recs.length, off = no + recNo, half = recs.some((x) => x.state === 'partial'), blank = claims.length - no - yes - wait + recs.filter((x) => x.state === 'unclear').length;
     const steps = [
       ['TA1', 'Can the envelope be read?', worst(data.ta1.map((t) => t.state)), data.ta1.length ? (data.ta1.some((t) => t.state === 'unclear') && !data.ta1.some((t) => t.state === 'rejected') ? 'Unclear' : data.ta1.some((t) => t.state === 'rejected') ? 'Rejected' : data.ta1.some((t) => t.state === 'noted') ? 'Accepted, with errors noted' : 'Accepted') : ''],
-      [names(data.nines.map((n) => n.name), '999 or 997'), 'Is the file built right?', worst(nine), data.nines.length ? (bad ? `${bad} of ${sent} rejected` : worst(nine) === 'bad' ? 'Rejected' : worst(nine) === 'part' ? 'Partly accepted' : worst(nine) === 'none' ? 'Unclear' : noted ? 'Accepted, with errors noted' : 'Accepted') : ''],
+      [names(data.nines.map((n) => n.name), '999 or 997'), 'Is the file built right?', worst(nine), data.nines.length ? (conflicts ? 'Totals don\'t agree' + (bad ? `. ${bad} of ${sent} rejected in other groups` : '') : bad ? `${bad} of ${sent} rejected${unread.length ? `, ${unread.length} to check` : ''}` : unread.length ? `${unread.length} of ${sent} with no clear status` : worst(nine) === 'bad' ? 'Rejected' : worst(nine) === 'part' ? 'Partly accepted' : worst(nine) === 'none' ? 'Unclear' : noted ? 'Accepted, with errors noted' : 'Accepted') : ''],
       [names([...data.cas.map(() => '277CA'), ...data.advice.map(() => '824')], '277CA or 824'), data.advice.length || !data.cas.length ? 'Did each claim or record get in?' : 'Did each claim get in?',
         refused ? (yes || wait ? 'part' : 'bad') : off ? (off < total ? 'part' : 'bad') : half ? 'part' : !total || wait || blank ? 'none' : 'ok',
         !data.cas.length && !data.advice.length ? '' : refused ? (claims.length ? 'Some turned away as a group' : 'All rejected') : off ? `${off} of ${total} rejected${blank ? `, ${blank} to check` : ''}` : half ? 'Partly accepted' : blank ? `${blank} of ${total} with no clear answer` : wait ? `${wait} of ${total} received only` : total ? (total === 1 ? 'Accepted' : `All ${total} accepted`) : 'Nothing listed'],
@@ -44,7 +44,7 @@
       if (!mine.length) return;
       const text = [whole ? (t.all ? 'Some turned away as a group' : 'Not answered') : '', type === '278' ? outcomes(t).join(' · ') : [t.error ? `${t.error} of ${C.plural(t.all, 'check')} with errors` : '', !t.error && !whole ? (t.unsettled ? 'Answered, but read the benefits' : t.answered ? 'Answered' : 'Nothing listed') : ''].filter(Boolean).join('')].filter(Boolean).join('. ');
       const good = type === '271' ? t.clean : t.approved, trouble = whole || t.error || t.refused || t.partial || t.mixed;
-      steps.push([type, ask, trouble ? (good || t.pending || t.partial || t.mixed ? 'part' : 'bad') : good && !t.unsettled && !t.pending && !t.other ? 'ok' : 'none', text || 'Nothing listed', true]);
+      steps.push([type, ask, trouble ? (good || t.pending || t.partial || t.mixed ? 'part' : 'bad') : good && !t.unsettled && !t.pending && !t.unknown && !t.other ? 'ok' : 'none', text || 'Nothing listed', true]);
     });
     steps.forEach(([name, ask, state, text, alone]) => {
       const li = node('li', 'is-' + state + (alone ? ' alone' : ''));
@@ -53,17 +53,18 @@
     });
   }
 
+  // A group whose totals and list disagree is left out, because its result is not certain.
   // Transactions counted from each group's own totals, because an answer may list only the rejected ones.
   function totals() {
-    const sum = (k) => data.nines.reduce((t, n) => t + n[k], 0);
-    return { bad: sum('off'), sent: sum('total'), passed: sum('passed') };
+    const sure = data.nines.filter((n) => !n.conflict), sum = (k) => sure.reduce((t, n) => t + n[k], 0);
+    return { bad: sum('off'), sent: sum('total'), passed: sum('passed'), conflicts: data.nines.length - sure.length, unread: sure.flatMap((n) => n.unread) };
   }
   function tally(asks) {
-    const t = { all: 0, error: 0, approved: 0, partial: 0, refused: 0, pending: 0, mixed: 0, other: 0, both: 0, unsettled: 0, answered: 0, clean: 0 };
+    const t = { all: 0, error: 0, approved: 0, partial: 0, refused: 0, pending: 0, mixed: 0, unknown: 0, other: 0, both: 0, unsettled: 0, answered: 0, clean: 0 };
     asks.flatMap((a) => a.asks).forEach((q) => { t.all++; t[q.outcome]++; if (q.failed && q.decisions.length) t.both++; if (q.unsettled) t.unsettled++; if (q.answered) t.answered++; if (q.answered && !q.failed) t.clean++; });
     return t;
   }
-  const outcomes = (t) => [['approved', 'approved'], ['partial', 'partly approved'], ['refused', 'not approved'], ['pending', 'pending'], ['mixed', 'with a different answer for each service'], ['error', 'with an error'], ['other', 'with another answer']].filter(([k]) => t[k]).map(([k, w]) => `${t[k]} ${w}`);
+  const outcomes = (t) => [['approved', 'approved'], ['partial', 'partly approved'], ['refused', 'not approved'], ['pending', 'pending'], ['mixed', 'with a different answer for each service'], ['error', 'with an error'], ['unknown', 'with an unclear decision'], ['other', 'with another answer']].filter(([k]) => t[k]).map(([k, w]) => `${t[k]} ${w}`);
 
   function askVerdict() {
     const parts = [], turned = data.asks.flatMap((a) => a.whole).length;
@@ -83,22 +84,33 @@
       if (h.error) parts.push('An error is not a denial. The payer made no decision on that part.');
       if (h.both) parts.push(`${h.both === 1 ? 'One' : h.both} of those with an error also ${h.both === 1 ? 'has' : 'have'} a decision on another part, so read each one below.`);
       if (h.pending) parts.push('Pending is not approved.');
-      if (h.error || h.refused || h.partial || h.mixed) worse('is-bad'); else if (h.pending || h.other || h.unsettled) worse('is-warn');
+      if (h.error || h.refused || h.partial || h.mixed) worse('is-bad'); else if (h.pending || h.unknown || h.other || h.unsettled) worse('is-warn');
     }
     return [parts.join(' '), tone];
   }
   // Pasting two kinds of answer together gives both headlines, so one can't hide the other.
   function verdict() {
+    const v = answer();
+    // Two answers for one number that disagree: nothing should go out until the reader knows which one stands.
+    return data.clash ? [`${v[0]} The same number also has a different result in another answer here, so check which one is the latest first.`, v[1] === 'is-ok' ? 'is-warn' : v[1]] : v;
+  }
+  function answer() {
     const file = data.ta1.length || data.nines.length || data.cas.length || data.advice.length ? fileVerdict() : null, ask = data.asks.length ? askVerdict() : null;
-    const { bad, sent } = totals();
+    const { bad, sent, conflicts, unread } = totals();
+    if (file && !file[2] && conflicts) { file[0] += ` Also, ${CLASH}`; if (file[1] === 'is-ok') file[1] = 'is-warn'; }
+    if (file && !file[2] && unread.length) { file[0] += ` Also, ${unreadText(unread)}`; if (file[1] === 'is-ok') file[1] = 'is-warn'; }
     if (file && bad && !file[2]) { file[0] += ` Also, ${bad} of ${C.plural(sent, 'transaction')} ${bad === 1 ? 'was' : 'were'} rejected for the file format.`; file[1] = 'is-bad'; }
     if (!file || !ask) return file || ask;
     const order = ['is-ok', 'is-warn', 'is-bad'];
     return [`${file[0]} ${ask[0]}`, order[Math.max(order.indexOf(file[1]), order.indexOf(ask[1]))]];
   }
+  const CLASH = 'the totals and the transactions listed in the format answer don\'t agree, so its result is not certain. Ask the receiver to confirm it before you send that group again.';
+  const inGroup = (x) => new Set(data.nines.map((n) => n.group)).size > 1 ? ` in group ${x.group}` : '';
+  const unreadText = (u) => `${u.length === 1 ? `transaction ${u[0].no}${inGroup(u[0])} has` : `${u.length} transactions have`} a status this tool can't read. Ask the receiver whether ${u.length === 1 ? 'it was' : 'they were'} accepted.`;
+  const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
   function fileVerdict() {
     const claims = data.cas.flatMap((c) => c.claims), no = claims.filter((c) => c.state === 'rejected').length, wait = claims.filter((c) => c.state === 'received').length;
-    const sets = data.nines.flatMap((n) => n.sets), { bad, sent, passed } = totals(), refused = data.cas.some((c) => c.refused.length);
+    const sets = data.nines.flatMap((n) => n.sets), { bad, sent, passed, conflicts, unread } = totals(), refused = data.cas.some((c) => c.refused.length);
     if (data.ta1.some((t) => t.state === 'rejected')) return ['The envelope was rejected, so nothing inside that file was read.', 'is-bad'];
     if (refused) return ['The payer turned away a whole group of claims at once. Those claims were returned before any review.' + (claims.length ? ' Other claims in this file were answered one by one.' : ''), 'is-bad'];
     const hold = claims.filter((c) => /^(conflict|unclear)$/.test(c.state)).length, clash = claims.filter((c) => c.state === 'conflict').length;
@@ -109,12 +121,14 @@
     if (clash) return [`${clash} of ${C.plural(claims.length, 'claim')} ${clash === 1 ? 'has' : 'have'} conflicting statuses. Check with the sender of this answer before you send ${clash === 1 ? 'it' : 'them'} again.`, 'is-warn'];
     const recs = data.advice.flatMap((a) => a.records), off = recs.filter((x) => x.state === 'rejected').length;
     if (off) return [`${off} of ${C.plural(recs.length, 'record')} ${off === 1 ? 'was' : 'were'} rejected by the receiver's system. Don't count ${off === 1 ? 'it' : 'them'} as loaded until ${off === 1 ? 'it is' : 'they are'} fixed and sent again.`, 'is-bad'];
+    if (conflicts) return [cap(CLASH) + (bad ? ` In the other groups, ${bad} of ${C.plural(sent, 'transaction')} ${bad === 1 ? 'was' : 'were'} rejected.` : '') + (unread.length ? ` ${cap(unreadText(unread))}` : ''), bad ? 'is-bad' : 'is-warn', true];
     if (data.nines.length && data.nines.every((n) => n.state === 'rejected' && !n.listed && !n.passed)) return ['The whole group was rejected. Nothing inside it got in.', 'is-bad', true];
     if (bad) {
-      const unnamed = data.nines.reduce((t, n) => t + (n.state === 'rejected' && !n.accepted ? 0 : n.off - n.listed), 0);
-      const held = bad === sets.filter((s) => s.state === 'rejected').length && sets.filter((s) => s.state === 'rejected').every((s) => s.sent && s.sent.type === '837') ? sets.reduce((t, s) => t + (s.state === 'rejected' ? s.sent.claims : 0), 0) : 0;
-      return [`${bad} of ${C.plural(sent, 'transaction')} ${bad === 1 ? 'was' : 'were'} rejected for how ${bad === 1 ? 'it was' : 'they were'} built.${held ? ` ${bad === 1 ? 'It held' : 'They held'} ${C.plural(held, 'claim')}, and none got in.` : ` Nothing inside ${bad === 1 ? 'it' : `those ${bad}`} got in.`}${passed ? ` ${passed === 1 && sent - bad === 1 ? 'The other one' : passed} ${passed === 1 ? 'was' : 'were'} accepted.` : ''}${unnamed > 0 ? ` This answer doesn't name ${unnamed === bad ? (bad === 1 ? 'the rejected one' : 'the rejected ones') : `${unnamed} of the rejected ones`}.` : ''}`, 'is-bad', true];
+      const unnamed = data.nines.reduce((t, n) => t + (n.conflict || (n.state === 'rejected' && !n.accepted) ? 0 : n.off - n.listed), 0);
+      const held = !conflicts && bad === sets.filter((s) => s.state === 'rejected').length && sets.filter((s) => s.state === 'rejected').every((s) => s.sent && s.sent.type === '837') ? sets.reduce((t, s) => t + (s.state === 'rejected' ? s.sent.claims : 0), 0) : 0;
+      return [`${bad} of ${C.plural(sent, 'transaction')} ${bad === 1 ? 'was' : 'were'} rejected for how ${bad === 1 ? 'it was' : 'they were'} built.${held ? ` ${bad === 1 ? 'It held' : 'They held'} ${C.plural(held, 'claim')}, and none got in.` : ` Nothing inside ${bad === 1 ? 'it' : `those ${bad}`} got in.`}${passed ? ` ${passed === 1 && sent - bad === 1 ? 'The other one' : passed} ${passed === 1 ? 'was' : 'were'} accepted.` : ''}${unnamed > 0 ? ` This answer doesn't name ${unnamed === bad ? (bad === 1 ? 'the rejected one' : 'the rejected ones') : `${unnamed} of the rejected ones`}.` : ''}${unread.length ? ` ${cap(unreadText(unread))}` : ''}`, 'is-bad', true];
     }
+    if (unread.length && !claims.length && !recs.length) return [data.nines.every((n) => /^(accepted|noted)$/.test(n.state)) ? `The group was accepted, but ${unreadText(unread)}` : cap(unreadText(unread)), 'is-warn', true];
     if (data.nines.some((n) => n.state === 'partial')) return [`Only part of the file was accepted, and this answer does not say which part. Ask the receiver what was left out.`, 'is-bad'];
     if (recs.some((x) => x.state === 'partial')) return ['The receiver\'s system took only part of this. Check what was left out before you count it as loaded.', 'is-bad'];
     const blank = hold + recs.filter((x) => x.state === 'unclear').length;
@@ -198,6 +212,9 @@
       if (p.kind === 'set' && p.claims) facts.push(C.plural(p.claims, 'claim') + ' inside');
       head.append(node('span', 'rr-facts', facts.join(' · ')));
       li.append(head);
+      if (p.confirm) li.append(node('p', 'rr-note', 'First, ' + p.confirm));
+      if (data.sent && p.link === 'no') li.append(node('p', 'rr-note', 'Not found in the file you sent, so there is no original line to show.'));
+      if (data.sent && p.link === 'twice') li.append(node('p', 'rr-note', 'This number appears more than once in the file you sent, so the original line can\'t be picked safely.'));
       // A card that is open because of a filter starts with the reasons that match it.
       const all = only ? [...p.reasons].sort((a, b) => hits(b) - hits(a)) : p.reasons;
       all.slice(0, PER_CARD).forEach((r) => li.append(reason(r)));
@@ -247,19 +264,23 @@
     const count = (n, w) => (n ? C.plural(n, w) : ''), claims = data.cas.flatMap((c) => c.claims).length, recs = data.advice.flatMap((a) => a.records).length;
     const names = [data.ta1.length ? 'TA1' : '', ...new Set(data.nines.map((n) => n.name)), data.cas.length ? '277CA' : '', data.advice.length ? '824' : '', ...new Set(data.asks.map((a) => a.type))].filter(Boolean).join(', ');
     const of = (type) => data.asks.filter((a) => a.type === type).flatMap((a) => a.asks).length;
-    return [origin, names, count(claims, 'claim'), count(recs, 'record'), claims || recs ? '' : count(totals().sent, 'transaction'), count(of('271'), 'check'), count(of('278'), 'request'), data.sent ? (sampleSent ? 'sample original included' : 'original file included') : ''].filter(Boolean).join(' · ');
+    return [origin, names, count(claims, 'claim'), count(recs, 'record'), claims || recs ? '' : count(data.nines.reduce((t, n) => t + n.total, 0), 'transaction'), count(of('271'), 'check'), count(of('278'), 'request'), data.repeats ? `${C.plural(data.repeats, 'exact repeat')} not counted` : '', data.sent ? (sampleSent ? 'sample original included' : 'original file included') : ''].filter(Boolean).join(' · ');
   }
 
   // What to do about sending again. Anything on hold is always called out, so no line tells you to resend it.
   function resend(r) {
     const say = [], has = (f) => list.some(f), hold = list.filter((p) => p.hold && p.kind === 'claim').length;
-    if (list.length && !totals().bad && list.every((p) => p.noted)) return 'This was accepted, so don\'t send it again. Fix the cause before the next file, because the next one could be rejected.';
-    if (has((p) => p.kind === 'claim' && !p.hold)) say.push('Payers usually want only the rejected claims sent again, as new claims. Check the payer\'s instructions first. There is nothing to appeal, because no decision was made.');
-    else if (r.ta1.some((t) => t.state === 'rejected')) say.push('Fix the envelope, then send the whole file again.');
-    else if (has((p) => p.kind === 'record')) say.push('Follow the receiver\'s guide for corrections. Some want only the rejected records again, and others want the whole file.');
-    else if (has((p) => /^(set|group|all)$/.test(p.kind) && !p.noted)) say.push('Send only the rejected part again, and follow the receiver\'s instructions.');
+    const { bad, conflicts, unread } = totals();
+    if (list.length && !bad && !conflicts && !unread.length && list.every((p) => p.noted)) return 'This was accepted, so don\'t send it again. Fix the cause before the next file, because the next one could be rejected.';
+    if (has((p) => p.kind === 'claim' && !p.hold && !p.confirm)) say.push('Payers usually want only the rejected claims sent again, as new claims. Check the payer\'s instructions first. There is nothing to appeal, because no decision was made.');
+    else if (r.ta1.some((t) => t.state === 'rejected' && !t.clash)) say.push('Fix the envelope, then send the whole file again.');
+    else if (has((p) => p.kind === 'record' && !p.confirm)) say.push('Follow the receiver\'s guide for corrections. Some want only the rejected records again, and others want the whole file.');
+    else if (has((p) => /^(set|group|all)$/.test(p.kind) && !p.noted && !p.hold && !p.confirm)) say.push('Send only the rejected part again, and follow the receiver\'s instructions.');
     if (hold) say.push(`Don't send ${hold === 1 ? 'the claim' : `the ${hold} claims`} with a conflicting or unclear status again until the sender of this answer explains it.`);
-    const errs = (type) => r.asks.filter((a) => a.type === type).flatMap((a) => [...a.whole, ...a.asks]).flatMap((q) => q.reasons), can = (type) => errs(type).some((x) => x.ask === 'fix');
+    if (r.clash) say.push('Where the same number has two different results, find out which answer is the latest before you send it again.');
+    if (conflicts) say.push('Don\'t send a group again if the totals in its 999 or 997 don\'t agree with the list, until the receiver confirms the result.');
+    if (unread.length) say.push(`Don't send ${unread.length === 1 ? `transaction ${unread[0].no}${inGroup(unread[0])}` : `the ${unread.length} transactions`} with an unclear status again until the receiver says whether ${unread.length === 1 ? 'it was' : 'they were'} accepted.`);
+    const errs = (type) => r.asks.filter((a) => a.type === type).flatMap((a) => [...a.whole, ...a.asks]).filter((q) => !q.clash).flatMap((q) => q.reasons), can = (type) => errs(type).some((x) => x.ask === 'fix');
     if (can('271')) say.push('Correct the flagged fields and repeat the eligibility check. Then review the returned benefits for coverage.');
     if (can('278')) say.push('Correct the part of an authorization request that came back with an error, then ask again for that part only.' + (tally(r.asks.filter((a) => a.type === '278')).both ? ' Don\'t ask again for services the payer already approved or is still deciding.' : ''));
     if ([...errs('271'), ...errs('278')].some((x) => x.ask === 'wait')) say.push('Where the payer says to wait or not to send it again, do that instead.');
