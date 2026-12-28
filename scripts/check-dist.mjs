@@ -109,7 +109,7 @@ for (const [set, list] of Object.entries(releases)) for (const r of list) {
 if (releases.taxonomy && !/American Medical Association/.test(readFileSync(join(root, 'free/code-lookup/index.html'), 'utf8'))) errors.push('code lookup: taxonomy copyright notice is missing');
 
 // EDI file checker, EDI file compare, Who pays what?, 835 to spreadsheet and Test file maker: pasted files and typed amounts must stay in the browser. No analytics, no connections, no storage, no logging.
-for (const [page, own] of [['edi-file-checker', ['edi-check-core.js', 'edi-checker.js']], ['edi-file-compare', ['edi-check-core.js', 'edi-compare-core.js', 'edi-compare.js']], ['who-pays-what', ['who-pays-core.js', 'who-pays-what.js']], ['835-to-spreadsheet', ['edi-check-core.js', 'edi-835-core.js', 'edi-835.js']], ['test-file-maker', ['edi-check-core.js', 'test-files-core.js', 'test-files.js']], ['rejection-reader', ['edi-check-core.js', 'edi-ack-core.js', 'edi-ack.js']]]) {
+for (const [page, own] of [['edi-file-checker', ['edi-check-core.js', 'edi-checker.js']], ['edi-file-compare', ['edi-check-core.js', 'edi-compare-core.js', 'edi-compare.js']], ['who-pays-what', ['who-pays-core.js', 'who-pays-what.js']], ['835-to-spreadsheet', ['edi-check-core.js', 'edi-835-core.js', 'edi-835.js']], ['test-file-maker', ['edi-check-core.js', 'edi-835-core.js', 'test-files-core.js', 'test-files.js']], ['rejection-reader', ['edi-check-core.js', 'edi-ack-core.js', 'edi-ack.js']]]) {
   const f = join(root, 'free', page, 'index.html');
   const html = readFileSync(f, 'utf8');
   const csp = (html.match(/http-equiv="Content-Security-Policy" content="([^"]*)"/) || [, ''])[1].replace(/&#39;|&#x27;/g, "'");

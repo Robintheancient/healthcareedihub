@@ -10,14 +10,27 @@
   const CHILD = [{ dx: 'J45909', lines: [['S9441', 1, 9500, 6325]] }, { dx: 'Z713', lines: [['S9470', 1, 11000, 7450]] }];
   const PLAN = 'LONE PEAK HEALTH PLAN', PLAN_ID = 'LONEPEAKHP', CLINIC = 'WESTLAKE PRIMARY CARE', CLINIC_ID = 'WESTLAKEPC', NPI = '1234567877', DOCTOR = 'NM1*82*1*CRUZ*ELENA****XX*1234567885', GROUP = '77001';
 
+  const VERSION = '1.1'; // Raise this whenever the same settings would give different files.
+  const NAME = { 834: '834', 837: '837P', 835: '835' };
+  const RULE = 'Fictional data. ISA15 = T. For test systems only.';
   const MISTAKES = {
-    'date': { file: '834', label: 'Birth date that doesn\'t exist (February 30)', expect: 'The date has the right format, so counting segments won\'t find it. A check of the values should. Look for a 999 that points to this DMG segment, or a member record held for review.' },
-    'count': { file: '837', label: 'Segment count one too high', expect: 'Expect a 999 that rejects the transaction. None of its claims should reach adjudication.' },
-    'total': { file: '837', label: 'Claim total $10 more than its lines', expect: 'The structure is fine, but the amounts don\'t add up. Expect a balancing check to reject the claim, in a 999 or a 277CA depending on the payer.' },
-    'member': { file: '837', label: 'One digit missing from a member ID', expect: 'The file is valid X12, so a 999 should accept it. Expect a 277CA that rejects the claim because the member can\'t be found. Some payers accept it and deny it later.' },
-    'control': { file: '837', label: 'Closing interchange number doesn\'t match', expect: 'Expect a TA1 that rejects the whole interchange, so nothing inside it is processed.' },
-    'payment': { file: '835', label: 'Payment $10 more than its claims', expect: 'Expect the receiving system to stop the file before it posts any payments.' },
+    'date': { file: '834', at: 'DMG02', label: 'Birth date that doesn\'t exist (February 30)', expect: 'The date has the right format, so counting segments won\'t find it. A check of the values should. A receiver might return a 999 that points to this DMG segment, or hold the member record for review.' },
+    'count': { file: '837', at: 'SE01', label: 'Segment count one too high', expect: 'A receiver would normally return a 999 that rejects the transaction. None of its claims should reach adjudication.' },
+    'total': { file: '837', at: 'CLM02', label: 'Claim total $10 more than its lines', expect: 'The structure is fine, but the amounts don\'t add up. A balancing check should reject the claim, in a 999 or a 277CA depending on the payer.' },
+    'member': { file: '837', at: 'NM109', label: 'One character missing from a subscriber ID', expect: 'The ID differs from enrollment, but a format check can still pass. Compare the 837P subscriber ID with the 834, then check the response. A receiver might accept the file in a 999 and reject the claim in a 277CA because the member can\'t be found. Some payers accept the claim and deny it later.' },
+    'control': { file: '837', at: 'IEA02', label: 'Closing interchange number doesn\'t match', expect: 'A receiver might return a TA1 that rejects the whole interchange, so nothing inside it is processed.' },
+    'payment': { file: '835', at: 'BPR02', label: 'Payment $10 more than its claims', expect: 'The receiving system should stop the file before it posts any payments.' },
   };
+
+  // Says what is wrong with the settings, or null. Nothing may be made or saved while there is a problem.
+  function problem(o) {
+    if (!Number.isInteger(o.members) || o.members < 1 || o.members > 50) return { field: 'members', text: 'Enter a whole number of people from 1 to 50.' };
+    if (!/^20[2-4]\d-\d\d-\d\d$/.test(o.start) || isNaN(new Date(o.start + 'T00:00:00Z')) || new Date(o.start + 'T00:00:00Z').toISOString().slice(0, 10) !== o.start) return { field: 'start', text: 'Enter a start date from 2020 to 2049.' };
+    // With nothing paid, the 835 is a notice only (BPR01 H, BPR04 NON) and BPR02 has to be 0. Adding $10 would break two rules at once.
+    if (o.mistake === 'payment' && o.outcome === 'denied') return { field: 'mistake', text: 'This mistake needs at least one paid claim. With every claim denied, the extra $10 would break a second rule too.', fix: 'paid' };
+    if (!Number.isInteger(o.set) || o.set < 1 || o.set > 9999) return { field: 'set', text: 'Enter a whole set number from 1 to 9999.' };
+    return null;
+  }
 
   function random(seed) { // mulberry32
     let a = seed * 7919;
@@ -77,6 +90,8 @@
   }
 
   function make(o) {
+    const wrong = problem(o);
+    if (wrong) throw new Error(wrong.text);
     const list = people(o), start = new Date(o.start + 'T00:00:00Z'), from = day(start);
     const sent = list.map((p) => p.date).sort().pop(), later = (n) => day(weekday(plus(new Date(sent.replace(/(....)(..)(..)/, '$1-$2-$3') + 'T00:00:00Z'), n)));
     const d834 = day(weekday(plus(start, -16))), d837 = later(1), d835 = later(14), total = list.reduce((t, p) => t + p.paid, 0), no = pad(o.set, 4);
@@ -133,7 +148,10 @@
     let bad = null;
     if (m) {
       const segs = files[m.file], find = (re) => segs.findIndex((s) => re.test(s.t));
-      const swap = (i, re, to) => { const was = segs[i].t; segs[i].t = was.replace(re, to); segs[i].bad = true; bad = { file: m.file, line: i + 1, who: segs[i].who, was, now: segs[i].t, label: m.label, expect: m.expect }; };
+      const swap = (i, re, to) => { const was = segs[i].t; segs[i].t = was.replace(re, to); segs[i].bad = true; const el = Number(m.at.slice(-2)), before = was.split('*')[el], after = segs[i].t.split('*')[el];
+        bad = { file: m.file, name: NAME[m.file], segment: i + 1, el, at: m.at, before, after, who: segs[i].who, was, now: segs[i].t, label: m.label, expect: m.expect };
+        if (o.mistake === 'total' || o.mistake === 'payment') bad.sums = { right: before, wrong: after, from: o.mistake === 'total' ? 'The service lines add up to' : 'The claims were paid' };
+      };
       if (o.mistake === 'date') swap(find(/^DMG/), /(\*\d{4})\d{4}/, '$10230');
       if (o.mistake === 'count') swap(find(/^SE\*/), /^SE\*(\d+)/, (_, n) => 'SE*' + (Number(n) + 1));
       if (o.mistake === 'total') swap(find(/^CLM/), /^(CLM\*\w+\*)[\d.]+/, '$1' + amt(list[0].billed + 1000));
@@ -141,17 +159,32 @@
       if (o.mistake === 'control') swap(find(/^IEA/), /\d$/, (d) => (Number(d) + 1) % 10);
       if (o.mistake === 'payment') swap(find(/^BPR/), /^(BPR\*\w\*)[\d.]+/, '$1' + amt(total + 1000));
     }
-    return { people: list, files, bad, billed: list.reduce((t, p) => t + p.billed, 0), paid: total, denied: list.filter((p) => p.denied).length };
+    const add = (k) => list.reduce((t, p) => t + p[k], 0);
+    return { settings: { ...o }, people: list, files, bad, off: add('off'), owes: add('owes'), billed: list.reduce((t, p) => t + p.billed, 0), paid: total, denied: list.filter((p) => p.denied).length };
   }
 
   const text = (segs, oneLine) => segs.map((s) => s.t + '~').join(oneLine ? '' : '\r\n') + (oneLine ? '' : '\r\n');
   const iso = (d) => d.replace(/(....)(..)(..)/, '$1-$2-$3');
   const codes = (p) => { const seen = new Map(); p.lines.forEach((l) => l.cas.forEach(([g, c]) => c.forEach(([r, v]) => seen.set(g + '-' + r, (seen.get(g + '-' + r) || 0) + v)))); return [...seen]; };
+  const cell = (c) => /[",\n]/.test(c) ? `"${String(c).replace(/"/g, '""')}"` : String(c);
+  // One row for each person, always. The planted mistake repeats on every row, so no row is ever without a person.
   function key(set) {
-    const rows = [['Last name', 'First name', 'Relationship', 'Member ID', 'Birth date', 'Claim ID', 'Service date', 'Procedure codes', 'Billed', 'Allowed', 'Member owes', 'Plan pays', 'Result', 'Adjustment codes', 'Planted mistake']];
-    set.people.forEach((p) => rows.push([p.last, p.first, p.child ? 'Child' : 'Subscriber', p.id, iso(p.dob), p.claim, iso(p.date), p.lines.map((l) => l.code).join(' '), ...[p.billed, p.allowed, p.owes, p.paid].map((c) => (c / 100).toFixed(2)), p.denied ? 'Denied' : 'Paid', codes(p).map((c) => c[0]).join(' '), set.bad && set.bad.who === p.i ? `${set.bad.file} line ${set.bad.line}: ${set.bad.label}` : '']));
-    if (set.bad && set.bad.who === null) rows.push([...Array(14).fill(''), `${set.bad.file} line ${set.bad.line}: ${set.bad.label}`]);
-    return '\ufeff' + rows.map((r) => r.map((c) => /[",\n]/.test(c) ? `"${c.replace(/"/g, '""')}"` : c).join(',')).join('\r\n') + '\r\n';
+    const b = set.bad, plan = b ? [b.name, b.segment, b.at, b.before, b.after, b.label] : ['', '', '', '', '', 'None'];
+    const rows = [['Last name', 'First name', 'Relationship', 'Subscriber ID', 'Birth date', 'Claim ID', 'Service date', 'Procedure codes', 'Billed', 'Adjustments', 'Allowed', 'Member owes', 'Plan pays', 'Clean result', 'Adjustment codes', 'Mistake is on this person', 'Mistake file', 'Mistake segment number', 'Mistake element', 'Correct value', 'Value in file', 'Planted mistake']];
+    set.people.forEach((p) => rows.push([p.last, p.first, p.child ? 'Child' : 'Subscriber', p.id, iso(p.dob), p.claim, iso(p.date), p.lines.map((l) => l.code).join(' '), ...[p.billed, p.off, p.allowed, p.owes, p.paid].map((c) => (c / 100).toFixed(2)), p.denied ? 'Denied' : 'Paid', codes(p).map((c) => c[0]).join(' '), b && b.who === p.i ? 'Yes' : 'No', ...plan]));
+    return '\ufeff' + rows.map((r) => r.map(cell).join(',')).join('\r\n') + '\r\n';
   }
-  root.TestFiles = { make, text, key, codes, iso, MISTAKES };
+  // Every setting is in the name, so two different sets never share one.
+  const stem = (o) => `test-set-${pad(o.set, 4)}-${o.members}-${o.members === 1 ? 'person' : 'people'}${o.children ? '' : '-no-children'}-${o.outcome}-${o.start}`;
+  const fileName = (set, kind) => `${stem(set.settings)}-${NAME[kind]}${set.bad && set.bad.file === kind ? '-mistake-' + set.settings.mistake : ''}.txt`;
+  function manifest(set, oneLine) {
+    const o = set.settings, b = set.bad;
+    return [RULE, '', 'To make this set again, enter these settings at https://healthcareedihub.com/free/test-file-maker/',
+      `Set number: ${o.set}`, `People: ${o.members}`, `Coverage starts: ${o.start}`, `Include children: ${o.children ? 'Yes' : 'No'}`, `Claims: ${{ paid: 'All paid', mix: 'Mix', denied: 'All denied' }[o.outcome]}`, `Planted mistake: ${b ? b.label : 'None'}`, `Whole file on one line: ${oneLine ? 'Yes' : 'No'}`, `Test file maker version: ${VERSION} (another version may give different files)`,
+      ...(b ? ['', 'The mistake', `File: ${b.name}`, `Segment: ${b.segment}, element ${b.at}`, `Correct value: ${b.before}`, `Value in the file: ${b.after}`, `What to expect: ${b.expect}`] : []),
+      '', 'Files', ...['834', '837', '835'].map((k) => fileName(set, k)), stem(o) + '-answer-key.csv'].join('\r\n') + '\r\n';
+  }
+  // [name, text] for everything in the full download.
+  const bundle = (set, oneLine) => [...['834', '837', '835'].map((k) => [fileName(set, k), text(set.files[k], oneLine)]), [stem(set.settings) + '-answer-key.csv', key(set)], ['settings.txt', manifest(set, oneLine)]];
+  root.TestFiles = { make, problem, text, key, codes, iso, stem, fileName, manifest, bundle, MISTAKES, NAME, VERSION };
 })(globalThis);
