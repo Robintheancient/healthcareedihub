@@ -42,17 +42,28 @@ const tabs = [['claims', 'Claims'], ['lines', 'Service lines'], ['adjustments', 
     <div id="x8-prod" class="notice warn" hidden><b>This file is marked as production (ISA15 is P).</b> If it holds real patient data, press Clear now and use a test file.</div>
     <div id="x8-out" class="x8-out" translate="no" hidden>
       <ul class="edi-issues" id="x8-problems"></ul>
-      <dl class="x8-sum">
+      <dl class="x8-sum" id="x8-sum">
         <div><dt>Billed</dt><dd id="x8-billed"></dd></div>
         <div class="op" data-op="−"><dt>Adjustments</dt><dd id="x8-adj"></dd></div>
         <div class="op" data-op="="><dt>Paid on claims</dt><dd id="x8-paid"></dd></div>
         <div class="op" data-op="−"><dt>Provider-level</dt><dd id="x8-plb"></dd></div>
         <div class="op total" data-op="="><dt>Payment amount</dt><dd id="x8-deposit"></dd><dd class="note" id="x8-deposit-note"></dd></div>
       </dl>
+      <p class="x8-note" id="x8-reversal" hidden></p>
+      <div id="x8-compare" hidden>
+        <h2>Where the amounts disagree</h2>
+        <p class="meta">Calculated is what the other amounts in the file work out to. Reported is what the file says.</p>
+        <div class="table-wrap"><table class="stack x8-compare">
+          <thead><tr><th scope="col">Check</th><th scope="col">File line</th><th scope="col" class="num">Calculated</th><th scope="col" class="num">Reported</th><th scope="col" class="num">Difference</th><th scope="col">Spreadsheet</th></tr></thead>
+          <tbody id="x8-failed"></tbody>
+        </table></div>
+        <p class="meta" id="x8-compare-note"></p>
+      </div>
+      <p class="x8-note" id="x8-unread" hidden>Some amounts could not be read, so the totals are left out. The rows that depend on them say "Not checked".</p>
 
       <div class="x8-bar">
         <h2 id="x8-tabs">Your spreadsheet</h2>
-        <div class="x8-get"><button type="button" class="btn primary" id="x8-xlsx">Download Excel file</button><button type="button" class="btn outline" id="x8-csv">This tab as .csv</button></div>
+        <div class="x8-get"><button type="button" class="x8-flag" id="x8-flag" hidden></button><button type="button" class="btn primary" id="x8-xlsx">Download all sheets (.xlsx)</button><button type="button" class="btn outline" id="x8-csv">Download this tab (.csv)</button></div>
       </div>
       <div class="x8-opts"><label class="cmp-check"><input type="checkbox" id="x8-who" /><span>Include patient names and member IDs</span></label><span id="x8-saved" role="status"></span></div>
       <div class="x8-tabs" role="tablist" aria-label="Spreadsheet tabs">{tabs.map(([k, t]) => <button type="button" role="tab" id={`x8-tab-${k}`} data-tab={k} aria-controls="x8-panel" aria-selected="false">{t} <span></span></button>)}</div>
@@ -79,6 +90,7 @@ const tabs = [['claims', 'Claims'], ['lines', 'Service lines'], ['adjustments', 
       ['Payments', 'Payment, with its trace number, date, payer and payee', 'BPR, TRN and N1'],
       ['Provider-level', 'Amount added or taken back outside any one claim', 'PLB'],
     ]} />
+    <p><b>Claim row ID</b> (C1, C2 and so on) is added by this tool. It ties each service line and adjustment to one claim row, even when a reversal and its replacement share a claim ID or you sort the sheet.</p>
     <h2>What it leaves out</h2>
     <ul>
       <li><b>What the codes mean.</b> It shows status, reason and remark code numbers only. X12 keeps the <a href="https://x12.org/codes/claim-adjustment-reason-codes">official reason code list</a>.</li>
