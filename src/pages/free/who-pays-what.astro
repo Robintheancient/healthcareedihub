@@ -13,13 +13,16 @@ const ld = [{
   publisher: { '@type': 'Organization', name: SITE.owner },
 }];
 const examples = [['visit', 'Office visit, copay'], ['mri', 'MRI, deductible not met'], ['met', 'MRI, deductible met'], ['limit', 'MRI, near the yearly limit'], ['out', 'Out of network']];
+// Same bill and allowed amount as the MRI examples; test-who-pays.mjs checks these amounts.
+const compare = [['mri', '$500 of deductible left', 522.48, 89.92], ['met', 'Deductible met', 122.48, 489.92], ['limit', '$50 left to the out-of-pocket limit', 50, 562.4]] as const;
+const usd = (n: number) => '$' + n.toFixed(2);
 ---
 <Base fiction privatePage title="Who Pays What? Medical Claim Calculator" description="Free medical claim calculator. See what the health plan pays, what the member owes and what the provider writes off, step by step."
   crumbs={[{ name: 'Tools', path: '/tools/' }, { name: 'Who pays what?', path: '/free/who-pays-what/' }]} jsonLd={ld}>
   <div class="page wide">
     <div class="kicker">Free · no sign-up needed</div>
     <h1>Who pays what?</h1>
-    <p class="lede">See how a health plan splits a medical bill between the plan, the member and the provider, one step at a time.</p>
+    <p class="lede">Follow a medical bill from the original charge to the payment. See what the plan pays, what the member owes and what the provider writes off, then find each amount on the 835, the electronic payment file.</p>
 
     <div class="wp-examples" role="group" aria-label="Examples">
       <span>Try an example:</span>
@@ -61,9 +64,18 @@ const examples = [['visit', 'Office visit, copay'], ['mri', 'MRI, deductible not
           <div class="wp-bar" aria-hidden="true"><span id="wp-bar-plan" class="plan"></span><span id="wp-bar-member" class="mem"></span><span id="wp-bar-above" class="above"></span></div>
           <dl class="wp-figures" aria-live="polite">
             <div class="plan"><dt>Plan pays</dt><dd id="wp-plan"></dd><dd class="note">Usually goes to the provider</dd></div>
-            <div class="mem"><dt>Member owes</dt><dd id="wp-member"></dd><dd class="note">Includes any copay paid at the desk</dd></div>
+            <div class="mem"><dt id="wp-member-label">Member owes</dt><dd id="wp-member"></dd><dd class="note">Includes any copay paid at the desk</dd></div>
             <div class="above"><dt id="wp-above-label"></dt><dd id="wp-above"></dd><dd class="note" id="wp-above-note"></dd></div>
           </dl>
+          <div id="wp-could" class="wp-could" hidden>
+            <p class="sum"><span>Cost sharing <b id="wp-could-share"></b></span><i>+</i><span>Balance bill <b id="wp-could-balance"></b></span><i>=</i><span>Member could pay up to <b id="wp-could-total"></b></span></p>
+            <p>This assumes the provider can bill the full difference. Surprise billing protections can bar that bill and can also change the cost sharing. <a href="https://www.cms.gov/newsroom/fact-sheets/no-surprises-understand-your-rights-against-surprise-medical-bills">CMS guidance</a></p>
+          </div>
+          <div id="wp-split" class="wp-split">
+            <p>How the <b id="wp-split-total"></b> allowed amount is split</p>
+            <div class="wp-bar" aria-hidden="true"><span id="wp-split-plan" class="plan"></span><span id="wp-split-member" class="mem"></span></div>
+            <p class="ends"><span id="wp-split-plan-t" class="plan"></span><span id="wp-split-member-t" class="mem"></span></p>
+          </div>
           <h2>Step by step</h2>
           <ol class="wp-steps" id="wp-steps"></ol>
         </div>
@@ -72,6 +84,22 @@ const examples = [['visit', 'Office visit, copay'], ['mri', 'MRI, deductible not
     <noscript><p class="notice">The calculator needs JavaScript, because the math is done in your browser and not on a server.</p></noscript>
     <p class="notice warn"><b>This is a teaching estimate, not a bill.</b> It assumes the plan covers the service and approves the claim. The plan's documents and the explanation of benefits (EOB) have the real answer.</p>
 
+    <h2>Compare: same MRI, three answers</h2>
+    <p>All three use the same $1,850.00 bill and $612.40 allowed amount. Only the member's balances for the year change.</p>
+    <ul class="wp-compare">
+      {compare.map(([key, name, member, plan]) => (
+        <li>
+          <b>{name}</b>
+          <div class="wp-bar" aria-hidden="true"><span class="plan" style={`flex-grow:${plan}`}></span><span class="mem" style={`flex-grow:${member}`}></span></div>
+          <span class="plan">Plan pays <b>{usd(plan)}</b></span>
+          <span class="mem">Member pays <b>{usd(member)}</b></span>
+          <button type="button" class="btn outline" data-example={key} aria-label={`Show the math: ${name}`}>Show the math</button>
+        </li>
+      ))}
+    </ul>
+    <p><b>Why does meeting a $500 deductible save the member only $400 here?</b> Once it is met, the member still pays 20% coinsurance on that $500, which is $100. The plan covers the other $400.</p>
+
+    <div id="wp-835">
     <h2>How it looks on the 835</h2>
     <p>The 835 is the electronic payment file the plan sends the provider. Each dollar the plan doesn't pay gets a group code, which says who is responsible, and a reason code. Together with the payment, they add back up to the bill.</p>
     <div class="table-wrap"><table class="wp-codes">
@@ -80,6 +108,14 @@ const examples = [['visit', 'Office visit, copay'], ['mri', 'MRI, deductible not
       <tfoot><tr><th scope="row" colspan="2">Adds up to the billed amount</th><td class="num" id="wp-codes-total"></td></tr></tfoot>
     </table></div>
     <p class="meta">CO means the provider can't bill the member for it. PR means the member is responsible.</p>
+    <details class="wp-example" id="wp-example">
+      <summary>View 835 example</summary>
+      <div class="wp-x12" id="wp-x12" translate="no"></div>
+      <p id="wp-x12-note" role="status"></p>
+      <p class="meta">A made-up excerpt built from the numbers above, not a complete file. It puts the adjustments at claim level to keep it short. On a real 835 they often sit under each service line.</p>
+    </details>
+    <p class="meta" id="wp-example-out" hidden>There is no 835 example for out of network, because the group code for the part above the allowed amount varies.</p>
+    </div>
 
     <h2>What it leaves out</h2>
     <StackTable head={['Situation', 'Why the real answer can differ']} rows={[

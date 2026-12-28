@@ -35,5 +35,15 @@
       allowedCapped: allowed > billed,
     };
   }
-  root.WhoPays = { cents, split };
+  // Claim-level 835 excerpt for an in-network result. Each segment is a list of elements; `part` marks a dollar amount.
+  const amount = (c) => (c % 100 ? (c / 100).toFixed(2) : String(c / 100));
+  function excerpt(r) {
+    const money = (c, part) => ({ text: amount(c), part });
+    const segs = [['CLP', 'CLAIM001', '1', money(r.billed, 'billed'), money(r.plan, 'plan'), r.member ? money(r.member, 'member') : '', '12', 'ABC123']];
+    if (r.writeOff) segs.push(['CAS', 'CO', '45', money(r.writeOff, 'above')]);
+    const pr = [['1', 'deductible'], ['2', 'coinsurance'], ['3', 'copay']].filter(([, k]) => r.share[k]);
+    if (pr.length) segs.push(['CAS', 'PR', ...pr.flatMap(([code, k], i) => [...(i ? [''] : []), code, money(r.share[k], k)])]);
+    return segs;
+  }
+  root.WhoPays = { cents, split, excerpt };
 })(globalThis);
