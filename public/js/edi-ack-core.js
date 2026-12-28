@@ -98,7 +98,7 @@
 
   // A bad value goes back to whoever enters it. Anything else is a mapping question for the EDI team.
   const fixer = (id, loop, type) => (type === 'BE' && loop ? 'enroll' : /^(2010BA|2010CA|2100A)$/.test(loop) ? 'front' : loop === '2010AA' ? 'provider' : /^(HI|SV[123])$/.test(id) ? 'coding' : id === 'CLM' ? 'billing' : 'edi');
-  const at = (s, i) => (s && s.els[i]) || '';
+  const at = (s, i) => ((s && s.els[i]) || '').trim();
   const two = (n) => ('0' + n).slice(-2);
   const upper = (s) => s.charAt(0).toUpperCase() + s.slice(1);
   const pick = (map, k) => (Object.prototype.hasOwnProperty.call(map, k) ? map[k] : undefined);
@@ -219,7 +219,7 @@
       else if (!q.decisions.length) q.answer = 'No decision listed';
       else {
         // Services can be decided one by one, so each different decision is named.
-        const kinds = [...new Set(lines.map(word))], each = kinds.map((k) => `${k.toLowerCase()} (${C.plural(lines.filter((d) => word(d) === k).length, 'service')})`).join('; ');
+        const kinds = [...new Set(lines.map(word))], each = kinds.map((k) => `${k.replace(/^./, (c) => c.toLowerCase())} (${C.plural(lines.filter((d) => word(d) === k).length, 'service')})`).join('; ');
         const same = kinds.length === 1 && (!main || word(main) === kinds[0]) && !q.failed;
         q.answer = !lines.length ? word(main) : same ? kinds[0] : main ? `By service: ${each}. Overall: ${word(main).toLowerCase()}` : upper(each);
       }
@@ -228,8 +228,10 @@
       q.answered = q.benefits > 0 || q.decisions.length > 0;
       // One outcome for each request, so the totals add up to the number of requests.
       const has = (re) => q.decisions.some((d) => re.test(d.code)), only = (re) => q.decisions.every((d) => re.test(d.code));
-      q.outcome = q.failed ? 'error' : !q.decisions.length ? 'other' : only(/^A3$/) ? 'refused' : only(/^A4$/) ? 'pending' : only(/^(A1|A6)$/) ? 'approved' : has(/^A2$/) || has(/^(A1|A6)$/) ? 'partial' : has(/^A3$/) ? 'mixed' : 'other';
+      const odd = q.decisions.filter((d) => !pick(DECISION, d.code)), odds = odd.length > 0;
+      q.outcome = q.failed ? 'error' : !q.decisions.length ? 'other' : only(/^A3$/) ? 'refused' : only(/^A4$/) ? 'pending' : only(/^(A1|A6)$/) ? 'approved' : odds && !has(/^A[234]$/) ? 'unknown' : has(/^A2$/) || has(/^(A1|A6)$/) ? 'partial' : has(/^A3$/) ? 'mixed' : 'other';
       const card = (code, x) => { const d = q.decisions.find((y) => y.code === code); q.reasons.push(Object.assign({ code, seg: d.seg, line: d.line, owner: 'auth', mean: '', where: 'The payer\'s letter or portal' }, x)); };
+      if (odds) card(odd[0].code, { short: 'Status not clear', hold: true, head: odd[0].code ? `The decision code ${odd[0].code} is not one this tool knows` : 'The decision code is blank', mean: 'This does not show that the request was approved or refused.', next: 'Don\'t send it again yet. Ask the payer what it decided.' });
       if (has(/^A2$/) && !q.refused) card('A2', { short: 'Partly approved', follow: true, head: 'The payer approved only part of this request', next: 'Compare what was approved with what was asked: services, visits and dates. Treat only that part as approved, and ask the payer about the rest.' });
       if (has(/^A4$/)) card('A4', { short: 'Pending', hold: true, head: q.outcome === 'pending' ? 'The payer has not decided yet' : 'The payer has not decided part of this yet', mean: 'Pended is not approved.', next: 'Don\'t send it again. Check whether the payer still needs records, and wait for its decision.' });
       if (q.refused) {
@@ -366,13 +368,13 @@
   const AS999 = { AK3: 'IK3', AK4: 'IK4', AK5: 'IK5' };
   function read999(segs, base, sent) {
     const out = { name: at(segs[0], 1), type: '', version: '', group: '', sets: [], state: 'unclear', included: 0, received: 0, accepted: 0, groupReasons: [], warnings: [] };
-    let set = null, ik3 = null;
+    let set = null, ik3 = null, counted = false, whole = false;
     const where = (loop) => { const l = pick(LOOPS[out.type] || {}, loop); return l ? `${l}, loop ${loop}` : loop ? 'loop ' + loop : ''; };
     segs.forEach((s, i) => {
       const line = base + i, id999 = pick(AS999, s.id) || s.id;
       if (s.id === 'AK1') { out.type = at(s, 1); out.group = at(s, 2); out.version = at(s, 3); }
       else if (s.id === 'AK2') {
-        set = { type: at(s, 1), no: at(s, 2), state: 'unclear', reasons: [], line, sent: null };
+        set = { type: at(s, 1), no: at(s, 2), state: 'unclear', status: null, reasons: [], line, seg: s, sent: null };
         ik3 = null; out.sets.push(set);
         if (sent && sent.sets) set.sent = sent.sets.find((x) => x.no === set.no && (x.group === null || x.group === out.group)) || null;
       } else if (id999 === 'IK3' && set) {
@@ -401,6 +403,7 @@
         ik3.kids.push(r); set.reasons.push(r);
       } else if (id999 === 'IK5' && set) {
         const a = at(s, 1);
+        set.status = { seg: s, line, code: a };
         set.state = a === 'A' ? 'accepted' : a === 'E' ? 'noted' : /^[RMWX]$/.test(a) ? 'rejected' : 'unclear';
         for (let k = 2; k < s.els.length; k++) { const c = at(s, k), t = pick(SET, c) || (c && !/^I?5$/.test(c) ? `The transaction has error ${c}, which this tool does not explain yet` : ''); if (t) set.reasons.push({ code: c, seg: s, line, owner: 'edi', short: 'Transaction envelope', head: t, mean: '', where: 'ST and SE', next: 'Correct the envelope settings in the system that builds the file.' }); }
         if (set.state === 'rejected' && !set.reasons.length) set.reasons.push({ code: at(s, 2) || a, seg: s, line, owner: 'edi', short: 'No detail', head: 'The transaction was rejected, but the ' + out.name + ' gives no detail', mean: '', where: 'Not known', next: 'Ask the receiver which rule failed.' });
@@ -409,23 +412,29 @@
         const a = at(s, 1);
         out.state = a === 'A' ? 'accepted' : a === 'E' ? 'noted' : a === 'P' ? 'partial' : /^[RMWX]$/.test(a) ? 'rejected' : 'unclear';
         [out.included, out.received, out.accepted] = [2, 3, 4].map((k) => Number(at(s, k)) || 0);
+        counted = /^\d+$/.test(at(s, 3)) && /^\d+$/.test(at(s, 4));
         for (let k = 5; k < s.els.length; k++) { const t = at(s, k); if (t) out.groupReasons.push({ code: t, seg: s, line, owner: 'edi', short: 'Group envelope', head: pick(GROUP, t) || `The group was rejected with error ${t}`, mean: '', where: 'GS and GE', next: 'Correct the envelope settings in the system that builds the file.' }); }
+        // A group turned down for a reason of its own takes every transaction with it, whatever each one says.
+        whole = out.state === 'rejected' && !out.accepted && out.groupReasons.length > 0;
         if (out.state === 'rejected' && !out.groupReasons.length && !out.sets.some((x) => x.state === 'rejected')) out.groupReasons.push({ code: a, seg: s, line, owner: 'edi', short: 'No detail', head: 'The group was rejected, but the ' + out.name + ' gives no detail', mean: '', where: 'Not known', next: 'Ask the receiver which rule failed.' });
-        if (out.included !== out.received) out.warnings.push(`The sender's count says ${C.plural(out.included, 'transaction')}, but the receiver got ${out.received}. Part of the file may be missing.`);
+        if (/^\d+$/.test(at(s, 2)) && /^\d+$/.test(at(s, 3)) && out.included !== out.received) out.warnings.push(`The sender's count says ${C.plural(out.included, 'transaction')}, but the receiver got ${out.received}. Part of the file may be missing.`);
       }
     });
     out.label = pick(TYPES, out.type) || out.type;
     // The group's own totals (AK9) against the transactions listed. Some receivers list only the rejected ones.
     const no = out.sets.filter((x) => x.state === 'rejected').length, yes = out.sets.filter((x) => /^(accepted|noted)$/.test(x.state)).length, unnamed = out.received - out.sets.length;
     out.listed = no;
-    out.off = out.state === 'rejected' && !out.accepted ? Math.max(out.received, out.sets.length, 1) : Math.max(no, out.received - out.accepted);
+    out.unread = out.state === 'rejected' && !out.accepted ? [] : out.sets.filter((x) => x.state === 'unclear');
+    out.off = out.state === 'rejected' && !out.accepted ? Math.max(out.received, out.sets.length, 1) : Math.max(no, counted && out.state !== 'unclear' ? out.received - out.accepted : 0);
     out.total = Math.max(out.received, out.sets.length, out.off);
-    out.passed = out.received ? Math.max(0, Math.min(out.accepted, out.total - out.off)) : out.off === out.total ? 0 : yes;
-    if (out.sets.length && out.received) {
-      const totals = `The ${out.name} for group ${out.group} says ${out.received} received and ${out.accepted} accepted`;
-      if (unnamed < 0 || yes > out.accepted || no > out.received - out.accepted) out.warnings.push(`${totals}, but the transactions it lists don't add up to that. Ask the receiver which is right.`);
-      else if (unnamed > 0) out.warnings.push(`${totals}, but it gives details for only ${out.sets.length}. ${unnamed === 1 ? 'One more transaction is' : `${unnamed} more transactions are`} not named, so check that nothing is missing.`);
-    }
+    out.passed = counted && out.state !== 'unclear' ? Math.max(Math.min(yes, out.total - out.off), Math.min(out.accepted, out.total - out.off) - out.unread.length) : out.off === out.total ? 0 : yes;
+    const { state, received, accepted } = out, word = { accepted: 'accepted', noted: 'accepted with errors', partial: 'partly accepted', rejected: 'rejected' }[state], passing = /^(accepted|noted)$/.test(state);
+    // The group's status, its counts and the transactions it lists should tell one story. If not, nothing here is certain.
+    out.conflict = (passing && no > 0) || (state === 'rejected' && yes > 0 && !whole) || (counted && (accepted > received || (passing && accepted < received) || (state === 'rejected' && accepted > 0) || (state === 'partial' && (!accepted || accepted === received)) || unnamed < 0 || (yes > accepted && !whole) || no > received - accepted));
+    if (out.conflict) out.warnings.push(`The ${out.name} for group ${out.group} ${word ? `is marked ${word}` : 'has no clear status'}${counted ? `, with ${received} received and ${accepted} accepted` : ''}.${out.sets.length ? ` It lists ${yes} accepted and ${no} rejected.` : ''} These don't agree.`);
+    else if (out.sets.length && unnamed > 0 && (counted || state === 'partial')) out.warnings.push(`The ${out.name} for group ${out.group} says ${received} received and ${counted ? accepted : 'an unknown number'} accepted, but it gives details for only ${out.sets.length}. ${unnamed === 1 ? 'One more transaction is' : `${unnamed} more transactions are`} not named, so check that nothing is missing.`);
+    // A status this tool can't read is neither a yes nor a no, whatever the group says.
+    out.unread.forEach((x) => { const y = x.status; x.reasons.unshift({ code: y ? y.code : '', seg: y ? y.seg : x.seg, line: y ? y.line : x.line, owner: 'edi', hold: true, short: 'Status not clear', head: !y ? 'No status was given for this transaction' : y.code ? `The status ${y.code} is not one this tool knows` : 'The status for this transaction is blank', mean: 'This does not show that it was accepted or rejected.', where: `${out.name === '997' ? 'AK501' : 'IK501'}, the transaction's own status`, next: 'Don\'t send it again yet. Ask the receiver whether it was accepted.' }); });
     return out;
   }
 
@@ -471,19 +480,25 @@
 
   function read(text, sentText) {
     const r = C.check(text), sent = readSent(sentText);
-    const out = { empty: r.empty, notEdi: r.notEdi, production: r.production || !!(sent && sent.production), ta1: [], nines: [], cas: [], advice: [], asks: [], other: {}, status277: 0, cut: 0, sent: sent && !sent.bad ? sent : null, sentBad: !!(sent && sent.bad), warnings: [] };
+    const out = { empty: r.empty, notEdi: r.notEdi, production: r.production || !!(sent && sent.production), ta1: [], nines: [], cas: [], advice: [], asks: [], other: {}, status277: 0, cut: 0, repeats: 0, sent: sent && !sent.bad ? sent : null, sentBad: !!(sent && sent.bad), warnings: [] };
     if (r.empty || r.notEdi) return out;
-    let from = -1, gsVersion = '';
+    let from = -1, gsVersion = '', envelope = '', group = '';
+    const seen = new Set();
+    // The same answer pasted or sent twice: same envelope, same group and the same words. It is counted once and reported.
+    const again = (segs) => { const k = [envelope, group, ...segs.map((s) => s.els.join('\u0001'))].join('\u0002'); if (seen.has(k)) { out.repeats++; return true; } seen.add(k); return false; };
     r.segments.forEach((s, i) => {
+      if (s.id === 'ISA') { envelope = [6, 8, 13].map((k) => at(s, k).trim()).join('|'); group = ''; }
       if (s.id === 'TA1') {
+        if (again([s])) return;
         const a = at(s, 4), n = at(s, 5);
         out.ta1.push({ no: at(s, 1), state: a === 'A' ? 'accepted' : a === 'E' ? 'noted' : a === 'R' ? 'rejected' : 'unclear', reason: { code: n, seg: s, line: i + 1, owner: 'edi', short: 'Envelope', head: pick(NOTE, n) || `The envelope was rejected with note ${n || 'not given'}`, mean: '', where: 'ISA and IEA', next: a === 'E' ? 'Correct the trading partner settings before the next file.' : 'Correct the trading partner settings, then send the whole file again.' } });
-      } else if (s.id === 'GS') gsVersion = at(s, 8);
+      } else if (s.id === 'GS') { gsVersion = at(s, 8); group = [2, 3, 6].map((k) => at(s, k)).join('|'); }
       else if (s.id === 'ST') { if (from >= 0) out.cut++; from = i; }
       else if (s.id === 'SE' && from >= 0) { take(r.segments.slice(from, i + 1), from + 1); from = -1; }
     });
     if (from >= 0) { out.cut++; take(r.segments.slice(from), from + 1); }
     function take(segs, base) {
+      if (again(segs)) return;
       const t = at(segs[0], 1), v = at(segs[0], 3) || gsVersion, bht = segs.find((s) => s.id === 'BHT');
       if (t === '999' || t === '997') out.nines.push(read999(segs, base, out.sent));
       else if (t === '277' && (/X214/.test(v) || (!/X21[23]/.test(v) && at(bht, 6) === 'TH'))) out.cas.push(read277(segs, base, out.sent));
@@ -494,22 +509,49 @@
     }
     if (out.cut) out.warnings.push('A transaction has no SE segment at the end, so this file may be cut off and some answers may be missing.');
     out.nines.concat(out.cas, out.advice, out.asks).forEach((x) => out.warnings.push(...x.warnings));
+    if (out.repeats) out.warnings.unshift(`${out.repeats === 1 ? 'One answer in this file is an exact repeat' : `${out.repeats} answers in this file are exact repeats`} of one already counted. Each answer is counted once below.`);
+    const recs = out.advice.flatMap((a) => a.records), claims = out.cas.flatMap((c) => c.claims), asks = out.asks.flatMap((a) => a.asks.map((q) => Object.assign(q, { type: a.type }))), sets = out.nines.flatMap((n) => n.sets.map((x) => Object.assign(x, { group: n.group })));
+    // The same number in two different answers may be an update, so both stay and the reader is told. `clash` marks answers that disagree.
+    const twice = (items, key, word, result) => {
+      const m = new Map();
+      items.forEach((x) => { const k = key(x); if (k) m.set(k, (m.get(k) || []).concat(x)); });
+      const same = [...m.values()].filter((v) => v.length > 1);
+      same.filter((v) => new Set(v.map(result)).size > 1).forEach((v) => v.forEach((x) => { x.clash = true; out.clash = true; }));
+      if (same.length) out.warnings.push(`${C.plural(same.length, word)} ${same.length === 1 ? 'appears' : 'appear'} more than once here, in answers that are not identical. Each one is counted. Check whether a later answer replaces an earlier one.`);
+    };
+    const refused = (x) => x.state === 'rejected';
+    twice(out.ta1, (x) => x.no, 'interchange number', refused);
+    twice(out.nines, (x) => x.group && [x.name, x.type, x.group].join('|'), 'group number', (n) => n.state + '|' + n.sets.map((x) => x.no + x.state).sort().join());
+    twice(claims, (x) => x.id, 'claim number', refused);
+    twice(recs, (x) => (x.id || x.set) && [x.type, x.group || '', x.set, x.id].join('|'), 'record number', refused);
+    twice(asks, (x) => x.id && x.type + '|' + x.id, 'trace number', (x) => x.outcome + x.failed);
     if (out.sent) {
-      const lost = out.nines.some((n) => n.sets.some((x) => !x.sent)), none = out.cas.some((c) => c.claims.length && !c.claims.some((x) => out.sent.claims.has(x.id)));
-      if (lost || none || out.advice.some((a) => a.items.length && !a.items.some((x) => x.sent)) || out.asks.some((a) => a.asks.length && !a.asks.some((x) => out.sent.asks.has(x.id)))) out.warnings.push('The file you sent does not match this answer. Its control, claim or trace numbers are different, so the lines you sent can\'t be shown.');
+      // How much of this answer was found in the sent file. `link` is shown on each card that has no line to show.
+      const mark = (items, map) => items.forEach((x) => { x.link = !map.has(x.id) ? 'no' : map.get(x.id) ? 'yes' : 'twice'; });
+      mark(claims, out.sent.claims); mark(asks, out.sent.asks);
+      sets.concat(recs).forEach((x) => { x.link = x.sent ? 'yes' : 'no'; });
+      const kinds = [[claims, 'claim'], [sets, 'transaction'], [recs, 'record'], [asks.filter((x) => x.type === '271'), 'eligibility check'], [asks.filter((x) => x.type === '278'), 'authorization request']].filter(([x]) => x.length), linked = (x) => x.filter((y) => y.link !== 'no').length;
+      if (kinds.length && !kinds.some(([x]) => linked(x))) {
+        kinds.forEach(([x]) => x.forEach((y) => { y.link = ''; }));
+        out.warnings.push('The file you sent does not match this answer. Its control, claim or trace numbers are different, so the lines you sent can\'t be shown.');
+      } else kinds.filter(([x]) => linked(x) < x.length).forEach(([x, word]) => out.warnings.push(`${linked(x)} of ${C.plural(x.length, word)} ${linked(x) === 1 ? 'was' : 'were'} found in the file you sent. ${x.length - linked(x) === 1 ? 'The other one has' : 'The others have'} no line to show.`));
     }
     return out;
   }
 
+  const CONFIRM = 'ask the receiver to confirm this result, because the totals and the list in its answer don\'t agree.', LATEST = 'check which answer is the latest, because another answer here gives a different result for the same number.';
   // Everything that was turned away, one entry per claim, transaction, group or envelope.
   function problems(r) {
-    const list = [], hold = [], noted = [];
-    r.ta1.filter((t) => t.state === 'rejected').forEach((t) => list.push({ kind: 'envelope', id: t.no, title: 'Whole interchange ' + t.no, reasons: [t.reason] }));
+    const list = [], hold = [], noted = [], many = new Set(r.nines.map((n) => n.group)).size > 1;
+    r.ta1.filter((t) => t.state === 'rejected').forEach((t) => list.push({ kind: 'envelope', id: t.no, title: 'Whole interchange ' + t.no, confirm: t.clash ? LATEST : '', reasons: [t.reason] }));
     r.ta1.filter((t) => t.state === 'noted').forEach((t) => noted.push({ kind: 'envelope', id: t.no, title: `Interchange ${t.no}, accepted with an error`, reasons: [t.reason] }));
     r.nines.forEach((n) => {
       if (n.groupReasons.length && n.state !== 'accepted') (n.state === 'noted' ? noted : list).push({ kind: 'group', id: n.group, title: n.state === 'rejected' ? 'Whole group ' + n.group : `Group ${n.group}, ${n.state === 'noted' ? 'accepted with errors' : 'errors listed'}`, reasons: n.groupReasons });
-      n.sets.filter((s) => s.state === 'rejected').forEach((s) => list.push({ kind: 'set', id: s.no, title: `${s.type} transaction ${s.no}`, claims: s.sent ? s.sent.claims : null, reasons: s.reasons }));
-      n.sets.filter((s) => s.state === 'noted' && s.reasons.length).forEach((s) => noted.push({ kind: 'set', id: s.no, title: `${s.type} transaction ${s.no}, accepted with errors`, claims: null, reasons: s.reasons }));
+      const own = many ? ` in group ${n.group}` : '', confirm = n.conflict ? CONFIRM : n.clash ? LATEST : '';
+      if (confirm) list.forEach((p) => { if (p.kind === 'group' && p.reasons === n.groupReasons) p.confirm = confirm; });
+      n.unread.forEach((s) => hold.push({ kind: 'set', id: s.no, title: `${s.type} transaction ${s.no}${own}, status not clear`, claims: s.sent ? s.sent.claims : null, link: s.link, reasons: s.reasons }));
+      n.sets.filter((s) => s.state === 'rejected').forEach((s) => list.push({ kind: 'set', id: s.no, confirm, link: s.link, title: `${s.type} transaction ${s.no}${own}`, claims: s.sent ? s.sent.claims : null, reasons: s.reasons }));
+      n.sets.filter((s) => s.state === 'noted' && s.reasons.length).forEach((s) => noted.push({ kind: 'set', id: s.no, title: `${s.type} transaction ${s.no}${own}, accepted with errors`, claims: null, reasons: s.reasons }));
     });
     r.cas.forEach((c) => {
       c.refused.forEach((x) => list.push({ kind: 'all', id: x.name || x.batch, title: x.level === '21' ? 'Whole claim file ' + x.batch : 'All claims from ' + x.name, reasons: x.reasons }));
@@ -521,11 +563,12 @@
     r.asks.forEach((a) => {
       const what = a.type === '271' ? 'Eligibility check' : 'Authorization request';
       a.whole.forEach((w) => list.push({ kind: 'ask', id: '', title: w.title, reasons: w.reasons }));
-      a.asks.filter((x) => x.reasons.length).forEach((x) => (x.outcome === 'pending' ? hold : list).push({ kind: 'ask', id: x.id, title: `${what} ${x.id || '(no trace number)'}`, claim: { name: x.name, member: x.member, amount: null, date: '' }, answer: x.answered ? x.answer : '', reasons: x.reasons }));
+      a.asks.filter((x) => x.reasons.length).forEach((x) => (/^(pending|unknown)$/.test(x.outcome) ? hold : list).push({ kind: 'ask', id: x.id, title: `${what} ${x.id || '(no trace number)'}`, claim: { name: x.name, member: x.member, amount: null, date: '' }, confirm: x.clash ? LATEST : '', answer: x.answered ? x.answer : '', link: x.link, reasons: x.reasons }));
     });
     // Errors on something that was accepted come last, because nothing there needs to be sent again.
     noted.forEach((p) => { p.noted = true; });
     hold.forEach((p) => { p.hold = true; });
+    list.concat(hold, noted).forEach((p) => { if (!p.claim) return; if (p.link === undefined) p.link = p.claim.link; if (p.claim.clash) p.confirm = LATEST; });
     return list.concat(hold, noted);
   }
 
@@ -538,7 +581,7 @@
 
   // A plain-text list to paste into an email or a ticket. Never holds names, member IDs or values from the file.
   function fixList(list) {
-    return list.map((p) => `${p.title}\n` + p.reasons.map((r) => `- ${r.head}${r.svc ? ` (service line ${r.svc})` : ''}${r.claim ? ` (claim ${r.claim})` : ''}\n  ${r.hold || r.follow ? 'Usually followed up by' : 'Usually fixed by'}: ${OWNERS[r.owner]}\n  Look at: ${r.where}\n  Next: ${r.next}${r.say ? ' The payer says: ' + r.say : ''}`).join('\n')).join('\n\n');
+    return list.map((p) => `${p.title}\n` + (p.confirm ? `First: ${p.confirm}\n` : '') + p.reasons.map((r) => `- ${r.head}${r.svc ? ` (service line ${r.svc})` : ''}${r.claim ? ` (claim ${r.claim})` : ''}\n  ${r.hold || r.follow ? 'Usually followed up by' : 'Usually fixed by'}: ${OWNERS[r.owner]}\n  Look at: ${r.where}\n  Next: ${r.next}${r.say ? ' The payer says: ' + r.say : ''}`).join('\n')).join('\n\n');
   }
 
   root.EdiAck = { read, problems, byReason, fixList, lineText, OWNERS, STATUS, ASK, X12_STATUS };

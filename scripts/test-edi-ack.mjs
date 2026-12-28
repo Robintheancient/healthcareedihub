@@ -178,7 +178,7 @@ test('277CA: an unknown category is unclear, not received', () => {
 for (const [name, seg] of [['997', 'AK5'], ['999', 'IK5']]) test(`${name}: totals come from AK9 when a transaction is not listed`, () => {
   const file = (ak9, one = '') => `ST*${name}*0001~AK1*HS*801~${one}AK2*270*0002~${seg}*R*1~AK2*270*0003~${seg}*R*1~${ak9}~SE*8*0001~`;
   const n = A.read(file('AK9*P*3*3*1')).nines[0]; assert.deepEqual([n.total, n.off, n.passed], [3, 2, 1]); assert.match(n.warnings.join(), /3 received and 1 accepted, but it gives details for only 2/);
-  assert.match(A.read(file('AK9*P*3*3*2')).nines[0].warnings.join(), /don't add up/);
+  assert.match(A.read(file('AK9*P*3*3*2')).nines[0].warnings.join(), /don't agree/);
   assert.equal(A.read(file('AK9*P*3*3*1', `AK2*270*0001~${seg}*A~`)).nines[0].warnings.length, 0);
 });
 test('278: every request has exactly one outcome, and a partial approval gets its own card', () => {
@@ -196,3 +196,48 @@ test('999: AK9 decides how many were rejected, even when fewer are listed', () =
 test('278: refused plus pending is never called partly approved', () => assert.equal(one(auth(EV + 'HL*5*4*SS*0~HCR*A3~HL*6*4*SS*0~HCR*A4~')).outcome, 'mixed'));
 test('271: an error the payer is holding is marked as wait, not fix', () => assert.equal(A.problems(A.read(elig(sub('T1', 'AAA*N**42*Y~'))))[0].reasons[0].ask, 'wait'));
 test('277CA: a rejection in the last status part is explained', () => assert.match(heads(ca(pt('C1', 'STC*A1:19:PR*20261214**10******A3:33:IL'))).join(), /could not find this member/));
+
+// ---- Cases from the QA review of December 27, 2026 ----
+const group = (ak9, sets) => A.read(`ST*999*0001~AK1*HC*7~${sets.map((c, i) => `AK2*837*000${i + 1}~IK5*${c}~`).join('')}${ak9 ? ak9 + '~' : ''}SE*8*0001~`);
+test('999: an unknown or blank transaction status is held, even when the group was accepted', () => {
+  for (const c of ['Z', '']) {
+    const r = group('AK9*A*2*2*2', [c, 'A']), p = A.problems(r);
+    assert.deepEqual(r.nines[0].unread.map((x) => x.no), ['0001']); assert.equal(p.length, 1); assert.equal(p[0].hold, true); assert.equal(p[0].reasons[0].code, c); assert.equal(p[0].reasons[0].line, 4);
+  }
+  const r = group('AK9*P*4*4*2', ['', 'E', 'R*5', 'A']); assert.equal(r.nines[0].unread.length, 1); assert.equal(r.nines[0].listed, 1);
+});
+test('999: totals that disagree with the list are marked as a conflict', () => {
+  for (const [ak9, sets] of [['AK9*A*2*2*0', ['A', 'A']], ['AK9*A*2*2*2', ['R*5', 'A']], ['AK9*R*2*2*0', ['A', 'A']], ['AK9*P*2*2*2', ['A', 'A']], ['AK9*R*2*2*1', []], ['AK9*A', ['R*5']], ['AK9*A*1*1', ['R*5']], ['AK9*R*2*2*0', ['R*5', 'A']]]) assert.equal(group(ak9, sets).nines[0].conflict, true, ak9);
+  for (const [ak9, sets] of [['AK9*A*2*2*2', ['A', 'A']], ['AK9*E*1*1*1', ['E*5']], ['AK9*P*3*3*1', ['R*5']], ['AK9*R*3*3*0', ['R*5']], ['AK9*R*3*3*0*4', ['R*5', 'A', 'A']], ['AK9*A', ['A']], ['', ['A']]]) assert.ok(!group(ak9, sets).nines[0].conflict, ak9);
+  assert.match(A.fixList(A.problems(group('AK9*A*2*2*2', ['R*5', 'A']))), /First: ask the receiver to confirm/);
+});
+test('the same answer twice is counted once and reported, and a changed answer is kept', () => {
+  const env = (body) => `ISA*00*          *00*          *ZZ*A              *ZZ*B              *261214*0900*^*00501*000000001*0*T*:~GS*HN*A*B*20261214*0900*1*X*005010X214~${body}GE*1*1~IEA*1*000000001~`;
+  const a = env(ca(pt('C1', 'STC*A3:33:IL*20261214*U*10'))), b = env(ca(pt('C1', 'STC*A2:20:PR*20261215*WQ*10')));
+  const r = A.read(a + a + a); assert.equal(r.repeats, 2); assert.equal(r.cas.length, 1); assert.match(r.warnings[0], /2 answers in this file are exact repeats/);
+  const c = A.read(a + b); assert.equal(c.repeats, 0); assert.deepEqual(c.cas.map((x) => x.claims[0].state), ['rejected', 'accepted']); assert.match(c.warnings.join(), /1 claim number appears more than once/);
+  assert.equal(A.read(a + a.replaceAll('000000001', '000000002')).repeats, 0);
+});
+test('a partly matching sent file says how many were found, and marks the rest', () => {
+  const text = ca(pt('C1', 'STC*A3:33:IL*20261214*U*10') + pt('C2', 'STC*A3:33:IL*20261214*U*10')), sent = 'ST*837*0001~NM1*IL*1*A*B~CLM*C1*10~SE*4*0001~';
+  const r = A.read(text, sent); assert.match(r.warnings.join(), /1 of 2 claims was found/); assert.deepEqual(A.problems(r).map((p) => p.link), ['yes', 'no']);
+  assert.match(A.read(text, sent.replace('C1', 'C9')).warnings.join(), /does not match this answer/);
+});
+test('278: an unknown decision code is held', () => { const r = A.read(auth('HL*4*3*EV*0~TRN*2*R1*9~HCR*ZZ~')); assert.equal(r.asks[0].asks[0].outcome, 'unknown'); assert.equal(A.problems(r)[0].hold, true); assert.equal(A.read(auth('HL*4*3*EV*0~TRN*2*R1*9~HL*5*4*SS*0~HCR*ZZ~HL*6*4*SS*0~HCR*A1~')).asks[0].asks[0].outcome, 'unknown'); });
+test('999: an unread status is never counted as accepted, and an unknown AK901 rejects nothing by itself', () => {
+  const n = group('AK9*P*2*2*1', ['R*5', 'Z']).nines[0]; assert.deepEqual([n.off, n.passed, n.unread.length], [1, 0, 1]);
+  const z = group('AK9*Z*2*2*0', ['Z', 'Z']).nines[0]; assert.deepEqual([z.off, z.passed, z.unread.length], [0, 0, 2]);
+});
+test('999: padded counts still count, a missing count is reported, and a blank AK902 raises no alarm', () => {
+  assert.equal(group('AK9*P*3*3*1 ', ['R*5']).nines[0].off, 2);
+  assert.match(group('AK9*P*3*3', ['R*5']).warnings.join(), /unknown number accepted, but it gives details for only 1/);
+  assert.equal(group('AK9*A**2*2', ['A', 'A']).warnings.length, 0);
+});
+test('answers that disagree about one number ask for the latest before anything is sent again', () => {
+  const g = (ak9) => `ST*999*0001~AK1*HC*7~${ak9}~SE*4*0001~`, r = A.read(g('AK9*R*2*2*0*3') + g('AK9*A*2*2*2'));
+  assert.equal(r.clash, true); assert.match(r.warnings.join(), /1 group number appears/); assert.match(A.problems(r)[0].confirm, /latest/);
+  const c = A.read(ca(pt('C1', 'STC*A3:33:IL*20261214*U*10')) + ca(pt('C1', 'STC*A2:20:PR*20261215*WQ*10'))); assert.match(A.fixList(A.problems(c)), /First: check which answer is the latest/);
+  const t = A.read(['R*020', 'A*000'].map((x) => `ISA*00*          *00*          *ZZ*A              *ZZ*B              *261214*0905*^*00501*000007701*0*T*:~TA1*000000701*261216*0900*${x}~IEA*0*000007701~`).join('')); assert.equal(t.clash, true); assert.ok(A.problems(t)[0].confirm);
+  assert.ok(!A.read(g('AK9*A*2*2*2') + g('AK9*A*2*2*2').replace('*7~', '*8~')).clash);
+});
+test('999: cards name the group when there is more than one', () => { const g = (no, c) => `ST*999*000${no}~AK1*HC*${no}~AK2*837*0001~IK5*${c}~AK9*P*2*2*1~SE*5*000${no}~`; assert.deepEqual(A.problems(A.read(g(7, 'R*5') + g(8, 'Z'))).map((p) => p.title), ['837 transaction 0001 in group 7', '837 transaction 0001 in group 8, status not clear']); });
