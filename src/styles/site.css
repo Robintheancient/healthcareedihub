@@ -1209,8 +1209,14 @@ ul.start-row ol { margin: 0; padding-left: 20px; } ul.start-row ol li { padding:
 }
 
 /* Rejection reader */
-.page .rr-types { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 18px; padding: 0; font-size: 15px; }
-.rr-types li { padding: 5px 12px; border-radius: 8px; background: #eaf4f2; } .rr-types b { font-family: var(--font-head); color: var(--a); margin-right: 5px; }
+.page .rr-types ul { list-style: none; display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 0; padding: 0; font-size: 15px; }
+.rr-types b { font-family: var(--font-head); color: var(--a); margin-right: 5px; }
+.rr-types.rr-more { margin: 0 0 14px; }
+.rr-eg summary { cursor: pointer; min-height: 44px; padding: 10px 6px; font: 600 15px/24px var(--font-head); color: var(--a); }
+.rr-eg[open] { flex-basis: 100%; } .rr-eg div { display: flex; flex-wrap: wrap; gap: 8px; }
+.rr-jump { scroll-margin: 16px; font: 600 16px/1.5 var(--font-head); margin: 0 0 16px; } .rr-jump[hidden] { display: none; }
+.page .rr-source { margin: 22px 0 -8px; font: 700 14px/1.5 var(--font-head); color: var(--soft); scroll-margin-top: 16px; } .rr-source:empty { display: none; }
+#rr-learn:not(:has(a:not([hidden]))) { display: none; } #rr-learn a { margin-right: 18px; }
 .rr-form textarea { height: 150px; min-height: 120px; }
 .rr-out[hidden], .rr-out [hidden] { display: none; }
 #rr-reasons-box { margin-bottom: 34px; }

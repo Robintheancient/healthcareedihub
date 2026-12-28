@@ -19,15 +19,20 @@ const quiet = { autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', 
   <div class="page wide">
     <div class="kicker">Free · no sign-up needed</div>
     <h1>Rejection reader</h1>
-    <p class="lede">Paste the answer you got back to see what was rejected, why, and what to do next, in plain English.</p>
-    <ul class="rr-types" aria-label="Files it reads"><li><b>TA1</b> Envelope</li><li><b>999</b> File format</li><li><b>997</b> File format, older</li><li><b>277CA</b> Claims</li><li><b>824</b> Enrollment and other records</li><li><b>271</b> Eligibility</li><li><b>278</b> Authorization</li></ul>
+    <p class="lede">Paste a test X12 response to see what passed, what needs attention and where to look in the file you sent.</p>
     <div class="notice warn" id="rr-rule"><b>Use test data only.</b> Don't paste real patient, member or claim data, even though this page keeps the file on your device.</div>
 
-    <div class="wp-examples" role="group" aria-label="Samples"><span>Try a sample:</span>{samples.map(([k, t]) => <button type="button" data-sample={k} aria-pressed="false">{t}</button>)}</div>
+    <details class="rr-more rr-types"><summary>X12 responses it reads <span>7</span></summary>
+      <ul><li><b>TA1</b> Envelope</li><li><b>999</b> File format</li><li><b>997</b> File format, older</li><li><b>277CA</b> Claims</li><li><b>824</b> Enrollment and other records</li><li><b>271</b> Eligibility</li><li><b>278</b> Prior authorization</li></ul>
+    </details>
+    <div class="wp-examples rr-samples" role="group" aria-label="Examples"><span>Try an example:</span>{samples.slice(0, 2).map(([k, t]) => <button type="button" data-sample={k} aria-pressed="false">{t}</button>)}
+      <details class="rr-eg"><summary>More examples</summary><div>{samples.slice(2).map(([k, t]) => <button type="button" data-sample={k} aria-pressed="false">{t}</button>)}</div></details>
+    </div>
+    <p id="rr-jump" class="rr-jump" hidden><span id="rr-jump-text"></span> <button type="button" class="code-eg" id="rr-view">View results</button></p>
     <form id="rr-form" class="edi-form rr-form" autocomplete="off" translate="no">
       <fieldset id="rr-controls" disabled>
         <legend class="sr-only">Your test files</legend>
-        <label for="rr-in">Paste the test file you got back</label>
+        <label for="rr-in">Paste the test response you got back</label>
         <textarea id="rr-in" rows="6" {...quiet} aria-describedby="rr-rule" placeholder="ISA*00*          *00*          *ZZ*…"></textarea>
         <details id="rr-more" class="rr-more">
           <summary>Add the file you sent <span id="rr-sent-on">Optional</span></summary>
@@ -45,31 +50,35 @@ const quiet = { autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', 
     </form>
     <noscript><p class="notice">The reader needs JavaScript, because the work is done in your browser and not on a server.</p></noscript>
 
+    <p class="rr-source" id="rr-source" tabindex="-1"></p>
     <p class="edi-status" id="rr-status" role="status" aria-live="polite"></p>
     <div id="rr-prod" class="notice warn" hidden><b>This file is marked as production (ISA15 is P).</b> If it holds real patient data, press Clear now and use a test file.</div>
     <div id="rr-out" class="rr-out" translate="no" hidden>
       <ol class="rr-gates" id="rr-gates" aria-label="The answers in this file"></ol>
       <ul class="edi-issues" id="rr-warnings"></ul>
       <section id="rr-reasons-box">
-        <h2>What went wrong</h2>
-        <p class="meta">Select a reason to see only those.</p>
+        <h2>Reasons</h2>
+        <p class="meta" id="rr-issues"></p>
         <ol class="rr-reasons" id="rr-reasons"></ol>
       </section>
       <section id="rr-fix">
         <div class="x8-bar">
-          <h2 id="rr-fix-title">What to fix</h2>
+          <h2 id="rr-fix-title" tabindex="-1">What needs attention</h2>
           <div class="x8-get"><span id="rr-copied" role="status"></span><button type="button" class="btn primary" id="rr-copy">Copy the fix list</button></div>
         </div>
+        <p class="meta">The copied list leaves out names and member IDs, but claim and trace numbers can still identify someone. On this page, a message written by the payer always shows as it was sent.</p>
         <p id="rr-resend"></p>
-        <label class="cmp-check"><input type="checkbox" id="rr-who" /><span>Show patient names, member IDs and other personal details</span></label>
+        <p id="rr-learn"><a id="rr-learn-271" href={u('/transactions/270-271/')} hidden>How an eligibility check works (270/271)</a> <a id="rr-learn-278" href={u('/transactions/278/')} hidden>How prior authorization works (278)</a></p>
+        <label class="cmp-check"><input type="checkbox" id="rr-who" /><span>Show names, member IDs and other personal details for this result only</span></label>
+        <span id="rr-said" class="sr-only" role="status"></span>
         <p id="rr-filter" class="x8-filter" hidden>Showing only <b id="rr-filter-name"></b> <button type="button" class="code-eg" id="rr-unfilter">Show all</button></p>
         <ol class="rr-list" id="rr-list"></ol>
         <div class="edi-pager" id="rr-pager" hidden><button type="button" class="btn outline" id="rr-prev">Previous</button><span id="rr-range"></span><button type="button" class="btn outline" id="rr-next">Next</button></div>
       </section>
       <section id="rr-ok-box">
-        <h2>Accepted or answered (<span id="rr-ok-count"></span>)</h2>
-        <div class="table-wrap"><table class="stack"><thead><tr><th scope="col">Claim or record</th><th scope="col">Answer</th><th scope="col">Amount</th><th scope="col">Payer claim number</th></tr></thead><tbody id="rr-ok"></tbody></table></div>
-        <p class="meta" id="rr-ok-more"></p>
+        <h2 id="rr-ok-title" tabindex="-1">Accepted, received or answered (<span id="rr-ok-count"></span>)</h2>
+        <div class="table-wrap"><table class="stack"><thead id="rr-ok-head"></thead><tbody id="rr-ok"></tbody></table></div>
+        <div class="edi-pager" id="rr-ok-pager" hidden><button type="button" class="btn outline" id="rr-ok-prev">Previous</button><span id="rr-ok-range"></span><button type="button" class="btn outline" id="rr-ok-next">Next</button></div>
       </section>
     </div>
 
@@ -78,7 +87,7 @@ const quiet = { autocomplete: 'off', autocapitalize: 'off', autocorrect: 'off', 
       ['TA1', 'The envelope around the file', 'The envelope could be read', 'That anything inside it was right'],
       ['999', 'How the file is built', 'The format passed', 'That any claim got in, or that any member was enrolled'],
       ['997', 'Basic X12 format', 'The basic format passed', 'That it met the HIPAA guide rules. The 999 covers those'],
-      ['277CA', 'Each claim', 'The claim is in the payer\'s system', 'That it will be paid'],
+      ['277CA', 'Each claim', 'The claim was accepted for review', 'That it will be approved or paid'],
       ['824', 'Each record, after the format checks', 'The receiver\'s system took the record', 'That everything on the record is right'],
       ['271', 'Each eligibility check', 'The payer answered the question', 'That the patient is covered. Read the benefits'],
       ['278', 'Each authorization request', 'The payer answered with a decision', 'That the care is approved. It may be pended or not approved'],

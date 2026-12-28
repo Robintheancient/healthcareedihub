@@ -3,7 +3,7 @@
 (function (root) {
   'use strict';
   const C = root.EdiCheck;
-  const X12_STATUS = 'https://x12.org/codes/claim-status-codes';
+  const X12_STATUS = 'https://x12.org/codes/claim-status-codes', X12_CATEGORY = 'https://x12.org/codes/claim-status-category-codes';
 
   // Who usually fixes it. This is our own sorting, not part of any code list.
   const OWNERS = { front: 'Front desk', coding: 'Coding', provider: 'Provider records', billing: 'Billing', enroll: 'Enrollment', auth: 'Authorization team', edi: 'EDI team' };
@@ -186,7 +186,7 @@
           // A policyholder with an answer of their own is a separate question from the dependent's.
           if (one.dep || one.id || one.benefits || one.decisions.length || one.evs) { const errors = one.dep ? one.subErrors || [] : []; start({ dep: true, member: one.member }, errors); one.subErrors = errors; }
           else { one.subErrors = one.errors.slice(); one.dep = true; }
-        } else if (level === 'EV') { if (!one) start(); if (one.evs) start(one.base, one.base.errors); else one.base = { dep: one.dep, name: one.name, member: one.member, errors: one.errors.slice(), subErrors: one.subErrors }; one.evs = 1; }
+        } else if (level === 'EV') { if (!one) start(); if (one.evs) { const from = one.base; start(from, from.errors); one.base = from; } else one.base = { dep: one.dep, name: one.name, member: one.member, errors: one.errors.slice(), subErrors: one.subErrors }; one.evs = 1; }
         else if (level === 'SS' && one) one.services++;
       } else if (s.id === 'NM1') {
         spot = at(s, 1);
@@ -226,9 +226,15 @@
       // Answered, but not a plain yes: pended, partly approved, inactive and so on.
       q.unsettled = q.marks.size > 0 || q.decisions.some((d) => !/^(A1|A6|NA)$/.test(d.code));
       q.answered = q.benefits > 0 || q.decisions.length > 0;
+      // One outcome for each request, so the totals add up to the number of requests.
+      const has = (re) => q.decisions.some((d) => re.test(d.code)), only = (re) => q.decisions.every((d) => re.test(d.code));
+      q.outcome = q.failed ? 'error' : !q.decisions.length ? 'other' : only(/^A3$/) ? 'refused' : only(/^A4$/) ? 'pending' : only(/^(A1|A6)$/) ? 'approved' : has(/^A2$/) || has(/^(A1|A6)$/) ? 'partial' : has(/^A3$/) ? 'mixed' : 'other';
+      const card = (code, x) => { const d = q.decisions.find((y) => y.code === code); q.reasons.push(Object.assign({ code, seg: d.seg, line: d.line, owner: 'auth', mean: '', where: 'The payer\'s letter or portal' }, x)); };
+      if (has(/^A2$/) && !q.refused) card('A2', { short: 'Partly approved', follow: true, head: 'The payer approved only part of this request', next: 'Compare what was approved with what was asked: services, visits and dates. Treat only that part as approved, and ask the payer about the rest.' });
+      if (has(/^A4$/)) card('A4', { short: 'Pending', hold: true, head: q.outcome === 'pending' ? 'The payer has not decided yet' : 'The payer has not decided part of this yet', mean: 'Pended is not approved.', next: 'Don\'t send it again. Check whether the payer still needs records, and wait for its decision.' });
       if (q.refused) {
         const d = refused[0], why = [...new Set(refused.map((x) => x.reason).filter(Boolean))].join(', '), all = q.decisions.every((x) => x.code === 'A3') && !q.errors.some((e) => e.level === 'SS');
-        q.reasons.push({ code: d.code, seg: d.seg, line: d.line, owner: 'auth', short: 'Not approved', head: all ? 'The payer did not approve this request' : 'The payer did not approve part of this request', mean: 'This is a decision, not an error in the file.', where: why ? `Reason code ${why} (HCR03)` : 'The payer\'s letter or portal', next: 'Don\'t just send it again. Read the payer\'s reason, then ask about a call with its reviewer, a reconsideration or an appeal. Check the deadline.' });
+        q.reasons.push({ code: d.code, seg: d.seg, line: d.line, owner: 'auth', follow: true, short: 'Not approved', head: all ? 'The payer did not approve this request' : 'The payer did not approve part of this request', mean: 'This is a decision, not an error in the file.', where: why ? `Reason code ${why} (HCR03)` : 'The payer\'s letter or portal', next: 'Don\'t just send it again. Read the payer\'s reason, then ask about a call with its reviewer, a reconsideration or an appeal. Check the deadline.' });
       }
     });
     return out;
@@ -236,7 +242,7 @@
     function explain(e, mine, services) {
       const known = pick(ASK, e.code), dep = e.level === '23', party = dep ? 'The patient\'s' : 'The member\'s', loop = { 20: 'payer', 21: 'provider', 22: 'member', 23: 'patient', EV: 'requested care', SS: 'service' }[e.level] || '';
       const wait = /^[SWXY]$/.test(e.again);
-      const x = { code: e.code, seg: e.seg, line: e.line, mean: '', where: `The ${loop || 'request'} level` + (loop && known && known[3] && known[3] !== 'PROV' ? `, ${known[3] === 'SV' ? 'SV1 or SV2' : known[3]}` : ''), say: pick(AGAIN, e.again) || '' };
+      const x = { code: e.code, seg: e.seg, line: e.line, mean: '', where: `The ${loop || 'request'} level` + (loop && known && known[3] && known[3] !== 'PROV' ? `, ${known[3] === 'SV' ? 'SV1 or SV2' : known[3]}` : ''), say: pick(AGAIN, e.again) || '', ask: wait ? 'wait' : 'fix' };
       if (!known) return Object.assign(x, { short: 'Code ' + (e.code || '?'), owner: 'billing', unknown: true, head: `Returned with error code ${e.code || 'missing'}, which this tool does not explain yet`, next: 'Look up the number in the payer\'s guide.' });
       Object.assign(x, { short: known[0], head: known[1].replace('{who}', party), owner: known[2], next: wait ? 'Follow the payer\'s timing above before you do anything else.' : known[4] });
       if (mine) {
@@ -252,7 +258,7 @@
 
   // ---- 277CA ----
   function reasonsOf(stc, line, svc, claimNo, sent) {
-    const all = [1, 10, 11].map((i) => parts(stc, i)).filter((p) => p[0]);
+    const given = [1, 10, 11].map((i) => parts(stc, i)).filter((p) => p[0]), wrong = given.filter((p) => BAD.test(p[0])), all = wrong.length ? wrong : given;
     const extra = all.map((p) => pick(EXTRA, p[1])).filter(Boolean);
     const main = all.filter((p) => pick(EXTRA, p[1]) === undefined);
     return (main.length ? main : all.slice(0, 1)).map((p) => {
@@ -326,11 +332,18 @@
     out.claims.forEach((c) => {
       const cats = c.stcs.flatMap((x) => [1, 10, 11].map((i) => parts(x.s, i)[0])).filter(Boolean), acts = c.stcs.map((x) => at(x.s, 3));
       const no = cats.some((x) => BAD.test(x)), yes = cats.some((x) => x === 'A2' || x === 'A5');
-      c.state = no || acts.includes('U') ? 'rejected' : yes ? 'accepted' : cats.length ? 'received' : 'unclear';
-      c.mixed = (no && yes) || (yes && acts.includes('U')) || (no && !acts.includes('U') && acts.includes('WQ'));
+      const mixed = (no && yes) || (yes && acts.includes('U')) || (no && !acts.includes('U') && acts.includes('WQ')), odd = cats.filter((x) => !/^A[0-8]$/.test(x));
+      // "Received" needs a status that says so. Anything unfamiliar stays unclear.
+      c.state = mixed ? 'conflict' : no || acts.includes('U') ? 'rejected' : odd.length ? 'unclear' : yes ? 'accepted' : cats.length ? 'received' : 'unclear';
       c.reasons = [];
+      if (c.state === 'conflict' || (c.state === 'unclear' && c.stcs.length)) {
+        const all = [...new Set(c.stcs.flatMap((x) => [1, 10, 11].map((i) => parts(x.s, i).slice(0, 3).join(':'))).filter(Boolean))].join(', ');
+        c.reasons.push(Object.assign({ code: odd[0] || '', seg: c.stcs[0].s, line: c.stcs[0].line, more: c.stcs.slice(1).map((x) => ({ seg: x.s, line: x.line })), owner: 'billing', hold: true, where: `Status codes ${all || 'missing'} (STC)`, note: at(c.stcs[0].s, 12) }, mixed
+          ? { short: 'Conflicting status', head: 'The statuses for this claim conflict', mean: 'One part says accepted and another says rejected.', next: 'Don\'t send it again yet. Ask whoever sent this answer which status counts.' }
+          : { short: 'Status not clear', head: odd.length ? `The status category ${odd.join(', ')} is not one this tool knows for a 277CA` : 'The status for this claim is missing', mean: 'This does not show that the claim was received, accepted or rejected.', next: 'Don\'t send it again yet. Ask whoever sent this answer what the status means.', link: odd.length ? X12_CATEGORY : '' }));
+      }
       if (c.state === 'rejected') {
-        c.stcs.forEach((x) => { if (!/^A[0125]$/.test(parts(x.s, 1)[0]) || at(x.s, 3) === 'U') c.reasons.push(...reasonsOf(x.s, x.line, x.svc, c.id, sent)); });
+        c.stcs.forEach((x) => { if ([1, 10, 11].some((i) => BAD.test(parts(x.s, i)[0])) || at(x.s, 3) === 'U') c.reasons.push(...reasonsOf(x.s, x.line, x.svc, c.id, sent)); });
         // "Something is wrong" at the claim adds nothing when a service line says what it is.
         if (c.reasons.some((r) => r.code !== '21')) c.reasons = c.reasons.filter((r) => r.code !== '21' || r.svc || r.entity || r.note);
       }
@@ -340,10 +353,12 @@
     out.warnings = [];
     out.notes.forEach((b) => {
       const n = b.claims.filter((c) => c.state === 'rejected').length, y = b.claims.filter((c) => c.state === 'accepted').length;
+      // A claim with a conflicting or unclear status could belong to either count.
+      if (b.claims.some((c) => /^(conflict|unclear)$/.test(c.state))) return;
       if (b.no !== null && b.no !== n) out.warnings.push(`For the ${b.name === 'whole file' ? 'whole file' : 'provider ' + b.name}, the payer counted ${C.plural(b.no, 'rejected claim')}, but this 277CA lists ${n}. Some claims may be in another 277CA.`);
       else if (b.yes !== null && b.yes !== y) out.warnings.push(`For the ${b.name === 'whole file' ? 'whole file' : 'provider ' + b.name}, the payer counted ${C.plural(b.yes, 'accepted claim')}, but this 277CA lists ${y}. Some claims may be in another 277CA.`);
     });
-    if (out.claims.some((c) => c.mixed)) out.warnings.push('At least one claim is marked both accepted and rejected. Ask the payer which one counts before you resend it.');
+    if (out.claims.some((c) => c.state === 'conflict')) out.warnings.push('At least one claim is marked both accepted and rejected. Don\'t send it again until the sender of this answer says which one counts.');
     return out;
   }
 
@@ -400,6 +415,17 @@
       }
     });
     out.label = pick(TYPES, out.type) || out.type;
+    // The group's own totals (AK9) against the transactions listed. Some receivers list only the rejected ones.
+    const no = out.sets.filter((x) => x.state === 'rejected').length, yes = out.sets.filter((x) => /^(accepted|noted)$/.test(x.state)).length, unnamed = out.received - out.sets.length;
+    out.listed = no;
+    out.off = out.state === 'rejected' && !out.accepted ? Math.max(out.received, out.sets.length, 1) : Math.max(no, out.received - out.accepted);
+    out.total = Math.max(out.received, out.sets.length, out.off);
+    out.passed = out.received ? Math.max(0, Math.min(out.accepted, out.total - out.off)) : out.off === out.total ? 0 : yes;
+    if (out.sets.length && out.received) {
+      const totals = `The ${out.name} for group ${out.group} says ${out.received} received and ${out.accepted} accepted`;
+      if (unnamed < 0 || yes > out.accepted || no > out.received - out.accepted) out.warnings.push(`${totals}, but the transactions it lists don't add up to that. Ask the receiver which is right.`);
+      else if (unnamed > 0) out.warnings.push(`${totals}, but it gives details for only ${out.sets.length}. ${unnamed === 1 ? 'One more transaction is' : `${unnamed} more transactions are`} not named, so check that nothing is missing.`);
+    }
     return out;
   }
 
@@ -477,28 +503,30 @@
 
   // Everything that was turned away, one entry per claim, transaction, group or envelope.
   function problems(r) {
-    const list = [], noted = [];
+    const list = [], hold = [], noted = [];
     r.ta1.filter((t) => t.state === 'rejected').forEach((t) => list.push({ kind: 'envelope', id: t.no, title: 'Whole interchange ' + t.no, reasons: [t.reason] }));
     r.ta1.filter((t) => t.state === 'noted').forEach((t) => noted.push({ kind: 'envelope', id: t.no, title: `Interchange ${t.no}, accepted with an error`, reasons: [t.reason] }));
     r.nines.forEach((n) => {
-      if (n.groupReasons.length && n.state !== 'accepted') list.push({ kind: 'group', id: n.group, title: n.state === 'rejected' ? 'Whole group ' + n.group : `Group ${n.group}, ${n.state === 'noted' ? 'accepted with errors' : 'errors listed'}`, reasons: n.groupReasons });
+      if (n.groupReasons.length && n.state !== 'accepted') (n.state === 'noted' ? noted : list).push({ kind: 'group', id: n.group, title: n.state === 'rejected' ? 'Whole group ' + n.group : `Group ${n.group}, ${n.state === 'noted' ? 'accepted with errors' : 'errors listed'}`, reasons: n.groupReasons });
       n.sets.filter((s) => s.state === 'rejected').forEach((s) => list.push({ kind: 'set', id: s.no, title: `${s.type} transaction ${s.no}`, claims: s.sent ? s.sent.claims : null, reasons: s.reasons }));
       n.sets.filter((s) => s.state === 'noted' && s.reasons.length).forEach((s) => noted.push({ kind: 'set', id: s.no, title: `${s.type} transaction ${s.no}, accepted with errors`, claims: null, reasons: s.reasons }));
     });
     r.cas.forEach((c) => {
       c.refused.forEach((x) => list.push({ kind: 'all', id: x.name || x.batch, title: x.level === '21' ? 'Whole claim file ' + x.batch : 'All claims from ' + x.name, reasons: x.reasons }));
       c.claims.filter((x) => x.state === 'rejected').forEach((x) => list.push({ kind: 'claim', id: x.id, title: 'Claim ' + (x.id || '(no number)'), claim: x, reasons: x.reasons }));
+      c.claims.filter((x) => /^(conflict|unclear)$/.test(x.state) && x.reasons.length).forEach((x) => hold.push({ kind: 'claim', id: x.id, title: `Claim ${x.id || '(no number)'}, ${x.state === 'conflict' ? 'conflicting statuses' : 'status not clear'}`, claim: x, reasons: x.reasons }));
     });
     r.advice.forEach((a) => a.items.filter((x) => x.state === 'rejected' || (x.state !== 'unclear' && x.reasons.length)).forEach((x) => (/^(rejected|partial)$/.test(x.state) ? list : noted).push({ kind: 'record', id: x.id, claim: x, reasons: x.reasons,
       title: (x.level === 'I' ? `${x.type} record ${x.id || '(no number)'}` : x.level === 'B' ? `Whole batch ${x.id}` : `${x.type} transaction ${x.set || x.id}`) + (x.state === 'rejected' ? '' : x.state === 'partial' ? ', partly accepted' : ', accepted with errors') })));
     r.asks.forEach((a) => {
       const what = a.type === '271' ? 'Eligibility check' : 'Authorization request';
       a.whole.forEach((w) => list.push({ kind: 'ask', id: '', title: w.title, reasons: w.reasons }));
-      a.asks.filter((x) => x.reasons.length).forEach((x) => list.push({ kind: 'ask', id: x.id, title: `${what} ${x.id || '(no trace number)'}`, claim: { name: x.name, member: x.member, amount: null, date: '' }, reasons: x.reasons }));
+      a.asks.filter((x) => x.reasons.length).forEach((x) => (x.outcome === 'pending' ? hold : list).push({ kind: 'ask', id: x.id, title: `${what} ${x.id || '(no trace number)'}`, claim: { name: x.name, member: x.member, amount: null, date: '' }, answer: x.answered ? x.answer : '', reasons: x.reasons }));
     });
     // Errors on something that was accepted come last, because nothing there needs to be sent again.
     noted.forEach((p) => { p.noted = true; });
-    return list.concat(noted);
+    hold.forEach((p) => { p.hold = true; });
+    return list.concat(hold, noted);
   }
 
   // Rejections grouped by reason, largest first.
@@ -510,7 +538,7 @@
 
   // A plain-text list to paste into an email or a ticket. Never holds names, member IDs or values from the file.
   function fixList(list) {
-    return list.map((p) => `${p.title}\n` + p.reasons.map((r) => `- ${r.head}${r.svc ? ` (service line ${r.svc})` : ''}${r.claim ? ` (claim ${r.claim})` : ''}\n  Usually fixed by: ${OWNERS[r.owner]}\n  Look at: ${r.where}\n  Next: ${r.next}${r.say ? ' The payer says: ' + r.say : ''}`).join('\n')).join('\n\n');
+    return list.map((p) => `${p.title}\n` + p.reasons.map((r) => `- ${r.head}${r.svc ? ` (service line ${r.svc})` : ''}${r.claim ? ` (claim ${r.claim})` : ''}\n  ${r.hold || r.follow ? 'Usually followed up by' : 'Usually fixed by'}: ${OWNERS[r.owner]}\n  Look at: ${r.where}\n  Next: ${r.next}${r.say ? ' The payer says: ' + r.say : ''}`).join('\n')).join('\n\n');
   }
 
   root.EdiAck = { read, problems, byReason, fixList, lineText, OWNERS, STATUS, ASK, X12_STATUS };

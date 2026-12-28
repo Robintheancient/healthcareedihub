@@ -7,93 +7,126 @@
   if (!form || !globalThis.EdiAck) return;
   const A = globalThis.EdiAck, C = globalThis.EdiCheck;
   const box = $('rr-in'), file = $('rr-file'), sentBox = $('rr-sent'), sentFile = $('rr-sent-file'), status = $('rr-status'), out = $('rr-out'), who = $('rr-who');
-  const PAGE = 50, PER_CARD = 50, MAX_FILE = 25 * 1024 * 1024;
-  let data = null, list = [], only = null, page = 0, run = 0;
+  const PAGE = 50, PER_CARD = 50, OK_PAGE = 100, MAX_FILE = 25 * 1024 * 1024;
+  let data = null, list = [], rows = [], only = null, page = 0, okPage = 0, run = 0, origin = '', sampleSent = false;
 
   const node = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text !== undefined) e.textContent = text; return e; };
   const usd = (v) => '$' + C.cash(v).replace(/\B(?=(\d{3})+\.)/g, ',');
   const say = (text, cls) => { status.textContent = text; status.className = 'edi-status' + (cls ? ' ' + cls : ''); };
   const mark = (k) => document.querySelectorAll('[data-sample]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.sample === k)));
   function wipe() {
-    data = null; list = []; only = null; page = 0; out.hidden = true; $('rr-prod').hidden = true; $('rr-copied').textContent = '';
-    ['rr-gates', 'rr-warnings', 'rr-reasons', 'rr-list', 'rr-ok'].forEach((i) => { $(i).textContent = ''; });
+    data = null; list = []; rows = []; only = null; page = okPage = 0; out.hidden = true; $('rr-source').textContent = ''; $('rr-jump').hidden = true;
+    who.checked = false; // Showing personal details is a choice for one result, never for the next file.
+    $('rr-prod').hidden = true; $('rr-copied').textContent = '';
+    ['rr-gates', 'rr-warnings', 'rr-reasons', 'rr-list', 'rr-ok', 'rr-ok-head', 'rr-said'].forEach((i) => { $(i).textContent = ''; });
   }
 
   // ---- The three gates ----
   function gates() {
     const worst = (a) => (a.includes('rejected') ? 'bad' : a.includes('partial') ? 'part' : a.includes('unclear') ? 'none' : a.length ? 'ok' : 'none');
-    const sets = data.nines.flatMap((n) => n.sets), bad = sets.filter((s) => s.state === 'rejected').length, claims = data.cas.flatMap((c) => c.claims);
-    const no = claims.filter((c) => c.state === 'rejected').length, yes = claims.filter((c) => c.state === 'accepted').length, wait = claims.length - no - yes;
+    const { bad, sent } = totals(), claims = data.cas.flatMap((c) => c.claims);
+    const no = claims.filter((c) => c.state === 'rejected').length, yes = claims.filter((c) => c.state === 'accepted').length, wait = claims.filter((c) => c.state === 'received').length;
     const refused = data.cas.some((c) => c.refused.length), noted = data.nines.some((n) => n.state === 'noted' || n.sets.some((s) => s.state === 'noted'));
-    const nine = data.nines.map((n) => (n.state === 'rejected' && bad && bad < sets.length ? 'partial' : n.state));
+    const nine = data.nines.map((n) => (n.off && n.passed ? 'partial' : n.off ? 'rejected' : n.state));
     const names = (a, all) => { const u = [...new Set(a)]; return u.length ? u.join(' and ') : all; };
-    const recs = data.advice.flatMap((a) => a.records), recNo = recs.filter((x) => x.state === 'rejected').length, total = claims.length + recs.length, off = no + recNo, half = recs.some((x) => x.state === 'partial'), blank = claims.filter((c) => c.state === 'unclear').length + recs.filter((x) => x.state === 'unclear').length;
-    const rows = [
-      ['TA1', 'Can the envelope be read?', worst(data.ta1.map((t) => t.state)), data.ta1.length ? (data.ta1.some((t) => t.state === 'rejected') ? 'Rejected' : data.ta1.some((t) => t.state === 'noted') ? 'Accepted, with errors noted' : 'Accepted') : ''],
-      [names(data.nines.map((n) => n.name), '999 or 997'), 'Is the file built right?', worst(nine), data.nines.length ? (bad ? `${bad} of ${sets.length} rejected` : worst(nine) === 'bad' ? 'Rejected' : worst(nine) === 'part' ? 'Partly accepted' : worst(nine) === 'none' ? 'Unclear' : noted ? 'Accepted, with errors noted' : 'Accepted') : ''],
+    const recs = data.advice.flatMap((a) => a.records), recNo = recs.filter((x) => x.state === 'rejected').length, total = claims.length + recs.length, off = no + recNo, half = recs.some((x) => x.state === 'partial'), blank = claims.length - no - yes - wait + recs.filter((x) => x.state === 'unclear').length;
+    const steps = [
+      ['TA1', 'Can the envelope be read?', worst(data.ta1.map((t) => t.state)), data.ta1.length ? (data.ta1.some((t) => t.state === 'unclear') && !data.ta1.some((t) => t.state === 'rejected') ? 'Unclear' : data.ta1.some((t) => t.state === 'rejected') ? 'Rejected' : data.ta1.some((t) => t.state === 'noted') ? 'Accepted, with errors noted' : 'Accepted') : ''],
+      [names(data.nines.map((n) => n.name), '999 or 997'), 'Is the file built right?', worst(nine), data.nines.length ? (bad ? `${bad} of ${sent} rejected` : worst(nine) === 'bad' ? 'Rejected' : worst(nine) === 'part' ? 'Partly accepted' : worst(nine) === 'none' ? 'Unclear' : noted ? 'Accepted, with errors noted' : 'Accepted') : ''],
       [names([...data.cas.map(() => '277CA'), ...data.advice.map(() => '824')], '277CA or 824'), data.advice.length || !data.cas.length ? 'Did each claim or record get in?' : 'Did each claim get in?',
         refused ? (yes || wait ? 'part' : 'bad') : off ? (off < total ? 'part' : 'bad') : half ? 'part' : !total || wait || blank ? 'none' : 'ok',
-        !data.cas.length && !data.advice.length ? '' : refused ? (claims.length ? 'Some turned away as a group' : 'All rejected') : off ? `${off} of ${total} rejected` : half ? 'Partly accepted' : blank ? `${blank} of ${total} with no clear answer` : wait ? `${wait} of ${total} received only` : total ? (total === 1 ? 'Accepted' : `All ${total} accepted`) : 'Nothing listed'],
+        !data.cas.length && !data.advice.length ? '' : refused ? (claims.length ? 'Some turned away as a group' : 'All rejected') : off ? `${off} of ${total} rejected${blank ? `, ${blank} to check` : ''}` : half ? 'Partly accepted' : blank ? `${blank} of ${total} with no clear answer` : wait ? `${wait} of ${total} received only` : total ? (total === 1 ? 'Accepted' : `All ${total} accepted`) : 'Nothing listed'],
     ];
     // A 271 or 278 answers a question, so it stands on its own and is not a step after the 277CA.
-    const steps = data.ta1.length + data.nines.length + data.cas.length + data.advice.length, kinds = [['271', 'Is the patient covered?', 'check'], ['278', 'Is the care approved?', 'request']];
-    if (!steps) rows.length = 0;
-    kinds.forEach(([type, ask, word]) => {
-      const mine = data.asks.filter((a) => a.type === type), qs = mine.flatMap((a) => a.asks), err = qs.filter((q) => q.failed).length, no = qs.filter((q) => q.refused).length, whole = mine.some((a) => a.whole.length), unsettled = qs.filter((q) => q.unsettled).length;
-      const good = qs.some((q) => q.answered && !q.failed && !q.refused), text = [whole ? (qs.length ? 'Some turned away as a group' : 'Not answered') : '', err ? `${err} of ${C.plural(qs.length, word)} with errors` : '', no ? `${no} not fully approved` : ''].filter(Boolean).join(', ');
-      if (mine.length) rows.push([type, ask, text ? (good ? 'part' : 'bad') : good && !unsettled ? 'ok' : 'none', text || (unsettled ? (type === '271' ? 'Answered, but read the benefits' : `${unsettled} of ${C.plural(qs.length, word)} not approved yet`) : good ? 'Answered' : 'Nothing listed'), true]);
+    if (!(data.ta1.length + data.nines.length + data.cas.length + data.advice.length)) steps.length = 0;
+    [['271', 'Did the payer answer?'], ['278', 'What did the payer decide?']].forEach(([type, ask]) => {
+      const mine = data.asks.filter((a) => a.type === type), t = tally(mine), whole = mine.some((a) => a.whole.length);
+      if (!mine.length) return;
+      const text = [whole ? (t.all ? 'Some turned away as a group' : 'Not answered') : '', type === '278' ? outcomes(t).join(' · ') : [t.error ? `${t.error} of ${C.plural(t.all, 'check')} with errors` : '', !t.error && !whole ? (t.unsettled ? 'Answered, but read the benefits' : t.answered ? 'Answered' : 'Nothing listed') : ''].filter(Boolean).join('')].filter(Boolean).join('. ');
+      const good = type === '271' ? t.clean : t.approved, trouble = whole || t.error || t.refused || t.partial || t.mixed;
+      steps.push([type, ask, trouble ? (good || t.pending || t.partial || t.mixed ? 'part' : 'bad') : good && !t.unsettled && !t.pending && !t.other ? 'ok' : 'none', text || 'Nothing listed', true]);
     });
-    rows.forEach(([name, ask, state, text, alone]) => {
+    steps.forEach(([name, ask, state, text, alone]) => {
       const li = node('li', 'is-' + state + (alone ? ' alone' : ''));
       li.append(node('b', '', name), node('span', 'ask', ask), node('span', 'say', text || 'Not in this file'));
       $('rr-gates').appendChild(li);
     });
   }
 
+  // Transactions counted from each group's own totals, because an answer may list only the rejected ones.
+  function totals() {
+    const sum = (k) => data.nines.reduce((t, n) => t + n[k], 0);
+    return { bad: sum('off'), sent: sum('total'), passed: sum('passed') };
+  }
+  function tally(asks) {
+    const t = { all: 0, error: 0, approved: 0, partial: 0, refused: 0, pending: 0, mixed: 0, other: 0, both: 0, unsettled: 0, answered: 0, clean: 0 };
+    asks.flatMap((a) => a.asks).forEach((q) => { t.all++; t[q.outcome]++; if (q.failed && q.decisions.length) t.both++; if (q.unsettled) t.unsettled++; if (q.answered) t.answered++; if (q.answered && !q.failed) t.clean++; });
+    return t;
+  }
+  const outcomes = (t) => [['approved', 'approved'], ['partial', 'partly approved'], ['refused', 'not approved'], ['pending', 'pending'], ['mixed', 'with a different answer for each service'], ['error', 'with an error'], ['other', 'with another answer']].filter(([k]) => t[k]).map(([k, w]) => `${t[k]} ${w}`);
+
   function askVerdict() {
-    const whole = data.asks.flatMap((a) => a.whole).length, qs = data.asks.flatMap((a) => a.asks), err = qs.filter((q) => q.failed).length, no = qs.filter((q) => q.refused).length;
-    const elig = data.asks.every((a) => a.type === '271'), one = elig ? 'eligibility check' : data.asks.every((a) => a.type === '278') ? 'authorization request' : 'question';
-    if (whole && !qs.length) return ['The payer did not answer anything in this request, because of a problem with the request as a whole.', 'is-bad'];
-    const said = [
-      whole ? `The payer turned away everything from ${whole === 1 ? 'one part' : `${whole} parts`} of the request. The rest was answered.` : '',
-      err ? `${err} of ${C.plural(qs.length, one)} came back with an error. ${elig ? 'An error doesn\'t mean there is no coverage. Fix it and ask again.' : 'An error is not a denial. The payer made no decision on that part.'}` : '',
-      no ? `${no} of ${C.plural(qs.length, one)} ${no === 1 ? 'was' : 'were'} not approved, or only in part. That is a decision by the payer, not a file error.` : '',
-    ].filter(Boolean).join(' ');
-    if (said) return [said, 'is-bad'];
-    if (!qs.some((q) => q.answered)) return ['This answer lists no benefits or decisions.', 'is-warn'];
-    return [elig ? 'The payer answered. Read the benefits to see what is covered, because an answer alone is not a yes.' : 'The payer answered with no errors. Check each decision below, because pended is not approved.', qs.some((q) => q.unsettled) ? 'is-warn' : 'is-ok'];
+    const parts = [], turned = data.asks.flatMap((a) => a.whole).length;
+    let tone = 'is-ok';
+    const worse = (x) => { if (tone !== 'is-bad') tone = x; };
+    if (turned) {
+      worse('is-bad');
+      if (!data.asks.some((a) => a.asks.length)) return ['The payer did not answer anything in this request, because of a problem with the request as a whole.', 'is-bad'];
+      parts.push(`The payer turned away everything from ${turned === 1 ? 'one part' : `${turned} parts`} of the request. The rest is listed below.`);
+    }
+    const e = tally(data.asks.filter((a) => a.type === '271')), h = tally(data.asks.filter((a) => a.type === '278'));
+    if (e.error) { worse('is-bad'); parts.push(`${e.error} of ${C.plural(e.all, 'eligibility check')} came back with an error. An error doesn't mean there is no coverage.`); }
+    else if (e.answered) { if (e.unsettled) worse('is-warn'); parts.push('The payer answered the eligibility check. Read the benefits to see what is covered, because an answer alone is not a yes.'); }
+    else if (e.all) { worse('is-warn'); parts.push('This eligibility answer lists no benefits.'); }
+    if (h.all) {
+      parts.push(`${C.plural(h.all, 'authorization request')}: ${outcomes(h).join(', ')}.`);
+      if (h.error) parts.push('An error is not a denial. The payer made no decision on that part.');
+      if (h.both) parts.push(`${h.both === 1 ? 'One' : h.both} of those with an error also ${h.both === 1 ? 'has' : 'have'} a decision on another part, so read each one below.`);
+      if (h.pending) parts.push('Pending is not approved.');
+      if (h.error || h.refused || h.partial || h.mixed) worse('is-bad'); else if (h.pending || h.other || h.unsettled) worse('is-warn');
+    }
+    return [parts.join(' '), tone];
   }
   // Pasting two kinds of answer together gives both headlines, so one can't hide the other.
   function verdict() {
     const file = data.ta1.length || data.nines.length || data.cas.length || data.advice.length ? fileVerdict() : null, ask = data.asks.length ? askVerdict() : null;
+    const { bad, sent } = totals();
+    if (file && bad && !file[2]) { file[0] += ` Also, ${bad} of ${C.plural(sent, 'transaction')} ${bad === 1 ? 'was' : 'were'} rejected for the file format.`; file[1] = 'is-bad'; }
     if (!file || !ask) return file || ask;
     const order = ['is-ok', 'is-warn', 'is-bad'];
     return [`${file[0]} ${ask[0]}`, order[Math.max(order.indexOf(file[1]), order.indexOf(ask[1]))]];
   }
   function fileVerdict() {
     const claims = data.cas.flatMap((c) => c.claims), no = claims.filter((c) => c.state === 'rejected').length, wait = claims.filter((c) => c.state === 'received').length;
-    const sets = data.nines.flatMap((n) => n.sets), bad = sets.filter((s) => s.state === 'rejected').length, refused = data.cas.some((c) => c.refused.length);
+    const sets = data.nines.flatMap((n) => n.sets), { bad, sent, passed } = totals(), refused = data.cas.some((c) => c.refused.length);
     if (data.ta1.some((t) => t.state === 'rejected')) return ['The envelope was rejected, so nothing inside that file was read.', 'is-bad'];
-    if (refused) return ['The payer turned away a whole group of claims at once. None of those claims got in.' + (claims.length ? ' Other claims in this file were answered one by one.' : ''), 'is-bad'];
-    if (no) return [`${no === claims.length ? (no === 1 ? 'The claim was' : `All ${no} claims were`) : `${no} of ${claims.length} claims ${no === 1 ? 'was' : 'were'}`} rejected. ${no === 1 ? 'It' : 'They'} never got into the payer's system, so ${no === 1 ? 'it' : 'they'} won't be reviewed or paid until fixed and sent again.`, 'is-bad'];
+    if (refused) return ['The payer turned away a whole group of claims at once. Those claims were returned before any review.' + (claims.length ? ' Other claims in this file were answered one by one.' : ''), 'is-bad'];
+    const hold = claims.filter((c) => /^(conflict|unclear)$/.test(c.state)).length, clash = claims.filter((c) => c.state === 'conflict').length;
+    if (no) {
+      const by = [...new Set(data.cas.map((c) => c.payer).filter(Boolean))], one = no === 1;
+      return [`${no === claims.length ? (one ? 'The claim was' : `All ${no} claims were`) : `${no} of ${claims.length} claims ${one ? 'was' : 'were'}`} rejected${by.length === 1 ? ` by ${by[0]}` : ''}. ${one ? 'It was' : 'They were'} returned before review, so ${one ? 'it' : 'they'} won't be paid until fixed and sent again.${hold ? ` ${hold} more ${hold === 1 ? 'has' : 'have'} a conflicting or unclear status. Check with the sender before you send ${hold === 1 ? 'that one' : 'those'} again.` : ''}`, 'is-bad'];
+    }
+    if (clash) return [`${clash} of ${C.plural(claims.length, 'claim')} ${clash === 1 ? 'has' : 'have'} conflicting statuses. Check with the sender of this answer before you send ${clash === 1 ? 'it' : 'them'} again.`, 'is-warn'];
     const recs = data.advice.flatMap((a) => a.records), off = recs.filter((x) => x.state === 'rejected').length;
     if (off) return [`${off} of ${C.plural(recs.length, 'record')} ${off === 1 ? 'was' : 'were'} rejected by the receiver's system. Don't count ${off === 1 ? 'it' : 'them'} as loaded until ${off === 1 ? 'it is' : 'they are'} fixed and sent again.`, 'is-bad'];
+    if (data.nines.length && data.nines.every((n) => n.state === 'rejected' && !n.listed && !n.passed)) return ['The whole group was rejected. Nothing inside it got in.', 'is-bad', true];
     if (bad) {
-      const held = sets.filter((s) => s.state === 'rejected').every((s) => s.sent && s.sent.type === '837') ? sets.reduce((t, s) => t + (s.state === 'rejected' ? s.sent.claims : 0), 0) : 0;
-      return [`${bad} of ${C.plural(sets.length, 'transaction')} ${bad === 1 ? 'was' : 'were'} rejected for how ${bad === 1 ? 'it was' : 'they were'} built.${held ? ` ${bad === 1 ? 'It held' : 'They held'} ${C.plural(held, 'claim')}, and none got in.` : ' Nothing inside got in.'}`, 'is-bad'];
+      const unnamed = data.nines.reduce((t, n) => t + (n.state === 'rejected' && !n.accepted ? 0 : n.off - n.listed), 0);
+      const held = bad === sets.filter((s) => s.state === 'rejected').length && sets.filter((s) => s.state === 'rejected').every((s) => s.sent && s.sent.type === '837') ? sets.reduce((t, s) => t + (s.state === 'rejected' ? s.sent.claims : 0), 0) : 0;
+      return [`${bad} of ${C.plural(sent, 'transaction')} ${bad === 1 ? 'was' : 'were'} rejected for how ${bad === 1 ? 'it was' : 'they were'} built.${held ? ` ${bad === 1 ? 'It held' : 'They held'} ${C.plural(held, 'claim')}, and none got in.` : ` Nothing inside ${bad === 1 ? 'it' : `those ${bad}`} got in.`}${passed ? ` ${passed === 1 && sent - bad === 1 ? 'The other one' : passed} ${passed === 1 ? 'was' : 'were'} accepted.` : ''}${unnamed > 0 ? ` This answer doesn't name ${unnamed === bad ? (bad === 1 ? 'the rejected one' : 'the rejected ones') : `${unnamed} of the rejected ones`}.` : ''}`, 'is-bad', true];
     }
-    if (data.nines.some((n) => n.state === 'rejected')) return ['The whole group was rejected. Nothing inside it got in.', 'is-bad'];
-    if (data.nines.some((n) => n.state === 'partial')) return ['Only part of the file was accepted, and this answer does not say which part. Ask the receiver what was left out.', 'is-bad'];
+    if (data.nines.some((n) => n.state === 'partial')) return [`Only part of the file was accepted, and this answer does not say which part. Ask the receiver what was left out.`, 'is-bad'];
     if (recs.some((x) => x.state === 'partial')) return ['The receiver\'s system took only part of this. Check what was left out before you count it as loaded.', 'is-bad'];
-    const blank = claims.filter((c) => c.state === 'unclear').length + recs.filter((x) => x.state === 'unclear').length;
+    const blank = hold + recs.filter((x) => x.state === 'unclear').length;
     if (blank) return [`${blank} of ${C.plural(claims.length + recs.length, claims.length ? 'claim' : 'record')} ${blank === 1 ? 'has' : 'have'} no clear answer here. Don't count ${blank === 1 ? 'it' : 'them'} as accepted.`, 'is-warn'];
     if (wait) return [`${C.plural(wait, 'claim')} received, but not accepted yet. Keep ${wait === 1 ? 'it' : 'them'} open and wait for the next answer. Don't send ${wait === 1 ? 'it' : 'them'} again.`, 'is-warn'];
-    if (claims.length) return [`${claims.length === 1 ? 'The claim is' : `All ${claims.length} claims are`} in the payer's system. That means accepted for review, not approved or paid.`, 'is-ok'];
+    if (claims.length) return [`${claims.length === 1 ? 'The claim was' : `All ${claims.length} claims were`} accepted for review. That does not mean approved or paid.`, 'is-ok'];
     if (recs.some((x) => x.state === 'noted')) return ['The receiver\'s system took this, but noted errors. Fix them before the next file.', 'is-warn'];
     if (recs.length) return ['The receiver\'s system took what this 824 lists. For enrollment, still check the member\'s coverage on the plan\'s side.', 'is-ok'];
     if (data.nines.some((n) => n.state === 'unclear')) return ['This answer has no clear accept or reject answer.', 'is-warn'];
     if (data.nines.length && data.nines.every((n) => n.name === '997')) return ['The basic X12 format passed. A 997 doesn\'t report on the stricter HIPAA guide rules, and it doesn\'t show that anything inside got in.', 'is-ok'];
     if (data.nines.length) return [data.nines.some((n) => n.type === 'BE') ? 'The file format passed. This does not show that any member was enrolled.' : data.nines.some((n) => n.type === 'HC') ? 'The file format passed. This does not show that any claim got in, so look for the 277CA next.' : 'The file format passed. This answers for the format only.', 'is-ok'];
+    if (data.ta1.some((t) => t.state === 'unclear')) return ['This TA1 does not say clearly whether the envelope was accepted. Ask the receiver.', 'is-warn'];
     if (data.ta1.length) return ['The envelope could be read. This says nothing about what was inside it.', 'is-ok'];
     return ['This 277CA lists no claims.', 'is-warn'];
   }
@@ -102,6 +135,8 @@
   function reasons() {
     const groups = A.byReason(list), max = groups.length ? groups[0].count : 1, ul = $('rr-reasons');
     ul.textContent = '';
+    const hit = list.filter((p) => p.reasons.length).length, kinds = [...new Set(list.map((p) => p.kind))], word = kinds.length > 1 ? 'item' : kinds[0] === 'ask' ? (data.asks.every((a) => a.type === '271') ? 'check' : 'request') : { claim: 'claim', record: 'record', set: 'transaction' }[kinds[0]] || 'item';
+    $('rr-issues').textContent = `${C.plural(groups.reduce((t, g) => t + g.count, 0), 'issue')} across ${C.plural(hit, word)}. Select a reason to see only those.`;
     $('rr-reasons-box').hidden = groups.length < 2 || (max === 1 && list.length < 2);
     groups.slice(0, 8).forEach((g) => {
       const li = node('li'), b = node('button', 'o-' + g.owner), track = node('span', 'track'), bar = node('i');
@@ -109,7 +144,7 @@
       bar.style.width = g.count / max * 100 + '%'; track.appendChild(bar);
       b.append(node('b', '', g.short), track, node('span', 'amt', String(g.count)), node('span', 'rr-owner', A.OWNERS[g.owner]));
       b.setAttribute('aria-label', `${g.short}, ${g.count}, usually fixed by ${A.OWNERS[g.owner]}. Show only these.`);
-      b.addEventListener('click', () => { only = only === g.key ? null : g.key; page = 0; reasons(); cards(); const again = [...ul.querySelectorAll('button')].find((x) => x.dataset.key === g.key); if (again) again.focus(); });
+      b.addEventListener('click', () => { only = only === g.key ? null : g.key; page = 0; reasons(); cards(); $('rr-said').textContent = only ? `Showing ${shown().length} of ${list.length}` : `Showing all ${list.length}`; const again = [...ul.querySelectorAll('button')].find((x) => x.dataset.key === g.key); if (again) again.focus(); });
       li.appendChild(b); ul.appendChild(li);
     });
   }
@@ -137,7 +172,7 @@
     if (r.mean) d.append(node('p', '', r.mean));
     if (r.note) d.append(node('p', '', 'The payer\'s message: ' + r.note));
     const row = (t, v) => { const w = node('div'), dd = node('dd'); if (typeof v === 'string') dd.textContent = v; else dd.append(v); w.append(node('dt', '', t), dd); dl.append(w); };
-    row('Usually fixed by', node('span', 'rr-owner', A.OWNERS[r.owner]));
+    row(r.hold || r.follow ? 'Usually followed up by' : 'Usually fixed by', node('span', 'rr-owner', A.OWNERS[r.owner]));
     if (r.say) d.append(node('p', '', 'The payer says: ' + r.say));
     row('Look at', r.where);
     const next = node('span', '', r.next + ' ');
@@ -146,6 +181,7 @@
     d.append(dl);
     if (r.sent) d.append(code('What you sent', r.sent.seg, r.personal, r.sent.line));
     d.append(code('What came back', r.seg, r.personal && /^([IA]K4|TED)$/.test(r.seg.id), r.line));
+    (r.more || []).forEach((m) => d.append(code('What came back', m.seg, false, m.line)));
     return d;
   }
   const hits = (r) => Number(r.owner + '|' + r.short === only);
@@ -158,6 +194,7 @@
       head.append(node('h3', '', p.title));
       const facts = [];
       if (c) { if (who.checked && c.name) facts.push(c.name + (c.member ? ', ID ' + c.member : '')); if (c.amount !== null) facts.push(usd(c.amount)); if (c.date) facts.push('Service date ' + c.date); }
+      if (p.answer) facts.push(p.answer);
       if (p.kind === 'set' && p.claims) facts.push(C.plural(p.claims, 'claim') + ' inside');
       head.append(node('span', 'rr-facts', facts.join(' · ')));
       li.append(head);
@@ -169,23 +206,65 @@
     });
     $('rr-fix').hidden = !list.length;
     $('rr-filter').hidden = !only;
+    $('rr-copy').textContent = only ? `Copy ${C.plural(all.length, 'matching item')}` : 'Copy the fix list';
     if (only) $('rr-filter-name').textContent = only.split('|')[1];
     $('rr-pager').hidden = all.length <= PAGE;
     $('rr-range').textContent = `${from + 1} to ${Math.min(from + PAGE, all.length)} of ${all.length}`;
     $('rr-prev').disabled = !page; $('rr-next').disabled = from + PAGE >= all.length;
   }
 
+  // Everything without a card: accepted, received or answered. The columns follow the kind of answer.
+  const ANSWER = { accepted: '✓ Accepted', noted: 'Accepted, errors noted', partial: 'Partly accepted', received: 'Received only' };
   function accepted() {
-    const rows = data.cas.flatMap((c) => c.claims).concat(data.advice.flatMap((a) => a.items.filter((x) => x.level === 'I'))).filter((c) => c.state !== 'rejected').concat(data.asks.flatMap((a) => a.asks.filter((q) => (q.answered || !q.reasons.length) && q.answer !== 'Not approved').map((q) => ({ id: q.id, amount: null, payerNo: q.number, answer: q.answer + (q.failed ? '. Other parts have errors' : '') })))), body = $('rr-ok');
-    body.textContent = '';
+    const carded = new Set(list.map((p) => p.claim));
+    const claims = data.cas.flatMap((c) => c.claims).concat(data.advice.flatMap((a) => a.records.map((x) => (x.id ? x : Object.assign(x, { id: x.set ? 'Transaction ' + x.set : '' }))))).filter((c) => !carded.has(c));
+    const asks = data.asks.flatMap((a) => a.asks.filter((q) => !q.reasons.length).map((q) => ({ id: q.id, amount: null, payerNo: q.number, answer: q.answer })));
+    const only278 = !claims.length && data.asks.every((a) => a.type === '278'), only271 = !claims.length && data.asks.every((a) => a.type === '271');
+    rows = claims.concat(asks);
+    const heads = only271 ? ['Check', 'Answer'] : only278 ? ['Request', 'Decision', 'Authorization reference'] : ['Claim or record', 'Answer', 'Payer reference', 'Amount'], tr = node('tr');
+    heads.forEach((h) => { const th = node('th', '', h); th.scope = 'col'; tr.append(th); });
+    $('rr-ok-head').textContent = ''; $('rr-ok-head').append(tr);
     $('rr-ok-box').hidden = !rows.length;
     $('rr-ok-count').textContent = rows.length;
-    rows.slice(0, 200).forEach((c) => {
-      const tr = node('tr'), cell = (l, v) => { const td = node('td', '', v || 'Not given'); td.dataset.label = l; tr.append(td); };
-      cell('Claim', c.id); cell('Answer', c.answer ? c.answer : c.state === 'accepted' ? '✓ Accepted' : c.state === 'noted' ? 'Accepted, errors noted' : c.state === 'partial' ? 'Partly accepted' : c.state === 'received' ? 'Received only' : 'Unclear'); cell('Amount', c.amount === null ? '' : usd(c.amount)); cell('Payer claim number', c.payerNo);
+    okRows(heads);
+  }
+  function okRows(heads) {
+    const body = $('rr-ok'), from = okPage * OK_PAGE, labels = heads || [...$('rr-ok-head').querySelectorAll('th')].map((h) => h.textContent);
+    body.textContent = '';
+    rows.slice(from, from + OK_PAGE).forEach((c) => {
+      const tr = node('tr'), cells = [c.id, c.answer || pickState(c.state), c.payerNo, c.amount === null ? '' : usd(c.amount)];
+      labels.forEach((l, i) => { const td = node('td', '', cells[i] || 'Not given'); td.dataset.label = l; tr.append(td); });
       body.append(tr);
     });
-    $('rr-ok-more').textContent = rows.length > 200 ? `The first 200 of ${rows.length} are shown.` : '';
+    $('rr-ok-pager').hidden = rows.length <= OK_PAGE;
+    $('rr-ok-range').textContent = `${from + 1} to ${Math.min(from + OK_PAGE, rows.length)} of ${rows.length}`;
+    $('rr-ok-prev').disabled = !okPage; $('rr-ok-next').disabled = from + OK_PAGE >= rows.length;
+  }
+  const pickState = (k) => ANSWER[k] || 'Unclear';
+
+  // Says whose file this is, so a sample is never mistaken for your own result.
+  function source() {
+    const count = (n, w) => (n ? C.plural(n, w) : ''), claims = data.cas.flatMap((c) => c.claims).length, recs = data.advice.flatMap((a) => a.records).length;
+    const names = [data.ta1.length ? 'TA1' : '', ...new Set(data.nines.map((n) => n.name)), data.cas.length ? '277CA' : '', data.advice.length ? '824' : '', ...new Set(data.asks.map((a) => a.type))].filter(Boolean).join(', ');
+    const of = (type) => data.asks.filter((a) => a.type === type).flatMap((a) => a.asks).length;
+    return [origin, names, count(claims, 'claim'), count(recs, 'record'), claims || recs ? '' : count(totals().sent, 'transaction'), count(of('271'), 'check'), count(of('278'), 'request'), data.sent ? (sampleSent ? 'sample original included' : 'original file included') : ''].filter(Boolean).join(' · ');
+  }
+
+  // What to do about sending again. Anything on hold is always called out, so no line tells you to resend it.
+  function resend(r) {
+    const say = [], has = (f) => list.some(f), hold = list.filter((p) => p.hold && p.kind === 'claim').length;
+    if (list.length && !totals().bad && list.every((p) => p.noted)) return 'This was accepted, so don\'t send it again. Fix the cause before the next file, because the next one could be rejected.';
+    if (has((p) => p.kind === 'claim' && !p.hold)) say.push('Payers usually want only the rejected claims sent again, as new claims. Check the payer\'s instructions first. There is nothing to appeal, because no decision was made.');
+    else if (r.ta1.some((t) => t.state === 'rejected')) say.push('Fix the envelope, then send the whole file again.');
+    else if (has((p) => p.kind === 'record')) say.push('Follow the receiver\'s guide for corrections. Some want only the rejected records again, and others want the whole file.');
+    else if (has((p) => /^(set|group|all)$/.test(p.kind) && !p.noted)) say.push('Send only the rejected part again, and follow the receiver\'s instructions.');
+    if (hold) say.push(`Don't send ${hold === 1 ? 'the claim' : `the ${hold} claims`} with a conflicting or unclear status again until the sender of this answer explains it.`);
+    const errs = (type) => r.asks.filter((a) => a.type === type).flatMap((a) => [...a.whole, ...a.asks]).flatMap((q) => q.reasons), can = (type) => errs(type).some((x) => x.ask === 'fix');
+    if (can('271')) say.push('Correct the flagged fields and repeat the eligibility check. Then review the returned benefits for coverage.');
+    if (can('278')) say.push('Correct the part of an authorization request that came back with an error, then ask again for that part only.' + (tally(r.asks.filter((a) => a.type === '278')).both ? ' Don\'t ask again for services the payer already approved or is still deciding.' : ''));
+    if ([...errs('271'), ...errs('278')].some((x) => x.ask === 'wait')) say.push('Where the payer says to wait or not to send it again, do that instead.');
+    if (r.asks.some((a) => a.type === '278' && a.asks.some((q) => q.refused))) say.push('For a request that was not approved, follow the payer\'s review steps instead.');
+    return say.join(' ');
   }
 
   function explain(text, sentText) {
@@ -204,7 +283,9 @@
     gates();
     if (r.sentBad) r.warnings.push('The file in "Add the file you sent" does not look like an X12 file, so it was not used.');
     r.warnings.forEach((w) => { const li = node('li', 'is-warn'); li.append(node('span', 'edi-sev', 'Check'), w); $('rr-warnings').append(li); });
-    $('rr-resend').textContent = list.length && list.every((p) => p.noted) ? 'This was accepted, so don\'t send it again. Fix the cause before the next file, because the next one could be rejected.' : r.cas.some((c) => c.claims.some((x) => x.state === 'rejected')) ? 'Send only the rejected claims again, as new claims, and follow the payer\'s instructions. There is nothing to appeal, because no decision was made.' : r.ta1.some((t) => t.state === 'rejected') ? 'Fix the envelope, then send the whole file again.' : r.advice.length ? 'Follow the receiver\'s guide for corrections. Some want only the rejected records again, and others want the whole file.' : r.asks.length ? 'Correct the request and ask again. For a request that was not approved, follow the payer\'s review steps instead.' : 'Send only the rejected part again, and follow the receiver\'s instructions.';
+    $('rr-resend').textContent = resend(r);
+    $('rr-source').textContent = source();
+    ['271', '278'].forEach((t) => { $('rr-learn-' + t).hidden = !r.asks.some((a) => a.type === t); });
     out.hidden = false;
     reasons(); cards(); accepted();
   }
@@ -306,33 +387,42 @@
   const SAMPLES = { eligibility, authorization, envelope, older, advice, mixed, jane, format: () => format(true), passed: () => format(false) };
   let sampleTop = '';
   function sample(k) {
-    run++; mark(k); who.checked = false;
+    run++; mark(k); origin = 'Sample';
     [box.value, sentBox.value] = SAMPLES[k]();
-    sampleTop = box.value.slice(0, 106);
+    sampleTop = box.value.slice(0, 106); sampleSent = !!sentBox.value;
     box.scrollTop = 0; $('rr-more').removeAttribute('open'); noteSent();
     explain(box.value, sentBox.value);
   }
   const noteSent = () => { $('rr-sent-on').textContent = sentBox.value.trim() ? 'Added' : 'Optional'; };
 
   form.addEventListener('submit', (e) => { e.preventDefault(); run++; explain(box.value, sentBox.value); });
+  function dropSampleSent() { sampleTop = ''; if (sampleSent) sentBox.value = ''; sampleSent = false; }
   // Pasting your own answer over a sample drops the sample's sent file. Editing the sample keeps it.
-  box.addEventListener('input', () => { if (sampleTop && box.value.slice(0, 106) !== sampleTop) { sampleTop = ''; sentBox.value = ''; } });
-  sentBox.addEventListener('input', () => { sampleTop = ''; });
-  [box, sentBox].forEach((b) => b.addEventListener('input', () => { run++; mark(''); noteSent(); if (data) wipe(); say(''); }));
+  box.addEventListener('input', () => { if (sampleTop && box.value.slice(0, 106) !== sampleTop) dropSampleSent(); });
+  sentBox.addEventListener('input', () => { sampleSent = false; });
+  [box, sentBox].forEach((b) => b.addEventListener('input', () => { run++; mark(''); noteSent(); origin = 'Your pasted response'; wipe(); say(''); }));
   // A new answer file makes the old sent file stale, unless the visitor typed or opened that one too.
-  file.addEventListener('change', () => { if (document.querySelector('[data-sample][aria-pressed="true"]')) { sentBox.value = ''; noteSent(); } openFile(file, box, () => explain(box.value, sentBox.value)); });
-  sentFile.addEventListener('change', () => openFile(sentFile, sentBox, () => { noteSent(); if (box.value.trim()) explain(box.value, sentBox.value); }));
+  file.addEventListener('change', () => { dropSampleSent(); noteSent(); openFile(file, box, () => { origin = 'Your file'; explain(box.value, sentBox.value); }); });
+  sentFile.addEventListener('change', () => openFile(sentFile, sentBox, () => { sampleSent = false; noteSent(); if (box.value.trim()) explain(box.value, sentBox.value); }));
   who.addEventListener('change', () => { if (data) cards(); });
   $('rr-clear').addEventListener('click', () => { run++; box.value = sentBox.value = ''; mark(''); noteSent(); wipe(); say('Cleared.'); box.focus(); });
-  $('rr-unfilter').addEventListener('click', () => { only = null; page = 0; reasons(); cards(); });
-  const turn = (n) => { page += n; cards(); $('rr-fix-title').scrollIntoView({ block: 'start' }); };
+  $('rr-unfilter').addEventListener('click', () => { only = null; page = 0; reasons(); cards(); $('rr-said').textContent = `Showing all ${list.length}`; $('rr-fix-title').focus({ preventScroll: true }); });
+  const turn = (n) => { page += n; cards(); $('rr-fix-title').scrollIntoView({ block: 'start' }); $('rr-fix-title').focus({ preventScroll: true }); };
+  $('rr-view').addEventListener('click', () => { $('rr-source').scrollIntoView({ block: 'start' }); $('rr-source').focus({ preventScroll: true }); });
+  const okTurn = (n) => { okPage += n; okRows(); $('rr-ok-title').scrollIntoView({ block: 'start' }); $('rr-ok-title').focus({ preventScroll: true }); };
+  $('rr-ok-prev').addEventListener('click', () => okTurn(-1));
+  $('rr-ok-next').addEventListener('click', () => okTurn(1));
   $('rr-prev').addEventListener('click', () => turn(-1));
   $('rr-next').addEventListener('click', () => turn(1));
   $('rr-copy').addEventListener('click', async () => {
     const items = shown();
     try { await navigator.clipboard.writeText(A.fixList(items)); $('rr-copied').textContent = `Copied ${C.plural(items.length, 'item')}`; } catch (e) { $('rr-copied').textContent = 'Your browser blocked the copy'; }
   });
-  document.querySelectorAll('[data-sample]').forEach((b) => b.addEventListener('click', () => sample(b.dataset.sample)));
+  document.querySelectorAll('[data-sample]').forEach((b) => b.addEventListener('click', () => {
+    sample(b.dataset.sample);
+    // On a phone the result starts below the first screen, so say what happened next to the button.
+    $('rr-jump-text').textContent = status.textContent.split(/(?<=[.]) /)[0]; $('rr-jump').hidden = false; $('rr-jump').scrollIntoView({ block: 'nearest' });
+  }));
   window.addEventListener('pagehide', () => { run++; box.value = sentBox.value = ''; wipe(); });
   window.addEventListener('pageshow', () => { if (!data) sample('mixed'); });
   $('rr-controls').disabled = false;
