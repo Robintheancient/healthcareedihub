@@ -2,11 +2,21 @@
 import Base from '../../layouts/Base.astro';
 import StackTable from '../../components/StackTable.astro';
 import { u } from '../../lib/url';
+import { SITE } from '../../config';
+
+const ld = [{
+  '@context': 'https://schema.org', '@type': 'WebApplication', name: '835 to spreadsheet', url: new URL(u('/free/835-to-spreadsheet/'), Astro.site).href,
+  description: 'Turn a test 835 payment file into an Excel workbook with rows for claims, service lines, adjustment codes and payments. The file stays in your browser.',
+  featureList: ['Excel workbook with up to five tabs', 'One .csv file per tab', 'Checks that billed, adjusted and paid amounts add up'],
+  applicationCategory: 'UtilitiesApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript',
+  isAccessibleForFree: true, inLanguage: 'en-US', offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  publisher: { '@type': 'Organization', name: SITE.owner },
+}];
 const samples = [['mixed', 'Four claims'], ['reversal', 'A claim reversed, then paid'], ['broken', 'Amounts that don\'t add up']];
 const tabs = [['claims', 'Claims'], ['lines', 'Service lines'], ['adjustments', 'Adjustments'], ['payments', 'Payments'], ['provider', 'Provider-level']];
 ---
 <Base fiction privatePage title="835 to Spreadsheet Converter" description="Free 835 to Excel converter. Turn a test 835 payment file into rows of claims, service lines, payments and adjustment codes. Nothing leaves your browser."
-  crumbs={[{ name: 'Tools', path: '/tools/' }, { name: '835 to spreadsheet', path: '/free/835-to-spreadsheet/' }]}>
+  crumbs={[{ name: 'Tools', path: '/tools/' }, { name: '835 to spreadsheet', path: '/free/835-to-spreadsheet/' }]} jsonLd={ld}>
   <div class="page wide">
     <div class="kicker">Free · no sign-up needed</div>
     <h1>835 to spreadsheet</h1>

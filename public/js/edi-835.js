@@ -46,7 +46,7 @@
     $('x8-prev').disabled = !page; $('x8-next').disabled = from + PAGE >= all.length;
     $('x8-filter').hidden = !(tab === 'adjustments' && only);
     $('x8-filter-name').textContent = only || '';
-    $('x8-csv').textContent = `This tab as .csv`;
+    
   }
 
   function drawCodes() {
@@ -89,14 +89,15 @@
     drawCodes(); drawTable();
   }
 
-  // The mock-up page replaces this with the viewer's own save prompt.
-  const save = globalThis.x8Save || (async (name, bytes, type) => {
+  function save(name, bytes, type) {
     const a = node('a'), url = URL.createObjectURL(new Blob([bytes], { type }));
     a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(url), 10000);
-  });
-  async function offer(name, bytes, type) {
-    try { await save(name, bytes, type); $('x8-saved').textContent = 'Saved as ' + name; } catch (e) { $('x8-saved').textContent = e && e.code === 'declined' ? 'Not saved.' : 'The file could not be saved here.'; }
+  }
+  function offer(name, make, type) {
+    const note = $('x8-saved');
+    if (/xlsx$/.test(name) && Object.values(data.tables).some((t) => t.length > 1048575)) { note.textContent = 'Too many rows for Excel. Save each tab as .csv instead.'; return; }
+    try { save(name, make(), type); note.textContent = 'Downloaded ' + name; } catch (e) { note.textContent = 'This file is too large to convert here.'; }
   }
 
   function openFile(f) {
@@ -150,8 +151,8 @@
   $('x8-prev').addEventListener('click', () => { page--; drawTable(); });
   $('x8-next').addEventListener('click', () => { page++; drawTable(); });
   $('x8-unfilter').addEventListener('click', () => { only = null; page = 0; drawTable(); });
-  $('x8-xlsx').addEventListener('click', () => offer('835-spreadsheet.xlsx', E.xlsx(data.tables, who.checked), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'));
-  $('x8-csv').addEventListener('click', () => offer(`835-${tab}.csv`, E.csv(tab, rows(), who.checked), 'text/csv'));
+  $('x8-xlsx').addEventListener('click', () => offer('835-spreadsheet.xlsx', () => E.xlsx(data.tables, who.checked), 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'));
+  $('x8-csv').addEventListener('click', () => offer(`835-${tab}.csv`, () => E.csv(tab, rows(), who.checked), 'text/csv'));
   document.querySelectorAll('[data-sample]').forEach((b) => b.addEventListener('click', () => sample(b.dataset.sample)));
   const tabs = [...document.querySelectorAll('[data-tab]')], pick = (k) => { tab = k; page = 0; only = null; drawTable(); };
   tabs.forEach((b) => {

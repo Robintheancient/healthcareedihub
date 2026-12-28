@@ -36,4 +36,6 @@ export const picks: Pick[] = [
     title: 'Interview questions by role', text: 'Five questions each for operations, EDI analyst and testing roles, with model answers sized for a spoken reply.' },
   { q: ['who pays', 'who pays what', 'claim calculator', 'copay calculator', 'deductible calculator', 'coinsurance calculator', 'deductible coinsurance', 'copay deductible coinsurance'], href: '/free/who-pays-what/',
     title: 'Who pays what? Split a bill yourself', text: 'Enter the bill, the allowed amount and the plan rules. See the plan payment, the member share and the write-off, step by step.' },
+  { q: ['835 to excel', '835 to spreadsheet', '835 to csv', '835 converter', 'convert 835', '835 parser', '835 viewer', '835 reader', 'era to excel'], href: '/free/835-to-spreadsheet/',
+    title: '835 to spreadsheet', text: 'Turn a test 835 into an Excel workbook with rows for claims, service lines, adjustments and payments.' },
 ];
