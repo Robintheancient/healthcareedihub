@@ -30,6 +30,7 @@ npm run build && npm run check:links
 | `src/content/*.html` + `src/styles/chapters/*.css` | Imported book chapters (generated, see below) |
 | `scripts/import_chapter.py` | Imports a reviewed chapter HTML and strips editorial notes, `[VERIFY]` tags and draft sections |
 | `scripts/build_codes.py` | Builds the `/free/code-lookup/` tables (`public/data/codes/`, `src/data/code-releases.json`) from the official CMS files. `.github/workflows/code-tables.yml` runs it weekly and opens an issue when CMS posts a new file |
+| `scripts/build_sequencing.py` | Builds `public/data/codes/icd10cm/sequencing.json`: which diagnoses may be listed first, from CMS's Medicare Code Editor lists and the official ICD-10-CM guidelines. Update it each October; `check-dist.mjs` fails when a newer ICD-10-CM year is loaded without it |
 | `public/data/codes/everyday-terms.json` | Everyday words and the medical wording they search for (ours; add more any time) |
 | `public/js/edi-check-core.js` + `edi-checker.js` | `/free/edi-file-checker/`. Pasted files must never leave the browser: the page uses `privatePage` in Base.astro (no analytics, all connections blocked) and `check-dist.mjs` enforces it. Tests: `npm test` |
 | `public/js/edi-compare-core.js` + `edi-compare.js` | `/free/edi-file-compare/`. Reads files with `edi-check-core.js`, lines the segments up and lists what differs. Same privacy rules and build checks as the file checker |

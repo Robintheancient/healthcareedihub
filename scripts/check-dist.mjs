@@ -106,6 +106,13 @@ for (const [set, list] of Object.entries(releases)) for (const r of list) {
 }
 
 // The taxonomy may only be shown with its copyright notice.
+// Which diagnoses may come first: rebuilt each October with scripts/build_sequencing.py.
+const seq = JSON.parse(readFileSync(join(root, 'data/codes/icd10cm/sequencing.json'), 'utf8'));
+const inSeq = (group, code) => seq[group].some((p) => code.startsWith(p));
+for (const [group, code, want] of [['second', 'Z1612', true], ['second', 'Z370', true], ['second', 'Z3A20', true], ['second', 'F0280', true], ['first', 'Z3800', true], ['first', 'Z006', false], ['usually', 'Z794', true], ['second', 'J45909', false], ['inpatient', 'J45909', false]]) {
+  if (inSeq(group, code) !== want) errors.push(`code lookup: ${code} should ${want ? '' : 'not '}be in the "${group}" list of sequencing.json`);
+}
+for (const r of releases.icd10cm) if (!r.label.startsWith(seq.edition)) errors.push(`code lookup: ICD-10-CM ${r.label} is loaded but sequencing.json is for ${seq.edition}. Update scripts/build_sequencing.py from the new guidelines and claim editor lists`);
 if (releases.taxonomy && !/American Medical Association/.test(readFileSync(join(root, 'free/code-lookup/index.html'), 'utf8'))) errors.push('code lookup: taxonomy copyright notice is missing');
 
 // EDI file checker, EDI file compare, Who pays what?, 835 to spreadsheet and Test file maker: pasted files and typed amounts must stay in the browser. No analytics, no connections, no storage, no logging.

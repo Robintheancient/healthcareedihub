@@ -34,11 +34,18 @@
   }
   var tables = {};
   function icd(part) { return icd10('icd10cm', ICD.id, part); }
+  // Which diagnoses may be listed first, from the official guidelines and Medicare's claim editor (scripts/build_sequencing.py).
+  var order = null;
+  function sequencing() {
+    return order ? Promise.resolve() : get('icd10cm/sequencing.json').then(function (t) { order = JSON.parse(t); });
+  }
+  function inGroup(name, code) { return order[name].some(function (p) { return code.indexOf(p) === 0; }); }
   function pcs(part) { return icd10('icd10pcs', PCS.id, part); }
   function icd10(kind, id, part) {
     var key = kind + part;
     if (!tables[key]) {
-      tables[key] = get(kind + '/' + id + '/' + part + '.txt').then(function (t) {
+      tables[key] = Promise.all([get(kind + '/' + id + '/' + part + '.txt'), kind === 'icd10cm' ? sequencing() : null]).then(function (got) {
+        var t = got[0];
         return t.trim().split('\n').map(function (l) {
           var f = l.split('\t');
           return { set: kind, code: f[0], bill: f[1] === '1', text: f[2], hay: hay(f[2]) };
@@ -99,6 +106,21 @@
   // Surgery (section 0) is stored by its first two characters, the rest by the first.
   function pcsPart(c) { return (c[0] === '0' ? c.slice(0, 2) : c[0]).toLowerCase(); }
   function asCode(q) { return q.toUpperCase().replace(/[\s.]/g, ''); }
+  // "POS 11", "ICD-10: J45.909": a label pasted in front of a code. Only when a real code shape follows.
+  var LABELS = [
+    [/^(?:pos|place of service)(?: code)?\s*[:#-]?\s*(?=\d{2}$)/i, function () { return 'pos'; }],
+    [/^(?:icd[- ]?10(?:[- ]?cm|[- ]?pcs)?|dx|diagnosis)(?: codes?)?\s*[:#-]?\s*(?=[a-z0-9.]{3,9}$)(?=\S*\d)/i, function (c, label) { return /pcs/i.test(label) || /^\d/.test(c) ? 'icd10pcs' : 'icd10cm'; }],
+    [/^hcpcs(?: codes?)?\s*[:#-]?\s*(?=[a-z]\d{4}$)/i, function () { return 'hcpcs'; }],
+    [/^cpt(?: codes?)?\s*[:#-]?\s*(?=\d{4}[0-9a-z]$)/i, function () { return ''; }],
+    [/^(?:provider )?taxonomy(?: codes?)?\s*[:#-]?\s*(?=[a-z0-9]{10}$)/i, function () { return 'taxonomy'; }]
+  ];
+  function unlabel(q) {
+    for (var i = 0; i < LABELS.length; i++) {
+      var m = LABELS[i][0].exec(q);
+      if (m) { var code = q.slice(m[0].length); return { code: code, set: LABELS[i][1](code, m[0]) }; }
+    }
+    return null;
+  }
   function looksLikeCode(q) {
     var c = asCode(q);
     if (isPcs(q) || /^\d{2}$/.test(c) || (isTaxonomy(c) && !/\s/.test(q.trim()))) return true;
@@ -122,12 +144,23 @@
     return k.length ? k : w;
   }
   // "broken arm" -> ["fracture humerus", ...]. The longest everyday phrase found is swapped; other words stay.
+  // Plurals count ("heart attacks"), and so does another word order ("replacement knee"), but the typed order wins.
+  function one(w) { return w.length > 4 && /ies$/.test(w) ? w.slice(0, -3) + 'y' : stem(w); }
   function rewrites(q, terms) {
-    var t = ' ' + norm(q) + ' ', best = '';
-    Object.keys(terms).forEach(function (k) { var nk = norm(k); if (t.indexOf(' ' + nk + ' ') !== -1 && nk.length > norm(best).length) best = k; });
+    var w = norm(q).split(' '), s = w.map(one), best = '', at = 0, size = 0, rank = 0;
+    Object.keys(terms).forEach(function (k) {
+      var kw = norm(k).split(' ').map(one), n = kw.length, same = kw.join(' '), mixed = kw.slice().sort().join(' ');
+      for (var i = 0; i + n <= s.length; i++) {
+        var part = s.slice(i, i + n), r = part.join(' ') === same ? 2 : part.sort().join(' ') === mixed ? 1 : 0;
+        if (r && (r > rank || (r === rank && same.length > size))) { best = k; at = i; size = same.length; rank = r; }
+      }
+    });
     if (!best) return { alts: [], used: [] };
-    var alts = terms[best].map(function (a) { return t.replace(' ' + norm(best) + ' ', ' ' + norm(a) + ' '); });
-    return { alts: alts, used: terms[best].filter(function (a) { return norm(a) !== norm(best); }) };
+    var end = at + norm(best).split(' ').length;
+    return {
+      alts: terms[best].map(function (a) { return w.slice(0, at).concat(norm(a), w.slice(end)).join(' '); }),
+      used: terms[best].filter(function (a) { return norm(a) !== norm(best); })
+    };
   }
   var ASIDE = / (history|screening|family|exposure|newborn|resulting|sequela|stress|pathological|osteoporosis|torus|pregnancy|childbirth|puerperium|delivery|underlying|drug|assault|self|abortion|status|failure|rejection|following|infection)/g;
   function score(r, ws, phrase, rank, whole) {
@@ -139,7 +172,8 @@
     // Short everyday words (flu, tia) must match whole words, or "flu" finds "fluid".
     for (var i = 0; i < ws.length; i++) if ((whole && ws[i].length < 4 ? (text + ' ').indexOf(' ' + ws[i] + ' ') : text.indexOf(' ' + ws[i])) === -1) return -1;
     var s = 1000 - Math.min(text.length, 400) - rank * 20;
-    if (r.hay.indexOf(' ' + phrase) === 0) s += 150; else if (r.hay.indexOf(' ' + phrase) !== -1) s += 80;
+    if (r.hay === ' ' + phrase && r.bill !== false && r.set !== 'taxonomy') s += 300;   // the description is exactly what was typed
+    else if (r.hay.indexOf(' ' + phrase) === 0) s += 150; else if (r.hay.indexOf(' ' + phrase) !== -1) s += 80;
     if (/ unspecified| not otherwise| without complication| uncomplicated/.test(r.hay)) s += 45;   // the general code first
     if (/ (subsequent|sequela)/.test(r.hay)) s -= 40;
     var side = (r.hay.match(ASIDE) || []).some(function (w) { return (' ' + phrase).indexOf(w) === -1; });
@@ -226,20 +260,29 @@
     }
     if (r.set === 'icd10cm') {
       var ext = /^[VWXY]/.test(r.code), c = r.code;
-      // Manifestation and "cause of diseases classified elsewhere" codes always follow another diagnosis.
-      var second = !ext && / classified elsewhere/.test(r.hay);
+      var second = !ext && inGroup('second', c), first = !ext && inGroup('first', c), usually = !ext && inGroup('usually', c);
+      var notInpatient = !ext && inGroup('inpatient', c);
+      var main = [['Main diagnosis' + (notInpatient ? ', but not for an inpatient hospital stay' : ' (837P and 837I)'), 'Loop 2300, HI01, qualifier ABK', 'HI*ABK:' + c + '~']];
+      var extra = [
+        ['Additional diagnosis on an 837P', 'Loop 2300, same HI segment, HI02 or later, qualifier ABF', 'HI*ABK:…*ABF:' + c + '~'],
+        ['Additional diagnosis on an 837I', 'Loop 2300, a separate HI segment, qualifier ABF', 'HI*ABF:' + c + '~']
+      ];
       box.appendChild(el('h3', '', 'Where it goes in the claim'));
       box.appendChild(table(ext ? [
         ['External cause, hospital or facility claim (837I)', 'Loop 2300, its own HI segment, qualifier ABN', 'HI*ABN:' + c + '~'],
         ['Additional diagnosis, professional claim (837P)', 'Loop 2300, HI02 or later, qualifier ABF', 'HI*ABK:…*ABF:' + c + '~']
-      ] : (second ? [] : [['Main diagnosis (837P and 837I)', 'Loop 2300, HI01, qualifier ABK', 'HI*ABK:' + c + '~']]).concat([
-        ['Additional diagnosis on an 837P', 'Loop 2300, same HI segment, HI02 or later, qualifier ABF', 'HI*ABK:…*ABF:' + c + '~'],
-        ['Additional diagnosis on an 837I', 'Loop 2300, a separate HI segment, qualifier ABF', 'HI*ABF:' + c + '~']
-      ])));
+      ] : second || usually ? extra : first ? main : main.concat(extra)));
       if (c.length > 3) box.appendChild(para('Drop the dot.', 'People write ' + dotted(r) + '; the file carries ' + c + '.'));
       if (ext) box.appendChild(para('Never the main diagnosis.', 'This code adds how, where or while doing what an injury or condition happened. The injury or condition itself goes first.'));
-      else if (second) box.appendChild(para('Never the main diagnosis.', 'This code goes with another one. The disease it belongs to is reported separately, and the official notes say which goes first.'));
-      else box.appendChild(para('Tie it to the service.', 'On an 837P, each service line points back to a diagnosis by its position in the HI segment (SV107): 1 means the first one.'));
+      else if (second) box.appendChild(para('Never the main diagnosis.', 'This code adds detail to another one. The condition it goes with is reported separately and goes first.'));
+      else if (usually) box.appendChild(para('Usually an additional diagnosis.', 'This code adds a fact about the patient. The condition treated, or the reason for the visit, normally goes first.'));
+      else {
+        if (/^Z38/.test(c)) box.appendChild(para('Always first on the birth record.', 'It goes on the newborn\u2019s own claim for the birth stay, once. It never goes on the mother\u2019s claim, or on a claim from a hospital the baby is moved to.'));
+        else if (first) box.appendChild(para('Only the main diagnosis.', 'The official guidelines do not allow it as an additional diagnosis' + (c[0] === 'Z' ? ', unless records from several visits on the same day are combined.' : '.')));
+        if (notInpatient) box.appendChild(para('Not first on an inpatient stay.', 'Medicare\u2019s claim editor does not accept it as the main diagnosis of an inpatient hospital stay. For other visits, the official guidelines decide.'));
+        else if (!first) box.appendChild(para('Order matters.', 'The main diagnosis is the main reason for the visit or stay. Some codes must follow another one: check the \u201ccode first\u201d notes in the official code book, which are not shown here.'));
+        box.appendChild(para('Tie it to the service.', 'On an 837P, each service line points back to a diagnosis by its position in the HI segment (SV107): 1 means the first one.'));
+      }
       return box;
     }
     if (r.ended && r.ended < today) box.appendChild(para('Ended ' + r.ended + '.', 'Use it only for service dates up to then.'));
@@ -330,8 +373,8 @@
   }
   // The chosen filter found nothing. Search the other sets and show what they have, good news first.
   // Resolves to true if there was something to show.
-  function searchOthers(my, tablesOf, match) {
-    var others = set ? SETS.filter(function (s) { return s !== set; }) : [];
+  function searchOthers(my, scope, tablesOf, match) {
+    var others = scope ? SETS.filter(function (s) { return s !== scope; }) : [];
     if (!others.length) return Promise.resolve(false);
     status.textContent = 'Searching all code sets…';
     return Promise.all(others.map(function (s) {
@@ -348,34 +391,48 @@
       status.appendChild(el('b', '', all.length === 1 ? 'Found in ' + NAMES[all[0].set]
         : 'Found in ' + all.length + ' other code sets: ' + all.map(function (x) { return (/\((.+)\)/.exec(NAMES[x.set]) || [0, NAMES[x.set]])[1]; }).join(', ')));
       status.appendChild(document.createTextNode(' '));
-      status.appendChild(el('span', '', n.toLocaleString('en-US') + (n === 1 ? ' match' : ' matches') + ' for “' + query + '”. Nothing in ' + NAMES[set] + ', so we searched all code sets.'));
+      status.appendChild(el('span', '', n.toLocaleString('en-US') + (n === 1 ? ' match' : ' matches') + ' for “' + query + '”. ' + (scope === 'pos' && /^\d\d$/.test(query) ? query + ' is not an assigned place of service code' : 'Nothing in ' + NAMES[scope]) + ', so we searched all code sets.'));
       return true;
     });
   }
 
   function run() {
-    var my = ++seq, q = input.value.trim();
+    // Full-width letters and digits, as typed on some keyboards, become ordinary ones.
+    var my = ++seq, q = (input.value.normalize ? input.value.normalize('NFKC') : input.value).trim();
+    var full = input.value.length >= input.maxLength, label = unlabel(q), scope = set;
+    if (label) { q = label.code; scope = set || label.set; }
     query = q; found = []; more.hidden = true;
     status.className = 'search-status'; mark({});
     var other = q ? elsewhere(q) : null;
-    tell(other);
-    if (q.length < 2) { list.textContent = ''; status.textContent = q ? 'Keep typing: two letters or more.' : ''; return; }
+    tell(other || (label && label.set ? ['Read as:', ' ' + { pos: 'place of service', icd10cm: 'ICD-10-CM', icd10pcs: 'ICD-10-PCS', hcpcs: 'HCPCS', taxonomy: 'provider taxonomy' }[label.set] + ' code ' + q.toUpperCase() + '.'] : full ? ['The box holds ' + input.maxLength + ' characters.', ' Anything after that was cut off.'] : null));
+    var size = norm(q).replace(/ /g, '').length;
+    if (size < 2) {
+      list.textContent = '';
+      status.textContent = !q ? '' : size ? 'Keep typing: two letters or more.' : 'Type a code, such as J45.909, or a word in English, such as asthma.';
+      return;
+    }
     status.textContent = 'Searching…';
     var fail = function () { if (my === seq) { list.textContent = ''; status.textContent = 'The code tables could not load. Check your connection and try again.'; } };
 
+    // A misplaced or doubled dot is forgiven, but say how the code is written.
+    function dots() {
+      var c = asCode(q), typed = q.replace(/\s/g, '');
+      if (typed.indexOf('.') === -1 || c.length < 3 || /^[^.]{3}\.[^.]*$/.test(typed)) return;
+      tell(['Check the dot.', ' An ICD-10-CM code has one dot, after the third character: ' + c.slice(0, 3) + (c.length > 3 ? '.' + c.slice(3) : '') + '.']);
+    }
     function twins() {
       if (found.filter(function (x) { return x.s === 1e6; }).length > 1) tell(['The same characters mean two things.', ' ' + asCode(q) + ' is a code in more than one set. In a claim, its position and qualifier tell them apart.']);
     }
     if (looksLikeCode(q)) {
       var c = asCode(q), jobs = [], dot = q.indexOf('.') !== -1;
-      (set ? [set] : SETS).forEach(function (s) { jobs = jobs.concat(codeTables(s, q, c)); });
+      (scope ? [scope] : SETS).forEach(function (s) { jobs = jobs.concat(codeTables(s, q, c)); });
       Promise.all(jobs).then(function (t) {
         if (my !== seq) return;
         t.forEach(function (rows) { found = found.concat(byCode(rows, c)); });
         if (!found.length) {
-          return searchOthers(my, function (s) { return codeTables(s, q, c); }, function (rows) { return byCode(rows, c); }).then(function (shownOthers) {
+          return searchOthers(my, scope, function (s) { return codeTables(s, q, c); }, function (rows) { return byCode(rows, c); }).then(function (shownOthers) {
             if (my !== seq) return;
-            if (shownOthers) { twins(); return; }
+            if (shownOthers) { twins(); dots(); return; }
             // B12 or H1N1 looks like a code but is not one: search it as a word instead.
             if (!other && !dot && c.length < 5) { byWord(); return; }
             show(true);
@@ -384,7 +441,8 @@
           });
         }
         sortFound(); show(true);
-        twins();
+        if (scope && other) tell(null);   // the chosen set has it, so the note about CPT or CDT would only distract
+        twins(); dots();
         say('');
       }).catch(fail);
       return;
@@ -396,15 +454,17 @@
 
     // Words. Injuries (two thirds of ICD-10-CM is S and T codes) and inpatient procedures come second, because they are the biggest tables.
     everyday().then(function (terms) {
-      var rw = rewrites(q, terms);
-      var tries = [q].concat(rw.alts).map(function (x, i) { return { ws: words(x), phrase: plain(x).join(' '), rank: i ? i - 1 : rw.alts.length ? 8 : 0, whole: i === 0 && rw.alts.length > 0 }; });
+      var text = q.replace(/\bicd[- ]?10(?:[- ]?(?:cm|pcs))?\b/ig, ' ');   // "asthma icd 10" is a search for asthma
+      if (!norm(text)) text = q;
+      var rw = rewrites(text, terms);
+      var tries = [text].concat(rw.alts).map(function (x, i) { return { ws: words(x), phrase: plain(x).join(' '), rank: i ? i - 1 : rw.alts.length ? 8 : 0, whole: i === 0 && rw.alts.length > 0 }; });
       if (rw.used.length) tell(['Medical wording:', ' also searched for ' + rw.used.join(', ') + '.']);
-      var letters = !set || set === 'icd10cm' ? ICD.parts : [];
-      var procs = !set || set === 'icd10pcs' ? PCS.parts : [];
+      var letters = !scope || scope === 'icd10cm' ? ICD.parts : [];
+      var procs = !scope || scope === 'icd10pcs' ? PCS.parts : [];
       var first = letters.filter(function (p) { return !INJURY[p]; }).map(icd);
-      if (!set || set === 'hcpcs') first.push(hcpcs());
-      if (!set || set === 'pos') first.push(pos());
-      if (!set || set === 'taxonomy') first.push(taxonomy());
+      if (!scope || scope === 'hcpcs') first.push(hcpcs());
+      if (!scope || scope === 'pos') first.push(pos());
+      if (!scope || scope === 'taxonomy') first.push(taxonomy());
       // A two-character modifier such as RT or LT is also a word search.
       var mod = /^[a-z][a-z0-9]$/i.test(q) ? q.toUpperCase() : '';
       function hitsIn(rows) {
@@ -421,7 +481,7 @@
       }
       function done() {
         if (found.length) { say(''); return; }
-        return searchOthers(my, wordTables, hitsIn).then(function (shownOthers) {
+        return searchOthers(my, scope, wordTables, hitsIn).then(function (shownOthers) {
           if (my === seq && !shownOthers) say('Try fewer or simpler words.');
         });
       }
@@ -448,8 +508,14 @@
     }
   }
 
-  function look(q) { input.value = q; run(); input.scrollIntoView({ block: 'nearest' }); }
-  form.addEventListener('submit', function (e) { e.preventDefault(); clearTimeout(timer); run(); });
+  // After Look up or an example, bring the search box to the top if the answer would start off screen. Typing never scrolls.
+  function reveal() {
+    var h = window.visualViewport ? window.visualViewport.height : window.innerHeight;
+    if (status.getBoundingClientRect().top > h - 160) form.scrollIntoView({ block: 'start' });
+    else input.scrollIntoView({ block: 'nearest' });
+  }
+  function look(q) { input.value = q; run(); reveal(); }
+  form.addEventListener('submit', function (e) { e.preventDefault(); clearTimeout(timer); run(); if (input.value.trim()) reveal(); });
   input.addEventListener('input', function () { clearTimeout(timer); timer = setTimeout(run, 250); });
   $('code-try').addEventListener('click', function (e) { var b = e.target.closest('[data-q]'); if (b) { pick(''); look(b.getAttribute('data-q')); } });   // an example must always find something
   list.addEventListener('click', function (e) { var b = e.target.closest('button[data-q]'); if (b) look(b.getAttribute('data-q')); });
