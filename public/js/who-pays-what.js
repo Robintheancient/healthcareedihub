@@ -1,7 +1,7 @@
 // Who pays what? page. Reads the form, does the math in the browser, sends nothing.
 (function () {
   'use strict';
-  const { cents, split, excerpt } = globalThis.WhoPays;
+  const { read: readAmount, split, excerpt } = globalThis.WhoPays;
   const $ = (id) => document.getElementById(id);
   const form = $('wp-form');
   if (!form) return;
@@ -21,15 +21,30 @@
 
   function load(key) {
     const x = examples[key];
-    fields.forEach((f) => { $('wp-' + f).value = x[f]; });
+    fields.forEach((f) => { $('wp-' + f).value = x[f]; tidy(f); });
     ['network', 'rule'].forEach((n) => { form.querySelector(`input[name="${n}"][value="${x[n]}"]`).checked = true; });
     render();
   }
 
   // One message under each field, shown only while its value can't be used.
-  const messages = { billed: 'Enter a billed amount greater than $0', allowed: 'Enter an allowed amount greater than $0', ded: 'Enter $0 or more', copay: 'Enter $0 or more', coins: 'Enter a percentage from 0 to 100', limit: 'Enter $0 or more, or leave it blank' };
+  const problems = {
+    grouping: 'Check the commas and spaces. Write it like 1,234.56 or 1234.56',
+    decimals: 'Use no more than two decimal places',
+    text: 'Use numbers only, like 1,234.56',
+    high: 'The most this tool takes is $10,000,000',
+  };
+  const ranges = {
+    billed: 'Enter a billed amount greater than $0', allowed: "Enter an allowed amount greater than $0. This tool doesn't cover claims where the plan allows nothing",
+    ded: 'Enter $0 or more', copay: 'Enter $0 or more', coins: 'Enter a percentage from 0 to 100', limit: 'Enter $0 or more, or leave it blank',
+  };
+  const plain = (c) => (c / 100).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  // Shows an amount the way it was read, so 1250 becomes 1,250.00.
+  function tidy(f) {
+    const { cents } = readAmount($('wp-' + f).value);
+    if (f !== 'coins' && cents !== undefined && cents !== null) $('wp-' + f).value = plain(cents);
+  }
   fields.forEach((f) => {
-    const note = el('small', 'err', messages[f]);
+    const note = el('small', 'err');
     note.id = `wp-${f}-e`; note.hidden = true;
     $(`wp-${f}-h`).before(note);
   });
@@ -43,11 +58,13 @@
       const input = $('wp-' + f);
       input.closest('.wp-field').hidden = !used[f];
       const text = f === 'coins' ? input.value.replace('%', '') : input.value;
-      let n = cents(text);
+      const got = readAmount(text);
+      let n = got.cents ?? null;
       const required = f === 'billed' || f === 'allowed';
-      const wrong = used[f] && (Number.isNaN(n) || (required && !n) || (f === 'coins' && n > 10000));
+      const wrong = used[f] && (!!got.problem || (required && !n) || (f === 'coins' && n > 10000));
       input.setAttribute('aria-invalid', wrong ? 'true' : 'false');
       $(`wp-${f}-e`).hidden = !wrong;
+      if (wrong) $(`wp-${f}-e`).textContent = (f === 'coins' && got.problem !== 'decimals' ? '' : problems[got.problem]) || ranges[f];
       input.setAttribute('aria-describedby', wrong ? `wp-${f}-e wp-${f}-h` : `wp-${f}-h`);
       if (wrong && !bad) bad = input;
       if (n === null && f !== 'limit') n = 0;
@@ -69,7 +86,7 @@
     const { v, bad, rule, network } = read();
     const key = Object.keys(examples).find((k) => {
       const x = examples[k];
-      return x.network === network && x.rule === rule && fields.every((f) => $('wp-' + f).closest('.wp-field').hidden || cents(x[f]) === cents($('wp-' + f).value));
+      return x.network === network && x.rule === rule && fields.every((f) => $('wp-' + f).closest('.wp-field').hidden || readAmount(x[f]).cents === readAmount($('wp-' + f).value).cents);
     });
     document.querySelectorAll('[data-example]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.example === key)));
     $('wp-result').hidden = !!bad;
@@ -128,7 +145,12 @@
       row(steps, 'Member pays the copay', 'A flat amount', minus(c), 'mem', 'copay');
     }
     if (rule !== 'copay') row(steps, 'Member pays coinsurance', `${pct}% of the ${usd(r.coinsuranceBase)} still left`, minus(r.before - shown), 'mem', 'coinsurance');
-    if (r.limitCut) row(steps, 'Yearly limit reached', `The member had ${usd(v.limit)} to go, so the plan picks up the rest`, '+' + usd(r.limitCut), 'plan');
+    if (r.limitCut) {
+      const kept = ['deductible', 'copay', 'coinsurance'].filter((k) => r.share[k]).map((k) => `${usd(r.share[k])} ${k}`);
+      row(steps, 'Yearly limit reached', kept.length
+        ? `The member had ${usd(v.limit)} to go, which covers ${kept.join(', then ')}. The plan picks up the rest. The 835 shows these reduced amounts`
+        : 'The member had already reached it, so the plan pays the full allowed amount', '+' + usd(r.limitCut), 'plan');
+    }
     row(steps, 'Plan pays', '', usd(r.plan), 'sum plan', 'plan');
 
     const codes = $('wp-codes');
@@ -185,6 +207,7 @@
     if (b.closest('.wp-compare')) $('wp-result').scrollIntoView({ block: 'center' });
   }));
   form.addEventListener('input', render);
+  form.addEventListener('change', (e) => { if (e.target.id.startsWith('wp-')) tidy(e.target.id.slice(3)); });
   form.addEventListener('submit', (e) => e.preventDefault());
   $('wp-controls').disabled = false;
   load('mri');

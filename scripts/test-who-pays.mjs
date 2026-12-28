@@ -2,12 +2,15 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import '../public/js/who-pays-core.js';
-const { cents, split, excerpt } = globalThis.WhoPays;
+const { read, split, excerpt } = globalThis.WhoPays;
 const run = (o) => { const r = split({ copay: 0, deductibleLeft: 0, ...o }); assert.equal(r.plan + r.member + r.writeOff + r.balance, r.billed); assert.equal(r.share.deductible + r.share.copay + r.share.coinsurance, r.member); return [r.plan, r.member, r.writeOff, r.balance]; };
 
 test('reads amounts', () => {
-  assert.equal(cents('$1,850.00'), 185000); assert.equal(cents('98.5'), 9850); assert.equal(cents(''), null);
-  for (const x of ['-5', 'abc', '1.234', '1e3']) assert.ok(Number.isNaN(cents(x)), x);
+  for (const [t, c] of [['$1,850.00', 185000], ['1,234.56', 123456], ['1234.56', 123456], ['98.5', 9850], ['12.', 1200], ['.05', 5], [' 0 ', 0], ['', null], ['$', null], ['10,000,000', 1000000000]]) assert.deepEqual(read(t), { cents: c }, t);
+});
+test('never guesses at an unclear amount, and says what is wrong', () => {
+  const bad = { grouping: ['12,50', '1,2,3', '12 34', '1,234,56', '1.234,56', '1234,567', ',5', '1,'], decimals: ['1.234', '1,234.567'], negative: ['-5', '-$5', '(5.00)'], high: ['10,000,000.01'], text: ['abc', '1e3', '1.2.3', '12USD'] };
+  for (const [problem, list] of Object.entries(bad)) for (const t of list) assert.deepEqual(read(t), { problem }, t);
 });
 test('case file: office visit with a $30 copay', () => assert.deepEqual(run({ billed: 16500, allowed: 9850, rule: 'copay', copay: 3000 }), [6850, 3000, 6650, 0]));
 test('case file: MRI, deductible then 20%', () => assert.deepEqual(run({ billed: 185000, allowed: 61240, rule: 'deductible', deductibleLeft: 50000, coinsurance: 20 }), [8992, 52248, 123760, 0]));
@@ -30,6 +33,10 @@ test('the comparison on the page matches the math', () => {
   }
 });
 const text = (r) => excerpt(r).map((s) => s.map((e) => e.text ?? e).join('*') + '~');
+test('yearly limit keeps the deductible first, then part of the copay', () => {
+  const r = split({ billed: 10000, allowed: 8000, rule: 'both', deductibleLeft: 1000, copay: 500, coinsurance: 20, limitLeft: 1200 });
+  assert.deepEqual([r.plan, r.member, r.limitCut, r.share], [6800, 1200, 1600, { deductible: 1000, copay: 200, coinsurance: 0 }]);
+});
 test('835 excerpt matches the case file and leaves out zero adjustments', () => {
   assert.deepEqual(text(split({ ...mri, deductibleLeft: 50000 })), ['CLP*CLAIM001*1*1850*89.92*522.48*12*ABC123~', 'CAS*CO*45*1237.60~', 'CAS*PR*1*500**2*22.48~']);
   assert.deepEqual(text(split(mri)).slice(1), ['CAS*CO*45*1237.60~', 'CAS*PR*2*122.48~']);

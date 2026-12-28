@@ -49,9 +49,9 @@ const usd = (n: number) => '$' + n.toFixed(2);
             <label><input type="radio" name="rule" value="both" /><span>Deductible, copay, then coinsurance</span></label>
           </div>
           <div class="wp-pair">
-            <div class="wp-field"><label for="wp-ded">Deductible left</label><div class="wp-in"><i>$</i><input id="wp-ded" inputmode="decimal" aria-describedby="wp-ded-h" /></div><small id="wp-ded-h">Still to pay this year</small></div>
-            <div class="wp-field"><label for="wp-copay">Copay</label><div class="wp-in"><i>$</i><input id="wp-copay" inputmode="decimal" aria-describedby="wp-copay-h" /></div><small id="wp-copay-h">Flat amount per visit</small></div>
-            <div class="wp-field"><label for="wp-coins">Coinsurance</label><div class="wp-in end"><input id="wp-coins" inputmode="decimal" aria-describedby="wp-coins-h" /><i>%</i></div><small id="wp-coins-h">The member's share</small></div>
+            <div class="wp-field"><label for="wp-ded">Deductible left</label><div class="wp-in"><i>$</i><input id="wp-ded" inputmode="decimal" aria-describedby="wp-ded-h" /></div><small id="wp-ded-h">Still to pay this year. Blank counts as $0</small></div>
+            <div class="wp-field"><label for="wp-copay">Copay</label><div class="wp-in"><i>$</i><input id="wp-copay" inputmode="decimal" aria-describedby="wp-copay-h" /></div><small id="wp-copay-h">Flat amount per visit. Blank counts as $0</small></div>
+            <div class="wp-field"><label for="wp-coins">Coinsurance</label><div class="wp-in end"><input id="wp-coins" inputmode="decimal" aria-describedby="wp-coins-h" /><i>%</i></div><small id="wp-coins-h">The member's share. Blank counts as 0%</small></div>
             <div class="wp-field"><label for="wp-limit">Out-of-pocket limit left</label><div class="wp-in"><i>$</i><input id="wp-limit" inputmode="decimal" aria-describedby="wp-limit-h" /></div><small id="wp-limit-h">Leave blank to ignore it</small></div>
           </div>
         </fieldset>
