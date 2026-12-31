@@ -346,7 +346,7 @@
     const sent = wrap('TESTCLINIC', 'TESTPLAN', 501, '20261214', '0900', 'HC', '005010X222A1', [[...head837('BATCH0501', '787010000'), ...sevenClaims.flatMap((c, i) => claim837(i + 2, c))]]);
     const answer = { TESTCLAIM2: ['A3:33:IL'], TESTCLAIM3: ['A7:255'], TESTCLAIM4: ['A7:562:82'], TESTCLAIM5: ['A7:21', 'A7:453'], TESTCLAIM6: ['A3:33:IL'] };
     const body = sevenClaims.flatMap((c, i) => {
-      const no = answer[c.no], out = [`HL*${i + 4}*3*PT`, `NM1*QC*1*${c.name}****MI*${c.id}`, `TRN*2*${c.no}`, `STC*${no ? no[0] : 'A2:20:PR'}*20261214*${no ? 'U' : 'WQ'}*${c.amt}`];
+      const no = answer[c.no], out = [`HL*${i + 4}*3*PT`, `NM1*QC*1*${c.name}****MI*${c.id}`, `TRN*2*${c.no}`, `STC*${no ? no[0] : 'A2:20'}*20261214*${no ? 'U' : 'WQ'}*${c.amt}`];
       if (!no) out.push(`REF*1K*2634800${i + 1}`);
       out.push(`DTP*472*D8*${c.date}`);
       if (no && no[1]) out.push(`SVC*HC:${c.proc}*${c.amt}`, `STC*${no[1]}*20261214*U`, `REF*FJ*${c.no}-1`);

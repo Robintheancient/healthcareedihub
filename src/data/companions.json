@@ -593,7 +593,7 @@
    },
    {
     "track": "B",
-    "q": "A 271 has AAA*Y**73*C and AAA*Y**71*C in 2100C. What happened, and what is the most likely fix when the patient is a child?",
+    "q": "A 271 has AAA*N**73*C and AAA*N**71*C in 2100C. What happened, and what is the most likely fix when the patient is a child?",
     "a": "The ID was found, but the subscriber's name (73) and birth date (71) did not match the record. With a child patient, the most likely cause is that the child was sent as the subscriber with a parent's family ID. Resend with the parent in 2100C and the child in 2100D, unless the child has a unique ID."
    },
    {
@@ -1355,8 +1355,8 @@
    },
    {
     "track": "B",
-    "q": "Read STC*P2:20:PR*20270316**1850*0. What are its three parts?",
-    "a": "Category P2 (pending, payer review), status code 20, entity PR (the payer); then the status date and the total charge."
+    "q": "Read STC*P2:20*20270316**1850*0. What do its four values say?",
+    "a": "Category P2 (pending, payer review) with status code 20 (accepted for processing); the status date, March 16; the total charge, $1,850; and the amount paid so far, $0."
    },
    {
     "track": "B",
