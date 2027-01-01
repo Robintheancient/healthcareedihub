@@ -1,0 +1,43 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import CareerNav from '../../components/CareerNav.astro';
+import { u } from '../../lib/url';
+import guide from '../../data/career-guide.json';
+---
+<Base title="Start a Healthcare Claims or EDI Career" description="Find your starting point in healthcare claims or EDI: the gap to close first, the jobs to aim for, what to learn and free places to learn it."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Careers', path: '/career/' }, { name: 'Where to start', path: '/career/start/' }]}>
+  <div class="page career-guide">
+    <CareerNav here="start" />
+    <div class="kicker">Free · career guide</div>
+    <h1>Start a career in healthcare claims or EDI</h1>
+    <p class="lede">Start from what you have already done, not from the job title you want. An employer takes a smaller risk on a person who has done something similar. EDI means electronic data interchange, the standard files that healthcare companies exchange.</p>
+
+    <h2 id="you">If this is you</h2>
+    <p>Find the closest match. It shows the gap to close first and the jobs to aim for.</p>
+    <StackTable head={['You are', 'Close this gap first', 'Aim for']} rows={guide.starts} caption="Twelve starting points" />
+    <p><a href={u('/career/#find')}>See which of the 24 jobs are open to beginners</a>.</p>
+
+    <h2 id="work">Five questions this work answers</h2>
+    <p>Most jobs in this field help answer one of these. The numbers are the standard files that carry each answer, and <a href={u('/transactions/')}>each file has its own page</a>.</p>
+    <StackTable head={['The question', 'The files', 'Who works on it']} rows={guide.questions} caption="Five questions and the jobs behind them" />
+    <p>Pick any two neighbors in that list and learn both.</p>
+
+    <h2 id="who-hires">Who hires</h2>
+    <p>Do not search only for the big insurance names. The same skills are used by hospitals, clinics, billing companies, dental and vision plans, software firms, <b>clearinghouses</b> (they check and route files), <b>pharmacy benefit managers</b> (they run the drug benefit), <b>third-party administrators</b> (they run plans for employers) and government contractors.</p>
+
+    <h2 id="learn">What to learn, in four parts</h2>
+    <p>Learn the "Everyone" column for a business job. Add the last column for a technology job.</p>
+    <StackTable head={['Part', 'Everyone', 'For technology jobs, add']} rows={guide.learn} caption="What to learn" />
+
+    <h2 id="free">Free places to learn</h2>
+    <ul class="career-list">
+      <li><a href="https://www.cms.gov/training-education/medicare-learning-networkr-mln/resources-training/mln-web-based-training">Medicare Learning Network</a>: free web courses on billing and diagnosis coding, 60 to 80 minutes each.</li>
+      <li><a href={u('/tools/')}>Our free tools</a> and <a href={u('/playbooks/')}>playbooks</a>: make or check a practice file, look up a code, trace a problem. Invented data only.</li>
+      <li><a href="https://www.cms.gov/data-research/statistics-trends-and-reports/medicare-claims-synthetic-public-use-files">Medicare synthetic claims files</a>: large, made-up claims data for practicing SQL and Excel.</li>
+      <li><a href="https://www.careeronestop.org/">American Job Centers</a>: résumé help, and training money for people who qualify.</li>
+      <li><a href="https://www.apprenticeship.gov/">Apprenticeship.gov</a>: earn while you learn. Medical coder is a recognized occupation.</li>
+      <li>Your public library: free access to paid course sites, and quiet interview rooms.</li>
+    </ul>
+  </div>
+</Base>

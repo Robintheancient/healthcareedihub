@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import CareerNav from '../../components/CareerNav.astro';
+import { u } from '../../lib/url';
+import guide from '../../data/career-guide.json';
+---
+<Base title="Résumé Help for Claims and EDI Jobs" description="Résumé lines before and after, a one-page layout, job titles to search and the keywords recruiters use for healthcare claims and EDI jobs."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Careers', path: '/career/' }, { name: 'Résumé', path: '/career/resume/' }]}>
+  <div class="page career-guide">
+    <CareerNav here="resume" />
+    <div class="kicker">Free · career guide</div>
+    <h1>A résumé for claims and EDI jobs</h1>
+    <p class="lede">Your résumé has one job: to make a busy stranger see that you have already done something like this. Many companies search applications by keyword, so use the ad's own words where they are true.</p>
+
+    <h2 id="translate">Translate what you have done</h2>
+    <StackTable head={['Instead of this', 'Write this', 'Why it works']} rows={guide.resume} caption="Résumé lines before and after" />
+    <p class="job-note">These lines are examples. Use only numbers you can defend in an interview.</p>
+
+    <h2 id="layout">The one-page layout</h2>
+    <p>One plain column with standard headings reads best in tracking systems.</p>
+    <ol class="career-layout">{guide.layout.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}</ol>
+    <p><b>Do not invent experience.</b> Some staffing firms will offer to add projects you never worked on, or to have someone else sit your interview. Say no. It is dishonest, it can get you fired years later, and on government-funded work false statements can become a legal problem.</p>
+
+    <h2 id="practice">Show practice work honestly</h2>
+    <p>Keep one or two pieces of practice work to show an employer, such as a ticket for a rejected claim or a practice file with your notes beside each line. Label it "self-study." Use invented data only, never real patient information, even with the names removed.</p>
+
+    <h2 id="titles">Job titles to search</h2>
+    <StackTable head={['Jobs', 'Type these titles', 'Add these words']} rows={guide.titles} caption="Job titles to search for" />
+    <p>Start with company career pages, including your state's health plans, hospitals and Medicaid contractors. Then try staffing agencies, because three months on a contract is experience. State and county Medicaid offices also hire and train. A short, specific message to someone in the job works better than "please refer me," and <a href={u('/career/#message')}>here is one you can copy</a>.</p>
+
+    <h2 id="keywords">Words recruiters search for</h2>
+    <StackTable head={['Group', 'Put these on your résumé and LinkedIn, if true']} rows={guide.keywords} caption="Résumé keywords" />
+    <p>ICD-10-CM codes name a diagnosis, and CPT codes name a service. <b>Leave out any word you could not talk about for one minute.</b> The <a href={u('/glossary/')}>glossary</a> explains most of them in plain words.</p>
+  </div>
+</Base>

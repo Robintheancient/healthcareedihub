@@ -1,0 +1,718 @@
+{
+ "starts": [
+  [
+   "New high school graduate",
+   "Excel, typing accuracy, claims vocabulary",
+   "Member services, enrollment, front desk"
+  ],
+  [
+   "Retail, hotel or call center worker",
+   "Insurance vocabulary, one short course",
+   "Member services, front desk, billing"
+  ],
+  [
+   "Health plan call center",
+   "How files load overnight; Excel, then SQL",
+   "Enrollment, claims, appeals, then user testing"
+  ],
+  [
+   "Medical assistant or front desk",
+   "What happens after the claim leaves",
+   "Prior authorization, billing, claims"
+  ],
+  [
+   "Biller or coder",
+   "The payer's view, reading the raw file",
+   "Claims examiner, claims tester, EDI support"
+  ],
+  [
+   "Pharmacy technician",
+   "Medical claims and how they differ",
+   "Pharmacy benefits representative, prior authorization"
+  ],
+  [
+   "Nurse",
+   "Criteria, deadlines, plan rules",
+   "Utilization management, appeals"
+  ],
+  [
+   "Bookkeeper, bank or finance worker",
+   "How a claim is paid and adjusted",
+   "Payment posting, payment reconciliation, encounter reporting"
+  ],
+  [
+   "Teacher or administrator",
+   "Claims process, requirements writing",
+   "Training, appeals, business analyst (after a first role)"
+  ],
+  [
+   "IT or computer science graduate",
+   "Why claims pay or deny",
+   "Production support, tester, data analyst"
+  ],
+  [
+   "Tester or analyst from another industry",
+   "Healthcare rules and the main files. Try interview question 8",
+   "Quality assurance (QA) analyst, business analyst"
+  ],
+  [
+   "Returning after a gap",
+   "One recent course or project with a date on it",
+   "Any \"Open door\" job, contract or part-time included"
+  ]
+ ],
+ "questions": [
+  [
+   "1. Who is covered, by which plan, from what date?",
+   "834 (enrollment), 270/271 (coverage question and answer)",
+   "Enrollment, member services, front desk"
+  ],
+  [
+   "2. Is this care approved before it happens?",
+   "278 (approval request and reply, which can approve, pend or deny)",
+   "Authorization coordinator, nurse reviewer"
+  ],
+  [
+   "3. Did a good claim arrive?",
+   "837 (claim), 999 and 277CA (receipts that accept or reject)",
+   "Biller, EDI support, EDI analyst"
+  ],
+  [
+   "4. Where is the claim, and what was paid? Who owes the rest?",
+   "Status: 276/277 (question and reply; can show what was paid). Decision: 835 (what was paid, denied or adjusted)",
+   "Claims examiner, biller, member services, payment reconciliation, appeals"
+  ],
+  [
+   "5. What must be reported to Medicare or the state?",
+   "837 encounter (a report of care a member received, sent under the program's rules)",
+   "Encounter analyst, compliance, data analyst"
+  ]
+ ],
+ "learn": [
+  [
+   "The business",
+   "Plan types: employer, Medicare Advantage, Medicaid. Deductible, copay, coinsurance. Coordination of benefits, when a person has two plans.",
+   "How a rule becomes a system setting; how a price is chosen"
+  ],
+  [
+   "Rules, codes",
+   "Privacy basics. What diagnosis, service and revenue codes are for. What a denial reason code tells you.",
+   "Standard file rules, and the seven types of file checks known as SNIP (Strategic National Implementation Process) types"
+  ],
+  [
+   "Tools",
+   "Excel: sort, filter, lookups, pivot tables",
+   "Reading a raw file. SQL: joins, totals, finding bad data. JSON (a common data format) and web APIs"
+  ],
+  [
+   "Explaining",
+   "Turn a code into one plain sentence and a next step",
+   "Say what failed in a file, who fixes it and by when"
+  ]
+ ],
+ "certs": [
+  {
+   "name": "Consider before applying",
+   "when": "if it fits your goal",
+   "rows": [
+    [
+     "CPC, Certified Professional Coder (AAPC)",
+     "Open, but you need solid coding knowledge. New coders carry an \"A\" for apprentice until they show experience or approved practice.",
+     "$425 for one standard attempt; membership is separate",
+     "Future coders. Check whether local ads ask for this or the CCA."
+    ],
+    [
+     "CCA, Certified Coding Associate (AHIMA)",
+     "High school diploma. Six months of coding or a course is recommended.",
+     "$309; members $209 (2027)",
+     "Future coders, often in a hospital."
+    ],
+    [
+     "CBCS, Certified Billing and Coding Specialist (NHA)",
+     "High school diploma, plus a billing and coding program in the last five years, or supervised work: one year in the last three, or two in the last five.",
+     "See NHA site",
+     "People in a school billing program."
+    ],
+    [
+     "RHIT, Registered Health Information Technician (AHIMA)",
+     "An associate-level health information management degree from a program accredited by CAHIIM, the field's accrediting body.",
+     "$339; members $239 (2027)",
+     "People already choosing that degree."
+    ],
+    [
+     "Fundamentals of Health Insurance, Part A (AHIP)",
+     "Open. One course of about 16.5 hours.",
+     "$225; members $175",
+     "People who want payer vocabulary. It counts toward HIA (Health Insurance Associate), which takes several courses."
+    ],
+    [
+     "PAHM, Professional, Academy for Healthcare Management (AHIP)",
+     "Open. One online course on how health plans work.",
+     "$280; members $220",
+     "Health plan jobs: enrollment, claims, service."
+    ]
+   ]
+  },
+  {
+   "name": "Ask about reimbursement",
+   "when": "often years 1 to 2",
+   "rows": [
+    [
+     "CPB, Certified Professional Biller (AAPC)",
+     "Open. Billing knowledge expected.",
+     "$425 for one standard attempt; membership is separate",
+     "Provider-side billers."
+    ],
+    [
+     "CRCR, Certified Revenue Cycle Representative (HFMA)",
+     "Open. One year of work in getting a provider paid is recommended.",
+     "$399; free to members",
+     "Hospital billing staff."
+    ],
+    [
+     "CTFL, Certified Tester Foundation Level (ISTQB, through ASTQB)",
+     "Entry level in software testing.",
+     "$229",
+     "Future testers, in any industry."
+    ],
+    [
+     "ECBA, Entry Certificate in Business Analysis (IIBA)",
+     "Open. Built for people entering the field.",
+     "$395 list price",
+     "Future analysts who have seen a real project."
+    ],
+    [
+     "FHIR Fundamentals course (HL7 International)",
+     "No experience required. Four weeks. FHIR (Fast Healthcare Interoperability Resources) is the newer way to share health data.",
+     "See HL7 site",
+     "People moving toward APIs."
+    ]
+   ]
+  },
+  {
+   "name": "For experienced candidates",
+   "when": "often year 3 and up",
+   "rows": [
+    [
+     "PMP, Project Management Professional (PMI)",
+     "Two to five years leading projects within the last ten, depending on your education, plus 35 hours of training.",
+     "See PMI site",
+     "Project leaders. For agile teams, see PMI-ACP (Agile Certified Practitioner)."
+    ],
+    [
+     "CCBA, Certification of Capability in Business Analysis, then CBAP, Certified Business Analysis Professional (IIBA)",
+     "3,750 hours of analysis in seven years for CCBA; 7,500 hours in ten years for CBAP.",
+     "See IIBA site",
+     "Experienced analysts."
+    ],
+    [
+     "FHIR implementer exam (HL7 International)",
+     "Technical knowledge of FHIR.",
+     "See HL7 site",
+     "Developers."
+    ]
+   ]
+  }
+ ],
+ "pay": [
+  {
+   "job": "Customer service representatives",
+   "median": 44770,
+   "track": "A",
+   "change": -5.3,
+   "openings": "289,500"
+  },
+  {
+   "job": "Billing and posting clerks",
+   "median": 48500,
+   "track": "A",
+   "change": -0.1,
+   "openings": "37,000"
+  },
+  {
+   "job": "Insurance claims and policy clerks",
+   "median": 49230,
+   "track": "A",
+   "change": -1.9,
+   "openings": "17,500"
+  },
+  {
+   "job": "Medical records specialists (coders)",
+   "median": 51140,
+   "track": "A",
+   "change": 7.8,
+   "openings": "14,000"
+  },
+  {
+   "job": "Claims examiners",
+   "median": 59800,
+   "track": "A",
+   "change": -5.5,
+   "openings": "20,900"
+  },
+  {
+   "job": "Registered nurses",
+   "median": 97550,
+   "track": "A",
+   "change": 5.6,
+   "openings": "180,800"
+  },
+  {
+   "job": "Software QA analysts and testers",
+   "median": 104300,
+   "track": "B",
+   "change": 5.7,
+   "openings": "10,700"
+  },
+  {
+   "job": "Computer systems analysts",
+   "median": 105850,
+   "track": "B",
+   "change": 7.9,
+   "openings": "32,900"
+  },
+  {
+   "job": "Software developers",
+   "median": 135980,
+   "track": "B",
+   "change": 10.2,
+   "openings": "95,300"
+  }
+ ],
+ "resume": [
+  [
+   "\"Helped customers at front desk\"",
+   "\"Resolved 20 to 30 customer billing problems a shift, across two systems, and documented each one\"",
+   "Number, systems, documentation"
+  ],
+  [
+   "\"Fixed billing errors\"",
+   "\"Compared daily charges with the sales system and corrected mismatches the same day\"",
+   "That is reconciliation, which billing offices need"
+  ],
+  [
+   "\"Good with people\"",
+   "\"Explained charges to upset customers and offered next steps under a written policy\"",
+   "Shows a skill used in member services"
+  ],
+  [
+   "\"Learning about EDI\"",
+   "\"Self-study project: traced two made-up claims through the reply files, found the rejected one and wrote a ticket to resend only that claim\"",
+   "Honest label, real work you can show"
+  ]
+ ],
+ "layout": [
+  [
+   "Name, city, phone, email (LinkedIn optional)",
+   "No photo, birth date or full street address"
+  ],
+  [
+   "Summary: two lines",
+   "Target job + strongest proof + one recent course"
+  ],
+  [
+   "Skills: 8 to 10, from the ad",
+   "Only what you could show today"
+  ],
+  [
+   "Experience: newest first",
+   "3 to 5 lines a job: action, thing, number. Lead with the lines closest to the new job"
+  ],
+  [
+   "Training and self-study",
+   "Topic, hours and date"
+  ],
+  [
+   "Education and certificates",
+   "With dates. \"In progress\" is fine if true"
+  ]
+ ],
+ "titles": [
+  [
+   "Business",
+   "claims representative, claims processor, claims trainee, enrollment specialist, member services, provider data coordinator, authorization coordinator, accounts receivable follow-up, payment poster, patient access",
+   "trainee, associate, \"I\", paid training, health plan, remote"
+  ],
+  [
+   "Technology",
+   "EDI coordinator, EDI operations analyst, EDI enrollment specialist, EDI support, application support analyst, production support, junior QA, claims tester, configuration analyst",
+   "healthcare, payer, clearinghouse, 837, claims, SQL"
+  ]
+ ],
+ "keywords": [
+  [
+   "Business",
+   "claims processing, claims adjudication, eligibility, enrollment, prior authorization, appeals, coordination of benefits, Medicare Advantage, Medicaid managed care, ICD-10-CM, CPT, denial codes, reconciliation"
+  ],
+  [
+   "Files",
+   "healthcare EDI, X12 5010, 834, 837P, 837I, 835, 270/271, 278, 999, 277CA, SNIP validation, companion guide, trading partner"
+  ],
+  [
+   "Technology",
+   "SQL, Excel, test cases, user acceptance testing (UAT), defect tracking, requirements, data mapping, JSON, REST API, FHIR"
+  ]
+ ],
+ "steps": [
+  [
+   "Application",
+   "Match the ad's words"
+  ],
+  [
+   "Phone screen",
+   "15–30 min. Pay, hours, basics"
+  ],
+  [
+   "Skills test",
+   "Typing, rules, Excel or SQL"
+  ],
+  [
+   "Manager interview",
+   "Stories and scenarios"
+  ],
+  [
+   "Offer and checks",
+   "Get it in writing first"
+  ]
+ ],
+ "qa": [
+  {
+   "track": "A+B",
+   "q": "Why healthcare claims?",
+   "a": "\"I like work where details matter to a real person. In my last job I found billing mistakes and explained them to customers. A claim is the same problem with more rules, and I have been learning those rules every week.\"",
+   "extra": ""
+  },
+  {
+   "track": "A",
+   "q": "What are a deductible, a copay and coinsurance?",
+   "a": "A deductible is what the member pays before the plan starts sharing most costs. A copay is a set amount, such as $30 for a visit. Coinsurance is a percentage, such as 20%. The plan's own rules say which one applies to which service.",
+   "extra": ""
+  },
+  {
+   "track": "A+B",
+   "q": "How does a rejected claim differ from a denied claim?",
+   "a": "A rejected claim failed the first checks, before adjudication, the step where the payer decides what to pay. You check the reason, fix it and send it again before the filing deadline. A denied claim was adjudicated, and the payer decided not to pay all or part of it. That one may need a corrected claim or an appeal, and a deadline applies.",
+   "extra": ""
+  },
+  {
+   "track": "A",
+   "q": "A member is angry that a claim was denied. What do you do?",
+   "a": "Listen first. Confirm who I am speaking with, and that this person is allowed to discuss the claim. Look up the claim and the denial reason. Explain it in plain words, without blaming the doctor or promising an outcome. Give the next step and the deadline, then write a note so the next person does not start over.",
+   "extra": ""
+  },
+  {
+   "track": "A",
+   "q": "You see a coworker's name in the member list. What do you do?",
+   "a": "I don't open a record out of curiosity. If the case is assigned to me, I tell my supervisor and follow our reassignment process. I talk about it only with people who need to know for their work.",
+   "extra": ""
+  },
+  {
+   "track": "B",
+   "q": "What do the 834, 837 and 835 do?",
+   "a": "The 834 carries enrollment, who is covered and when. The 837 carries the claim. The 835 tells the provider what was paid, denied or adjusted, even when the payment is zero. The money itself moves separately. In between, acknowledgments say whether each file and claim was accepted or rejected.",
+   "extra": ""
+  },
+  {
+   "track": "B",
+   "q": "A provider says, \"You accepted my file, but you have no claim.\" Where do you look?",
+   "a": "I ask which reply they received. A 999 is about the file. It can accept or reject the structure, but it does not say each claim was accepted. So I look for the 277CA, or the payer's own report if it uses one. I search by sender, file control number, date, and the provider's and payer's claim numbers. I tell the provider where it stopped and who fixes it, and I rule out a duplicate before anyone sends it again.",
+   "extra": ""
+  },
+  {
+   "track": "B",
+   "q": "How would you test a copay change from $30 to $40 on July 1?",
+   "a": "First I confirm the rule: does the visit date decide? If so, I expect $30 on June 30, and $40 on July 1 and July 2. A June visit billed in August still gets $30. Then I test a visit type the change does not touch, a member who already reached the yearly out-of-pocket limit, and a corrected claim for an old visit. I write each expected result before I run it.",
+   "extra": ""
+  },
+  {
+   "track": "B",
+   "q": "How do you find accepted claims with no payment notice?",
+   "a": "I start with accepted claims that are old enough to expect an answer. I left join them to the 835 records on payer, provider and claim number, because two providers can use the same claim number. I also follow our rule for replaced claims, so a reply to an old version does not hide a newer one. I keep the accepted claims that have no match. A denial paid at zero counts as an answer. For the rest, I check for corrections, reversals, paper or portal remittances and files that failed to load before I call one overdue.",
+   "extra": ""
+  },
+  {
+   "track": "A+B",
+   "q": "You have never done this job. Why should we hire you?",
+   "a": "\"That is true. I fixed billing errors for customers for two years. In a practice file, one claim was accepted and one was rejected. I explained how to fix only the rejected one, and I can show you my ticket and how I checked it. I ask early when I am stuck.\"",
+   "extra": "\"I practiced with two made-up claims. I wrote a ticket showing which one needed correction and how I would check it.\""
+  }
+ ],
+ "myths": [
+  [
+   "\"You need a certificate to get in.\"",
+   "Often true for coding jobs. Not for claims, enrollment, member services or EDI support."
+  ],
+  [
+   "\"EDI is dying because of APIs.\"",
+   "The formats are changing slowly, and both will run side by side for years. The knowledge underneath, such as coverage, claims and payment, carries over."
+  ],
+  [
+   "\"You must know how to code.\"",
+   "Not for business jobs. For technology jobs, check whether the ads ask for Excel, files or SQL first."
+  ],
+  [
+   "\"Remote entry-level jobs are everywhere.\"",
+   "They exist, but they draw the most applicants. A local or hybrid first job is often faster to get."
+  ]
+ ],
+ "first90": [
+  [
+   "Days 1 to 30: learn the floor",
+   "Keep a personal word list. Learn which screen answers which question. Ask to see one case from start to finish. Ask the person who sends you a case what they check, then ask the next team what they need from you.",
+   "Chasing speed. Guessing instead of asking."
+  ],
+  [
+   "Days 31 to 60: own something small",
+   "Track your own errors by type, in an approved system and with no member data. Fix the biggest one. Write one short how-to for something you had to ask twice.",
+   "Repeating the same mistake quietly."
+  ],
+  [
+   "Days 61 to 90: be useful to others",
+   "Bring your manager one pattern: \"Eleven claims this week stopped for the same reason.\" Ask for one cross-training hour.",
+   "Asking for a promotion already."
+  ]
+ ],
+ "map": [
+  {
+   "line": "Business line",
+   "steps": [
+    "Claims or enrollment",
+    "Senior or auditor",
+    "Team lead",
+    "Operations manager"
+   ]
+  },
+  {
+   "line": "Bridge line",
+   "steps": [
+    "Cross-trained examiner",
+    "Config or business analyst",
+    "Product owner or consultant",
+    "Director or own practice"
+   ]
+  },
+  {
+   "line": "Technology line",
+   "steps": [
+    "Support or EDI coordinator",
+    "EDI or test analyst",
+    "Senior analyst or lead",
+    "Architect or EDI manager"
+   ]
+  }
+ ],
+ "cross": [
+  [
+   "Claims examiner",
+   "Claims tester",
+   "Volunteer for user testing when the system changes. Use the written rule to set the expected result, and learn to write it as a test case."
+  ],
+  [
+   "Claims examiner",
+   "Configuration analyst",
+   "Keep a list of rules that make the system pay wrong. Bring it to the configuration team."
+  ],
+  [
+   "Biller",
+   "EDI support",
+   "Learn to read your own rejection reports. Become the person who explains them."
+  ],
+  [
+   "Enrollment rep",
+   "EDI or business analyst",
+   "Offer to compare the file with the screen when a load fails."
+  ],
+  [
+   "Nurse reviewer",
+   "Clinical informatics or policy",
+   "Join the project that changes the approval criteria or the request form."
+  ]
+ ],
+ "changes": [
+  [
+   "Data exchange by API. A federal rule (CMS-0057-F, from the Centers for Medicare & Medicaid Services) has API dates that generally begin January 1, 2027, and vary by payer.",
+   "The X12 files stay. Many plans will run both and need the answers to match.",
+   "FHIR basics, API testing, prior authorization"
+  ],
+  [
+   "Electronic claim attachments. Medical records sent with a claim get a federal standard (CMS-0053-F), with compliance by May 26, 2028.",
+   "More records will move as files. Someone must map, test and retrain.",
+   "X12 275 (the records) and the 277 that requests them, which is not the status reply or the 277CA; testing"
+  ],
+  [
+   "AI in daily work. Plans use it to sort requests, summarize records and draft test cases.",
+   "Someone has to check the output, set the rules and show an auditor why a decision was made.",
+   "Checking results, privacy rules, clear records"
+  ],
+  [
+   "More complicated government programs. People with both Medicare and Medicaid, state encounter rules, yearly Medicare changes.",
+   "The rules change on a calendar, so the projects repeat.",
+   "Medicare and Medicaid basics, encounters, requirements writing"
+  ]
+ ],
+ "sources": {
+  "certifications": [
+   {
+    "text": "CPC",
+    "org": "AAPC",
+    "href": "https://www.aapc.com/certifications/cpc"
+   },
+   {
+    "text": "CPB",
+    "org": "AAPC",
+    "href": "https://www.aapc.com/certifications/cpb"
+   },
+   {
+    "text": "removing the apprentice status",
+    "org": "AAPC",
+    "href": "https://aapc.com/certifications/cpc/complete-your-cpc-apprenticeship"
+   },
+   {
+    "text": "CCA",
+    "org": "AHIMA",
+    "href": "https://ahima.org/certification/cca/"
+   },
+   {
+    "text": "RHIT",
+    "org": "AHIMA",
+    "href": "https://www.ahima.org/certification-careers/certification-exams/rhit/"
+   },
+   {
+    "text": "exam fees",
+    "org": "AHIMA",
+    "href": "https://ahima.org/certification-careers/apply/"
+   },
+   {
+    "text": "billing and coding certification",
+    "org": "NHA",
+    "href": "https://www.nhanow.com/certifications/billing-coding"
+   },
+   {
+    "text": "certification comparison, October 2026",
+    "org": "HFMA",
+    "href": "https://www.hfma.org/wp-content/uploads/2026/10/Certification-Comparison-Chart_Oct2026_final.pdf"
+   },
+   {
+    "text": "Fundamentals of Health Insurance, Part A",
+    "org": "AHIP",
+    "href": "https://ahip.org/courses/fundamentals-of-health-insurance-part-a-basics-of-health-insurance"
+   },
+   {
+    "text": "designations brochure (2024)",
+    "org": "AHIP",
+    "href": "https://www.ahip.org/documents/course-documents/IE_2024_Designations_Brochure.pdf"
+   },
+   {
+    "text": "certification fees",
+    "org": "IIBA",
+    "href": "https://production.iiba.org/business-analysis-certifications/certification-fees/"
+   },
+   {
+    "text": "exam price",
+    "org": "ASTQB",
+    "href": "https://astqb.org/istqb-faqs/what-is-the-price-of-an-istqb-exam/"
+   },
+   {
+    "text": "PMP",
+    "org": "PMI",
+    "href": "https://www.pmi.org/certifications/project-management-pmp"
+   },
+   {
+    "text": "PMP exam outline and eligibility, July 2026",
+    "org": "PMI",
+    "href": "https://www.pmi.org/-/media/pmi/documents/public/pdf/certifications/new-pmp-examination-content-outline-2026.pdf?rev=af7ae1c6006f43009fee4f613a350f9b"
+   },
+   {
+    "text": "certification resources",
+    "org": "HL7",
+    "href": "https://info.hl7.org/member-toolkit/certifications"
+   },
+   {
+    "text": "courses brochure, September 2026 (PAHM, FAHM, prices)",
+    "org": "AHIP",
+    "href": "https://ahiporg-production.s3.amazonaws.com/documents/courses/202609_AHIP_IE_CoursesBrochure_260826_v11.pdf"
+   },
+   {
+    "text": "work history for CCBA and CBAP",
+    "org": "IIBA",
+    "href": "https://support.iiba.org/hc/en-us/articles/12886920489235-What-is-the-work-history-for-CCBA-or-CBAP"
+   },
+   {
+    "text": "PMI-ACP",
+    "org": "PMI",
+    "href": "https://www.pmi.org/certifications/Agile-acp"
+   }
+  ],
+  "pay": [
+   {
+    "text": "Claims adjusters, appraisers, examiners and investigators",
+    "org": "BLS",
+    "href": "https://www.bls.gov/ooh/business-and-financial/claims-adjusters-appraisers-examiners-and-investigators.htm"
+   },
+   {
+    "text": "Financial clerks (billing, insurance claims clerks)",
+    "org": "BLS",
+    "href": "https://www.bls.gov/ooh/office-and-administrative-support/financial-clerks.htm"
+   },
+   {
+    "text": "Customer service representatives",
+    "org": "BLS",
+    "href": "https://www.bls.gov/ooh/office-and-administrative-support/customer-service-representatives.htm"
+   },
+   {
+    "text": "Medical records specialists",
+    "org": "BLS",
+    "href": "https://www.bls.gov/ooh/healthcare/medical-records-and-health-information-technicians.htm"
+   },
+   {
+    "text": "Registered nurses",
+    "org": "BLS",
+    "href": "https://www.bls.gov/ooh/healthcare/registered-nurses.htm"
+   },
+   {
+    "text": "Computer systems analysts",
+    "org": "BLS",
+    "href": "https://www.bls.gov/ooh/Computer-and-Information-Technology/Computer-systems-analysts.htm"
+   },
+   {
+    "text": "Software developers, QA analysts and testers",
+    "org": "BLS",
+    "href": "https://www.bls.gov/ooh/computer-and-information-technology/software-developers.htm"
+   },
+   {
+    "text": "Occupational projections and worker characteristics, 2025–35",
+    "org": "BLS",
+    "href": "https://www.bls.gov/emp/tables/occupational-projections-and-characteristics.htm"
+   },
+   {
+    "text": "Occupational separations and openings, 2025–35",
+    "org": "BLS",
+    "href": "https://www.bls.gov/emp/tables/occupational-separations-and-openings.htm"
+   }
+  ],
+  "growth": [
+   {
+    "text": "Interoperability and Prior Authorization final rule fact sheet",
+    "org": "CMS",
+    "href": "https://www.cms.gov/newsroom/fact-sheets/cms-interoperability-prior-authorization-final-rule-cms-0057-f"
+   },
+   {
+    "text": "Claims attachments final rule fact sheet",
+    "org": "CMS",
+    "href": "https://www.cms.gov/newsroom/fact-sheets/administrative-simplification-adoption-standards-health-care-claims-attachments-transactions"
+   }
+  ],
+  "interview": [
+   {
+    "text": "What a 999 confirms (interpretation 2099)",
+    "org": "X12",
+    "href": "https://x12.org/resources/requests-for-interpretation/rfi-2099-999-confirming-claim-receipt"
+   },
+   {
+    "text": "verifying identity and authority",
+    "org": "HHS",
+    "href": "https://www.hhs.gov/hipaa/for-professionals/faq/how-may-hipaas-requirements-for-verification-of-identity-be-met-electronically/index.html"
+   }
+  ]
+ }
+}

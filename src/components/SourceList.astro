@@ -1,0 +1,8 @@
+---
+// Source links grouped by organization.
+interface Source { org: string; text: string; href: string }
+const { items } = Astro.props as { items: Source[] };
+const orgs = [...new Set(items.map((s) => s.org))];
+const cap = (t: string) => t[0].toUpperCase() + t.slice(1);
+---
+<ul class="career-sources">{orgs.map((o) => <li><b>{o}:</b> {items.filter((s) => s.org === o).map((s, i) => <>{i > 0 && '; '}<a href={s.href}>{cap(s.text)}</a></>)}</li>)}</ul>

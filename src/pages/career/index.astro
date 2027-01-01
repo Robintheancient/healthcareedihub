@@ -1,10 +1,11 @@
 ---
 // Career page named in the career guide chapter as healthcareedihub.com/career. Do not move this address.
-import Base from '../layouts/Base.astro';
-import StackTable from '../components/StackTable.astro';
-import { u } from '../lib/url';
-import { business, technology, type Door, type Job } from '../data/career-jobs';
-import companions from '../data/companions.json';
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import { u } from '../../lib/url';
+import { business, technology, type Door, type Job } from '../../data/career-jobs';
+import { guides } from '../../data/career-guides';
+import companions from '../../data/companions.json';
 
 const pdf = '/career/healthcare-claims-edi-job-cards.pdf';
 const doors: Record<Door, { name: string; what: string }> = {
@@ -35,6 +36,9 @@ const checks = [
     <h1>Healthcare claims and EDI jobs</h1>
     <p class="lede">You don't need a medical degree, and many of these jobs don't need programming. Find a job that fits what you have done so far, then read its card. EDI means electronic data interchange, the standard files that healthcare companies exchange.</p>
     <p><a class="btn primary" href={u(pdf)}>Open all {total} cards as a PDF</a></p>
+
+    <h2 id="guides">Guides for your job search</h2>
+    <ul class="career-tiles">{guides.map((g) => <li><a href={u(`/career/${g.slug}/`)}><b>{g.name} <span aria-hidden="true">→</span></b><span>{g.text}</span></a></li>)}</ul>
 
     <h2 id="find">Where can you start?</h2>
     <p>Pick a job to jump to its card.</p>
