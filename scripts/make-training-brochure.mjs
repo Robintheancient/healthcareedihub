@@ -51,7 +51,7 @@ ${t(36, 728.4, 10.5, 14, 'b g u', link('https://healthcareedihub.com/free/edi-fi
 ${foot(1)}</section>
 <section class="sheet">${head('Instructor and sample workshop')}
 ${box(36, 68, 540, 135, '#e9f6f3', 6)}<img class="photo" style="left:46.5pt;top:78.7pt;width:84.5pt;height:112.4pt" src="data:image/webp;base64,${read('public/mohan-bhupathiraju.webp').toString('base64')}" alt="${esc(SITE.author)}">
-${eyebrow(146, 81.8, 'MEET YOUR LEAD INSTRUCTOR')}${t(146, 98.4, 16, 20, 'b', esc(SITE.author), 0, 'h2')}${t(333, 102.3, 9.2, 12, 's g', esc(text.credentials))}
+${eyebrow(146, 81.8, 'MEET YOUR LEAD INSTRUCTOR')}${t(146, 98.4, 16, 20, 'b', esc(SITE.author), 0, 'h2')}${t(333, 102.3, 9.2, 12, 's g', esc(text.credentials).replaceAll('®', '<sup style="font-size:.65em;line-height:0;vertical-align:.5em">®</sup>'))}
 ${t(146, 122.7, 10, 13, '', esc(text.bio), 420)}${t(146, 170.2, 9.4, 12, 'b g', 'Specialties')}${t(202, 170.2, 9.4, 12, '', esc(text.specialties), 360)}
 ${eyebrow(36, 221.8, 'BUILD YOUR PROGRAM')}${t(36, 237.4, 16, 20, 'b', `Choose from ${topicCount} topics`, 0, 'h2')}
 ${each(text.topics, ([group, list], i) => `${t(36, 263.9 + 27 * i, 9.8, 13, 'b g', esc(group), 0, 'h3')}${t(165, 263.9 + 27 * i, 9.8, 13, '', esc(list))}${rule(36, 281 + 27 * i, 540)}`)}

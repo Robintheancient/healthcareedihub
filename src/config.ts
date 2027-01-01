@@ -13,7 +13,7 @@ export const SITE = {
   authorBioParas: [
       "Mohan Bhupathiraju has more than 20 years of experience in U.S. healthcare payer technology, spanning solution architecture, software quality, implementation, and delivery of member enrollment, claims adjudication, and payment systems.",
       "His experience spans more than a dozen payers, including national carriers, Blue Cross Blue Shield organizations, Medicare Advantage and Medicaid managed care plans, and dental insurers, as well as payer technology vendors.",
-      "A veteran of the HIPAA 5010 and ICD-10 migrations, he holds a bachelor’s degree in engineering, along with PMP, PMI-ACP, and PAHM credentials."
+      "A veteran of the HIPAA 5010 and ICD-10 migrations, he holds a bachelor’s degree in engineering, along with PMP®, PMI-ACP®, and PAHM® credentials."
   ],
   get authorBio() { return this.authorBioParas.join(' '); },
   // Copyright holder and site operator (author stays the byline).
