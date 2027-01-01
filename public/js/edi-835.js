@@ -180,7 +180,7 @@
   const pad = (s) => (s + ' '.repeat(15)).slice(0, 15);
   function wrap(from, to, no, date, body) {
     const n = String(no).padStart(9, '0');
-    return [`ISA*00*${' '.repeat(10)}*00*${' '.repeat(10)}*ZZ*${pad(from)}*ZZ*${pad(to)}*${date.slice(2)}*0900*^*00501*${n}*0*T*:`, `GS*HP*${from}*${to}*${date}*0900*${no}*X*005010X221A1`, 'ST*835*0001*005010X221A1',
+    return [`ISA*00*${' '.repeat(10)}*00*${' '.repeat(10)}*ZZ*${pad(from)}*ZZ*${pad(to)}*${date.slice(2)}*0900*^*00501*${n}*0*T*:`, `GS*HP*${from}*${to}*${date}*0900*${no}*X*005010X221A1`, 'ST*835*0001',
       ...body, `SE*${body.length + 2}*0001`, `GE*1*${no}`, `IEA*1*${n}`].join('~\n') + '~\n';
   }
   function mixed(broken) {

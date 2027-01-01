@@ -76,3 +76,7 @@ test('the whole set can be made again from its settings', () => {
   assert.equal(String.fromCharCode(z[0], z[1]), 'PK');
   for (const l of ['Set number: 1024', 'People: 6', 'Coverage starts: 2027-01-01', 'Include children: Yes', 'Claims: Mix', 'ISA15 = T']) assert.ok(all[4][1].includes(l), l);
 });
+test('only the 835 leaves the guide name out of its ST line', () => {
+  const s = make(base), st = bundle(s, true).map((f) => String(f[1]).match(/ST\*(834|837|835)\*[^~]*~/g) || []).flat();
+  assert.deepEqual([...new Set(st)].sort(), ['ST*834*0001*005010X220A1~', 'ST*835*0001~', 'ST*837*0001*005010X222A1~']);
+});

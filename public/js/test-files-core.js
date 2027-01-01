@@ -81,7 +81,8 @@
     const add = (t, who) => segs.push({ t, who: who === undefined ? null : who });
     add(`ISA*00*${' '.repeat(10)}*00*${' '.repeat(10)}*ZZ*${side(from)}*ZZ*${side(to)}*${date.slice(2)}*1030*^*00501*${n}*0*T*:`);
     add(`GS*${gs}*${from}*${to}*${date}*1030*${short}*X*${version}`);
-    add(`ST*${kind}*0001*${version}`);
+    // The 5010 835 names its guide in GS08 only, so its ST line has no third value.
+    add(kind === '835' ? `ST*${kind}*0001` : `ST*${kind}*0001*${version}`);
     body(add);
     add(`SE*${segs.length - 1}*0001`);
     add(`GE*1*${short}`);
