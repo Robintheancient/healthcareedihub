@@ -40,9 +40,10 @@ export const SITE = {
   // Email sign-ups (Kit free plan). Paste the form's number from Kit, e.g. '1234567'.
   // While empty, sign-up boxes show but the button is off with "opens soon".
   signup: { provider: 'Kit', formId: '10334928' },
-  // Member accounts (Google sign-in, see accounts/README.md). Set to 'https://api.healthcareedihub.com' once the AWS
-  // stack is live. While empty: no sign-in links anywhere, and the Privacy page says the site has no accounts.
-  accountsApi: '',
+  // Member accounts (Google sign-in, see accounts/README.md). Live since 2026-12-22. Set to '' to switch sign-in off:
+  // then there are no sign-in links anywhere, and the Privacy page says the site has no accounts.
+  // When termsUpdated (above) changes, set TERMS_VERSION in accounts/src/terms.mjs to the same date (check-dist fails if they differ).
+  accountsApi: 'https://api.healthcareedihub.com',
   // true = Courses sits inside Premium Library (no top-menu item; /courses/ still works, under Premium Library).
   // false = Courses is its own top-menu item again (Mohan, 2026-12-23: "for now").
   coursesInLibrary: true,

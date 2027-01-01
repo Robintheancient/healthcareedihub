@@ -184,7 +184,7 @@ const csp = privatePage ? [
     <div class="wrap">
       <ul>
         <li><a href={u('/about/')}>About</a></li>
-        <li><a href={u('/library/')}>Premium Library (coming soon)</a></li>
+        <li><a href={u('/library/')}>Premium Library{SITE.accountsApi ? '' : ' (coming soon)'}</a></li>
         <li><a href={u('/privacy/')}>Privacy</a></li>
         <li><a href={u('/terms/')}>Terms of use</a></li>
           <li><a href={u('/contact/')}>Contact</a></li>
