@@ -1,0 +1,104 @@
+---
+// Career page named in the career guide chapter as healthcareedihub.com/career. Do not move this address.
+import Base from '../layouts/Base.astro';
+import StackTable from '../components/StackTable.astro';
+import { u } from '../lib/url';
+import { business, technology, type Door, type Job } from '../data/career-jobs';
+import companions from '../data/companions.json';
+
+const pdf = '/career/healthcare-claims-edi-job-cards.pdf';
+const doors: Record<Door, { name: string; what: string }> = {
+  open: { name: 'Open door', what: 'Trainee or entry-level openings exist.' },
+  some: { name: 'Needs some background', what: 'A year or more of related work, or a license.' },
+  later: { name: 'Later in a career', what: 'Usually a second or third job.' },
+};
+const order = Object.keys(doors) as Door[];
+const tracks: { id: string; name: string; short: string; intro: string; jobs: Job[] }[] = [
+  { id: 'business', name: 'Business jobs', short: 'Business', intro: 'These jobs work with members, claims, coverage, approvals and payments.', jobs: business },
+  { id: 'technology', name: 'Technology jobs', short: 'Technology', intro: 'These jobs work with the files, systems, tests and data behind them.', jobs: technology },
+];
+const total = business.length + technology.length;
+const chTitle = (ch: string) => { const c = companions.find((x) => x.ch === ch); if (!c) throw new Error(`career-jobs.ts: no companion for chapter ${ch}`); return c.title; };
+const message = `Hi [name], I'm moving from customer service into medical billing. I have been studying how claims are rejected and denied, and I had one question about how your team splits rejections and denials. Could I ask you about it for 15 minutes this week or next?`;
+const checks = [
+  ['Background report', 'When an employer uses an outside background company, it needs your written permission first. Before it turns you down because of the report, it must give you a copy and a summary of your rights. If it then decides against you, it must tell you and explain how to dispute mistakes.'],
+  ['Federal exclusion list', 'The Office of Inspector General at the U.S. Department of Health and Human Services lists people and companies excluded from federal health programs. Those programs generally will not pay for work an excluded person does, and that can include office, billing and IT work, so many employers check the list.'],
+  ['Work authorization', 'Every U.S. employer must verify it. You can fill in your part of Form I-9 once you accept the offer, and no later than your first day of work. Never pay anyone to "arrange" it.'],
+  ['Education and past jobs', 'Employers may verify them. Dates and titles should match your résumé.'],
+  ['Home office', 'For remote work: a private room, a wired or strong connection, and no one able to see or hear member information.'],
+];
+---
+<Base title="Healthcare Claims and EDI Jobs: 24 Roles" description="Compare 24 healthcare claims and EDI jobs: what you do all day, what job ads ask for, where each one leads, and which are open to beginners. Free PDF."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Careers', path: '/career/' }]}>
+  <div class="page">
+    <div class="kicker">Free · {total} job cards · no sign-up needed</div>
+    <h1>Healthcare claims and EDI jobs</h1>
+    <p class="lede">You don't need a medical degree, and many of these jobs don't need programming. Find a job that fits what you have done so far, then read its card. EDI means electronic data interchange, the standard files that healthcare companies exchange.</p>
+    <p><a class="btn primary" href={u(pdf)}>Open all {total} cards as a PDF</a></p>
+
+    <h2 id="find">Where can you start?</h2>
+    <p>Pick a job to jump to its card.</p>
+    <div class="job-map">
+      {order.map((d) => (
+        <section class={`job-group is-${d}`} aria-labelledby={`door-${d}`}>
+          <h3 id={`door-${d}`}>{doors[d].name}</h3>
+          <p>{doors[d].what}</p>
+          <div class="job-cols">
+            {tracks.map((t) => { const jobs = t.jobs.filter((j) => j.door === d); return jobs.length > 0 && (
+              <div><h4>{t.short}</h4><ul>{jobs.map((j) => <li><a href={`#${j.id}`}>{j.title}</a></li>)}</ul></div>
+            ); })}
+          </div>
+        </section>
+      ))}
+    </div>
+    <p class="job-note">Titles and requirements change from company to company, so always read the ad. The three groups are our judgment, not a survey.</p>
+
+    {tracks.map((t) => (
+      <section class={`job-track is-${t.id}`} aria-labelledby={t.id}>
+        <h2 id={t.id}>{t.name}</h2>
+        <p>{t.intro}</p>
+        <div class="job-cards">
+          {t.jobs.map((j) => (
+            <article class="job-card" id={j.id}>
+              <h3>{j.title}</h3>
+              <p class={`job-door is-${j.door}`}>{doors[j.door].name}</p>
+              <dl>
+                <dt>The job</dt><dd>{j.job}</dd>
+                <dt>Ads ask for</dt><dd>{j.asks}</dd>
+              </dl>
+              <details class="answer"><summary>A normal day, next jobs and free study</summary>
+                <dl>
+                  <dt>A normal day</dt><dd>{j.day}</dd>
+                  <dt>Leads to</dt><dd>{j.leads}</dd>
+                  <dt>Study for free</dt><dd><ul>{j.ch.map((c) => <li><a href={u(`/b/1/${c}/`)}>{chTitle(c)}</a></li>)}</ul></dd>
+                </dl>
+              </details>
+              <p class="job-back"><a href="#find">Back to the job list</a></p>
+            </article>
+          ))}
+        </div>
+      </section>
+    ))}
+
+    <h2 id="message">A message you can copy</h2>
+    <p>A short, specific message works better than "please refer me." Change the details so they are true for you.</p>
+    <div class="handoff" data-pagefind-ignore>
+      <pre id="handoff-text" tabindex="0" aria-label="Sample message">{message}</pre>
+      <div class="handoff-row"><button type="button" class="btn primary" id="handoff-copy" hidden>Copy the message</button><span id="handoff-status" role="status"></span></div>
+    </div>
+
+    <h2 id="checks">What employers check before you start</h2>
+    <p>These checks usually come with the offer or just after it.</p>
+    <StackTable head={['Check', 'What to know']} rows={checks} caption="Checks before a new job starts" />
+    <p class="job-note">This page is general career information, not legal advice.</p>
+
+    <h2 id="sources">Sources</h2>
+    <p>For the checks above. Last opened January 1, 2027.</p>
+    <ul>
+      <li><a href="https://consumer.ftc.gov/articles/employer-background-checks-and-your-rights">Federal Trade Commission: Background checks and your rights</a></li>
+      <li><a href="https://www.oig.hhs.gov/exclusions/special-advisory-bulletin-and-other-guidance/the-effect-of-exclusion-from-participation-in-federal-health-care-programs/">U.S. Department of Health and Human Services, Office of Inspector General: Effect of exclusion</a></li>
+      <li><a href="https://uscis.gov/node/41765">U.S. Citizenship and Immigration Services: Completing Section 1 of Form I-9</a></li>
+    </ul>
+  </div>
+  <script is:inline src={u('/js/handoff.js')} defer></script>
+</Base>
