@@ -1,0 +1,114 @@
+[
+  {
+    "ch": "04",
+    "file": "ch04-837p-jane-mri.txt",
+    "type": "837P",
+    "title": "Jane's MRI claim, March 9",
+    "expect": "The same file as Chapter 11, used here to study the X12 structure."
+  },
+  {
+    "ch": "05",
+    "file": "ch05-ta1-march-5.txt",
+    "type": "TA1",
+    "title": "Answer to Capitol's March 5 envelope",
+    "expect": "The envelope is accepted."
+  },
+  {
+    "ch": "05",
+    "file": "ch05-999-march-5.txt",
+    "type": "999",
+    "title": "Answer to Capitol's March 5 file",
+    "expect": "The structure is accepted."
+  },
+  {
+    "ch": "05",
+    "file": "ch05-277ca-march-5.txt",
+    "type": "277CA",
+    "title": "Rejection of Jane's March 5 claim",
+    "expect": "The claim is rejected: the member ID is one digit short."
+  },
+  {
+    "ch": "06",
+    "file": "ch06-834-jane-and-leo.txt",
+    "type": "834",
+    "title": "Enrollment of Jane and Leo",
+    "expect": "The file is accepted, but Jane is held until the plan name is mapped."
+  },
+  {
+    "ch": "07",
+    "file": "ch07-270-leo.txt",
+    "type": "270",
+    "title": "Coverage check for Leo",
+    "expect": "Leo is found as a dependent of Jane."
+  },
+  {
+    "ch": "08",
+    "file": "ch08-278-request-jane.txt",
+    "type": "278",
+    "title": "Approval request for Jane's MRI",
+    "expect": "The request is pended, then approved."
+  },
+  {
+    "ch": "08",
+    "file": "ch08-278-response-jane.txt",
+    "type": "278",
+    "title": "Approval of Jane's MRI",
+    "expect": "The MRI is approved for Bluebonnet, not for Capitol."
+  },
+  {
+    "ch": "11",
+    "file": "ch11-837p-jane-mri.txt",
+    "type": "837P",
+    "title": "Jane's MRI claim, March 9",
+    "expect": "The claim is accepted on March 9 and denied later. The approval number is missing on purpose."
+  },
+  {
+    "ch": "14",
+    "file": "ch14-837p-marcus-secondary.txt",
+    "type": "837P",
+    "title": "Marcus's claim to his second plan",
+    "expect": "The second plan pays $55.00."
+  },
+  {
+    "ch": "15",
+    "file": "ch15-276-jane-mri.txt",
+    "type": "276",
+    "title": "Status question about Jane's MRI claim",
+    "expect": "The claim is found."
+  },
+  {
+    "ch": "15",
+    "file": "ch15-277-march-16.txt",
+    "type": "277",
+    "title": "Status answer, March 16",
+    "expect": "The claim is pending (P2)."
+  },
+  {
+    "ch": "16",
+    "file": "ch16-835-april-23.txt",
+    "type": "835",
+    "title": "April 23 payment to Capitol Imaging",
+    "expect": "Jane's claim is paid $89.92. The deposit is $64.92 because $25.00 is taken back."
+  },
+  {
+    "ch": "17",
+    "file": "ch17-837p-replacement-never-sent.txt",
+    "type": "837P",
+    "title": "Replacement claim for Jane's MRI, never sent",
+    "expect": "This is a what-if. It would be denied again, because the approval still names Bluebonnet."
+  },
+  {
+    "ch": "18",
+    "file": "ch18-837p-encounter-walter.txt",
+    "type": "837P",
+    "title": "Walter's encounter, sent to CMS",
+    "expect": "The encounter is accepted and two diagnoses are eligible."
+  },
+  {
+    "ch": "19",
+    "file": "ch19-837p-encounter-maya.txt",
+    "type": "837P",
+    "title": "Maya's encounter, sent to the state",
+    "expect": "The state accepts it. It shows $0.00 paid."
+  }
+]
