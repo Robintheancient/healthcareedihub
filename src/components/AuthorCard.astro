@@ -4,5 +4,5 @@ import { u } from '../lib/url';
 ---
 <div class="author-card">
   <img src={u('/mohan-bhupathiraju.webp')} width="480" height="640" alt={`${SITE.author}, author of ${SITE.bookTitle}`} loading="lazy" decoding="async" />
-  <div class="author-bio">{SITE.authorBioParas.map((t) => <p>{t}</p>)}</div>
+  <div class="author-bio">{SITE.authorBioParas.map((t) => <p>{t.split('®').map((part, i) => <>{i > 0 && <sup class="reg">®</sup>}{part}</>)}</p>)}</div>
 </div>

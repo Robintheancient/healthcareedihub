@@ -18,7 +18,7 @@ export const text = {
     ['Weekly series', '6 one-hour sessions', 'Learning alongside daily operations'],
   ],
   formatNote: 'All formats are live online. We can split a virtual full day across two days. On-site workshops are available.',
-  credentials: 'PMP, PMI-ACP and PAHM credentials',
+  credentials: 'PMP®, PMI-ACP®, PAHM® and ISTQB® CTFL credentials',
   bio: 'Mohan has spent 20 years in U.S. healthcare payer IT, working across software quality, project delivery and operations. He helped deliver the HIPAA 5010 and ICD-10 migrations and teaches alongside experienced healthcare EDI professionals.',
   specialties: 'Enrollment, claims, payments, QA and UAT, Medicare Advantage and Medicaid encounters.',
   topics: [
