@@ -1,0 +1,12 @@
+---
+// Links between the career guide pages. `here` = slug of the current page.
+import { guides } from '../data/career-guides';
+import { u } from '../lib/url';
+const { here } = Astro.props as { here: string };
+---
+<nav class="career-nav" aria-label="Career guides">
+  <ul>
+    <li><a href={u('/career/')}>Jobs</a></li>
+    {guides.map((g) => <li><a href={u(`/career/${g.slug}/`)} aria-current={g.slug === here ? 'page' : undefined}>{g.short}</a></li>)}
+  </ul>
+</nav>

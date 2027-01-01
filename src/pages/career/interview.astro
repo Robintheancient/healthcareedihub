@@ -1,0 +1,45 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import CareerNav from '../../components/CareerNav.astro';
+import SourceList from '../../components/SourceList.astro';
+import { u } from '../../lib/url';
+import guide from '../../data/career-guide.json';
+import { checked } from '../../data/career-guides';
+const who: Record<string, string> = { A: 'For business jobs', B: 'For technology jobs', 'A+B': 'For both' };
+---
+<Base title="Claims and EDI Interview Answers" description="Ten common interview questions for healthcare claims, billing and EDI jobs, with answers to adapt, good questions to ask and four myths to check."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Careers', path: '/career/' }, { name: 'Interview', path: '/career/interview/' }]}>
+  <div class="page career-guide">
+    <CareerNav here="interview" />
+    <div class="kicker">Free · ten questions</div>
+    <h1>Ten interview questions, with answers to adapt</h1>
+    <p class="lede">For entry-level jobs, they are testing three things: will you show up, can you learn, and can they trust you with private information. Say these answers in your own words. A memorized answer sounds memorized.</p>
+
+    <h2 id="steps">A typical path</h2>
+    <p>Small offices may do it all in one conversation.</p>
+    <ol class="career-layout">{guide.steps.map(([t, d]) => <li><b>{t}</b><span>{d}</span></li>)}</ol>
+
+    <h2 id="questions">The ten questions</h2>
+    {guide.qa.map((x, i) => (
+      <div class="qa" id={`q${i + 1}`}>
+        <h3>{i + 1}. {x.q}</h3>
+        <p class="career-for">{who[x.track]}</p>
+        <details class="answer"><summary>Show an answer</summary><p>{x.a}</p>{x.extra && <p><b>No billing experience yet?</b> {x.extra}</p>}</details>
+      </div>
+    ))}
+    <p>Want harder ones? Try <a href={u('/free/interview/')}>15 more questions by role</a>.</p>
+
+    <h2 id="ask">Questions to ask them</h2>
+    <p>Pick two or three.</p>
+    <ul class="career-list"><li>What does a good first ninety days look like here?</li><li>What are the speed and accuracy targets in month one, and in month six?</li><li>Who will I go to with questions?</li><li>Where have people in this job moved next?</li></ul>
+    <p>Background reports and work authorization usually come up with the offer. See <a href={u('/career/#checks')}>what employers check before you start</a>.</p>
+
+    <h2 id="myths">What you will hear</h2>
+    <StackTable head={['You will hear', 'What to check']} rows={guide.myths} caption="Common claims about getting hired" />
+
+    <h2 id="sources">Sources</h2>
+    <p>For what a 999 confirms, and for checking who is calling. Last checked {checked.rules}.</p>
+    <SourceList items={guide.sources.interview} />
+  </div>
+</Base>

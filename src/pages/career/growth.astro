@@ -1,0 +1,47 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import CareerNav from '../../components/CareerNav.astro';
+import SourceList from '../../components/SourceList.astro';
+import guide from '../../data/career-guide.json';
+import { checked } from '../../data/career-guides';
+const years = ['Years 0 to 2', 'Years 2 to 5', 'Years 5 to 8', 'Years 8 to 10+'];
+---
+<Base title="Career Paths in Claims and EDI" description="What to do in your first 90 days in a healthcare claims or EDI job, where it can lead in ten years, and how to move from business to technology."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Careers', path: '/career/' }, { name: 'Growth', path: '/career/growth/' }]}>
+  <div class="page career-guide">
+    <CareerNav here="growth" />
+    <div class="kicker">Free · career guide</div>
+    <h1>From your first 90 days to ten years</h1>
+    <p class="lede">Nobody expects you to know everything in a new job. They do expect you to be careful, on time and honest about mistakes.</p>
+
+    <h2 id="first-90-days">Your first 90 days on the job</h2>
+    <StackTable head={['When', 'Do this', 'Avoid this']} rows={guide.first90} caption="Your first 90 days on the job" />
+
+    <h2 id="ten-years">The next ten years</h2>
+    <p><b>Careers here grow in two ways: deeper into one specialty, or across the bridge between business and technology.</b> The times are rough guides from our own experience, not promises. Some people take twice as long, and some skip a stop.</p>
+    <div class="career-map" role="list">
+      {guide.map.map((l, i) => (
+        <section class={`line-${i}`} role="listitem" aria-label={l.line}>
+          <h3>{l.line}</h3>
+          <ol>{l.steps.map((s, j) => <li><small>{years[j]}</small>{s}</li>)}</ol>
+        </section>
+      ))}
+    </div>
+    <p>People usually cross from either side to the bridge around year two, and from the bridge to technology leadership around year five.</p>
+    <p><b>Hired, but stuck after about 18 months?</b> Ask to cross-train with a neighboring team, and ask what would qualify you. If nothing opens up, look for the same move at another employer.</p>
+
+    <h2 id="cross">How to cross the bridge</h2>
+    <StackTable head={['From', 'To', 'The move that works']} rows={guide.cross} caption="How to cross from business to technology" />
+
+    <h2 id="software">Staying valuable as software improves</h2>
+    <p>Software is getting good at paying a clean claim, finding a missing field and drafting a letter. People are still needed to decide the odd claim, work out why the field is missing every Tuesday, and check that the letter is true, legal and kind. Learn to use AI tools with invented data at home and with approved tools at work.</p>
+
+    <h2 id="changes">Changes that create work</h2>
+    <p>Dates checked {checked.rules}. What each change does to hiring is our judgment.</p>
+    <StackTable head={['What is changing', 'Why people are needed', 'Skills to add']} rows={guide.changes} caption="Changes that create work" />
+
+    <h2 id="sources">Sources</h2>
+    <SourceList items={guide.sources.growth} />
+  </div>
+</Base>

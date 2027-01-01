@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import StackTable from '../../components/StackTable.astro';
+import CareerNav from '../../components/CareerNav.astro';
+import SourceList from '../../components/SourceList.astro';
+import guide from '../../data/career-guide.json';
+import { checked } from '../../data/career-guides';
+---
+<Base title="Medical Billing and EDI Certifications" description="Compare 14 certifications for billing, coding, testing and EDI jobs: who can take each one, what the exam costs, and when it is worth it."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Careers', path: '/career/' }, { name: 'Certifications and fees', path: '/career/certifications/' }]}>
+  <div class="page career-guide">
+    <CareerNav here="certifications" />
+    <div class="kicker">Free · fees checked December 31, 2026</div>
+    <h1>Certifications for claims, billing and EDI jobs</h1>
+    <p class="lede">Many first jobs in this field do not ask for a certificate. Coding is the main exception. Before you sign up for one, save twenty job ads and count how many require it.</p>
+    <p>For claims, enrollment and service jobs, a certificate can be a tiebreaker. For EDI (electronic data interchange), no single credential works like a license, and knowing the work matters more.</p>
+    <p class="job-note">Prices are for the exam or course only, from each organization's own site or brochure, checked {checked.fees}. Memberships, study material and renewals cost extra. Confirm the price and the entry rules before you pay. The timing is our advice, not a rule.</p>
+    {guide.certs.map((g, i) => (
+      <>
+        <h2 id={['before', 'reimbursement', 'experienced'][i]}>{g.name}</h2>
+        <p>{g.when[0].toUpperCase() + g.when.slice(1)}.</p>
+        <StackTable head={['Certification and who runs it', 'Who can take it', 'Price', 'Who it suits']} rows={g.rows} caption={g.name} />
+      </>
+    ))}
+    <p>Three more are for later: Certified Case Manager (CCM), Certified in Healthcare Compliance (CHC) and Accredited Health Care Fraud Investigator (AHFI). Each asks for related experience or education first, so read its rules before you plan for it.</p>
+    <p>Private companies also sell EDI training certificates. They show you took a course. They are not a license.</p>
+
+    <h2 id="names">Who these organizations are</h2>
+    <p>AAPC and AHIMA (American Health Information Management Association) are the two main coding bodies. NHA is the National Healthcareer Association. HFMA is the Healthcare Financial Management Association. AHIP is the health insurance trade group. IIBA is the International Institute of Business Analysis. ISTQB is the International Software Testing Qualifications Board, and ASTQB is its U.S. board. PMI is the Project Management Institute. HL7 (Health Level Seven) International publishes health data standards. We are not connected with any of them.</p>
+
+    <h2 id="sources">Sources</h2>
+    <SourceList items={guide.sources.certifications} />
+  </div>
+</Base>

@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import CareerNav from '../../components/CareerNav.astro';
+import SourceList from '../../components/SourceList.astro';
+import BarChart from '../../components/BarChart.astro';
+import guide from '../../data/career-guide.json';
+import { checked } from '../../data/career-guides';
+const cols = ['Occupation', 'Change in jobs, 2025 to 2035', 'Openings a year, on average'];
+const usd = (n: number) => `$${n.toLocaleString('en-US')}`;
+const label = (j: string) => (j === 'Claims examiners' ? 'Claims examiners (health insurers only)' : j);
+---
+<Base title="Healthcare Claims and EDI Job Pay" description="Median pay for nine healthcare claims, billing, coding and technology occupations in May 2025, with projected growth to 2035 from the BLS."
+  crumbs={[{ name: 'Learn', path: '/free/' }, { name: 'Careers', path: '/career/' }, { name: 'Pay and outlook', path: '/career/pay/' }]}>
+  <div class="page career-guide">
+    <CareerNav here="pay" />
+    <div class="kicker">Free · federal data, May 2025</div>
+    <h1>What healthcare claims and EDI jobs pay</h1>
+    <p class="lede">Entry-level office jobs in this field pay modestly, and several are shrinking. Many technology jobs have higher median pay, and most are growing.</p>
+    <p><b>Do not read these as starting salaries.</b> They mix beginners with twenty-year veterans across all industries, and a first job usually pays below the median. Pay can vary widely with location, employer and experience. The U.S. Bureau of Labor Statistics (BLS) does not track "EDI analyst" as its own job.</p>
+    <BarChart id="median-pay" num="1" title="Median pay by occupation, United States, May 2025" unit="Median pay a year" labelHead="Occupation"
+      bars={guide.pay.map((p) => ({ label: label(p.job), value: p.median, display: usd(p.median), highlight: p.track === 'B' }))}
+      caption="Half earn more than the median and half earn less. The darker bars are technology jobs. Source: U.S. Bureau of Labor Statistics." />
+
+    <h2 id="outlook">Which jobs are growing?</h2>
+    <div class="table-wrap"><table class="stack">
+      <caption class="sr-only">Projected change in jobs and average openings a year</caption>
+      <thead><tr>{cols.map((c) => <th scope="col">{c}</th>)}</tr></thead>
+      <tbody>{guide.pay.map((p) => <tr><td data-label={cols[0]}>{p.job === 'Claims examiners' ? 'Claims adjusters, examiners and investigators (all industries)' : p.job}</td><td data-label={cols[1]}><span class={p.change > 0 ? 'trend up' : 'trend down'}>{p.change > 0 ? '▲ Up' : '▼ Down'} {Math.abs(p.change)}%</span></td><td data-label={cols[2]}>{p.openings}</td></tr>)}</tbody>
+    </table></div>
+    <p class="job-note">For claims examiners, the pay figure covers health and medical insurance carriers only ($78,000 across all industries). The change and the openings cover all claims adjusters, examiners and investigators in all industries.</p>
+    <p><b>Shrinking does not mean closed.</b> Jobs for claims adjusters, examiners and investigators are expected to fall, yet BLS still projects about 20,900 openings a year as people retire and move on. The simple, repeated work is fading, and we expect AI (artificial intelligence) to take more of it. The work that stays needs people who can handle the exception, explain the rule and check the machine.</p>
+
+    <h2 id="sources">Sources</h2>
+    <p>Last checked {checked.pay}.</p>
+    <SourceList items={guide.sources.pay} />
+  </div>
+</Base>
