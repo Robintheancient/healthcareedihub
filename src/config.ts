@@ -9,11 +9,11 @@ export const SITE = {
   author: 'Mohan Bhupathiraju',
   // Byline for Research articles (an Organization, not a person). Mohan, 2026-12-12.
   researchByline: 'HealthcareEDIHub Research Team',
-  // Author bio, verbatim from Mohan (2026-12-11). Shown on About and Book pages.
+  // Author bio, verbatim from Mohan (2026-12-31). Shown on About and Book pages.
   authorBioParas: [
-      "Mohan Bhupathiraju has spent two decades in U.S. healthcare payer IT—across software quality, project delivery, and collaboration with operations teams—testing and delivering end-to-end member enrollment, claims adjudication, and payment workflows.",
-      "His background spans more than a dozen payers—including national carriers, Blue Cross Blue Shield organizations, Medicare Advantage and Medicaid managed care plans, and dental insurers—alongside payer technology vendors.",
-      "A veteran of the HIPAA 5010 and ICD-10 migrations, he holds PMP, PMI-ACP, and AHIP credentials."
+      "Mohan Bhupathiraju has more than 20 years of experience in U.S. healthcare payer technology, spanning solution architecture, software quality, implementation, and delivery of member enrollment, claims adjudication, and payment systems.",
+      "His experience spans more than a dozen payers, including national carriers, Blue Cross Blue Shield organizations, Medicare Advantage and Medicaid managed care plans, and dental insurers, as well as payer technology vendors.",
+      "A veteran of the HIPAA 5010 and ICD-10 migrations, he holds a bachelor’s degree in engineering, along with PMP, PMI-ACP, and PAHM credentials."
   ],
   get authorBio() { return this.authorBioParas.join(' '); },
   // Copyright holder and site operator (author stays the byline).
