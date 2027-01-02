@@ -3,6 +3,7 @@
 import Base from '../../../../layouts/Base.astro';
 import { SITE } from '../../../../config';
 import { u } from '../../../../lib/url';
+import practiceFiles from '../../../../data/practice-files.json';
 import companions from '../../../../data/companions.json';
 import { playbooks } from '../../../../data/playbooks';
 import { traceExercises } from '../../../../data/trace-exercises';
@@ -40,6 +41,17 @@ const ld = [{
         </details>
       </section>
     ))}
+
+    <h2 id="files">Practice files</h2>
+    <p>{practiceFiles.length} X12 files from the book, in plain text and ready to copy. Each one matches a file printed in its chapter, except that it is marked as a test (T in ISA15).</p>
+    <p>The people, companies and numbers are made up. Use the files to learn, not to test a live connection: they have not been checked against a licensed X12 guide.</p>
+    <div class="table-wrap"><table class="stack">
+      <thead><tr><th scope="col">Chapter</th><th scope="col">File</th><th scope="col">What happens</th></tr></thead>
+      <tbody>{practiceFiles.map((f) => (
+        <tr><td data-label="Chapter"><a href={u(`/b/1/${f.ch}/`)}>Chapter&nbsp;{Number(f.ch)}</a></td><td data-label="File"><a href={u(`/samples/practice/${f.file}`)}>{f.type}: {f.title}</a></td><td data-label="What happens">{f.expect}</td></tr>
+      ))}</tbody>
+    </table></div>
+    <p>To see a file one line at a time, open it in the <a href={u('/free/edi-file-checker/')}>EDI file checker</a>.</p>
 
     <h2 id="playbooks">Shorter traces: the playbooks</h2>
     <p>Each playbook starts from one symptom and lists the evidence to pull and who acts next. Try to name the stopping point before you read the steps.</p>

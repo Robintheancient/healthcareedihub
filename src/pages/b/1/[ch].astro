@@ -4,6 +4,7 @@
 import Base from '../../../layouts/Base.astro';
 import { SITE } from '../../../config';
 import { u } from '../../../lib/url';
+import practiceFiles from '../../../data/practice-files.json';
 import companions from '../../../data/companions.json';
 import { playbooks } from '../../../data/playbooks';
 import VideoEmbed from '../../../components/VideoEmbed.astro';
@@ -26,6 +27,7 @@ export function getStaticPaths() {
 
 const { c, prev, next } = Astro.props as { c: Companion; prev: Companion | null; next: Companion | null };
 const n = Number(c.ch);
+const files = practiceFiles.filter((f) => f.ch === c.ch);
 // Short topic per chapter so "Ch N Companion: <topic> | HealthcareEDIHub" stays within 60 characters.
 const topics: Record<string, string> = {
   '01': 'Insurance, Payment Models', '02': 'Stakeholders & Payer Data', '03': 'HIPAA & EDI Standards',
@@ -129,6 +131,17 @@ const ld = [...(chVideos.map((v) => videoLd(v, pageUrl)).filter(Boolean) as Reco
               : <details class="answer"><summary>Show model answer</summary><p><TermText parts={p.parts} /></p></details>}
           </div>
         ))}
+      </>
+    )}
+
+    {files.length > 0 && (
+      <>
+        <h2 id="practice-files">Practice files</h2>
+        <p>Plain text X12 from this chapter, ready to copy. The people, companies and numbers are made up, and each file is marked as a test. Use them to learn, not to test a live connection: they have not been checked against a licensed X12 guide.</p>
+        <ul>
+          {files.map((f) => <li><a href={u(`/samples/practice/${f.file}`)}>{f.type}: {f.title}</a>. {f.expect}</li>)}
+        </ul>
+        <p class="meta"><a href={u('/b/1/practice/#files')}>See the practice files for all chapters</a></p>
       </>
     )}
 

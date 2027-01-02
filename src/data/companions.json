@@ -207,7 +207,7 @@
    {
     "track": "A",
     "q": "Is the employer, Cedar Ridge Logistics, a HIPAA covered entity because it sponsors the plan?",
-    "a": "No. The group health plan is the covered entity; the employer that sponsors it is not. The plan may share members' health information with the employer only for certain plan administration work, and the employer must certify that it won't use it for employment decisions (45 CFR 164.504(f))."
+    "a": "No. The group health plan is the covered entity; the employer that sponsors it is not. The plan may share enrollment information with the employer, summary health information for some purposes, and other health information only for plan administration work. For that last kind, the employer must certify that it won't use it for employment decisions (45 CFR 164.504(f))."
    },
    {
     "track": "A",
@@ -418,7 +418,7 @@
    {
     "track": "B",
     "q": "Capitol's file had GS06 = 9120, but the 999 shows AK102 = 9121. What should Dana do?",
-    "a": "Treat it as an acknowledgment for a different file. Find the 999 for 9120; if none arrives, ask the payer. Duplicate or reused control numbers cause this."
+    "a": "Treat it as the answer for a different functional group. One file can hold several groups, so 9121 may be another group in the same file or a different file. Look for the 999 for 9120; if none arrives, ask the payer. Duplicate or reused control numbers can also cause this."
    }
   ],
   "interview": [
@@ -785,7 +785,7 @@
    {
     "track": "B",
     "q": "A claim has two lines of $925.00 each and CLM02 = 1950. What happens?",
-    "a": "The claim is out of balance: CLM02 must equal the sum of the line charges (1850). It is rejected at the front end, by the 999 or 277CA depending on the payer's edits."
+    "a": "The claim is out of balance: CLM02 must equal the sum of the line charges (1850). Expect a front-end rejection. Which report shows it depends on the receiver."
    },
    {
     "track": "B",
@@ -805,7 +805,7 @@
    {
     "track": "B",
     "q": "An 837P sends a diagnosis with qualifier ABF in HI01. What is wrong?",
-    "a": "HI01 holds the principal diagnosis and needs qualifier ABK; ABF is for other diagnoses in HI02 onward. The 999 or the payer's front end rejects it."
+    "a": "HI01 holds the principal diagnosis and needs qualifier ABK; ABF is for other diagnoses in HI02 onward. This is an error, so check the payer's front-end report."
    }
   ],
   "interview": [
@@ -1067,12 +1067,12 @@
    {
     "track": "A",
     "q": "Could Capitol have avoided the denial? Name two points where it could have been caught.",
-    "a": "At scheduling, by asking Bluebonnet or Lone Peak to update the approval's servicing provider (Chapter 8), and at billing, by checking the approval and putting its number in REF*G1. A prior check of the approval's provider would have shown the mismatch."
+    "a": "At scheduling, by asking Bluebonnet or Lone Peak to update the approval's servicing provider (Chapter 8), and at billing, by comparing the approval with the claim. Putting the number in REF*G1 would not have been enough on its own, because the approval named Bluebonnet, not Capitol."
    },
    {
     "track": "A",
-    "q": "Jane's April claim is reversed in June by mistake and not reprocessed, and no other claims change her deductible. What happens to her next MRI claim in July?",
-    "a": "If the reversal did not give back the $500 deductible, Jane's deductible still shows as met in July, but the April payment is gone: claims will be priced as if she had already paid it. If it did give it back and the April claim is not reprocessed, Jane may pay the deductible twice. Either way the accumulator is wrong."
+    "q": "Jane's April claim is reversed in June by mistake and not reprocessed. The reversal also takes the $500 back out of her deductible, and no other claims change it. What happens to her next MRI claim in July?",
+    "a": "Her deductible shows $500 left again, so the July claim charges her the $500 a second time. Reprocess the April claim first, so the deductible is right before the July claim is priced."
    },
    {
     "track": "B",
@@ -1155,7 +1155,7 @@
    {
     "track": "A",
     "q": "Why does a provider care whether the plan pays by fee schedule or by percent of charges?",
-    "a": "Under a fee schedule, raising charges does not raise payment; under percent of charges it does. It also changes who carries the risk if costs rise."
+    "a": "Under a fee schedule, raising charges does not raise payment once the charge is above the fee schedule amount; under percent of charges it does. It also changes who carries the risk if costs rise."
    },
    {
     "track": "A",
@@ -1371,7 +1371,7 @@
    {
     "track": "A+B",
     "q": "Exercise 15.4.3: three records carry Capitol's claim ID CIC2703030081. Record 1 is a 277CA with status A3 and no payer claim number. Record 2 is a 277 with status P2. Record 3 is a 277 with status F2. Which work queue does each belong in: fix, wait or decide?",
-    "a": "Record 1, fix: check the member ID against the card or a 271, correct it, and send a new original claim. There is nothing to appeal, because the payer never took the claim in. Record 2, wait: read the pend reason if the payer gives one, answer any request, and set the next review date. Sending the claim again may create a duplicate. Record 3, decide: read the 835 for the reason, then compare the claim with the approval. If the claim is wrong, send a replacement. If the claim is right but the approval is wrong, dispute the decision (Chapter 17). The claim ID alone does not pick the queue: the first letter of the status and the payer claim number do."
+    "a": "Record 1, fix: check the member ID against the card or a 271, correct it, and send a new original claim. There is nothing to appeal, because the payer never took the claim in. Record 2, wait: read the pend reason if the payer gives one, answer any request, and set the next review date. Sending the claim again may create a duplicate. Record 3, decide: read the 835 for the reason, then compare the claim with the approval. If the claim is wrong, send a replacement. If the claim is right but the approval is wrong, dispute the decision (Chapter 17). The claim ID alone does not pick the queue. Read the full status category and code, and look for a payer claim number: A2 and A3 both start with A, but one means accepted and the other rejected."
    }
   ],
   "interview": [
@@ -1532,7 +1532,7 @@
    {
     "track": "A",
     "q": "Why did Jane not need to appeal her MRI denial herself?",
-    "a": "The denial was a provider liability (group CO): Capitol could not bill her. Member appeals matter when the member owes the money."
+    "a": "The denial was a provider liability (group CO): Capitol could not bill her. A member appeal matters most when the member would owe the money, or when the plan denies care before it is given."
    },
    {
     "track": "A",
@@ -1551,7 +1551,7 @@
    },
    {
     "track": "B",
-    "q": "Capitol wants to cancel a claim sent to the wrong payer that Lone Peak already accepted. What does it send?",
+    "q": "Capitol wants to cancel a claim sent to the wrong payer. Lone Peak has already processed it and given it a payer claim number. What does Capitol send?",
     "a": "A void: CLM05-3 = 8 with REF*F8 = Lone Peak's claim number, then bill the right payer."
    },
    {
@@ -1630,12 +1630,12 @@
    {
     "track": "A",
     "q": "Jane is in an employer plan. Does Lone Peak send her claims to CMS as encounters?",
-    "a": "No. Encounter data is for Medicare Advantage (and, separately, Medicaid managed care). Jane's employer plan reports nothing to CMS."
+    "a": "No. Encounter data is for Medicare Advantage (and, separately, Medicaid managed care). Jane's MRI is outside this encounter reporting, because her coverage is an employer plan."
    },
    {
     "track": "B",
     "q": "The MAO-002 accepted an encounter, but none of its diagnoses appear as eligible on the MAO-004. Name two likely reasons.",
-    "a": "Two different reasons: the service was filtered out (not a risk-adjustment-eligible type, for example lab or diagnostic radiology alone), or the diagnosis was eligible but adds nothing in the payment model. A line rejection on the MAO-002 is another possibility."
+    "a": "First, the procedure: no accepted line had a procedure code on CMS's risk adjustment list for that year, for example when the encounter was only for a lab test or diagnostic radiology. Second, the bill type: an outpatient facility record had a type of bill that CMS does not accept for risk adjustment. Either one makes every diagnosis on the record not eligible. Also check whether the record arrived after the final deadline for the payment year."
    },
    {
     "track": "B",
@@ -1737,8 +1737,8 @@
    },
    {
     "track": "B",
-    "q": "The state rejects an encounter because the member ID is not found. Maya's plan card shows a different number. What was sent?",
-    "a": "The plan's own card number instead of the state Medicaid ID in 2010BA NM109."
+    "q": "The state rejects an encounter because the member ID is not found. Maya's plan card shows a different number. Which field would you check, and against what?",
+    "a": "Check 2010BA NM109 in the file that was sent against the state's member roster. It should hold the state Medicaid ID. If it holds the plan's own card number, correct it and send the encounter again. The rejection alone does not prove which number was sent."
    },
    {
     "track": "B",
